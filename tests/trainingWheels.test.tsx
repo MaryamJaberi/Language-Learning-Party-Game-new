@@ -4,7 +4,6 @@ import { render, screen } from '@testing-library/react';
 import { GENDER_VISUAL_MAP, resolveGenderFromArticle } from '../src/engine/trainingWheels/genderColors';
 import { DUTCH_AIDS, isDutchDiminutive, analyzeDutchAids } from '../src/engine/trainingWheels/languages/nl';
 import { GERMAN_AIDS, analyzeGermanAids } from '../src/engine/trainingWheels/languages/de';
-import { analyzeEnglishAids } from '../src/engine/trainingWheels/languages/en';
 import {
   getStartingStageForCefr,
   getFadingStageForCard,

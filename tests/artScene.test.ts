@@ -59,27 +59,40 @@ describe('منطق تصویر کارت', () => {
     expect(s.actors).toBeUndefined();
   });
 
-  it('جمله‌ای که چیزی برای وسط صحنه ندارد حباب موضوع می‌گیرد، نه دو آدمِ بی‌دلیل', () => {
+  it('جمله‌ای که چیزی برای وسط صحنه ندارد حباب موضوع می‌گیرد؛ بی‌لنگر یعنی بی‌تصویر', () => {
     const s: any = buildScene({ key: 'k', en: 'I will sign the contract on Friday.', topic: 'Work', type: 'sentence' });
     expect(s.bubble.on).toBe(0);
     expect(s.bubble.items).toEqual(['contract', 'calendar-day']);
-    // هیچ واژه‌ای نشانه ندارد → نشانهٔ موضوع کارت
-    const t: any = buildScene({ key: 'k', en: 'That depends.', topic: 'Legal', type: 'sentence' });
-    expect(t.bubble.items).toEqual(['scale']);
+    // هیچ واژه‌ای نشانه ندارد → بدون تصویر (نشانهٔ «موضوع کارت» تصویر را به جمله ربط نمی‌دهد)
+    expect(buildScene({ key: 'k', en: 'That depends.', topic: 'Legal', type: 'sentence' })).toEqual({ none: 'no-anchor' });
+    // فقط حباب «حرف» یا «خوب»: بی‌ربط → بدون تصویر
+    expect(buildScene({ key: 'k', en: 'Does that make sense?', topic: 'Communication', type: 'sentence' })).toEqual({ none: 'no-anchor' });
+    expect(buildScene({ key: 'k', en: 'Two-factor authentication saved me this time', topic: 'Technology', type: 'sentence' }).hasOwnProperty('none')).toBe(false);
   });
 
-  it('جملهٔ بلند شیء وسط صحنه نمی‌گیرد، فقط حباب', () => {
+  it('جملهٔ بلند بدون آدم یا شیءِ صریح تصویر نمی‌گیرد، و هیچ‌وقت شیء وسط صحنه نمی‌گیرد', () => {
     const long = 'I would rather keep the bread on the shelf until the delivery arrives and the invoice is checked twice.';
     expect(long.split(' ').length).toBeGreaterThan(MAX_WORDS_FOR_SCENE);
-    const s: any = buildScene({ key: 'k', en: long, topic: 'Food', type: 'sentence' });
-    expect((s.props || []).length).toBe(0);
-    expect(s.bubble.items.length).toBeGreaterThan(0);
+    expect(buildScene({ key: 'k', en: long, topic: 'Food', type: 'sentence' })).toEqual({ none: 'no-anchor' });
+    const withPerson: any = buildScene({ key: 'k', en: 'I would rather ask the doctor whether the new pills can wait until next Monday.', topic: 'Health', type: 'sentence' });
+    expect((withPerson.props || []).length).toBe(0);
   });
 
-  it('اصطلاح لفظی کشیده نمی‌شود', () => {
-    const s: any = buildScene({ key: 'k', en: "It's a piece of cake.", topic: 'Idiom', type: 'idiom' });
-    expect((s.props || []).length).toBe(0);
-    expect(s.bubble.items).toEqual(['speech']);
+  it('اصطلاح لفظی کشیده نمی‌شود و تصویر نمی‌گیرد', () => {
+    expect(buildScene({ key: 'k', en: "It's a piece of cake.", topic: 'Idiom', type: 'idiom' })).toEqual({ none: 'no-anchor' });
+  });
+
+  it('واژه‌های دوپهلو تصویر غلط نمی‌سازند', () => {
+    const get = (en: string) => buildScene({ key: 'k', en, topic: 'Misc', type: 'sentence' }) as any;
+    // book فعل است، نه کتاب
+    expect(JSON.stringify(get("It's cheaper if we book in advance"))).not.toContain('book');
+    // دلِ کسی را شکستن مریضی نیست
+    expect(JSON.stringify(get("I didn't mean to hurt you"))).not.toMatch(/sick|cough/);
+    // warm down گرما نیست
+    expect(JSON.stringify(get("I'll warm down properly this time"))).not.toContain('"hot"');
+    // «the point» اشاره نیست
+    const p = get("Let's get to the point");
+    expect('none' in p || p.actors[0].pose !== 'point').toBe(true);
   });
 
   it('هر نشانهٔ حباب تکهٔ Canva دارد', () => {

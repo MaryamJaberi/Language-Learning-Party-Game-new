@@ -11,8 +11,8 @@ contract: contract sign signature agreement clause terms lease deal
 handshake: agree agreed shake compromise partner settle cooperate welcome introduce
 stamp: stamp official approve approval permit licence license visa certify authority municipality council
 scale: legal law lawyer court judge fair unfair right rights claim liable liability dispute justice proceeding sue
-padlock: password secure security lock locked private privacy confidential pin access
-wifi: wifi internet connection online offline signal network router
+padlock: password authentication two-factor secure security lock locked private privacy confidential pin access
+wifi: wifi internet online offline signal network router
 printer: print printer scan copy photocopy
 headset: support helpline hotline helpdesk operator customer
 box: delivery deliver parcel package courier shipping order
@@ -37,10 +37,10 @@ thumbs-up: good great well like enjoy happy pleased glad recommend best better n
 thumbs-down: bad worse worst dislike hate terrible awful poor disappointed disappointing
 question-mark: question ask asked why how wonder unclear confused confusing doubt unsure
 bulb: idea suggest suggestion solution think thought plan propose proposal imagine creative
-magnifier: check look search find detail review inspect inspection examine investigate proof evidence compare read
+magnifier: search find detail review inspect inspection examine investigate proof evidence compare check look
 speech: talk speak conversation chat discuss discussion say said tell told mention answer reply opinion argue debate word sentence phrase explain
 microphone: voice speech presentation announce interview podcast sing
-books: language grammar verb noun clause tense vocabulary dictionary study learn lesson library homework read
+books: reading novel language grammar verb noun clause tense vocabulary dictionary study learn lesson library homework read
 grad-cap: school course class university college degree exam test student teacher diploma education training
 document: document form paper page letter file list note draft policy report statement application copy text version record written writing certificate
 folder: folder file case archive record dossier
@@ -56,7 +56,7 @@ key: key
 hotel: hotel reservation reception checkin guest
 passport: passport border customs identity
 suitcase: luggage suitcase baggage pack trip travel holiday vacation journey
-signpost: direction way route turn left straight map lost where address street
+signpost: direction way route turn left straight map where address street
 traffic-light: traffic stop crossing junction
 train: train platform station
 bus: bus tram
@@ -65,7 +65,7 @@ car: car drive driving parking garage taxi
 bicycle: bike bicycle cycle cycling
 globe: world country abroad international foreign culture global
 rain-cloud: rain rainy storm weather wet forecast
-sun: sun sunny hot summer warm
+sun: sun sunny hot summer
 recycle: recycle recycling waste rubbish bin garbage plastic environment climate pollution energy
 plant: plant garden green nature tree grow flower
 groceries: groceries supermarket shopping shop buy market
@@ -73,11 +73,11 @@ cart: cart trolley
 heart: love feeling feel heart care miss relationship friend friendship family kind
 gift: gift present birthday surprise party celebrate
 trophy: win won winner champion prize medal competition tournament score
-whistle: match game team coach referee sport training play
+whistle: coach referee sport match game team training play
 ball: ball football soccer goal
 medicine-bottle: medicine pill prescription pharmacy drug
 thermometer: fever temperature
-first-aid: doctor hospital nurse clinic health injury hurt pain sick ill ambulance
+first-aid: doctor hospital nurse clinic health injury sick ill ambulance
 battery: battery charge charger power energy tired exhausted
 coffee: coffee cafe
 tea: tea
@@ -115,10 +115,20 @@ function stems(w: string): string[] {
 }
 
 /**
+ * نشانه‌هایی که خودشان چیزی را نشان نمی‌دهند (حرف زدن، علامت سؤال، تیک، دل…).
+ * این‌ها به تنهایی تصویر را به جمله ربط نمی‌دهند؛ هر جمله‌ای می‌تواند آن‌ها را داشته باشد.
+ */
+export const ABSTRACT_SYMBOLS = new Set(['speech', 'question-mark', 'check', 'cross', 'thumbs-up', 'thumbs-down', 'heart', 'bulb', 'magnifier', 'warning', 'checklist', 'megaphone', 'books']);
+
+/** واژه‌هایی که در جمله‌های غیرورزشی معنای دیگری دارند (match = تطابق، play = نقش بازی کردن) */
+const SPORT_ONLY = new Set(['match', 'game', 'team', 'training', 'play']);
+
+/**
  * نشانه‌های موضوع یک جمله، بهترین‌ها اول (حداکثر max).
+ * strongOnly: فقط از واژه‌های دقیق (نه «خوب»، «نه»، «وقت»…).
  * واژهٔ دقیق (قرارداد، رسید، قطار) بر واژهٔ عمومی (خوب، گفتن) مقدم است.
  */
-export function symbolsFor(text: string, max = 2): string[] {
+export function symbolsFor(text: string, max = 2, opts: { strongOnly?: boolean; sport?: boolean } = {}): string[] {
   const strong: string[] = [];
   const weak: string[] = [];
   for (const raw of text.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' -]/g, ' ').split(/[\s-]+/)) {
@@ -126,7 +136,9 @@ export function symbolsFor(text: string, max = 2): string[] {
     for (const s of stems(raw)) {
       const id = WORD_TO_SYMBOL.get(s);
       if (!id) continue;
+      if (SPORT_ONLY.has(s) && !opts.sport) break;
       if (WEAK.has(s)) {
+        if (opts.strongOnly) break;
         if (!strong.includes(id) && !weak.includes(id)) weak.push(id);
       } else if (!strong.includes(id)) {
         // واژهٔ دقیق همان نشانه‌ای را که واژهٔ عمومی آورده بود جلو می‌اندازد

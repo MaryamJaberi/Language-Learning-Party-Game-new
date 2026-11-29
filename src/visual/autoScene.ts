@@ -2,7 +2,7 @@ import type { Actor, EffectPlacement, Expression, Pose, PropPlacement, SceneSpec
 import { allEntries } from './lexicon';
 import { GROUND } from './places';
 import { propMeta, OUTDOOR } from './propMeta';
-import { symbolsFor, topicSymbol } from './symbols';
+import { symbolsFor, ABSTRACT_SYMBOLS } from './symbols';
 
 /**
  * ساختن خودکار صحنه برای یک کارت از روی متن انگلیسی‌اش و موضوعش.
@@ -131,23 +131,23 @@ const PERSON_WORDS: Array<[RegExp, string]> = [
 // ---------- ۳. احساس و ژست
 const MOODS: Array<[RegExp, Expression, Expression?]> = [
   // [الگو، حالت گوینده، حالت شنونده]
-  [/\b(watch out|look out|careful|help!|emergency|stop!|fire)\b/, 'scared', 'surprised'],
+  [/\b(watch out|look out|careful|help!|stop!|fire)\b|\bemergency\b(?! (fund|contact|number|exit))/, 'scared', 'surprised'],
   [/\b(sorry|apolog\w*|my bad|my fault|on me)\b/, 'sad', 'neutral'],
   [/\b(angry|annoy\w*|unacceptable|ridiculous|how dare|no right|fed up|stop it|cut it out|leave me alone|not what we agreed|on purpose|throw me under)\b/, 'angry', 'worried'],
   [/\b(worried|afraid|concern\w*|nervous|anxious|stress|hope (everything|it)|scared|panic)\b/, 'worried', 'worried'],
-  [/\b(sick|ill|cough|fever|hurt|pain|headache|ache|flu|a cold|dizzy|allerg\w*)/, 'sick', 'worried'],
+  [/\b(sick|ill|cough|fever|headache|ache|flu|a cold|dizzy|allerg\w*)\b|\b(it|my \w+) hurts?\b|\bin pain\b/, 'sick', 'worried'],
   [/\b(tired|exhausted|sleepy|beat|wiped)\b/, 'tired', 'neutral'],
   [/\b(sad|miss you|lonely|cry|bad news|passed away)\b/, 'sad', 'sad'],
   [/\b(love|adore\w*|darling|sweetheart)\b/, 'love', 'happy'],
   [/\b(haha|funny|joke|kidding|laugh|hilarious)\b/, 'laugh', 'laugh'],
-  [/\b(wow|really\?|no way|seriously|can't believe|surprise)\b/, 'surprised', 'happy'],
+  [/\b(wow|no way|can't believe|surprise)\b|\b(really|seriously)\?/, 'surprised', 'happy'],
   [/\b(congrat\w*|great|awesome|wonderful|amazing|perfect|fantastic|excellent|glad|happy|thank|thanks|welcome|enjoy|delicious|fun)\b/, 'happy', 'happy'],
   [/\b(don't understand|what do you mean|confus\w*|not sure|no idea|i wonder|wondering|maybe|perhaps|think so|decide|torn between|second thoughts)\b/, 'thinking', 'neutral'],
   [/\b(hungry|starving)\b/, 'sad', 'happy'],
 ];
 const POSES: Array<[RegExp, Pose, string?]> = [
   [/\b(hello|hi|hey|good (morning|afternoon|evening)|bye|goodbye|see you|welcome|nice to meet)\b/, 'wave'],
-  [/\b(call|phone|ring me|text me)\b/, 'phone', 'phone'],
+  [/\b(call (me|you|him|her|them|us|back)|phone|ring me|text me)\b/, 'phone', 'phone'],
   [/\b(watch out|look out|careful)\b/, 'point'],
   [/\b(headache|forgot|oh no)\b/, 'facepalm'],
   [/\b(cough)\b/, 'cough'],
@@ -155,19 +155,19 @@ const POSES: Array<[RegExp, Pose, string?]> = [
   [/\b(coffee)\b/, 'hold', 'coffee'],
   [/\b(tea)\b/, 'hold', 'tea'],
   [/\b(drink|water|thirsty)\b/, 'hold', 'water'],
-  [/\b(congrat\w*|we won|hooray|yay|celebrat\w*|great news|passed)\b/, 'cheer'],
+  [/\b(congrat\w*|we won|hooray|yay|celebrat\w*|great news|(i|we|you) passed)\b/, 'cheer'],
   [/\b(hug|miss you)\b/, 'hug'],
   [/\b(sign|form|write|fill (in|out))\b/, 'write', 'pen'],
-  [/\b(read|book)\b/, 'hold', 'book'],
+  [/\b(reading|novel|read (a|the|my|this) book)\b/, 'hold', 'book'],
   [/\b(pay|money|cash|price|cost)\b/, 'hold', 'money'],
   [/\b(card)\b/, 'hold', 'card'],
   [/\b(gift|present)\b/, 'hold', 'gift'],
   [/\b(laptop|computer|email)\b/, 'hold', 'laptop'],
   [/\b(think|wonder|hmm|let me see|let me think|sleep on it)\b/, 'think'],
-  [/\b(look at|look!|this one|that one|over there|which one|point)\b/, 'point'],
+  [/\b(look at|look!|over there|which one)\b|\b(this|that) one\b(?! (step|more|day|time|thing))/, 'point'],
   [/\b(i don't know|no idea|whatever|who knows|doesn't matter)\b/, 'shrug'],
   [/\b(sit|seat|have a seat)\b/, 'sit'],
-  [/\b(run|hurry|quick|late|rush)\b/, 'run'],
+  [/\b(hurry|rush|running late|i'm late|we're late)\b/, 'run'],
   [/\b(oh no|facepalm|forgot|i can't believe i)\b/, 'facepalm'],
 ];
 /** شیئی که روی زمین/میز صحنه گذاشته می‌شود */
@@ -192,11 +192,11 @@ const EFFECT_WORDS: Array<[RegExp, EffectPlacement['id'], 'speaker' | 'listener'
   [/\b(music|song|sing|party|dance)\b/, 'music', 'speaker'],
   [/\b(hungry|starving)\b/, 'hungry', 'speaker'],
   [/\b(cold|freezing)\b/, 'cold', 'speaker'],
-  [/\b(hot|warm)\b/, 'hot', 'speaker'],
+  [/\b(hot|boiling)\b|\bwarm(?! (up|down)\b)/, 'hot', 'speaker'],
   [/\b(price|cost|expensive|cheap|money|pay|discount|refund|charged|salary)\b/, 'money', 'speaker'],
-  [/\b(watch out|careful|help!|emergency|fire|stop!|look out)\b/, 'exclaim', 'speaker'],
+  [/\b(watch out|careful|help!|fire|stop!|look out)\b|\bemergency\b(?! (fund|contact|number|exit))/, 'exclaim', 'speaker'],
   [/\b(congrat\w*|we won|great news|amazing)\b/, 'sparkle', 'listener'],
-  [/\b(call|phone|ring)\b/, 'phone-ring', 'speaker'],
+  [/\b(call (me|you|him|her|them|us|back)|phone|ring me|rang)\b/, 'phone-ring', 'speaker'],
 ];
 
 /** واژهٔ تک‌کلمه‌ای در دیکشنری تصویری؟ */
@@ -262,6 +262,8 @@ export function buildScene(card: CardInfo): SceneResult {
   }
   /** اصطلاح معنی لفظی ندارد («a piece of cake» کیک نیست): نه شیء می‌گذاریم نه ژستِ لفظی؛ فقط حس و حباب «گفتن» */
   const idiom = card.type === 'idiom' || /idiom|phrasal/i.test(card.topic || '');
+  // اصطلاح معنی لفظی ندارد و هر تصویری از آن یا لفظی است (گمراه‌کننده) یا بی‌ربط: بدون تصویر
+  if (idiom) return { none: 'no-anchor' };
   /** جملهٔ بلند چند فکر دارد: شیء وسط صحنه نمی‌گذاریم و فقط حباب موضوع می‌گوید درباره‌ی چیست */
   const longSentence = raw.split(/\s+/).length > MAX_WORDS_FOR_SCENE;
 
@@ -304,7 +306,7 @@ export function buildScene(card: CardInfo): SceneResult {
     }
   }
   // «من مریضم» → گوینده مریض است؛ «تو مریضی؟» → شنونده
-  const sickWords = /\b(sick|ill|cough|fever|hurt|pain|headache|ache|flu|dizzy)\b/;
+  const sickWords = /\b(sick|ill|cough|fever|headache|ache|flu|dizzy)\b|\b(it|my \w+|\w+ really) hurts?\b|\bin pain\b/;
   if (has(t, sickWords)) {
     const aboutMe = has(t, /\b(i|i'm|i've|my|me)\b/);
     if (aboutMe && !goToDoctor) { sExpr = 'sick'; lExpr = 'worried'; } else { sExpr = 'worried'; lExpr = 'sick'; }
@@ -393,10 +395,20 @@ export function buildScene(card: CardInfo): SceneResult {
   // اگر هیچ واژه‌ای نشانه نداشت و صحنه هم لنگری از جمله ندارد، نشانهٔ موضوع کارت می‌آید؛ پس هیچ صحنه‌ای «دو آدمِ بی‌دلیل» نیست.
   const shown = new Set<string>([...props.map((p) => p.id), ...(sHolds ? [sHolds] : [])]);
   const hasHero = props.some((p) => p.hero);
-  let items = idiom ? ['speech'] : symbolsFor(raw, 3).filter((id) => !shown.has(id)).slice(0, hasHero ? 1 : 2);
-  if (!items.length && !anchors.length) items = [topicSymbol(card.topic)];
+  const sport = /sport|exercise|fitness/i.test(card.topic || '') || has(t, /\b(football|soccer|tennis|referee|goal|score|stadium)\b/);
+  // فقط نشانه‌هایی از واژه‌های دقیق خودِ جمله؛ نشانهٔ «موضوع کارت» دیگر جای خالی را پر نمی‌کند
+  const items = symbolsFor(raw, 3, { strongOnly: true, sport }).filter((id) => !shown.has(id)).slice(0, hasHero ? 1 : 2);
+  if (items.some((id) => !ABSTRACT_SYMBOLS.has(id))) anchors.push('symbol');
+
+  // دروازهٔ ربط: صحنه فقط وقتی که چیزی دیدنی از خودِ جمله در آن باشد.
+  // حالت «خوشحال» از «ممنون» یا یک حباب حرف/علامت سؤال، تصویر را به جمله ربط نمی‌دهد.
+  const strongAnchors = anchors.filter((a) => a !== 'mood' || (sExpr !== 'happy' && sExpr !== 'neutral'));
+  if (!strongAnchors.length) return { none: 'no-anchor' };
+  // جملهٔ بلند چند فکر دارد؛ فقط وقتی تصویر می‌گیرد که آدم یا شیئی را صریح نام برده باشد
+  if (longSentence && !anchors.some((a) => a === 'person' || a === 'object')) return { none: 'no-anchor' };
   const speakerIsPerson = !['biscuit', 'pepper', 'coco'].includes(speaker);
-  const bubble = items.length && speakerIsPerson ? { on: 0, items } : undefined;
+  const bubbleItems = items.filter((id) => !ABSTRACT_SYMBOLS.has(id) || items.length === 1 && strongAnchors.length > 1);
+  const bubble = bubbleItems.length && speakerIsPerson ? { on: 0, items: bubbleItems } : undefined;
   // حباب همان حرفِ این نشانه‌های کوچک را می‌زند؛ دوتایی شلوغ می‌شود
   const SAID_BY_BUBBLE = ['idea', 'question', 'clock', 'money', 'phone-ring', 'hungry'];
   const fx = bubble ? effects.filter((e) => !(e.on === 0 && SAID_BY_BUBBLE.includes(e.id))) : effects;
