@@ -49,7 +49,14 @@
   "character": "sam",
   "file": "d_father.webp",
   "status": "done",
-  "canvaMediaId": "MAHb6w0gQ4k",
+  "canvaMediaId": "MAHcTXD6oBc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 1,
+   "correctness": 2
+  },
   "redoMediaId": "MAHcTXD6oBc",
   "redoReview": {
    "relevance": 2,
@@ -58,6 +65,7 @@
    "clarity": 1,
    "correctness": 2
   },
+  "redoDone": true,
   "order": 3,
   "situation": "Sam, the father, carries his little son Timo on his shoulders.",
   "cast": [
@@ -66,10 +74,9 @@
    "leila"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"father\". What a learner must understand from the picture alone: this man is the child's father. The moment: Sam kneels and teaches Timo to ride a bicycle, one hand on the saddle; Leila watches softly in the background. Family-relation picture. When the word names a child's relative, Timo (the 8-year-old boy in the green dinosaur t-shirt) is the reference child. The relative named by the word is in full colour, in front and in the centre; the people who explain the link are drawn smaller and softer in the background. The relation must be readable from who touches whom. Must be visible: Sam large and in front, Timo on a small bicycle, Sam's hand steadying the saddle. The detail that makes it stick: the father-teaches-son bicycle moment, which no other family card uses. Do not show: child on shoulders, piggyback, other men. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"father\": a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
-  "aspect": "square",
-  "redo": true
+  "aspect": "square"
  },
  {
   "conceptId": "d_mother",
@@ -410,7 +417,7 @@
   "en": "neighbor",
   "character": "kim",
   "file": "d_neighbor.webp",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcTKq0WK0",
   "review": {
    "relevance": 2,
@@ -426,7 +433,7 @@
    "leila"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"neighbor\". What a learner must understand from the picture alone: this man is a neighbour: he lives in the house next door. The moment: Two front doors side by side in a Dutch terraced street; Kim steps out of his own door and hands Leila a parcel over the low fence between the two front gardens. Family-relation picture. When the word names a child's relative, Timo (the 8-year-old boy in the green dinosaur t-shirt) is the reference child. The relative named by the word is in full colour, in front and in the centre; the people who explain the link are drawn smaller and softer in the background. The relation must be readable from who touches whom. Must be visible: two neighbouring front doors, the low fence, Kim handing over a parcel. The detail that makes it stick: two doors, one fence: next door. Do not show: family members, writing on the parcel. Kim is a 60-year-old polite Korean man with neat grey hair and a beige cardigan. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"neighbor\": a 60-year-old polite Korean man with neat grey hair and a beige cardigan, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
   "aspect": "square"
  },
@@ -488,7 +495,7 @@
   "en": "sad",
   "character": "adam",
   "file": "d_sad.webp",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcTGKmv2U",
   "review": {
    "relevance": 2,
@@ -503,7 +510,7 @@
    "adam"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"sad\". What a learner must understand from the picture alone: feeling sad. The moment: Adam looks down at his ice cream that has just fallen on the pavement; a tear on his cheek. Feeling picture: a head-and-shoulders close-up with the face filling most of the frame, plus the CAUSE of the feeling clearly visible beside the person, so this feeling cannot be confused with a similar one. Must be visible: the fallen ice cream on the ground, the empty cone in his hand, downturned mouth. The detail that makes it stick: the empty cone. Do not show: rain, anger. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"sad\": a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
   "aspect": "square"
  },
@@ -559,7 +566,7 @@
   "en": "surprised",
   "character": "rona",
   "file": "d_surprised.webp",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcTbl_Z3w",
   "review": {
    "relevance": 2,
@@ -574,7 +581,7 @@
    "mia"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"surprised\". What a learner must understand from the picture alone: feeling surprised. The moment: Mia opens a box and a puppy pops out; her eyebrows shoot up and her mouth is a round O. Feeling picture: a head-and-shoulders close-up with the face filling most of the frame, plus the CAUSE of the feeling clearly visible beside the person, so this feeling cannot be confused with a similar one. Must be visible: open mouth, raised eyebrows, the puppy popping out of the box. The detail that makes it stick: the puppy in the box. Do not show: fear, crying. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"surprised\": a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
   "aspect": "square"
  },
@@ -650,7 +657,7 @@
   "en": "in love",
   "character": "tony",
   "file": "d_in-love.webp",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcTUsrFHA",
   "review": {
    "relevance": 2,
@@ -666,7 +673,7 @@
    "sofia"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"in love\". What a learner must understand from the picture alone: being in love. The moment: Tony gazes at Sofia across a cafe table with dreamy eyes, chin on his hand, while she laughs; small hearts float above his head. Feeling picture: a head-and-shoulders close-up with the face filling most of the frame, plus the CAUSE of the feeling clearly visible beside the person, so this feeling cannot be confused with a similar one. Must be visible: dreamy eyes, small hearts above his head. The detail that makes it stick: the floating hearts. Do not show: a wedding, rings. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"in love\": a 35-year-old Brazilian man with a full beard and headphones around his neck, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
   "aspect": "square"
  },
@@ -700,7 +707,7 @@
   "en": "confused",
   "character": "omid",
   "file": "d_confused.webp",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcTSrFXx0",
   "review": {
    "relevance": 2,
@@ -715,7 +722,7 @@
    "rosa"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"confused\". What a learner must understand from the picture alone: feeling confused. The moment: Rosa holds a TV remote with too many buttons, frowning, one hand scratching her head, the TV screen showing only static. Feeling picture: a head-and-shoulders close-up with the face filling most of the frame, plus the CAUSE of the feeling clearly visible beside the person, so this feeling cannot be confused with a similar one. Must be visible: puzzled frown, hand scratching head, the remote. The detail that makes it stick: the remote with too many buttons. Do not show: a question mark symbol, anger. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"confused\": a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
   "aspect": "square"
  },
@@ -728,7 +735,7 @@
   "en": "embarrassed",
   "character": "luca",
   "file": "d_embarrassed.webp",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcTsIU0Ig",
   "review": {
    "relevance": 2,
@@ -744,7 +751,7 @@
    "luca"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"embarrassed\". What a learner must understand from the picture alone: feeling embarrassed. The moment: At the office, Luca has just spilled coffee down his shirt in front of colleagues; he blushes deep red and covers half his face with his hand. Feeling picture: a head-and-shoulders close-up with the face filling most of the frame, plus the CAUSE of the feeling clearly visible beside the person, so this feeling cannot be confused with a similar one. Must be visible: red cheeks, coffee stain on the shirt, hand over face. The detail that makes it stick: the coffee stain. Do not show: anger, sadness. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"embarrassed\": a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
   "aspect": "square"
  },
@@ -786,11 +793,11 @@
   "character": "zara",
   "file": "d_drink.webp",
   "status": "done",
-  "canvaMediaId": "MAHcSIZDumE",
+  "canvaMediaId": "MAHcT7emx6I",
   "review": {
    "relevance": 2,
    "uniqueness": 2,
-   "hook": 2,
+   "hook": 1,
    "clarity": 2,
    "correctness": 2
   },
@@ -802,6 +809,7 @@
    "clarity": 2,
    "correctness": 2
   },
+  "redoDone": true,
   "order": 31,
   "situation": "A full-body portrait of Zara, standing and smiling, on a plain cream background.",
   "cast": [
@@ -850,11 +858,11 @@
   "character": "rona",
   "file": "d_run.webp",
   "status": "done",
-  "canvaMediaId": "MAHcSK_tpBw",
+  "canvaMediaId": "MAHcTrWqVg4",
   "review": {
    "relevance": 2,
    "uniqueness": 2,
-   "hook": 2,
+   "hook": 1,
    "clarity": 2,
    "correctness": 2
   },
@@ -866,6 +874,7 @@
    "clarity": 2,
    "correctness": 2
   },
+  "redoDone": true,
   "order": 33,
   "situation": "A full-body portrait of Rona, standing and smiling, on a plain cream background.",
   "cast": [
@@ -886,11 +895,11 @@
   "character": "nika",
   "file": "d_write.webp",
   "status": "done",
-  "canvaMediaId": "MAHcSC6OkAo",
+  "canvaMediaId": "MAHcTuLCUV8",
   "review": {
    "relevance": 2,
    "uniqueness": 2,
-   "hook": 2,
+   "hook": 1,
    "clarity": 2,
    "correctness": 2
   },
@@ -902,6 +911,7 @@
    "clarity": 2,
    "correctness": 2
   },
+  "redoDone": true,
   "order": 34,
   "situation": "A full-body portrait of Nika, standing and thoughtful and unsure, on a plain cream background.",
   "cast": [
@@ -992,7 +1002,7 @@
   "character": "sofia",
   "file": "d_think.webp",
   "status": "done",
-  "canvaMediaId": "MAHcSMqVw7c",
+  "canvaMediaId": "MAHcTyU5dU4",
   "review": {
    "relevance": 2,
    "uniqueness": 2,
@@ -1008,6 +1018,7 @@
    "clarity": 2,
    "correctness": 2
   },
+  "redoDone": true,
   "order": 38,
   "situation": "A full-body portrait of Sofia, standing and thoughtful and unsure, on a plain cream background.",
   "cast": [
@@ -1114,7 +1125,7 @@
   "character": "tony",
   "file": "d_celebrate.webp",
   "status": "done",
-  "canvaMediaId": "MAHcSBttoDk",
+  "canvaMediaId": "MAHcT2ycWRk",
   "review": {
    "relevance": 2,
    "uniqueness": 2,
@@ -1130,6 +1141,7 @@
    "clarity": 2,
    "correctness": 2
   },
+  "redoDone": true,
   "order": 43,
   "situation": "A full-body portrait of Tony, standing and laughing, on a plain cream background.",
   "cast": [
@@ -2195,7 +2207,7 @@
   "en": "water",
   "character": null,
   "file": "d_water.webp",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcTddX-8E",
   "review": {
    "relevance": 2,
@@ -2208,7 +2220,7 @@
   "situation": "A single large water, centered, as the only subject. Nothing else in the picture.",
   "cast": [],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"water\". What a learner must understand from the picture alone: water. The moment: A clear glass being filled with water from a kitchen tap, water splashing a little. Picture-dictionary object: the object alone, large and centred, in its real colours, shown in the state that shows what it is for. No face on the object, no person unless the brief says so. Must be visible: kitchen tap, stream of water, glass filling up. The detail that makes it stick: the stream from tap to glass. Do not show: plastic bottle, text. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a picture dictionary, clean rounded shapes, natural true-to-life colours for the subject, warm cream background, minimal background. Objects, food and plants have no faces. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"water\": a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
   "aspect": "square"
  },
@@ -3996,7 +4008,7 @@
   "en": "driver",
   "character": null,
   "file": "d_driver.webp",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcTvZ1UYE",
   "review": {
    "relevance": 2,
@@ -4009,7 +4021,7 @@
   "situation": "A driver at work, full body, in the typical uniform and with the typical tools of that job.",
   "cast": [],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"driver\". What a learner must understand from the picture alone: a driver: the person who drives a vehicle. The moment: A bus driver sits behind the big steering wheel of a city bus, hands on the wheel, seen through the open front door of the bus. Action picture: one person frozen in the middle of the action, the object of the action clearly visible, full body, simple background. Movement lines are allowed; sound marks are not. Must be visible: big steering wheel, hands on the wheel, bus front. The detail that makes it stick: hands on the steering wheel. Do not show: pilot uniform, police cap, aeroplane. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"driver\": a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
   "aspect": "square"
  },
@@ -4297,7 +4309,7 @@
   "en": "snow",
   "character": "timo",
   "file": "d_snow.webp",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcTkNS1_w",
   "review": {
    "relevance": 2,
@@ -4313,7 +4325,7 @@
    "timo"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the word \"snow\". What a learner must understand from the picture alone: snow. The moment: Thick snow covers the ground and a tree; snowflakes are falling; Timo in a winter coat catches a snowflake on his glove. Place picture: a wide, simple view of the place with the one or two features that make it unmistakable. Must be visible: white snow on the ground and branches, falling snowflakes, winter coat. The detail that makes it stick: the snowflake on his glove. Do not show: rain, green grass. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the dictionary \"snow\": an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
   "aspect": "landscape"
  },
