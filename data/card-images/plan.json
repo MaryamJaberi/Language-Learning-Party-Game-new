@@ -375,8 +375,15 @@
   "en": "friend",
   "character": "adam",
   "file": "d_friend.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcTEVzZpU",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 15,
   "situation": "Adam greets his friend with a warm high-five.",
   "cast": [
