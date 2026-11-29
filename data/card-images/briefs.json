@@ -1248,7 +1248,8 @@
    "a plate of food",
    "text"
   ],
-  "cast": []
+  "cast": [],
+  "composed": true
  },
  "d_cloud": {
   "kind": "object",
@@ -1264,7 +1265,8 @@
    "sun",
    "cream background"
   ],
-  "cast": []
+  "cast": [],
+  "composed": true
  },
  "d_snow": {
   "kind": "place",
@@ -1299,7 +1301,8 @@
    "sunset colours",
    "daylight"
   ],
-  "cast": []
+  "cast": [],
+  "composed": true
  },
  "d_driver": {
   "kind": "action",

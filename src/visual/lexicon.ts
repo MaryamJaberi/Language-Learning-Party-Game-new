@@ -13,7 +13,8 @@ import type { Expression, Pose, SceneSpec } from './types';
  */
 export type Visual =
   | { kind: 'person'; who: string; expression?: Expression; pose?: Pose; holds?: string; portrait?: boolean }
-  | { kind: 'prop'; id: string }
+  /** with: چند شیء کنار هم (کارد و چنگال و قاشق)؛ sky: روی آسمان آبی (ابر سفید روی کرم دیده نمی‌شود) */
+  | { kind: 'prop'; id: string; with?: string[]; sky?: boolean }
   | { kind: 'animal'; id: string }
   | { kind: 'place'; id: string; night?: boolean }
   | { kind: 'scene'; spec: SceneSpec };
@@ -175,7 +176,7 @@ export const LEXICON: LexCategory[] = [
       e('plate', 'بشقاب', 'plate', 'het bord', 'der Teller', O('plate')),
       e('cup', 'فنجان', 'cup', 'de kop', 'die Tasse', O('cup')),
       e('glass', 'لیوان', 'glass', 'het glas', 'das Glas', O('glass')),
-      e('cutlery', 'قاشق و چنگال', 'cutlery', 'het bestek', 'das Besteck', O('fork-knife')),
+      e('cutlery', 'قاشق و چنگال', 'cutlery', 'het bestek', 'das Besteck', { kind: 'prop', id: 'knife', with: ['fork-knife', 'spoon'] }),
       e('salad', 'سالاد', 'salad', 'de salade', 'der Salat', O('salad')),
       e('juice', 'آب‌میوه', 'juice', 'het sap', 'der Saft', O('juice')),
       e('yogurt', 'ماست', 'yogurt', 'de yoghurt', 'der Joghurt', O('yogurt')),
@@ -330,13 +331,13 @@ export const LEXICON: LexCategory[] = [
     title: { fa: 'طبیعت و هوا', en: 'Nature and weather', nl: 'Natuur en weer', de: 'Natur und Wetter' },
     entries: [
       e('sun', 'خورشید', 'sun', 'de zon', 'die Sonne', O('sun')),
-      e('cloud', 'ابر', 'cloud', 'de wolk', 'die Wolke', O('cloud')),
+      e('cloud', 'ابر', 'cloud', 'de wolk', 'die Wolke', { kind: 'prop', id: 'cloud', sky: true }),
       e('moon', 'ماه', 'moon', 'de maan', 'der Mond', O('moon')),
       e('tree', 'درخت', 'tree', 'de boom', 'der Baum', O('tree')),
       e('flower', 'گل', 'flower', 'de bloem', 'die Blume', O('flower')),
       e('rain', 'باران', 'rain', 'de regen', 'der Regen', SC({ place: 'street', actors: [{ who: 'eva', x: 200, expression: 'sad', holds: 'umbrella' }], effects: [{ id: 'rain' }] })),
       e('snow', 'برف', 'snow', 'de sneeuw', 'der Schnee', SC({ place: 'park', actors: [{ who: 'timo', x: 200, expression: 'laugh', pose: 'cheer' }], effects: [{ id: 'snow' }] })),
-      e('night', 'شب', 'night', 'de nacht', 'die Nacht', PL('park', true)),
+      e('night', 'شب', 'night', 'de nacht', 'die Nacht', PL('street', true)),
     ],
   },
   {

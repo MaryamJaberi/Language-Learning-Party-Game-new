@@ -18,7 +18,7 @@ function fit(w: number, h: number, box: number) {
 export function artHasVisual(art: ArtIndex, v: Visual): boolean {
   switch (v.kind) {
     case 'person': return artShowsActor(art, { who: v.who, x: 0, expression: v.expression, pose: v.pose, holds: v.holds });
-    case 'prop': return !!art.props[v.id];
+    case 'prop': return !!art.props[v.id] && (v.with || []).every((id) => !!art.props[id]);
     case 'animal': return !!art.animals[FAMILY_PETS[v.id] || v.id];
     case 'place': return !!art.places[v.id === 'hospital' ? 'doctor' : v.id === 'outside' ? 'park' : v.id];
     case 'scene': return v.spec.actors.every((a) => artShowsActor(art, a));
@@ -49,8 +49,22 @@ export default function ArtThumb({ visual, art, className = '', title }: { visua
     case 'prop': {
       const p = art.props[visual.id];
       if (!p) break;
+      const ground = visual.sky ? <circle cx={60} cy={62} r={50} fill="#8EC5F0" /> : disc;
+      if (visual.with?.length) {
+        // چند شیء کنار هم، هم‌قد
+        const ids = [visual.id, ...visual.with];
+        const step = 84 / ids.length;
+        body = <>{ground}{ids.map((id, i) => {
+          const q = art.props[id];
+          // هر شیء در قاب هم‌اندازه، کمی هم‌پوشان تا هیچ‌کدام ریز نشود
+          const { w, h } = fit(q.w, q.h, 64);
+          const cx = 18 + step / 2 + i * step;
+          return <image key={id} href={url('props/' + id)} x={cx - w / 2} y={62 - h / 2} width={w} height={h} />;
+        })}</>;
+        break;
+      }
       const { w, h } = fit(p.w, p.h, 88);
-      body = <>{disc}<image href={url('props/' + visual.id)} x={60 - w / 2} y={62 - h / 2} width={w} height={h} /></>;
+      body = <>{ground}<image href={url('props/' + visual.id)} x={60 - w / 2} y={62 - h / 2} width={w} height={h} /></>;
       break;
     }
     case 'animal': {
@@ -65,7 +79,13 @@ export default function ArtThumb({ visual, art, className = '', title }: { visua
       const id = visual.id === 'hospital' ? 'doctor' : visual.id === 'outside' ? 'park' : visual.id;
       if (!art.places[id]) break;
       body = <image href={url('places/' + id)} x={-60} y={0} width={240} height={160} preserveAspectRatio="xMidYMid slice" />;
-      if (visual.night) body = <>{body}<rect width={S} height={S} fill="#15204A" opacity={0.35} /></>;
+      if (visual.night) {
+        // شب: آسمان تیره، ماه و چند ستاره؛ با تیرگیِ کم صحنه شبیه غروب می‌شد
+        const stars = [[18, 14], [44, 24], [70, 10], [92, 30], [30, 38], [104, 12]];
+        body = <>{body}<rect width={S} height={S} fill="#0E1638" opacity={0.6} />
+          {stars.map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r={1.6} fill="#FFF6C8" />)}
+          {art.props.moon && <image href={url('props/moon')} x={78} y={6} width={30} height={30} />}</>;
+      }
       break;
     }
     case 'scene': {

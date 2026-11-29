@@ -211,6 +211,10 @@ def main():
     for row in plan:
         b = briefs.get(row["conceptId"])
         row.pop("brief", None); row.pop("aspect", None); row.pop("skipReason", None)
+        if b and b.get("composed"):
+            # از تکه‌های Canva موجود در کد ساخته می‌شود (رایگان و فوری)؛ تصویر تازه لازم نیست
+            row["status"] = "skip"; row["skipReason"] = "composed from existing art"
+            continue
         if b:
             errors += check_brief(row["conceptId"], b)
             row["brief"] = True
