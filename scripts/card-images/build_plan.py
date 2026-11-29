@@ -1,7 +1,9 @@
 """Builds data/card-images/plan.json: which image each card concept gets, who is in it, and the prompt.
 Run: python3 scripts/card-images/build_plan.py
 Images are keyed by conceptId, so one image serves every language of that card."""
-import json, hashlib, re, os
+import json, hashlib, re, os, glob, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from briefs import load_briefs, brief_prompt, aspect_for, check_brief
 
 STYLE = ("Simple flat vector illustration for a language-learning party game card, clean rounded shapes, "
          "soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream "
@@ -177,6 +179,12 @@ def main():
                "status": prev.get("status", "todo"), "canvaMediaId": prev.get("canvaMediaId")}
         (extra_d if key.startswith("d_") else extra_p).append(row)
     plan = extra_d + plan + extra_p
+    # داوری و ساختِ دوباره (ایجنت تصویرسازی) هم از نقشهٔ قبلی می‌ماند
+    KEEP = ("review", "redoMediaId", "redoReview", "redoDone")
+    for row in plan:
+        prev = old.get(row["conceptId"], {})
+        for k in KEEP:
+            if k in prev: row[k] = prev[k]
     for i, row in enumerate(plan):
         row["order"] = i + 1
         st = sits.get(row["conceptId"])
@@ -189,9 +197,42 @@ def main():
                 row["prompt"] = situation_prompt(row, st)
         if not row.get("prompt"):
             row["prompt"] = prompt_for({"type": row["type"], "topic": row["topic"]}, row["en"], row["character"] or "sam")
+    # بریف (ایجنت تصویرسازی) بر هر پرامپت خودکار مقدم است.
+    # کارتی که منطق صحنه عمداً بی‌تصویر گذاشته (اصطلاح، جملهٔ بی‌لنگر) و بریف ندارد، ساخته نمی‌شود: تصویر بی‌ربط بدتر از بی‌تصویری است.
+    briefs = load_briefs(root)
+    scenes = {}
+    for f in glob.glob(os.path.join(root, "public/data/scenes/*.json")):
+        scenes.update(json.load(open(f, encoding="utf-8")))
+    errors = []
+    for row in plan:
+        b = briefs.get(row["conceptId"])
+        row.pop("brief", None); row.pop("aspect", None); row.pop("skipReason", None)
+        if b:
+            errors += check_brief(row["conceptId"], b)
+            row["brief"] = True
+            row["aspect"] = aspect_for(b)
+            if b.get("cast"): row["cast"] = b["cast"]
+            # تصویری که با بریف تازه باید دوباره ساخته شود (مثلاً «پدر» و «عمو» که شبیه هم بودند)
+            # تصویری که با بریف تازه دوباره ساخته می‌شود (مثلاً «پدر» و «عمو» که شبیه هم بودند).
+            # وضعیتش done می‌ماند تا تصویر قبلی تا رسیدن تصویر تازه در اپ دیده شود.
+            if b.get("redoOf") and row["status"] == "done" and not row.get("redoDone"):
+                row["redo"] = True
+            if row["status"] != "done" or row.get("redo"):
+                row["prompt"] = brief_prompt(row, b, CHAR, STYLE, STYLE_THING)
+                if row["status"] == "skip": row["status"] = "todo"
+        elif row["status"] != "done":
+            sc = scenes.get(row["conceptId"], {})
+            if "none" in sc and not row["conceptId"].startswith("d_"):
+                row["status"] = "skip"; row["skipReason"] = sc["none"]
+            elif row["status"] == "skip":
+                row["status"] = "todo"
+    if errors:
+        print("brief problems:\n  " + "\n  ".join(errors))
     os.makedirs(os.path.dirname(plan_path), exist_ok=True)
     json.dump(plan, open(plan_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(len(plan), "concepts planned")
+    from collections import Counter
+    st = Counter(r["status"] for r in plan)
+    print(len(plan), "concepts planned:", dict(st), "| with brief:", sum(1 for r in plan if r.get("brief")))
 
 if __name__ == "__main__":
     main()
