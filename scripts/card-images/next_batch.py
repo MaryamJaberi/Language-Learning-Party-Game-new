@@ -42,5 +42,5 @@ for r in rows:
                     if r.get("brief") and any(REFS.get(c) for c in (r.get("cast") or [])) else "")
                    + (sketch_prompt(r, shape) if d.get("file") and not r.get("brief") else r["prompt"])),
         # مرجع ظاهر شخصیت‌ها (حداکثر سه): imageReferences = [{type: MEDIA, id}]
-        "references": list(dict.fromkeys(REFS[c] for c in (r.get("cast") or []) if REFS.get(c)))[:3] if r.get("brief") else [],
+        "references": (list(dict.fromkeys(([REFS["_style"]] if REFS.get("_style") and r.get("cast") else []) + [REFS[c] for c in (r.get("cast") or []) if REFS.get(c)]))[:3]) if r.get("brief") else [],
     }, ensure_ascii=False))

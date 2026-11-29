@@ -5,9 +5,13 @@ import json, hashlib, re, os, glob, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from briefs import load_briefs, brief_prompt, aspect_for, check_brief
 
+# سبک ثابت همهٔ تصویرهای «دور»: چهره‌ها باید در همهٔ کارت‌ها یکی باشند (درخواست مریم، آذر ۱۴۰۵)
+FACE = ("Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white "
+        "highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple "
+        "curved mouth, no shading or realistic detail on the face, no big cartoon eyes.")
 STYLE = ("Simple flat vector illustration for a language-learning party game card, clean rounded shapes, "
          "soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream "
-         "background, minimal background. No text, no letters, no numbers written anywhere, no signs with "
+         "background, minimal background. " + FACE + " No text, no letters, no numbers written anywhere, no signs with "
          "writing, no speech bubbles.")
 
 # The multinational family (see the persona doc «فامیل بزرگ دور»)
