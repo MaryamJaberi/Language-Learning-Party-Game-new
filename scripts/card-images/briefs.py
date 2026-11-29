@@ -1,0 +1,85 @@
+"""«بریف تصویر»: قلب ایجنت تصویرسازی.
+
+پیش از هر تصویر، یک بریف کوتاه نوشته می‌شود که می‌گوید تصویر چه معنایی را باید برساند.
+بریف‌ها در data/card-images/briefs.json هستند و پرامپت Canva از روی آن‌ها ساخته می‌شود.
+قاعده‌ها و دلیل‌هایشان در scripts/card-images/README.md («بریف و داوری») آمده است.
+
+ساختار هر بریف:
+  kind     یکی از KINDS (نوع کارت؛ هر نوع قاعدهٔ طراحی خودش را دارد)
+  idea     معنایی که بیننده باید بی‌هیچ نوشته‌ای بفهمد (یک جمله)
+  moment   لحظهٔ دیدنی: چه کسی، چه کاری، با چه چیزی، و دلیلِ دیدنیِ آن
+  hook     یک جزئیات که همین معنا را می‌رساند و تصویر را از کارت‌های همسایه جدا می‌کند (نه تزئین)
+  show     چیزهایی که حتماً باید دیده شوند
+  avoid    چیزهایی که تصویر را با کارت دیگری اشتباه می‌کنند، یا معنای غلط می‌دهند
+  cast     شخصیت‌های فامیل (کلیدهای CHAR در build_plan.py)
+  format   single (یک صحنه) یا contrast (دو نیمه کنار هم: بله/نه، پیش/پس، بیشتر/کمتر)
+"""
+import json, os, re
+
+KINDS = {
+    # [قاعدهٔ طراحی برای Canva، نسبت تصویر]
+    "relation": ("Family-relation picture. When the word names a child's relative, Timo (the 8-year-old boy in the green dinosaur t-shirt) is the reference child. "
+                 "The relative named by the word is in full colour, in front and in the centre; the people who explain the link "
+                 "are drawn smaller and softer in the background. The relation must be readable from who touches whom.", "square"),
+    "feeling": ("Feeling picture: a head-and-shoulders close-up with the face filling most of the frame, plus the CAUSE of the "
+                "feeling clearly visible beside the person, so this feeling cannot be confused with a similar one.", "square"),
+    "action": ("Action picture: one person frozen in the middle of the action, the object of the action clearly visible, "
+               "full body, simple background. Movement lines are allowed; sound marks are not.", "square"),
+    "object": ("Picture-dictionary object: the object alone, large and centred, in its real colours, shown in the state that "
+               "shows what it is for. No face on the object, no person unless the brief says so.", "square"),
+    "place": ("Place picture: a wide, simple view of the place with the one or two features that make it unmistakable.", "landscape"),
+    "scene": ("Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the "
+              "listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands.", "landscape"),
+    "contrast": ("Two panels side by side with a thin divider, same people and setting in both, changed in one way only, "
+                 "so the difference is the meaning.", "landscape"),
+}
+
+REQUIRED = ("kind", "idea", "moment", "show")
+
+
+def load_briefs(root):
+    p = os.path.join(root, "data/card-images/briefs.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+def check_brief(key, b):
+    """اشکال‌های یک بریف (فهرست خالی یعنی درست)."""
+    errs = [f"{key}: missing {f}" for f in REQUIRED if not b.get(f)]
+    if b.get("kind") and b["kind"] not in KINDS:
+        errs.append(f"{key}: unknown kind {b['kind']}")
+    text = " ".join(str(b.get(f, "")) for f in ("moment", "hook"))
+    if re.search(r"\b(caption|labell?ed|sign saying|text reading|saying the word|written on)\b", text, re.I):
+        errs.append(f"{key}: asks for writing in the picture")
+    if re.search(r"\b(smiling|happy) (and|on a plain)|standing and smiling", b.get("moment", ""), re.I) and b.get("kind") != "feeling":
+        errs.append(f"{key}: moment is a pose, not the meaning")
+    return errs
+
+
+def brief_prompt(row, b, char_desc, style, style_thing):
+    """پرامپت Canva از روی بریف. ترتیب: معنا ← لحظه ← قاعدهٔ نوع ← باید/نباید ← شخصیت‌ها ← سبک."""
+    names = {k: k.capitalize() for k in char_desc}
+    names.update({"pepper": "Pepper the cat", "biscuit": "Biscuit the dog", "coco": "Coco the parrot"})
+    rule, _ = KINDS[b["kind"]]
+    word = row["conceptId"].startswith("d_") or row.get("type") in ("vocabulary", "word", "dictionary")
+    what = f'the word "{row["en"]}"' if word else f'the phrase "{row["en"]}"'
+    cast = b.get("cast") or []
+    who = " ".join(f"{names[c]} is {char_desc[c]}." for c in cast if c in char_desc)
+    dot = lambda x: x if not x or x.rstrip().endswith((".", "!", "?")) else x.rstrip() + "."
+    b = {**b, **{k: dot(b.get(k, "")) for k in ("idea", "moment", "hook")}}
+    parts = [
+        f"Illustration for a language-learning card for {what}.",
+        f"What a learner must understand from the picture alone: {b['idea']}",
+        f"The moment: {b['moment']}",
+        rule,
+        f"Must be visible: {', '.join(b['show'])}." if b.get("show") else "",
+        f"The detail that makes it stick: {b['hook']}" if b.get("hook") else "",
+        f"Do not show: {', '.join(b['avoid'])}." if b.get("avoid") else "",
+        who,
+        "If anything here contradicts the meaning, follow the meaning.",
+        style_thing if b["kind"] in ("object", "place") and not cast else style,
+    ]
+    return " ".join(p for p in parts if p)
+
+
+def aspect_for(b):
+    return KINDS[b["kind"]][1]

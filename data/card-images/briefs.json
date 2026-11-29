@@ -1,0 +1,1220 @@
+{
+ "d_father": {
+  "kind": "relation",
+  "idea": "this man is the child's father",
+  "moment": "Sam kneels and teaches Timo to ride a bicycle, one hand on the saddle; Leila watches softly in the background",
+  "show": [
+   "Sam large and in front",
+   "Timo on a small bicycle",
+   "Sam's hand steadying the saddle"
+  ],
+  "hook": "the father-teaches-son bicycle moment, which no other family card uses",
+  "avoid": [
+   "child on shoulders",
+   "piggyback",
+   "other men"
+  ],
+  "cast": [
+   "sam",
+   "timo",
+   "leila"
+  ],
+  "redoOf": "d_father"
+ },
+ "d_uncle": {
+  "kind": "relation",
+  "idea": "this man is the child's uncle: the husband of the father's sister",
+  "moment": "Omid, in front, lifts Timo high in a playful spin; behind them, smaller and softer, Zara stands arm in arm with her brother Sam",
+  "show": [
+   "Omid in full colour in front",
+   "Timo laughing in the air",
+   "Zara and Sam side by side in the background"
+  ],
+  "hook": "the background pair (aunt with the father) shows where the uncle comes from",
+  "avoid": [
+   "child on shoulders",
+   "piggyback",
+   "Omid alone with a child"
+  ],
+  "cast": [
+   "omid",
+   "timo",
+   "zara",
+   "sam"
+  ],
+  "redoOf": "d_uncle"
+ },
+ "d_daughter": {
+  "kind": "relation",
+  "idea": "this girl is the parents' daughter",
+  "moment": "Leila and Sam crouch on both sides of little Mia and each hold one of her hands, swinging her between them",
+  "show": [
+   "Mia in the middle and in front",
+   "both parents' hands holding hers"
+  ],
+  "hook": "the child swinging between two parents",
+  "avoid": [
+   "other children",
+   "a girl alone"
+  ],
+  "cast": [
+   "mia",
+   "leila",
+   "sam"
+  ]
+ },
+ "d_brother": {
+  "kind": "relation",
+  "idea": "this boy is the girl's brother",
+  "moment": "Timo, in front, helps his little sister Mia tie her shoelace on the doorstep; she watches him",
+  "show": [
+   "Timo in full colour, kneeling",
+   "Mia smaller and softer",
+   "the shoelace in Timo's hands"
+  ],
+  "hook": "the older brother helping with a shoe",
+  "avoid": [
+   "adults",
+   "the two hugging"
+  ],
+  "cast": [
+   "timo",
+   "mia"
+  ]
+ },
+ "d_sister": {
+  "kind": "relation",
+  "idea": "this girl is the boy's sister",
+  "moment": "Mia, in front, proudly shows her drawing to her brother Timo; Timo, softer behind her, gives a thumbs-up",
+  "show": [
+   "Mia in full colour holding a crayon drawing of a house",
+   "Timo behind her"
+  ],
+  "hook": "the little sister showing off a drawing to her brother",
+  "avoid": [
+   "adults",
+   "writing on the drawing"
+  ],
+  "cast": [
+   "mia",
+   "timo"
+  ]
+ },
+ "d_baby": {
+  "kind": "relation",
+  "idea": "this is a baby: a very young child that cannot walk yet",
+  "moment": "A newborn baby sleeps in Leila's arms; Timo leans in, amazed, gently touching the tiny hand",
+  "show": [
+   "the baby large in the centre, in a soft blanket",
+   "the baby's tiny hand around Timo's finger"
+  ],
+  "hook": "the tiny hand holding a finger",
+  "avoid": [
+   "a doll",
+   "a toddler walking"
+  ],
+  "cast": [
+   "leila",
+   "timo",
+   "job:baby"
+  ]
+ },
+ "d_aunt": {
+  "kind": "relation",
+  "idea": "this woman is the child's aunt: the father's sister",
+  "moment": "Zara, in front, ties a knitted scarf around Timo's neck; behind them, smaller and softer, Sam and Zara's matching curly hair and similar faces show they are siblings",
+  "show": [
+   "Zara in full colour in front",
+   "the scarf",
+   "Sam in the background"
+  ],
+  "hook": "she looks like the father: same family face",
+  "avoid": [
+   "a present",
+   "Omid",
+   "Leila"
+  ],
+  "cast": [
+   "zara",
+   "timo",
+   "sam"
+  ]
+ },
+ "d_cousin": {
+  "kind": "relation",
+  "idea": "this boy is the child's cousin: the son of the aunt",
+  "moment": "Timo and his cousin Ryan play a board game on the floor; Ryan in front; behind them, smaller and softer, Zara (Ryan's mother) and Sam (Timo's father) chat as brother and sister",
+  "show": [
+   "Ryan and Timo playing together",
+   "the two parents in the background, each behind their own child"
+  ],
+  "hook": "each child stands under his own parent, and the two parents are siblings",
+  "avoid": [
+   "a selfie",
+   "friends at school",
+   "Nika",
+   "Luca"
+  ],
+  "cast": [
+   "ryan",
+   "timo",
+   "zara",
+   "sam"
+  ]
+ },
+ "d_husband": {
+  "kind": "relation",
+  "idea": "this man is the woman's husband",
+  "moment": "At their wedding, Sam, in front in a dark suit, slides a ring onto Leila's finger; Leila, softer, smiles",
+  "show": [
+   "Sam in full colour",
+   "the ring and their hands in close-up range"
+  ],
+  "hook": "the ring going onto the finger",
+  "avoid": [
+   "children",
+   "Leila in front"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "d_wife": {
+  "kind": "relation",
+  "idea": "this woman is the man's wife",
+  "moment": "At their wedding, Leila, in front in a white dress, slides a ring onto Sam's finger; Sam, softer, smiles",
+  "show": [
+   "Leila in full colour",
+   "the ring and their hands"
+  ],
+  "hook": "the ring going onto the finger, mirroring 'husband'",
+  "avoid": [
+   "children",
+   "Sam in front"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ]
+ },
+ "d_friend": {
+  "kind": "relation",
+  "idea": "this boy is the child's friend, not family",
+  "moment": "In a school playground, Timo shares half of his sandwich with a school friend wearing a different backpack",
+  "show": [
+   "two boys with school backpacks",
+   "the sandwich being shared",
+   "a school fence or building"
+  ],
+  "hook": "sharing food at school, away from family",
+  "avoid": [
+   "parents",
+   "family home",
+   "Ryan"
+  ],
+  "cast": [
+   "timo"
+  ]
+ },
+ "d_neighbor": {
+  "kind": "relation",
+  "idea": "this man is a neighbour: he lives in the house next door",
+  "moment": "Two front doors side by side in a Dutch terraced street; Kim steps out of his own door and hands Leila a parcel over the low fence between the two front gardens",
+  "show": [
+   "two neighbouring front doors",
+   "the low fence",
+   "Kim handing over a parcel"
+  ],
+  "hook": "two doors, one fence: next door",
+  "avoid": [
+   "family members",
+   "writing on the parcel"
+  ],
+  "cast": [
+   "kim",
+   "leila"
+  ]
+ },
+ "d_family": {
+  "kind": "relation",
+  "idea": "this whole group is one family",
+  "moment": "The whole family on a sofa for a photo: grandparents Rosa and Yusuf, parents Sam and Leila, Timo and Mia, Biscuit the dog on the floor",
+  "show": [
+   "three generations on one sofa",
+   "everyone close together"
+  ],
+  "hook": "three generations squeezed onto one sofa",
+  "avoid": [
+   "strangers",
+   "a party with guests"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf",
+   "sam",
+   "leila",
+   "timo",
+   "mia",
+   "biscuit"
+  ]
+ },
+ "d_happy": {
+  "kind": "feeling",
+  "idea": "feeling happy",
+  "moment": "Nika laughs with joy as Biscuit the dog jumps up to lick her face",
+  "show": [
+   "Nika's big smile, eyes crinkled",
+   "the dog"
+  ],
+  "hook": "the cause (the dog) is right there",
+  "avoid": [
+   "tears",
+   "a gift box"
+  ],
+  "cast": [
+   "nika",
+   "biscuit"
+  ]
+ },
+ "d_sad": {
+  "kind": "feeling",
+  "idea": "feeling sad",
+  "moment": "Adam looks down at his ice cream that has just fallen on the pavement; a tear on his cheek",
+  "show": [
+   "the fallen ice cream on the ground",
+   "the empty cone in his hand",
+   "downturned mouth"
+  ],
+  "hook": "the empty cone",
+  "avoid": [
+   "rain",
+   "anger"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "d_angry": {
+  "kind": "feeling",
+  "idea": "feeling angry",
+  "moment": "Ryan frowns, red-faced, fists clenched, as Pepper the cat sits on his homework next to a spilled glass of juice",
+  "show": [
+   "red face, frown",
+   "the cat on the wet homework"
+  ],
+  "hook": "the cat calmly sitting on the mess",
+  "avoid": [
+   "sadness",
+   "tears"
+  ],
+  "cast": [
+   "ryan",
+   "pepper"
+  ]
+ },
+ "d_worried": {
+  "kind": "feeling",
+  "idea": "feeling worried",
+  "moment": "Late at night, Leila stands at the window holding a phone, biting her lip, looking out at the dark street; the wall clock behind her shows it is very late",
+  "show": [
+   "worried face",
+   "dark window",
+   "wall clock with hands near midnight"
+  ],
+  "hook": "waiting by the window at night",
+  "avoid": [
+   "sickness",
+   "a thermometer"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "d_surprised": {
+  "kind": "feeling",
+  "idea": "feeling surprised",
+  "moment": "Mia opens a box and a puppy pops out; her eyebrows shoot up and her mouth is a round O",
+  "show": [
+   "open mouth, raised eyebrows",
+   "the puppy popping out of the box"
+  ],
+  "hook": "the puppy in the box",
+  "avoid": [
+   "fear",
+   "crying"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "d_tired": {
+  "kind": "feeling",
+  "idea": "feeling tired after work",
+  "moment": "Adam slumps at his desk late in the evening, half-closed eyes, head on his hand, three empty coffee cups next to the laptop",
+  "show": [
+   "heavy eyelids",
+   "the empty cups"
+  ],
+  "hook": "the row of empty coffee cups",
+  "avoid": [
+   "bed",
+   "yawning in pyjamas"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "d_sick": {
+  "kind": "feeling",
+  "idea": "feeling sick",
+  "moment": "Yusuf sits in bed under a blanket with a red nose, a thermometer in his mouth and a box of tissues beside him",
+  "show": [
+   "red nose",
+   "thermometer",
+   "tissues"
+  ],
+  "hook": "the thermometer in his mouth",
+  "avoid": [
+   "hospital",
+   "doctor"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "d_scared": {
+  "kind": "feeling",
+  "idea": "feeling scared",
+  "moment": "Mia hides half behind a sofa cushion, eyes wide, as lightning flashes in the window",
+  "show": [
+   "wide eyes",
+   "cushion held up like a shield",
+   "lightning in the window"
+  ],
+  "hook": "peeking out from behind the cushion",
+  "avoid": [
+   "monsters",
+   "crying"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "d_in-love": {
+  "kind": "feeling",
+  "idea": "being in love",
+  "moment": "Tony gazes at Sofia across a cafe table with dreamy eyes, chin on his hand, while she laughs; small hearts float above his head",
+  "show": [
+   "dreamy eyes",
+   "small hearts above his head"
+  ],
+  "hook": "the floating hearts",
+  "avoid": [
+   "a wedding",
+   "rings"
+  ],
+  "cast": [
+   "tony",
+   "sofia"
+  ]
+ },
+ "d_sleepy": {
+  "kind": "feeling",
+  "idea": "feeling sleepy at bedtime",
+  "moment": "Timo in pyjamas yawns widely, rubbing one eye and dragging his teddy bear towards bed",
+  "show": [
+   "wide yawn",
+   "pyjamas",
+   "teddy bear"
+  ],
+  "hook": "the yawn with the teddy",
+  "avoid": [
+   "a desk",
+   "coffee"
+  ],
+  "cast": [
+   "timo"
+  ]
+ },
+ "d_confused": {
+  "kind": "feeling",
+  "idea": "feeling confused",
+  "moment": "Rosa holds a TV remote with too many buttons, frowning, one hand scratching her head, the TV screen showing only static",
+  "show": [
+   "puzzled frown",
+   "hand scratching head",
+   "the remote"
+  ],
+  "hook": "the remote with too many buttons",
+  "avoid": [
+   "a question mark symbol",
+   "anger"
+  ],
+  "cast": [
+   "rosa"
+  ]
+ },
+ "d_embarrassed": {
+  "kind": "feeling",
+  "idea": "feeling embarrassed",
+  "moment": "At the office, Luca has just spilled coffee down his shirt in front of colleagues; he blushes deep red and covers half his face with his hand",
+  "show": [
+   "red cheeks",
+   "coffee stain on the shirt",
+   "hand over face"
+  ],
+  "hook": "the coffee stain",
+  "avoid": [
+   "anger",
+   "sadness"
+  ],
+  "cast": [
+   "luca"
+  ]
+ },
+ "d_eat": {
+  "kind": "action",
+  "idea": "to eat",
+  "moment": "Timo takes a big bite out of a sandwich, cheeks full",
+  "show": [
+   "the sandwich with a bite missing",
+   "full cheeks"
+  ],
+  "hook": "the bite mark",
+  "avoid": [
+   "standing and smiling with nothing in his hands"
+  ],
+  "cast": [
+   "timo"
+  ]
+ },
+ "d_drink": {
+  "kind": "action",
+  "idea": "to drink",
+  "moment": "Mia tilts her head back drinking water from a glass, the water level visibly going down",
+  "show": [
+   "glass at her lips",
+   "water in the glass"
+  ],
+  "hook": "the tilted glass",
+  "avoid": [
+   "eating"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "d_sleep": {
+  "kind": "action",
+  "idea": "to sleep",
+  "moment": "Yusuf sleeps in bed, eyes closed, mouth slightly open, the moon in the window",
+  "show": [
+   "closed eyes",
+   "bed and pillow",
+   "night window"
+  ],
+  "hook": "the moon outside",
+  "avoid": [
+   "yawning",
+   "sick tissues"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "d_run": {
+  "kind": "action",
+  "idea": "to run",
+  "moment": "Rona runs fast along a park path, mid-stride with one foot off the ground, ponytail flying",
+  "show": [
+   "both feet in running stride",
+   "flying ponytail",
+   "motion lines"
+  ],
+  "hook": "the flying ponytail",
+  "avoid": [
+   "walking",
+   "a ball"
+  ],
+  "cast": [
+   "rona"
+  ]
+ },
+ "d_write": {
+  "kind": "action",
+  "idea": "to write",
+  "moment": "Nika writes in a notebook, pen pressed to the page, mid-word, with a line of scribbles appearing behind the pen",
+  "show": [
+   "pen on paper",
+   "fresh scribble line (not readable letters)"
+  ],
+  "hook": "the line appearing under the pen",
+  "avoid": [
+   "readable text",
+   "typing on a laptop"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "d_read": {
+  "kind": "action",
+  "idea": "to read",
+  "moment": "Rosa reads an open book in an armchair, eyes following the page, a finger about to turn the page",
+  "show": [
+   "open book",
+   "eyes on the page"
+  ],
+  "hook": "the finger about to turn the page",
+  "avoid": [
+   "readable text",
+   "a child being read to"
+  ],
+  "cast": [
+   "rosa"
+  ]
+ },
+ "d_call": {
+  "kind": "action",
+  "idea": "to call someone",
+  "moment": "Sam holds a phone to his ear and talks, gesturing with his free hand",
+  "show": [
+   "phone at ear",
+   "open mouth talking",
+   "free hand gesturing"
+  ],
+  "hook": "the gesturing hand",
+  "avoid": [
+   "texting",
+   "sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "d_greet": {
+  "kind": "action",
+  "idea": "to say hello",
+  "moment": "Kim raises his hand and waves to a neighbour across the street with a warm smile",
+  "show": [
+   "raised waving hand",
+   "smile"
+  ],
+  "hook": "the raised open hand",
+  "avoid": [
+   "goodbye with a suitcase"
+  ],
+  "cast": [
+   "kim"
+  ]
+ },
+ "d_think": {
+  "kind": "action",
+  "idea": "to think",
+  "moment": "Nika looks at a chessboard, chin on her hand, eyes up and to the side, deciding her move",
+  "show": [
+   "hand on chin",
+   "chessboard"
+  ],
+  "hook": "the hand hovering over a chess piece",
+  "avoid": [
+   "confusion",
+   "worry"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "d_cough": {
+  "kind": "action",
+  "idea": "to cough",
+  "moment": "Yusuf coughs into his elbow, eyes squeezed shut, body bending forward",
+  "show": [
+   "mouth covered by elbow",
+   "bent forward"
+  ],
+  "hook": "coughing into the elbow",
+  "avoid": [
+   "sound marks",
+   "a doctor"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "d_hug": {
+  "kind": "action",
+  "idea": "to hug",
+  "moment": "Rosa hugs Timo tightly, both arms around him, both with eyes closed and smiling",
+  "show": [
+   "arms wrapped around",
+   "eyes closed"
+  ],
+  "hook": "the tight squeeze",
+  "avoid": [
+   "a handshake",
+   "kissing"
+  ],
+  "cast": [
+   "rosa",
+   "timo"
+  ]
+ },
+ "d_point": {
+  "kind": "action",
+  "idea": "to point",
+  "moment": "Mia points straight up at an aeroplane in the sky, arm fully stretched, looking at her father",
+  "show": [
+   "straight arm and finger",
+   "aeroplane in the sky"
+  ],
+  "hook": "the line from finger to aeroplane",
+  "avoid": [
+   "waving"
+  ],
+  "cast": [
+   "mia",
+   "sam"
+  ]
+ },
+ "d_cook": {
+  "kind": "action",
+  "idea": "to cook",
+  "moment": "Dani stirs a steaming pot on a stove with a wooden spoon, tasting from another spoon",
+  "show": [
+   "pot on the stove",
+   "steam",
+   "wooden spoon"
+  ],
+  "hook": "the tasting spoon",
+  "avoid": [
+   "eating at a table"
+  ],
+  "cast": [
+   "dani"
+  ]
+ },
+ "d_celebrate": {
+  "kind": "action",
+  "idea": "to celebrate",
+  "moment": "Rona's football team jumps together with arms up, one holding a trophy, confetti in the air",
+  "show": [
+   "arms up",
+   "trophy",
+   "confetti"
+  ],
+  "hook": "the trophy held high",
+  "avoid": [
+   "a birthday cake",
+   "a wrapped gift"
+  ],
+  "cast": [
+   "rona"
+  ]
+ },
+ "d_shrug": {
+  "kind": "action",
+  "idea": "to shrug",
+  "moment": "A tourist shows Adam a map; Adam raises his shoulders and turns his palms up, eyebrows raised",
+  "show": [
+   "shoulders raised",
+   "palms up",
+   "the map in the other person's hand"
+  ],
+  "hook": "palms turned up",
+  "avoid": [
+   "pointing the way"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "d_sit": {
+  "kind": "action",
+  "idea": "to sit down",
+  "moment": "Mia is in the middle of sitting down on a big chair, hands on the armrests, feet not reaching the floor",
+  "show": [
+   "the chair",
+   "bent knees, sitting motion"
+  ],
+  "hook": "feet dangling above the floor",
+  "avoid": [
+   "standing",
+   "sleeping"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "d_chair": {
+  "kind": "object",
+  "idea": "a chair",
+  "moment": "A single wooden kitchen chair, three-quarter view",
+  "show": [
+   "four legs",
+   "backrest",
+   "seat"
+  ],
+  "hook": "slight three-quarter angle so all legs show",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_table": {
+  "kind": "object",
+  "idea": "a table",
+  "moment": "A wooden dining table with four legs, nothing on it, three-quarter view",
+  "show": [
+   "flat top",
+   "four legs"
+  ],
+  "hook": "empty top, so it is not a meal picture",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_bed": {
+  "kind": "object",
+  "idea": "a bed",
+  "moment": "A made single bed with a pillow and a folded-back duvet",
+  "show": [
+   "pillow",
+   "duvet",
+   "bed frame"
+  ],
+  "hook": "the folded-back corner of the duvet",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_sofa": {
+  "kind": "object",
+  "idea": "a sofa",
+  "moment": "A three-seat sofa with two cushions",
+  "show": [
+   "three seats",
+   "armrests"
+  ],
+  "hook": "the cushions",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_lamp": {
+  "kind": "object",
+  "idea": "a lamp",
+  "moment": "A table lamp, switched on, with warm light glowing under the shade",
+  "show": [
+   "shade",
+   "glowing light"
+  ],
+  "hook": "the light glow",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_door": {
+  "kind": "object",
+  "idea": "a door",
+  "moment": "A front door, half open, with a doorknob, showing a bright hallway behind",
+  "show": [
+   "half-open door",
+   "doorknob"
+  ],
+  "hook": "the gap of light from the half-open door",
+  "avoid": [
+   "house numbers",
+   "text"
+  ],
+  "cast": []
+ },
+ "d_window": {
+  "kind": "object",
+  "idea": "a window",
+  "moment": "A window with a frame and open curtains, blue sky outside",
+  "show": [
+   "window frame",
+   "glass",
+   "curtains"
+  ],
+  "hook": "sky visible through the glass",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_key": {
+  "kind": "object",
+  "idea": "a key",
+  "moment": "A single metal house key on a small ring",
+  "show": [
+   "the key teeth",
+   "ring"
+  ],
+  "hook": "the key teeth",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_clock": {
+  "kind": "object",
+  "idea": "a clock",
+  "moment": "A round wall clock with hour and minute hands and tick marks, no numbers",
+  "show": [
+   "hands",
+   "round face"
+  ],
+  "hook": "the two hands",
+  "avoid": [
+   "numbers",
+   "text"
+  ],
+  "cast": []
+ },
+ "d_tv": {
+  "kind": "object",
+  "idea": "a TV",
+  "moment": "A flat TV on a low stand, switched on, showing a simple landscape picture",
+  "show": [
+   "screen showing a picture",
+   "stand"
+  ],
+  "hook": "the picture on the screen",
+  "avoid": [
+   "text on screen"
+  ],
+  "cast": []
+ },
+ "d_fridge": {
+  "kind": "object",
+  "idea": "a fridge",
+  "moment": "A fridge with the door open, light on, milk, vegetables and cheese inside",
+  "show": [
+   "open door",
+   "food inside",
+   "inner light"
+  ],
+  "hook": "the cold light inside",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_stove": {
+  "kind": "object",
+  "idea": "a stove",
+  "moment": "A kitchen stove with blue gas flames under a pan",
+  "show": [
+   "burners",
+   "blue flames",
+   "pan"
+  ],
+  "hook": "the blue flames",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_microwave": {
+  "kind": "object",
+  "idea": "a microwave",
+  "moment": "A microwave with its door open and a bowl of soup inside",
+  "show": [
+   "door open",
+   "bowl inside",
+   "control panel without text"
+  ],
+  "hook": "the bowl inside",
+  "avoid": [
+   "text",
+   "numbers on display"
+  ],
+  "cast": []
+ },
+ "d_washing-machine": {
+  "kind": "object",
+  "idea": "a washing machine",
+  "moment": "A front-loading washing machine with clothes and foam visible through the round door",
+  "show": [
+   "round door",
+   "clothes and foam inside"
+  ],
+  "hook": "the foam behind the round glass",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_kettle": {
+  "kind": "object",
+  "idea": "a kettle",
+  "moment": "An electric kettle with steam coming out of the spout",
+  "show": [
+   "kettle",
+   "steam from spout"
+  ],
+  "hook": "the steam",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_phone": {
+  "kind": "object",
+  "idea": "a phone",
+  "moment": "A smartphone, screen on, showing a grid of plain coloured app icons",
+  "show": [
+   "phone",
+   "lit screen"
+  ],
+  "hook": "the lit screen",
+  "avoid": [
+   "text",
+   "logos"
+  ],
+  "cast": []
+ },
+ "d_laptop": {
+  "kind": "object",
+  "idea": "a laptop",
+  "moment": "An open laptop, screen on with a simple picture, keyboard visible",
+  "show": [
+   "open screen",
+   "keyboard"
+  ],
+  "hook": "the open hinge angle",
+  "avoid": [
+   "text",
+   "logos"
+  ],
+  "cast": []
+ },
+ "d_book": {
+  "kind": "object",
+  "idea": "a book",
+  "moment": "A closed hardcover book standing slightly open, with a ribbon bookmark",
+  "show": [
+   "cover",
+   "pages",
+   "ribbon bookmark"
+  ],
+  "hook": "the ribbon bookmark",
+  "avoid": [
+   "title text"
+  ],
+  "cast": []
+ },
+ "d_pen": {
+  "kind": "object",
+  "idea": "a pen",
+  "moment": "A single ballpoint pen with its cap off, beside a small scribble on paper",
+  "show": [
+   "pen",
+   "the tip",
+   "a scribble line"
+  ],
+  "hook": "the scribble from the tip",
+  "avoid": [
+   "readable text"
+  ],
+  "cast": []
+ },
+ "d_bag": {
+  "kind": "object",
+  "idea": "a bag",
+  "moment": "A leather handbag with a shoulder strap",
+  "show": [
+   "handbag",
+   "strap"
+  ],
+  "hook": "the shoulder strap",
+  "avoid": [
+   "backpack"
+  ],
+  "cast": []
+ },
+ "d_backpack": {
+  "kind": "object",
+  "idea": "a backpack",
+  "moment": "A school backpack with two shoulder straps, front pocket half open with a pencil peeking out",
+  "show": [
+   "two straps",
+   "front pocket"
+  ],
+  "hook": "the pencil peeking out",
+  "avoid": [
+   "handbag"
+  ],
+  "cast": []
+ },
+ "d_umbrella": {
+  "kind": "object",
+  "idea": "an umbrella",
+  "moment": "An open umbrella with raindrops bouncing off it",
+  "show": [
+   "open canopy",
+   "handle",
+   "raindrops"
+  ],
+  "hook": "raindrops bouncing off",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_glasses": {
+  "kind": "object",
+  "idea": "glasses",
+  "moment": "A pair of eyeglasses, folded open, on a plain surface",
+  "show": [
+   "two lenses",
+   "frame",
+   "arms"
+  ],
+  "hook": "light reflection on the lenses",
+  "avoid": [
+   "sunglasses"
+  ],
+  "cast": []
+ },
+ "d_toothbrush": {
+  "kind": "object",
+  "idea": "a toothbrush",
+  "moment": "A toothbrush with a line of toothpaste on the bristles",
+  "show": [
+   "bristles",
+   "toothpaste"
+  ],
+  "hook": "the toothpaste line",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_letter": {
+  "kind": "object",
+  "idea": "a letter",
+  "moment": "An envelope with a stamp, and a folded sheet of paper sticking out of it",
+  "show": [
+   "envelope",
+   "stamp",
+   "folded paper"
+  ],
+  "hook": "the paper sliding out of the envelope",
+  "avoid": [
+   "readable text",
+   "addresses"
+  ],
+  "cast": []
+ },
+ "d_calendar": {
+  "kind": "object",
+  "idea": "a calendar",
+  "moment": "A wall calendar page with a grid of blank squares and one square circled in red",
+  "show": [
+   "grid of days",
+   "one circled square",
+   "hanging ring"
+  ],
+  "hook": "the red circle on one day",
+  "avoid": [
+   "numbers",
+   "text",
+   "month names"
+  ],
+  "cast": []
+ },
+ "d_camera": {
+  "kind": "object",
+  "idea": "a camera",
+  "moment": "A camera with a big lens, flash just firing",
+  "show": [
+   "lens",
+   "flash burst"
+  ],
+  "hook": "the flash burst",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_guitar": {
+  "kind": "object",
+  "idea": "a guitar",
+  "moment": "An acoustic guitar, whole, standing upright",
+  "show": [
+   "round sound hole",
+   "strings",
+   "neck"
+  ],
+  "hook": "the sound hole",
+  "avoid": [
+   "people",
+   "text or numbers"
+  ],
+  "cast": []
+ },
+ "d_ball": {
+  "kind": "object",
+  "idea": "a ball",
+  "moment": "A football mid-bounce on grass",
+  "show": [
+   "the ball",
+   "grass"
+  ],
+  "hook": "the small bounce shadow",
+  "avoid": [
+   "players"
+  ],
+  "cast": []
+ },
+ "d_gift": {
+  "kind": "object",
+  "idea": "a gift",
+  "moment": "A wrapped present with a big ribbon bow",
+  "show": [
+   "wrapping paper",
+   "bow"
+  ],
+  "hook": "the big bow",
+  "avoid": [
+   "a birthday cake"
+  ],
+  "cast": []
+ },
+ "d_towel": {
+  "kind": "object",
+  "idea": "a towel",
+  "moment": "A folded bath towel on a hook",
+  "show": [
+   "folded towel",
+   "hook"
+  ],
+  "hook": "the soft folds",
+  "avoid": [
+   "a person in a bath"
+  ],
+  "cast": []
+ }
+}
