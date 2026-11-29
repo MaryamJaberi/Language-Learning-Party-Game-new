@@ -69,6 +69,18 @@ function heightOf(who: string): number {
 interface Placed { x: number; foot: number; w: number; h: number; mirror: boolean; f: 1 | -1 }
 
 /** جای هر بازیگر در صحنه: اندازه، و اینکه تصویر باید آینه شود */
+/** ژست‌هایی که تکه‌های Canva شخصیت‌ها ندارند؛ با «ایستاده» جایگزین کردنشان معنای تصویر را از بین می‌برد */
+const POSES_NOT_IN_ART = new Set(['eat', 'run', 'write', 'sit', 'shrug', 'hug', 'think', 'facepalm', 'cross', 'cheer']);
+
+/** آیا تکهٔ Canva همان ژست و حالتی را دارد که صحنه می‌خواهد؟ اگر نه، طرح کدی (که ژست را می‌کشد) بهتر است. */
+export function artShowsActor(art: ArtIndex, a: Actor): boolean {
+  if (!placeActor(art, a)) return false;
+  if (a.who.startsWith('job:') || FAMILY_PETS[a.who] || art.animals[a.who]) return true;
+  if (a.pose && POSES_NOT_IN_ART.has(a.pose) && !(a.pose === 'cheer' && art.char[a.who]?.laugh)) return false;
+  const key = choosePose(a.expression, a.pose);
+  return key === 'neutral' || !!art.char[a.who]?.[key];
+}
+
 export function placeActor(art: ArtIndex, a: Actor): (Placed & { src: string }) | null {
   const desired: 1 | -1 = a.facing === 'left' ? -1 : 1;
   const scale = a.scale ?? 1;
@@ -219,7 +231,7 @@ export default function ArtScene({ spec, art, className = '', title }: { spec: S
 
 /** آیا همهٔ آدم‌های صحنه تکهٔ Canva دارند؟ اگر نه، طرح کدی بهتر است تا صحنهٔ نیمه‌کاره. */
 export function artCovers(art: ArtIndex, spec: SceneSpec): boolean {
-  return spec.actors.every((a) => !!placeActor(art, a));
+  return spec.actors.every((a) => artShowsActor(art, a));
 }
 
 export { FAMILY };

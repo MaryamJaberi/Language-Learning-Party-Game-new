@@ -1216,5 +1216,106 @@
    "a person in a bath"
   ],
   "cast": []
+ },
+ "d_water": {
+  "kind": "object",
+  "idea": "water",
+  "moment": "A clear glass being filled with water from a kitchen tap, water splashing a little",
+  "show": [
+   "kitchen tap",
+   "stream of water",
+   "glass filling up"
+  ],
+  "hook": "the stream from tap to glass",
+  "avoid": [
+   "plastic bottle",
+   "text"
+  ],
+  "cast": []
+ },
+ "d_cutlery": {
+  "kind": "object",
+  "idea": "cutlery: knife, fork and spoon together",
+  "moment": "A knife, a fork and a spoon lying side by side on a folded napkin",
+  "show": [
+   "knife",
+   "fork",
+   "spoon",
+   "napkin"
+  ],
+  "hook": "all three together",
+  "avoid": [
+   "a plate of food",
+   "text"
+  ],
+  "cast": []
+ },
+ "d_cloud": {
+  "kind": "object",
+  "idea": "a cloud",
+  "moment": "One big fluffy white cloud with a soft grey underside against a clear blue sky",
+  "show": [
+   "blue sky",
+   "white cloud with grey shading"
+  ],
+  "hook": "the blue sky behind, so the white cloud stands out",
+  "avoid": [
+   "rain",
+   "sun",
+   "cream background"
+  ],
+  "cast": []
+ },
+ "d_snow": {
+  "kind": "place",
+  "idea": "snow",
+  "moment": "Thick snow covers the ground and a tree; snowflakes are falling; Timo in a winter coat catches a snowflake on his glove",
+  "show": [
+   "white snow on the ground and branches",
+   "falling snowflakes",
+   "winter coat"
+  ],
+  "hook": "the snowflake on his glove",
+  "avoid": [
+   "rain",
+   "green grass"
+  ],
+  "cast": [
+   "timo"
+  ]
+ },
+ "d_night": {
+  "kind": "place",
+  "idea": "night",
+  "moment": "A quiet street at night: dark blue sky, the moon and stars, warm yellow light in the windows of the houses, street lamps on",
+  "show": [
+   "dark sky",
+   "moon and stars",
+   "lit windows",
+   "street lamps"
+  ],
+  "hook": "lit windows against the dark sky",
+  "avoid": [
+   "sunset colours",
+   "daylight"
+  ],
+  "cast": []
+ },
+ "d_driver": {
+  "kind": "action",
+  "idea": "a driver: the person who drives a vehicle",
+  "moment": "A bus driver sits behind the big steering wheel of a city bus, hands on the wheel, seen through the open front door of the bus",
+  "show": [
+   "big steering wheel",
+   "hands on the wheel",
+   "bus front"
+  ],
+  "hook": "hands on the steering wheel",
+  "avoid": [
+   "pilot uniform",
+   "police cap",
+   "aeroplane"
+  ],
+  "cast": []
  }
 }

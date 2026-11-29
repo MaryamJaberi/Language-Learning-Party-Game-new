@@ -686,8 +686,15 @@
   "en": "to drink",
   "character": "zara",
   "file": "d_drink.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcSIZDumE",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 31,
   "situation": "A full-body portrait of Zara, standing and smiling, on a plain cream background.",
   "cast": [
@@ -707,8 +714,15 @@
   "en": "to sleep",
   "character": "mia",
   "file": "d_sleep.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcSKgWhYU",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 32,
   "situation": "Setting: in a bedroom, at night. Mia looks sleepy.",
   "cast": [
@@ -728,8 +742,15 @@
   "en": "to run",
   "character": "rona",
   "file": "d_run.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcSK_tpBw",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 33,
   "situation": "A full-body portrait of Rona, standing and smiling, on a plain cream background.",
   "cast": [
@@ -749,8 +770,15 @@
   "en": "to write",
   "character": "nika",
   "file": "d_write.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcSC6OkAo",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 34,
   "situation": "A full-body portrait of Nika, standing and thoughtful and unsure, on a plain cream background.",
   "cast": [
@@ -770,8 +798,15 @@
   "en": "to read",
   "character": "kim",
   "file": "d_read.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcSA-G_o0",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 35,
   "situation": "A full-body portrait of Kim, standing and calm, on a plain cream background.",
   "cast": [
@@ -833,8 +868,15 @@
   "en": "to think",
   "character": "sofia",
   "file": "d_think.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcSMqVw7c",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 38,
   "situation": "A full-body portrait of Sofia, standing and thoughtful and unsure, on a plain cream background.",
   "cast": [
@@ -940,8 +982,15 @@
   "en": "to celebrate",
   "character": "tony",
   "file": "d_celebrate.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcSBttoDk",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 43,
   "situation": "A full-body portrait of Tony, standing and laughing, on a plain cream background.",
   "cast": [
@@ -2006,7 +2055,9 @@
   "situation": "A single large water, centered, as the only subject. Nothing else in the picture.",
   "cast": [],
   "genericSituation": false,
-  "prompt": "Picture-dictionary illustration for the word \"water\". A single large water, centered, as the only subject. Nothing else in the picture. The meaning of the word must be obvious at a glance, even to a child. Simple flat vector illustration for a picture dictionary, clean rounded shapes, natural true-to-life colours for the subject, warm cream background, minimal background. Objects, food and plants have no faces. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the word \"water\". What a learner must understand from the picture alone: water. The moment: A clear glass being filled with water from a kitchen tap, water splashing a little. Picture-dictionary object: the object alone, large and centred, in its real colours, shown in the state that shows what it is for. No face on the object, no person unless the brief says so. Must be visible: kitchen tap, stream of water, glass filling up. The detail that makes it stick: the stream from tap to glass. Do not show: plastic bottle, text. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a picture dictionary, clean rounded shapes, natural true-to-life colours for the subject, warm cream background, minimal background. Objects, food and plants have no faces. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "square"
  },
  {
   "conceptId": "d_plate",
@@ -2074,7 +2125,9 @@
   "situation": "A single large fork knife, centered, as the only subject. Nothing else in the picture.",
   "cast": [],
   "genericSituation": false,
-  "prompt": "Picture-dictionary illustration for the word \"cutlery\". A single large fork knife, centered, as the only subject. Nothing else in the picture. The meaning of the word must be obvious at a glance, even to a child. Simple flat vector illustration for a picture dictionary, clean rounded shapes, natural true-to-life colours for the subject, warm cream background, minimal background. Objects, food and plants have no faces. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the word \"cutlery\". What a learner must understand from the picture alone: cutlery: knife, fork and spoon together. The moment: A knife, a fork and a spoon lying side by side on a folded napkin. Picture-dictionary object: the object alone, large and centred, in its real colours, shown in the state that shows what it is for. No face on the object, no person unless the brief says so. Must be visible: knife, fork, spoon, napkin. The detail that makes it stick: all three together. Do not show: a plate of food, text. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a picture dictionary, clean rounded shapes, natural true-to-life colours for the subject, warm cream background, minimal background. Objects, food and plants have no faces. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "square"
  },
  {
   "conceptId": "d_salad",
@@ -3797,7 +3850,9 @@
   "situation": "A driver at work, full body, in the typical uniform and with the typical tools of that job.",
   "cast": [],
   "genericSituation": false,
-  "prompt": "Picture-dictionary illustration for the word \"driver\". A driver at work, full body, in the typical uniform and with the typical tools of that job. The meaning of the word must be obvious at a glance, even to a child. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the word \"driver\". What a learner must understand from the picture alone: a driver: the person who drives a vehicle. The moment: A bus driver sits behind the big steering wheel of a city bus, hands on the wheel, seen through the open front door of the bus. Action picture: one person frozen in the middle of the action, the object of the action clearly visible, full body, simple background. Movement lines are allowed; sound marks are not. Must be visible: big steering wheel, hands on the wheel, bus front. The detail that makes it stick: hands on the steering wheel. Do not show: pilot uniform, police cap, aeroplane. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "square"
  },
  {
   "conceptId": "d_firefighter",
@@ -4001,7 +4056,9 @@
   "situation": "A single large cloud, centered, as the only subject. Nothing else in the picture.",
   "cast": [],
   "genericSituation": false,
-  "prompt": "Picture-dictionary illustration for the word \"cloud\". A single large cloud, centered, as the only subject. Nothing else in the picture. The meaning of the word must be obvious at a glance, even to a child. Simple flat vector illustration for a picture dictionary, clean rounded shapes, natural true-to-life colours for the subject, warm cream background, minimal background. Objects, food and plants have no faces. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the word \"cloud\". What a learner must understand from the picture alone: a cloud. The moment: One big fluffy white cloud with a soft grey underside against a clear blue sky. Picture-dictionary object: the object alone, large and centred, in its real colours, shown in the state that shows what it is for. No face on the object, no person unless the brief says so. Must be visible: blue sky, white cloud with grey shading. The detail that makes it stick: the blue sky behind, so the white cloud stands out. Do not show: rain, sun, cream background. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a picture dictionary, clean rounded shapes, natural true-to-life colours for the subject, warm cream background, minimal background. Objects, food and plants have no faces. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "square"
  },
  {
   "conceptId": "d_moon",
@@ -4090,7 +4147,9 @@
    "timo"
   ],
   "genericSituation": false,
-  "prompt": "Picture-dictionary illustration for the word \"snow\". Setting: in a green park. Timo is laughing and is with both arms raised. It is snowing. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The meaning of the word must be obvious at a glance, even to a child. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the word \"snow\". What a learner must understand from the picture alone: snow. The moment: Thick snow covers the ground and a tree; snowflakes are falling; Timo in a winter coat catches a snowflake on his glove. Place picture: a wide, simple view of the place with the one or two features that make it unmistakable. Must be visible: white snow on the ground and branches, falling snowflakes, winter coat. The detail that makes it stick: the snowflake on his glove. Do not show: rain, green grass. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "d_night",
@@ -4107,7 +4166,9 @@
   "situation": "A wide view of park at night, with no people, so the place itself is the subject.",
   "cast": [],
   "genericSituation": false,
-  "prompt": "Picture-dictionary illustration for the word \"night\". A wide view of park at night, with no people, so the place itself is the subject. The meaning of the word must be obvious at a glance, even to a child. Simple flat vector illustration for a picture dictionary, clean rounded shapes, natural true-to-life colours for the subject, warm cream background, minimal background. Objects, food and plants have no faces. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the word \"night\". What a learner must understand from the picture alone: night. The moment: A quiet street at night: dark blue sky, the moon and stars, warm yellow light in the windows of the houses, street lamps on. Place picture: a wide, simple view of the place with the one or two features that make it unmistakable. Must be visible: dark sky, moon and stars, lit windows, street lamps. The detail that makes it stick: lit windows against the dark sky. Do not show: sunset colours, daylight. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a picture dictionary, clean rounded shapes, natural true-to-life colours for the subject, warm cream background, minimal background. Objects, food and plants have no faces. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "d_at-the-doctor",

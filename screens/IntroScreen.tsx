@@ -9,7 +9,7 @@ import InstallPromptModal from '../components/InstallPromptModal';
 import { FlagIcon } from '../components/FlagIcon';
 import { SUPPORTED_LANGUAGES } from '../constants';
 import { LanguagePickerModal } from '../components/LanguagePickerModal';
-import { UserProfileModal } from '../components/UserProfileModal';
+import { UserProfileModal } from '../components/lazyModals';
 import { SoundHeaderButton } from '../components/SoundHeaderButton';
 import ArcadeBackground from '../components/ArcadeBackground';
 import { BookOpenText, 
@@ -44,8 +44,8 @@ import { BookOpenText,
 import { tUI, isRtlLang } from '../ui';
 import { GameSettings } from '../types';
 import { CEFR_LEVELS, isAdminUser } from '../constants';
-import { AICoachChatModal } from '../components/AICoachChatModal';
-import { MeetupMapModal } from '../components/MeetupMapModal';
+import { AICoachChatModal } from '../components/lazyModals';
+import { MeetupMapModal } from '../components/lazyModals';
 import { tx, txt } from '../i18n/runtime';
 
 interface Props {

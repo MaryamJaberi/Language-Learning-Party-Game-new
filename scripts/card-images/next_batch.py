@@ -24,6 +24,8 @@ out = "/tmp/dour-sketches"
 sketched = [r["conceptId"] for r in rows if not r.get("brief")]
 res = subprocess.run(["npx", "tsx", os.path.join(here, "renderSketch.tsx"), out] + sketched,
                      cwd=root, capture_output=True, text=True, check=True) if sketched else subprocess.CompletedProcess([], 0, "", "")
+refs_path = os.path.join(root, "data/card-images/references.json")
+REFS = json.load(open(refs_path, encoding="utf-8")) if os.path.exists(refs_path) else {}
 sk = {}
 for line in res.stdout.splitlines():
     if line.startswith("{"):
@@ -36,5 +38,9 @@ for r in rows:
         "sketch": d.get("file"),
         "aspectRatio": "SQUARE_1_1" if shape == "square" else "LANDSCAPE_3_2",
         "page": [900, 900] if shape == "square" else [1200, 800],
-        "prompt": sketch_prompt(r, shape) if d.get("file") and not r.get("brief") else r["prompt"],
+        "prompt": (("Use the reference images only for how the characters look (faces, hair, clothes), not for the composition. "
+                    if r.get("brief") and any(REFS.get(c) for c in (r.get("cast") or [])) else "")
+                   + (sketch_prompt(r, shape) if d.get("file") and not r.get("brief") else r["prompt"])),
+        # مرجع ظاهر شخصیت‌ها (حداکثر سه): imageReferences = [{type: MEDIA, id}]
+        "references": list(dict.fromkeys(REFS[c] for c in (r.get("cast") or []) if REFS.get(c)))[:3] if r.get("brief") else [],
     }, ensure_ascii=False))

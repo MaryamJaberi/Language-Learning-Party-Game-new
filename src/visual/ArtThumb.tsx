@@ -1,7 +1,7 @@
 /** تصویر مربعی واژهٔ دیکشنری از تکه‌های Canva (همتای LexThumb). */
 import React from 'react';
 import type { Visual } from './lexicon';
-import { ArtSceneContent, placeActor, ART_FOOT, type ArtIndex } from './ArtScene';
+import { ArtSceneContent, placeActor, artShowsActor, ART_FOOT, type ArtIndex } from './ArtScene';
 import { FAMILY_PETS } from './animals';
 import { W, H } from './places';
 import { getContentBaseUrl } from '../../contentStore';
@@ -17,11 +17,11 @@ function fit(w: number, h: number, box: number) {
 /** آیا این واژه تکهٔ Canva دارد؟ */
 export function artHasVisual(art: ArtIndex, v: Visual): boolean {
   switch (v.kind) {
-    case 'person': return !!placeActor(art, { who: v.who, x: 0, expression: v.expression, pose: v.pose });
+    case 'person': return artShowsActor(art, { who: v.who, x: 0, expression: v.expression, pose: v.pose, holds: v.holds });
     case 'prop': return !!art.props[v.id];
     case 'animal': return !!art.animals[FAMILY_PETS[v.id] || v.id];
     case 'place': return !!art.places[v.id === 'hospital' ? 'doctor' : v.id === 'outside' ? 'park' : v.id];
-    case 'scene': return v.spec.actors.every((a) => !!placeActor(art, a));
+    case 'scene': return v.spec.actors.every((a) => artShowsActor(art, a));
   }
 }
 

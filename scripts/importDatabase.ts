@@ -11,6 +11,7 @@ import {
 } from '../src/engine/pacing/cardPacingConfig';
 import { measureTextPacing } from '../src/engine/pacing/cardPacing';
 import { applyDeckQualityFixes } from './deckTextFixes';
+import { slimDecks } from './slimDecks';
 
 const require = createRequire(import.meta.url);
 const XLSX = require('xlsx');
@@ -1085,6 +1086,9 @@ export function runPipeline() {
     writeSafe(path.join(decksDir, lk + '.json'), langStr);
     writeSafe(path.join(publicDecksDir, lk + '.json'), langStr);
   }
+  // نسخهٔ دانلودی کاربر سبک‌تر است: بدون کارت‌های کنارگذاشته و فیلدهایی که اپ نمی‌خواند
+  const slim = slimDecks();
+  console.log(`public decks slimmed: ${Math.round(slim.before / 1024)} KB → ${Math.round(slim.after / 1024)} KB`);
 
   // Scope C: Write conflict_resolutions.csv
   const resHeader = 'conceptId,lang,chosen,rejected,rule applied,one-line reason\n';

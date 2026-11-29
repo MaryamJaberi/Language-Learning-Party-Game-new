@@ -25,20 +25,20 @@ import CategoryScreen from './screens/CategoryScreen';
 import PlayerNameScreen from './screens/PlayerNameScreen';
 import SeatingConfirmScreen from './screens/SeatingConfirmScreen';
 import GameplayScreen from './screens/GameplayScreen';
-import HistoryScreen from './screens/HistoryScreen';
-import HelpScreen from './screens/HelpScreen';
-import OnlineLobbyScreen from './screens/OnlineLobbyScreen';
-import OnlineGameplayScreen from './screens/OnlineGameplayScreen';
+const HistoryScreen = React.lazy(() => import('./screens/HistoryScreen'));
+const HelpScreen = React.lazy(() => import('./screens/HelpScreen'));
+const OnlineLobbyScreen = React.lazy(() => import('./screens/OnlineLobbyScreen'));
+const OnlineGameplayScreen = React.lazy(() => import('./screens/OnlineGameplayScreen'));
 import SinglePlayerScreen from './screens/SinglePlayerScreen';
-import SinglePlayerReportScreen from './screens/SinglePlayerReportScreen';
-import DuelScreen from './screens/DuelScreen';
-import OnlineDuelScreen from './screens/OnlineDuelScreen';
-import { LeitnerScreen } from './screens/LeitnerScreen';
-import PictureDictionaryScreen from './screens/PictureDictionaryScreen';
+const SinglePlayerReportScreen = React.lazy(() => import('./screens/SinglePlayerReportScreen'));
+const DuelScreen = React.lazy(() => import('./screens/DuelScreen'));
+const OnlineDuelScreen = React.lazy(() => import('./screens/OnlineDuelScreen'));
+const LeitnerScreen = React.lazy(() => import('./screens/LeitnerScreen').then((m) => ({ default: m.LeitnerScreen })));
+const PictureDictionaryScreen = React.lazy(() => import('./screens/PictureDictionaryScreen'));
 import ArcadeBackground from './components/ArcadeBackground';
 import SinglePlayerSetupModal from './components/SinglePlayerSetupModal';
 import { DuelSetupModal, DuelSettings } from './components/DuelSetupModal';
-import LeaderboardModal from './components/LeaderboardModal';
+const LeaderboardModal = React.lazy(() => import('./components/LeaderboardModal'));
 import OfflineIndicator from './components/OfflineIndicator';
 import FeedbackOverlay from './components/FeedbackOverlay';
 import { feedbackDirector } from './feedbackDirector';
@@ -881,6 +881,7 @@ const App: React.FC = () => {
         ...shakeStyle
       }}
     >
+      <React.Suspense fallback={<div className="flex-1" />}>
       {/* Decoupled Game Feel & Juice Feedback Overlay (Layers 1, 2, 3) */}
       <FeedbackOverlay />
 
@@ -1202,12 +1203,13 @@ const App: React.FC = () => {
         isRTL={isRtlLang(settings.language)}
       />
 
-      <LeaderboardModal
+      {isLeaderboardOpen && <LeaderboardModal
         isOpen={isLeaderboardOpen}
         language={settings.language}
         onClose={() => setIsLeaderboardOpen(false)}
-      />
+      />}
 
+      </React.Suspense>
     </main>
   );
 };
