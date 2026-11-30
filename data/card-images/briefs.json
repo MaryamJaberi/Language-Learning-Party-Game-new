@@ -1644,5 +1644,171 @@
    "nika",
    "rona"
   ]
+ },
+ "c_the_train_is_late": {
+  "kind": "scene",
+  "idea": "the train has not come on time",
+  "moment": "On a station platform Sam checks his wristwatch with a frown and taps it, while Leila beside him leans out to look down the empty track; other travellers wait",
+  "show": [
+   "empty railway track",
+   "Sam tapping his wristwatch",
+   "Leila looking down the track",
+   "waiting travellers"
+  ],
+  "hook": "the empty track where the train should be",
+  "avoid": [
+   "a train standing at the platform",
+   "clock or board with numbers",
+   "text"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_this_food_is_delicious": {
+  "kind": "scene",
+  "idea": "the food tastes very good",
+  "moment": "At a family dinner table Yusuf takes a spoonful of Rosa's stew, closes his eyes in delight and gives a big thumbs-up, while Rosa watches proudly with the pot in her hands",
+  "show": [
+   "Yusuf tasting with a spoon",
+   "his thumbs-up",
+   "Rosa holding the cooking pot, proud"
+  ],
+  "hook": "Yusuf's closed eyes and thumbs-up right after the first spoonful",
+  "avoid": [
+   "pizza",
+   "a restaurant",
+   "a waiter"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
+ },
+ "c_excuse_me_where_is_the_exit": {
+  "kind": "scene",
+  "idea": "someone politely asks a stranger how to get out",
+  "moment": "Inside a big shopping centre Rosa, looking lost, gently taps a staff member (Adam in a shop uniform vest) on the shoulder; Adam points toward a door with a green running-man exit symbol",
+  "show": [
+   "Rosa tapping Adam's shoulder",
+   "Adam pointing",
+   "door with a green running-man exit symbol"
+  ],
+  "hook": "the green running-man exit sign Adam points at",
+  "avoid": [
+   "letters on the sign",
+   "a fire",
+   "an emergency"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ]
+ },
+ "c_i_am_allergic_to_nuts": {
+  "kind": "scene",
+  "idea": "the speaker cannot eat nuts because they make them ill",
+  "moment": "At a birthday table Nika is offered a plate of cookies full of visible nuts by Omid; she raises her palm to stop him and shakes her head politely, pointing at the nuts",
+  "show": [
+   "cookies with clearly visible nuts",
+   "Nika's raised stop palm",
+   "Nika pointing at the nuts",
+   "Omid offering the plate"
+  ],
+  "hook": "Nika's stop palm right in front of the nutty cookies",
+  "avoid": [
+   "a doctor",
+   "a hospital",
+   "rash or swelling",
+   "text"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ]
+ },
+ "c_i_am_waiting_for_the_bus": {
+  "kind": "scene",
+  "idea": "the speaker is standing at a bus stop until the bus arrives",
+  "moment": "At a Dutch bus stop shelter Adam stands with his backpack, leaning out to look down the road for the bus, while Zara sits on the bench beside him with shopping bags",
+  "show": [
+   "bus stop shelter with a bus symbol",
+   "Adam leaning out looking down the road",
+   "Zara on the bench with bags"
+  ],
+  "hook": "Adam leaning out of the shelter, looking for the bus",
+  "avoid": [
+   "a bus already at the stop",
+   "a train",
+   "timetable with numbers",
+   "text"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ]
+ },
+ "c_this_seat_is_free": {
+  "kind": "scene",
+  "idea": "nobody is sitting here, you may sit",
+  "moment": "On a busy train Omid, sitting by the window, smiles and pats the empty seat next to him, inviting Rosa, who is standing in the aisle with her handbag",
+  "show": [
+   "empty seat",
+   "Omid patting the seat",
+   "Rosa standing in the aisle"
+  ],
+  "hook": "Omid's hand patting the empty seat",
+  "avoid": [
+   "a bag on the seat",
+   "a bus stop",
+   "text"
+  ],
+  "cast": [
+   "omid",
+   "rosa"
+  ]
+ },
+ "c_i_want_coffee": {
+  "kind": "scene",
+  "idea": "the speaker needs coffee right now",
+  "moment": "Early morning in a home kitchen, Leila in pyjamas with messy hair holds out an empty mug toward the coffee pot that Sam is just pouring, her eyes barely open",
+  "show": [
+   "Leila in pyjamas holding an empty mug",
+   "coffee pot being poured by Sam",
+   "morning window"
+  ],
+  "hook": "the empty mug held out with barely open eyes",
+  "avoid": [
+   "a cafe counter",
+   "Adam",
+   "Zara",
+   "tea"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ]
+ },
+ "c_the_wifi_password_is_on_the_board": {
+  "kind": "scene",
+  "idea": "the code for the internet is written on the board",
+  "moment": "In a cafe Nika holds up her phone with a frustrated face; Zara points to a small chalkboard on the wall that shows a big wifi symbol and a row of plain squiggles",
+  "show": [
+   "Nika holding her phone",
+   "Zara pointing at the chalkboard",
+   "big wifi symbol on the board",
+   "squiggle lines instead of writing"
+  ],
+  "hook": "Zara pointing at the wifi symbol on the chalkboard",
+  "avoid": [
+   "readable letters or numbers",
+   "a laptop",
+   "menu prices"
+  ],
+  "cast": [
+   "nika",
+   "zara"
+  ]
  }
 }
