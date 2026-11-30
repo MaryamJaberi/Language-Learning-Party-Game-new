@@ -1320,5 +1320,166 @@
    "aeroplane"
   ],
   "cast": []
+ },
+ "c_i_like_pizza": {
+  "kind": "scene",
+  "idea": "the speaker enjoys pizza and likes it",
+  "moment": "Omid at a family table takes a big bite of a pizza slice, eyes closed with pleasure, a long string of melted cheese stretching from the slice to his mouth",
+  "show": [
+   "pizza slice",
+   "stretching cheese",
+   "Omid's delighted face"
+  ],
+  "hook": "the long cheese string between slice and mouth",
+  "avoid": [
+   "burger",
+   "other dishes on the table",
+   "a waiter"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_it_is_hot_today": {
+  "kind": "scene",
+  "idea": "the weather today is very hot",
+  "moment": "Rona sits on a park bench under a blazing sun, fanning her red face with her hand, drops of sweat on her forehead, an ice lolly melting and dripping in her other hand",
+  "show": [
+   "blazing sun",
+   "sweat drops",
+   "melting ice lolly",
+   "hand fanning the face"
+  ],
+  "hook": "the ice lolly dripping onto the ground",
+  "avoid": [
+   "rain",
+   "snow",
+   "a thermometer with numbers",
+   "winter clothes"
+  ],
+  "cast": [
+   "rona"
+  ]
+ },
+ "c_i_want_a_coffee": {
+  "kind": "scene",
+  "idea": "the speaker asks for a coffee",
+  "moment": "At a cafe counter, sleepy Adam with half-closed eyes points at the coffee machine and holds up one finger, while Zara behind the counter reaches for an empty cup",
+  "show": [
+   "coffee machine",
+   "Adam pointing",
+   "one finger raised",
+   "Zara with an empty cup"
+  ],
+  "hook": "Adam's sleepy half-closed eyes and one raised finger",
+  "avoid": [
+   "tea pot",
+   "text on a menu board",
+   "Adam already drinking"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ]
+ },
+ "c_my_mother_is_a_teacher": {
+  "kind": "scene",
+  "idea": "the child's mother works as a teacher",
+  "moment": "In a classroom, Leila stands at the board teaching a few seated children; Timo stands at the side, beaming with pride and pointing at her with both hands",
+  "show": [
+   "Leila at the board",
+   "seated pupils",
+   "Timo pointing proudly at her"
+  ],
+  "hook": "Timo proudly pointing at his own mother in front of the class",
+  "avoid": [
+   "letters or numbers on the board (only simple drawings of a sun and a tree)",
+   "a male teacher"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ]
+ },
+ "c_the_cat_is_black": {
+  "kind": "scene",
+  "idea": "the cat's colour is black",
+  "moment": "Leila sits on a light cream sofa and strokes a completely black cat curled up on a white cushion beside her, smiling at it",
+  "show": [
+   "a fully black cat",
+   "white cushion",
+   "Leila's hand stroking it"
+  ],
+  "hook": "the jet-black cat on the bright white cushion",
+  "avoid": [
+   "orange cat",
+   "tabby stripes",
+   "white patches on the cat",
+   "a dog"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_where_is_the_nearest_bank": {
+  "kind": "scene",
+  "idea": "someone asks for the closest bank",
+  "moment": "On a city street Nika holds her empty open wallet and looks around, asking Omid; Omid points down the street to a bank building with a big coin symbol over its door",
+  "show": [
+   "empty open wallet",
+   "Omid pointing",
+   "bank building with a coin symbol"
+  ],
+  "hook": "the empty open wallet in Nika's hand",
+  "avoid": [
+   "text or letters on the building",
+   "a shop",
+   "an ATM screen with numbers"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ]
+ },
+ "c_the_keys_are_in_my_bag": {
+  "kind": "scene",
+  "idea": "the keys are inside the speaker's bag",
+  "moment": "At a closed front door, Leila pulls a jingling bunch of keys out of her open handbag with a relieved smile, while Sam waits beside her holding grocery bags",
+  "show": [
+   "open handbag",
+   "keys coming out of the bag",
+   "closed front door",
+   "Sam waiting"
+  ],
+  "hook": "the keys half out of the open handbag",
+  "avoid": [
+   "keys on a table",
+   "a car",
+   "keys in a pocket"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ]
+ },
+ "c_what_do_you_like_to_eat": {
+  "kind": "scene",
+  "idea": "someone asks another person which food they like",
+  "moment": "In a kitchen, Rosa holds out an open hand toward three plates on the table (pizza, salad, soup) and looks at Timo with raised eyebrows; Timo thinks, finger on his chin, eyeing the plates",
+  "show": [
+   "three different plates of food",
+   "Rosa's open-hand offering gesture",
+   "Timo thinking with finger on chin"
+  ],
+  "hook": "Rosa's open hand presenting the choice of plates",
+  "avoid": [
+   "Timo already eating",
+   "a menu with text",
+   "a restaurant waiter"
+  ],
+  "cast": [
+   "rosa",
+   "timo"
+  ]
  }
 }
