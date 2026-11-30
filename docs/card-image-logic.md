@@ -110,3 +110,28 @@
 - `npx tsx scripts/buildScenes.ts` صحنه‌ها را می‌سازد و می‌شمارد: چند تصویر دیکشنری، چند صحنه، چند کارت بدون تصویر و چرا.
 - `npx tsx scripts/card-images/auditSheet.tsx out.html scenes 5` یک برگهٔ HTML از نمونه‌ها می‌سازد تا با چشم نگاه شود.
 - بعد از هر برگهٔ تازهٔ Canva، `missing-art.json` کوتاه‌تر می‌شود.
+
+## اصطلاح‌ها و واژه‌های مجازی (۳۰ نوامبر ۲۰۲۶)
+
+گزارش مریم: کارت «Let's take a rain check on dinner» ابر باران و چنگال نشان می‌داد، در حالی که معنی‌اش «شام را بگذاریم برای بعد» است.
+
+- `FIGURATIVE` در `autoScene.ts`: فهرست اصطلاح‌های رایج (rain check، under the weather، sleep on it، cup of tea، …). کارتی که یکی از این‌ها را دارد، هر نوعی باشد، بدون تصویر می‌ماند.
+- `LITERAL`: برای نشانه‌هایی که زیاد مجازی به کار می‌روند (باران، برف، آفتاب، کیک، هدیه، جایزه، سرد/گرم، ترازوی قانون، کلاه فارغ‌التحصیلی) ترجمهٔ همان کارت در زبان‌های دیگر (هلندی، آلمانی، فرانسوی، اسپانیایی، …) سنجیده می‌شود. اگر هیچ ترجمه‌ای آن چیز را نام نبرد، نشانه مجازی است و کشیده نمی‌شود («weather is nice» دیگر ابر باران ندارد؛ «in-laws» ترازوی دادگاه ندارد؛ «presenting» هدیه ندارد).
+- «let's park that» دیگر صحنهٔ پارک نمی‌گیرد.
+- ترجمه‌ها را `scripts/buildScenes.ts` از `data/curatedDeckDatabase.json` می‌خواند.
+
+### بازبینی همهٔ نشانه‌های حباب (همان روز)
+
+برای هر نشانهٔ حباب، واژه‌ای که آن را آورده بود شمرده و بازبینی شد. واژه‌های دوپهلو از `symbols.ts` حذف شدند، مثل miss→قلب («missed the bus»)، minute→کرنومتر («last minute»)، support→هدست، claim→ترازو، owe→پول، story/press→روزنامه، address/straight→تابلو، policy/record/version→سند، picture→دوربین، goal→توپ («goal-oriented»)، exhausted→باتری.
+- مکان‌ها: tip، size، account، transfer، connection، gate، walk، outside، corner، parking، project، report، role دیگر مکان نمی‌سازند. «train» فقط با «the/a/by train». مدرسه مثل پارک با ترجمه‌ها سنجیده می‌شود («the last course» غذاست).
+- حالت‌ها: «carefully» هشدار نیست؛ «I'd love to» عشق نیست؛ «is a joke» خنده نیست؛ «phone keeps freezing» سرما نیست؛ «fire off an email» آتش نیست؛ «pay attention» پول نیست؛ «third party» مهمانی نیست؛ نفیِ agree دست‌دادن نیست.
+- اصطلاح‌های تازه در `FIGURATIVE`: on the house، long story short، take this offline، agree to disagree، train of thought، at face value، this one's on me، a bird in the hand و …
+
+### بازبینی دوم: مکان، اشیاء، حالت‌ها و ژست‌ها
+
+واژه‌هایی که مکان، شیء، حالت چهره، ژست و نشانهٔ کوچک را می‌آورند، همه شمرده و بازبینی شدند.
+- مکانِ «فقط از موضوع کارت»: موضوع «سفر» دیگر خودبه‌خود ایستگاه قطار نمی‌سازد (۹۹ کارت هتل و بلیت و حوله جلوی سکوی قطار بودند).
+- خطای پرانتز در `OBJECT_WORDS` (`/\bball|football\b/` روی «balloon» هم می‌خورد) برطرف شد.
+- ترکیب‌ها پیش از تحلیل جدا می‌شوند: hot air balloon، dress code، hot topic/seat/potato، cold call/feet/shoulder.
+- «as far as I'm concerned» نگرانی نیست، «I'm afraid I can't» ترس نیست، «a warmer sign-off» گرما نیست، «clock off» ساعت نیست، «not the direction» نقشه نیست.
+- اصطلاح‌های تازه: under the bus، don't buy that، learned my lesson. «park this/that» پارک نیست و «figures are locked» قفل نیست (قفل با ترجمه‌ها سنجیده می‌شود).

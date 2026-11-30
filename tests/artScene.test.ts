@@ -139,3 +139,55 @@ describe('منطق تصویر کارت', () => {
     for (const id of ['whale', 'fox', 'bee']) expect(art.animals[id], id).toBeTruthy();
   });
 });
+
+describe('اصطلاح‌ها تصویر لفظی نمی‌گیرند (گزارش مریم: «rain check» با ابر باران و چنگال)', () => {
+  it('اصطلاح شناخته‌شده حتی با نوع phrase بدون تصویر است', () => {
+    for (const en of ["Let's take a rain check on dinner.", 'I have been feeling under the weather lately.', 'Let me sleep on it.', 'The ball is in your court.', "It's not my cup of tea"])
+      expect(buildScene({ key: 'k', en, topic: 'Social', type: 'phrase' }), en).toEqual({ none: 'no-anchor' });
+  });
+  it('نشانهٔ مجازی وقتی ترجمه‌ها آن را ندارند حذف می‌شود', () => {
+    const fig: any = buildScene({ key: 'k', en: 'The weather is nice today.', topic: 'Weather', type: 'sentence', alt: 'het weer is mooi vandaag | das wetter ist heute schön' });
+    expect(JSON.stringify(fig)).not.toContain('rain');
+    const lit: any = buildScene({ key: 'k', en: "There's a storm coming", topic: 'Weather', type: 'sentence', alt: 'er komt onweer aan | ein gewitter kommt' });
+    expect(JSON.stringify(lit)).toContain('rain-cloud');
+  });
+  it('«park that» پارک نیست', () => {
+    const s: any = buildScene({ key: 'k', en: "Let's park that and come back to it after lunch", topic: 'Work', type: 'sentence', alt: 'laten we dat even parkeren en na de lunch terugkomen' });
+    expect(s.place).not.toBe('park');
+  });
+});
+
+describe('واژه‌های دوپهلو نشانهٔ غلط نمی‌آورند (بازبینی صحنه‌ها، ۳۰ نوامبر)', () => {
+  const sc = (en: string, alt?: string) => JSON.stringify(buildScene({ key: 'k' + en, en, topic: 'Social', type: 'sentence', alt }));
+  it('نفی «agree» دست‌دادن نیست', () => expect(sc("I don't really agree", 'ik ben het er niet mee eens')).not.toContain('handshake'));
+  it('«carefully» هشدار و ترس نیست', () => expect(sc('We need to weigh the pros and cons more carefully.')).not.toMatch(/warning|scared|exclaim/));
+  it('«my phone keeps freezing» سرما نیست', () => expect(sc('My phone keeps freezing')).not.toContain('"cold"'));
+  it('«the last course» مدرسه نیست', () => expect(sc("I'd sooner skip dessert than rush the last course.", 'ik sla liever het dessert over dan de laatste gang')).not.toContain('school'));
+  it('«is a joke» خنده نیست', () => expect(sc('The fixture list is a joke')).not.toContain('laugh'));
+  it('«I\'d love to come» قلب عاشقانه نیست', () => expect(sc("Thanks for inviting me, I'd love to come")).not.toMatch(/hearts|"love"/));
+  it('«miss the bus» قلب نیست و «last minute» کرنومتر نیست', () => {
+    expect(sc('She might have missed the bus')).not.toContain('heart');
+    expect(sc('I bottled it at the last minute')).not.toContain('stopwatch');
+  });
+});
+
+describe('بازبینی دوم صحنه‌ها: مکان از موضوع، اشیاء و اصطلاح‌های بیشتر', () => {
+  const sc = (en: string, topic = 'Social', alt?: string) => JSON.stringify(buildScene({ key: 'k' + en, en, topic, type: 'sentence', alt }));
+  it('موضوع «سفر» به‌تنهایی ایستگاه قطار نمی‌سازد', () => expect(sc('Could I have an extra towel?', 'Travel')).not.toContain('station'));
+  it('«the last train» ایستگاه است', () => expect(sc('I have to catch the last train.', 'Travel')).toContain('station'));
+  it('«hot air balloon» توپ نیست و «dress code» لباس نیست', () => {
+    expect(sc('around the world in a hot air balloon')).not.toContain('"ball"');
+    expect(sc("What's the dress code?")).not.toContain('"dress"');
+  });
+  it('«throw me under the bus»، «I don\'t buy that»، «learned my lesson» تصویر لفظی ندارند', () => {
+    for (const en of ["Don't throw me under the bus.", "I don't buy the official line on this", 'I learned my lesson']) expect(sc(en), en).toBe('{"none":"no-anchor"}');
+  });
+  it('«as far as I\'m concerned» نگرانی نیست و «a warmer sign-off» گرما نیست', () => {
+    expect(sc("As far as I'm concerned, it's fine")).not.toContain('worried');
+    expect(sc('Little does a warmer sign-off repair a cold first paragraph.')).not.toContain('"hot"');
+  });
+  it('«park that clause» پارک نیست و «figures are locked» قفل نیست', () => {
+    expect(sc("We'll park that clause and come back after lunch")).not.toContain('"park"');
+    expect(sc("I'll loop you in once the figures are locked", 'Work', 'ik betrek je erbij zodra de cijfers vaststaan')).not.toContain('padlock');
+  });
+});

@@ -8,31 +8,31 @@
  */
 const TABLE = `
 contract: contract sign signature agreement clause terms lease deal
-handshake: agree agreed shake compromise partner settle cooperate welcome introduce
+handshake: agree agreed shake compromise settle cooperate welcome introduce
 stamp: stamp official approve approval permit licence license visa certify authority municipality council
-scale: legal law lawyer court judge fair unfair right rights claim liable liability dispute justice proceeding sue
-padlock: password authentication two-factor secure security lock locked private privacy confidential pin access
-wifi: wifi internet online offline signal network router
+scale: legal law lawyer court judge rights liable liability dispute justice proceeding sue
+padlock: password authentication two-factor secure security lock locked privacy confidential pin access
+wifi: wifi internet online offline signal router
 printer: print printer scan copy photocopy
-headset: support helpline hotline helpdesk operator customer
+headset: helpline hotline helpdesk operator customer
 box: delivery deliver parcel package courier shipping order
 tools: fix repair broken leak plumber mechanic maintenance install
 price-tag: price fee cost charge discount offer rate deposit refund expensive cheap quote tariff fare
-chart: budget figure number data result statistic percent growth increase decrease trend sales profit report forecast
-money: pay paid payment salary wage rent cash money euro bill invoice tax fine debt loan owe afford
+chart: budget figure number data result statistic percent growth decrease trend profit report forecast
+money: pay paid payment salary wage rent cash money euro bill invoice tax fine debt loan afford
 coins: coin tip change
 receipt: receipt
 card: card
 calendar-day: appointment deadline date schedule reschedule monday tuesday wednesday thursday friday saturday sunday weekend tomorrow yesterday week month slot booking booked
-stopwatch: minute second quick quickly hurry rush urgent soon late early fast
+stopwatch: quick quickly hurry rush urgent soon late early fast
 hourglass: wait waiting delay delayed patience pending queue long
 clock: clock hour time oclock noon midnight
 calendar: calendar year annual
-bell: remind reminder notice notify notification alert alarm announce announcement
+bell: remind reminder notify notification alert alarm announce announcement
 megaphone: complain complaint protest shout loud noise noisy announce public
-warning: risk danger dangerous warning careful caution problem issue trouble mistake error fault damage emergency
-check: yes correct right confirm confirmed accept accepted done finish finished ready sure pass passed valid approve
-cross: no wrong cancel cancelled decline refuse reject rejected never fail failed invalid mistake deny
+warning: risk danger dangerous warning caution problem issue trouble mistake error fault damage emergency
+check: yes correct right confirm confirmed accepted done finish finished ready sure pass passed valid approve
+cross: no cancel cancelled decline refuse reject rejected never fail failed invalid mistake deny
 thumbs-up: good great well like enjoy happy pleased glad recommend best better nice perfect love
 thumbs-down: bad worse worst dislike hate terrible awful poor disappointed disappointing
 question-mark: question ask asked why how wonder unclear confused confusing doubt unsure
@@ -42,43 +42,43 @@ speech: talk speak conversation chat discuss discussion say said tell told menti
 microphone: voice speech presentation announce interview podcast sing
 books: reading novel language grammar verb noun clause tense vocabulary dictionary study learn lesson library homework read
 grad-cap: school course class university college degree exam test student teacher diploma education training
-document: document form paper page letter file list note draft policy report statement application copy text version record written writing certificate
+document: document form paper page letter file list note draft report application copy text written writing certificate
 folder: folder file case archive record dossier
 checklist: checklist list task todo plan step requirement rule procedure agenda
-envelope: email mail send sent post message inbox reply letter
-newspaper: news newspaper headline article story media press journalist magazine
+envelope: email mail sent post message inbox reply letter
+newspaper: news newspaper headline article media journalist magazine
 phone: call phone ring text app message screen
-laptop: laptop computer software update system website portal online login account data
+laptop: laptop computer software update website portal online login data
 tv: tv television watch film movie series show channel episode
-camera: photo picture camera screenshot image
+camera: photo camera screenshot image
 house: home house flat apartment landlord tenant rent room neighbour neighbor move
 key: key
 hotel: hotel reservation reception checkin guest
-passport: passport border customs identity
+passport: passport border customs
 suitcase: luggage suitcase baggage pack trip travel holiday vacation journey
-signpost: direction way route turn left straight map where address street
+signpost: direction way route turn left map where street
 traffic-light: traffic stop crossing junction
 train: train platform station
 bus: bus tram
 plane: flight plane airport fly
-car: car drive driving parking garage taxi
+car: car drive driving garage taxi
 bicycle: bike bicycle cycle cycling
-globe: world country abroad international foreign culture global
+globe: world country abroad international foreign global
 rain-cloud: rain rainy storm weather wet forecast
 sun: sun sunny hot summer
-recycle: recycle recycling waste rubbish bin garbage plastic environment climate pollution energy
+recycle: recycle recycling waste rubbish bin garbage plastic environment climate pollution
 plant: plant garden green nature tree grow flower
 groceries: groceries supermarket shopping shop buy market
 cart: cart trolley
-heart: love feeling feel heart care miss relationship friend friendship family kind
+heart: love feeling feel heart care relationship friend friendship family kind
 gift: gift present birthday surprise party celebrate
 trophy: win won winner champion prize medal competition tournament score
 whistle: coach referee sport match game team training play
-ball: ball football soccer goal
+ball: ball football soccer
 medicine-bottle: medicine pill prescription pharmacy drug
 thermometer: fever temperature
 first-aid: doctor hospital nurse clinic health injury sick ill ambulance
-battery: battery charge charger power energy tired exhausted
+battery: battery charge charger power energy tired
 coffee: coffee cafe
 tea: tea
 water: water drink

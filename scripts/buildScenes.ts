@@ -40,17 +40,33 @@ function compact(s: SceneResult): SceneResult {
   return out;
 }
 
-function sceneFor(key: string, en: string, topic?: string, type?: string): SceneResult {
-  return curatedFor(en) || buildScene({ key, en, topic, type });
+function sceneFor(key: string, en: string, topic?: string, type?: string, alt?: string): SceneResult {
+  return curatedFor(en) || buildScene({ key, en, topic, type, alt });
+}
+
+/** ترجمه‌های هر مفهوم در زبان‌های دیگر، برای این‌که autoScene بفهمد واژهٔ انگلیسی لفظی است یا مجازی («rain check») */
+const ALT_LANGS = ['nl', 'de', 'fr', 'es', 'it', 'pt', 'pl', 'tr', 'uk'];
+function altTexts(): Map<string, string> {
+  const m = new Map<string, string>();
+  const file = path.join(ROOT, 'data/curatedDeckDatabase.json');
+  if (!fs.existsSync(file)) return m;
+  const db = JSON.parse(fs.readFileSync(file, 'utf8')) as Array<{ conceptId?: string; translations?: Record<string, { text?: string }> }>;
+  for (const c of db) {
+    if (!c.conceptId || !c.translations) continue;
+    const t = ALT_LANGS.map((l) => c.translations![l]?.text || '').join(' | ').toLowerCase();
+    m.set(c.conceptId, ((m.get(c.conceptId) || '') + ' | ' + t));
+  }
+  return m;
 }
 
 export function buildAllScenes(): Record<string, SceneResult> {
   const all: Record<string, SceneResult> = {};
 
+  const alts = altTexts();
   const plan = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/card-images/plan.json'), 'utf8')) as Array<{ conceptId: string; en: string; topic?: string; type?: string }>;
   for (const row of plan) {
     if (!row.conceptId || !row.en) continue;
-    all[row.conceptId] = compact(sceneFor(row.conceptId, row.en, row.topic, row.type));
+    all[row.conceptId] = compact(sceneFor(row.conceptId, row.en, row.topic, row.type, alts.get(row.conceptId)));
   }
 
   const enNative = getAllNativePacks().find((p) => p.native === 'en');
@@ -64,7 +80,7 @@ export function buildAllScenes(): Record<string, SceneResult> {
           const e = enNative?.decks[deck.language]?.[cat.id]?.[i];
           en = Array.isArray(e) ? e[0] : e || '';
         }
-        if (en) all[id] = compact(sceneFor(id, en, cat.title.en, 'sentence'));
+        if (en) all[id] = compact(sceneFor(id, en, cat.title.en, 'sentence', ALT_LANGS.includes(deck.language) ? text.toLowerCase() : undefined));
       });
     }
   }
