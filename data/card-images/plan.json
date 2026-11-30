@@ -1592,8 +1592,15 @@
   "en": "fridge",
   "character": null,
   "file": "d_fridge.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcZHY7Mfg",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 56,
   "situation": "A single large fridge, centered, as the only subject. Nothing else in the picture.",
   "cast": [],
