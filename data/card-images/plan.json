@@ -1777,8 +1777,16 @@
   "en": "book",
   "character": null,
   "file": "d_book.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcZgbBEk4",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10
+  },
   "order": 63,
   "situation": "A single large book, centered, as the only subject. Nothing else in the picture.",
   "cast": [],
