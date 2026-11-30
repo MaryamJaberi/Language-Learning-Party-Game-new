@@ -31,7 +31,7 @@ describe('Complete End-to-End User Flow Tests', () => {
     fireEvent.click(confirmBtn);
   };
 
-  test('Flow 1: Intro screen renders cleanly with "دور" title, language selector, help, and history', () => {
+  test('Flow 1: Intro screen renders cleanly with "دور" title, language selector, help, and history', async () => {
     render(<App />);
 
     // 1. Check Persian title "دور"
@@ -48,7 +48,7 @@ describe('Complete End-to-End User Flow Tests', () => {
     fireEvent.click(guideBtn);
 
     // Verify Help Screen is visible
-    expect(screen.getByText(/راهنمای بازی «دور»/i)).toBeInTheDocument();
+    expect(await screen.findByText(/راهنمای بازی «دور»/i)).toBeInTheDocument();
     expect(screen.getByText(/معرفی بازی/i)).toBeInTheDocument();
 
     // Close Help Screen using ✕ button
@@ -63,7 +63,7 @@ describe('Complete End-to-End User Flow Tests', () => {
     fireEvent.click(historyBtn);
 
     // Verify empty history message
-    expect(screen.getByText(/هنوز بازی‌ای ثبت نشده/i)).toBeInTheDocument();
+    expect(await screen.findByText(/هنوز بازی‌ای ثبت نشده/i)).toBeInTheDocument();
 
     // Back to Intro
     const backBtns = screen.getAllByRole('button', { name: /بازگشت|بستن/i });
@@ -105,7 +105,7 @@ describe('Complete End-to-End User Flow Tests', () => {
     expect(screen.getByRole('button', { name: /درست بود!/i })).toBeInTheDocument();
   });
 
-  test('Flow 3: Gameplay mechanics - Guessing, Clockwise Turns, Undo, Word Swapping, and Pausing', () => {
+  test('Flow 3: Gameplay mechanics - Guessing, Clockwise Turns, Undo, Word Swapping, and Pausing', async () => {
     render(<App />);
 
     launchActiveGame();
@@ -146,7 +146,7 @@ describe('Complete End-to-End User Flow Tests', () => {
     // Open Game Guide from inside Stop Game Modal
     const inGameHelpBtn = screen.getByRole('button', { name: /مشاهده راهنمای بازی|Game Guide/i });
     fireEvent.click(inGameHelpBtn);
-    expect(screen.getByText(/راهنمای بازی «دور»/i)).toBeInTheDocument();
+    expect(await screen.findByText(/راهنمای بازی «دور»/i)).toBeInTheDocument();
 
     // Close In-Game Help
     fireEvent.click(screen.getByText('✕'));
@@ -210,7 +210,7 @@ describe('Complete End-to-End User Flow Tests', () => {
     expect(screen.getByText(/شروع بازی (دورهمی|جدید)/i)).toBeInTheDocument();
   });
 
-  test('Flow 6: PWA and Mobile App Installation inline tab in profile', () => {
+  test('Flow 6: PWA and Mobile App Installation inline tab in profile', async () => {
     render(<App />);
 
     // Open User Profile modal where mobile install is located
@@ -218,7 +218,7 @@ describe('Complete End-to-End User Flow Tests', () => {
     fireEvent.click(profileBtn);
 
     // Click the Install tab in the profile modal
-    const installTabBtn = screen.getByRole('tab', { name: /نصب روی گوشی/i });
+    const installTabBtn = await screen.findByRole('tab', { name: /نصب روی گوشی/i });
     expect(installTabBtn).toBeInTheDocument();
     fireEvent.click(installTabBtn);
 

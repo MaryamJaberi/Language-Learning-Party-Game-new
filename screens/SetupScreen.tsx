@@ -6,7 +6,7 @@ import { tUI, isRtlLang, isPersianLang } from '../ui';
 import { CEFR_LEVELS, getCefrText, isPracticeReady } from '../constants';
 import { getAvailablePoolCount, getRealSituationCount } from '../cardsData';
 import { SoundHeaderButton } from '../components/SoundHeaderButton';
-import { MeetupMapModal } from '../components/MeetupMapModal';
+import { MeetupMapModal } from '../components/lazyModals';
 import { ArrowLeft, ArrowRight, ArrowRightLeft, Check, Search, X, ChevronDown, ChevronUp, Settings, Award, AlertTriangle, Smartphone, Globe, Wifi, BookOpen, MapPin } from 'lucide-react';
 import { tx, txt , uiDigits } from '../i18n/runtime';
 import PatternGamePicker from '../components/PatternGamePicker';

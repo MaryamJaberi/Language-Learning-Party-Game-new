@@ -42,7 +42,7 @@ import {
   Users,
   Bot
 } from 'lucide-react';
-import { AICoachChatModal } from '../components/AICoachChatModal';
+import { AICoachChatModal } from '../components/lazyModals';
 import CardImage from '../components/CardImage';
 import { tx, txt, formatDate, getUiLanguage, langName } from '../i18n/runtime';
 

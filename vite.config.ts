@@ -58,9 +58,26 @@ export default defineConfig(() => {
           },
           workbox: {
             globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,json}'],
-            globIgnores: ['**/downloads/**', '**/assets/aistudio/**', '**/data/decks/*.json', '**/data/scenes/*.json'],
+            // بخش‌هایی که بدون اینترنت کار نمی‌کنند (نقشه، پروفایل، مربی هوش مصنوعی، بازی آنلاین، جدول امتیاز)
+            // از پیش دانلود نمی‌شوند؛ فقط وقتی کاربر بازشان کند (حجم اینترنت کمتر هنگام نصب)
+            globIgnores: ['**/downloads/**', '**/assets/aistudio/**', '**/data/decks/*.json', '**/data/scenes/*.json',
+              '**/assets/MeetupMapModal-*.js', '**/assets/UserProfileModal-*.js', '**/assets/AICoachChatModal-*.js',
+              '**/assets/OnlineLobbyScreen-*.js', '**/assets/OnlineGameplayScreen-*.js', '**/assets/OnlineDuelScreen-*.js',
+              '**/assets/LeaderboardModal-*.js', '**/assets/EmailAuthForm-*.js', '**/training-wheels-showcase.html'],
             maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
             runtimeCaching: [
+              // همان بخش‌های آنلاین: بار اول دانلود و بعد از حافظه
+              {
+                urlPattern: /\/assets\/[A-Za-z]+-[\w-]+\.js$/i,
+                handler: 'CacheFirst',
+                options: { cacheName: 'dour-lazy-code', expiration: { maxEntries: 40, maxAgeSeconds: 60 * 60 * 24 * 60 }, cacheableResponse: { statuses: [0, 200] } },
+              },
+              // تصویرهای کارت و دیکشنری (data/card-images): هر کدام یک بار دانلود
+              {
+                urlPattern: /\/data\/card-images\/.*\.webp$/i,
+                handler: 'CacheFirst',
+                options: { cacheName: 'dour-card-images', expiration: { maxEntries: 600, maxAgeSeconds: 60 * 60 * 24 * 180 }, cacheableResponse: { statuses: [0, 200] } },
+              },
               // تکه‌های Canva صحنه‌ها (data/art): هر کدام یک بار دانلود و بعد از حافظه خوانده می‌شود
               {
                 urlPattern: /\/data\/art\/.*\.webp$/i,

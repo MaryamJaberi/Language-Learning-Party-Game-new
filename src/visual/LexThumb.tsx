@@ -33,8 +33,10 @@ const LexThumb: React.FC<{ visual: Visual; className?: string; title?: string }>
     case 'prop':
       body = (
         <>
-          <circle cx={60} cy={60} r={46} fill="#FFFFFF" opacity={0.7} />
-          <Prop id={visual.id} x={60} y={60} scale={1.9} />
+          <circle cx={60} cy={60} r={46} fill={visual.sky ? '#8EC5F0' : '#FFFFFF'} opacity={visual.sky ? 1 : 0.7} />
+          {visual.with?.length
+            ? [visual.id, ...visual.with].map((id, i, all) => <g key={id}><Prop id={id} x={60 + (i - (all.length - 1) / 2) * 30} y={60} scale={1.2} /></g>)
+            : <Prop id={visual.id} x={60} y={60} scale={1.9} />}
         </>
       );
       break;
