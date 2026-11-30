@@ -1670,8 +1670,15 @@
   "en": "washing machine",
   "character": null,
   "file": "d_washing-machine.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHcZVeojwk",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2
+  },
   "order": 59,
   "situation": "A single large washing machine, centered, as the only subject. Nothing else in the picture.",
   "cast": [],
