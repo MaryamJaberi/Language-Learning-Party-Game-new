@@ -1481,5 +1481,168 @@
    "rosa",
    "timo"
   ]
+ },
+ "c_i_prefer_coffee_to_tea": {
+  "kind": "contrast",
+  "idea": "the speaker likes coffee more than tea",
+  "moment": "Left panel: Adam pushes away a cup of tea with a polite frown. Right panel: the same Adam happily holds a steaming cup of coffee close to his face, eyes closed in pleasure",
+  "show": [
+   "a tea cup with a tea bag string in the left panel",
+   "a dark coffee cup in the right panel",
+   "the same person in both panels"
+  ],
+  "hook": "the tea bag string on the rejected cup versus the dark coffee he hugs",
+  "avoid": [
+   "text",
+   "ticks or crosses",
+   "two different people"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_the_hotel_is_near_the_station": {
+  "kind": "scene",
+  "idea": "the hotel is only a few steps from the train station",
+  "moment": "Nika steps off a train with her suitcase and points happily at a hotel building right across a narrow street from the station; Omid beside her nods",
+  "show": [
+   "train at a platform",
+   "Nika with a rolling suitcase",
+   "hotel building with a bed symbol over the door, very close"
+  ],
+  "hook": "the tiny gap between the station and the hotel",
+  "avoid": [
+   "text or letters on buildings",
+   "a taxi",
+   "a long road between them"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ]
+ },
+ "c_i_have_a_dog_named_max": {
+  "kind": "scene",
+  "idea": "the speaker owns a dog and is telling someone its name",
+  "moment": "In a park Timo proudly holds a leash and presents his small brown dog to Mia with an open hand, as if introducing it; the dog sits and wags its tail; Mia waves at the dog",
+  "show": [
+   "Timo holding a leash",
+   "a small brown dog sitting",
+   "Timo's introducing open hand",
+   "Mia waving at the dog"
+  ],
+  "hook": "Timo's proud introducing gesture toward his dog",
+  "avoid": [
+   "golden fluffy dog",
+   "a cat",
+   "a name tag with text"
+  ],
+  "cast": [
+   "timo",
+   "mia"
+  ]
+ },
+ "c_i_have_a_blue_car": {
+  "kind": "scene",
+  "idea": "the speaker owns a car and it is blue",
+  "moment": "Omid stands proudly beside a bright lapis-blue small car in front of a house, holding up its car key and patting the roof; Sam looks at the car admiringly",
+  "show": [
+   "a clearly blue car",
+   "Omid holding the car key",
+   "Omid's hand on the roof",
+   "Sam admiring"
+  ],
+  "hook": "the bright blue car with Omid proudly patting its roof",
+  "avoid": [
+   "red or yellow car",
+   "a bicycle",
+   "number plates with text"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ]
+ },
+ "c_the_weather_is_hot_today": {
+  "kind": "scene",
+  "idea": "today's weather is very hot",
+  "moment": "Yusuf at home sits in front of an electric fan with his flat cap in his hand, wiping sweat from his forehead with a handkerchief, while the window shows a blazing sun",
+  "show": [
+   "electric fan blowing at him",
+   "handkerchief wiping sweat",
+   "blazing sun outside the window"
+  ],
+  "hook": "the fan blowing his white beard sideways",
+  "avoid": [
+   "ice lolly",
+   "park bench",
+   "rain",
+   "a thermometer with numbers"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "c_she_likes_coffee": {
+  "kind": "scene",
+  "idea": "a woman likes coffee (said about her by someone else)",
+  "moment": "In her cafe Zara sits with a huge mug of coffee, sniffing it with a blissful smile, three empty cups beside her; Adam stands to the side and points at her with a grin, talking to Nika",
+  "show": [
+   "Zara blissfully holding a big coffee mug",
+   "three empty cups next to her",
+   "Adam pointing at her while talking to Nika"
+  ],
+  "hook": "the row of empty coffee cups next to happy Zara",
+  "avoid": [
+   "tea",
+   "Zara serving a customer",
+   "text on cups"
+  ],
+  "cast": [
+   "zara",
+   "adam",
+   "nika"
+  ]
+ },
+ "c_my_father_is_a_teacher": {
+  "kind": "scene",
+  "idea": "the child's father works as a teacher",
+  "moment": "In a classroom Sam stands at the board pointing with a pointer at a simple drawn map; Mia stands at the side, beaming with pride and pointing at him with both hands",
+  "show": [
+   "Sam teaching at the board",
+   "seated pupils",
+   "Mia proudly pointing at him"
+  ],
+  "hook": "Mia proudly pointing at her father teaching the class",
+  "avoid": [
+   "letters or numbers on the board",
+   "a female teacher",
+   "Leila"
+  ],
+  "cast": [
+   "sam",
+   "mia"
+  ]
+ },
+ "c_i_want_to_go_home": {
+  "kind": "scene",
+  "idea": "the speaker is tired and wants to go home",
+  "moment": "Late at night at a noisy party, Nika slumps on a chair with heavy eyes, holding her coat and pointing toward the door, while Rona next to her is still dancing",
+  "show": [
+   "Nika tired holding her coat",
+   "Nika pointing at the door",
+   "Rona still dancing",
+   "night window"
+  ],
+  "hook": "Nika already holding her coat while the party goes on",
+  "avoid": [
+   "a bed",
+   "Nika at home already",
+   "text"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ]
  }
 }
