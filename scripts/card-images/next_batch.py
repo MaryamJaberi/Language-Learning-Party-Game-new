@@ -1,5 +1,5 @@
 """Pick the next N rows to make, draw their code sketches, and print what Canva needs.
-Usage: python3 scripts/card-images/next_batch.py N [--redo-svg]
+Usage: python3 scripts/card-images/next_batch.py N [--types sentence,phrase,question]
 Prints one JSON line per row: {conceptId, sketch (png path or null), aspectRatio, page: [w, h], prompt}
 - With a sketch: upload the png (create-upload-url + POST), then generate-image with imageReferences = that media,
   the given aspectRatio and prompt.
@@ -11,9 +11,16 @@ root = os.path.dirname(os.path.dirname(here))
 sys.path.insert(0, here)
 from build_plan import sketch_prompt
 
-n = int(sys.argv[1]) if len(sys.argv) > 1 else 10
+args = [a for a in sys.argv[1:]]
+types = None
+if "--types" in args:
+    i = args.index("--types"); types = set(args[i + 1].split(",")); del args[i:i + 2]
+n = int(args[0]) if args else 10
 plan = json.load(open(os.path.join(root, "data/card-images/plan.json"), encoding="utf-8"))
 todo = [r for r in plan if r["status"] == "todo" or (r.get("redo") and not r.get("redoMediaId"))]
+# مریم (آذر ۱۴۰۵): «وسایل همونایی که هست خوبن؛ جمله‌ها و کارت‌هایی که آدم دارند را درست کن»
+if types:
+    todo = [r for r in todo if r.get("type") in types]
 # ایجنت فقط ردیفی را می‌سازد که بریف دارد. ردیف‌های بی‌بریف اول باید بریف بگیرند (README، «بریف و داوری»).
 need = [r for r in todo[:n] if not r.get("brief")]
 if need:
