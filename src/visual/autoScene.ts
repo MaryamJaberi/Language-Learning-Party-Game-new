@@ -33,13 +33,15 @@ export interface CardInfo {
  * اصطلاح‌هایی که در دیتابیس نوعشان «phrase» است ولی معنی لفظی ندارند («rain check» باران نیست).
  * تصویر لفظی از این‌ها گمراه‌کننده است؛ پس بدون تصویر می‌مانند.
  */
-const FIGURATIVE = /\b(rain ?check|piece of cake|break a leg|under the weather|hit the (sack|hay|road|books)|cost an arm and a leg|spill the beans|let the cat out|on cloud nine|once in a blue moon|call it a day|cut corners|beat around the bush|bite the bullet|break the ice|the ball is in your court|cold feet|cold shoulder|hang in there|get the ball rolling|in hot water|keep an eye on|out of the blue|pull (someone's|your|my) leg|over the moon|rings a bell|sit tight|take it easy|time flies|up in the air|wrap (it|things) up|on the same page|a long shot|back to square one|by the skin of|cup of tea|cut to the chase|easier said than done|get out of hand|hit the nail|in the same boat|it's raining cats|kill two birds|last straw|miss the boat|no pain,? no gain|on the ball|on the fence|play it by ear|see eye to eye|sleep on it|speak of the devil|tie the knot|under my skin|walk in the park|when pigs fly|you can say that again|food for thought|keep your fingers crossed|fingers crossed|head over heels|in a nutshell|jump the gun|let off steam|make ends meet|on thin ice|piece of my mind|ring a bell|cat got your tongue|elephant in the room|tip of the iceberg|under the table|through the roof|out of the woods|go the extra mile|bark up the wrong tree|cry over spilled milk|break the bank|burn the midnight oil|steal (my|the) thunder|the best of both worlds|blessing in disguise|add fuel to the fire|draw the line|get cold feet|get your act together|hold your horses|in the bag|lose your touch|on the tip of my tongue|pull yourself together|throw in the towel|you're pulling my leg|a dime a dozen|a penny for your thoughts|feel blue|feeling blue|green with envy|see red|red tape|white lie|black sheep|in the red|in the black|yellow-bellied|it's a deal|cool as a cucumber|full of beans|drive (me|you|him|her) (up the wall|crazy|nuts)|go bananas|bun in the oven|couch potato|top banana|bring home the bacon|butter (someone|him|her) up|egg on (my|your) face|bread and butter|big cheese|sour grapes|hot potato|apple of my eye|spill the tea|take with a grain of salt|grain of salt|one swallow)\b/;
+const FIGURATIVE = /\b(rain ?check|piece of cake|break a leg|under the weather|hit the (sack|hay|road|books)|cost an arm and a leg|spill the beans|let the cat out|on cloud nine|once in a blue moon|call it a day|cut corners|beat around the bush|bite the bullet|break the ice|the ball is in your court|cold feet|cold shoulder|hang in there|get the ball rolling|in hot water|keep an eye on|out of the blue|pull (someone's|your|my) leg|over the moon|rings a bell|sit tight|take it easy|time flies|up in the air|wrap (it|things) up|on the same page|a long shot|back to square one|by the skin of|cup of tea|cut to the chase|easier said than done|get out of hand|hit the nail|in the same boat|it's raining cats|kill two birds|last straw|miss the boat|no pain,? no gain|on the ball|on the fence|play it by ear|see eye to eye|sleep on it|speak of the devil|tie the knot|under my skin|walk in the park|when pigs fly|you can say that again|food for thought|keep your fingers crossed|fingers crossed|head over heels|in a nutshell|jump the gun|let off steam|make ends meet|on thin ice|piece of my mind|ring a bell|cat got your tongue|elephant in the room|tip of the iceberg|under the table|through the roof|out of the woods|go the extra mile|bark up the wrong tree|cry over spilled milk|break the bank|burn the midnight oil|steal (my|the) thunder|the best of both worlds|blessing in disguise|add fuel to the fire|draw the line|get cold feet|get your act together|hold your horses|in the bag|lose your touch|on the tip of my tongue|pull yourself together|throw in the towel|you're pulling my leg|a dime a dozen|a penny for your thoughts|feel blue|feeling blue|green with envy|see red|red tape|white lie|black sheep|in the red|in the black|yellow-bellied|it's a deal|cool as a cucumber|full of beans|drive (me|you|him|her) (up the wall|crazy|nuts)|go bananas|bun in the oven|couch potato|top banana|bring home the bacon|butter (someone|him|her) up|egg on (my|your) face|bread and butter|big cheese|sour grapes|hot potato|apple of my eye|spill the tea|take with a grain of salt|grain of salt|one swallow|bird in the hand|('s| is) on me|on the house|long story short|take (this|it|that) offline|agree to disagree|no idea|train of thought|at face value|heavy lifting|moving target|paper trail)\b/;
 
 /**
  * نشانه‌های عینی و واژه‌هایشان در زبان‌های دیگر. اگر انگلیسی «rain» دارد ولی هیچ ترجمه‌ای «باران» ندارد، باران مجازی است و کشیده نمی‌شود.
  * فقط برای نشانه‌هایی که در اصطلاح‌ها زیاد مجازی به کار می‌روند (هوا، کیک، هدیه، جایزه، سرد و گرم). بقیه (ماشین برای «رانندگی کن») اغلب بدون نام‌بردن در ترجمه هم درست‌اند و سنجیده نمی‌شوند.
  */
 const LITERAL: Record<string, RegExp> = {
+  box: /pakket|paket|pakje|colis|paquet|paquete|pacco|pacote|paczk|посил|parcel|levering|lieferung|zustell|livraison|livr|entrega|consegna|dostaw|teslimat|доставк|zending|sendung|envoi|envío|spedi|envio|przesył|gönderi|koerier|kurier|coursier|mensajer|corriere|kargo|bezorg|order|bestell|commande|pedido|ordine|encomenda|zamówien|sipariş|замовл/i,
+  train: /trein|zug|bahn|train|tren|treno|comboio|pociąg|tren|потяг|perron|bahnsteig|quai|andén|binario|plataforma|peron|станц|station|bahnhof|gare|estación|stazione|estação|dworzec|istasyon/i,
   scale: /wet|recht|gericht|richter|advoca|anwalt|avocat|abogad|avvocat|advogad|adwokat|avukat|адвокат|loi|ley|legge|lei|prawo|hukuk|закон|tribunal|tribunale|sąd|mahkeme|суд|juge|juez|giudice|juiz|sędzi|hakim|судд|claim|eis|anspruch|réclamation|reclam|reivindic|roszcz|talep|позов|klacht|beschwerde|plainte|queja|reclamo|litig|dispuut|streit|disput|contenci|spór|uyuşmazlık|спір|aansprak|haftung|responsab/i,
   'grad-cap': /school|schule|école|ecole|escuela|scuola|escola|szkoł|okul|школ|cursus|kurs|cours|curso|corso|studie|studi|étud|estud|universit|hogeschool|hochschule|examen|prüfung|exam|esame|egzamin|sınav|іспит|les |lessen|unterricht|leçon|lección|lezione|aula|lekcj|ders|урок|leraar|lehrer|professeur|profesor|insegnant|nauczyc|öğretmen|вчител|student|leerling|schüler|élève|alumno|alunno|aluno|uczeń|öğrenci|учн|diploma|diplôme|dyplom|диплом|opleiding|ausbildung|formation|formación|formazione|formação|szkoleni|eğitim|навчан|training|klas|klasse|classe|clase|klasa|sınıf|клас/i,
   'rain-cloud': /onweer|gewitter|unwetter|storm|orage|tormenta|tempest|temporal|burz|fırtına|гроз|regen|regn|pluie|pleu|lluv|piov|chuv|deszcz|yağmur|дощ/i,
@@ -88,19 +90,19 @@ const has = (t: string, re: RegExp) => re.test(t);
 // ---------- ۱. مکان
 const PLACE_WORDS: Array<[RegExp, string]> = [
   [/\b(doctor|hospital|clinic|nurse|medicine|pill|prescription|symptom|fever|pharmac\w*|dentist|appointment with)\b/, 'doctor'],
-  [/\b(restaurant|menu|waiter|order(ing)? food|the bill|tip|table for|dinner reservation)\b/, 'restaurant'],
+  [/\b(restaurant|menu|waiter|order(ing)? food|the bill|table for|dinner reservation)\b/, 'restaurant'],
   [/\b(caf[eé]|coffee|latte|espresso|cappuccino)\b/, 'cafe'],
   [/\b(kitchen|cook|recipe|oven|fridge|boil|bake|fry|dishes)\b/, 'kitchen'],
-  [/\b(shop|store|supermarket|buy|bought|price|discount|refund|return (this|these|it|them)|size|cheaper|expensive|receipt|cashier|checkout|sale)\b/, 'shop'],
-  [/\b(bank|account|loan|mortgage|transfer|atm|withdraw|deposit|charged)\b/, 'bank'],
-  [/\b(train|station|platform|tram|metro|subway)\b/, 'station'],
-  [/\b(plane|flight|airport|gate|boarding|passport|luggage|check-in|connection)\b/, 'airport'],
+  [/\b(shop|store|supermarket|buy|bought|price|discount|refund|return (this|these|it|them)|cheaper|expensive|receipt|cashier|checkout|sale)\b/, 'shop'],
+  [/\b(bank|bank account|loan|mortgage|bank transfer|atm|withdraw|cash machine)\b/, 'bank'],
+  [/\b(the train|a train|by train|trains|train station|station|platform|tram|metro|subway)\b/, 'station'],
+  [/\b(plane|flight|airport|boarding|boarding gate|passport|luggage|check-in|connecting flight)\b/, 'airport'],
   [/\b(beach|sea|swim|sunbath\w*|holiday|vacation)\b/, 'beach'],
   [/\b(school|class|classroom|teacher|homework|exam|lesson|course|student|university|study|studying)\b/, 'school'],
-  [/\b(office|meeting|boss|manager|colleague|deadline|project|email|interview|client|report|presentation|salary|hiring|role|job)\b/, 'office'],
+  [/\b(office|meeting|boss|manager|colleague|deadline|email|interview|client|presentation|salary|hiring|job)\b/, 'office'],
   [/\b(bed|bedroom|sleep|asleep|nap|wake up|woke up|alarm)\b/, 'bedroom'],
-  [/\b(park|walk|garden|picnic|outside|nature)\b/, 'park'],
-  [/\b(street|traffic|bus|car|bike|bicycle|cycle|drive|driving|parking|corner|crossing|directions?)\b/, 'street'],
+  [/\b(park|go for a walk|garden|picnic|nature)\b/, 'park'],
+  [/\b(street|traffic|bus|car|bike|bicycle|cycle|drive|driving|crossing|directions?)\b/, 'street'],
 ];
 const TOPIC_PLACE: Array<[RegExp, string]> = [
   [/health|emergenc|body/i, 'doctor'],
@@ -164,15 +166,15 @@ const PERSON_WORDS: Array<[RegExp, string]> = [
 // ---------- ۳. احساس و ژست
 const MOODS: Array<[RegExp, Expression, Expression?]> = [
   // [الگو، حالت گوینده، حالت شنونده]
-  [/\b(watch out|look out|careful|help!|stop!|fire)\b|\bemergency\b(?! (fund|contact|number|exit))/, 'scared', 'surprised'],
-  [/\b(sorry|apolog\w*|my bad|my fault|on me)\b/, 'sad', 'neutral'],
+  [/\b(watch out|look out|be careful|careful!|help!|stop!|fire!|on fire|there's a fire)(?![a-z])|\bemergency\b(?! (fund|contact|number|exit))/, 'scared', 'surprised'],
+  [/\b(sorry|apolog\w*|my bad|my fault)\b/, 'sad', 'neutral'],
   [/\b(angry|annoy\w*|unacceptable|ridiculous|how dare|no right|fed up|stop it|cut it out|leave me alone|not what we agreed|on purpose|throw me under)\b/, 'angry', 'worried'],
   [/\b(worried|afraid|concern\w*|nervous|anxious|stress|hope (everything|it)|scared|panic)\b/, 'worried', 'worried'],
   [/\b(sick|ill|cough|fever|headache|ache|flu|a cold|dizzy|allerg\w*)\b|\b(it|my \w+) hurts?\b|\bin pain\b/, 'sick', 'worried'],
-  [/\b(tired|exhausted|sleepy|beat|wiped)\b/, 'tired', 'neutral'],
+  [/\b(tired|exhausted|sleepy|wiped out)\b/, 'tired', 'neutral'],
   [/\b(sad|miss you|lonely|cry|bad news|passed away)\b/, 'sad', 'sad'],
-  [/\b(love|adore\w*|darling|sweetheart)\b/, 'love', 'happy'],
-  [/\b(haha|funny|joke|kidding|laugh|hilarious)\b/, 'laugh', 'laugh'],
+  [/(?<!(i'd|i would|we'd|would) )\b(love|adore\w*|darling|sweetheart)\b(?! to\b)/, 'love', 'happy'],
+  [/\b(haha|funny|kidding|laugh|hilarious)\b|(?<!(is|was|it's|it's just) a )\bjoke\b/, 'laugh', 'laugh'],
   [/\b(wow|no way|can't believe|surprise)\b|\b(really|seriously)\?/, 'surprised', 'happy'],
   [/\b(congrat\w*|great|awesome|wonderful|amazing|perfect|fantastic|excellent|glad|happy|thank|thanks|welcome|enjoy|delicious|fun)\b/, 'happy', 'happy'],
   [/\b(don't understand|what do you mean|confus\w*|not sure|no idea|i wonder|wondering|maybe|perhaps|think so|decide|torn between|second thoughts)\b/, 'thinking', 'neutral'],
@@ -181,7 +183,7 @@ const MOODS: Array<[RegExp, Expression, Expression?]> = [
 const POSES: Array<[RegExp, Pose, string?]> = [
   [/\b(hello|hi|hey|good (morning|afternoon|evening)|bye|goodbye|see you|welcome|nice to meet)\b/, 'wave'],
   [/\b(call (me|you|him|her|them|us|back)|phone|ring me|text me)\b/, 'phone', 'phone'],
-  [/\b(watch out|look out|careful)\b/, 'point'],
+  [/\b(watch out|look out|be careful|careful!)(?![a-z])/, 'point'],
   [/\b(headache|forgot|oh no)\b/, 'facepalm'],
   [/\b(cough)\b/, 'cough'],
   [/\b(eat|eating|bite|taste)\b/, 'eat'],
@@ -192,9 +194,9 @@ const POSES: Array<[RegExp, Pose, string?]> = [
   [/\b(hug|miss you)\b/, 'hug'],
   [/\b(sign|form|write|fill (in|out))\b/, 'write', 'pen'],
   [/\b(reading|novel|read (a|the|my|this) book)\b/, 'hold', 'book'],
-  [/\b(pay|money|cash|price|cost)\b/, 'hold', 'money'],
+  [/\b(pay(?! attention)|money|cash|price|cost)\b/, 'hold', 'money'],
   [/\b(card)\b/, 'hold', 'card'],
-  [/\b(gift|present)\b/, 'hold', 'gift'],
+  [/\b(gift|birthday present)\b/, 'hold', 'gift'],
   [/\b(laptop|computer|email)\b/, 'hold', 'laptop'],
   [/\b(think|wonder|hmm|let me see|let me think|sleep on it)\b/, 'think'],
   [/\b(look at|look!|over there|which one)\b|\b(this|that) one\b(?! (step|more|day|time|thing))/, 'point'],
@@ -220,14 +222,14 @@ const EFFECT_WORDS: Array<[RegExp, EffectPlacement['id'], 'speaker' | 'listener'
   [/\b(cough)/, 'cough', 'listener'],
   [/\b(late|hurry|deadline|by when|on time|wait|waiting|how long)\b/, 'clock', 'speaker'],
   [/\b(sleep|asleep|nap|sleepy)\b/, 'zzz', 'speaker'],
-  [/\b(love|miss you|adore\w*)\b/, 'hearts', 'speaker'],
+  [/(?<!(i'd|i would|we'd|would) )\b(love|adore\w*)\b(?! to\b)|\bmiss you\b/, 'hearts', 'speaker'],
   [/\b(idea|plan|suggest|how about|what if)\b/, 'idea', 'speaker'],
-  [/\b(music|song|sing|party|dance)\b/, 'music', 'speaker'],
+  [/\b(music|song|sing|dance)\b|(?<!third )\bparty\b/, 'music', 'speaker'],
   [/\b(hungry|starving)\b/, 'hungry', 'speaker'],
-  [/\b(cold|freezing)\b/, 'cold', 'speaker'],
+  [/\b(i'm|i am|it's|it is|so|too|very|feel|feeling|bit|really|freezing) (cold|freezing)\b|\b(cold|freezing) (outside|today|in here|weather|day|night|wind)\b|^\s*(cold|freezing)\b/, 'cold', 'speaker'],
   [/\b(hot|boiling)\b|\bwarm(?! (up|down)\b)/, 'hot', 'speaker'],
-  [/\b(price|cost|expensive|cheap|money|pay|discount|refund|charged|salary)\b/, 'money', 'speaker'],
-  [/\b(watch out|careful|help!|fire|stop!|look out)\b|\bemergency\b(?! (fund|contact|number|exit))/, 'exclaim', 'speaker'],
+  [/\b(price|cost|expensive|cheap|money|pay(?! attention)|discount|refund|charged|salary)\b/, 'money', 'speaker'],
+  [/\b(watch out|be careful|careful!|help!|fire!|on fire|there's a fire|stop!|look out)(?![a-z])|\bemergency\b(?! (fund|contact|number|exit))/, 'exclaim', 'speaker'],
   [/\b(congrat\w*|we won|great news|amazing)\b/, 'sparkle', 'listener'],
   [/\b(call (me|you|him|her|them|us|back)|phone|ring me|rang)\b/, 'phone-ring', 'speaker'],
 ];
@@ -304,7 +306,10 @@ export function buildScene(card: CardInfo): SceneResult {
   // «let's park that» یعنی کنار گذاشتن، نه پارک؛ پارک فقط وقتی که ترجمه‌ها هم پارک دارند
   const parkFigurative = place === 'park' && !!card.alt && !/(^|[^a-zà-ž])(park|parque|parco|parc|parkı|парк)([^a-zà-ž]|$)/.test(card.alt);
   if (parkFigurative) place = 'home';
-  if (!parkFigurative && PLACE_WORDS.some(([re]) => has(t, re))) anchors.push('place');
+  // «the last course» (غذا) یا «of course» مدرسه نیست؛ مدرسه فقط وقتی ترجمه‌ها هم مدرسه/درس دارند
+  const schoolFigurative = place === 'school' && !!card.alt && !LITERAL['grad-cap'].test(card.alt);
+  if (schoolFigurative) place = 'home';
+  if (!parkFigurative && !schoolFigurative && PLACE_WORDS.some(([re]) => has(t, re))) anchors.push('place');
   const effects: EffectPlacement[] = [];
   const props: PropPlacement[] = [];
 
@@ -435,7 +440,9 @@ export function buildScene(card: CardInfo): SceneResult {
   const hasHero = props.some((p) => p.hero);
   const sport = /sport|exercise|fitness/i.test(card.topic || '') || has(t, /\b(football|soccer|tennis|referee|goal|score|stadium)\b/);
   // فقط نشانه‌هایی از واژه‌های دقیق خودِ جمله؛ نشانهٔ «موضوع کارت» دیگر جای خالی را پر نمی‌کند
-  const items = symbolsFor(raw, 3, { strongOnly: true, sport }).filter((id) => !shown.has(id) && literal(id, card.alt)).slice(0, hasHero ? 1 : 2);
+  // «I don't agree / never agreed / disagree» دست‌دادن نیست
+  const negated = (id: string) => id === 'handshake' && has(t, /\b(don't|do not|didn't|did not|never|not|can't|cannot|won't|disagree\w*)\b[^.?!]{0,12}\bagree/);
+  const items = symbolsFor(raw, 3, { strongOnly: true, sport }).filter((id) => !shown.has(id) && literal(id, card.alt) && !negated(id)).slice(0, hasHero ? 1 : 2);
   if (items.some((id) => !ABSTRACT_SYMBOLS.has(id))) anchors.push('symbol');
 
   // دروازهٔ ربط: صحنه فقط وقتی که چیزی دیدنی از خودِ جمله در آن باشد.

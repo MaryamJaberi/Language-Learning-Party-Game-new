@@ -119,3 +119,10 @@
 - `LITERAL`: برای نشانه‌هایی که زیاد مجازی به کار می‌روند (باران، برف، آفتاب، کیک، هدیه، جایزه، سرد/گرم، ترازوی قانون، کلاه فارغ‌التحصیلی) ترجمهٔ همان کارت در زبان‌های دیگر (هلندی، آلمانی، فرانسوی، اسپانیایی، …) سنجیده می‌شود. اگر هیچ ترجمه‌ای آن چیز را نام نبرد، نشانه مجازی است و کشیده نمی‌شود («weather is nice» دیگر ابر باران ندارد؛ «in-laws» ترازوی دادگاه ندارد؛ «presenting» هدیه ندارد).
 - «let's park that» دیگر صحنهٔ پارک نمی‌گیرد.
 - ترجمه‌ها را `scripts/buildScenes.ts` از `data/curatedDeckDatabase.json` می‌خواند.
+
+### بازبینی همهٔ نشانه‌های حباب (همان روز)
+
+برای هر نشانهٔ حباب، واژه‌ای که آن را آورده بود شمرده و بازبینی شد. واژه‌های دوپهلو از `symbols.ts` حذف شدند، مثل miss→قلب («missed the bus»)، minute→کرنومتر («last minute»)، support→هدست، claim→ترازو، owe→پول، story/press→روزنامه، address/straight→تابلو، policy/record/version→سند، picture→دوربین، goal→توپ («goal-oriented»)، exhausted→باتری.
+- مکان‌ها: tip، size، account، transfer، connection، gate، walk، outside، corner، parking، project، report، role دیگر مکان نمی‌سازند. «train» فقط با «the/a/by train». مدرسه مثل پارک با ترجمه‌ها سنجیده می‌شود («the last course» غذاست).
+- حالت‌ها: «carefully» هشدار نیست؛ «I'd love to» عشق نیست؛ «is a joke» خنده نیست؛ «phone keeps freezing» سرما نیست؛ «fire off an email» آتش نیست؛ «pay attention» پول نیست؛ «third party» مهمانی نیست؛ نفیِ agree دست‌دادن نیست.
+- اصطلاح‌های تازه در `FIGURATIVE`: on the house، long story short، take this offline، agree to disagree، train of thought، at face value، this one's on me، a bird in the hand و …

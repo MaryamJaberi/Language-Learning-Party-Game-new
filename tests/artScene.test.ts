@@ -156,3 +156,17 @@ describe('اصطلاح‌ها تصویر لفظی نمی‌گیرند (گزار�
     expect(s.place).not.toBe('park');
   });
 });
+
+describe('واژه‌های دوپهلو نشانهٔ غلط نمی‌آورند (بازبینی صحنه‌ها، ۳۰ نوامبر)', () => {
+  const sc = (en: string, alt?: string) => JSON.stringify(buildScene({ key: 'k' + en, en, topic: 'Social', type: 'sentence', alt }));
+  it('نفی «agree» دست‌دادن نیست', () => expect(sc("I don't really agree", 'ik ben het er niet mee eens')).not.toContain('handshake'));
+  it('«carefully» هشدار و ترس نیست', () => expect(sc('We need to weigh the pros and cons more carefully.')).not.toMatch(/warning|scared|exclaim/));
+  it('«my phone keeps freezing» سرما نیست', () => expect(sc('My phone keeps freezing')).not.toContain('"cold"'));
+  it('«the last course» مدرسه نیست', () => expect(sc("I'd sooner skip dessert than rush the last course.", 'ik sla liever het dessert over dan de laatste gang')).not.toContain('school'));
+  it('«is a joke» خنده نیست', () => expect(sc('The fixture list is a joke')).not.toContain('laugh'));
+  it('«I\'d love to come» قلب عاشقانه نیست', () => expect(sc("Thanks for inviting me, I'd love to come")).not.toMatch(/hearts|"love"/));
+  it('«miss the bus» قلب نیست و «last minute» کرنومتر نیست', () => {
+    expect(sc('She might have missed the bus')).not.toContain('heart');
+    expect(sc('I bottled it at the last minute')).not.toContain('stopwatch');
+  });
+});
