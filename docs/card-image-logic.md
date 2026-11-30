@@ -126,3 +126,12 @@
 - مکان‌ها: tip، size، account، transfer، connection، gate، walk، outside، corner، parking، project، report، role دیگر مکان نمی‌سازند. «train» فقط با «the/a/by train». مدرسه مثل پارک با ترجمه‌ها سنجیده می‌شود («the last course» غذاست).
 - حالت‌ها: «carefully» هشدار نیست؛ «I'd love to» عشق نیست؛ «is a joke» خنده نیست؛ «phone keeps freezing» سرما نیست؛ «fire off an email» آتش نیست؛ «pay attention» پول نیست؛ «third party» مهمانی نیست؛ نفیِ agree دست‌دادن نیست.
 - اصطلاح‌های تازه در `FIGURATIVE`: on the house، long story short، take this offline، agree to disagree، train of thought، at face value، this one's on me، a bird in the hand و …
+
+### بازبینی دوم: مکان، اشیاء، حالت‌ها و ژست‌ها
+
+واژه‌هایی که مکان، شیء، حالت چهره، ژست و نشانهٔ کوچک را می‌آورند، همه شمرده و بازبینی شدند.
+- مکانِ «فقط از موضوع کارت»: موضوع «سفر» دیگر خودبه‌خود ایستگاه قطار نمی‌سازد (۹۹ کارت هتل و بلیت و حوله جلوی سکوی قطار بودند).
+- خطای پرانتز در `OBJECT_WORDS` (`/\bball|football\b/` روی «balloon» هم می‌خورد) برطرف شد.
+- ترکیب‌ها پیش از تحلیل جدا می‌شوند: hot air balloon، dress code، hot topic/seat/potato، cold call/feet/shoulder.
+- «as far as I'm concerned» نگرانی نیست، «I'm afraid I can't» ترس نیست، «a warmer sign-off» گرما نیست، «clock off» ساعت نیست، «not the direction» نقشه نیست.
+- اصطلاح‌های تازه: under the bus، don't buy that، learned my lesson. «park this/that» پارک نیست و «figures are locked» قفل نیست (قفل با ترجمه‌ها سنجیده می‌شود).

@@ -170,3 +170,24 @@ describe('واژه‌های دوپهلو نشانهٔ غلط نمی‌آورند
     expect(sc('I bottled it at the last minute')).not.toContain('stopwatch');
   });
 });
+
+describe('بازبینی دوم صحنه‌ها: مکان از موضوع، اشیاء و اصطلاح‌های بیشتر', () => {
+  const sc = (en: string, topic = 'Social', alt?: string) => JSON.stringify(buildScene({ key: 'k' + en, en, topic, type: 'sentence', alt }));
+  it('موضوع «سفر» به‌تنهایی ایستگاه قطار نمی‌سازد', () => expect(sc('Could I have an extra towel?', 'Travel')).not.toContain('station'));
+  it('«the last train» ایستگاه است', () => expect(sc('I have to catch the last train.', 'Travel')).toContain('station'));
+  it('«hot air balloon» توپ نیست و «dress code» لباس نیست', () => {
+    expect(sc('around the world in a hot air balloon')).not.toContain('"ball"');
+    expect(sc("What's the dress code?")).not.toContain('"dress"');
+  });
+  it('«throw me under the bus»، «I don\'t buy that»، «learned my lesson» تصویر لفظی ندارند', () => {
+    for (const en of ["Don't throw me under the bus.", "I don't buy the official line on this", 'I learned my lesson']) expect(sc(en), en).toBe('{"none":"no-anchor"}');
+  });
+  it('«as far as I\'m concerned» نگرانی نیست و «a warmer sign-off» گرما نیست', () => {
+    expect(sc("As far as I'm concerned, it's fine")).not.toContain('worried');
+    expect(sc('Little does a warmer sign-off repair a cold first paragraph.')).not.toContain('"hot"');
+  });
+  it('«park that clause» پارک نیست و «figures are locked» قفل نیست', () => {
+    expect(sc("We'll park that clause and come back after lunch")).not.toContain('"park"');
+    expect(sc("I'll loop you in once the figures are locked", 'Work', 'ik betrek je erbij zodra de cijfers vaststaan')).not.toContain('padlock');
+  });
+});
