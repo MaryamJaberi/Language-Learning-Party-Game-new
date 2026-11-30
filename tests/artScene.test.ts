@@ -139,3 +139,20 @@ describe('منطق تصویر کارت', () => {
     for (const id of ['whale', 'fox', 'bee']) expect(art.animals[id], id).toBeTruthy();
   });
 });
+
+describe('اصطلاح‌ها تصویر لفظی نمی‌گیرند (گزارش مریم: «rain check» با ابر باران و چنگال)', () => {
+  it('اصطلاح شناخته‌شده حتی با نوع phrase بدون تصویر است', () => {
+    for (const en of ["Let's take a rain check on dinner.", 'I have been feeling under the weather lately.', 'Let me sleep on it.', 'The ball is in your court.', "It's not my cup of tea"])
+      expect(buildScene({ key: 'k', en, topic: 'Social', type: 'phrase' }), en).toEqual({ none: 'no-anchor' });
+  });
+  it('نشانهٔ مجازی وقتی ترجمه‌ها آن را ندارند حذف می‌شود', () => {
+    const fig: any = buildScene({ key: 'k', en: 'The weather is nice today.', topic: 'Weather', type: 'sentence', alt: 'het weer is mooi vandaag | das wetter ist heute schön' });
+    expect(JSON.stringify(fig)).not.toContain('rain');
+    const lit: any = buildScene({ key: 'k', en: "There's a storm coming", topic: 'Weather', type: 'sentence', alt: 'er komt onweer aan | ein gewitter kommt' });
+    expect(JSON.stringify(lit)).toContain('rain-cloud');
+  });
+  it('«park that» پارک نیست', () => {
+    const s: any = buildScene({ key: 'k', en: "Let's park that and come back to it after lunch", topic: 'Work', type: 'sentence', alt: 'laten we dat even parkeren en na de lunch terugkomen' });
+    expect(s.place).not.toBe('park');
+  });
+});

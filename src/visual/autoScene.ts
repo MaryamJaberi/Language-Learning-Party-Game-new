@@ -25,6 +25,39 @@ export interface CardInfo {
   en: string;
   topic?: string;
   type?: string;
+  /** ترجمهٔ همین کارت در زبان‌های دیگر (هلندی، آلمانی، فرانسوی…) کنار هم؛ برای سنجیدن این‌که واژهٔ انگلیسی لفظی است یا مجازی */
+  alt?: string;
+}
+
+/**
+ * اصطلاح‌هایی که در دیتابیس نوعشان «phrase» است ولی معنی لفظی ندارند («rain check» باران نیست).
+ * تصویر لفظی از این‌ها گمراه‌کننده است؛ پس بدون تصویر می‌مانند.
+ */
+const FIGURATIVE = /\b(rain ?check|piece of cake|break a leg|under the weather|hit the (sack|hay|road|books)|cost an arm and a leg|spill the beans|let the cat out|on cloud nine|once in a blue moon|call it a day|cut corners|beat around the bush|bite the bullet|break the ice|the ball is in your court|cold feet|cold shoulder|hang in there|get the ball rolling|in hot water|keep an eye on|out of the blue|pull (someone's|your|my) leg|over the moon|rings a bell|sit tight|take it easy|time flies|up in the air|wrap (it|things) up|on the same page|a long shot|back to square one|by the skin of|cup of tea|cut to the chase|easier said than done|get out of hand|hit the nail|in the same boat|it's raining cats|kill two birds|last straw|miss the boat|no pain,? no gain|on the ball|on the fence|play it by ear|see eye to eye|sleep on it|speak of the devil|tie the knot|under my skin|walk in the park|when pigs fly|you can say that again|food for thought|keep your fingers crossed|fingers crossed|head over heels|in a nutshell|jump the gun|let off steam|make ends meet|on thin ice|piece of my mind|ring a bell|cat got your tongue|elephant in the room|tip of the iceberg|under the table|through the roof|out of the woods|go the extra mile|bark up the wrong tree|cry over spilled milk|break the bank|burn the midnight oil|steal (my|the) thunder|the best of both worlds|blessing in disguise|add fuel to the fire|draw the line|get cold feet|get your act together|hold your horses|in the bag|lose your touch|on the tip of my tongue|pull yourself together|throw in the towel|you're pulling my leg|a dime a dozen|a penny for your thoughts|feel blue|feeling blue|green with envy|see red|red tape|white lie|black sheep|in the red|in the black|yellow-bellied|it's a deal|cool as a cucumber|full of beans|drive (me|you|him|her) (up the wall|crazy|nuts)|go bananas|bun in the oven|couch potato|top banana|bring home the bacon|butter (someone|him|her) up|egg on (my|your) face|bread and butter|big cheese|sour grapes|hot potato|apple of my eye|spill the tea|take with a grain of salt|grain of salt|one swallow)\b/;
+
+/**
+ * نشانه‌های عینی و واژه‌هایشان در زبان‌های دیگر. اگر انگلیسی «rain» دارد ولی هیچ ترجمه‌ای «باران» ندارد، باران مجازی است و کشیده نمی‌شود.
+ * فقط برای نشانه‌هایی که در اصطلاح‌ها زیاد مجازی به کار می‌روند (هوا، کیک، هدیه، جایزه، سرد و گرم). بقیه (ماشین برای «رانندگی کن») اغلب بدون نام‌بردن در ترجمه هم درست‌اند و سنجیده نمی‌شوند.
+ */
+const LITERAL: Record<string, RegExp> = {
+  scale: /wet|recht|gericht|richter|advoca|anwalt|avocat|abogad|avvocat|advogad|adwokat|avukat|адвокат|loi|ley|legge|lei|prawo|hukuk|закон|tribunal|tribunale|sąd|mahkeme|суд|juge|juez|giudice|juiz|sędzi|hakim|судд|claim|eis|anspruch|réclamation|reclam|reivindic|roszcz|talep|позов|klacht|beschwerde|plainte|queja|reclamo|litig|dispuut|streit|disput|contenci|spór|uyuşmazlık|спір|aansprak|haftung|responsab/i,
+  'grad-cap': /school|schule|école|ecole|escuela|scuola|escola|szkoł|okul|школ|cursus|kurs|cours|curso|corso|studie|studi|étud|estud|universit|hogeschool|hochschule|examen|prüfung|exam|esame|egzamin|sınav|іспит|les |lessen|unterricht|leçon|lección|lezione|aula|lekcj|ders|урок|leraar|lehrer|professeur|profesor|insegnant|nauczyc|öğretmen|вчител|student|leerling|schüler|élève|alumno|alunno|aluno|uczeń|öğrenci|учн|diploma|diplôme|dyplom|диплом|opleiding|ausbildung|formation|formación|formazione|formação|szkoleni|eğitim|навчан|training|klas|klasse|classe|clase|klasa|sınıf|клас/i,
+  'rain-cloud': /onweer|gewitter|unwetter|storm|orage|tormenta|tempest|temporal|burz|fırtına|гроз|regen|regn|pluie|pleu|lluv|piov|chuv|deszcz|yağmur|дощ/i,
+  rain: /regen|regn|pluie|pleu|lluv|piov|chuv|deszcz|yağmur|дощ/i,
+  snow: /sneeuw|schnee|neige|niev|neve|śnieg|kar|сніг/i,
+  sun: /zomer|sommer|été|verano|estate|verão|lato|yaz|літ|zon|sonn|soleil|sol|zonnig|słońc|güneş|сонц/i,
+  cake: /dessert|toetje|nagerecht|nachtisch|nachspeise|postre|dolce|sobremesa|deser|tatlı|verjaardag|jarig|geburtstag|anniversaire|cumpleaños|compleanno|aniversário|urodzin|doğum|день народж|taart|cake|kuchen|torte|gâteau|gateau|pastel|tarta|torta|bolo|ciast|pasta|торт/i,
+  gift: /verjaardag|jarig|geburtstag|anniversaire|cumpleaños|compleanno|aniversário|urodzin|doğum|день народж|cadeau|kado|geschenk|regalo|hediye|prezentu |prezent |подар/i,
+  trophy: /win|gewonnen|gewinn|sieg|prijs|preis|prix|premio|prêmio|nagrod|ödül|kampioen|champion|ganar|gagn|vinc|ganh|wygr|kazan|перемо/i,
+  cold: /koud|kalt|froid|frío|frio|freddo|zimn|soğuk|холод|ijs|eis|vriez|frier|gel/i,
+  hot: /heet|warm|heiß|heiss|chaud|calor|calient|caldo|quente|gorąc|sıcak|жар|спек/i,
+};
+
+/** آیا این نشانه با ترجمه‌ها جور است؟ (اگر ترجمه یا نقشه‌ای نداریم، فرض می‌کنیم لفظی است) */
+function literal(id: string, alt?: string): boolean {
+  const re = LITERAL[id];
+  if (!re || !alt) return true;
+  return re.test(alt);
 }
 
 /** none = عمداً بدون تصویر. want = اسمی که اگر نقاشی‌اش ساخته شود کارت تصویردار می‌شود */
@@ -261,14 +294,17 @@ export function buildScene(card: CardInfo): SceneResult {
     if (lex) return { lex };
   }
   /** اصطلاح معنی لفظی ندارد («a piece of cake» کیک نیست): نه شیء می‌گذاریم نه ژستِ لفظی؛ فقط حس و حباب «گفتن» */
-  const idiom = card.type === 'idiom' || /idiom|phrasal/i.test(card.topic || '');
+  const idiom = card.type === 'idiom' || /idiom|phrasal/i.test(card.topic || '') || FIGURATIVE.test(t);
   // اصطلاح معنی لفظی ندارد و هر تصویری از آن یا لفظی است (گمراه‌کننده) یا بی‌ربط: بدون تصویر
   if (idiom) return { none: 'no-anchor' };
   /** جملهٔ بلند چند فکر دارد: شیء وسط صحنه نمی‌گذاریم و فقط حباب موضوع می‌گوید درباره‌ی چیست */
   const longSentence = raw.split(/\s+/).length > MAX_WORDS_FOR_SCENE;
 
   let place = pickPlace(t, card.topic);
-  if (PLACE_WORDS.some(([re]) => has(t, re))) anchors.push('place');
+  // «let's park that» یعنی کنار گذاشتن، نه پارک؛ پارک فقط وقتی که ترجمه‌ها هم پارک دارند
+  const parkFigurative = place === 'park' && !!card.alt && !/(^|[^a-zà-ž])(park|parque|parco|parc|parkı|парк)([^a-zà-ž]|$)/.test(card.alt);
+  if (parkFigurative) place = 'home';
+  if (!parkFigurative && PLACE_WORDS.some(([re]) => has(t, re))) anchors.push('place');
   const effects: EffectPlacement[] = [];
   const props: PropPlacement[] = [];
 
@@ -351,6 +387,7 @@ export function buildScene(card: CardInfo): SceneResult {
   // شیء: همان که در جمله نام برده شده. جایش را نوع وسیله تعیین می‌کند (propMeta)
   for (const id of longSentence || idiom ? [] : objectsIn(t)) {
     if (id === sHolds) continue;
+    if (!literal(id, card.alt)) continue;
     const meta = propMeta(id);
     // وسیلهٔ نقلیه وسط اتاق معنی ندارد: صحنه بیرون می‌رود
     if (meta.where === 'vehicle' && !OUTDOOR.includes(place)) place = 'street';
@@ -372,6 +409,7 @@ export function buildScene(card: CardInfo): SceneResult {
   for (const [re, id, on] of EFFECT_WORDS) {
     if (!has(t, re)) continue;
     if (effects.some((e) => e.id === id)) continue;
+    if (!literal(id, card.alt)) continue;
     if (on === 'scene') effects.push({ id });
     else effects.push({ id, on: on === 'speaker' ? 0 : 1 });
     anchors.push('effect');
@@ -397,7 +435,7 @@ export function buildScene(card: CardInfo): SceneResult {
   const hasHero = props.some((p) => p.hero);
   const sport = /sport|exercise|fitness/i.test(card.topic || '') || has(t, /\b(football|soccer|tennis|referee|goal|score|stadium)\b/);
   // فقط نشانه‌هایی از واژه‌های دقیق خودِ جمله؛ نشانهٔ «موضوع کارت» دیگر جای خالی را پر نمی‌کند
-  const items = symbolsFor(raw, 3, { strongOnly: true, sport }).filter((id) => !shown.has(id)).slice(0, hasHero ? 1 : 2);
+  const items = symbolsFor(raw, 3, { strongOnly: true, sport }).filter((id) => !shown.has(id) && literal(id, card.alt)).slice(0, hasHero ? 1 : 2);
   if (items.some((id) => !ABSTRACT_SYMBOLS.has(id))) anchors.push('symbol');
 
   // دروازهٔ ربط: صحنه فقط وقتی که چیزی دیدنی از خودِ جمله در آن باشد.

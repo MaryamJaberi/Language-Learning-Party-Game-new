@@ -10,7 +10,7 @@ const TABLE = `
 contract: contract sign signature agreement clause terms lease deal
 handshake: agree agreed shake compromise partner settle cooperate welcome introduce
 stamp: stamp official approve approval permit licence license visa certify authority municipality council
-scale: legal law lawyer court judge fair unfair right rights claim liable liability dispute justice proceeding sue
+scale: legal law lawyer court judge rights claim liable liability dispute justice proceeding sue
 padlock: password authentication two-factor secure security lock locked private privacy confidential pin access
 wifi: wifi internet online offline signal network router
 printer: print printer scan copy photocopy
