@@ -2159,14 +2159,15 @@
  "c_my_stomach_hurts": {
   "kind": "scene",
   "idea": "the speaker's stomach hurts",
-  "moment": "In the living room Mia sits curled on the sofa holding her tummy with a pained face while Leila kneels beside her and gently puts a hand on her back",
+  "moment": "In the living room Mia sits on the sofa bent forward with both arms wrapped tightly around her tummy and her eyes squeezed shut in pain, while Leila kneels beside her with a worried, concerned face and a hand on her back",
   "show": [
-   "Mia with both hands on her tummy and a pained face",
-   "Leila kneeling beside her",
+   "Mia bent forward with both arms wrapped around her tummy, eyes squeezed shut",
+   "Leila kneeling with a worried concerned face (not smiling)",
    "sofa"
   ],
   "hook": "both of Mia's hands pressed on her tummy",
   "avoid": [
+   "smiling faces",
    "a hurt foot or head",
    "blood",
    "medicine bottles with text"
