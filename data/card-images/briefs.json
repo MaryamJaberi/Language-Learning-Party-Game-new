@@ -1975,5 +1975,165 @@
    "omid",
    "sam"
   ]
+ },
+ "c_open_the_door": {
+  "kind": "scene",
+  "idea": "someone asks another person to open the door",
+  "moment": "Sam stands at the closed front door with both arms full of heavy grocery bags and nods toward the door handle; Timo runs toward the door to open it",
+  "show": [
+   "Sam with both arms full of grocery bags",
+   "closed door with handle",
+   "Timo reaching for the handle"
+  ],
+  "hook": "Sam's full arms and the nod toward the handle",
+  "avoid": [
+   "keys",
+   "a doorbell close-up",
+   "text"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ]
+ },
+ "c_good_evening": {
+  "kind": "scene",
+  "idea": "a polite greeting used in the evening",
+  "moment": "At dusk with a pink-orange sky and street lamps just turning on, Zara arrives at Rosa's front door holding a small cake; Rosa opens the door smiling and waving hello",
+  "show": [
+   "evening sky with street lamps on",
+   "Zara arriving with a cake",
+   "Rosa at the open door waving"
+  ],
+  "hook": "the street lamps just lighting up behind the greeting",
+  "avoid": [
+   "bright daytime sun",
+   "pyjamas or bed",
+   "night stars only"
+  ],
+  "cast": [
+   "zara",
+   "rosa"
+  ]
+ },
+ "c_where_is_the_exit": {
+  "kind": "scene",
+  "idea": "someone cannot find the way out and asks",
+  "moment": "Inside a big car park full of identical rows of cars, Nika turns in a circle holding her car keys, looking lost; a green running-man exit sign glows far away in a corner",
+  "show": [
+   "rows of identical cars",
+   "Nika turning around with keys, looking lost",
+   "distant green running-man exit sign"
+  ],
+  "hook": "Nika spinning around among identical car rows",
+  "avoid": [
+   "a shopping centre",
+   "Rosa or Adam",
+   "letters on signs"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_i_missed_my_bus": {
+  "kind": "scene",
+  "idea": "the speaker arrived too late and the bus already left",
+  "moment": "Adam runs to the bus stop with his backpack bouncing, one arm outstretched, just as the bus pulls away into the distance leaving a little puff of exhaust",
+  "show": [
+   "Adam running, arm outstretched",
+   "bus driving away",
+   "empty bus stop"
+  ],
+  "hook": "the bus leaving just out of reach of Adam's hand",
+  "avoid": [
+   "a train",
+   "Adam sitting calmly",
+   "text or numbers on the bus"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_the_ticket_is_too_expensive": {
+  "kind": "scene",
+  "idea": "the price of the ticket is more than the speaker wants to pay",
+  "moment": "At a train station ticket machine Rosa looks into her nearly empty purse with shocked eyebrows, while Mia beside her tugs her sleeve; the machine screen shows a huge pile of coin symbols",
+  "show": [
+   "ticket machine",
+   "screen with a big pile of coin symbols",
+   "Rosa looking shocked into her nearly empty purse",
+   "Mia beside her"
+  ],
+  "hook": "the big pile of coins on the screen next to the almost empty purse",
+  "avoid": [
+   "numbers or prices",
+   "a shop till",
+   "text"
+  ],
+  "cast": [
+   "rosa",
+   "mia"
+  ]
+ },
+ "c_the_market_is_open": {
+  "kind": "scene",
+  "idea": "the market has opened and people can shop now",
+  "moment": "Early morning at a Dutch outdoor market, Omid rolls up the awning of his fruit stall and opens his arms welcomingly as Leila arrives with an empty shopping basket",
+  "show": [
+   "outdoor market stalls with fruit and vegetables",
+   "Omid opening his stall with welcoming arms",
+   "Leila arriving with an empty basket"
+  ],
+  "hook": "Omid's welcoming open arms at his freshly opened stall",
+  "avoid": [
+   "closed shutters",
+   "a supermarket inside",
+   "signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ]
+ },
+ "c_i_drink_milk": {
+  "kind": "scene",
+  "idea": "the speaker drinks milk (habit)",
+  "moment": "At the breakfast table Timo drinks a big glass of milk with a white milk moustache on his upper lip, while Leila pours more milk from a jug",
+  "show": [
+   "glass of milk",
+   "Timo's white milk moustache",
+   "Leila pouring from a milk jug"
+  ],
+  "hook": "Timo's white milk moustache",
+  "avoid": [
+   "coffee",
+   "juice",
+   "cereal box with text"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ]
+ },
+ "c_i_am_a_nurse": {
+  "kind": "scene",
+  "idea": "the speaker's job is nurse",
+  "moment": "In a bright hospital room Nika in light blue nurse scrubs with a stethoscope around her neck gently puts a bandage on the arm of a smiling Yusuf sitting on the bed",
+  "show": [
+   "Nika in nurse scrubs with stethoscope",
+   "bandage on Yusuf's arm",
+   "hospital bed"
+  ],
+  "hook": "the stethoscope and scrubs while she cares for a patient",
+  "avoid": [
+   "blood",
+   "syringes",
+   "a doctor's white coat",
+   "text"
+  ],
+  "cast": [
+   "nika",
+   "yusuf"
+  ]
  }
 }
