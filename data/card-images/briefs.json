@@ -1810,5 +1810,170 @@
    "nika",
    "zara"
   ]
+ },
+ "c_my_laptop_is_not_charging": {
+  "kind": "scene",
+  "idea": "the laptop does not get power even though it is plugged in",
+  "moment": "At a desk Adam frowns at his open laptop whose screen shows a red empty-battery symbol; he wiggles the plugged-in charger cable while Sam leans over to look",
+  "show": [
+   "laptop with a red empty battery symbol",
+   "charger cable plugged into the wall",
+   "Adam wiggling the cable",
+   "Sam leaning in"
+  ],
+  "hook": "the red empty-battery symbol despite the plugged-in cable",
+  "avoid": [
+   "phone",
+   "text or numbers on screen",
+   "a broken smashed laptop"
+  ],
+  "cast": [
+   "adam",
+   "sam"
+  ]
+ },
+ "c_i_have_a_bicycle": {
+  "kind": "scene",
+  "idea": "the speaker owns a bicycle",
+  "moment": "In front of a Dutch house Rona proudly rings the bell of her own bicycle, one hand on the handlebar, showing it to Timo who looks at it with admiration",
+  "show": [
+   "a classic Dutch bicycle",
+   "Rona holding the handlebar and ringing the bell",
+   "Timo admiring it"
+  ],
+  "hook": "Rona proudly ringing the bell of her bike",
+  "avoid": [
+   "a car",
+   "a motorbike",
+   "Rona riding fast in traffic"
+  ],
+  "cast": [
+   "rona",
+   "timo"
+  ]
+ },
+ "c_the_children_are_playing": {
+  "kind": "scene",
+  "idea": "several children are busy playing together",
+  "moment": "In a park Timo, Mia and Rona play tag around a tree, laughing, while Omid watches from a bench with a smile",
+  "show": [
+   "three children running and laughing",
+   "a tree they run around",
+   "Omid on a bench watching"
+  ],
+  "hook": "the children mid-run chasing each other",
+  "avoid": [
+   "school classroom",
+   "adults playing",
+   "a football match with a referee"
+  ],
+  "cast": [
+   "timo",
+   "mia",
+   "rona",
+   "omid"
+  ]
+ },
+ "c_i_need_a_map": {
+  "kind": "scene",
+  "idea": "the speaker is lost and needs a map to find the way",
+  "moment": "At a crossroads with signposts pointing in many directions, Sam scratches his head while Leila turns her phone this way and that; Sam points at a map stand in a tourist shop window",
+  "show": [
+   "crossroads with blank signposts in many directions",
+   "Sam scratching his head",
+   "folded paper map in a shop window"
+  ],
+  "hook": "the folded paper map Sam points at while looking lost",
+  "avoid": [
+   "letters on signs",
+   "a car GPS",
+   "text"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_the_soup_is_hot": {
+  "kind": "scene",
+  "idea": "the soup is too hot to eat yet",
+  "moment": "At the kitchen table Timo blows on a spoonful of steaming soup, cheeks puffed, while Rosa beside him also blows gently on her bowl",
+  "show": [
+   "steaming bowl of soup",
+   "Timo blowing on the spoon with puffed cheeks",
+   "steam rising"
+  ],
+  "hook": "Timo's puffed cheeks blowing on the steaming spoon",
+  "avoid": [
+   "a thermometer",
+   "ice",
+   "a restaurant waiter"
+  ],
+  "cast": [
+   "timo",
+   "rosa"
+  ]
+ },
+ "c_please_wait": {
+  "kind": "scene",
+  "idea": "someone politely asks another person to wait a moment",
+  "moment": "At the front door Leila, still putting on one shoe, raises one hand toward Timo who is already outside pulling at her sleeve, signalling him to wait",
+  "show": [
+   "Leila putting on one shoe",
+   "her raised palm toward Timo",
+   "Timo impatient at the open door"
+  ],
+  "hook": "Leila's raised 'wait' hand while half-dressed to go out",
+  "avoid": [
+   "a clock with numbers",
+   "a queue in a shop",
+   "text"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ]
+ },
+ "c_the_apple_is_red": {
+  "kind": "scene",
+  "idea": "the apple's colour is red",
+  "moment": "In a kitchen Rosa holds up a shiny bright red apple next to a green one and shows the red one to Mia, who points at it",
+  "show": [
+   "one shiny bright red apple held up",
+   "a green apple beside it for contrast",
+   "Mia pointing at the red apple"
+  ],
+  "hook": "the bright red apple held next to a green one",
+  "avoid": [
+   "a cut apple",
+   "other fruit colours dominating",
+   "text"
+  ],
+  "cast": [
+   "rosa",
+   "mia"
+  ]
+ },
+ "c_my_foot_hurts": {
+  "kind": "scene",
+  "idea": "the speaker has pain in the foot",
+  "moment": "On a park path Omid hops on one leg, holding his other foot with both hands and wincing, a small stone lying on the path where he stepped; Sam rushes over to help",
+  "show": [
+   "Omid hopping on one leg",
+   "holding his foot",
+   "wince on his face",
+   "small stone on the path",
+   "Sam coming to help"
+  ],
+  "hook": "Omid hopping on one leg clutching his foot",
+  "avoid": [
+   "blood",
+   "a hospital",
+   "a broken bone"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ]
  }
 }
