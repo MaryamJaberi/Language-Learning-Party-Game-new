@@ -2135,5 +2135,162 @@
    "nika",
    "yusuf"
   ]
+ },
+ "c_where_is_the_post_office": {
+  "kind": "scene",
+  "idea": "the speaker is asking where the post office is",
+  "moment": "On a Dutch street corner Zara holds a small parcel and looks around puzzled, while Omid points down the street toward a building with a red mailbox and a small post-horn symbol",
+  "show": [
+   "Zara holding a parcel with a puzzled look",
+   "Omid pointing along the street",
+   "a red mailbox in front of a small post office building"
+  ],
+  "hook": "Zara's parcel and her searching look next to Omid's pointing arm",
+  "avoid": [
+   "text on the building",
+   "a map with writing",
+   "a supermarket"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ]
+ },
+ "c_my_stomach_hurts": {
+  "kind": "scene",
+  "idea": "the speaker's stomach hurts",
+  "moment": "In the living room Mia sits curled on the sofa holding her tummy with a pained face while Leila kneels beside her and gently puts a hand on her back",
+  "show": [
+   "Mia with both hands on her tummy and a pained face",
+   "Leila kneeling beside her",
+   "sofa"
+  ],
+  "hook": "both of Mia's hands pressed on her tummy",
+  "avoid": [
+   "a hurt foot or head",
+   "blood",
+   "medicine bottles with text"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ]
+ },
+ "c_call_a_doctor": {
+  "kind": "scene",
+  "idea": "someone needs a doctor urgently and the speaker asks to call one",
+  "moment": "In a living room Yusuf sits pale and dizzy in an armchair holding his chest while Rona urgently holds up a phone and looks at the viewer",
+  "show": [
+   "Yusuf pale and weak in an armchair",
+   "Rona holding up a phone with an urgent face",
+   "a small stethoscope symbol on the phone screen"
+  ],
+  "hook": "Rona's raised phone with an urgent face next to the weak Yusuf",
+  "avoid": [
+   "an ambulance",
+   "blood",
+   "text"
+  ],
+  "cast": [
+   "rona",
+   "yusuf"
+  ]
+ },
+ "c_tomorrow_is_tuesday": {
+  "kind": "scene",
+  "idea": "tomorrow is Tuesday, the day after today",
+  "moment": "Timo stands at a wall calendar and puts a big star sticker on the next day's square, a day after a square already crossed out, while Sam watches smiling and holds a school bag",
+  "show": [
+   "Timo placing a star sticker on the next square",
+   "the previous square crossed out",
+   "Sam holding a school bag"
+  ],
+  "hook": "the star on the square right after the crossed-out one",
+  "avoid": [
+   "numbers or letters on the calendar",
+   "a clock",
+   "text"
+  ],
+  "cast": [
+   "timo",
+   "sam"
+  ]
+ },
+ "c_i_work_in_a_hospital": {
+  "kind": "scene",
+  "idea": "the speaker works in a hospital",
+  "moment": "Early morning outside a Dutch hospital entrance Sam in light green scrubs with a lunchbox in hand walks in through the glass doors with a relaxed smile as a hospital building with a red cross symbol stands behind him",
+  "show": [
+   "hospital building with a red cross symbol",
+   "Sam in scrubs carrying a lunchbox",
+   "glass entrance doors"
+  ],
+  "hook": "Sam walking to work in scrubs with his lunchbox in front of the big hospital",
+  "avoid": [
+   "a patient in bed",
+   "a doctor's white coat",
+   "text"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_i_live_near_the_sea": {
+  "kind": "scene",
+  "idea": "the speaker's home is close to the sea",
+  "moment": "Adam stands on the small balcony of his house holding a coffee and looks out; in the view behind the roofs the blue sea and a sailboat are visible a short way away",
+  "show": [
+   "small house with balcony",
+   "the sea and a sailboat close behind the roofs",
+   "Adam with a cup"
+  ],
+  "hook": "the sea visible right behind the rooftops from his balcony",
+  "avoid": [
+   "a beach holiday crowd",
+   "text",
+   "a ship name"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_this_pencil_is_yellow": {
+  "kind": "scene",
+  "idea": "the pencil in the speaker's hand is yellow",
+  "moment": "At a desk Mia proudly holds up one bright yellow pencil in front of her face while a few pencils of other colors lie on the desk and Leila smiles beside her",
+  "show": [
+   "Mia holding a bright yellow pencil",
+   "pencils of other colors on the desk",
+   "Leila smiling"
+  ],
+  "hook": "one yellow pencil held up against the other colors",
+  "avoid": [
+   "text on pencils",
+   "a yellow pencil case",
+   "numbers"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ]
+ },
+ "c_i_am_hungry": {
+  "kind": "scene",
+  "idea": "the speaker is hungry",
+  "moment": "In the kitchen Timo holds his tummy with a hopeful face, an empty plate and fork in front of him, while the fridge door stands open behind him showing a lit shelf",
+  "show": [
+   "Timo holding his tummy",
+   "an empty plate on the table",
+   "open fridge with light"
+  ],
+  "hook": "Timo's empty plate and hopeful look next to the open fridge",
+  "avoid": [
+   "a hurt face",
+   "food already on the plate",
+   "text"
+  ],
+  "cast": [
+   "timo"
+  ]
  }
 }
