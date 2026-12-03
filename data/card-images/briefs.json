@@ -2610,19 +2610,40 @@
  "c_i_am_cold": {
   "kind": "scene",
   "idea": "the speaker is cold",
-  "moment": "On a winter street Mia stands shivering with her arms wrapped around herself and her teeth chattering; her cheeks and nose are red and small snowflakes fall",
+  "moment": "On a snowy winter street Mia, in only her yellow dress, stands shivering with her arms wrapped around herself, teeth chattering, red nose; Leila kneels beside her and wraps her own thick turquoise scarf around Mia's neck with a caring smile",
   "show": [
    "Mia shivering with arms wrapped around herself",
-   "snowflakes",
-   "red cheeks and nose"
+   "falling snowflakes",
+   "Leila wrapping her own scarf around Mia's neck",
+   "Leila's bare neck where the scarf was"
   ],
-  "hook": "Mia's chattering, shivering pose in the falling snow",
+  "hook": "Leila's scarf going from her own neck onto shivering Mia",
   "avoid": [
    "text",
    "a warm coat on Mia"
   ],
   "cast": [
-   "mia"
-  ]
+   "mia",
+   "leila"
+  ],
+  "reply": "Here, take my scarf.",
+  "reply_show": "Leila takes the scarf off her own neck and wraps it around Mia",
+  "reply_tr": {
+   "nl": "Hier, neem mijn sjaal.",
+   "de": "Hier, nimm meinen Schal.",
+   "fr": "Tiens, prends mon écharpe.",
+   "es": "Toma, ponte mi bufanda.",
+   "it": "Tieni, prendi la mia sciarpa.",
+   "pt": "Toma, leva o meu cachecol.",
+   "tr": "Al, atkımı tak.",
+   "pl": "Masz, weź mój szalik.",
+   "uk": "Ось, візьми мій шарф.",
+   "ar": "خذي، هذا وشاحي.",
+   "fa": "بیا، شال‌گردنِ من رو بگیر.",
+   "hi": "लो, मेरा मफ़लर ले लो।",
+   "zh": "给，戴上我的围巾。",
+   "ja": "はい、私のマフラーをどうぞ。",
+   "ko": "자, 내 목도리 해."
+  }
  }
 }
