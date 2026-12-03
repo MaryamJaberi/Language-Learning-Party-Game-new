@@ -3293,5 +3293,326 @@
    }
   ],
   "reply_show": "Timo's need is the empty upside-down pencil case and worried look; Rona's line is the blue pen she holds out to him"
+ },
+ "c_i_am_tired": {
+  "kind": "scene",
+  "idea": "a tired boy says he is tired, his mother sends him to bed and he agrees he needs sleep",
+  "moment": "In the evening in the living room Timo sits on the sofa in pyjamas with a big open-mouth yawn, rubbing one eye, his head drooping; Leila stands beside him pointing towards the open bedroom door where his bed and pillow are waiting; Timo is already getting up and shuffling towards the bed, hugging a pillow",
+  "show": [
+   "Timo in pyjamas yawning and rubbing his eye",
+   "Leila pointing to the open bedroom door",
+   "the bed with a pillow visible through the door",
+   "dark window with a moon"
+  ],
+  "hook": "the huge yawn next to the bed waiting through the open door",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "a clock with numbers",
+   "Timo already asleep"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "I am tired.",
+    "id": "c_i_am_tired"
+   },
+   {
+    "by": "leila",
+    "text": "Go to bed, Timo.",
+    "tr": {
+     "nl": "Ga naar bed, Timo.",
+     "de": "Geh ins Bett, Timo.",
+     "fr": "Va au lit, Timo.",
+     "es": "Vete a la cama, Timo.",
+     "it": "Vai a letto, Timo.",
+     "pt": "Vai para a cama, Timo.",
+     "tr": "Hadi yatağa, Timo.",
+     "pl": "Idź do łóżka, Timo.",
+     "uk": "Іди спати, Тімо.",
+     "ar": "اذهب إلى السرير يا تيمو.",
+     "fa": "برو بخواب، تیمو.",
+     "hi": "सोने जाओ, टिमो।",
+     "zh": "去睡觉吧，蒂莫。",
+     "ja": "もう寝なさい、ティモ。",
+     "ko": "이제 자러 가, 티모."
+    }
+   },
+   {
+    "by": "timo",
+    "text": "I need to sleep",
+    "id": "c_i_need_to_sleep"
+   }
+  ],
+  "reply_show": "Timo's tiredness is his big yawn and drooping head; Leila's line is her finger pointing to the bed through the open door; Timo's need to sleep is him hugging a pillow and shuffling towards the bed"
+ },
+ "c_im_thirsty": {
+  "kind": "scene",
+  "idea": "a hot, sweaty boy is thirsty after football and his mother hands him a glass of water",
+  "moment": "In the kitchen on a hot day Timo has just come in from playing football, red-faced and sweaty, a football under one arm, his tongue slightly out and one hand on his dry throat; Leila turns from the tap and holds out a big glass of cold water to him; Timo reaches for it eagerly",
+  "show": [
+   "Timo red-faced and sweaty with a football under his arm",
+   "Timo's hand on his throat",
+   "Leila holding out a full glass of water",
+   "the kitchen tap"
+  ],
+  "hook": "the full glass of water held out to the hot, sweaty boy",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "juice",
+   "soda",
+   "other drinks"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "I'm thirsty",
+    "id": "c_im_thirsty"
+   },
+   {
+    "by": "timo",
+    "text": "I need water.",
+    "id": "c_i_need_water"
+   },
+   {
+    "by": "leila",
+    "text": "Here you are.",
+    "tr": {
+     "nl": "Alsjeblieft.",
+     "de": "Bitte schön.",
+     "fr": "Tiens.",
+     "es": "Aquí tienes.",
+     "it": "Ecco qua.",
+     "pt": "Aqui está.",
+     "tr": "Buyrun.",
+     "pl": "Proszę.",
+     "uk": "Ось, тримай.",
+     "ar": "تفضّل.",
+     "fa": "بفرما.",
+     "hi": "यह लो।",
+     "zh": "给你。",
+     "ja": "はい、どうぞ。",
+     "ko": "여기 있어."
+    }
+   }
+  ],
+  "reply_show": "Timo's thirst is his sweaty red face and hand on his throat; his need for water is his eager reach towards the glass; Leila's answer is the glass of water she holds out"
+ },
+ "c_i_need_a_ticket": {
+  "kind": "scene",
+  "idea": "a traveller asks for a train ticket at the station counter and gets one",
+  "moment": "At a train station ticket window Adam stands with a backpack, holding out his bank card; behind the window Omid, in a railway uniform, slides a small paper ticket towards him through the gap; a train waits on the platform behind Adam",
+  "show": [
+   "Adam with a backpack at the ticket window",
+   "Omid in a railway uniform behind the window",
+   "a small blank paper ticket being slid out",
+   "a train in the background"
+  ],
+  "hook": "the small ticket sliding out through the window gap",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers on the ticket",
+   "departure boards with writing",
+   "signs with letters"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ],
+  "reply": "Here is your ticket.",
+  "reply_show": "Omid slides the paper ticket out to Adam with a friendly smile",
+  "reply_tr": {
+   "nl": "Hier is je kaartje.",
+   "de": "Hier ist Ihre Fahrkarte.",
+   "fr": "Voici votre billet.",
+   "es": "Aquí tiene su billete.",
+   "it": "Ecco il suo biglietto.",
+   "pt": "Aqui está o seu bilhete.",
+   "tr": "Buyurun, biletiniz.",
+   "pl": "Oto pana bilet.",
+   "uk": "Ось ваш квиток.",
+   "ar": "تفضّل تذكرتك.",
+   "fa": "این بلیت شما.",
+   "hi": "यह रहा आपका टिकट।",
+   "zh": "这是您的票。",
+   "ja": "こちらが切符です。",
+   "ko": "여기 표 있습니다."
+  }
+ },
+ "c_where_is_the_supermarket": {
+  "kind": "scene",
+  "idea": "someone asks the way to the supermarket and an old man points to it",
+  "moment": "On a Dutch street Nika holds up an empty shopping bag and an empty hand with a questioning shrug, looking around; Yusuf, walking with a cane, stops and points his arm down the street to a supermarket with shopping trolleys outside and crates of fruit and vegetables in the window",
+  "show": [
+   "Nika with an empty shopping bag and a questioning shrug",
+   "Yusuf pointing down the street",
+   "a supermarket with shopping trolleys and fruit crates in the window"
+  ],
+  "hook": "the empty shopping bag and the pointing arm leading to the trolleys",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "shop signs with letters",
+   "price tags",
+   "a map"
+  ],
+  "cast": [
+   "nika",
+   "yusuf"
+  ],
+  "reply": "It is over there.",
+  "reply_show": "Yusuf points his whole arm to the supermarket down the street",
+  "reply_tr": {
+   "nl": "Het is daar.",
+   "de": "Er ist da drüben.",
+   "fr": "Il est là-bas.",
+   "es": "Está allí.",
+   "it": "È laggiù.",
+   "pt": "Fica ali.",
+   "tr": "Şurada.",
+   "pl": "Jest tam.",
+   "uk": "Він он там.",
+   "ar": "إنه هناك.",
+   "fa": "اونجاست.",
+   "hi": "वह वहाँ है।",
+   "zh": "在那边。",
+   "ja": "あそこですよ。",
+   "ko": "저기 있어요."
+  }
+ },
+ "c_i_love_you": {
+  "kind": "scene",
+  "idea": "a girl tells her mother she loves her and the mother says it back",
+  "moment": "In the living room Mia runs into Leila's arms and hugs her tightly around the waist, holding up a crayon drawing of a big red heart; Leila kneels down, hugs her back with closed happy eyes and a soft smile",
+  "show": [
+   "Mia hugging Leila tightly",
+   "a child's crayon drawing of a red heart in Mia's hand",
+   "Leila kneeling and hugging back"
+  ],
+  "hook": "the crayon heart drawing held up during the hug",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "romantic couple",
+   "floating hearts in the air",
+   "writing on the drawing"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ],
+  "reply": "I love you too.",
+  "reply_show": "Leila kneels and hugs Mia back with closed happy eyes",
+  "reply_tr": {
+   "nl": "Ik hou ook van jou.",
+   "de": "Ich liebe dich auch.",
+   "fr": "Moi aussi, je t'aime.",
+   "es": "Yo también te quiero.",
+   "it": "Ti voglio bene anch'io.",
+   "pt": "Eu também te amo.",
+   "tr": "Ben de seni seviyorum.",
+   "pl": "Ja też cię kocham.",
+   "uk": "Я теж тебе люблю.",
+   "ar": "وأنا أحبك أيضًا.",
+   "fa": "منم دوستت دارم.",
+   "hi": "मैं भी तुमसे प्यार करती हूँ।",
+   "zh": "我也爱你。",
+   "ja": "私も大好きよ。",
+   "ko": "나도 사랑해."
+  }
+ },
+ "c_i_spend_too_much_on_coffee": {
+  "kind": "scene",
+  "idea": "a young man sees that buying coffee every day costs him too much money",
+  "moment": "At his kitchen table Adam holds up an empty open wallet with a shocked, guilty face; in front of him a tall tower of many empty takeaway coffee cups and a small pile of receipts with no writing; one more fresh coffee cup in his other hand",
+  "show": [
+   "Adam with an empty open wallet and a guilty face",
+   "a tall stack of empty takeaway coffee cups",
+   "a fresh coffee cup in his other hand"
+  ],
+  "hook": "the tall tower of empty coffee cups next to the empty wallet",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "price tags",
+   "logos on the cups",
+   "money flying"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_the_traffic_was_terrible_this_morning": {
+  "kind": "scene",
+  "idea": "a man arrives at work late and stressed because of a very bad traffic jam this morning",
+  "moment": "Sam rushes into the office in the morning, tie crooked, hair messy, holding car keys and a briefcase, wiping his forehead with a tired, annoyed face; a big thought cloud above him shows a long line of cars stuck bumper to bumper on a road with himself in one car, honking",
+  "show": [
+   "Sam rushing in with car keys, briefcase and a crooked tie",
+   "thought cloud of a long traffic jam with Sam in one car",
+   "morning sun through the office window"
+  ],
+  "hook": "the thought cloud of the endless line of stuck cars",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "clocks with numbers",
+   "number plates with letters",
+   "road signs with writing"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_can_you_recommend_a_good_restaurant": {
+  "kind": "scene",
+  "idea": "a hotel guest asks for a good restaurant and the receptionist recommends one",
+  "moment": "At a small hotel reception desk in the evening Rosa, with a suitcase beside her, leans in with a hungry hopeful face, hand on her tummy; behind the desk Omid smiles, gives a thumbs up and points out of the door, and a thought cloud above him shows a cosy pizza restaurant with a steaming pizza on a table",
+  "show": [
+   "Rosa at a hotel desk with a suitcase, hand on her tummy",
+   "Omid behind the desk giving a thumbs up and pointing to the door",
+   "thought cloud of a cosy pizza restaurant with a steaming pizza"
+  ],
+  "hook": "Omid's thumbs up under the thought cloud of the pizza restaurant",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "menus with writing",
+   "restaurant signs with letters",
+   "a map"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "reply": "Try the pizza place. It is very good.",
+  "reply_show": "Omid gives a thumbs up and a thought cloud above him shows the cosy pizza restaurant",
+  "reply_tr": {
+   "nl": "Probeer de pizzeria. Die is heel goed.",
+   "de": "Probieren Sie die Pizzeria. Sie ist sehr gut.",
+   "fr": "Essayez la pizzeria. Elle est très bonne.",
+   "es": "Pruebe la pizzería. Es muy buena.",
+   "it": "Provi la pizzeria. È molto buona.",
+   "pt": "Experimente a pizzaria. É muito boa.",
+   "tr": "Pizzacıyı deneyin. Çok iyi.",
+   "pl": "Proszę spróbować pizzerii. Jest bardzo dobra.",
+   "uk": "Спробуйте піцерію. Вона дуже хороша.",
+   "ar": "جرّب مطعم البيتزا. إنه جيد جدًا.",
+   "fa": "پیتزافروشی رو امتحان کنید. خیلی خوبه.",
+   "hi": "पिज़्ज़ा वाली जगह आज़माइए। बहुत अच्छी है।",
+   "zh": "试试那家披萨店，很好吃。",
+   "ja": "ピザ屋さんがいいですよ。とてもおいしいです。",
+   "ko": "피자집에 가 보세요. 아주 좋아요."
+  }
  }
 }
