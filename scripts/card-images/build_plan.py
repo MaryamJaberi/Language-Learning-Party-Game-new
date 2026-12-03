@@ -3,7 +3,7 @@ Run: python3 scripts/card-images/build_plan.py
 Images are keyed by conceptId, so one image serves every language of that card."""
 import json, hashlib, re, os, glob, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from briefs import load_briefs, brief_prompt, aspect_for, check_brief
+from briefs import load_briefs, brief_prompt, aspect_for, check_brief, apply_groups
 
 # سبک ثابت همهٔ تصویرهای «دور»: چهره‌ها باید در همهٔ کارت‌ها یکی باشند (درخواست مریم، آذر ۱۴۰۵)
 FACE = ("Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white "
@@ -184,7 +184,7 @@ def main():
         (extra_d if key.startswith("d_") else extra_p).append(row)
     plan = extra_d + plan + extra_p
     # داوری و ساختِ دوباره (ایجنت تصویرسازی) هم از نقشهٔ قبلی می‌ماند
-    KEEP = ("review", "redoMediaId", "redoReview", "redoDone")
+    KEEP = ("review", "redoMediaId", "redoReview", "redoDone", "size")
     for row in plan:
         prev = old.get(row["conceptId"], {})
         for k in KEEP:
@@ -234,6 +234,7 @@ def main():
                 row["status"] = "skip"; row["skipReason"] = sc["none"]
             elif row["status"] == "skip":
                 row["status"] = "todo"
+    apply_groups(plan, briefs)
     if errors:
         print("brief problems:\n  " + "\n  ".join(errors))
     os.makedirs(os.path.dirname(plan_path), exist_ok=True)
