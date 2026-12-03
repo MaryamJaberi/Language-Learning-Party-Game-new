@@ -2336,15 +2336,16 @@
  "c_i_am_hungry": {
   "kind": "scene",
   "idea": "the speaker is hungry",
-  "moment": "In the kitchen Timo sits at the table holding his tummy, looking at his empty plate, and tells Leila; Leila answers cheerfully, carrying a steaming pot of food to the table",
+  "moment": "In the kitchen Timo sits at the table with a fork and spoon held upright in his fists, staring eagerly at his empty plate, and tells Leila; Leila answers cheerfully, carrying a steaming pot of food to the table",
   "show": [
-   "Timo holding his tummy at the table",
+   "Timo holding fork and spoon upright at the table, eager face",
    "empty plate in front of him",
    "Leila carrying a steaming pot to the table"
   ],
-  "hook": "Timo's empty plate and hopeful look next to the open fridge",
+  "hook": "the empty plate with fork and spoon ready and Timo's eager eyes on the steaming pot",
   "avoid": [
-   "a hurt face",
+   "holding the stomach in pain",
+   "a hurt or sick face",
    "food already on the plate",
    "text"
   ],
