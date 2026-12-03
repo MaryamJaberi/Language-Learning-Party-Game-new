@@ -11,7 +11,36 @@ import { loadScene } from '../src/visual/sceneStore';
  * ترتیب: اول تصویر Canva؛ تا وقتی تصویر Canva کارت ساخته نشده، صحنهٔ موقت دنیای تصویری با کد (src/visual).
  * اگر هیچ‌کدام نبود، چیزی نشان داده نمی‌شود و خطایی هم پیش نمی‌آید.
  */
-type Manifest = Record<string, { file: string; character?: string; w?: number; h?: number }>;
+/** خط گفت‌وگوی کارت (مریم، آذر ۱۴۰۵: «کارت‌هایی که دو آدم توشن یک جواب هم داشته باشند»). */
+export interface DialogueLine { by: string; id?: string; t: Record<string, string> }
+type Manifest = Record<string, { file: string; character?: string; w?: number; h?: number; dialogue?: DialogueLine[] }>;
+
+const PET_NAMES: Record<string, string> = { pepper: 'Pepper', biscuit: 'Biscuit', coco: 'Coco' };
+
+/** متن خط به زبان کارت؛ en-GB/en-US از en هم کمک می‌گیرند. */
+export function lineText(line: DialogueLine, lang?: string): string | undefined {
+  if (!lang) return undefined;
+  return line.t[lang] || line.t[lang.split('-')[0]] || undefined;
+}
+
+/**
+ * گفت‌وگوی زیر تصویر، به زبانی که بازیکن یاد می‌گیرد. خطِ خودِ کارت خالی (…) می‌ماند تا جواب لو نرود؛
+ * اگر یکی از خط‌های دیگر به این زبان ترجمه نداشته باشد، کل گفت‌وگو نشان داده نمی‌شود (نیمه‌کاره گیج می‌کند).
+ */
+export function CardDialogue({ lines, ownId, lang }: { lines: DialogueLine[]; ownId?: string; lang?: string }) {
+  const rows = lines.map((l) => ({ l, own: !!l.id && l.id === ownId, text: lineText(l, lang) }));
+  if (rows.length < 2 || rows.some((r) => !r.own && !r.text)) return null;
+  return (
+    <div data-testid="card-dialogue" lang={lang} className="card-dialogue mx-auto mb-2 w-full max-w-md space-y-0.5 px-2 text-sm text-[var(--ink)]">
+      {rows.map(({ l, own, text }, i) => (
+        <p key={i} dir="auto" className="leading-snug">
+          <span className="font-bold text-[var(--lapis)]">{PET_NAMES[l.by] || l.by.charAt(0).toUpperCase() + l.by.slice(1)}: </span>
+          {own ? <span aria-label="?" className="tracking-widest text-[var(--muted,inherit)] opacity-60">…</span> : text}
+        </p>
+      ))}
+    </div>
+  );
+}
 
 let manifestPromise: Promise<Manifest> | null = null;
 function loadManifest(): Promise<Manifest> {
@@ -68,6 +97,7 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
   const [ratio, setRatio] = useState('3 / 4');
   const [hasScene, setHasScene] = useState<boolean | null>(null);
   const [failed, setFailed] = useState(false);
+  const [dialogue, setDialogue] = useState<{ lines: DialogueLine[]; own: string } | null>(null);
   const key = card ? `${card.id}|${card.conceptId}|${card.targetLanguage}|${card.targetText}` : '';
   // کارت‌های الگو با id، بقیه با conceptId
   const sceneKey = card?.id?.startsWith('pat_') ? card.id : card?.conceptId;
@@ -77,12 +107,13 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
     setSrc(null);
     setFailed(false);
     setHasScene(null);
+    setDialogue(null);
     if (!card) return;
     loadManifest()
       .then(async (m) => {
         const cid = sceneKey && m[sceneKey] ? sceneKey : await resolveConceptId(card, m);
         if (!alive) return;
-        if (cid) { const e = m[cid]; setRatio(e.w && e.h ? `${e.w} / ${e.h}` : '3 / 4'); setSrc(getContentBaseUrl() + 'data/card-images/' + e.file); setHasScene(false); return; }
+        if (cid) { const e = m[cid]; if (e.dialogue) setDialogue({ lines: e.dialogue, own: cid }); setRatio(e.w && e.h ? `${e.w} / ${e.h}` : '3 / 4'); setSrc(getContentBaseUrl() + 'data/card-images/' + e.file); setHasScene(false); return; }
         const ok = sceneKey ? await loadScene(sceneKey).then((x) => !!x && !('none' in x)).catch(() => false) : false;
         if (alive) setHasScene(ok);
       })
@@ -96,7 +127,7 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
   if (hasScene && !src) return <CardScene sceneKey={sceneKey} className={className} />;
   if (failed && sceneKey) return <CardScene sceneKey={sceneKey} className={className} />;
   if (!src || failed) return null;
-  return (
+  const img = (
     <img
       src={src}
       alt=""
@@ -107,5 +138,12 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
       className={`card-image block mx-auto rounded-2xl border border-[var(--line)] object-cover shadow-xs ${className}`}
       style={{ aspectRatio: ratio, maxHeight: '28vh', width: 'auto', maxWidth: '100%' }}
     />
+  );
+  if (!dialogue) return img;
+  return (
+    <>
+      {img}
+      <CardDialogue lines={dialogue.lines} ownId={dialogue.own} lang={card?.targetLanguage} />
+    </>
   );
 }

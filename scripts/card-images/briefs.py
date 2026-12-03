@@ -15,7 +15,8 @@
   format   single (یک صحنه) یا contrast (دو نیمه کنار هم: بله/نه، پیش/پس، بیشتر/کمتر)
   reply    (کارت جمله) پاسخ نفر دوم به جمله، به انگلیسی ساده؛ در تصویر با کار و چیزها نشان داده می‌شود، نه با نوشته
   reply_show  آنچه پاسخ را در تصویر دیدنی می‌کند (مثلاً «سام توپ فوتبال را بالا گرفته»)
-  lines    (کارت گفت‌وگو، ۲ تا ۴ خط) [{"by": شخصیت, "text": جمله, "id": conceptId اختیاری}]
+  reply_tr ترجمهٔ پاسخ به زبان‌های بازی {"nl": "...", "fa": "...", ...} تا اپ گفت‌وگو را به زبانِ کارت نشان دهد
+  lines    (کارت گفت‌وگو، ۲ تا ۴ خط؛ خط بی‌id می‌تواند "tr" داشته باشد مثل reply_tr) [{"by": شخصیت, "text": جمله, "id": conceptId اختیاری}]
            خط‌هایی که id دارند کارت‌های دیگر دسته‌اند و همین یک تصویر را می‌گیرند (مریم، آذر ۱۴۰۵:
            «ببین کدوم جمله‌ها رو میشه باهم تو یه مکالمه برد»). بریف روی conceptId خط اول نوشته می‌شود.
 """
@@ -119,6 +120,17 @@ def apply_groups(plan, briefs):
             if l.get("size"): m["size"] = l["size"]
         else:
             m["status"] = "skip"; m["skipReason"] = f"in conversation card {lead}"
+
+
+def dialogue_lines(lead, b, en_of):
+    """Lines of a conversation card for the app: [{"by", "id"?, "en", "tr"?}] or None.
+    en_of(conceptId) gives the English text of a deck card."""
+    if b.get("lines"):
+        return [{k: v for k, v in {"by": l["by"], "id": l.get("id"), "en": l["text"], "tr": l.get("tr")}.items() if v} for l in b["lines"]]
+    if b.get("reply") and len(b.get("cast") or []) >= 2:
+        return [{"by": b["cast"][0], "id": lead, "en": en_of(lead)},
+                {k: v for k, v in {"by": b["cast"][1], "en": b["reply"], "tr": b.get("reply_tr")}.items() if v}]
+    return None
 
 
 def aspect_for(b):

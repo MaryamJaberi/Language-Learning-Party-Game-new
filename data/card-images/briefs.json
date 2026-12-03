@@ -2217,7 +2217,24 @@
    "sam"
   ],
   "reply": "Let's play football tomorrow!",
-  "reply_show": "Sam holds up a football toward Timo with an excited, inviting face"
+  "reply_show": "Sam holds up a football toward Timo with an excited, inviting face",
+  "reply_tr": {
+   "nl": "Zullen we morgen voetballen?",
+   "de": "Lass uns morgen Fußball spielen!",
+   "fr": "Jouons au foot demain !",
+   "es": "¡Juguemos al fútbol mañana!",
+   "it": "Giochiamo a calcio domani!",
+   "pt": "Vamos jogar futebol amanhã!",
+   "tr": "Yarın futbol oynayalım!",
+   "pl": "Zagrajmy jutro w piłkę!",
+   "uk": "Пограймо завтра у футбол!",
+   "ar": "لنلعب كرة القدم غدًا!",
+   "fa": "فردا بریم فوتبال!",
+   "hi": "चलो कल फ़ुटबॉल खेलें!",
+   "zh": "我们明天去踢足球吧！",
+   "ja": "明日サッカーしよう！",
+   "ko": "내일 축구하자!"
+  }
  },
  "c_i_work_in_a_hospital": {
   "kind": "scene",
@@ -2258,7 +2275,24 @@
    "nika"
   ],
   "reply": "Can we go swimming?",
-  "reply_show": "Nika holds up a rolled striped beach towel and points toward the sea"
+  "reply_show": "Nika holds up a rolled striped beach towel and points toward the sea",
+  "reply_tr": {
+   "nl": "Kunnen we gaan zwemmen?",
+   "de": "Können wir schwimmen gehen?",
+   "fr": "On peut aller nager ?",
+   "es": "¿Podemos ir a nadar?",
+   "it": "Possiamo andare a nuotare?",
+   "pt": "Podemos ir nadar?",
+   "tr": "Yüzmeye gidebilir miyiz?",
+   "pl": "Możemy iść popływać?",
+   "uk": "Можемо піти поплавати?",
+   "ar": "هل يمكننا أن نذهب للسباحة؟",
+   "fa": "می‌شه بریم شنا؟",
+   "hi": "क्या हम तैरने चल सकते हैं?",
+   "zh": "我们可以去游泳吗？",
+   "ja": "泳ぎに行ける？",
+   "ko": "수영하러 갈 수 있어?"
+  }
  },
  "c_this_pencil_is_yellow": {
   "kind": "scene",
@@ -2280,7 +2314,24 @@
    "leila"
   ],
   "reply": "Draw a sun!",
-  "reply_show": "Leila slides a blank sheet toward Mia and traces a round sun with rays in the air with her finger"
+  "reply_show": "Leila slides a blank sheet toward Mia and traces a round sun with rays in the air with her finger",
+  "reply_tr": {
+   "nl": "Teken een zon!",
+   "de": "Mal eine Sonne!",
+   "fr": "Dessine un soleil !",
+   "es": "¡Dibuja un sol!",
+   "it": "Disegna un sole!",
+   "pt": "Desenha um sol!",
+   "tr": "Bir güneş çiz!",
+   "pl": "Narysuj słońce!",
+   "uk": "Намалюй сонце!",
+   "ar": "ارسمي شمسًا!",
+   "fa": "یه خورشید بکش!",
+   "hi": "एक सूरज बनाओ!",
+   "zh": "画一个太阳！",
+   "ja": "太陽を描いて！",
+   "ko": "해를 그려 봐!"
+  }
  },
  "c_i_am_hungry": {
   "kind": "scene",
@@ -2302,7 +2353,24 @@
    "leila"
   ],
   "reply": "Dinner is ready!",
-  "reply_show": "Leila walks in carrying a steaming pot of food toward Timo's plate"
+  "reply_show": "Leila walks in carrying a steaming pot of food toward Timo's plate",
+  "reply_tr": {
+   "nl": "Het eten is klaar!",
+   "de": "Das Abendessen ist fertig!",
+   "fr": "Le dîner est prêt !",
+   "es": "¡La cena está lista!",
+   "it": "La cena è pronta!",
+   "pt": "O jantar está pronto!",
+   "tr": "Akşam yemeği hazır!",
+   "pl": "Kolacja gotowa!",
+   "uk": "Вечеря готова!",
+   "ar": "العشاء جاهز!",
+   "fa": "شام آماده‌ست!",
+   "hi": "खाना तैयार है!",
+   "zh": "晚饭好了！",
+   "ja": "晩ごはんできたよ！",
+   "ko": "저녁 다 됐어!"
+  }
  },
  "c_what_do_you_usually_do_on_weekends": {
   "kind": "scene",
@@ -2461,7 +2529,24 @@
    },
    {
     "by": "rosa",
-    "text": "Yes, please sit down."
+    "text": "Yes, please sit down.",
+    "tr": {
+     "nl": "Ja, gaat u zitten.",
+     "de": "Ja, setzen Sie sich bitte.",
+     "fr": "Oui, asseyez-vous.",
+     "es": "Sí, siéntese, por favor.",
+     "it": "Sì, si sieda pure.",
+     "pt": "Sim, sente-se, por favor.",
+     "tr": "Evet, buyurun oturun.",
+     "pl": "Tak, proszę usiąść.",
+     "uk": "Так, сідайте, будь ласка.",
+     "ar": "نعم، تفضل بالجلوس.",
+     "fa": "بله، بفرمایید بنشینید.",
+     "hi": "हाँ, कृपया बैठिए।",
+     "zh": "是的，请坐。",
+     "ja": "はい、どうぞ座ってください。",
+     "ko": "네, 앉으세요."
+    }
    }
   ],
   "reply_show": "Rosa's answer is lifting her handbag off the seat and gesturing to it with an open hand"
@@ -2494,7 +2579,24 @@
    },
    {
     "by": "omid",
-    "text": "Five euros."
+    "text": "Five euros.",
+    "tr": {
+     "nl": "Vijf euro.",
+     "de": "Fünf Euro.",
+     "fr": "Cinq euros.",
+     "es": "Cinco euros.",
+     "it": "Cinque euro.",
+     "pt": "Cinco euros.",
+     "tr": "Beş avro.",
+     "pl": "Pięć euro.",
+     "uk": "П'ять євро.",
+     "ar": "خمسة يورو.",
+     "fa": "پنج یورو.",
+     "hi": "पाँच यूरो।",
+     "zh": "五欧元。",
+     "ja": "5ユーロです。",
+     "ko": "5유로예요."
+    }
    },
    {
     "by": "rosa",

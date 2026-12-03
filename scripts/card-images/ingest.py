@@ -41,6 +41,32 @@ def norm(t):
     t = re.sub(r"[\s\u200c]+", " ", t)
     return re.sub(r"[.!?؟,،;:«»\"'()\[\]¡¿…]+", "", t).strip()
 
+def add_dialogues(manifest, plan, db):
+    """کارت گفت‌وگو (مریم، آذر ۱۴۰۵): خط‌های گفت‌وگو با ترجمه به هر زبان، تا اپ زیر تصویر نشانشان دهد.
+    خطِ خودِ کارت در اپ خالی می‌ماند تا جواب لو نرود."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from briefs import load_briefs, dialogue_lines
+    briefs = load_briefs(ROOT)
+    tr = {}
+    for c in db:
+        cid = c.get("conceptId")
+        if cid and cid not in tr:
+            tr[cid] = {l: str((v or {}).get("text", "")).split(" / ")[0].strip() for l, v in (c.get("translations") or {}).items() if (v or {}).get("text")}
+    lead_of = {p["conceptId"]: p.get("groupOf") or p["conceptId"] for p in plan}
+    for cid, m in manifest.items():
+        lead = lead_of.get(cid, cid)
+        b = briefs.get(lead)
+        if not b: continue
+        lines = dialogue_lines(lead, b, lambda x: tr.get(x, {}).get("en", ""))
+        if not lines: continue
+        out = []
+        for l in lines:
+            t = dict(tr.get(l["id"], {})) if l.get("id") else {}
+            t.setdefault("en", l["en"])
+            t.update({k: v for k, v in (l.get("tr") or {}).items() if v})
+            out.append({k: v for k, v in {"by": l["by"], "id": l.get("id"), "t": t}.items() if v})
+        m["dialogue"] = out
+
 def write_manifest(plan):
     """manifest.json: conceptId -> image. text/<lang>.json: card text in that language -> conceptId,
     so cards that come from other sources (hand-written cards, word bank) also find their image."""
@@ -50,8 +76,9 @@ def write_manifest(plan):
         m = {"file": p["file"], "character": p["character"]}
         if p.get("size"): m["w"], m["h"] = p["size"]
         manifest[cid] = m
-    json.dump(manifest, open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False)
     db = json.load(open(os.path.join(ROOT, "data/curatedDeckDatabase.json"), encoding="utf-8"))
+    add_dialogues(manifest, plan, db)
+    json.dump(manifest, open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False)
     by_lang = {}
     for c in db:
         cid = c.get("conceptId")
