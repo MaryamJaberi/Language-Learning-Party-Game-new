@@ -2200,11 +2200,11 @@
  "c_tomorrow_is_tuesday": {
   "kind": "scene",
   "idea": "tomorrow is Tuesday, the day after today",
-  "moment": "Timo stands at a wall calendar and puts a big star sticker on the next day's square, a day after a square already crossed out, while Sam watches smiling and holds a school bag",
+  "moment": "In the kitchen Timo stands at a wall calendar and puts a big star sticker on the square right after a crossed-out square, telling Sam; Sam answers happily, already holding up a football",
   "show": [
-   "Timo placing a star sticker on the next square",
-   "the previous square crossed out",
-   "Sam holding a school bag"
+   "Timo placing a star sticker on the square after the crossed-out one",
+   "Sam holding up a football with an excited face",
+   "wall calendar"
   ],
   "hook": "the star on the square right after the crossed-out one",
   "avoid": [
@@ -2215,7 +2215,9 @@
   "cast": [
    "timo",
    "sam"
-  ]
+  ],
+  "reply": "Let's play football tomorrow!",
+  "reply_show": "Sam holds up a football toward Timo with an excited, inviting face"
  },
  "c_i_work_in_a_hospital": {
   "kind": "scene",
@@ -2239,11 +2241,11 @@
  "c_i_live_near_the_sea": {
   "kind": "scene",
   "idea": "the speaker's home is close to the sea",
-  "moment": "Adam stands on the small balcony of his house holding a coffee and looks out; in the view behind the roofs the blue sea and a sailboat are visible a short way away",
+  "moment": "On the small balcony of Adam's house Adam points proudly at the blue sea just behind the rooftops while talking to his visitor Nika; Nika answers excitedly, already holding up a rolled beach towel",
   "show": [
-   "small house with balcony",
-   "the sea and a sailboat close behind the roofs",
-   "Adam with a cup"
+   "Adam pointing at the sea close behind the rooftops",
+   "Nika holding a rolled beach towel, excited",
+   "small balcony"
   ],
   "hook": "the sea visible right behind the rooftops from his balcony",
   "avoid": [
@@ -2252,17 +2254,20 @@
    "a ship name"
   ],
   "cast": [
-   "adam"
-  ]
+   "adam",
+   "nika"
+  ],
+  "reply": "Can we go swimming?",
+  "reply_show": "Nika holds up a rolled striped beach towel and points toward the sea"
  },
  "c_this_pencil_is_yellow": {
   "kind": "scene",
   "idea": "the pencil in the speaker's hand is yellow",
-  "moment": "At a desk Mia proudly holds up one bright yellow pencil in front of her face while a few pencils of other colors lie on the desk and Leila smiles beside her",
+  "moment": "At a desk Mia proudly holds up one bright yellow pencil to Leila while pencils of other colours lie on the desk; Leila answers by sliding a blank sheet of paper toward her and drawing a small sun shape in the air with her finger",
   "show": [
-   "Mia holding a bright yellow pencil",
-   "pencils of other colors on the desk",
-   "Leila smiling"
+   "Mia holding up a bright yellow pencil",
+   "Leila pushing a blank sheet of paper toward Mia",
+   "pencils of other colours on the desk"
   ],
   "hook": "one yellow pencil held up against the other colors",
   "avoid": [
@@ -2273,16 +2278,18 @@
   "cast": [
    "mia",
    "leila"
-  ]
+  ],
+  "reply": "Draw a sun!",
+  "reply_show": "Leila slides a blank sheet toward Mia and traces a round sun with rays in the air with her finger"
  },
  "c_i_am_hungry": {
   "kind": "scene",
   "idea": "the speaker is hungry",
-  "moment": "In the kitchen Timo holds his tummy with a hopeful face, an empty plate and fork in front of him, while the fridge door stands open behind him showing a lit shelf",
+  "moment": "In the kitchen Timo sits at the table holding his tummy, looking at his empty plate, and tells Leila; Leila answers cheerfully, carrying a steaming pot of food to the table",
   "show": [
-   "Timo holding his tummy",
-   "an empty plate on the table",
-   "open fridge with light"
+   "Timo holding his tummy at the table",
+   "empty plate in front of him",
+   "Leila carrying a steaming pot to the table"
   ],
   "hook": "Timo's empty plate and hopeful look next to the open fridge",
   "avoid": [
@@ -2291,7 +2298,10 @@
    "text"
   ],
   "cast": [
-   "timo"
-  ]
+   "timo",
+   "leila"
+  ],
+  "reply": "Dinner is ready!",
+  "reply_show": "Leila walks in carrying a steaming pot of food toward Timo's plate"
  }
 }

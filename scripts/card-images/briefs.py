@@ -13,6 +13,8 @@
   avoid    چیزهایی که تصویر را با کارت دیگری اشتباه می‌کنند، یا معنای غلط می‌دهند
   cast     شخصیت‌های فامیل (کلیدهای CHAR در build_plan.py)
   format   single (یک صحنه) یا contrast (دو نیمه کنار هم: بله/نه، پیش/پس، بیشتر/کمتر)
+  reply    (کارت جمله) پاسخ نفر دوم به جمله، به انگلیسی ساده؛ در تصویر با کار و چیزها نشان داده می‌شود، نه با نوشته
+  reply_show  آنچه پاسخ را در تصویر دیدنی می‌کند (مثلاً «سام توپ فوتبال را بالا گرفته»)
 """
 import json, os, re
 
@@ -73,6 +75,9 @@ def brief_prompt(row, b, char_desc, style, style_thing):
         rule,
         f"Must be visible: {', '.join(b['show'])}." if b.get("show") else "",
         f"The detail that makes it stick: {b['hook']}" if b.get("hook") else "",
+        (f"Two people talk: the first person says \"{row['en']}\" and the second person answers \"{b['reply']}\". "
+         f"Show the answer through action and objects, never as words: {dot(b.get('reply_show', ''))} "
+         "Both people are clearly visible and face each other, so the picture reads as a small dialogue.") if b.get("reply") else "",
         f"Do not show: {', '.join(b['avoid'])}." if b.get("avoid") else "",
         who,
         "If anything here contradicts the meaning, follow the meaning.",
