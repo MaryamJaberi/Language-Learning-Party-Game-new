@@ -2815,24 +2815,45 @@
  },
  "c_i_have_a_headache": {
   "kind": "feeling",
-  "idea": "the speaker has a headache",
-  "moment": "In a living room Sam sits on the sofa pressing both hands to his temples, eyes squeezed shut and mouth turned down; Mia nearby bangs loudly on a toy drum, which makes it worse; a glass of water on the side table",
+  "idea": "the speaker has a headache and someone kindly helps",
+  "moment": "In a living room Sam sits on the sofa pressing both hands to his temples, eyes squeezed shut and mouth turned down, because Mia is banging loudly on a toy drum behind him; Leila leans in with a worried kind face and hands him a glass of water",
   "show": [
    "Sam holding his head with both hands, eyes shut",
-   "Mia hitting a toy drum",
-   "glass of water on the table"
+   "Mia hitting a toy drum in the background",
+   "Leila handing Sam a glass of water"
   ],
-  "hook": "Sam's hands pressed to his temples with eyes squeezed shut",
+  "hook": "Sam's hands pressed to his temples while Leila holds out the glass of water",
   "avoid": [
    "text",
    "sound marks",
    "blood",
-   "a thermometer"
+   "a thermometer",
+   "pills"
   ],
   "cast": [
    "sam",
+   "leila",
    "mia"
-  ]
+  ],
+  "reply": "Here, drink some water.",
+  "reply_show": "Leila holds a full glass of water out to Sam with a caring face",
+  "reply_tr": {
+   "nl": "Hier, drink wat water.",
+   "de": "Hier, trink etwas Wasser.",
+   "fr": "Tiens, bois un peu d'eau.",
+   "es": "Toma, bebe un poco de agua.",
+   "it": "Tieni, bevi un po' d'acqua.",
+   "pt": "Toma, bebe um pouco de água.",
+   "tr": "Al, biraz su iç.",
+   "pl": "Proszę, napij się wody.",
+   "uk": "Ось, випий води.",
+   "ar": "تفضّل، اشرب بعض الماء.",
+   "fa": "بیا، یه کم آب بخور.",
+   "hi": "लो, थोड़ा पानी पियो।",
+   "zh": "给，喝点水吧。",
+   "ja": "はい、お水を飲んで。",
+   "ko": "자, 물 좀 마셔."
+  }
  },
  "c_good_afternoon": {
   "kind": "scene",
