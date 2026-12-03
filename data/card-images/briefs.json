@@ -3153,19 +3153,21 @@
  "c_where_is_the_hotel": {
   "kind": "scene",
   "idea": "a traveller asks the way to the hotel, gets directions to turn left at the traffic lights and says thanks",
-  "moment": "On a city street corner Omid, pulling a wheeled suitcase, asks Nika; Nika points to the left at a set of traffic lights a little ahead, beyond which a tall hotel building with a revolving door stands; Omid smiles and gives a thumbs-up",
+  "moment": "On a city street corner Omid stands on the right holding the handle of a wheeled suitcase, with a happy smile and his free hand giving a clear thumbs-up; Nika stands next to him and stretches her arm far out to the LEFT side of the picture, pointing at traffic lights on the left; right behind those traffic lights, in the same direction she points, a small dotted path curves left to a tall hotel with a revolving door and a doorman; nothing else is on the left",
   "show": [
-   "Omid with a wheeled suitcase",
-   "Nika pointing left at the traffic lights",
-   "traffic lights showing green",
-   "a tall hotel building with a revolving door and a doorman to the left"
+   "Omid on the right with a wheeled suitcase and a thumbs-up",
+   "Nika's long arm pointing to the left side of the picture",
+   "traffic lights on the left showing green",
+   "a dotted path turning left at the lights to a tall hotel with a revolving door and a doorman"
   ],
-  "hook": "Nika's arm pointing left at the traffic lights with the hotel beyond",
+  "hook": "Nika's arm, the traffic lights and the hotel all in one line on the left, with a dotted path turning left at the lights",
   "avoid": [
    "text",
    "signs with letters",
    "a bus stop",
-   "a train"
+   "a train",
+   "any building behind the speakers that looks like the hotel",
+   "Omid scratching his head"
   ],
   "cast": [
    "omid",
