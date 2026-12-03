@@ -2687,41 +2687,60 @@
  },
  "c_i_am_thirsty": {
   "kind": "scene",
-  "idea": "a child is thirsty after playing and his mother gives him water",
-  "moment": "On a sunny football field Timo, sweaty and red-faced after playing, with a football at his feet, wipes his forehead, tongue slightly out and mouth open from thirst; Leila hands him a cold water bottle with drops on it",
+  "idea": "a hot, sweaty child says he is thirsty; his mother offers juice but he wants water",
+  "moment": "On a sunny football field Timo, sweaty and red-faced after playing, a football at his feet, stands with his mouth open from thirst; Leila stands facing him and offers a small orange juice box in one raised hand; Timo shakes his head at the juice with one palm held up toward it saying no, and with his other hand he grabs the big clear water bottle with cold drops that Leila holds low in her other hand",
   "show": [
-   "sweaty Timo with a football at his feet",
+   "sweaty red-faced Timo, football at his feet",
    "hot sun",
-   "Leila holding out a cold water bottle with drops"
+   "Leila offering a small orange juice box in one raised hand",
+   "Timo's palm held up toward the juice box, saying no",
+   "Timo's other hand gripping the big clear water bottle in Leila's other hand"
   ],
-  "hook": "Timo's dry open mouth reaching for the cold water bottle",
+  "hook": "Timo saying no to the juice with a raised palm while his other hand already grips the water bottle",
   "avoid": [
    "text",
-   "a glass of juice"
+   "speech bubbles",
+   "a cafe",
+   "other children"
   ],
   "cast": [
    "timo",
    "leila"
   ],
-  "reply": "Here, drink some water.",
-  "reply_show": "Leila holds the cold water bottle out to Timo",
-  "reply_tr": {
-   "nl": "Hier, drink wat water.",
-   "de": "Hier, trink etwas Wasser.",
-   "fr": "Tiens, bois de l'eau.",
-   "es": "Toma, bebe agua.",
-   "it": "Tieni, bevi un po' d'acqua.",
-   "pt": "Toma, bebe água.",
-   "tr": "Al, biraz su iç.",
-   "pl": "Masz, napij się wody.",
-   "uk": "Ось, попий води.",
-   "ar": "خذ، اشرب بعض الماء.",
-   "fa": "بیا، یه کم آب بخور.",
-   "hi": "लो, थोड़ा पानी पी लो।",
-   "zh": "给，喝点水。",
-   "ja": "はい、お水を飲んで。",
-   "ko": "자, 물 좀 마셔."
-  }
+  "lines": [
+   {
+    "by": "timo",
+    "text": "I am thirsty.",
+    "id": "c_i_am_thirsty"
+   },
+   {
+    "by": "leila",
+    "text": "Do you want juice?",
+    "tr": {
+     "nl": "Wil je sap?",
+     "de": "Willst du Saft?",
+     "fr": "Tu veux du jus ?",
+     "es": "¿Quieres zumo?",
+     "it": "Vuoi del succo?",
+     "pt": "Queres sumo?",
+     "tr": "Meyve suyu ister misin?",
+     "pl": "Chcesz soku?",
+     "uk": "Хочеш соку?",
+     "ar": "هل تريد عصيرًا؟",
+     "fa": "آبمیوه می‌خوای؟",
+     "hi": "क्या तुम्हें जूस चाहिए?",
+     "zh": "你想喝果汁吗？",
+     "ja": "ジュース飲む？",
+     "ko": "주스 마실래?"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "I want water.",
+    "id": "c_i_want_water"
+   }
+  ],
+  "reply_show": "Timo's sweaty face and open mouth show line one, Leila holding the orange juice box up toward him shows line two, and Timo's no-palm at the juice while gripping the clear water bottle shows line three"
  },
  "c_where_is_the_bus_stop": {
   "kind": "scene",
@@ -2796,24 +2815,45 @@
  },
  "c_i_have_a_headache": {
   "kind": "feeling",
-  "idea": "the speaker has a headache",
-  "moment": "In a living room Sam sits on the sofa pressing both hands to his temples, eyes squeezed shut and mouth turned down; Mia nearby bangs loudly on a toy drum, which makes it worse; a glass of water on the side table",
+  "idea": "the speaker has a headache and someone kindly helps",
+  "moment": "In a living room Sam sits on the sofa pressing both hands to his temples, eyes squeezed shut and mouth turned down, because Mia is banging loudly on a toy drum behind him; Leila leans in with a worried kind face and hands him a glass of water",
   "show": [
    "Sam holding his head with both hands, eyes shut",
-   "Mia hitting a toy drum",
-   "glass of water on the table"
+   "Mia hitting a toy drum in the background",
+   "Leila handing Sam a glass of water"
   ],
-  "hook": "Sam's hands pressed to his temples with eyes squeezed shut",
+  "hook": "Sam's hands pressed to his temples while Leila holds out the glass of water",
   "avoid": [
    "text",
    "sound marks",
    "blood",
-   "a thermometer"
+   "a thermometer",
+   "pills"
   ],
   "cast": [
    "sam",
+   "leila",
    "mia"
-  ]
+  ],
+  "reply": "Here, drink some water.",
+  "reply_show": "Leila holds a full glass of water out to Sam with a caring face",
+  "reply_tr": {
+   "nl": "Hier, drink wat water.",
+   "de": "Hier, trink etwas Wasser.",
+   "fr": "Tiens, bois un peu d'eau.",
+   "es": "Toma, bebe un poco de agua.",
+   "it": "Tieni, bevi un po' d'acqua.",
+   "pt": "Toma, bebe um pouco de água.",
+   "tr": "Al, biraz su iç.",
+   "pl": "Proszę, napij się wody.",
+   "uk": "Ось, випий води.",
+   "ar": "تفضّل، اشرب بعض الماء.",
+   "fa": "بیا، یه کم آب بخور.",
+   "hi": "लो, थोड़ा पानी पियो।",
+   "zh": "给，喝点水吧。",
+   "ja": "はい、お水を飲んで。",
+   "ko": "자, 물 좀 마셔."
+  }
  },
  "c_good_afternoon": {
   "kind": "scene",
@@ -2912,59 +2952,328 @@
  },
  "c_i_have_a_cat": {
   "kind": "scene",
-  "idea": "the speaker owns a cat",
-  "moment": "At home Mia sits on the floor next to a cat basket and a food bowl, proudly holding Pepper the orange cat in her arms and showing him to the viewer; Pepper purrs with closed eyes",
+  "idea": "two children tell each other which pet they have: she has a cat, he has a dog, and the pets become friends",
+  "moment": "In a small sunny garden Mia proudly holds Pepper the orange cat in her arms and shows him to Timo; Timo stands opposite her holding the red lead of Biscuit the golden dog and points proudly at his dog; Pepper and Biscuit lean toward each other and touch noses, and both children smile at that",
   "show": [
-   "Mia proudly holding Pepper the orange cat",
-   "cat basket",
-   "cat food bowl"
+   "Mia holding Pepper the orange cat and showing him",
+   "Timo holding the red lead of Biscuit the golden dog, pointing at his dog",
+   "Pepper and Biscuit touching noses in the middle"
   ],
-  "hook": "Mia holding her own cat next to his basket and bowl",
+  "hook": "each child holding their own pet toward the other, and the cat and dog touching noses between them",
   "avoid": [
    "text",
-   "a dog",
-   "a pet shop"
+   "speech bubbles",
+   "a pet shop",
+   "other animals"
+  ],
+  "cast": [
+   "mia",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "I have a cat.",
+    "id": "c_i_have_a_cat"
+   },
+   {
+    "by": "timo",
+    "text": "I have a dog",
+    "id": "c_i_have_a_dog"
+   },
+   {
+    "by": "mia",
+    "text": "Our pets are friends!",
+    "tr": {
+     "nl": "Onze huisdieren zijn vrienden!",
+     "de": "Unsere Haustiere sind Freunde!",
+     "fr": "Nos animaux sont amis !",
+     "es": "¡Nuestras mascotas son amigas!",
+     "it": "I nostri animali sono amici!",
+     "pt": "Os nossos animais são amigos!",
+     "tr": "Hayvanlarımız arkadaş!",
+     "pl": "Nasze zwierzaki się przyjaźnią!",
+     "uk": "Наші улюбленці дружать!",
+     "ar": "حيواناتنا الأليفة أصدقاء!",
+     "fa": "حیوون‌هامون با هم دوستن!",
+     "hi": "हमारे पालतू जानवर दोस्त हैं!",
+     "zh": "我们的宠物是好朋友！",
+     "ja": "うちのペット、仲良しだね！",
+     "ko": "우리 동물들은 친구야!"
+    }
+   }
+  ],
+  "reply_show": "Mia's cat in her arms shows line one, Timo's dog on his lead shows line two, and the cat and dog touching noses while both children smile shows line three"
+ },
+ "c_i_like_tea": {
+  "kind": "scene",
+  "idea": "two friends say which hot drink each one likes",
+  "moment": "At a small café table Omid happily lifts a clear glass of dark red tea towards Zara; Zara smiles back and lifts her brown cup of coffee with milk foam",
+  "show": [
+   "Omid holding a clear glass of red-brown tea with a sugar cube beside it",
+   "Zara holding a coffee cup with milk foam",
+   "a small round café table"
+  ],
+  "hook": "the clear tea glass next to the foamy coffee cup, each held by its fan",
+  "avoid": [
+   "text",
+   "labels on cups",
+   "a teapot logo"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "I like tea.",
+    "id": "c_i_like_tea"
+   },
+   {
+    "by": "zara",
+    "text": "I like coffee.",
+    "id": "c_i_like_coffee"
+   }
+  ],
+  "reply_show": "Omid's line is his tea glass raised with a happy face; Zara's line is her foamy coffee cup raised in answer"
+ },
+ "c_what_is_your_job": {
+  "kind": "scene",
+  "idea": "someone asks about a job and the other says he works in a shop",
+  "moment": "At a friendly neighbourhood party Nika, holding a juice, asks Adam a question with a curious open hand; Adam answers proudly, and a big thought cloud above him shows himself behind a shop counter with shelves of bread and fruit, wearing an apron",
+  "show": [
+   "Nika with a curious open-hand gesture",
+   "Adam answering proudly",
+   "a thought cloud showing Adam in an apron behind a shop counter with full shelves"
+  ],
+  "hook": "the thought cloud of Adam working behind the shop counter",
+  "avoid": [
+   "text",
+   "price tags with numbers",
+   "shop signs with letters"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "What is your job?",
+    "id": "c_what_is_your_job"
+   },
+   {
+    "by": "adam",
+    "text": "I work in a shop.",
+    "id": "c_i_work_in_a_shop"
+   }
+  ],
+  "reply_show": "Nika's question is her curious open hand towards Adam; Adam's answer is the thought cloud of himself in an apron behind a shop counter"
+ },
+ "c_i_want_to_eat": {
+  "kind": "scene",
+  "idea": "a hungry child says he wants to eat and a parent says the food is ready",
+  "moment": "In a kitchen Timo holds his tummy with one hand and taps an empty plate on the table with his spoon, looking hungry; Leila turns from the stove with a big smile, carrying a steaming pot of soup to the table",
+  "show": [
+   "Timo holding his tummy next to an empty plate and spoon",
+   "Leila carrying a steaming pot of soup towards him",
+   "kitchen table"
+  ],
+  "hook": "Timo's empty plate and the steaming pot coming towards it",
+  "avoid": [
+   "text",
+   "a full plate already",
+   "a clock"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "Dinner is ready!",
+  "reply_show": "Leila brings the steaming pot to the table with a big smile",
+  "reply_tr": {
+   "nl": "Het eten is klaar!",
+   "de": "Das Essen ist fertig!",
+   "fr": "Le dîner est prêt !",
+   "es": "¡La cena está lista!",
+   "it": "La cena è pronta!",
+   "pt": "O jantar está pronto!",
+   "tr": "Yemek hazır!",
+   "pl": "Obiad gotowy!",
+   "uk": "Вечеря готова!",
+   "ar": "العشاء جاهز!",
+   "fa": "شام حاضره!",
+   "hi": "खाना तैयार है!",
+   "zh": "晚饭好了！",
+   "ja": "ごはんできたよ！",
+   "ko": "저녁 다 됐어!"
+  }
+ },
+ "c_i_need_a_doctor": {
+  "kind": "scene",
+  "idea": "a hurt person says he needs a doctor and a helper calls one",
+  "moment": "On a park path Yusuf sits on the ground holding his swollen red ankle with a pained face, his walking stick fallen beside him; Zara kneels next to him, one hand on his shoulder, and holds her phone to her ear",
+  "show": [
+   "Yusuf holding his swollen ankle on the ground",
+   "his walking stick on the path",
+   "Zara kneeling with her phone at her ear"
+  ],
+  "hook": "Yusuf's swollen ankle and Zara already calling on the phone",
+  "avoid": [
+   "text",
+   "blood",
+   "an ambulance",
+   "a hospital"
+  ],
+  "cast": [
+   "yusuf",
+   "zara"
+  ],
+  "reply": "I will call a doctor.",
+  "reply_show": "Zara kneels beside Yusuf and holds her phone to her ear with a calm, caring face",
+  "reply_tr": {
+   "nl": "Ik bel een dokter.",
+   "de": "Ich rufe einen Arzt.",
+   "fr": "J'appelle un médecin.",
+   "es": "Voy a llamar a un médico.",
+   "it": "Chiamo un medico.",
+   "pt": "Vou chamar um médico.",
+   "tr": "Doktor çağıracağım.",
+   "pl": "Zadzwonię po lekarza.",
+   "uk": "Я викличу лікаря.",
+   "ar": "سأتصل بطبيب.",
+   "fa": "به دکتر زنگ می‌زنم.",
+   "hi": "मैं डॉक्टर को बुलाता हूँ।",
+   "zh": "我去叫医生。",
+   "ja": "医者を呼ぶね。",
+   "ko": "의사를 부를게요."
+  }
+ },
+ "c_where_is_the_hotel": {
+  "kind": "scene",
+  "idea": "a traveller asks the way to the hotel, gets directions to turn left at the traffic lights and says thanks",
+  "moment": "On a city street corner Omid, pulling a wheeled suitcase, asks Nika; Nika points to the left at a set of traffic lights a little ahead, beyond which a tall hotel building with a revolving door stands; Omid smiles and gives a thumbs-up",
+  "show": [
+   "Omid with a wheeled suitcase",
+   "Nika pointing left at the traffic lights",
+   "traffic lights showing green",
+   "a tall hotel building with a revolving door and a doorman to the left"
+  ],
+  "hook": "Nika's arm pointing left at the traffic lights with the hotel beyond",
+  "avoid": [
+   "text",
+   "signs with letters",
+   "a bus stop",
+   "a train"
+  ],
+  "cast": [
+   "omid",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "Where is the hotel?",
+    "id": "c_where_is_the_hotel"
+   },
+   {
+    "by": "nika",
+    "text": "Turn left at the traffic lights.",
+    "id": "c_turn_left_at_the_traffic_lights"
+   },
+   {
+    "by": "omid",
+    "text": "Thank you!",
+    "tr": {
+     "nl": "Dank je!",
+     "de": "Danke!",
+     "fr": "Merci !",
+     "es": "¡Gracias!",
+     "it": "Grazie!",
+     "pt": "Obrigado!",
+     "tr": "Teşekkürler!",
+     "pl": "Dziękuję!",
+     "uk": "Дякую!",
+     "ar": "شكرًا!",
+     "fa": "ممنون!",
+     "hi": "धन्यवाद!",
+     "zh": "谢谢！",
+     "ja": "ありがとう！",
+     "ko": "고마워요!"
+    }
+   }
+  ],
+  "reply_show": "Omid's question is his suitcase and searching look; Nika's answer is her arm pointing left at the traffic lights with the hotel beyond; Omid's thanks is his smile and thumbs-up"
+ },
+ "c_open_the_door_please": {
+  "kind": "scene",
+  "idea": "someone with full hands asks for the door to be opened, and it is opened",
+  "moment": "At the front door of a house Leila carries a big cardboard box with both arms, unable to use her hands, and nods towards the door; Timo pulls the door wide open and holds it, smiling",
+  "show": [
+   "Leila carrying a big box with both arms",
+   "Timo holding the front door wide open",
+   "the open doorway"
+  ],
+  "hook": "Leila's full arms and the door swinging wide open thanks to Timo",
+  "avoid": [
+   "text",
+   "a doorbell",
+   "keys"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Open the door, please.",
+    "id": "c_open_the_door_please"
+   },
+   {
+    "by": "timo",
+    "text": "The door is open.",
+    "id": "c_the_door_is_open"
+   }
+  ],
+  "reply_show": "Leila's request is her full arms and nod at the door; Timo's answer is him holding the door wide open"
+ },
+ "c_i_like_apples": {
+  "kind": "scene",
+  "idea": "the speaker likes apples",
+  "moment": "At an outdoor market fruit stall Mia holds a shiny red apple in both hands and takes a big happy bite, eyes closed with delight, next to a crate full of red and green apples",
+  "show": [
+   "Mia biting a red apple with a delighted face",
+   "a crate of red and green apples"
+  ],
+  "hook": "Mia's big happy bite of the apple",
+  "avoid": [
+   "text",
+   "price tags",
+   "other fruit taking focus"
   ],
   "cast": [
    "mia"
   ]
  },
- "c_i_have_a_dog": {
+ "c_this_is_a_pen": {
   "kind": "scene",
-  "idea": "a boy shows his dog to a friend",
-  "moment": "In a park Timo holds the red lead of Biscuit the golden dog; Nika kneels and pets Biscuit's head, smiling; Biscuit wags his tail",
+  "idea": "someone shows and names a pen",
+  "moment": "In a classroom Rona stands at the front and holds up a big blue pen between two fingers for the class to see, pointing at it with her other hand, a notebook open on the desk",
   "show": [
-   "Timo holding a red dog lead",
-   "Biscuit the golden dog wagging",
-   "Nika kneeling and petting the dog"
+   "Rona holding up a blue pen and pointing at it",
+   "an open notebook on the desk"
   ],
-  "hook": "the lead in Timo's hand showing the dog is his",
+  "hook": "the pen held up high as the one thing everyone looks at",
   "avoid": [
    "text",
-   "a cat"
+   "writing on the board",
+   "pencils",
+   "markers"
   ],
   "cast": [
-   "timo",
-   "nika"
-  ],
-  "reply": "What a nice dog!",
-  "reply_show": "Nika kneels and happily pets Biscuit's head",
-  "reply_tr": {
-   "nl": "Wat een lieve hond!",
-   "de": "Was für ein schöner Hund!",
-   "fr": "Quel joli chien !",
-   "es": "¡Qué perro tan bonito!",
-   "it": "Che bel cane!",
-   "pt": "Que cão tão giro!",
-   "tr": "Ne güzel köpek!",
-   "pl": "Jaki fajny pies!",
-   "uk": "Який гарний пес!",
-   "ar": "يا له من كلب لطيف!",
-   "fa": "چه سگ قشنگی!",
-   "hi": "कितना प्यारा कुत्ता है!",
-   "zh": "多好的狗啊！",
-   "ja": "いい犬だね！",
-   "ko": "정말 귀여운 강아지다!"
-  }
+   "rona"
+  ]
  }
 }
