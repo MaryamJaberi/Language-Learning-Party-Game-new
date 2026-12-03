@@ -15,6 +15,9 @@
   format   single (یک صحنه) یا contrast (دو نیمه کنار هم: بله/نه، پیش/پس، بیشتر/کمتر)
   reply    (کارت جمله) پاسخ نفر دوم به جمله، به انگلیسی ساده؛ در تصویر با کار و چیزها نشان داده می‌شود، نه با نوشته
   reply_show  آنچه پاسخ را در تصویر دیدنی می‌کند (مثلاً «سام توپ فوتبال را بالا گرفته»)
+  lines    (کارت گفت‌وگو، ۲ تا ۴ خط) [{"by": شخصیت, "text": جمله, "id": conceptId اختیاری}]
+           خط‌هایی که id دارند کارت‌های دیگر دسته‌اند و همین یک تصویر را می‌گیرند (مریم، آذر ۱۴۰۵:
+           «ببین کدوم جمله‌ها رو میشه باهم تو یه مکالمه برد»). بریف روی conceptId خط اول نوشته می‌شود.
 """
 import json, os, re
 
@@ -64,6 +67,8 @@ def brief_prompt(row, b, char_desc, style, style_thing):
     rule, _ = KINDS[b["kind"]]
     word = row["conceptId"].startswith("d_") or row.get("type") in ("vocabulary", "word", "dictionary")
     what = f'the word "{row["en"]}"' if word else f'the phrase "{row["en"]}"'
+    if b.get("lines"):
+        what = "a short conversation (" + " / ".join(l["text"] for l in b["lines"]) + ")"
     cast = b.get("cast") or []
     who = " ".join(f"{names[c]} is {char_desc[c]}." for c in cast if c in char_desc)
     dot = lambda x: x if not x or x.rstrip().endswith((".", "!", "?")) else x.rstrip() + "."
@@ -75,6 +80,10 @@ def brief_prompt(row, b, char_desc, style, style_thing):
         rule,
         f"Must be visible: {', '.join(b['show'])}." if b.get("show") else "",
         f"The detail that makes it stick: {b['hook']}" if b.get("hook") else "",
+        (f"A short conversation in {len(b['lines'])} lines, in this order: "
+         + "; ".join(f'{names.get(l["by"], l["by"].capitalize())} says "{l["text"]}"' for l in b["lines"])
+         + f". Show what every line means through action and objects, never as words: {dot(b.get('reply_show', ''))} "
+         "All speakers are clearly visible and turned to each other, so the picture reads as one small conversation.") if b.get("lines") else
         (f"Two people talk: the first person says \"{row['en']}\" and the second person answers \"{b['reply']}\". "
          f"Show the answer through action and objects, never as words: {dot(b.get('reply_show', ''))} "
          "Both people are clearly visible and face each other, so the picture reads as a small dialogue.") if b.get("reply") else "",
@@ -84,6 +93,32 @@ def brief_prompt(row, b, char_desc, style, style_thing):
         style_thing if b["kind"] in ("object", "place") and not cast else style,
     ]
     return " ".join(p for p in parts if p)
+
+
+def group_members(briefs):
+    """{conceptId of a later line: conceptId of the conversation card (first line)}"""
+    out = {}
+    for lead, b in briefs.items():
+        for l in b.get("lines") or []:
+            if l.get("id") and l["id"] != lead:
+                out[l["id"]] = lead
+    return out
+
+
+def apply_groups(plan, briefs):
+    """Cards inside a conversation share the conversation's picture: same file, done when it is done."""
+    by = {r["conceptId"]: r for r in plan}
+    for mid, lead in group_members(briefs).items():
+        m, l = by.get(mid), by.get(lead)
+        if not m or not l: continue
+        m["groupOf"] = lead
+        m["file"] = l["file"]
+        m.pop("skipReason", None)
+        if l["status"] == "done":
+            m["status"] = "done"
+            if l.get("size"): m["size"] = l["size"]
+        else:
+            m["status"] = "skip"; m["skipReason"] = f"in conversation card {lead}"
 
 
 def aspect_for(b):

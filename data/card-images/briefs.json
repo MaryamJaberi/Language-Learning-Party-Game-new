@@ -2303,5 +2303,223 @@
   ],
   "reply": "Dinner is ready!",
   "reply_show": "Leila walks in carrying a steaming pot of food toward Timo's plate"
+ },
+ "c_what_do_you_usually_do_on_weekends": {
+  "kind": "scene",
+  "idea": "two friends talk about what they do at the weekend; one stays home and watches TV",
+  "moment": "On a Friday afternoon at the cafe counter Zara asks Adam a question while drying a cup; Adam answers with a lazy happy face, miming holding a TV remote, and a small thought cloud above him shows himself on a sofa in front of a TV",
+  "show": [
+   "Zara at the cafe counter asking",
+   "Adam miming a TV remote",
+   "thought cloud with Adam on a sofa watching TV"
+  ],
+  "hook": "the thought cloud of Adam on the sofa with the TV",
+  "avoid": [
+   "text",
+   "a real TV in the cafe"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "What do you usually do on weekends?",
+    "id": "c_what_do_you_usually_do_on_weekends"
+   },
+   {
+    "by": "adam",
+    "text": "I usually stay home and watch TV.",
+    "id": "c_i_usually_stay_home_and_watch_tv"
+   }
+  ],
+  "reply_show": "Adam's answer is the thought cloud of himself relaxing on a sofa in front of a TV, with his hand holding an imaginary remote"
+ },
+ "c_what_is_your_favorite_food": {
+  "kind": "scene",
+  "idea": "two people talk about their favourite food; the answer is Italian food",
+  "moment": "At lunch break in a park Nika asks Omid a question; Omid answers with closed happy eyes and fingers kissed like a chef, a thought cloud above him shows a pizza and a plate of spaghetti",
+  "show": [
+   "Nika asking with curious face",
+   "Omid with a chef's kiss gesture",
+   "thought cloud with pizza and spaghetti"
+  ],
+  "hook": "Omid's chef's-kiss gesture under the pizza and spaghetti cloud",
+  "avoid": [
+   "text",
+   "flags"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "What is your favorite food?",
+    "id": "c_what_is_your_favorite_food"
+   },
+   {
+    "by": "omid",
+    "text": "My favorite is Italian food.",
+    "id": "c_my_favorite_is_italian_food"
+   }
+  ],
+  "reply_show": "Omid's answer is the chef's kiss and the thought cloud with pizza and spaghetti"
+ },
+ "c_do_you_like_tea": {
+  "kind": "scene",
+  "idea": "a guest is offered tea, says yes and says she prefers tea to coffee",
+  "moment": "In Rosa's living room Rosa holds up a teapot toward her guest Yusuf; Yusuf nods happily and holds out his cup, and with his other hand gently pushes away a coffee pot standing on the table",
+  "show": [
+   "Rosa holding up a teapot",
+   "Yusuf holding out his cup and nodding",
+   "Yusuf's hand pushing the coffee pot away"
+  ],
+  "hook": "the teapot coming in and the coffee pot pushed away",
+  "avoid": [
+   "text",
+   "a cafe"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Do you like tea?",
+    "id": "c_do_you_like_tea"
+   },
+   {
+    "by": "yusuf",
+    "text": "Yes, I like tea.",
+    "id": "c_yes_i_like_tea"
+   },
+   {
+    "by": "yusuf",
+    "text": "I prefer tea to coffee.",
+    "id": "c_i_prefer_tea_to_coffee"
+   }
+  ],
+  "reply_show": "Yusuf's yes is his nod and held-out cup; his preference is his hand pushing the coffee pot away while he looks at the teapot"
+ },
+ "c_do_you_play_any_sports": {
+  "kind": "scene",
+  "idea": "one person asks about sports; the other plays tennis at the weekend",
+  "moment": "In the office kitchen Sam asks Leila a question while making coffee; Leila answers happily by lifting the tennis racket that sticks out of her sports bag",
+  "show": [
+   "Sam asking in the office kitchen",
+   "Leila lifting a tennis racket out of her sports bag"
+  ],
+  "hook": "the tennis racket coming out of the bag at the office",
+  "avoid": [
+   "text",
+   "a football"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "Do you play any sports?",
+    "id": "c_do_you_play_any_sports"
+   },
+   {
+    "by": "leila",
+    "text": "I enjoy playing tennis on weekends.",
+    "id": "c_i_enjoy_playing_tennis_on_weekends"
+   }
+  ],
+  "reply_show": "Leila's answer is the tennis racket she proudly lifts from her bag"
+ },
+ "c_excuse_me_is_this_seat_free": {
+  "kind": "scene",
+  "idea": "someone asks if a seat is free on a train, and the other says yes",
+  "moment": "In a busy Dutch train Adam stands in the aisle with his backpack and points politely at an empty seat; Rosa, sitting by the window, smiles and moves her handbag off the seat to make room",
+  "show": [
+   "Adam standing and pointing at the empty seat",
+   "Rosa moving her handbag off the seat"
+  ],
+  "hook": "Rosa lifting her bag off the free seat",
+  "avoid": [
+   "text",
+   "a bus"
+  ],
+  "cast": [
+   "adam",
+   "rosa"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Excuse me, is this seat free?",
+    "id": "c_excuse_me_is_this_seat_free"
+   },
+   {
+    "by": "rosa",
+    "text": "Yes, please sit down."
+   }
+  ],
+  "reply_show": "Rosa's answer is lifting her handbag off the seat and gesturing to it with an open hand"
+ },
+ "c_how_much_does_it_cost": {
+  "kind": "scene",
+  "idea": "a customer asks a price at a market stall, hears it, and asks to pay by card",
+  "moment": "At Omid's market stall Rosa holds up a scarf and asks; Omid answers by holding up one hand with five fingers spread; Rosa then holds out a bank card toward a small card machine Omid offers",
+  "show": [
+   "Rosa holding a scarf",
+   "Omid showing five fingers",
+   "Rosa holding out a bank card",
+   "small card machine"
+  ],
+  "hook": "the card held out toward the card machine",
+  "avoid": [
+   "written prices",
+   "numbers",
+   "text"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "How much does it cost?",
+    "id": "c_how_much_does_it_cost"
+   },
+   {
+    "by": "omid",
+    "text": "Five euros."
+   },
+   {
+    "by": "rosa",
+    "text": "Can I pay by card?",
+    "id": "c_can_i_pay_by_card"
+   }
+  ],
+  "reply_show": "Omid's price is his five spread fingers; Rosa's second question is the bank card she holds out while Omid offers the card machine"
+ },
+ "c_i_am_cold": {
+  "kind": "scene",
+  "idea": "the speaker is cold",
+  "moment": "On a winter street Mia stands shivering with her arms wrapped around herself and her teeth chattering; her cheeks and nose are red and small snowflakes fall",
+  "show": [
+   "Mia shivering with arms wrapped around herself",
+   "snowflakes",
+   "red cheeks and nose"
+  ],
+  "hook": "Mia's chattering, shivering pose in the falling snow",
+  "avoid": [
+   "text",
+   "a warm coat on Mia"
+  ],
+  "cast": [
+   "mia"
+  ]
  }
 }

@@ -29,6 +29,9 @@ def main(batch_path):
         if b.get("fromSketch"): row["fromSketch"] = True
         if b.get("canvaMediaId"): row["canvaMediaId"] = b["canvaMediaId"]
         print(b["conceptId"], os.path.getsize(dest) // 1024, "KB")
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from briefs import load_briefs, apply_groups
+    apply_groups(plan, load_briefs(ROOT))  # کارت‌های داخل یک گفت‌وگو همان تصویر را می‌گیرند
     json.dump(plan, open(PLAN, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     write_manifest(plan)
 
