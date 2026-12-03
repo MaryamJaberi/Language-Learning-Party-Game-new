@@ -3259,23 +3259,45 @@
    "mia"
   ]
  },
- "c_this_is_a_pen": {
+ "c_i_need_a_pen": {
   "kind": "scene",
-  "idea": "someone shows and names a pen",
-  "moment": "In a classroom Rona stands at the front and holds up a big blue pen between two fingers for the class to see, pointing at it with her other hand, a notebook open on the desk",
+  "idea": "a boy has no pen in class, a girl gives him one and he thanks her",
+  "moment": "In a classroom before a test, Timo sits at his desk holding open an EMPTY pencil case upside down with a worried face, a blank sheet of paper in front of him; at the next desk Rona turns to him and holds out a blue pen toward him; Timo is reaching for it, his worry turning into a big grateful smile with his other hand on his chest",
   "show": [
-   "Rona holding up a blue pen and pointing at it",
-   "an open notebook on the desk"
+   "Timo with an empty pencil case held upside down",
+   "a blank sheet of paper on Timo's desk",
+   "Rona holding out a blue pen to Timo",
+   "Timo reaching for the pen with a grateful smile, hand on chest"
   ],
-  "hook": "the pen held up high as the one thing everyone looks at",
+  "hook": "the empty upside-down pencil case next to the blue pen being handed over",
   "avoid": [
    "text",
-   "writing on the board",
+   "writing on the paper or board",
    "pencils",
-   "markers"
+   "other pens",
+   "speech bubbles"
   ],
   "cast": [
+   "timo",
    "rona"
-  ]
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "I need a pen",
+    "id": "c_i_need_a_pen"
+   },
+   {
+    "by": "rona",
+    "text": "This is a pen.",
+    "id": "c_this_is_a_pen"
+   },
+   {
+    "by": "timo",
+    "text": "Thank you very much.",
+    "id": "c_thank_you_very_much"
+   }
+  ],
+  "reply_show": "Timo's need is the empty upside-down pencil case and worried look; Rona's line is the blue pen she holds out to him; Timo's thanks is his big grateful smile with his hand on his chest as he takes it"
  }
 }
