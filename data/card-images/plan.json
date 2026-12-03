@@ -11470,15 +11470,18 @@
   "character": "nika",
   "file": "c_i_am_thirsty.webp",
   "prompt": "Card illustration for the phrase \"I want water.\". Setting: at a restaurant table. Omid is smiling and is holding some water. A waiter is listening. Omid is the one saying \"I want water.\" to a waiter. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "skip",
+  "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Omid is smiling and is holding some water. A waiter is listening. Omid is the one saying \"I want water.\" to a waiter.",
   "cast": [
    "omid"
   ],
   "genericSituation": false,
-  "groupOf": "c_i_am_thirsty",
-  "skipReason": "in conversation card c_i_am_thirsty"
+  "groupOf": "c_i_am_thirsty"
  },
  {
   "order": 531,
@@ -11516,7 +11519,7 @@
   "character": "zara",
   "file": "c_i_like_tea.webp",
   "prompt": "Illustration for a language-learning card for a short conversation (I like tea. / I like coffee.). What a learner must understand from the picture alone: two friends say which hot drink each one likes. The moment: At a small café table Omid happily lifts a clear glass of dark red tea towards Zara; Zara smiles back and lifts her brown cup of coffee with milk foam. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Omid holding a clear glass of red-brown tea with a sugar cube beside it, Zara holding a coffee cup with milk foam, a small round café table. The detail that makes it stick: the clear tea glass next to the foamy coffee cup, each held by its fan. A short conversation in 2 lines, in this order: Omid says \"I like tea.\"; Zara says \"I like coffee.\". Show what every line means through action and objects, never as words: Omid's line is his tea glass raised with a happy face; Zara's line is her foamy coffee cup raised in answer. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, labels on cups, a teapot logo. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcstx0It8",
   "review": {
    "relevance": 2,
@@ -11525,6 +11528,10 @@
    "clarity": 1,
    "correctness": 2
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Nika is smiling and is holding some tea. A waiter is listening. Nika is the one saying \"I like tea.\" to a waiter.",
   "cast": [
    "omid",
@@ -11661,7 +11668,7 @@
   "character": "rosa",
   "file": "c_i_want_to_eat.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"I want to eat.\". What a learner must understand from the picture alone: a hungry child says he wants to eat and a parent says the food is ready. The moment: In a kitchen Timo holds his tummy with one hand and taps an empty plate on the table with his spoon, looking hungry; Leila turns from the stove with a big smile, carrying a steaming pot of soup to the table. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Timo holding his tummy next to an empty plate and spoon, Leila carrying a steaming pot of soup towards him, kitchen table. The detail that makes it stick: Timo's empty plate and the steaming pot coming towards it. Two people talk: the first person says \"I want to eat.\" and the second person answers \"Dinner is ready!\". Show the answer through action and objects, never as words: Leila brings the steaming pot to the table with a big smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, a full plate already, a clock. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcszoy98I",
   "review": {
    "relevance": 2,
@@ -11670,6 +11677,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Adam is eating. Eva is listening. Adam is the one saying \"I want to eat.\" to Eva.",
   "cast": [
    "timo",
@@ -11763,7 +11774,7 @@
   "character": "nora",
   "file": "c_i_have_a_cat.webp",
   "prompt": "Illustration for a language-learning card for a short conversation (I have a cat. / I have a dog / Our pets are friends!). What a learner must understand from the picture alone: two children tell each other which pet they have: she has a cat, he has a dog, and the pets become friends. The moment: In a small sunny garden Mia proudly holds Pepper the orange cat in her arms and shows him to Timo; Timo stands opposite her holding the red lead of Biscuit the golden dog and points proudly at his dog; Pepper and Biscuit lean toward each other and touch noses, and both children smile at that. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Mia holding Pepper the orange cat and showing him, Timo holding the red lead of Biscuit the golden dog, pointing at his dog, Pepper and Biscuit touching noses in the middle. The detail that makes it stick: each child holding their own pet toward the other, and the cat and dog touching noses between them. A short conversation in 3 lines, in this order: Mia says \"I have a cat.\"; Timo says \"I have a dog\"; Mia says \"Our pets are friends!\". Show what every line means through action and objects, never as words: Mia's cat in her arms shows line one, Timo's dog on his lead shows line two, and the cat and dog touching noses while both children smile shows line three. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, speech bubbles, a pet shop, other animals. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcsRwKLeA",
   "review": {
    "relevance": 2,
@@ -11772,6 +11783,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sofia is talking. Pepper the cat is listening. Sofia is the one saying \"I have a cat.\" to Pepper the cat.",
   "cast": [
    "mia",
@@ -11945,7 +11960,7 @@
   "character": "mia",
   "file": "c_i_am_thirsty.webp",
   "prompt": "Illustration for a language-learning card for a short conversation (I am thirsty. / Do you want juice? / I want water.). What a learner must understand from the picture alone: a hot, sweaty child says he is thirsty; his mother offers juice but he wants water. The moment: On a sunny football field Timo, sweaty and red-faced after playing, a football at his feet, stands with his mouth open from thirst; Leila stands facing him and offers a small orange juice box in one raised hand; Timo shakes his head at the juice with one palm held up toward it saying no, and with his other hand he grabs the big clear water bottle with cold drops that Leila holds low in her other hand. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: sweaty red-faced Timo, football at his feet, hot sun, Leila offering a small orange juice box in one raised hand, Timo's palm held up toward the juice box, saying no, Timo's other hand gripping the big clear water bottle in Leila's other hand. The detail that makes it stick: Timo saying no to the juice with a raised palm while his other hand already grips the water bottle. A short conversation in 3 lines, in this order: Timo says \"I am thirsty.\"; Leila says \"Do you want juice?\"; Timo says \"I want water.\". Show what every line means through action and objects, never as words: Timo's sweaty face and open mouth show line one, Leila holding the orange juice box up toward him shows line two, and Timo's no-palm at the juice while gripping the clear water bottle shows line three. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, speech bubbles, a cafe, other children. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcsVOQ4wE",
   "review": {
    "relevance": 2,
@@ -11954,6 +11969,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling and is holding some water. Leila is listening. Adam is the one saying \"I am thirsty.\" to Leila.",
   "cast": [
    "timo",
@@ -12068,7 +12087,7 @@
   "character": "coco",
   "file": "c_good_afternoon.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"Good afternoon.\". What a learner must understand from the picture alone: two neighbours greet each other in the afternoon. The moment: On a warm sunny afternoon (sun high but slightly to the side, long soft shadows) Zara walks past a garden fence with a small bag of groceries and waves; Yusuf, watering his flowers with a green watering can on the other side of the fence, lifts his hat and waves back. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Zara waving while walking past, Yusuf lifting his hat with a watering can in the other hand, garden fence and flowers, afternoon sun. The detail that makes it stick: Yusuf lifting his hat as a greeting back. Two people talk: the first person says \"Good afternoon.\" and the second person answers \"Good afternoon, Zara!\". Show the answer through action and objects, never as words: Yusuf lifts his hat and waves back with a smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, moon, night sky, breakfast. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcsb08ga4",
   "review": {
    "relevance": 2,
@@ -12077,6 +12096,10 @@
    "clarity": 2,
    "correctness": 2
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling and is waving. Yusuf is listening. Adam is the one saying \"Good afternoon.\" to Yusuf.",
   "cast": [
    "zara",
@@ -12167,7 +12190,7 @@
   "character": "sofia",
   "file": "c_where_is_the_bus_stop.webp",
   "prompt": "Illustration for a language-learning card for a short conversation (Where is the bus stop? / It's over there. / Thank you!). What a learner must understand from the picture alone: someone asks the way to the bus stop, gets directions and says thank you. The moment: On a city pavement Rosa, holding a shopping bag, asks Adam; Adam points with his whole arm down the street towards a bus stop shelter with a bus arriving; Rosa smiles and puts her hand on her heart in thanks. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Rosa with a shopping bag, Adam pointing down the street, a bus stop shelter and a bus in the distance, Rosa's hand on her heart. The detail that makes it stick: Adam's pointing arm leading the eye to the bus stop. A short conversation in 3 lines, in this order: Rosa says \"Where is the bus stop?\"; Adam says \"It's over there.\"; Rosa says \"Thank you!\". Show what every line means through action and objects, never as words: Rosa's question is her puzzled look around; Adam's answer is his arm pointing at the bus stop; Rosa's thanks is her smile and hand on her heart. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, signs with letters, a train. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcssD1FTI",
   "review": {
    "relevance": 2,
@@ -12178,6 +12201,10 @@
    "total": 9,
    "note": "thanks gesture weak; question + pointing clear"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a city street. Luca looks thoughtful and unsure and is with a hand on the chin. Eva is smiling and is pointing. Luca is the one saying \"Where is the bus stop?\" to Eva. A bus clearly visible.",
   "cast": [
    "rosa",
@@ -12499,7 +12526,7 @@
   "character": "yusuf",
   "file": "c_i_have_a_headache.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"I have a headache.\". What a learner must understand from the picture alone: the speaker has a headache and someone kindly helps. The moment: In a living room Sam sits on the sofa pressing both hands to his temples, eyes squeezed shut and mouth turned down, because Mia is banging loudly on a toy drum behind him; Leila leans in with a worried kind face and hands him a glass of water. Feeling picture: a head-and-shoulders close-up with the face filling most of the frame, plus the CAUSE of the feeling clearly visible beside the person, so this feeling cannot be confused with a similar one. Must be visible: Sam holding his head with both hands, eyes shut, Mia hitting a toy drum in the background, Leila handing Sam a glass of water. The detail that makes it stick: Sam's hands pressed to his temples while Leila holds out the glass of water. Two people talk: the first person says \"I have a headache.\" and the second person answers \"Here, drink some water.\". Show the answer through action and objects, never as words: Leila holds a full glass of water out to Sam with a caring face. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, sound marks, blood, a thermometer, pills. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcsgbG1is",
   "review": {
    "relevance": 2,
@@ -12508,6 +12535,10 @@
    "clarity": 2,
    "correctness": 2
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Rosa looks unwell and pale and is with a hand on the forehead. A doctor looks worried and concerned. Rosa is the one saying \"I have a headache.\" to a doctor.",
   "cast": [
    "sam",
@@ -16600,7 +16631,7 @@
   "character": "dani",
   "file": "c_what_time_is_it.webp",
   "prompt": "Illustration for a language-learning card for a short conversation (What time is it? / It's half past three. / I'm late!). What a learner must understand from the picture alone: someone asks the time, hears it, and realises she is late. The moment: At a park bench Nika, holding a book bag, asks Adam; Adam lifts his wrist and shows her his wristwatch (hands only, no numbers); Nika's eyes go wide, she grabs her bag and starts running away in a hurry. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Adam showing his wristwatch on his raised wrist, Nika with wide eyes starting to run, her bag swinging. The detail that makes it stick: the wristwatch Adam shows and Nika rushing off. A short conversation in 3 lines, in this order: Nika says \"What time is it?\"; Adam says \"It's half past three.\"; Nika says \"I'm late!\". Show what every line means through action and objects, never as words: Nika's question is her pointing at Adam's wrist; Adam's answer is the watch he shows; Nika's 'I'm late!' is her wide eyes and running off with her bag. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, numbers on the watch, digital clocks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHcsoDwV2M",
   "review": {
    "relevance": 2,
@@ -16609,6 +16640,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is talking. Sofia looks thoughtful and unsure. Rosa is the one saying \"What time is it?\" to Sofia. A table and a clock clearly visible.",
   "cast": [
    "nika",
@@ -16782,16 +16817,19 @@
   "character": "pepper",
   "file": "c_i_have_a_cat.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"I have a dog\". What a learner must understand from the picture alone: a boy shows his dog to a friend. The moment: In a park Timo holds the red lead of Biscuit the golden dog; Nika kneels and pets Biscuit's head, smiling; Biscuit wags his tail. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Timo holding a red dog lead, Biscuit the golden dog wagging, Nika kneeling and petting the dog. The detail that makes it stick: the lead in Timo's hand showing the dog is his. Two people talk: the first person says \"I have a dog\" and the second person answers \"What a nice dog!\". Show the answer through action and objects, never as words: Nika kneels and happily pets Biscuit's head. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, a cat. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "skip",
+  "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is talking. Biscuit the dog is listening. Rosa is the one saying \"I have a dog\" to Biscuit the dog.",
   "cast": [
    "rosa",
    "biscuit"
   ],
   "genericSituation": true,
-  "groupOf": "c_i_have_a_cat",
-  "skipReason": "in conversation card c_i_have_a_cat"
+  "groupOf": "c_i_have_a_cat"
  },
  {
   "order": 769,
@@ -18494,16 +18532,19 @@
   "character": "sam",
   "file": "c_i_like_tea.webp",
   "prompt": "Card illustration for the phrase \"I like coffee\". Setting: in a cafe. Sara is smiling and is holding some coffee. Sofia is listening. Sara is the one saying \"I like coffee\" to Sofia. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "skip",
+  "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cafe. Sara is smiling and is holding some coffee. Sofia is listening. Sara is the one saying \"I like coffee\" to Sofia.",
   "cast": [
    "sara",
    "sofia"
   ],
   "genericSituation": false,
-  "groupOf": "c_i_like_tea",
-  "skipReason": "in conversation card c_i_like_tea"
+  "groupOf": "c_i_like_tea"
  },
  {
   "order": 850,
@@ -21082,16 +21123,19 @@
   "character": "rosa",
   "file": "c_what_time_is_it.webp",
   "prompt": "Card illustration for the phrase \"I'm late!\". Setting: in a cozy family living room. Leila is running. Rosa is listening. Leila is the one saying \"I'm late!\" to Rosa. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "skip",
+  "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila is running. Rosa is listening. Leila is the one saying \"I'm late!\" to Rosa.",
   "cast": [
    "leila",
    "rosa"
   ],
   "genericSituation": false,
-  "groupOf": "c_what_time_is_it",
-  "skipReason": "in conversation card c_what_time_is_it"
+  "groupOf": "c_what_time_is_it"
  },
  {
   "order": 970,
