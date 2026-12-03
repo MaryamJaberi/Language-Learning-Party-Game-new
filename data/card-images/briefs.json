@@ -2688,14 +2688,15 @@
  "c_i_am_thirsty": {
   "kind": "scene",
   "idea": "a hot, sweaty child says he is thirsty; his mother offers juice but he wants water",
-  "moment": "On a sunny football field Timo, sweaty and red-faced after playing, a football at his feet, wipes his forehead with his mouth open from thirst; Leila holds out a juice box in one hand and a cold water bottle with drops in the other, offering the juice first; Timo eagerly points at and reaches for the water bottle instead",
+  "moment": "On a sunny football field Timo, sweaty and red-faced after playing, a football at his feet, stands with his mouth open from thirst; Leila stands facing him and offers a small orange juice box in one raised hand; Timo shakes his head at the juice with one palm held up toward it saying no, and with his other hand he grabs the big clear water bottle with cold drops that Leila holds low in her other hand",
   "show": [
-   "sweaty red-faced Timo wiping his forehead, football at his feet",
+   "sweaty red-faced Timo, football at his feet",
    "hot sun",
-   "Leila holding a juice box in one hand and a cold water bottle with drops in the other",
-   "Timo pointing at and reaching for the water bottle, not the juice"
+   "Leila offering a small orange juice box in one raised hand",
+   "Timo's palm held up toward the juice box, saying no",
+   "Timo's other hand gripping the big clear water bottle in Leila's other hand"
   ],
-  "hook": "Timo's hand reaching past the juice box for the cold water bottle",
+  "hook": "Timo saying no to the juice with a raised palm while his other hand already grips the water bottle",
   "avoid": [
    "text",
    "speech bubbles",
@@ -2739,7 +2740,7 @@
     "id": "c_i_want_water"
    }
   ],
-  "reply_show": "Timo's sweaty face and open mouth show line one, Leila holding the juice box toward him shows line two, and Timo pointing past the juice at the cold water bottle shows line three"
+  "reply_show": "Timo's sweaty face and open mouth show line one, Leila holding the orange juice box up toward him shows line two, and Timo's no-palm at the juice while gripping the clear water bottle shows line three"
  },
  "c_where_is_the_bus_stop": {
   "kind": "scene",
