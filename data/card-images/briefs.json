@@ -3261,13 +3261,12 @@
  },
  "c_i_need_a_pen": {
   "kind": "scene",
-  "idea": "a boy has no pen in class, a girl gives him one and he thanks her",
+  "idea": "a boy has no pen in class and a girl gives him one",
   "moment": "In a classroom before a test, Timo sits at his desk holding open an EMPTY pencil case upside down with a worried face, a blank sheet of paper in front of him; at the next desk Rona turns to him and holds out a blue pen toward him; Timo is reaching for it, his worry turning into a big grateful smile with his other hand on his chest",
   "show": [
    "Timo with an empty pencil case held upside down",
    "a blank sheet of paper on Timo's desk",
-   "Rona holding out a blue pen to Timo",
-   "Timo reaching for the pen with a grateful smile, hand on chest"
+   "Rona holding out a blue pen to Timo"
   ],
   "hook": "the empty upside-down pencil case next to the blue pen being handed over",
   "avoid": [
@@ -3291,13 +3290,8 @@
     "by": "rona",
     "text": "This is a pen.",
     "id": "c_this_is_a_pen"
-   },
-   {
-    "by": "timo",
-    "text": "Thank you very much.",
-    "id": "c_thank_you_very_much"
    }
   ],
-  "reply_show": "Timo's need is the empty upside-down pencil case and worried look; Rona's line is the blue pen she holds out to him; Timo's thanks is his big grateful smile with his hand on his chest as he takes it"
+  "reply_show": "Timo's need is the empty upside-down pencil case and worried look; Rona's line is the blue pen she holds out to him"
  }
 }

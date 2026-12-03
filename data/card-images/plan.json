@@ -10471,7 +10471,7 @@
   "type": "phrase",
   "en": "Thank you very much.",
   "character": "omid",
-  "file": "c_i_need_a_pen.webp",
+  "file": "c_thank_you_very_much.webp",
   "prompt": "Card illustration for the phrase \"Thank you very much.\": a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "skip",
   "canvaMediaId": null,
@@ -10481,8 +10481,7 @@
    "rosa"
   ],
   "genericSituation": true,
-  "groupOf": "c_i_need_a_pen",
-  "skipReason": "in conversation card c_i_need_a_pen"
+  "skipReason": "no-anchor"
  },
  {
   "order": 492,
@@ -17578,9 +17577,18 @@
   "en": "I need a pen",
   "character": "rona",
   "file": "c_i_need_a_pen.webp",
-  "prompt": "Illustration for a language-learning card for a short conversation (I need a pen / This is a pen. / Thank you very much.). What a learner must understand from the picture alone: a boy has no pen in class, a girl gives him one and he thanks her. The moment: In a classroom before a test, Timo sits at his desk holding open an EMPTY pencil case upside down with a worried face, a blank sheet of paper in front of him; at the next desk Rona turns to him and holds out a blue pen toward him; Timo is reaching for it, his worry turning into a big grateful smile with his other hand on his chest. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Timo with an empty pencil case held upside down, a blank sheet of paper on Timo's desk, Rona holding out a blue pen to Timo, Timo reaching for the pen with a grateful smile, hand on chest. The detail that makes it stick: the empty upside-down pencil case next to the blue pen being handed over. A short conversation in 3 lines, in this order: Timo says \"I need a pen\"; Rona says \"This is a pen.\"; Timo says \"Thank you very much.\". Show what every line means through action and objects, never as words: Timo's need is the empty upside-down pencil case and worried look; Rona's line is the blue pen she holds out to him; Timo's thanks is his big grateful smile with his hand on his chest as he takes it. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, writing on the paper or board, pencils, other pens, speech bubbles. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for a short conversation (I need a pen / This is a pen.). What a learner must understand from the picture alone: a boy has no pen in class and a girl gives him one. The moment: In a classroom before a test, Timo sits at his desk holding open an EMPTY pencil case upside down with a worried face, a blank sheet of paper in front of him; at the next desk Rona turns to him and holds out a blue pen toward him; Timo is reaching for it, his worry turning into a big grateful smile with his other hand on his chest. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Timo with an empty pencil case held upside down, a blank sheet of paper on Timo's desk, Rona holding out a blue pen to Timo. The detail that makes it stick: the empty upside-down pencil case next to the blue pen being handed over. A short conversation in 2 lines, in this order: Timo says \"I need a pen\"; Rona says \"This is a pen.\". Show what every line means through action and objects, never as words: Timo's need is the empty upside-down pencil case and worried look; Rona's line is the blue pen she holds out to him. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, writing on the paper or board, pencils, other pens, speech bubbles. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHctuCEq9k",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "empty pencil case + blank paper, Rona hands a blue pen; Timo still worried, so the thank-you line was dropped from the conversation"
+  },
   "situation": "Setting: in a classroom. Ryan is smiling. A teacher is listening. Ryan is the one saying \"I need a pen\" to a teacher. A table and a pen clearly visible.",
   "cast": [
    "timo",
