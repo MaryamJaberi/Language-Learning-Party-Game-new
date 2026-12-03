@@ -11515,14 +11515,17 @@
   "en": "I like tea.",
   "character": "zara",
   "file": "c_i_like_tea.webp",
-  "prompt": "Card illustration for the phrase \"I like tea.\". Setting: at a restaurant table. Nika is smiling and is holding some tea. A waiter is listening. Nika is the one saying \"I like tea.\" to a waiter. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (I like tea. / I like coffee.). What a learner must understand from the picture alone: two friends say which hot drink each one likes. The moment: At a small café table Omid happily lifts a clear glass of dark red tea towards Zara; Zara smiles back and lifts her brown cup of coffee with milk foam. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Omid holding a clear glass of red-brown tea with a sugar cube beside it, Zara holding a coffee cup with milk foam, a small round café table. The detail that makes it stick: the clear tea glass next to the foamy coffee cup, each held by its fan. A short conversation in 2 lines, in this order: Omid says \"I like tea.\"; Zara says \"I like coffee.\". Show what every line means through action and objects, never as words: Omid's line is his tea glass raised with a happy face; Zara's line is her foamy coffee cup raised in answer. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, labels on cups, a teapot logo. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Nika is smiling and is holding some tea. A waiter is listening. Nika is the one saying \"I like tea.\" to a waiter.",
   "cast": [
-   "nika"
+   "omid",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 533,
@@ -11535,15 +11538,17 @@
   "type": "sentence",
   "en": "I work in a shop.",
   "character": "adam",
-  "file": "c_i_work_in_a_shop.webp",
+  "file": "c_what_is_your_job.webp",
   "prompt": "Card illustration for the phrase \"I work in a shop.\". Setting: in a small grocery shop. Sam is smiling. A cashier is listening. Sam is the one saying \"I work in a shop.\" to a cashier. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Sam is smiling. A cashier is listening. Sam is the one saying \"I work in a shop.\" to a cashier.",
   "cast": [
    "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_what_is_your_job",
+  "skipReason": "in conversation card c_what_is_your_job"
  },
  {
   "order": 534,
@@ -11648,15 +11653,17 @@
   "en": "I want to eat.",
   "character": "rosa",
   "file": "c_i_want_to_eat.webp",
-  "prompt": "Card illustration for the phrase \"I want to eat.\". Setting: at a restaurant table. Adam is eating. Eva is listening. Adam is the one saying \"I want to eat.\" to Eva. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I want to eat.\". What a learner must understand from the picture alone: a hungry child says he wants to eat and a parent says the food is ready. The moment: In a kitchen Timo holds his tummy with one hand and taps an empty plate on the table with his spoon, looking hungry; Leila turns from the stove with a big smile, carrying a steaming pot of soup to the table. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Timo holding his tummy next to an empty plate and spoon, Leila carrying a steaming pot of soup towards him, kitchen table. The detail that makes it stick: Timo's empty plate and the steaming pot coming towards it. Two people talk: the first person says \"I want to eat.\" and the second person answers \"Dinner is ready!\". Show the answer through action and objects, never as words: Leila brings the steaming pot to the table with a big smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, a full plate already, a clock. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Adam is eating. Eva is listening. Adam is the one saying \"I want to eat.\" to Eva.",
   "cast": [
-   "adam",
-   "eva"
+   "timo",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 539,
@@ -11693,14 +11700,17 @@
   "en": "I need a doctor.",
   "character": "leila",
   "file": "c_i_need_a_doctor.webp",
-  "prompt": "Card illustration for the phrase \"I need a doctor.\". Setting: in a doctor's examination room. Yusuf is smiling. A doctor is listening. Yusuf is the one saying \"I need a doctor.\" to a doctor. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I need a doctor.\". What a learner must understand from the picture alone: a hurt person says he needs a doctor and a helper calls one. The moment: On a park path Yusuf sits on the ground holding his swollen red ankle with a pained face, his walking stick fallen beside him; Zara kneels next to him, one hand on his shoulder, and holds her phone to her ear. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Yusuf holding his swollen ankle on the ground, his walking stick on the path, Zara kneeling with her phone at her ear. The detail that makes it stick: Yusuf's swollen ankle and Zara already calling on the phone. Two people talk: the first person says \"I need a doctor.\" and the second person answers \"I will call a doctor.\". Show the answer through action and objects, never as words: Zara kneels beside Yusuf and holds her phone to her ear with a calm, caring face. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, blood, an ambulance, a hospital. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Yusuf is smiling. A doctor is listening. Yusuf is the one saying \"I need a doctor.\" to a doctor.",
   "cast": [
-   "yusuf"
+   "yusuf",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 541,
@@ -11714,15 +11724,17 @@
   "en": "Where is the hotel?",
   "character": "marta",
   "file": "c_where_is_the_hotel.webp",
-  "prompt": "Card illustration for the phrase \"Where is the hotel?\". Setting: on a train station platform. Tony looks thoughtful and unsure and is with a hand on the chin. Eva is smiling and is pointing. Tony is the one saying \"Where is the hotel?\" to Eva. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (Where is the hotel? / Turn left at the traffic lights. / Thank you!). What a learner must understand from the picture alone: a traveller asks the way to the hotel, gets directions to turn left at the traffic lights and says thanks. The moment: On a city street corner Omid, pulling a wheeled suitcase, asks Nika; Nika points to the left at a set of traffic lights a little ahead, beyond which a tall hotel building with a revolving door stands; Omid smiles and gives a thumbs-up. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Omid with a wheeled suitcase, Nika pointing left at the traffic lights, traffic lights showing green, a tall hotel building with a revolving door and a doorman to the left. The detail that makes it stick: Nika's arm pointing left at the traffic lights with the hotel beyond. A short conversation in 3 lines, in this order: Omid says \"Where is the hotel?\"; Nika says \"Turn left at the traffic lights.\"; Omid says \"Thank you!\". Show what every line means through action and objects, never as words: Omid's question is his suitcase and searching look; Nika's answer is her arm pointing left at the traffic lights with the hotel beyond; Omid's thanks is his smile and thumbs-up. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, signs with letters, a bus stop, a train. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Tony looks thoughtful and unsure and is with a hand on the chin. Eva is smiling and is pointing. Tony is the one saying \"Where is the hotel?\" to Eva.",
   "cast": [
-   "tony",
-   "eva"
+   "omid",
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 542,
@@ -11825,15 +11837,17 @@
   "en": "Open the door, please.",
   "character": "rosa",
   "file": "c_open_the_door_please.webp",
-  "prompt": "Card illustration for the sentence \"Open the door, please.\": a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (Open the door, please. / The door is open.). What a learner must understand from the picture alone: someone with full hands asks for the door to be opened, and it is opened. The moment: At the front door of a house Leila carries a big cardboard box with both arms, unable to use her hands, and nods towards the door; Timo pulls the door wide open and holds it, smiling. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Leila carrying a big box with both arms, Timo holding the front door wide open, the open doorway. The detail that makes it stick: Leila's full arms and the door swinging wide open thanks to Timo. A short conversation in 2 lines, in this order: Leila says \"Open the door, please.\"; Timo says \"The door is open.\". Show what every line means through action and objects, never as words: Leila's request is her full arms and nod at the door; Timo's answer is him holding the door wide open. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, a doorbell, keys. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Timo is smiling. Sam is listening. Timo is the one saying \"Open the door, please.\" to Sam.",
   "cast": [
-   "timo",
-   "sam"
+   "leila",
+   "timo"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 546,
@@ -11893,14 +11907,16 @@
   "en": "I like apples.",
   "character": "mia",
   "file": "c_i_like_apples.webp",
-  "prompt": "Card illustration for the phrase \"I like apples.\". Setting: at a restaurant table. Eva is talking. A waiter is listening. Eva is the one saying \"I like apples.\" to a waiter. A table and an apple clearly visible. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I like apples.\". What a learner must understand from the picture alone: the speaker likes apples. The moment: At an outdoor market fruit stall Mia holds a shiny red apple in both hands and takes a big happy bite, eyes closed with delight, next to a crate full of red and green apples. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Mia biting a red apple with a delighted face, a crate of red and green apples. The detail that makes it stick: Mia's big happy bite of the apple. Do not show: text, price tags, other fruit taking focus. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Eva is talking. A waiter is listening. Eva is the one saying \"I like apples.\" to a waiter. A table and an apple clearly visible.",
   "cast": [
-   "eva"
+   "mia"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 549,
@@ -11944,16 +11960,18 @@
   "type": "sentence",
   "en": "The door is open.",
   "character": "mia",
-  "file": "c_the_door_is_open.webp",
+  "file": "c_open_the_door_please.webp",
   "prompt": "Card illustration for the sentence \"The door is open.\": a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Adam is smiling. Sam is listening. Adam is the one saying \"The door is open.\" to Sam.",
   "cast": [
    "adam",
    "sam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "groupOf": "c_open_the_door_please",
+  "skipReason": "in conversation card c_open_the_door_please"
  },
  {
   "order": 551,
@@ -12012,15 +12030,16 @@
   "en": "This is a pen.",
   "character": "eva",
   "file": "c_this_is_a_pen.webp",
-  "prompt": "Card illustration for the phrase \"This is a pen.\". Setting: in a cozy family living room. Nika is talking. Zara is listening. Nika is the one saying \"This is a pen.\" to Zara. A table and a pen clearly visible. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"This is a pen.\". What a learner must understand from the picture alone: someone shows and names a pen. The moment: In a classroom Rona stands at the front and holds up a big blue pen between two fingers for the class to see, pointing at it with her other hand, a notebook open on the desk. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Rona holding up a blue pen and pointing at it, an open notebook on the desk. The detail that makes it stick: the pen held up high as the one thing everyone looks at. Do not show: text, writing on the board, pencils, markers. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Nika is talking. Zara is listening. Nika is the one saying \"This is a pen.\" to Zara. A table and a pen clearly visible.",
   "cast": [
-   "nika",
-   "zara"
+   "rona"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 554,
@@ -16279,15 +16298,17 @@
   "en": "What is your job?",
   "character": "zara",
   "file": "c_what_is_your_job.webp",
-  "prompt": "Card illustration for the phrase \"What is your job?\". Setting: in an office. Luca is talking. Sofia looks thoughtful and unsure. Luca is the one saying \"What is your job?\" to Sofia. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (What is your job? / I work in a shop.). What a learner must understand from the picture alone: someone asks about a job and the other says he works in a shop. The moment: At a friendly neighbourhood party Nika, holding a juice, asks Adam a question with a curious open hand; Adam answers proudly, and a big thought cloud above him shows himself behind a shop counter with shelves of bread and fruit, wearing an apron. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Nika with a curious open-hand gesture, Adam answering proudly, a thought cloud showing Adam in an apron behind a shop counter with full shelves. The detail that makes it stick: the thought cloud of Adam working behind the shop counter. A short conversation in 2 lines, in this order: Nika says \"What is your job?\"; Adam says \"I work in a shop.\". Show what every line means through action and objects, never as words: Nika's question is her curious open hand towards Adam; Adam's answer is the thought cloud of himself in an apron behind a shop counter. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, price tags with numbers, shop signs with letters. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Luca is talking. Sofia looks thoughtful and unsure. Luca is the one saying \"What is your job?\" to Sofia.",
   "cast": [
-   "luca",
-   "sofia"
+   "nika",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 748,
@@ -16594,16 +16615,18 @@
   "type": "phrase",
   "en": "Turn left at the traffic lights",
   "character": "sofia",
-  "file": "c_turn_left_at_the_traffic_lights.webp",
+  "file": "c_where_is_the_hotel.webp",
   "prompt": "Card illustration for the phrase \"Turn left at the traffic lights\". Setting: on a city street. Eva is talking. Kim is listening. Eva is the one saying \"Turn left at the traffic lights\" to Kim. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Kim is a 60-year-old polite Korean man with neat grey hair and a beige cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: on a city street. Eva is talking. Kim is listening. Eva is the one saying \"Turn left at the traffic lights\" to Kim.",
   "cast": [
    "eva",
    "kim"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_where_is_the_hotel",
+  "skipReason": "in conversation card c_where_is_the_hotel"
  },
  {
   "order": 762,
@@ -18455,16 +18478,18 @@
   "type": "sentence",
   "en": "I like coffee",
   "character": "sam",
-  "file": "c_i_like_coffee.webp",
+  "file": "c_i_like_tea.webp",
   "prompt": "Card illustration for the phrase \"I like coffee\". Setting: in a cafe. Sara is smiling and is holding some coffee. Sofia is listening. Sara is the one saying \"I like coffee\" to Sofia. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: in a cafe. Sara is smiling and is holding some coffee. Sofia is listening. Sara is the one saying \"I like coffee\" to Sofia.",
   "cast": [
    "sara",
    "sofia"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_i_like_tea",
+  "skipReason": "in conversation card c_i_like_tea"
  },
  {
   "order": 850,

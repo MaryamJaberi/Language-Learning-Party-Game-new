@@ -3004,5 +3004,276 @@
    }
   ],
   "reply_show": "Mia's cat in her arms shows line one, Timo's dog on his lead shows line two, and the cat and dog touching noses while both children smile shows line three"
+ },
+ "c_i_like_tea": {
+  "kind": "scene",
+  "idea": "two friends say which hot drink each one likes",
+  "moment": "At a small café table Omid happily lifts a clear glass of dark red tea towards Zara; Zara smiles back and lifts her brown cup of coffee with milk foam",
+  "show": [
+   "Omid holding a clear glass of red-brown tea with a sugar cube beside it",
+   "Zara holding a coffee cup with milk foam",
+   "a small round café table"
+  ],
+  "hook": "the clear tea glass next to the foamy coffee cup, each held by its fan",
+  "avoid": [
+   "text",
+   "labels on cups",
+   "a teapot logo"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "I like tea.",
+    "id": "c_i_like_tea"
+   },
+   {
+    "by": "zara",
+    "text": "I like coffee.",
+    "id": "c_i_like_coffee"
+   }
+  ],
+  "reply_show": "Omid's line is his tea glass raised with a happy face; Zara's line is her foamy coffee cup raised in answer"
+ },
+ "c_what_is_your_job": {
+  "kind": "scene",
+  "idea": "someone asks about a job and the other says he works in a shop",
+  "moment": "At a friendly neighbourhood party Nika, holding a juice, asks Adam a question with a curious open hand; Adam answers proudly, and a big thought cloud above him shows himself behind a shop counter with shelves of bread and fruit, wearing an apron",
+  "show": [
+   "Nika with a curious open-hand gesture",
+   "Adam answering proudly",
+   "a thought cloud showing Adam in an apron behind a shop counter with full shelves"
+  ],
+  "hook": "the thought cloud of Adam working behind the shop counter",
+  "avoid": [
+   "text",
+   "price tags with numbers",
+   "shop signs with letters"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "What is your job?",
+    "id": "c_what_is_your_job"
+   },
+   {
+    "by": "adam",
+    "text": "I work in a shop.",
+    "id": "c_i_work_in_a_shop"
+   }
+  ],
+  "reply_show": "Nika's question is her curious open hand towards Adam; Adam's answer is the thought cloud of himself in an apron behind a shop counter"
+ },
+ "c_i_want_to_eat": {
+  "kind": "scene",
+  "idea": "a hungry child says he wants to eat and a parent says the food is ready",
+  "moment": "In a kitchen Timo holds his tummy with one hand and taps an empty plate on the table with his spoon, looking hungry; Leila turns from the stove with a big smile, carrying a steaming pot of soup to the table",
+  "show": [
+   "Timo holding his tummy next to an empty plate and spoon",
+   "Leila carrying a steaming pot of soup towards him",
+   "kitchen table"
+  ],
+  "hook": "Timo's empty plate and the steaming pot coming towards it",
+  "avoid": [
+   "text",
+   "a full plate already",
+   "a clock"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "Dinner is ready!",
+  "reply_show": "Leila brings the steaming pot to the table with a big smile",
+  "reply_tr": {
+   "nl": "Het eten is klaar!",
+   "de": "Das Essen ist fertig!",
+   "fr": "Le dîner est prêt !",
+   "es": "¡La cena está lista!",
+   "it": "La cena è pronta!",
+   "pt": "O jantar está pronto!",
+   "tr": "Yemek hazır!",
+   "pl": "Obiad gotowy!",
+   "uk": "Вечеря готова!",
+   "ar": "العشاء جاهز!",
+   "fa": "شام حاضره!",
+   "hi": "खाना तैयार है!",
+   "zh": "晚饭好了！",
+   "ja": "ごはんできたよ！",
+   "ko": "저녁 다 됐어!"
+  }
+ },
+ "c_i_need_a_doctor": {
+  "kind": "scene",
+  "idea": "a hurt person says he needs a doctor and a helper calls one",
+  "moment": "On a park path Yusuf sits on the ground holding his swollen red ankle with a pained face, his walking stick fallen beside him; Zara kneels next to him, one hand on his shoulder, and holds her phone to her ear",
+  "show": [
+   "Yusuf holding his swollen ankle on the ground",
+   "his walking stick on the path",
+   "Zara kneeling with her phone at her ear"
+  ],
+  "hook": "Yusuf's swollen ankle and Zara already calling on the phone",
+  "avoid": [
+   "text",
+   "blood",
+   "an ambulance",
+   "a hospital"
+  ],
+  "cast": [
+   "yusuf",
+   "zara"
+  ],
+  "reply": "I will call a doctor.",
+  "reply_show": "Zara kneels beside Yusuf and holds her phone to her ear with a calm, caring face",
+  "reply_tr": {
+   "nl": "Ik bel een dokter.",
+   "de": "Ich rufe einen Arzt.",
+   "fr": "J'appelle un médecin.",
+   "es": "Voy a llamar a un médico.",
+   "it": "Chiamo un medico.",
+   "pt": "Vou chamar um médico.",
+   "tr": "Doktor çağıracağım.",
+   "pl": "Zadzwonię po lekarza.",
+   "uk": "Я викличу лікаря.",
+   "ar": "سأتصل بطبيب.",
+   "fa": "به دکتر زنگ می‌زنم.",
+   "hi": "मैं डॉक्टर को बुलाता हूँ।",
+   "zh": "我去叫医生。",
+   "ja": "医者を呼ぶね。",
+   "ko": "의사를 부를게요."
+  }
+ },
+ "c_where_is_the_hotel": {
+  "kind": "scene",
+  "idea": "a traveller asks the way to the hotel, gets directions to turn left at the traffic lights and says thanks",
+  "moment": "On a city street corner Omid, pulling a wheeled suitcase, asks Nika; Nika points to the left at a set of traffic lights a little ahead, beyond which a tall hotel building with a revolving door stands; Omid smiles and gives a thumbs-up",
+  "show": [
+   "Omid with a wheeled suitcase",
+   "Nika pointing left at the traffic lights",
+   "traffic lights showing green",
+   "a tall hotel building with a revolving door and a doorman to the left"
+  ],
+  "hook": "Nika's arm pointing left at the traffic lights with the hotel beyond",
+  "avoid": [
+   "text",
+   "signs with letters",
+   "a bus stop",
+   "a train"
+  ],
+  "cast": [
+   "omid",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "Where is the hotel?",
+    "id": "c_where_is_the_hotel"
+   },
+   {
+    "by": "nika",
+    "text": "Turn left at the traffic lights.",
+    "id": "c_turn_left_at_the_traffic_lights"
+   },
+   {
+    "by": "omid",
+    "text": "Thank you!",
+    "tr": {
+     "nl": "Dank je!",
+     "de": "Danke!",
+     "fr": "Merci !",
+     "es": "¡Gracias!",
+     "it": "Grazie!",
+     "pt": "Obrigado!",
+     "tr": "Teşekkürler!",
+     "pl": "Dziękuję!",
+     "uk": "Дякую!",
+     "ar": "شكرًا!",
+     "fa": "ممنون!",
+     "hi": "धन्यवाद!",
+     "zh": "谢谢！",
+     "ja": "ありがとう！",
+     "ko": "고마워요!"
+    }
+   }
+  ],
+  "reply_show": "Omid's question is his suitcase and searching look; Nika's answer is her arm pointing left at the traffic lights with the hotel beyond; Omid's thanks is his smile and thumbs-up"
+ },
+ "c_open_the_door_please": {
+  "kind": "scene",
+  "idea": "someone with full hands asks for the door to be opened, and it is opened",
+  "moment": "At the front door of a house Leila carries a big cardboard box with both arms, unable to use her hands, and nods towards the door; Timo pulls the door wide open and holds it, smiling",
+  "show": [
+   "Leila carrying a big box with both arms",
+   "Timo holding the front door wide open",
+   "the open doorway"
+  ],
+  "hook": "Leila's full arms and the door swinging wide open thanks to Timo",
+  "avoid": [
+   "text",
+   "a doorbell",
+   "keys"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Open the door, please.",
+    "id": "c_open_the_door_please"
+   },
+   {
+    "by": "timo",
+    "text": "The door is open.",
+    "id": "c_the_door_is_open"
+   }
+  ],
+  "reply_show": "Leila's request is her full arms and nod at the door; Timo's answer is him holding the door wide open"
+ },
+ "c_i_like_apples": {
+  "kind": "scene",
+  "idea": "the speaker likes apples",
+  "moment": "At an outdoor market fruit stall Mia holds a shiny red apple in both hands and takes a big happy bite, eyes closed with delight, next to a crate full of red and green apples",
+  "show": [
+   "Mia biting a red apple with a delighted face",
+   "a crate of red and green apples"
+  ],
+  "hook": "Mia's big happy bite of the apple",
+  "avoid": [
+   "text",
+   "price tags",
+   "other fruit taking focus"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "c_this_is_a_pen": {
+  "kind": "scene",
+  "idea": "someone shows and names a pen",
+  "moment": "In a classroom Rona stands at the front and holds up a big blue pen between two fingers for the class to see, pointing at it with her other hand, a notebook open on the desk",
+  "show": [
+   "Rona holding up a blue pen and pointing at it",
+   "an open notebook on the desk"
+  ],
+  "hook": "the pen held up high as the one thing everyone looks at",
+  "avoid": [
+   "text",
+   "writing on the board",
+   "pencils",
+   "markers"
+  ],
+  "cast": [
+   "rona"
+  ]
  }
 }
