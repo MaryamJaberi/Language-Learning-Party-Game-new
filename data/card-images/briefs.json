@@ -2912,59 +2912,57 @@
  },
  "c_i_have_a_cat": {
   "kind": "scene",
-  "idea": "the speaker owns a cat",
-  "moment": "At home Mia sits on the floor next to a cat basket and a food bowl, proudly holding Pepper the orange cat in her arms and showing him to the viewer; Pepper purrs with closed eyes",
+  "idea": "two children tell each other which pet they have: she has a cat, he has a dog, and the pets become friends",
+  "moment": "In a small sunny garden Mia proudly holds Pepper the orange cat in her arms and shows him to Timo; Timo stands opposite her holding the red lead of Biscuit the golden dog and points proudly at his dog; Pepper and Biscuit lean toward each other and touch noses, and both children smile at that",
   "show": [
-   "Mia proudly holding Pepper the orange cat",
-   "cat basket",
-   "cat food bowl"
+   "Mia holding Pepper the orange cat and showing him",
+   "Timo holding the red lead of Biscuit the golden dog, pointing at his dog",
+   "Pepper and Biscuit touching noses in the middle"
   ],
-  "hook": "Mia holding her own cat next to his basket and bowl",
+  "hook": "each child holding their own pet toward the other, and the cat and dog touching noses between them",
   "avoid": [
    "text",
-   "a dog",
-   "a pet shop"
+   "speech bubbles",
+   "a pet shop",
+   "other animals"
   ],
   "cast": [
-   "mia"
-  ]
- },
- "c_i_have_a_dog": {
-  "kind": "scene",
-  "idea": "a boy shows his dog to a friend",
-  "moment": "In a park Timo holds the red lead of Biscuit the golden dog; Nika kneels and pets Biscuit's head, smiling; Biscuit wags his tail",
-  "show": [
-   "Timo holding a red dog lead",
-   "Biscuit the golden dog wagging",
-   "Nika kneeling and petting the dog"
+   "mia",
+   "timo"
   ],
-  "hook": "the lead in Timo's hand showing the dog is his",
-  "avoid": [
-   "text",
-   "a cat"
+  "lines": [
+   {
+    "by": "mia",
+    "text": "I have a cat.",
+    "id": "c_i_have_a_cat"
+   },
+   {
+    "by": "timo",
+    "text": "I have a dog",
+    "id": "c_i_have_a_dog"
+   },
+   {
+    "by": "mia",
+    "text": "Our pets are friends!",
+    "tr": {
+     "nl": "Onze huisdieren zijn vrienden!",
+     "de": "Unsere Haustiere sind Freunde!",
+     "fr": "Nos animaux sont amis !",
+     "es": "¡Nuestras mascotas son amigas!",
+     "it": "I nostri animali sono amici!",
+     "pt": "Os nossos animais são amigos!",
+     "tr": "Hayvanlarımız arkadaş!",
+     "pl": "Nasze zwierzaki się przyjaźnią!",
+     "uk": "Наші улюбленці дружать!",
+     "ar": "حيواناتنا الأليفة أصدقاء!",
+     "fa": "حیوون‌هامون با هم دوستن!",
+     "hi": "हमारे पालतू जानवर दोस्त हैं!",
+     "zh": "我们的宠物是好朋友！",
+     "ja": "うちのペット、仲良しだね！",
+     "ko": "우리 동물들은 친구야!"
+    }
+   }
   ],
-  "cast": [
-   "timo",
-   "nika"
-  ],
-  "reply": "What a nice dog!",
-  "reply_show": "Nika kneels and happily pets Biscuit's head",
-  "reply_tr": {
-   "nl": "Wat een lieve hond!",
-   "de": "Was für ein schöner Hund!",
-   "fr": "Quel joli chien !",
-   "es": "¡Qué perro tan bonito!",
-   "it": "Che bel cane!",
-   "pt": "Que cão tão giro!",
-   "tr": "Ne güzel köpek!",
-   "pl": "Jaki fajny pies!",
-   "uk": "Який гарний пес!",
-   "ar": "يا له من كلب لطيف!",
-   "fa": "چه سگ قشنگی!",
-   "hi": "कितना प्यारा कुत्ता है!",
-   "zh": "多好的狗啊！",
-   "ja": "いい犬だね！",
-   "ko": "정말 귀여운 강아지다!"
-  }
+  "reply_show": "Mia's cat in her arms shows line one, Timo's dog on his lead shows line two, and the cat and dog touching noses while both children smile shows line three"
  }
 }
