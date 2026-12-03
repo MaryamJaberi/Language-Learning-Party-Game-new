@@ -2610,19 +2610,361 @@
  "c_i_am_cold": {
   "kind": "scene",
   "idea": "the speaker is cold",
-  "moment": "On a winter street Mia stands shivering with her arms wrapped around herself and her teeth chattering; her cheeks and nose are red and small snowflakes fall",
+  "moment": "On a snowy winter street Mia, in only her yellow dress, stands shivering with her arms wrapped around herself, teeth chattering, red nose; Leila kneels beside her and wraps her own thick turquoise scarf around Mia's neck with a caring smile",
   "show": [
    "Mia shivering with arms wrapped around herself",
-   "snowflakes",
-   "red cheeks and nose"
+   "falling snowflakes",
+   "Leila wrapping her own scarf around Mia's neck",
+   "Leila's bare neck where the scarf was"
   ],
-  "hook": "Mia's chattering, shivering pose in the falling snow",
+  "hook": "Leila's scarf going from her own neck onto shivering Mia",
   "avoid": [
    "text",
    "a warm coat on Mia"
   ],
   "cast": [
+   "mia",
+   "leila"
+  ],
+  "reply": "Here, take my scarf.",
+  "reply_show": "Leila takes the scarf off her own neck and wraps it around Mia",
+  "reply_tr": {
+   "nl": "Hier, neem mijn sjaal.",
+   "de": "Hier, nimm meinen Schal.",
+   "fr": "Tiens, prends mon écharpe.",
+   "es": "Toma, ponte mi bufanda.",
+   "it": "Tieni, prendi la mia sciarpa.",
+   "pt": "Toma, leva o meu cachecol.",
+   "tr": "Al, atkımı tak.",
+   "pl": "Masz, weź mój szalik.",
+   "uk": "Ось, візьми мій шарф.",
+   "ar": "خذي، هذا وشاحي.",
+   "fa": "بیا، شال‌گردنِ من رو بگیر.",
+   "hi": "लो, मेरा मफ़लर ले लो।",
+   "zh": "给，戴上我的围巾。",
+   "ja": "はい、私のマフラーをどうぞ。",
+   "ko": "자, 내 목도리 해."
+  }
+ },
+ "c_water_please": {
+  "kind": "scene",
+  "idea": "a guest asks the waiter for water and the waiter brings it",
+  "moment": "In a small cosy restaurant Sam sits at a table with an empty glass and a plate of food, holding up his empty glass towards Omid the waiter; Omid, with a white apron, leans in and pours clear water from a glass jug into Sam's glass",
+  "show": [
+   "Sam at a restaurant table holding up an empty glass",
+   "Omid in a white waiter's apron",
+   "clear water pouring from a glass jug into the glass"
+  ],
+  "hook": "water pouring from the jug into the glass Sam holds up",
+  "avoid": [
+   "text",
+   "wine",
+   "a menu with words"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Here you are.",
+  "reply_show": "Omid pours water from his jug into Sam's raised glass",
+  "reply_tr": {
+   "nl": "Alstublieft.",
+   "de": "Bitte schön.",
+   "fr": "Voilà.",
+   "es": "Aquí tiene.",
+   "it": "Ecco a lei.",
+   "pt": "Aqui está.",
+   "tr": "Buyurun.",
+   "pl": "Proszę bardzo.",
+   "uk": "Ось, будь ласка.",
+   "ar": "تفضل.",
+   "fa": "بفرمایید.",
+   "hi": "लीजिए।",
+   "zh": "给您。",
+   "ja": "どうぞ。",
+   "ko": "여기 있습니다."
+  }
+ },
+ "c_i_am_thirsty": {
+  "kind": "scene",
+  "idea": "a child is thirsty after playing and his mother gives him water",
+  "moment": "On a sunny football field Timo, sweaty and red-faced after playing, with a football at his feet, wipes his forehead, tongue slightly out and mouth open from thirst; Leila hands him a cold water bottle with drops on it",
+  "show": [
+   "sweaty Timo with a football at his feet",
+   "hot sun",
+   "Leila holding out a cold water bottle with drops"
+  ],
+  "hook": "Timo's dry open mouth reaching for the cold water bottle",
+  "avoid": [
+   "text",
+   "a glass of juice"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "Here, drink some water.",
+  "reply_show": "Leila holds the cold water bottle out to Timo",
+  "reply_tr": {
+   "nl": "Hier, drink wat water.",
+   "de": "Hier, trink etwas Wasser.",
+   "fr": "Tiens, bois de l'eau.",
+   "es": "Toma, bebe agua.",
+   "it": "Tieni, bevi un po' d'acqua.",
+   "pt": "Toma, bebe água.",
+   "tr": "Al, biraz su iç.",
+   "pl": "Masz, napij się wody.",
+   "uk": "Ось, попий води.",
+   "ar": "خذ، اشرب بعض الماء.",
+   "fa": "بیا، یه کم آب بخور.",
+   "hi": "लो, थोड़ा पानी पी लो।",
+   "zh": "给，喝点水。",
+   "ja": "はい、お水を飲んで。",
+   "ko": "자, 물 좀 마셔."
+  }
+ },
+ "c_where_is_the_bus_stop": {
+  "kind": "scene",
+  "idea": "someone asks the way to the bus stop, gets directions and says thank you",
+  "moment": "On a city pavement Rosa, holding a shopping bag, asks Adam; Adam points with his whole arm down the street towards a bus stop shelter with a bus arriving; Rosa smiles and puts her hand on her heart in thanks",
+  "show": [
+   "Rosa with a shopping bag",
+   "Adam pointing down the street",
+   "a bus stop shelter and a bus in the distance",
+   "Rosa's hand on her heart"
+  ],
+  "hook": "Adam's pointing arm leading the eye to the bus stop",
+  "avoid": [
+   "text",
+   "signs with letters",
+   "a train"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Where is the bus stop?",
+    "id": "c_where_is_the_bus_stop"
+   },
+   {
+    "by": "adam",
+    "text": "It's over there.",
+    "tr": {
+     "nl": "Daar.",
+     "de": "Da drüben.",
+     "fr": "C'est là-bas.",
+     "es": "Está allí.",
+     "it": "È laggiù.",
+     "pt": "É ali.",
+     "tr": "Şurada.",
+     "pl": "Tam.",
+     "uk": "Он там.",
+     "ar": "إنه هناك.",
+     "fa": "اون‌جاست.",
+     "hi": "वह वहाँ है।",
+     "zh": "在那边。",
+     "ja": "あそこです。",
+     "ko": "저기 있어요."
+    }
+   },
+   {
+    "by": "rosa",
+    "text": "Thank you!",
+    "tr": {
+     "nl": "Dank u!",
+     "de": "Danke!",
+     "fr": "Merci !",
+     "es": "¡Gracias!",
+     "it": "Grazie!",
+     "pt": "Obrigada!",
+     "tr": "Teşekkürler!",
+     "pl": "Dziękuję!",
+     "uk": "Дякую!",
+     "ar": "شكراً!",
+     "fa": "ممنون!",
+     "hi": "धन्यवाद!",
+     "zh": "谢谢！",
+     "ja": "ありがとう！",
+     "ko": "고마워요!"
+    }
+   }
+  ],
+  "reply_show": "Rosa's question is her puzzled look around; Adam's answer is his arm pointing at the bus stop; Rosa's thanks is her smile and hand on her heart"
+ },
+ "c_i_have_a_headache": {
+  "kind": "feeling",
+  "idea": "the speaker has a headache",
+  "moment": "In a living room Sam sits on the sofa pressing both hands to his temples, eyes squeezed shut and mouth turned down; Mia nearby bangs loudly on a toy drum, which makes it worse; a glass of water on the side table",
+  "show": [
+   "Sam holding his head with both hands, eyes shut",
+   "Mia hitting a toy drum",
+   "glass of water on the table"
+  ],
+  "hook": "Sam's hands pressed to his temples with eyes squeezed shut",
+  "avoid": [
+   "text",
+   "sound marks",
+   "blood",
+   "a thermometer"
+  ],
+  "cast": [
+   "sam",
    "mia"
   ]
+ },
+ "c_good_afternoon": {
+  "kind": "scene",
+  "idea": "two neighbours greet each other in the afternoon",
+  "moment": "On a warm sunny afternoon (sun high but slightly to the side, long soft shadows) Zara walks past a garden fence with a small bag of groceries and waves; Yusuf, watering his flowers with a green watering can on the other side of the fence, lifts his hat and waves back",
+  "show": [
+   "Zara waving while walking past",
+   "Yusuf lifting his hat with a watering can in the other hand",
+   "garden fence and flowers",
+   "afternoon sun"
+  ],
+  "hook": "Yusuf lifting his hat as a greeting back",
+  "avoid": [
+   "text",
+   "moon",
+   "night sky",
+   "breakfast"
+  ],
+  "cast": [
+   "zara",
+   "yusuf"
+  ],
+  "reply": "Good afternoon, Zara!",
+  "reply_show": "Yusuf lifts his hat and waves back with a smile",
+  "reply_tr": {
+   "nl": "Goedemiddag, Zara!",
+   "de": "Guten Tag, Zara!",
+   "fr": "Bonjour, Zara !",
+   "es": "¡Buenas tardes, Zara!",
+   "it": "Buon pomeriggio, Zara!",
+   "pt": "Boa tarde, Zara!",
+   "tr": "Tünaydın, Zara!",
+   "pl": "Dzień dobry, Zaro!",
+   "uk": "Добрий день, Заро!",
+   "ar": "مساء الخير يا زارا!",
+   "fa": "عصر بخیر، زارا!",
+   "hi": "नमस्ते, ज़ारा!",
+   "zh": "下午好，扎拉！",
+   "ja": "こんにちは、ザラ！",
+   "ko": "안녕하세요, 자라!"
+  }
+ },
+ "c_what_time_is_it": {
+  "kind": "scene",
+  "idea": "someone asks the time, hears it, and realises she is late",
+  "moment": "At a park bench Nika, holding a book bag, asks Adam; Adam lifts his wrist and shows her his wristwatch (hands only, no numbers); Nika's eyes go wide, she grabs her bag and starts running away in a hurry",
+  "show": [
+   "Adam showing his wristwatch on his raised wrist",
+   "Nika with wide eyes starting to run",
+   "her bag swinging"
+  ],
+  "hook": "the wristwatch Adam shows and Nika rushing off",
+  "avoid": [
+   "text",
+   "numbers on the watch",
+   "digital clocks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "What time is it?",
+    "id": "c_what_time_is_it"
+   },
+   {
+    "by": "adam",
+    "text": "It's half past three.",
+    "tr": {
+     "nl": "Het is half vier.",
+     "de": "Es ist halb vier.",
+     "fr": "Il est trois heures et demie.",
+     "es": "Son las tres y media.",
+     "it": "Sono le tre e mezza.",
+     "pt": "São três e meia.",
+     "tr": "Saat üç buçuk.",
+     "pl": "Jest wpół do czwartej.",
+     "uk": "Пів на четверту.",
+     "ar": "إنها الثالثة والنصف.",
+     "fa": "ساعت سه و نیمه.",
+     "hi": "साढ़े तीन बजे हैं।",
+     "zh": "三点半。",
+     "ja": "3時半です。",
+     "ko": "3시 반이에요."
+    }
+   },
+   {
+    "by": "nika",
+    "text": "I'm late!",
+    "id": "c_im_late"
+   }
+  ],
+  "reply_show": "Nika's question is her pointing at Adam's wrist; Adam's answer is the watch he shows; Nika's 'I'm late!' is her wide eyes and running off with her bag"
+ },
+ "c_i_have_a_cat": {
+  "kind": "scene",
+  "idea": "the speaker owns a cat",
+  "moment": "At home Mia sits on the floor next to a cat basket and a food bowl, proudly holding Pepper the orange cat in her arms and showing him to the viewer; Pepper purrs with closed eyes",
+  "show": [
+   "Mia proudly holding Pepper the orange cat",
+   "cat basket",
+   "cat food bowl"
+  ],
+  "hook": "Mia holding her own cat next to his basket and bowl",
+  "avoid": [
+   "text",
+   "a dog",
+   "a pet shop"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "c_i_have_a_dog": {
+  "kind": "scene",
+  "idea": "a boy shows his dog to a friend",
+  "moment": "In a park Timo holds the red lead of Biscuit the golden dog; Nika kneels and pets Biscuit's head, smiling; Biscuit wags his tail",
+  "show": [
+   "Timo holding a red dog lead",
+   "Biscuit the golden dog wagging",
+   "Nika kneeling and petting the dog"
+  ],
+  "hook": "the lead in Timo's hand showing the dog is his",
+  "avoid": [
+   "text",
+   "a cat"
+  ],
+  "cast": [
+   "timo",
+   "nika"
+  ],
+  "reply": "What a nice dog!",
+  "reply_show": "Nika kneels and happily pets Biscuit's head",
+  "reply_tr": {
+   "nl": "Wat een lieve hond!",
+   "de": "Was für ein schöner Hund!",
+   "fr": "Quel joli chien !",
+   "es": "¡Qué perro tan bonito!",
+   "it": "Che bel cane!",
+   "pt": "Que cão tão giro!",
+   "tr": "Ne güzel köpek!",
+   "pl": "Jaki fajny pies!",
+   "uk": "Який гарний пес!",
+   "ar": "يا له من كلب لطيف!",
+   "fa": "چه سگ قشنگی!",
+   "hi": "कितना प्यारा कुत्ता है!",
+   "zh": "多好的狗啊！",
+   "ja": "いい犬だね！",
+   "ko": "정말 귀여운 강아지다!"
+  }
  }
 }
