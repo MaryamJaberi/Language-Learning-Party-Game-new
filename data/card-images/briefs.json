@@ -5857,11 +5857,11 @@
  "c_do_you_play_sport": {
   "kind": "scene",
   "idea": "a sporty girl asks another girl if she plays sport, and the other girl answers that she swims",
-  "moment": "At the edge of an indoor swimming pool, Rona in her football jersey with a ball under her arm turns to Nika and asks with a curious open hand; Nika, with wet hair, a towel over her shoulder, holds up swimming goggles and a swim cap with a big smile",
+  "moment": "In the bright entrance hall of a sports centre, Rona in her football jersey with a ball under her arm turns to Nika and asks with a curious open hand; Nika, fully dressed in her colorful oversized sweater with a sports bag on her shoulder and slightly damp hair, happily holds up swimming goggles and a swim cap",
   "show": [
    "Rona with a football under her arm, asking with an open hand",
-   "Nika with wet hair, towel on shoulder, holding up swimming goggles and a swim cap",
-   "blue swimming pool with lane ropes behind them"
+   "Nika fully dressed in her sweater with a sports bag, holding up swimming goggles and a swim cap",
+   "a glass window behind them showing a blue swimming pool with lane ropes, empty"
   ],
   "hook": "Nika holding up her swimming goggles in answer to Rona's question",
   "avoid": [
@@ -5869,14 +5869,16 @@
    "speech bubbles",
    "numbers",
    "signs with writing",
-   "logos"
+   "logos",
+   "swimsuits",
+   "people in the water"
   ],
   "cast": [
    "rona",
    "nika"
   ],
   "reply": "Yes, I swim.",
-  "reply_show": "Nika, wet-haired with a towel, proudly holds up her swimming goggles and swim cap next to the pool",
+  "reply_show": "Nika, fully dressed with a sports bag, proudly holds up her swimming goggles and swim cap, with the pool visible through the window behind her",
   "reply_tr": {
    "nl": "Ja, ik zwem.",
    "de": "Ja, ich schwimme.",
