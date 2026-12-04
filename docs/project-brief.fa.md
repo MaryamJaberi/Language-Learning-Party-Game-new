@@ -11,7 +11,7 @@
 - ریپو: همین (`Language-Learning-Party-Game-new`) · آینهٔ AI Studio: `Language-Learning-Party-Game-studio`
 - Google Play · لینک‌های AI Studio: `language-app-dour.ai.studio` و `language-learning-party-game.ai.studio`
 - دادهٔ بازی: پوشهٔ Google Drive با شناسهٔ `18SC15GQByVrShchd76btsBHU_is7amOK`
-- اسناد مرتبط: `claude/learning-aids-log.md`، `docs/card-image-logic.md`
+- اسناد مرتبط: [`docs/learning-aids-log.md`](learning-aids-log.md)، [`docs/card-image-logic.md`](card-image-logic.md)
 
 ## تصمیم‌های قطعی
 - هر زبان از هر زبان دیگری قابل یادگیری است (هر زبان هم مبدأ هم مقصد)، فارسی هم به‌عنوان زبان یادگیری. سطح‌ها بر مبنای CEFR با سطح‌های میانی مثل A1+.
@@ -28,6 +28,8 @@
 - **پول خرج نمی‌شود**؛ فقط اشتراک Canvaی موجود.
 
 ## وضعیت
+> شمارش به‌روز و بررسی‌شده با کد (تصاویر کارت، تست‌ها، زبان‌ها): [`STATUS.md`](../STATUS.md). عددهای پایین تاریخ همین برگه را دارند.
+
 حدود ۲۵ تصویر کارت از ~۶۹۰۰ · تصاویر دیکشنری تصویریِ اشیا تأییدشده؛ نوبت کارت‌های جمله و عبارتِ آدم‌دار · PRهای #41–#43 merge شده · تصاویر فروشگاه Google Play در جریان: صحنه‌های واقعی زندگی، چهره‌های متنوع (نه همه با یک خنده)، تناسب درست اشیا، گربه در آخرین تصویر، جمله‌های انگلیسی مناسب
 
 ## منتظر مریم

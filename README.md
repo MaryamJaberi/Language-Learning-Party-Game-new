@@ -7,7 +7,7 @@
 ## چه دارد
 
 - بازی گروهی ۴، ۶ یا ۸ نفره با یک گوشی، و حالت تک‌نفره و دوئل
-- 51 زبان در فهرست زبان‌ها، با سطح‌بندی CEFR (از A1 تا C1)
+- 38 زبان در فهرست زبان‌ها (۱۷ زبان با بانک تمرین کامل)، با سطح‌بندی CEFR (از A0 تا C2، با سطح‌های میانی مثل A1+)
 - کارت چالش و شمارندهٔ زنجیرهٔ پاسخ درست (فقط نمایشی، بدون امتیاز اضافه)
 - مرور واژه‌های اشتباه با جعبهٔ لایتنر و موتور سختیِ تطبیقی
 - کار بدون اینترنت (PWA) و بستهٔ اندروید
@@ -25,23 +25,28 @@ npm run build    # ساخت نسخهٔ نهایی
 ## تست‌ها
 
 ```bash
-npm test             # ۳۰ فایل تست واحد و مسیر کاربر (vitest)
+npm test             # ۵۵ فایل تست واحد و مسیر کاربر (vitest)
 npm run test:rules   # قاعده‌های پایگاه‌داده؛ شبیه‌ساز Firestore باید روشن باشد
 ```
 
-وضعیت در آخرین اجرا (۱۸ نوامبر ۲۰۲۶): ۲۰۷ تست قبول، ۲۵ تست رد. تست‌های ردشده در این فایل‌ها هستند و باید یکی‌یکی بررسی شوند که تست کهنه شده یا بازی باگ دارد:
+نتیجهٔ آخرین اجرا، تست‌های ردشده و تست‌های دستیِ انجام‌نشده: [STATUS.md](STATUS.md#known-bugs).
 
-| فایل | رد |
+## Project docs (مستندات پروژه)
+
+| سند | چه چیزی در آن است |
 |---|---|
-| dorAdaptiveEngine | ۶ |
-| comprehensiveMasteryAndMatchmaking | ۴ |
-| duelAndDiverseScenarios | ۴ |
-| userFlows | ۴ |
-| setupScreenFull | ۳ |
-| challengeAndComboSystem | ۲ |
-| comprehensiveUsabilityAndQualityAudit | ۲ |
-
-تست‌های دستی که هنوز کسی انجام نداده: بازبینی ترجمهٔ واژه‌ها به دست یک گویشور بومی برای هر زبان، و یک دور کامل با چهار نفر واقعی.
+| [STATUS.md](STATUS.md) | وضعیت امروز با شمارش، بررسی‌شده با کد (انگلیسی) |
+| [GOALS.md](GOALS.md) | **پیش‌نویس** هدف؛ هنوز مریم تأییدش نکرده |
+| [ROADMAP.md](ROADMAP.md) | نقشهٔ راه؛ بعد از تأیید GOALS نوشته می‌شود |
+| [docs/project-brief.fa.md](docs/project-brief.fa.md) | معرفی پروژه، تصمیم‌های قطعی، منتظر مریم |
+| [docs/card-image-logic.md](docs/card-image-logic.md) | منطق تصویر کارت‌ها |
+| [docs/learning-aids-log.md](docs/learning-aids-log.md) | یافته‌های علمی چرخ‌های کمکی |
+| [docs/STATE_MACHINES.md](docs/STATE_MACHINES.md) | نقشهٔ ماشین‌های حالت (ناوبری و جریان بازی) |
+| [docs/claude-code-prompt.md](docs/claude-code-prompt.md) | پرامپت شروع برای Claude Code |
+| [AGENTS.md](AGENTS.md) | قاعده‌های همهٔ ابزارهای هوش مصنوعی |
+| [i18n/README.md](i18n/README.md) | چندزبانگی رابط |
+| [android-studio-project/GOOGLE_PLAY_UPLOAD_GUIDE.md](android-studio-project/GOOGLE_PLAY_UPLOAD_GUIDE.md) | ساخت و انتشار نسخهٔ گوگل‌پلی |
+| [data/card-images/README.md](data/card-images/README.md) · [scripts/card-images/README.md](scripts/card-images/README.md) · [assets-src/canva-base/README.md](assets-src/canva-base/README.md) | تصاویر کارت با Canva |
 
 ## امنیت
 
