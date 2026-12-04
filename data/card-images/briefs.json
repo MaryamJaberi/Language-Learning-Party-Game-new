@@ -4196,13 +4196,13 @@
  "c_where_do_you_live": {
   "kind": "scene",
   "idea": "two new neighbours tell each other their homes: one lives in a flat, the other in a house",
-  "moment": "On a sunny street corner Rona with a football under her arm asks Adam; above Adam a thought cloud shows a tall apartment building with one lit window and Adam waving from its small balcony; above Rona a second thought cloud shows a small house with a garden and a football goal",
+  "moment": "On a sunny street corner Rona (on the LEFT, football under her arm) asks Adam (on the RIGHT). Directly above Adam's head on the right, a thought cloud whose little bubbles trail down to Adam's head shows a tall grey apartment block with Adam himself waving from its small balcony. Directly above Rona's head on the left, a thought cloud whose bubbles trail down to Rona's head shows a small house with a garden and a football goal and Rona in the garden",
   "show": [
-   "Rona with a football asking Adam",
-   "thought cloud of a tall apartment building with Adam on a small balcony",
-   "thought cloud of a small house with a garden"
+   "Rona on the left with a football, asking Adam",
+   "Adam on the right; his own thought cloud above HIM shows a tall apartment block with Adam on its balcony",
+   "Rona's own thought cloud above HER shows a small house with a garden and football goal"
   ],
-  "hook": "the two thought clouds side by side: the tall block of flats and the small house",
+  "hook": "each thought cloud sits above its owner and shows the owner inside: Adam on the balcony of the tall flat, Rona in the garden of the small house",
   "avoid": [
    "text",
    "speech bubbles",
