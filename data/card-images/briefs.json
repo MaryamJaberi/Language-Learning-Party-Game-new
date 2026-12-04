@@ -5437,5 +5437,333 @@
   "cast": [
    "timo"
   ]
+ },
+ "c_where_is_the_bathroom": {
+  "kind": "scene",
+  "idea": "a little girl in a café urgently needs the toilet and the café owner shows her where it is",
+  "moment": "In a cosy café, Mia stands crossing her legs and pressing her knees together, hands holding the hem of her dress, looking up urgently at Zara; Zara in her saffron apron points with a smile to a small white door at the back with a simple toilet pictogram of a figure",
+  "show": [
+   "Mia crossing her legs, urgent face",
+   "Zara in a saffron apron pointing to a door at the back",
+   "small white door at the back of the café with a simple person pictogram"
+  ],
+  "hook": "Mia's crossed legs and Zara's finger pointing at the toilet door",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "the letters WC",
+   "toilet bowl visible"
+  ],
+  "cast": [
+   "mia",
+   "zara"
+  ],
+  "reply": "It's over there.",
+  "reply_show": "Zara points to the small toilet door at the back of the café",
+  "reply_tr": {
+   "nl": "Het is daar.",
+   "de": "Sie ist dort drüben.",
+   "fr": "C'est là-bas.",
+   "es": "Está allí.",
+   "it": "È laggiù.",
+   "pt": "É ali.",
+   "tr": "Şurada.",
+   "pl": "Jest tam.",
+   "uk": "Он там.",
+   "ar": "إنه هناك.",
+   "fa": "اونجاست.",
+   "hi": "वह वहाँ है।",
+   "zh": "在那边。",
+   "ja": "あそこだよ。",
+   "ko": "저기 있어요."
+  }
+ },
+ "c_how_do_i_get_to_the_centre": {
+  "kind": "scene",
+  "idea": "a young man new in the city asks how to get to the city centre and a student tells him to take the tram",
+  "moment": "At a tram stop on a Dutch street, Adam holds a big unfolded paper map with a puzzled face; Nika points to a yellow-and-blue city tram arriving, and far down the street the towers and old gabled houses of the city centre are visible",
+  "show": [
+   "Adam holding an open paper map, puzzled",
+   "Nika pointing at an arriving tram",
+   "old gabled houses and a church tower of the city centre in the distance"
+  ],
+  "hook": "Nika's pointing hand leading from the arriving tram to the old city centre behind it",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "writing on the map",
+   "tram number",
+   "route display"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Take the tram.",
+  "reply_show": "Nika points at the tram that is arriving and goes toward the old city centre",
+  "reply_tr": {
+   "nl": "Neem de tram.",
+   "de": "Nimm die Straßenbahn.",
+   "fr": "Prends le tram.",
+   "es": "Toma el tranvía.",
+   "it": "Prendi il tram.",
+   "pt": "Pegue o bonde.",
+   "tr": "Tramvaya bin.",
+   "pl": "Jedź tramwajem.",
+   "uk": "Їдь трамваєм.",
+   "ar": "اركب الترام.",
+   "fa": "با تراموا برو.",
+   "hi": "ट्राम ले लो।",
+   "zh": "坐有轨电车吧。",
+   "ja": "路面電車に乗って。",
+   "ko": "트램을 타세요."
+  }
+ },
+ "c_i_am_a_student": {
+  "kind": "scene",
+  "idea": "two women meet and say what they do: one is a university student, the other is a school teacher",
+  "moment": "At a friendly neighbourhood get-together in a garden, Nika and Leila have just met and shake hands. Nika wears a backpack and hugs a pile of thick textbooks; a small thought cloud above her shows her sitting in a university lecture hall. Leila holds a stack of children's exercise books and a red pen; a small thought cloud above her shows her standing in front of a small class of young children at a blank board",
+  "show": [
+   "Nika with a backpack, hugging a pile of thick textbooks",
+   "Leila holding a stack of children's exercise books and a red pen",
+   "the two women shaking hands and smiling",
+   "thought cloud above Nika: Nika in a university lecture hall",
+   "thought cloud above Leila: Leila teaching a small class of young children at a blank board"
+  ],
+  "hook": "the two thought clouds side by side: lecture hall above the student, children's classroom above the teacher",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "writing on the board",
+   "writing on books"
+  ],
+  "cast": [
+   "nika",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "I am a student",
+    "id": "c_i_am_a_student"
+   },
+   {
+    "by": "leila",
+    "text": "I work as a teacher",
+    "id": "c_i_work_as_a_teacher"
+   }
+  ],
+  "reply_show": "Nika's backpack, textbooks and lecture-hall thought cloud show she is a student; Leila's exercise books, red pen and thought cloud of teaching young children show she works as a teacher"
+ },
+ "c_its_sunny_today": {
+  "kind": "scene",
+  "idea": "the sun is shining today, so the family wants to go to the beach",
+  "moment": "In the morning Leila opens the living-room curtains and bright sunshine pours in over a clear blue sky; Timo is already holding a bucket and spade and jumps with joy; Sam lifts a beach bag with a towel and a ball sticking out",
+  "show": [
+   "Leila opening the curtains to bright sunshine and blue sky",
+   "Timo jumping with a bucket and spade",
+   "Sam holding up a beach bag with a towel and a beach ball"
+  ],
+  "hook": "the bright sunbeam through the open curtains falling on Timo's bucket and spade",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "rain",
+   "clouds"
+  ],
+  "cast": [
+   "leila",
+   "timo",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "It's sunny today",
+    "id": "c_its_sunny_today"
+   },
+   {
+    "by": "timo",
+    "text": "I like the beach",
+    "id": "c_i_like_the_beach"
+   },
+   {
+    "by": "sam",
+    "text": "Let's go!",
+    "tr": {
+     "nl": "Kom op, we gaan!",
+     "de": "Los geht's!",
+     "fr": "Allons-y !",
+     "es": "¡Vamos!",
+     "it": "Andiamo!",
+     "pt": "Vamos!",
+     "tr": "Hadi gidelim!",
+     "pl": "Chodźmy!",
+     "uk": "Ходімо!",
+     "ar": "هيا بنا!",
+     "fa": "بریم!",
+     "hi": "चलो चलें!",
+     "zh": "我们走吧！",
+     "ja": "行こう！",
+     "ko": "가자!"
+    }
+   }
+  ],
+  "reply_show": "Leila opening the curtains to the sun shows it is sunny; Timo's bucket and spade show he likes the beach; Sam lifting the beach bag shows they are leaving now"
+ },
+ "c_its_cold_today": {
+  "kind": "scene",
+  "idea": "it is cold today, so the grandmother gives her grandson a scarf",
+  "moment": "At the open front door on a frosty morning, snowflakes and white frost outside, Timo shivers with his arms wrapped around himself and his breath a little white cloud; Rosa holds out a thick knitted saffron scarf and a woolly hat to him",
+  "show": [
+   "Timo shivering, arms around himself, breath visible",
+   "Rosa holding out a knitted scarf and hat",
+   "frost and a few snowflakes outside the open door"
+  ],
+  "hook": "Timo's visible breath and shiver next to the warm scarf in Rosa's hands",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "thermometer",
+   "numbers"
+  ],
+  "cast": [
+   "timo",
+   "rosa"
+  ],
+  "reply": "Take your scarf.",
+  "reply_show": "Rosa holds out a thick scarf and a woolly hat to Timo",
+  "reply_tr": {
+   "nl": "Neem je sjaal mee.",
+   "de": "Nimm deinen Schal.",
+   "fr": "Prends ton écharpe.",
+   "es": "Llévate la bufanda.",
+   "it": "Prendi la sciarpa.",
+   "pt": "Leve seu cachecol.",
+   "tr": "Atkını al.",
+   "pl": "Weź szalik.",
+   "uk": "Візьми шарф.",
+   "ar": "خذ وشاحك.",
+   "fa": "شال‌گردنت رو بردار.",
+   "hi": "अपना मफ़लर ले लो।",
+   "zh": "带上你的围巾。",
+   "ja": "マフラーを持って行って。",
+   "ko": "목도리 가져가."
+  }
+ },
+ "c_im_sad": {
+  "kind": "feeling",
+  "idea": "a little girl is sad because her ice cream fell on the ground, and her mother comforts her",
+  "moment": "On a sunny pavement, Mia stands with tears on her cheeks and drooping shoulders, an empty cone in her hand and a scoop of pink ice cream splashed on the ground at her feet; Leila kneels next to her with open arms to give her a hug",
+  "show": [
+   "Mia with tears and an empty ice cream cone",
+   "pink ice cream scoop on the ground",
+   "Leila kneeling with open arms"
+  ],
+  "hook": "the empty cone in Mia's hand and the fallen scoop at her feet",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ],
+  "reply": "Don't be sad.",
+  "reply_show": "Leila kneels with open arms to hug and comfort Mia",
+  "reply_tr": {
+   "nl": "Wees niet verdrietig.",
+   "de": "Sei nicht traurig.",
+   "fr": "Ne sois pas triste.",
+   "es": "No estés triste.",
+   "it": "Non essere triste.",
+   "pt": "Não fique triste.",
+   "tr": "Üzülme.",
+   "pl": "Nie smuć się.",
+   "uk": "Не сумуй.",
+   "ar": "لا تحزني.",
+   "fa": "ناراحت نباش.",
+   "hi": "दुखी मत हो।",
+   "zh": "别难过。",
+   "ja": "悲しまないで。",
+   "ko": "슬퍼하지 마."
+  }
+ },
+ "c_im_angry": {
+  "kind": "feeling",
+  "idea": "a boy is angry because the dog chewed his drawing",
+  "moment": "In the living room, Timo stands with clenched fists, red face and frowning eyebrows, stamping one foot; in front of him Biscuit the golden dog sits with a torn, chewed drawing of a colourful rocket in his mouth and pieces of paper on the floor",
+  "show": [
+   "Timo with clenched fists, red frowning face, stamping",
+   "Biscuit the golden dog holding a torn drawing in his mouth",
+   "torn paper pieces on the floor"
+  ],
+  "hook": "the chewed drawing in Biscuit's mouth facing Timo's clenched fists",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "steam from ears",
+   "sound marks"
+  ],
+  "cast": [
+   "timo"
+  ]
+ },
+ "c_this_is_my_house": {
+  "kind": "scene",
+  "idea": "a woman shows a visitor her house and the visitor admires the big kitchen",
+  "moment": "In the doorway of a bright, very large open kitchen with a long counter and many cupboards, Zara opens her arms wide in a welcoming gesture; Rona steps in behind her with wide eyes and both arms spread to show how big the kitchen is",
+  "show": [
+   "Zara with arms opened wide in welcome",
+   "Rona with wide eyes spreading her arms",
+   "a very large bright kitchen with a long counter and many cupboards"
+  ],
+  "hook": "Rona's arms spread wide in front of the huge kitchen",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "house number"
+  ],
+  "cast": [
+   "zara",
+   "rona"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "This is my house",
+    "id": "c_this_is_my_house"
+   },
+   {
+    "by": "rona",
+    "text": "The kitchen is big",
+    "id": "c_the_kitchen_is_big"
+   }
+  ],
+  "reply_show": "Zara's welcoming open arms in her doorway show it is her house; Rona's arms spread wide in front of the huge kitchen show the kitchen is big"
  }
 }
