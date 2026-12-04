@@ -3555,12 +3555,13 @@
  },
  "c_the_traffic_was_terrible_this_morning": {
   "kind": "scene",
-  "idea": "a man arrives at work late and stressed because of a very bad traffic jam this morning",
-  "moment": "Sam rushes into the office in the morning, tie crooked, hair messy, holding car keys and a briefcase, wiping his forehead with a tired, annoyed face; a big thought cloud above him shows a long line of cars stuck bumper to bumper on a road with himself in one car, honking",
+  "idea": "a man arrives late and stressed because of a very bad traffic jam this morning",
+  "moment": "In the morning Sam rushes into his sister Zara's small cafe, tie crooked, hair messy, holding car keys and a briefcase, wiping his forehead with a tired, annoyed face; a big thought cloud above him shows a long line of cars stuck bumper to bumper on a road with himself in one car; Zara behind the counter answers kindly and hands him a cup of hot coffee",
   "show": [
    "Sam rushing in with car keys, briefcase and a crooked tie",
    "thought cloud of a long traffic jam with Sam in one car",
-   "morning sun through the office window"
+   "morning sun through the cafe window",
+   "Zara behind the counter holding out a hot cup of coffee to Sam"
   ],
   "hook": "the thought cloud of the endless line of stuck cars",
   "avoid": [
@@ -3571,8 +3572,28 @@
    "road signs with writing"
   ],
   "cast": [
-   "sam"
-  ]
+   "sam",
+   "zara"
+  ],
+  "reply": "Oh no! Here is a coffee.",
+  "reply_show": "Zara smiles kindly and holds out a steaming cup of coffee to tired Sam",
+  "reply_tr": {
+   "nl": "O nee! Hier is een koffie.",
+   "de": "Oh nein! Hier ist ein Kaffee.",
+   "fr": "Oh non ! Voilà un café.",
+   "es": "¡Oh, no! Aquí tienes un café.",
+   "it": "Oh no! Ecco un caffè.",
+   "pt": "Ah, não! Aqui está um café.",
+   "tr": "Eyvah! Al, bir kahve.",
+   "pl": "Och nie! Masz kawę.",
+   "uk": "Ой, ні! Ось кава.",
+   "ar": "يا للأسف! تفضّل قهوة.",
+   "fa": "ای وای! بیا، یه قهوه.",
+   "hi": "अरे नहीं! यह लो कॉफ़ी।",
+   "zh": "哎呀！给你一杯咖啡。",
+   "ja": "あらら！コーヒーどうぞ。",
+   "ko": "어머! 커피 여기 있어요."
+  }
  },
  "c_can_you_recommend_a_good_restaurant": {
   "kind": "scene",
@@ -3614,5 +3635,322 @@
    "ja": "ピザ屋さんがいいですよ。とてもおいしいです。",
    "ko": "피자집에 가 보세요. 아주 좋아요."
   }
+ },
+ "c_where_can_i_buy_a_sim_card": {
+  "kind": "scene",
+  "idea": "a traveller just arrived at the airport has no phone signal and asks where to buy a SIM card; the helper points to the phone shop",
+  "moment": "In a bright airport arrivals hall Yusuf, with a suitcase, holds up his phone with a puzzled face; the phone screen shows a little crossed-out signal icon; at the information desk Nika smiles and points across the hall to a small phone shop whose window shows big colourful SIM cards and phones",
+  "show": [
+   "Yusuf with a suitcase holding up his phone with a crossed-out signal icon",
+   "Nika at the information desk pointing",
+   "a small phone shop with big SIM cards and phones in the window"
+  ],
+  "hook": "the giant colourful SIM card in the phone shop window",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "shop signs with letters",
+   "logos",
+   "airport signs with writing"
+  ],
+  "cast": [
+   "yusuf",
+   "nika"
+  ],
+  "reply": "At the phone shop over there.",
+  "reply_show": "Nika points across the hall to the small phone shop with big SIM cards in the window",
+  "reply_tr": {
+   "nl": "Bij de telefoonwinkel daar.",
+   "de": "Im Handyladen da drüben.",
+   "fr": "Au magasin de téléphones, là-bas.",
+   "es": "En la tienda de móviles de allí.",
+   "it": "Al negozio di telefoni laggiù.",
+   "pt": "Na loja de telemóveis ali.",
+   "tr": "Şuradaki telefon dükkanında.",
+   "pl": "W sklepie z telefonami tam.",
+   "uk": "У магазині телефонів он там.",
+   "ar": "في محل الهواتف هناك.",
+   "fa": "توی موبایل‌فروشی اون‌جا.",
+   "hi": "वहाँ फ़ोन की दुकान पर।",
+   "zh": "在那边的手机店。",
+   "ja": "あそこの携帯ショップです。",
+   "ko": "저기 휴대폰 가게에서요."
+  }
+ },
+ "c_what_is_your_phone_number": {
+  "kind": "scene",
+  "idea": "after a language class a young man asks a new friend for her phone number and she types it into his phone",
+  "moment": "In a classroom after the lesson, chairs and a plain board behind, Adam shyly holds out his open phone to Nika with a hopeful smile; Nika happily takes the phone and types on it with one finger",
+  "show": [
+   "Adam holding out his phone with a shy hopeful smile",
+   "Nika typing on Adam's phone",
+   "a plain classroom with chairs"
+  ],
+  "hook": "the phone passing from Adam's hand to Nika's typing finger",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers on the phone screen",
+   "writing on the board"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Give me your phone. I will type it.",
+  "reply_show": "Nika takes Adam's phone and types her number on it with one finger",
+  "reply_tr": {
+   "nl": "Geef me je telefoon. Ik typ het.",
+   "de": "Gib mir dein Handy. Ich tippe sie ein.",
+   "fr": "Donne-moi ton téléphone. Je le tape.",
+   "es": "Dame tu móvil. Lo escribo yo.",
+   "it": "Dammi il telefono. Lo scrivo io.",
+   "pt": "Dá-me o teu telemóvel. Eu escrevo.",
+   "tr": "Telefonunu ver. Ben yazayım.",
+   "pl": "Daj mi telefon. Wpiszę go.",
+   "uk": "Дай мені телефон. Я наберу.",
+   "ar": "أعطني هاتفك. سأكتبه.",
+   "fa": "گوشیتو بده. خودم می‌نویسمش.",
+   "hi": "अपना फ़ोन दो। मैं लिख देती हूँ।",
+   "zh": "把手机给我，我来输入。",
+   "ja": "スマホ貸して。入れてあげる。",
+   "ko": "폰 줘. 내가 입력할게."
+  }
+ },
+ "c_what_are_you_doing_this_weekend": {
+  "kind": "scene",
+  "idea": "two friends make a weekend plan: one asks about the weekend, the other is free on Saturday, and they decide on a picnic",
+  "moment": "On a Friday afternoon in Zara's cafe Zara leans over the counter and asks Adam; Adam answers with a relaxed happy shrug, and a thought cloud above him shows himself lying lazily in the sun with nothing to do; Zara happily lifts a picnic basket with a checked cloth onto the counter",
+  "show": [
+   "Zara at the cafe counter asking Adam",
+   "thought cloud of Adam lying lazily in the sun with nothing to do",
+   "Zara lifting a picnic basket with a checked cloth"
+  ],
+  "hook": "the picnic basket Zara lifts up as the answer to Adam's free day",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "calendars",
+   "numbers"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "What are you doing this weekend?",
+    "id": "c_what_are_you_doing_this_weekend"
+   },
+   {
+    "by": "adam",
+    "text": "I am free on Saturday.",
+    "id": "c_i_am_free_on_saturday"
+   },
+   {
+    "by": "zara",
+    "text": "Great! Let's have a picnic.",
+    "tr": {
+     "nl": "Leuk! Laten we gaan picknicken.",
+     "de": "Super! Lass uns picknicken.",
+     "fr": "Super ! Faisons un pique-nique.",
+     "es": "¡Genial! Hagamos un pícnic.",
+     "it": "Bene! Facciamo un picnic.",
+     "pt": "Ótimo! Vamos fazer um piquenique.",
+     "tr": "Harika! Hadi piknik yapalım.",
+     "pl": "Super! Zróbmy piknik.",
+     "uk": "Чудово! Давай влаштуємо пікнік.",
+     "ar": "رائع! لنقم بنزهة.",
+     "fa": "عالیه! بیا بریم پیک‌نیک.",
+     "hi": "बढ़िया! चलो पिकनिक करते हैं।",
+     "zh": "太好了！我们去野餐吧。",
+     "ja": "いいね！ピクニックしよう。",
+     "ko": "좋아! 소풍 가자."
+    }
+   }
+  ],
+  "reply_show": "Zara's question is her leaning over the counter towards Adam; Adam's free Saturday is the thought cloud of himself lazing in the sun with nothing to do; Zara's plan is the picnic basket she happily lifts up"
+ },
+ "c_i_usually_stay_home_on_weekends": {
+  "kind": "scene",
+  "idea": "a man who usually stays home at the weekend, happily relaxing while everyone else goes out",
+  "moment": "On a sunny weekend morning Omid sits deep in his sofa in slippers and a cosy dressing gown, a mug of tea in his hand and Pepper the orange cat asleep on his lap; through the big window behind him neighbours ride past on bikes and carry beach bags; Omid gives a happy lazy wave from the sofa without getting up",
+  "show": [
+   "Omid on the sofa in slippers and dressing gown with a mug of tea",
+   "Pepper the orange cat asleep on his lap",
+   "neighbours outside the window going out on bikes with beach bags"
+  ],
+  "hook": "Omid waving happily from the sofa while everyone outside rushes out",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "calendars",
+   "numbers",
+   "TV screens with writing"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_the_flight_was_delayed_by_two_hours": {
+  "kind": "scene",
+  "idea": "at the airport gate a grandfather sees the flight is two hours late, and his granddaughter answers by taking out playing cards to pass the time",
+  "moment": "At an airport gate Yusuf sits with his hand luggage and looks at his wristwatch with a long, tired frown; behind the big window the plane stands still with workers around it; a big round wall clock without numbers has a curved arrow showing the hand going round two times; next to him Rona grins and fans out a deck of playing cards to him",
+  "show": [
+   "Yusuf frowning at his wristwatch at the gate",
+   "the plane standing still outside the window",
+   "a round clock without numbers with a curved arrow going round twice",
+   "Rona fanning out playing cards to Yusuf"
+  ],
+  "hook": "Rona's fan of playing cards next to grandpa's long frown at his watch",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "departure boards with writing",
+   "airline logos"
+  ],
+  "cast": [
+   "yusuf",
+   "rona"
+  ],
+  "reply": "Oh no! Let's play cards.",
+  "reply_show": "Rona grins and fans out a deck of playing cards towards Yusuf",
+  "reply_tr": {
+   "nl": "O nee! Laten we kaarten.",
+   "de": "Oh nein! Lass uns Karten spielen.",
+   "fr": "Oh non ! Jouons aux cartes.",
+   "es": "¡Oh, no! Juguemos a las cartas.",
+   "it": "Oh no! Giochiamo a carte.",
+   "pt": "Ah, não! Vamos jogar às cartas.",
+   "tr": "Eyvah! Hadi kâğıt oynayalım.",
+   "pl": "Och nie! Zagrajmy w karty.",
+   "uk": "Ой, ні! Давай пограємо в карти.",
+   "ar": "يا للأسف! لنلعب الورق.",
+   "fa": "ای وای! بیا ورق بازی کنیم.",
+   "hi": "अरे नहीं! चलो ताश खेलते हैं।",
+   "zh": "哎呀！我们来打牌吧。",
+   "ja": "あらら！トランプしよう。",
+   "ko": "이런! 카드 놀이 하자."
+  }
+ },
+ "c_do_you_play_football": {
+  "kind": "scene",
+  "idea": "a boy with a football asks two adults if they play; the grandmother does not like football, the young man only likes watching it",
+  "moment": "In a living room Timo holds up a football with an excited, hopeful face towards the two adults; Rosa in her armchair, knitting, shakes her head and holds up one hand with a funny 'no thanks' face; on the sofa Adam wears a football scarf and cheers with both arms up at a TV showing a small green football pitch with players",
+  "show": [
+   "Timo holding up a football hopefully",
+   "Rosa knitting in her armchair, shaking her head with a hand up",
+   "Adam on the sofa in a football scarf cheering at a TV showing a football match"
+  ],
+  "hook": "Adam cheering at the TV in his football scarf while Rosa waves the ball away",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "scores or numbers on the TV",
+   "team logos"
+  ],
+  "cast": [
+   "timo",
+   "rosa",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "Do you play football?",
+    "id": "c_do_you_play_football"
+   },
+   {
+    "by": "rosa",
+    "text": "I don't like football",
+    "id": "c_i_dont_like_football"
+   },
+   {
+    "by": "adam",
+    "text": "I like watching football.",
+    "id": "c_i_like_watching_football"
+   }
+  ],
+  "reply_show": "Timo's question is the football he holds up to the adults; Rosa's answer is her shaking head and raised 'no thanks' hand over her knitting; Adam's answer is him cheering at the football match on TV in his scarf"
+ },
+ "c_im_tired": {
+  "kind": "scene",
+  "idea": "a man comes home exhausted after a long day at the office and his wife has dinner ready",
+  "moment": "In the evening Sam drops into the front door, tie loose, shoulders hanging, a heavy briefcase dragging on the floor, eyes half closed; a thought cloud above him shows a tall pile of papers on an office desk and a computer; in the kitchen doorway Leila smiles kindly, pulls out a chair for him and holds a steaming bowl of soup",
+  "show": [
+   "Sam at the door with a loose tie and heavy briefcase, eyes half closed",
+   "thought cloud of a tall pile of papers on an office desk",
+   "Leila pulling out a chair and holding a steaming bowl of soup"
+  ],
+  "hook": "Sam's drooping body under the thought cloud of the tall paper pile",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "clocks with numbers",
+   "writing on the papers"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I'm tired",
+    "id": "c_im_tired"
+   },
+   {
+    "by": "sam",
+    "text": "I had a long day at the office.",
+    "id": "c_i_had_a_long_day_at_the_office"
+   },
+   {
+    "by": "leila",
+    "text": "Sit down. Dinner is ready.",
+    "tr": {
+     "nl": "Ga zitten. Het eten is klaar.",
+     "de": "Setz dich. Das Essen ist fertig.",
+     "fr": "Assieds-toi. Le dîner est prêt.",
+     "es": "Siéntate. La cena está lista.",
+     "it": "Siediti. La cena è pronta.",
+     "pt": "Senta-te. O jantar está pronto.",
+     "tr": "Otur. Yemek hazır.",
+     "pl": "Usiądź. Kolacja gotowa.",
+     "uk": "Сідай. Вечеря готова.",
+     "ar": "اجلس. العشاء جاهز.",
+     "fa": "بشین. شام آماده‌ست.",
+     "hi": "बैठ जाओ। खाना तैयार है।",
+     "zh": "坐下吧，晚饭好了。",
+     "ja": "座って。夕ご飯できてるよ。",
+     "ko": "앉아. 저녁 다 됐어."
+    }
+   }
+  ],
+  "reply_show": "Sam's tiredness is his drooping body, half-closed eyes and dragging briefcase; his long office day is the thought cloud of the tall paper pile on a desk; Leila's answer is the chair she pulls out and the steaming soup she holds"
+ },
+ "c_the_flight_was_delayed_because_of_the_weather": {
+  "kind": "scene",
+  "idea": "the flight is late because a heavy snowstorm is outside the airport",
+  "moment": "In an airport waiting area a little girl, Mia, presses her nose and both hands on the big window; outside a heavy snowstorm blows and the plane is covered with thick snow while a small snow plough clears the runway; behind her Leila sits on the suitcases with a patient, slightly sad face",
+  "show": [
+   "Mia with her nose and hands pressed on the big airport window",
+   "a heavy snowstorm outside and a plane covered in thick snow",
+   "a small snow plough on the runway",
+   "Leila waiting patiently on the suitcases"
+  ],
+  "hook": "the plane buried under thick snow seen through Mia's window",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "departure boards with writing",
+   "airline logos",
+   "numbers"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ]
  }
 }
