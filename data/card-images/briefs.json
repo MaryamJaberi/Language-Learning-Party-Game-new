@@ -4531,20 +4531,22 @@
  "c_can_i_have_the_bill_please": {
   "kind": "scene",
   "idea": "after dinner a woman asks for the bill, the waitress brings it, and the husband is shocked by how long it is",
-  "moment": "At a restaurant table with empty plates, Leila raises one hand to call the waitress; Nika the waitress holds out a small tray with a very long paper receipt that unrolls down to the floor; Sam stares at the long receipt with wide eyes and both hands on his cheeks",
+  "moment": "At a restaurant table with empty plates, Leila raises one hand to call the waitress; Nika the waitress, standing in the middle, holds out a small tray from which a VERY long white paper receipt hangs straight down and lies in a big curled pile on the floor; Sam stares at the long receipt with wide eyes and both hands on his cheeks",
   "show": [
    "empty plates on the table",
    "Leila with one hand raised",
-   "Nika holding out a small tray with a very long receipt unrolling to the floor",
-   "Sam shocked, wide eyes, hands on cheeks"
+   "Nika in the centre holding out a small tray",
+   "a very long white paper receipt hanging from the tray down to the floor and piling up there in big curls",
+   "Sam shocked, wide eyes, hands on cheeks, looking at the receipt"
   ],
-  "hook": "the absurdly long receipt unrolling to the floor and Sam's shocked face",
+  "hook": "the huge white receipt strip falling from the tray into a big curled pile on the floor, in the centre of the picture",
   "avoid": [
    "text",
    "speech bubbles",
    "numbers",
    "signs with writing",
-   "writing or prices on the receipt"
+   "writing or prices on the receipt",
+   "surprise marks or motion lines"
   ],
   "cast": [
    "leila",
@@ -4790,5 +4792,318 @@
   "cast": [
    "leila"
   ]
+ },
+ "c_could_you_recommend_a_good_restaurant_nearby": {
+  "kind": "scene",
+  "idea": "a hungry tourist on the street asks a local man for a good restaurant close by, and the man points to one just across the street",
+  "moment": "On a city street, Adam with a backpack holds an open paper map and rubs his hungry belly; old Yusuf smiles and points across the street to a small cosy restaurant where people eat steaming plates of food behind the big window",
+  "show": [
+   "Adam with a backpack and an open paper map, rubbing his belly",
+   "Yusuf pointing across the street",
+   "a small cosy restaurant across the street with people eating steaming food behind the window"
+  ],
+  "hook": "Yusuf's pointing finger leading straight to the cosy restaurant full of happy diners, very close by",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "writing on the restaurant",
+   "menus with writing",
+   "hotel reception"
+  ],
+  "cast": [
+   "adam",
+   "yusuf"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Could you recommend a good restaurant nearby?",
+    "id": "c_could_you_recommend_a_good_restaurant_nearby"
+   },
+   {
+    "by": "yusuf",
+    "text": "You should try this restaurant.",
+    "id": "c_you_should_try_this_restaurant"
+   }
+  ],
+  "reply_show": "Adam's map and hungry belly ask for a place to eat; Yusuf's pointing finger recommends the restaurant across the street"
+ },
+ "c_the_meeting_starts_at_nine": {
+  "kind": "scene",
+  "idea": "in a meeting room a colleague points at the clock because the meeting starts at nine, and a latecomer rushes in apologising",
+  "moment": "In an office meeting room, Nika sits at the table with colleagues and points at the round wall clock whose hands show exactly nine o'clock; at the open door Adam bursts in out of breath, coat half on, holding a coffee, one hand on his chest in apology",
+  "show": [
+   "round wall clock with no numbers, short hand on nine and long hand on twelve",
+   "Nika at the meeting table pointing at the clock",
+   "colleagues waiting with papers",
+   "Adam rushing in at the door, out of breath, hand on chest"
+  ],
+  "hook": "Nika's finger on the clock at nine while Adam bursts in late",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "digits on the clock",
+   "writing on papers"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "The meeting starts at nine.",
+    "id": "c_the_meeting_starts_at_nine"
+   },
+   {
+    "by": "adam",
+    "text": "Sorry for being late.",
+    "id": "c_sorry_for_being_late"
+   }
+  ],
+  "reply_show": "Nika points at the clock at nine; Adam's hand on his chest and breathless rush show he is sorry for being late"
+ },
+ "c_the_project_deadline_is_next_friday": {
+  "kind": "scene",
+  "idea": "at work an engineer shows his team that the project must be finished by Friday next week",
+  "moment": "In an office, Sam stands at a big wall calendar with two weeks of empty squares and taps one square at the end of next week that is circled thick red; next to it on his desk is a tall stack of unfinished papers, and a small finish flag is stuck on the red square",
+  "show": [
+   "big wall calendar with empty squares, no writing",
+   "one square at the end of next week circled in red with a small finish flag",
+   "Sam tapping the red square",
+   "a tall stack of unfinished papers on the desk"
+  ],
+  "hook": "the red-circled day with a finish flag next week and the tall pile of work still to do",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "writing or digits on the calendar",
+   "day names"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_the_prices_have_gone_up": {
+  "kind": "scene",
+  "idea": "at the market an old woman sees that the prices are higher than before, and her husband agrees everything is expensive",
+  "moment": "At a market stall, Rosa holds one small apple and stares at the price board above the fruit, where a big red arrow points steeply upwards; next to her Yusuf opens his wallet and shows it is almost empty, shaking his head",
+  "show": [
+   "market stall with fruit",
+   "price board with only a big red upward arrow, no writing",
+   "Rosa holding one small apple, surprised",
+   "Yusuf showing an almost empty open wallet, shaking his head"
+  ],
+  "hook": "the big red arrow going up over the fruit and the almost empty wallet",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "price tags with numbers",
+   "currency symbols"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Yes, everything is expensive.",
+  "reply_show": "Yusuf shakes his head and shows his almost empty wallet",
+  "reply_tr": {
+   "nl": "Ja, alles is duur.",
+   "de": "Ja, alles ist teuer.",
+   "fr": "Oui, tout est cher.",
+   "es": "Sí, todo está caro.",
+   "it": "Sì, tutto è caro.",
+   "pt": "Sim, tudo está caro.",
+   "tr": "Evet, her şey pahalı.",
+   "pl": "Tak, wszystko jest drogie.",
+   "uk": "Так, усе дороге.",
+   "ar": "نعم، كل شيء غالٍ.",
+   "fa": "آره، همه‌چیز گران است.",
+   "hi": "हाँ, सब कुछ महँगा है।",
+   "zh": "是啊，什么都很贵。",
+   "ja": "うん、何でも高いね。",
+   "ko": "네, 다 비싸요."
+  }
+ },
+ "c_i_would_like_to_make_a_reservation": {
+  "kind": "scene",
+  "idea": "a woman phones a restaurant to book a table; the man at the restaurant asks how many people and she books for two",
+  "moment": "Split picture with a clear dividing line: on the left, at home, Zara holds a phone to her ear and holds up two fingers; on the right, in an empty restaurant, Omid holds a phone to his ear with one hand and with the other writes in a big open booking book next to a small table with two chairs",
+  "show": [
+   "dividing line between two places",
+   "Zara at home on the phone, holding up two fingers",
+   "Omid in the restaurant on the phone, writing in a big open booking book",
+   "small restaurant table with two chairs near Omid"
+  ],
+  "hook": "the phone call linking Zara's two raised fingers to Omid writing in the booking book",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "writing in the booking book",
+   "menus with writing"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "I would like to make a reservation.",
+    "id": "c_i_would_like_to_make_a_reservation"
+   },
+   {
+    "by": "omid",
+    "text": "For how many people?",
+    "tr": {
+     "nl": "Voor hoeveel personen?",
+     "de": "Für wie viele Personen?",
+     "fr": "Pour combien de personnes ?",
+     "es": "¿Para cuántas personas?",
+     "it": "Per quante persone?",
+     "pt": "Para quantas pessoas?",
+     "tr": "Kaç kişilik?",
+     "pl": "Dla ilu osób?",
+     "uk": "На скільки осіб?",
+     "ar": "لكم شخصًا؟",
+     "fa": "برای چند نفر؟",
+     "hi": "कितने लोगों के लिए?",
+     "zh": "几位？",
+     "ja": "何名様ですか？",
+     "ko": "몇 분이세요?"
+    }
+   },
+   {
+    "by": "zara",
+    "text": "I'd like to book a table for two.",
+    "id": "c_id_like_to_book_a_table_for_two"
+   }
+  ],
+  "reply_show": "Zara on the phone asks to book; Omid's pen ready over the booking book asks how many; Zara's two raised fingers and the table with two chairs show a table for two"
+ },
+ "c_i_have_a_meeting_at_ten": {
+  "kind": "scene",
+  "idea": "a father in a suit must leave for a meeting at ten, so his son, who wanted to play, waves goodbye",
+  "moment": "In the hallway at home, Sam in a suit with a laptop bag on his shoulder taps his wristwatch and opens the front door; the wall clock behind him shows almost ten; Timo holds a board game box under one arm and waves goodbye with the other hand",
+  "show": [
+   "Sam in a suit with a laptop bag, tapping his wristwatch, at the open front door",
+   "wall clock with no numbers, hands at almost ten",
+   "Timo holding a board game box and waving goodbye"
+  ],
+  "hook": "Sam tapping his watch at the door while Timo, game in hand, waves him off",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "digits on clocks or watches",
+   "writing on the game box"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I have a meeting at ten.",
+    "id": "c_i_have_a_meeting_at_ten"
+   },
+   {
+    "by": "timo",
+    "text": "See you later!",
+    "id": "c_see_you_later"
+   }
+  ],
+  "reply_show": "Sam's watch tap and the clock near ten show the meeting time; Timo's goodbye wave with the game under his arm means see you later"
+ },
+ "c_where_do_you_work": {
+  "kind": "scene",
+  "idea": "at a café a young woman asks a young man where he works, and he shows he has no job yet and is searching for one",
+  "moment": "At a café table, Nika leans forward with a cup and asks Adam; Adam shrugs with a small smile and turns his laptop towards her: the screen shows a grid of small job pictures (a chef hat, a hammer, a stethoscope, a paint brush) with a big magnifying glass over them",
+  "show": [
+   "café table with two cups",
+   "Nika leaning forward, curious",
+   "Adam shrugging and turning his laptop towards her",
+   "laptop screen with a grid of small job pictures and a big magnifying glass, no writing"
+  ],
+  "hook": "the magnifying glass searching over the little job pictures on Adam's laptop",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "writing on the screen",
+   "logos"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "Where do you work?",
+    "id": "c_where_do_you_work"
+   },
+   {
+    "by": "adam",
+    "text": "I am looking for a job.",
+    "id": "c_i_am_looking_for_a_job"
+   }
+  ],
+  "reply_show": "Nika's curious lean asks about his work; Adam's shrug and the magnifying glass over job pictures show he is looking for a job"
+ },
+ "c_id_like_to_buy": {
+  "kind": "scene",
+  "idea": "in a bakery a girl points at the thing she wants to buy and the baker checks which one",
+  "moment": "In a bakery, Mia stands at the glass counter holding a coin purse and points at a round strawberry cake inside; behind the counter Rona the baker, in a white apron, lifts that exact cake slightly with a cake server and raises her eyebrows to check",
+  "show": [
+   "glass bakery counter with cakes and pastries",
+   "Mia pointing at a round strawberry cake, coin purse in her other hand",
+   "Rona the baker in a white apron lifting that cake with a cake server, eyebrows raised"
+  ],
+  "hook": "Mia's pointing finger and the baker lifting exactly that strawberry cake",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "price tags",
+   "writing on the shop"
+  ],
+  "cast": [
+   "mia",
+   "rona"
+  ],
+  "reply": "This cake?",
+  "reply_show": "Rona lifts the strawberry cake Mia points at, eyebrows raised to check",
+  "reply_tr": {
+   "nl": "Deze taart?",
+   "de": "Diesen Kuchen?",
+   "fr": "Ce gâteau ?",
+   "es": "¿Este pastel?",
+   "it": "Questa torta?",
+   "pt": "Este bolo?",
+   "tr": "Bu pastayı mı?",
+   "pl": "To ciasto?",
+   "uk": "Цей торт?",
+   "ar": "هذه الكعكة؟",
+   "fa": "این کیک؟",
+   "hi": "यह केक?",
+   "zh": "这个蛋糕吗？",
+   "ja": "このケーキですか？",
+   "ko": "이 케이크요?"
+  }
  }
 }
