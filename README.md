@@ -36,8 +36,8 @@ npm run test:rules   # قاعده‌های پایگاه‌داده؛ شبیه‌
 | سند | چه چیزی در آن است |
 |---|---|
 | [STATUS.md](STATUS.md) | وضعیت امروز با شمارش، بررسی‌شده با کد (انگلیسی) |
-| [GOALS.md](GOALS.md) | **پیش‌نویس** هدف؛ هنوز مریم تأییدش نکرده |
-| [ROADMAP.md](ROADMAP.md) | نقشهٔ راه؛ بعد از تأیید GOALS نوشته می‌شود |
+| [GOALS.md](GOALS.md) | هدف‌ها — تأییدشده (۴ دسامبر ۲۰۲۶) |
+| [ROADMAP.md](ROADMAP.md) | نقشهٔ راه: مایل‌استون‌ها و کارها با تخمین ساعت کار |
 | [docs/project-brief.fa.md](docs/project-brief.fa.md) | معرفی پروژه، تصمیم‌های قطعی، منتظر مریم |
 | [docs/card-image-logic.md](docs/card-image-logic.md) | منطق تصویر کارت‌ها |
 | [docs/learning-aids-log.md](docs/learning-aids-log.md) | یافته‌های علمی چرخ‌های کمکی |
