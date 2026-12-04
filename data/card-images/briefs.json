@@ -4353,15 +4353,16 @@
  },
  "c_i_lost_my_boarding_pass": {
   "kind": "scene",
-  "idea": "a traveller at the airport gate cannot find his boarding pass",
-  "moment": "At an airport gate with a plane outside the big window, Sam turns out his empty jacket pockets in panic, his open backpack on the floor with clothes spilling out; a thought cloud above him shows a long paper ticket with a plane picture",
+  "idea": "a traveller at the airport gate cannot find his boarding pass and the gate worker shows him it is on his phone",
+  "moment": "At an airport gate with a plane outside the big window, Sam turns out his empty jacket pockets in panic, his open backpack on the floor with clothes spilling out; Zara, the gate worker in a lapis blue uniform, smiles calmly and points at the phone in Sam's other hand, whose screen shows a small ticket picture with a plane",
   "show": [
-   "Sam turning out empty pockets in panic",
+   "Sam turning out an empty pocket in panic",
    "open backpack with clothes spilling out",
-   "thought cloud of a paper ticket with a plane picture",
+   "Zara in a gate uniform smiling and pointing at Sam's phone",
+   "phone screen with a small ticket picture with a plane, no writing",
    "plane through the window"
   ],
-  "hook": "the empty turned-out pockets under the thought cloud of the missing ticket",
+  "hook": "the empty turned-out pocket next to the phone with the ticket that Zara points to",
   "avoid": [
    "text",
    "speech bubbles",
@@ -4370,7 +4371,27 @@
    "writing on the ticket"
   ],
   "cast": [
-   "sam"
-  ]
+   "sam",
+   "zara"
+  ],
+  "reply": "Don't worry. It's on your phone.",
+  "reply_show": "Zara calmly points at the ticket picture on the phone screen in Sam's hand",
+  "reply_tr": {
+   "nl": "Geen zorgen. Hij staat op je telefoon.",
+   "de": "Keine Sorge. Sie ist auf deinem Handy.",
+   "fr": "Pas de souci. Elle est sur ton téléphone.",
+   "es": "No te preocupes. Está en tu móvil.",
+   "it": "Non preoccuparti. È sul tuo telefono.",
+   "pt": "Não se preocupe. Está no seu celular.",
+   "tr": "Merak etme. Telefonunda var.",
+   "pl": "Spokojnie. Masz ją w telefonie.",
+   "uk": "Не хвилюйтеся. Він у вашому телефоні.",
+   "ar": "لا تقلق. إنها على هاتفك.",
+   "fa": "نگران نباش. توی گوشیته.",
+   "hi": "चिंता मत करो। यह आपके फ़ोन में है।",
+   "zh": "别担心，在你的手机里。",
+   "ja": "大丈夫、スマホに入っていますよ。",
+   "ko": "걱정 마세요. 휴대폰에 있어요."
+  }
  }
 }
