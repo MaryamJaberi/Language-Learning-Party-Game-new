@@ -39,9 +39,17 @@ import { BookOpenText,
   Swords,
   Box,
   Bot,
-  MapPin
+  MapPin,
+  Sun,
+  Moon
 } from 'lucide-react';
 import { tUI, isRtlLang } from '../ui';
+import {
+  getThemePreferences,
+  resolveThemeMode,
+  toggleLightDarkMode,
+  subscribeThemePreferences
+} from '../themeManager';
 import { GameSettings } from '../types';
 import { CEFR_LEVELS, isAdminUser } from '../constants';
 import { AICoachChatModal } from '../components/lazyModals';
@@ -100,6 +108,15 @@ const IntroScreen: React.FC<Props> = ({
   const [isAdminMeetupMapOpen, setIsAdminMeetupMapOpen] = useState(false);
   const [isAICoachOpen, setIsAICoachOpen] = useState(false);
   const [isPartyChoiceModalOpen, setIsPartyChoiceModalOpen] = useState(false);
+  const [resolvedTheme, setResolvedTheme] = useState<'light' | 'dark'>(() =>
+    resolveThemeMode(getThemePreferences().mode)
+  );
+
+  useEffect(() => {
+    return subscribeThemePreferences((_prefs, resolved) => {
+      setResolvedTheme(resolved);
+    });
+  }, []);
 
   // Check for restorable game session saved in localStorage
   const [savedSession, setSavedSession] = useState<{ round: number; maxRounds: number; timestamp: number } | null>(() => {
@@ -232,22 +249,53 @@ const IntroScreen: React.FC<Props> = ({
       <ArcadeBackground />
       
       {/* Top Bar: Material 3 Top App Bar (44x44dp Touch Targets, Symmetrical Spacing) */}
-      <div className="w-full max-w-sm sm:max-w-md flex items-center justify-between px-1 mb-3 shrink-0 gap-3">
-        {/* Language button: Flag icon (Unified Circular Action) */}
-        <button
-          id="header-language-btn"
-          data-testid="header-language-btn"
-          type="button"
-          onClick={() => {
-            sound.playClick();
-            setIsLanguageModalOpen(true);
-          }}
-          className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] rounded-full border border-[var(--line)] shadow-xs text-xs font-bold text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
-          title={`${t.changeLanguage} (${currentLangInfo.nativeName || currentLangInfo.name})`}
-          aria-label={t.changeLanguage || (tx(isRTL, 'تغییر زبان', 'Change Language'))}
-        >
-          <FlagIcon language={language} size={22} />
-        </button>
+      <div className="w-full max-w-sm sm:max-w-md flex items-center justify-between px-1 mb-3 shrink-0 gap-2">
+        <div className="flex items-center gap-1.5 shrink-0">
+          {/* Language button: Flag icon (Unified Circular Action) */}
+          <button
+            id="header-language-btn"
+            data-testid="header-language-btn"
+            type="button"
+            onClick={() => {
+              sound.playClick();
+              setIsLanguageModalOpen(true);
+            }}
+            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] rounded-full border border-[var(--line)] shadow-xs text-xs font-bold text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
+            title={`${t.changeLanguage} (${currentLangInfo.nativeName || currentLangInfo.name})`}
+            aria-label={t.changeLanguage || (tx(isRTL, 'تغییر زبان', 'Change Language'))}
+          >
+            <FlagIcon language={language} size={22} />
+          </button>
+
+          {/* Quick Day / Night Theme Toggle */}
+          <button
+            id="header-theme-btn"
+            data-testid="header-theme-btn"
+            type="button"
+            onClick={() => {
+              sound.playClick();
+              const next = toggleLightDarkMode();
+              setResolvedTheme(resolveThemeMode(next.mode));
+            }}
+            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] rounded-full border border-[var(--line)] shadow-xs text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
+            title={
+              resolvedTheme === 'dark'
+                ? tx(isRTL, 'تغییر به حالت روز', 'Switch to Light Mode')
+                : tx(isRTL, 'تغییر به حالت شب', 'Switch to Dark Mode')
+            }
+            aria-label={
+              resolvedTheme === 'dark'
+                ? tx(isRTL, 'تغییر به حالت روز', 'Switch to Light Mode')
+                : tx(isRTL, 'تغییر به حالت شب', 'Switch to Dark Mode')
+            }
+          >
+            {resolvedTheme === 'dark' ? (
+              <Sun size={19} className="text-[var(--saffron)]" />
+            ) : (
+              <Moon size={19} className="text-[var(--lapis)]" />
+            )}
+          </button>
+        </div>
 
         {/* Top Controls: Sound, Help, AI Coach, Map & Profile (Unified 44x44dp Circular Chrome) */}
         <div className="flex items-center gap-2">

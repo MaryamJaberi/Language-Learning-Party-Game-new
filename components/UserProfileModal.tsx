@@ -18,6 +18,7 @@ import {
 } from '../firebase';
 import { AvatarPickerModal } from './AvatarPickerModal';
 import { ContentStorageSettings } from './ContentStorageSettings';
+import { AppearanceSettingsPanel } from './AppearanceSettingsPanel';
 import { EmailAuthForm } from './EmailAuthForm';
 import { PixelAvatar, AvatarId } from './PixelAvatars';
 import { User } from 'firebase/auth';
@@ -60,11 +61,12 @@ import {
   ChevronDown,
   ChevronUp,
   Edit2,
-  HardDrive
+  HardDrive,
+  Palette
 } from 'lucide-react';
 import { tx, txt, langName } from '../i18n/runtime';
 
-export type ProfileTab = 'history' | 'records' | 'leitner' | 'leaderboard' | 'storage' | 'install' | 'downloads' | 'privacy';
+export type ProfileTab = 'history' | 'appearance' | 'records' | 'leitner' | 'leaderboard' | 'storage' | 'install' | 'downloads' | 'privacy';
 
 interface Props {
   language: Language;
@@ -346,6 +348,7 @@ export const UserProfileModal: React.FC<Props> = ({
 
   const baseTabs: { id: ProfileTab; label: string; icon: React.FC<{ size?: number; className?: string; strokeWidth?: number }> }[] = [
     { id: 'history', label: tx(isRTL, 'تاریخچه بازی‌ها', 'Match History'), icon: History },
+    { id: 'appearance', label: tx(isRTL, 'ظاهر و دسترس‌پذیری', 'Appearance'), icon: Palette },
     { id: 'records', label: tx(isRTL, 'رکوردهای من', 'My Records'), icon: Sparkles },
     { id: 'leitner', label: tx(isRTL, 'جعبه لایتنر', 'Leitner'), icon: Box },
     { id: 'leaderboard', label: tx(isRTL, 'رده‌بندی', 'Ranks'), icon: Trophy },
@@ -665,9 +668,14 @@ export const UserProfileModal: React.FC<Props> = ({
                 type="button"
                 role="tab"
                 aria-selected={isActive}
-                onClick={() => {
+                onClick={(e) => {
                   sound.playClick();
                   setActiveTab(tab.id);
+                  try {
+                    e.currentTarget.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                  } catch {
+                    // jsdom fallback
+                  }
                 }}
                 className={`relative flex items-center gap-1.5 px-3 py-2.5 min-h-[42px] text-xs whitespace-nowrap transition-colors cursor-pointer shrink-0 rounded-t-xl ${
                   isActive
@@ -688,6 +696,11 @@ export const UserProfileModal: React.FC<Props> = ({
         {/* Tab Contents Scroll Area */}
         <div className="flex-1 overflow-y-auto p-3.5 sm:p-4 space-y-3.5 font-ui">
           
+          {/* TAB: APPEARANCE & ACCESSIBILITY */}
+          {activeTab === 'appearance' && (
+            <AppearanceSettingsPanel isRTL={isRTL} />
+          )}
+
           {/* TAB 1: MATCH HISTORY */}
           {activeTab === 'history' && (
             <div className="space-y-3">

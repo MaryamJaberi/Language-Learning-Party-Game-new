@@ -7,7 +7,7 @@ import React from 'react';
 export const ArcadeBackground: React.FC = () => {
   return (
     <div
-      className="fixed inset-0 pointer-events-none overflow-hidden select-none z-[-1]"
+      className="arcade-bg-decor fixed inset-0 pointer-events-none overflow-hidden select-none z-[-1]"
       aria-hidden="true"
     >
       {/* Top-start soft lapis ambient wash */}

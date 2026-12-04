@@ -4,23 +4,27 @@
   --bg: #EEF3FA;
   --panel: #FFFFFF;
   --ink: #15204A;
-  --mute: #6A7596;
-  --line: #DFE6F2;
+  --mute: #526082;
+  --line: #D8E1F0;
   --lapis: #2347C5;
   --lapis-soft: #E3EAFB;
   --lapis-on-soft: #1D3AA3;
-  --turq: #12B5A4;
-  --teal: #12B5A4;
-  --turq-soft: rgba(18, 181, 164, 0.12);
-  --vermilion: #E0533C;
-  --danger: #E0533C;
-  --vermilion-soft: rgba(224, 83, 60, 0.12);
+  --turq: #0F9D8E;
+  --teal: #0F9D8E;
+  --turq-soft: rgba(15, 157, 142, 0.12);
+  --vermilion: #D6452E;
+  --danger: #D6452E;
+  --vermilion-soft: rgba(214, 69, 46, 0.12);
   --saffron: #F5B52E;
   --saffron-soft: rgba(245, 181, 46, 0.16);
   --success: #10B981;
   --success-soft: rgba(16, 185, 129, 0.14);
   --on-saffron: #15204A;
-  --on-lapis: #ffffff;
+  --on-lapis: #FFFFFF;
+  --team-blue: #2347C5;
+  --team-red: #D6452E;
+  --team-green: #0F9D8E;
+  --team-yellow: #F5B52E;
   --font-ui: 'Vazirmatn', 'Rubik', system-ui, -apple-system, sans-serif;
   --shadow-sm: 0 1px 3px rgba(21, 32, 74, 0.08);
   --shadow: 0 8px 24px rgba(21, 32, 74, 0.12);
@@ -32,23 +36,27 @@
     --bg: #0E1530;
     --panel: #17214A;
     --ink: #EAF0FF;
-    --mute: #93A0C8;
+    --mute: #9BA9D1;
     --line: #27346A;
-    --lapis: #4B6CEB;
+    --lapis: #6B8CFF;
     --lapis-soft: #22306A;
     --lapis-on-soft: #B5C8FF;
-    --turq: #12B5A4;
-    --teal: #12B5A4;
-    --turq-soft: rgba(18, 181, 164, 0.18);
-    --vermilion: #E0533C;
-    --danger: #E0533C;
-    --vermilion-soft: rgba(224, 83, 60, 0.18);
-    --saffron: #F5B52E;
-    --saffron-soft: rgba(245, 181, 46, 0.2);
+    --turq: #1CC9B6;
+    --teal: #1CC9B6;
+    --turq-soft: rgba(28, 201, 182, 0.18);
+    --vermilion: #F26B56;
+    --danger: #F26B56;
+    --vermilion-soft: rgba(242, 107, 86, 0.18);
+    --saffron: #F5C042;
+    --saffron-soft: rgba(245, 192, 66, 0.2);
     --success: #34D399;
     --success-soft: rgba(52, 211, 153, 0.18);
-    --on-saffron: #15204A;
-    --on-lapis: #ffffff;
+    --on-saffron: #121A3A;
+    --on-lapis: #0B1126;
+    --team-blue: #6B8CFF;
+    --team-red: #F26B56;
+    --team-green: #1CC9B6;
+    --team-yellow: #F5C042;
     --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.3);
     --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
   }
@@ -58,23 +66,27 @@
   --bg: #0E1530;
   --panel: #17214A;
   --ink: #EAF0FF;
-  --mute: #93A0C8;
+  --mute: #9BA9D1;
   --line: #27346A;
-  --lapis: #4B6CEB;
+  --lapis: #6B8CFF;
   --lapis-soft: #22306A;
   --lapis-on-soft: #B5C8FF;
-  --turq: #12B5A4;
-  --teal: #12B5A4;
-  --turq-soft: rgba(18, 181, 164, 0.18);
-  --vermilion: #E0533C;
-  --danger: #E0533C;
-  --vermilion-soft: rgba(224, 83, 60, 0.18);
-  --saffron: #F5B52E;
-  --saffron-soft: rgba(245, 181, 46, 0.2);
+  --turq: #1CC9B6;
+  --teal: #1CC9B6;
+  --turq-soft: rgba(28, 201, 182, 0.18);
+  --vermilion: #F26B56;
+  --danger: #F26B56;
+  --vermilion-soft: rgba(242, 107, 86, 0.18);
+  --saffron: #F5C042;
+  --saffron-soft: rgba(245, 192, 66, 0.2);
   --success: #34D399;
   --success-soft: rgba(52, 211, 153, 0.18);
-  --on-saffron: #15204A;
-  --on-lapis: #ffffff;
+  --on-saffron: #121A3A;
+  --on-lapis: #0B1126;
+  --team-blue: #6B8CFF;
+  --team-red: #F26B56;
+  --team-green: #1CC9B6;
+  --team-yellow: #F5C042;
   --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.3);
   --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
 }
@@ -117,6 +129,313 @@
   background: var(--lapis-soft);
   border-color: rgba(35, 71, 197, 0.3);
   color: var(--lapis-on-soft);
+}
+
+/* ==========================================================================
+   ACCESSIBILITY & NEURODIVERGENT THEMES (Dyslexia, ADHD, Color Vision)
+   ========================================================================== */
+
+/* 1. Dyslexia-Friendly Theme (Low glare, wider word/line spacing, no italics) */
+:root[data-a11y-theme="dyslexia"] {
+  --bg: #FAF4E4;
+  --panel: #FFFDF7;
+  --ink: #1F2430;
+  --mute: #4E5568;
+  --line: #E2D8BF;
+  --lapis: #1E4A8C;
+  --lapis-soft: #E8EEF8;
+  --turq: #1D7A68;
+  --teal: #1D7A68;
+  --vermilion: #B84233;
+  --danger: #B84233;
+  --saffron: #E0A526;
+  --on-saffron: #1F2430;
+  --on-lapis: #FFFDF7;
+  --team-blue: #1E4A8C;
+  --team-red: #B84233;
+  --team-green: #1D7A68;
+  --team-yellow: #E0A526;
+}
+:root[data-a11y-theme="dyslexia"][data-theme="dark"] {
+  --bg: #1A1916;
+  --panel: #25231E;
+  --ink: #F5EFE0;
+  --mute: #C2BAA6;
+  --line: #3E3A31;
+  --lapis: #7BA7F0;
+  --lapis-soft: #273247;
+  --turq: #4FC4AE;
+  --teal: #4FC4AE;
+  --vermilion: #E06B5A;
+  --danger: #E06B5A;
+  --saffron: #E5B44C;
+  --on-saffron: #1A1916;
+  --on-lapis: #1A1916;
+  --team-blue: #7BA7F0;
+  --team-red: #E06B5A;
+  --team-green: #4FC4AE;
+  --team-yellow: #E5B44C;
+}
+:root[data-a11y-theme="dyslexia"] body {
+  word-spacing: 0.14em;
+  line-height: 1.75;
+  letter-spacing: 0.03em;
+}
+:root[data-a11y-theme="dyslexia"] [dir="rtl"],
+:root[data-a11y-theme="dyslexia"][dir="rtl"] body {
+  /* Preserve connected Persian/Arabic script while increasing word/line clarity */
+  letter-spacing: 0 !important;
+  word-spacing: 0.18em;
+  line-height: 1.85;
+}
+:root[data-a11y-theme="dyslexia"] em,
+:root[data-a11y-theme="dyslexia"] i,
+:root[data-a11y-theme="dyslexia"] .italic {
+  font-style: normal !important;
+  font-weight: 700;
+}
+:root[data-a11y-theme="dyslexia"] .arcade-bg-decor {
+  opacity: 0.25;
+}
+
+/* 2. ADHD Focus Mode (Low stimulation, calm palette, zero distracting motion) */
+:root[data-a11y-theme="adhd"] {
+  --bg: #F4F6F8;
+  --panel: #FFFFFF;
+  --ink: #172133;
+  --mute: #526073;
+  --line: #D2DCE8;
+  --lapis: #2C5AA0;
+  --lapis-soft: #E4ECF7;
+  --turq: #2E7D6B;
+  --teal: #2E7D6B;
+  --vermilion: #B84A39;
+  --danger: #B84A39;
+  --saffron: #D99B26;
+  --on-saffron: #172133;
+  --on-lapis: #FFFFFF;
+  --team-blue: #2C5AA0;
+  --team-red: #B84A39;
+  --team-green: #2E7D6B;
+  --team-yellow: #D99B26;
+}
+:root[data-a11y-theme="adhd"][data-theme="dark"] {
+  --bg: #12161E;
+  --panel: #1A202C;
+  --ink: #E8EDF5;
+  --mute: #9AA5B8;
+  --line: #2D3748;
+  --lapis: #6B9BF2;
+  --lapis-soft: #222E44;
+  --turq: #4CAF96;
+  --teal: #4CAF96;
+  --vermilion: #D96B5B;
+  --danger: #D96B5B;
+  --saffron: #D9A74A;
+  --on-saffron: #12161E;
+  --on-lapis: #12161E;
+  --team-blue: #6B9BF2;
+  --team-red: #D96B5B;
+  --team-green: #4CAF96;
+  --team-yellow: #D9A74A;
+}
+:root[data-a11y-theme="adhd"] .arcade-bg-decor {
+  display: none !important;
+}
+:root[data-a11y-theme="adhd"] *,
+:root[data-a11y-theme="adhd"] *::before,
+:root[data-a11y-theme="adhd"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+:root[data-a11y-theme="adhd"] :focus-visible {
+  outline: 3px solid var(--lapis) !important;
+  outline-offset: 2px !important;
+}
+
+/* 3. Protanopia (Red-Blind Safe — Okabe-Ito Blue / Amber / Sky / Plum) */
+:root[data-a11y-theme="protanopia"] {
+  --bg: #F2F5FA;
+  --panel: #FFFFFF;
+  --ink: #121D33;
+  --mute: #4A5873;
+  --line: #D4DFEE;
+  --lapis: #0072B2;
+  --lapis-soft: #DCEEFB;
+  --turq: #007A99;
+  --teal: #007A99;
+  --vermilion: #882255;
+  --danger: #882255;
+  --saffron: #E69F00;
+  --on-saffron: #121D33;
+  --on-lapis: #FFFFFF;
+  --team-blue: #0072B2;
+  --team-red: #882255;
+  --team-green: #56B4E9;
+  --team-yellow: #E69F00;
+}
+:root[data-a11y-theme="protanopia"][data-theme="dark"] {
+  --bg: #0E1424;
+  --panel: #162038;
+  --ink: #EDF4FF;
+  --mute: #9BB0D4;
+  --line: #283A5E;
+  --lapis: #56B4E9;
+  --lapis-soft: #1B3452;
+  --turq: #7CC8F8;
+  --teal: #7CC8F8;
+  --vermilion: #CC79A7;
+  --danger: #CC79A7;
+  --saffron: #F0B429;
+  --on-saffron: #0E1424;
+  --on-lapis: #0E1424;
+  --team-blue: #56B4E9;
+  --team-red: #CC79A7;
+  --team-green: #88CCEE;
+  --team-yellow: #F0B429;
+}
+
+/* 4. Deuteranopia (Green-Blind Safe — Royal Blue / Gold / Plum / Sky) */
+:root[data-a11y-theme="deuteranopia"] {
+  --bg: #F3F5FA;
+  --panel: #FFFFFF;
+  --ink: #141C30;
+  --mute: #4D5870;
+  --line: #D5DDEB;
+  --lapis: #005AB5;
+  --lapis-soft: #DCEBFF;
+  --turq: #1A85FF;
+  --teal: #1A85FF;
+  --vermilion: #882255;
+  --danger: #882255;
+  --saffron: #DC8B00;
+  --on-saffron: #141C30;
+  --on-lapis: #FFFFFF;
+  --team-blue: #005AB5;
+  --team-red: #882255;
+  --team-green: #1A85FF;
+  --team-yellow: #DC8B00;
+}
+:root[data-a11y-theme="deuteranopia"][data-theme="dark"] {
+  --bg: #0F1422;
+  --panel: #182036;
+  --ink: #EDF2FF;
+  --mute: #9BA8C9;
+  --line: #2A385C;
+  --lapis: #5FA8FF;
+  --lapis-soft: #1C3152;
+  --turq: #64B5F6;
+  --teal: #64B5F6;
+  --vermilion: #D66BA0;
+  --danger: #D66BA0;
+  --saffron: #F2B035;
+  --on-saffron: #0F1422;
+  --on-lapis: #0F1422;
+  --team-blue: #5FA8FF;
+  --team-red: #D66BA0;
+  --team-green: #64B5F6;
+  --team-yellow: #F2B035;
+}
+
+/* 5. Tritanopia (Blue-Yellow Blind Safe — Crimson / Deep Teal / Coral) */
+:root[data-a11y-theme="tritanopia"] {
+  --bg: #F7F4F5;
+  --panel: #FFFFFF;
+  --ink: #1F171A;
+  --mute: #5E4E54;
+  --line: #E6DADF;
+  --lapis: #C81D4E;
+  --lapis-soft: #FCE4EC;
+  --turq: #00796B;
+  --teal: #00796B;
+  --vermilion: #D84315;
+  --danger: #D84315;
+  --saffron: #FF8A65;
+  --on-saffron: #1F171A;
+  --on-lapis: #FFFFFF;
+  --team-blue: #00796B;
+  --team-red: #C81D4E;
+  --team-green: #37474F;
+  --team-yellow: #FF8A65;
+}
+:root[data-a11y-theme="tritanopia"][data-theme="dark"] {
+  --bg: #191216;
+  --panel: #261B21;
+  --ink: #FDF2F5;
+  --mute: #C4AAB3;
+  --line: #44313B;
+  --lapis: #FF5C8D;
+  --lapis-soft: #421B2B;
+  --turq: #26A69A;
+  --teal: #26A69A;
+  --vermilion: #FF7043;
+  --danger: #FF7043;
+  --saffron: #FFAB91;
+  --on-saffron: #191216;
+  --on-lapis: #191216;
+  --team-blue: #26A69A;
+  --team-red: #FF5C8D;
+  --team-green: #90A4AE;
+  --team-yellow: #FFAB91;
+}
+
+/* 6. Achromatopsia / High Contrast Monochrome (WCAG AAA) */
+:root[data-a11y-theme="achromatopsia"] {
+  --bg: #F2F2F2;
+  --panel: #FFFFFF;
+  --ink: #000000;
+  --mute: #333333;
+  --line: #111111;
+  --lapis: #111111;
+  --lapis-soft: #E2E2E2;
+  --turq: #2B2B2B;
+  --teal: #2B2B2B;
+  --vermilion: #000000;
+  --danger: #000000;
+  --saffron: #D4D4D4;
+  --on-saffron: #000000;
+  --on-lapis: #FFFFFF;
+  --team-blue: #111111;
+  --team-red: #3D3D3D;
+  --team-green: #666666;
+  --team-yellow: #D4D4D4;
+}
+:root[data-a11y-theme="achromatopsia"][data-theme="dark"] {
+  --bg: #000000;
+  --panel: #141414;
+  --ink: #FFFFFF;
+  --mute: #D4D4D4;
+  --line: #FFFFFF;
+  --lapis: #FFFFFF;
+  --lapis-soft: #2B2B2B;
+  --turq: #E5E5E5;
+  --teal: #E5E5E5;
+  --vermilion: #F5F5F5;
+  --danger: #F5F5F5;
+  --saffron: #404040;
+  --on-saffron: #FFFFFF;
+  --on-lapis: #000000;
+  --team-blue: #FFFFFF;
+  --team-red: #CCCCCC;
+  --team-green: #999999;
+  --team-yellow: #555555;
+}
+:root[data-a11y-theme="achromatopsia"] .arcade-bg-decor {
+  display: none !important;
+}
+:root[data-a11y-theme="achromatopsia"] button,
+:root[data-a11y-theme="achromatopsia"] .panel,
+:root[data-a11y-theme="achromatopsia"] .tabletop-card {
+  border-width: 2px !important;
+}
+:root[data-a11y-theme="achromatopsia"] a {
+  text-decoration: underline !important;
+}
+:root[data-a11y-theme="achromatopsia"] :focus-visible {
+  outline: 3px solid var(--ink) !important;
+  outline-offset: 2px !important;
 }
 
 /* User design system components - Google Material Design 3 (m3.material.io) */
