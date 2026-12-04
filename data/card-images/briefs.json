@@ -6156,11 +6156,11 @@
  },
  "c_wait_here": {
   "kind": "scene",
-  "idea": "a mother tells her son to wait at one spot while she goes to the counter",
+  "idea": "a mother tells her son to wait on a bench while she queues at the bakery counter, and he agrees",
   "moment": "In a busy bakery, Leila bends down and points firmly at a small bench by the window with one finger, her other palm raised in a 'stay' gesture; Timo sits down on the bench, nodding; behind her a short queue waits at the counter",
   "show": [
    "Leila pointing down at the bench with one hand, other palm raised 'stay'",
-   "Timo sitting on the bench, nodding",
+   "Timo sitting on the bench, nodding with a thumbs-up",
    "a queue at the bakery counter in the background"
   ],
   "hook": "Leila's finger pointing at the bench where Timo must stay",
@@ -6174,6 +6174,25 @@
   "cast": [
    "leila",
    "timo"
-  ]
+  ],
+  "reply": "OK, Mum.",
+  "reply_show": "Timo sits down on the bench with a big nod and a thumbs-up, swinging his legs, ready to wait",
+  "reply_tr": {
+   "nl": "Oké, mam.",
+   "de": "Okay, Mama.",
+   "fr": "D'accord, maman.",
+   "es": "Vale, mamá.",
+   "it": "Va bene, mamma.",
+   "pt": "Está bem, mãe.",
+   "tr": "Tamam anne.",
+   "pl": "Dobrze, mamo.",
+   "uk": "Добре, мамо.",
+   "ar": "حسنًا يا ماما.",
+   "fa": "باشه مامان.",
+   "hi": "ठीक है, माँ।",
+   "zh": "好的，妈妈。",
+   "ja": "うん、ママ。",
+   "ko": "네, 엄마."
+  }
  }
 }
