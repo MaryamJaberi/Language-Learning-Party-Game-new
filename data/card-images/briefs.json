@@ -4531,20 +4531,22 @@
  "c_can_i_have_the_bill_please": {
   "kind": "scene",
   "idea": "after dinner a woman asks for the bill, the waitress brings it, and the husband is shocked by how long it is",
-  "moment": "At a restaurant table with empty plates, Leila raises one hand to call the waitress; Nika the waitress holds out a small tray with a very long paper receipt that unrolls down to the floor; Sam stares at the long receipt with wide eyes and both hands on his cheeks",
+  "moment": "At a restaurant table with empty plates, Leila raises one hand to call the waitress; Nika the waitress, standing in the middle, holds out a small tray from which a VERY long white paper receipt hangs straight down and lies in a big curled pile on the floor; Sam stares at the long receipt with wide eyes and both hands on his cheeks",
   "show": [
    "empty plates on the table",
    "Leila with one hand raised",
-   "Nika holding out a small tray with a very long receipt unrolling to the floor",
-   "Sam shocked, wide eyes, hands on cheeks"
+   "Nika in the centre holding out a small tray",
+   "a very long white paper receipt hanging from the tray down to the floor and piling up there in big curls",
+   "Sam shocked, wide eyes, hands on cheeks, looking at the receipt"
   ],
-  "hook": "the absurdly long receipt unrolling to the floor and Sam's shocked face",
+  "hook": "the huge white receipt strip falling from the tray into a big curled pile on the floor, in the centre of the picture",
   "avoid": [
    "text",
    "speech bubbles",
    "numbers",
    "signs with writing",
-   "writing or prices on the receipt"
+   "writing or prices on the receipt",
+   "surprise marks or motion lines"
   ],
   "cast": [
    "leila",
