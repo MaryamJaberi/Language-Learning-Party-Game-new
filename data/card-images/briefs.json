@@ -5709,12 +5709,13 @@
  },
  "c_im_angry": {
   "kind": "feeling",
-  "idea": "a boy is angry because the dog chewed his drawing",
-  "moment": "In the living room, Timo stands with clenched fists, red face and frowning eyebrows, stamping one foot; in front of him Biscuit the golden dog sits with a torn, chewed drawing of a colourful rocket in his mouth and pieces of paper on the floor",
+  "idea": "a boy is angry because the dog chewed his drawing, and his father offers to draw a new one with him",
+  "moment": "In the living room, Timo stands with clenched fists, red face and frowning eyebrows, stamping one foot; in front of him Biscuit the golden dog sits with a torn, chewed drawing of a colourful rocket in his mouth and pieces of paper on the floor; Sam kneels beside Timo with a calm smile, holding out a fresh blank sheet of paper and a box of crayons",
   "show": [
    "Timo with clenched fists, red frowning face, stamping",
    "Biscuit the golden dog holding a torn drawing in his mouth",
-   "torn paper pieces on the floor"
+   "torn paper pieces on the floor",
+   "Sam kneeling beside Timo holding out a blank sheet of paper and crayons"
   ],
   "hook": "the chewed drawing in Biscuit's mouth facing Timo's clenched fists",
   "avoid": [
@@ -5727,8 +5728,28 @@
    "sound marks"
   ],
   "cast": [
-   "timo"
-  ]
+   "timo",
+   "sam"
+  ],
+  "reply": "Let's draw a new one.",
+  "reply_show": "Sam kneels next to angry Timo and holds out a fresh blank sheet of paper and a box of crayons",
+  "reply_tr": {
+   "nl": "Laten we een nieuwe tekenen.",
+   "de": "Lass uns ein neues malen.",
+   "fr": "Dessinons-en un nouveau.",
+   "es": "Dibujemos uno nuevo.",
+   "it": "Disegniamone uno nuovo.",
+   "pt": "Vamos desenhar um novo.",
+   "tr": "Yenisini çizelim.",
+   "pl": "Narysujmy nowy.",
+   "uk": "Давай намалюємо новий.",
+   "ar": "لنرسم واحدًا جديدًا.",
+   "fa": "بیا یکی تازه بکشیم.",
+   "hi": "चलो एक नया बनाते हैं।",
+   "zh": "我们画一张新的吧。",
+   "ja": "新しいのを描こう。",
+   "ko": "새로 하나 그리자."
+  }
  },
  "c_this_is_my_house": {
   "kind": "scene",
