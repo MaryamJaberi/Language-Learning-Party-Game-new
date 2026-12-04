@@ -4393,5 +4393,402 @@
    "ja": "大丈夫、スマホに入っていますよ。",
    "ko": "걱정 마세요. 휴대폰에 있어요."
   }
+ },
+ "c_i_went_to_spain_last_summer": {
+  "kind": "scene",
+  "idea": "in winter a man shows his wife the summer holiday photos from Spain",
+  "moment": "On a sofa by a window with snow falling outside, Omid in a warm winter sweater holds up a phone; its screen shows a photo of Omid himself in sunglasses and shorts on a hot sunny beach next to a red-yellow-red striped flag and a paella pan; Zara beside him leans in, delighted, hands together",
+  "show": [
+   "snow falling outside the window",
+   "Omid in a winter sweater holding up his phone",
+   "phone photo of Omid in summer clothes on a sunny beach with a red-yellow-red striped flag and a paella pan",
+   "Zara leaning in, delighted"
+  ],
+  "hook": "the hot sunny Spanish beach photo on the phone while snow falls outside: the summer trip is in the past",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "writing on the flag",
+   "coat of arms"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Wow, beautiful photos!",
+  "reply_show": "Zara leans in delighted with her hands together, looking at the phone photo",
+  "reply_tr": {
+   "nl": "Wauw, mooie foto's!",
+   "de": "Wow, schöne Fotos!",
+   "fr": "Waouh, belles photos !",
+   "es": "¡Qué fotos tan bonitas!",
+   "it": "Wow, che belle foto!",
+   "pt": "Uau, que fotos lindas!",
+   "tr": "Vay, ne güzel fotoğraflar!",
+   "pl": "Wow, piękne zdjęcia!",
+   "uk": "Вау, гарні фото!",
+   "ar": "واو، صور جميلة!",
+   "fa": "وای، چه عکس‌های قشنگی!",
+   "hi": "वाह, कितनी सुंदर तस्वीरें!",
+   "zh": "哇，照片真漂亮！",
+   "ja": "わあ、きれいな写真！",
+   "ko": "와, 사진 예쁘다!"
+  }
+ },
+ "c_did_you_watch_the_game_last_night": {
+  "kind": "scene",
+  "idea": "the morning after a match, a fan asks a friend about last night's game and she happily says their team won",
+  "moment": "On a sunny morning street, Adam and Rona both wear the same green-and-white team scarf. Adam (LEFT) asks with an excited face. Rona (RIGHT) jumps with both arms up in joy; above Rona a thought cloud whose bubbles trail down to her head shows a TV in a dark room with the moon in the window, on the TV players in green-and-white shirts lifting a gold trophy",
+  "show": [
+   "Adam and Rona wearing the same green-and-white team scarf",
+   "Adam asking, excited",
+   "Rona jumping with both arms up",
+   "Rona's thought cloud: a TV at night (moon in window) showing green-and-white players lifting a gold trophy"
+  ],
+  "hook": "Rona's thought cloud of last night's TV with their team lifting the trophy, and her victory jump",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "score",
+   "numbers on shirts",
+   "logos"
+  ],
+  "cast": [
+   "adam",
+   "rona"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Did you watch the game last night?",
+    "id": "c_did_you_watch_the_game_last_night"
+   },
+   {
+    "by": "rona",
+    "text": "Our team won the match.",
+    "id": "c_our_team_won_the_match"
+   }
+  ],
+  "reply_show": "Adam's eager question face towards Rona; Rona's victory jump and her thought cloud of the night-time TV where their green-and-white team lifts the trophy"
+ },
+ "c_do_you_have_a_table_for_two": {
+  "kind": "scene",
+  "idea": "a couple at the door of a restaurant ask for a table for two and the waiter shows them one",
+  "moment": "At the entrance of a cosy restaurant, Sam holds up two fingers while holding Leila's hand; the waiter Omid, with a white cloth over his arm, smiles and sweeps his open hand towards an empty small table with exactly two chairs and a candle; the other tables are full of diners",
+  "show": [
+   "Sam holding up two fingers, Leila beside him",
+   "waiter Omid with a white cloth over his arm gesturing with an open hand",
+   "empty small table with two chairs and a candle",
+   "other tables full of diners"
+  ],
+  "hook": "Sam's two raised fingers and the one empty table with two chairs that Omid points them to",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "menus with writing"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "Do you have a table for two?",
+    "id": "c_do_you_have_a_table_for_two"
+   },
+   {
+    "by": "omid",
+    "text": "Yes, this way, please.",
+    "tr": {
+     "nl": "Ja, deze kant op, alstublieft.",
+     "de": "Ja, hier entlang, bitte.",
+     "fr": "Oui, par ici, s'il vous plaît.",
+     "es": "Sí, por aquí, por favor.",
+     "it": "Sì, da questa parte, prego.",
+     "pt": "Sim, por aqui, por favor.",
+     "tr": "Evet, bu taraftan lütfen.",
+     "pl": "Tak, proszę tędy.",
+     "uk": "Так, сюди, будь ласка.",
+     "ar": "نعم، من هنا من فضلك.",
+     "fa": "بله، از این طرف لطفاً.",
+     "hi": "जी हाँ, इधर आइए।",
+     "zh": "有，这边请。",
+     "ja": "はい、こちらへどうぞ。",
+     "ko": "네, 이쪽으로 오세요."
+    }
+   }
+  ],
+  "reply_show": "Sam's two raised fingers ask for two places; Omid's open hand sweeps towards the empty table with two chairs"
+ },
+ "c_can_i_have_the_bill_please": {
+  "kind": "scene",
+  "idea": "after dinner a woman asks for the bill, the waitress brings it, and the husband is shocked by how long it is",
+  "moment": "At a restaurant table with empty plates, Leila raises one hand to call the waitress; Nika the waitress holds out a small tray with a very long paper receipt that unrolls down to the floor; Sam stares at the long receipt with wide eyes and both hands on his cheeks",
+  "show": [
+   "empty plates on the table",
+   "Leila with one hand raised",
+   "Nika holding out a small tray with a very long receipt unrolling to the floor",
+   "Sam shocked, wide eyes, hands on cheeks"
+  ],
+  "hook": "the absurdly long receipt unrolling to the floor and Sam's shocked face",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "writing or prices on the receipt"
+  ],
+  "cast": [
+   "leila",
+   "nika",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Can I have the bill, please?",
+    "id": "c_can_i_have_the_bill_please"
+   },
+   {
+    "by": "nika",
+    "text": "Here you are.",
+    "tr": {
+     "nl": "Alstublieft.",
+     "de": "Bitte schön.",
+     "fr": "Voilà.",
+     "es": "Aquí tiene.",
+     "it": "Ecco a lei.",
+     "pt": "Aqui está.",
+     "tr": "Buyurun.",
+     "pl": "Proszę bardzo.",
+     "uk": "Ось, будь ласка.",
+     "ar": "تفضلي.",
+     "fa": "بفرمایید.",
+     "hi": "यह लीजिए।",
+     "zh": "给您。",
+     "ja": "どうぞ。",
+     "ko": "여기 있습니다."
+    }
+   },
+   {
+    "by": "sam",
+    "text": "The bill is too high.",
+    "id": "c_the_bill_is_too_high"
+   }
+  ],
+  "reply_show": "Leila's raised hand asks for the bill; Nika holds out the tray with the receipt; Sam's shocked face at the very long receipt shows it is too high"
+ },
+ "c_where_can_i_buy_a_ticket": {
+  "kind": "scene",
+  "idea": "an old man at a train station asks where to buy a ticket and a young woman points to the ticket machine",
+  "moment": "In a train station hall with a train at the platform behind, Yusuf with a small suitcase looks around puzzled, palms up; Nika points to a ticket machine against the wall that shows a small ticket picture on its screen and a ticket coming out of its slot",
+  "show": [
+   "Yusuf with a small suitcase, palms up, puzzled",
+   "Nika pointing",
+   "ticket machine with a ticket coming out of the slot",
+   "train at the platform"
+  ],
+  "hook": "the ticket machine with a ticket sliding out, which Nika points to",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "writing on the machine",
+   "departure boards"
+  ],
+  "cast": [
+   "yusuf",
+   "nika"
+  ],
+  "reply": "At the machine over there.",
+  "reply_show": "Nika points across the hall to the ticket machine with a ticket sliding out of its slot",
+  "reply_tr": {
+   "nl": "Bij de automaat daar.",
+   "de": "Am Automaten da drüben.",
+   "fr": "Au distributeur, là-bas.",
+   "es": "En la máquina de allí.",
+   "it": "Alla macchinetta laggiù.",
+   "pt": "Na máquina ali.",
+   "tr": "Şuradaki makineden.",
+   "pl": "W automacie tam.",
+   "uk": "В автоматі он там.",
+   "ar": "من الآلة هناك.",
+   "fa": "از دستگاهِ اون‌جا.",
+   "hi": "वहाँ उस मशीन से।",
+   "zh": "在那边的售票机。",
+   "ja": "あそこの券売機で。",
+   "ko": "저기 있는 기계에서요."
+  }
+ },
+ "c_what_do_you_usually_have_for_breakfast": {
+  "kind": "scene",
+  "idea": "a little girl asks her brother what he usually eats for breakfast and he shows his plate",
+  "moment": "At a sunny kitchen table in the morning, Mia, holding a spoon over her cereal bowl, looks curiously at Timo; Timo proudly holds up his plate with two fried eggs and a slice of bread; morning sun and a cup of milk on the table",
+  "show": [
+   "Mia with a spoon and a cereal bowl, looking curious",
+   "Timo holding up a plate with two fried eggs and a slice of bread",
+   "morning sun through the window"
+  ],
+  "hook": "Timo's raised plate of eggs and bread answering Mia's curious look",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "clock"
+  ],
+  "cast": [
+   "mia",
+   "timo"
+  ],
+  "reply": "Eggs and bread.",
+  "reply_show": "Timo proudly holds up his plate with two fried eggs and a slice of bread",
+  "reply_tr": {
+   "nl": "Eieren en brood.",
+   "de": "Eier und Brot.",
+   "fr": "Des œufs et du pain.",
+   "es": "Huevos y pan.",
+   "it": "Uova e pane.",
+   "pt": "Ovos e pão.",
+   "tr": "Yumurta ve ekmek.",
+   "pl": "Jajka i chleb.",
+   "uk": "Яйця і хліб.",
+   "ar": "بيض وخبز.",
+   "fa": "تخم‌مرغ و نون.",
+   "hi": "अंडे और ब्रेड।",
+   "zh": "鸡蛋和面包。",
+   "ja": "卵とパン。",
+   "ko": "달걀이랑 빵."
+  }
+ },
+ "c_see_you_tomorrow": {
+  "kind": "scene",
+  "idea": "after school two kids wave goodbye at the school gate until tomorrow",
+  "moment": "At the school gate in the afternoon, Timo with his backpack walks off to the left with his grandmother Rosa holding his hand, turning back to wave; Rona with her backpack walks off to the right, also turning to wave back; the school building behind them",
+  "show": [
+   "school gate and building",
+   "Timo with a backpack holding Rosa's hand, turning to wave",
+   "Rona with a backpack walking the other way, waving back"
+  ],
+  "hook": "the two kids walking in opposite directions while turning to wave at each other",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "timo",
+   "rona",
+   "rosa"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "See you tomorrow!",
+    "id": "c_see_you_tomorrow"
+   },
+   {
+    "by": "rona",
+    "text": "See you soon!",
+    "id": "c_see_you_soon"
+   }
+  ],
+  "reply_show": "Timo turns back and waves as he leaves; Rona waves back while walking the other way"
+ },
+ "c_good_night": {
+  "kind": "scene",
+  "idea": "a mother says good night to her little daughter in bed",
+  "moment": "In a dark bedroom lit by a small night lamp, with the moon and stars in the window, Leila tucks the blanket around Mia and gives a goodnight kiss on her forehead; Mia, sleepy-eyed, hugs a teddy bear and waves a small sleepy wave",
+  "show": [
+   "moon and stars in the window",
+   "small night lamp",
+   "Leila tucking the blanket and kissing Mia's forehead",
+   "sleepy Mia hugging a teddy bear and waving"
+  ],
+  "hook": "the moon in the window and the goodnight tuck-in kiss",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "Zs sleep symbols"
+  ],
+  "cast": [
+   "leila",
+   "mia"
+  ],
+  "reply": "Good night, Mum.",
+  "reply_show": "sleepy Mia with her teddy bear gives a small wave back to Leila",
+  "reply_tr": {
+   "nl": "Welterusten, mama.",
+   "de": "Gute Nacht, Mama.",
+   "fr": "Bonne nuit, maman.",
+   "es": "Buenas noches, mamá.",
+   "it": "Buonanotte, mamma.",
+   "pt": "Boa noite, mamãe.",
+   "tr": "İyi geceler, anne.",
+   "pl": "Dobranoc, mamo.",
+   "uk": "На добраніч, мамо.",
+   "ar": "تصبحين على خير يا ماما.",
+   "fa": "شب بخیر، مامان.",
+   "hi": "शुभ रात्रि, माँ।",
+   "zh": "晚安，妈妈。",
+   "ja": "おやすみ、ママ。",
+   "ko": "안녕히 주무세요, 엄마."
+  }
+ },
+ "c_the_wifi_is_not_working": {
+  "kind": "scene",
+  "idea": "a young man cannot get online because the wifi is broken",
+  "moment": "At a desk at home, Adam frowns and holds his laptop up towards the wifi router on the shelf; the laptop screen shows only a big grey wifi symbol with a red cross over it; the router's little lights are red",
+  "show": [
+   "Adam frowning, holding the laptop up towards the router",
+   "laptop screen with a grey wifi symbol and a red cross",
+   "router on a shelf with red lights"
+  ],
+  "hook": "the wifi symbol with a red cross on the screen",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "percentages",
+   "error messages"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_i_go_to_work_by_bus": {
+  "kind": "scene",
+  "idea": "a woman goes to her office job by bus every morning",
+  "moment": "In the morning, Leila in office clothes with a work bag and a coffee cup steps onto a big city bus through its open front door; through the bus window office buildings are visible ahead",
+  "show": [
+   "Leila in office clothes with a work bag and coffee",
+   "stepping onto a city bus through the open door",
+   "office buildings ahead"
+  ],
+  "hook": "Leila in work clothes boarding the bus with office buildings ahead",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "route numbers",
+   "writing on the bus"
+  ],
+  "cast": [
+   "leila"
+  ]
  }
 }
