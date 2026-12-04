@@ -17441,12 +17441,20 @@
   "en": "I am a student",
   "character": "nora",
   "file": "c_i_am_a_student.webp",
-  "prompt": "Illustration for a language-learning card for the phrase \"I am a student\". What a learner must understand from the picture alone: a young woman is a university student. The moment: In a university lecture hall, Nika sits at a long desk with an open notebook, a laptop and a pile of textbooks, raising her hand to answer while a teacher stands at a blank board in the background. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Nika at a lecture-hall desk raising her hand, open notebook, laptop and textbooks, rows of desks of a lecture hall, teacher at a blank board, small and soft in the background. The detail that makes it stick: Nika's raised hand over her textbooks in the lecture hall. Do not show: text, speech bubbles, numbers, signs with writing, logos, writing on the board, writing on books. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for a short conversation (I am a student / I work as a teacher). What a learner must understand from the picture alone: two women meet and say what they do: one is a university student, the other is a school teacher. The moment: At a friendly neighbourhood get-together in a garden, Nika and Leila have just met and shake hands. Nika wears a backpack and hugs a pile of thick textbooks; a small thought cloud above her shows her sitting in a university lecture hall. Leila holds a stack of children's exercise books and a red pen; a small thought cloud above her shows her standing in front of a small class of young children at a blank board. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Nika with a backpack, hugging a pile of thick textbooks, Leila holding a stack of children's exercise books and a red pen, the two women shaking hands and smiling, thought cloud above Nika: Nika in a university lecture hall, thought cloud above Leila: Leila teaching a small class of young children at a blank board. The detail that makes it stick: the two thought clouds side by side: lecture hall above the student, children's classroom above the teacher. A short conversation in 2 lines, in this order: Nika says \"I am a student\"; Leila says \"I work as a teacher\". Show what every line means through action and objects, never as words: Nika's backpack, textbooks and lecture-hall thought cloud show she is a student; Leila's exercise books, red pen and thought cloud of teaching young children show she works as a teacher. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, speech bubbles, numbers, signs with writing, logos, writing on the board, writing on books. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHcy1kFqmo",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1
+  },
   "situation": "Setting: in a classroom. Eva is smiling. Timo is listening. Eva is the one saying \"I am a student\" to Timo.",
   "cast": [
-   "nika"
+   "nika",
+   "leila"
   ],
   "genericSituation": false,
   "brief": true,
@@ -25764,15 +25772,17 @@
   "type": "sentence",
   "en": "I work as a teacher",
   "character": "nora",
-  "file": "c_i_work_as_a_teacher.webp",
+  "file": "c_i_am_a_student.webp",
   "prompt": "Card illustration for the phrase \"I work as a teacher\". Setting: in a classroom. Rona is talking. A teacher is listening. Rona is the one saying \"I work as a teacher\" to a teacher. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: in a classroom. Rona is talking. A teacher is listening. Rona is the one saying \"I work as a teacher\" to a teacher.",
   "cast": [
    "rona"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_i_am_a_student",
+  "skipReason": "in conversation card c_i_am_a_student"
  },
  {
   "order": 1139,

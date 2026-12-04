@@ -5527,15 +5527,16 @@
  },
  "c_i_am_a_student": {
   "kind": "scene",
-  "idea": "a young woman is a university student",
-  "moment": "In a university lecture hall, Nika sits at a long desk with an open notebook, a laptop and a pile of textbooks, raising her hand to answer while a teacher stands at a blank board in the background",
+  "idea": "two women meet and say what they do: one is a university student, the other is a school teacher",
+  "moment": "At a friendly neighbourhood get-together in a garden, Nika and Leila have just met and shake hands. Nika wears a backpack and hugs a pile of thick textbooks; a small thought cloud above her shows her sitting in a university lecture hall. Leila holds a stack of children's exercise books and a red pen; a small thought cloud above her shows her standing in front of a small class of young children at a blank board",
   "show": [
-   "Nika at a lecture-hall desk raising her hand",
-   "open notebook, laptop and textbooks",
-   "rows of desks of a lecture hall",
-   "teacher at a blank board, small and soft in the background"
+   "Nika with a backpack, hugging a pile of thick textbooks",
+   "Leila holding a stack of children's exercise books and a red pen",
+   "the two women shaking hands and smiling",
+   "thought cloud above Nika: Nika in a university lecture hall",
+   "thought cloud above Leila: Leila teaching a small class of young children at a blank board"
   ],
-  "hook": "Nika's raised hand over her textbooks in the lecture hall",
+  "hook": "the two thought clouds side by side: lecture hall above the student, children's classroom above the teacher",
   "avoid": [
    "text",
    "speech bubbles",
@@ -5546,8 +5547,22 @@
    "writing on books"
   ],
   "cast": [
-   "nika"
-  ]
+   "nika",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "I am a student",
+    "id": "c_i_am_a_student"
+   },
+   {
+    "by": "leila",
+    "text": "I work as a teacher",
+    "id": "c_i_work_as_a_teacher"
+   }
+  ],
+  "reply_show": "Nika's backpack, textbooks and lecture-hall thought cloud show she is a student; Leila's exercise books, red pen and thought cloud of teaching young children show she works as a teacher"
  },
  "c_its_sunny_today": {
   "kind": "scene",
