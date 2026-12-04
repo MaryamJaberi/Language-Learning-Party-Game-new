@@ -5709,12 +5709,13 @@
  },
  "c_im_angry": {
   "kind": "feeling",
-  "idea": "a boy is angry because the dog chewed his drawing",
-  "moment": "In the living room, Timo stands with clenched fists, red face and frowning eyebrows, stamping one foot; in front of him Biscuit the golden dog sits with a torn, chewed drawing of a colourful rocket in his mouth and pieces of paper on the floor",
+  "idea": "a boy is angry because the dog chewed his drawing, and his father offers to draw a new one with him",
+  "moment": "In the living room, Timo stands with clenched fists, red face and frowning eyebrows, stamping one foot; in front of him Biscuit the golden dog sits with a torn, chewed drawing of a colourful rocket in his mouth and pieces of paper on the floor; Sam kneels beside Timo with a calm smile, holding out a fresh blank sheet of paper and a box of crayons",
   "show": [
    "Timo with clenched fists, red frowning face, stamping",
    "Biscuit the golden dog holding a torn drawing in his mouth",
-   "torn paper pieces on the floor"
+   "torn paper pieces on the floor",
+   "Sam kneeling beside Timo holding out a blank sheet of paper and crayons"
   ],
   "hook": "the chewed drawing in Biscuit's mouth facing Timo's clenched fists",
   "avoid": [
@@ -5727,8 +5728,28 @@
    "sound marks"
   ],
   "cast": [
-   "timo"
-  ]
+   "timo",
+   "sam"
+  ],
+  "reply": "Let's draw a new one.",
+  "reply_show": "Sam kneels next to angry Timo and holds out a fresh blank sheet of paper and a box of crayons",
+  "reply_tr": {
+   "nl": "Laten we een nieuwe tekenen.",
+   "de": "Lass uns ein neues malen.",
+   "fr": "Dessinons-en un nouveau.",
+   "es": "Dibujemos uno nuevo.",
+   "it": "Disegniamone uno nuovo.",
+   "pt": "Vamos desenhar um novo.",
+   "tr": "Yenisini çizelim.",
+   "pl": "Narysujmy nowy.",
+   "uk": "Давай намалюємо новий.",
+   "ar": "لنرسم واحدًا جديدًا.",
+   "fa": "بیا یکی تازه بکشیم.",
+   "hi": "चलो एक नया बनाते हैं।",
+   "zh": "我们画一张新的吧。",
+   "ja": "新しいのを描こう。",
+   "ko": "새로 하나 그리자."
+  }
  },
  "c_this_is_my_house": {
   "kind": "scene",
@@ -5765,5 +5786,394 @@
    }
   ],
   "reply_show": "Zara's welcoming open arms in her doorway show it is her house; Rona's arms spread wide in front of the huge kitchen show the kitchen is big"
+ },
+ "c_i_have_breakfast_at_8": {
+  "kind": "scene",
+  "idea": "a little girl eats her breakfast at eight o'clock in the morning before school",
+  "moment": "At the kitchen table in bright morning sun, Mia happily spoons cereal from a bowl with a glass of orange juice beside her; on the wall behind her a big round clock with only dots on its face has the short hand on eight and the long hand straight up; her school backpack leans against her chair",
+  "show": [
+   "Mia eating cereal at the kitchen table",
+   "a big round wall clock with dots instead of numbers, short hand on eight, long hand straight up",
+   "morning sun through the window",
+   "school backpack by the chair"
+  ],
+  "hook": "the wall clock showing eight o'clock right above Mia's breakfast bowl",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "digits on the clock"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "c_i_go_to_bed_at_11": {
+  "kind": "scene",
+  "idea": "a young man goes to bed late, at eleven at night, and his sister says good night",
+  "moment": "In a dark bedroom with a moon and stars in the window, Adam in pyjamas yawns widely as he climbs into bed; on the bedside table a round alarm clock with dots instead of numbers shows the short hand on eleven and the long hand straight up; Nika stands in the doorway with her hand on the light switch, waving good night",
+  "show": [
+   "Adam in pyjamas yawning and getting into bed",
+   "bedside alarm clock with dots instead of numbers, short hand on eleven, long hand straight up",
+   "night window with moon",
+   "Nika in the doorway waving, hand on the light switch"
+  ],
+  "hook": "the bedside clock at eleven next to Adam's big yawn",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "digits on the clock",
+   "sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Good night!",
+  "reply_show": "Nika waves good night from the doorway with her hand on the light switch, about to turn off the light",
+  "reply_tr": {
+   "nl": "Welterusten!",
+   "de": "Gute Nacht!",
+   "fr": "Bonne nuit !",
+   "es": "¡Buenas noches!",
+   "it": "Buonanotte!",
+   "pt": "Boa noite!",
+   "tr": "İyi geceler!",
+   "pl": "Dobranoc!",
+   "uk": "На добраніч!",
+   "ar": "تصبح على خير!",
+   "fa": "شب بخیر!",
+   "hi": "शुभ रात्रि!",
+   "zh": "晚安！",
+   "ja": "おやすみ！",
+   "ko": "잘 자!"
+  }
+ },
+ "c_do_you_play_sport": {
+  "kind": "scene",
+  "idea": "a sporty girl asks another girl if she plays sport, and the other girl answers that she swims",
+  "moment": "In the bright entrance hall of a sports centre, Rona in her football jersey with a ball under her arm turns to Nika and asks with a curious open hand; Nika, fully dressed in her colorful oversized sweater with a sports bag on her shoulder and slightly damp hair, happily holds up swimming goggles and a swim cap",
+  "show": [
+   "Rona with a football under her arm, asking with an open hand",
+   "Nika fully dressed in her sweater with a sports bag, holding up swimming goggles and a swim cap",
+   "a glass window behind them showing a blue swimming pool with lane ropes, empty"
+  ],
+  "hook": "Nika holding up her swimming goggles in answer to Rona's question",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "swimsuits",
+   "people in the water"
+  ],
+  "cast": [
+   "rona",
+   "nika"
+  ],
+  "reply": "Yes, I swim.",
+  "reply_show": "Nika, fully dressed with a sports bag, proudly holds up her swimming goggles and swim cap, with the pool visible through the window behind her",
+  "reply_tr": {
+   "nl": "Ja, ik zwem.",
+   "de": "Ja, ich schwimme.",
+   "fr": "Oui, je nage.",
+   "es": "Sí, nado.",
+   "it": "Sì, nuoto.",
+   "pt": "Sim, eu nado.",
+   "tr": "Evet, yüzüyorum.",
+   "pl": "Tak, pływam.",
+   "uk": "Так, я плаваю.",
+   "ar": "نعم، أسبح.",
+   "fa": "آره، شنا می‌کنم.",
+   "hi": "हाँ, मैं तैरती हूँ।",
+   "zh": "是的，我游泳。",
+   "ja": "うん、泳ぐよ。",
+   "ko": "응, 수영해."
+  }
+ },
+ "c_i_like_music": {
+  "kind": "scene",
+  "idea": "two older friends on a park bench share their hobbies: he likes music, she loves reading",
+  "moment": "On a park bench under a tree, Omid happily strums a guitar with his eyes half closed and a big smile; next to him Rosa holds up an open book with a pile of more books beside her, smiling at him",
+  "show": [
+   "Omid strumming a guitar happily",
+   "Rosa holding an open book",
+   "a small pile of books next to Rosa",
+   "park bench under a tree"
+  ],
+  "hook": "the guitar in Omid's hands next to the stack of books by Rosa",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "music notes"
+  ],
+  "cast": [
+   "omid",
+   "rosa"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "I like music",
+    "id": "c_i_like_music"
+   },
+   {
+    "by": "rosa",
+    "text": "My hobby is reading",
+    "id": "c_my_hobby_is_reading"
+   }
+  ],
+  "reply_show": "Omid strumming his guitar with joy shows he likes music; Rosa holding up her open book beside a pile of books shows her hobby is reading"
+ },
+ "c_do_you_have_a_bag": {
+  "kind": "scene",
+  "idea": "a woman at the supermarket checkout has too many things to carry and asks for a bag; the cashier gives her one",
+  "moment": "At a supermarket checkout, Leila juggles too many groceries in her arms: apples slipping, a loaf of bread and a milk carton; she looks at the cashier with a hopeful face; Zara at the till smiles and holds out a folded cloth shopping bag towards her",
+  "show": [
+   "Leila with arms full of apples, bread and a milk carton, an apple falling",
+   "Zara at the till holding out a cloth shopping bag",
+   "checkout counter"
+  ],
+  "hook": "the empty cloth bag Zara holds out to Leila's overflowing arms",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "price tags",
+   "barcodes"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Yes, here you are.",
+  "reply_show": "Zara holds out a cloth shopping bag across the counter towards Leila",
+  "reply_tr": {
+   "nl": "Ja, alstublieft.",
+   "de": "Ja, bitte schön.",
+   "fr": "Oui, voilà.",
+   "es": "Sí, aquí tiene.",
+   "it": "Sì, ecco a lei.",
+   "pt": "Sim, aqui está.",
+   "tr": "Evet, buyurun.",
+   "pl": "Tak, proszę.",
+   "uk": "Так, ось, будь ласка.",
+   "ar": "نعم، تفضلي.",
+   "fa": "بله، بفرمایید.",
+   "hi": "हाँ, यह लीजिए।",
+   "zh": "有，给您。",
+   "ja": "はい、どうぞ。",
+   "ko": "네, 여기 있어요."
+  }
+ },
+ "c_its_ten_oclock": {
+  "kind": "scene",
+  "idea": "a man waiting in a cafe points out it is already ten o'clock; his friend rushes in late as always, and the man kindly tells him to sit down",
+  "moment": "In a cafe, Sam sits at a small table with two cups of tea and points up at a big round wall clock with dots instead of numbers, short hand on ten and long hand straight up; Adam rushes in through the door out of breath, hoodie half on, hair messy, one hand raised in apology; Sam smiles patiently and pulls out the empty chair for him",
+  "show": [
+   "Sam at a cafe table pointing at the wall clock",
+   "big round wall clock with dots, short hand on ten, long hand straight up",
+   "Adam rushing in out of breath with an apologetic raised hand",
+   "Sam pulling out the empty chair with a patient smile"
+  ],
+  "hook": "Sam's finger pointing at the clock while Adam bursts in late",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "digits on the clock",
+   "sweat drops",
+   "sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "It's ten o'clock",
+    "id": "c_its_ten_oclock"
+   },
+   {
+    "by": "adam",
+    "text": "I am always late",
+    "id": "c_i_am_always_late"
+   },
+   {
+    "by": "sam",
+    "text": "It's OK. Sit down.",
+    "tr": {
+     "nl": "Geeft niet. Ga zitten.",
+     "de": "Schon gut. Setz dich.",
+     "fr": "Ce n'est pas grave. Assieds-toi.",
+     "es": "No pasa nada. Siéntate.",
+     "it": "Va bene. Siediti.",
+     "pt": "Tudo bem. Senta aí.",
+     "tr": "Sorun değil. Otur.",
+     "pl": "Nic nie szkodzi. Usiądź.",
+     "uk": "Нічого. Сідай.",
+     "ar": "لا بأس. اجلس.",
+     "fa": "اشکالی نداره. بشین.",
+     "hi": "कोई बात नहीं। बैठो।",
+     "zh": "没关系。坐吧。",
+     "ja": "大丈夫。座って。",
+     "ko": "괜찮아. 앉아."
+    }
+   }
+  ],
+  "reply_show": "Sam pointing at the clock shows it is ten o'clock; Adam rushing in breathless with an apologetic hand shows he is late again; Sam pulling out the chair with a patient smile shows 'it's OK, sit down'"
+ },
+ "c_congratulations": {
+  "kind": "scene",
+  "idea": "a grandmother congratulates her granddaughter on her graduation and the girl thanks her",
+  "moment": "Outside a school building on a sunny day, Nika in a graduation gown and cap holds up a rolled diploma tied with a red ribbon and beams with pride; Rosa hands her a big bouquet of flowers with open, joyful arms; Nika takes the flowers with a grateful hand on her heart",
+  "show": [
+   "Nika in graduation gown and cap holding a rolled diploma with a ribbon",
+   "Rosa giving a big bouquet of flowers",
+   "Nika's hand on her heart, grateful"
+  ],
+  "hook": "the rolled diploma in Nika's hand and the bouquet from Rosa",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "confetti with writing",
+   "balloons with writing"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ],
+  "reply": "Thank you!",
+  "reply_show": "Nika takes the bouquet with a grateful smile and a hand on her heart",
+  "reply_tr": {
+   "nl": "Dank je!",
+   "de": "Danke!",
+   "fr": "Merci !",
+   "es": "¡Gracias!",
+   "it": "Grazie!",
+   "pt": "Obrigada!",
+   "tr": "Teşekkürler!",
+   "pl": "Dziękuję!",
+   "uk": "Дякую!",
+   "ar": "شكرًا!",
+   "fa": "ممنون!",
+   "hi": "धन्यवाद!",
+   "zh": "谢谢！",
+   "ja": "ありがとう！",
+   "ko": "고마워요!"
+  }
+ },
+ "c_where_are_you_from": {
+  "kind": "scene",
+  "idea": "two new classmates ask each other where they come from and each points to their country on a world map",
+  "moment": "In a language classroom in front of a large colourful world map on the wall (no writing on it), Nika asks Adam with a curious smile; Adam points to Afghanistan on the map, where a small pin with an Afghan flag sticks; then Nika points to Morocco, where a small pin with a red Moroccan flag with a green star sticks",
+  "show": [
+   "Nika and Adam standing in front of a big world map",
+   "Adam's finger on Afghanistan with a small Afghan flag pin",
+   "Nika's finger on Morocco with a small red Moroccan flag pin"
+  ],
+  "hook": "two fingers on two different countries of the same world map",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "country names",
+   "labels on the map"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "Where are you from?",
+    "id": "c_where_are_you_from"
+   },
+   {
+    "by": "adam",
+    "text": "I'm from Afghanistan. And you?",
+    "tr": {
+     "nl": "Ik kom uit Afghanistan. En jij?",
+     "de": "Ich komme aus Afghanistan. Und du?",
+     "fr": "Je viens d'Afghanistan. Et toi ?",
+     "es": "Soy de Afganistán. ¿Y tú?",
+     "it": "Sono dell'Afghanistan. E tu?",
+     "pt": "Sou do Afeganistão. E você?",
+     "tr": "Afganistanlıyım. Ya sen?",
+     "pl": "Jestem z Afganistanu. A ty?",
+     "uk": "Я з Афганістану. А ти?",
+     "ar": "أنا من أفغانستان. وأنتِ؟",
+     "fa": "من اهل افغانستانم. تو چی؟",
+     "hi": "मैं अफ़ग़ानिस्तान से हूँ। और तुम?",
+     "zh": "我来自阿富汗。你呢？",
+     "ja": "アフガニスタン出身です。あなたは？",
+     "ko": "저는 아프가니스탄에서 왔어요. 당신은요?"
+    }
+   },
+   {
+    "by": "nika",
+    "text": "I'm from Morocco.",
+    "tr": {
+     "nl": "Ik kom uit Marokko.",
+     "de": "Ich komme aus Marokko.",
+     "fr": "Je viens du Maroc.",
+     "es": "Soy de Marruecos.",
+     "it": "Sono del Marocco.",
+     "pt": "Sou de Marrocos.",
+     "tr": "Ben Faslıyım.",
+     "pl": "Jestem z Maroka.",
+     "uk": "Я з Марокко.",
+     "ar": "أنا من المغرب.",
+     "fa": "من اهل مراکشم.",
+     "hi": "मैं मोरक्को से हूँ।",
+     "zh": "我来自摩洛哥。",
+     "ja": "モロッコ出身です。",
+     "ko": "저는 모로코에서 왔어요."
+    }
+   }
+  ],
+  "reply_show": "Nika's curious open hand toward Adam shows the question; Adam's finger on Afghanistan answers it; Nika's finger on Morocco gives her own answer"
+ },
+ "c_wait_here": {
+  "kind": "scene",
+  "idea": "a mother tells her son to wait at one spot while she goes to the counter",
+  "moment": "In a busy bakery, Leila bends down and points firmly at a small bench by the window with one finger, her other palm raised in a 'stay' gesture; Timo sits down on the bench, nodding; behind her a short queue waits at the counter",
+  "show": [
+   "Leila pointing down at the bench with one hand, other palm raised 'stay'",
+   "Timo sitting on the bench, nodding",
+   "a queue at the bakery counter in the background"
+  ],
+  "hook": "Leila's finger pointing at the bench where Timo must stay",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ]
  }
 }
