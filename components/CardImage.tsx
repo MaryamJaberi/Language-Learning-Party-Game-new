@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { fetchContentJSON, getContentBaseUrl } from '../contentStore';
+import { fetchContentJSON, resolveCardImageUrl } from '../contentStore';
 import CardScene from './CardScene';
 import { loadScene } from '../src/visual/sceneStore';
 import { ResilientImg } from '../src/visual/ArtImage';
@@ -72,6 +72,14 @@ function loadTextIndex(lang?: string): Promise<Record<string, string>> {
   return textIndexes[lang];
 }
 
+/** Clears cached image manifest & text indexes when remote content version updates. */
+export function resetCardImageCache(): void {
+  manifestPromise = null;
+  for (const k of Object.keys(textIndexes)) {
+    delete textIndexes[k];
+  }
+}
+
 /** همان نرمال‌سازی اسکریپت ingest.py: حروف کوچک، بدون نشانه‌های نگارشی. */
 export { loadManifest };
 
@@ -133,7 +141,7 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
           setResolvedCid(cid);
           if (e.dialogue) setDialogue({ lines: e.dialogue, own: cid });
           setRatio(e.w && e.h ? `${e.w} / ${e.h}` : '3 / 4');
-          setSrc(getContentBaseUrl() + 'data/card-images/' + e.file);
+          setSrc(resolveCardImageUrl(e.file));
           setHasScene(false);
           return;
         }
