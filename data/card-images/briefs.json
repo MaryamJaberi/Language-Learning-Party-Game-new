@@ -3952,5 +3952,425 @@
    "mia",
    "leila"
   ]
+ },
+ "c_how_much_is_the_entrance_fee": {
+  "kind": "scene",
+  "idea": "a father asks the museum clerk what the entry costs and the clerk says the price and that children go in free",
+  "moment": "At a small museum ticket window with a dinosaur skeleton visible behind, Sam leans to the window with his wallet open; Omid behind the window smiles, takes five coins from Sam's open hand and waves Timo through the gate for free",
+  "show": [
+   "Sam at the ticket window with his wallet open",
+   "five coins in Sam's open hand",
+   "Omid waving Timo through the gate",
+   "dinosaur skeleton in the hall behind"
+  ],
+  "hook": "Sam's open wallet and coins held out at the ticket window",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "price tags"
+  ],
+  "cast": [
+   "sam",
+   "omid",
+   "timo"
+  ],
+  "reply": "Five euros. Children are free.",
+  "reply_show": "Omid taking exactly five coins from Sam's hand while happily waving Timo through the gate with no coins",
+  "reply_tr": {
+   "nl": "Vijf euro. Kinderen zijn gratis.",
+   "de": "Fünf Euro. Kinder sind frei.",
+   "fr": "Cinq euros. C'est gratuit pour les enfants.",
+   "es": "Cinco euros. Los niños entran gratis.",
+   "it": "Cinque euro. I bambini entrano gratis.",
+   "pt": "Cinco euros. As crianças não pagam.",
+   "tr": "Beş euro. Çocuklar ücretsiz.",
+   "pl": "Pięć euro. Dzieci wchodzą za darmo.",
+   "uk": "П'ять євро. Діти безкоштовно.",
+   "ar": "خمسة يوروهات. الأطفال مجانًا.",
+   "fa": "پنج یورو. بچه‌ها مجانی‌اند.",
+   "hi": "पाँच यूरो। बच्चों के लिए मुफ़्त है।",
+   "zh": "五欧元。儿童免费。",
+   "ja": "五ユーロです。子どもは無料です。",
+   "ko": "5유로예요. 어린이는 무료예요."
+  }
+ },
+ "c_what_time_does_it_open": {
+  "kind": "scene",
+  "idea": "early in the morning someone waits at a closed cafe and asks when it opens; the owner inside says in five minutes",
+  "moment": "Early morning, sun just rising; Nika stands at the locked glass door of Zara's cafe, hugging herself in the cold, and taps on the glass; inside Zara, in her apron, holds up one hand with five fingers spread and with the other hand holds a key near the lock, smiling",
+  "show": [
+   "Nika outside the locked cafe door in the early morning",
+   "Zara inside holding up five fingers",
+   "key in Zara's other hand near the lock",
+   "rising sun and empty street"
+  ],
+  "hook": "the locked door between them and Zara's key ready to open it",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "clock numbers",
+   "open/closed signs"
+  ],
+  "cast": [
+   "nika",
+   "zara"
+  ],
+  "reply": "In five minutes.",
+  "reply_show": "Zara holding up five spread fingers while her key is ready at the lock",
+  "reply_tr": {
+   "nl": "Over vijf minuten.",
+   "de": "In fünf Minuten.",
+   "fr": "Dans cinq minutes.",
+   "es": "En cinco minutos.",
+   "it": "Tra cinque minuti.",
+   "pt": "Daqui a cinco minutos.",
+   "tr": "Beş dakika sonra.",
+   "pl": "Za pięć minut.",
+   "uk": "За п'ять хвилин.",
+   "ar": "بعد خمس دقائق.",
+   "fa": "پنج دقیقهٔ دیگه.",
+   "hi": "पाँच मिनट में।",
+   "zh": "五分钟后。",
+   "ja": "あと五分です。",
+   "ko": "5분 후에요."
+  }
+ },
+ "c_its_raining": {
+  "kind": "scene",
+  "idea": "a mother sees rain, the boy who wanted to play football is grumpy, and she gives him an umbrella",
+  "moment": "At the open front door, heavy rain pours outside on the garden; Leila points out at the rain; Timo stands with his football under his arm, arms crossed, pouting at the rain; Leila holds out a big yellow umbrella and rain boots to him",
+  "show": [
+   "rain pouring outside the open front door",
+   "Leila pointing at the rain",
+   "Timo pouting with a football under his arm",
+   "Leila holding out a yellow umbrella and rain boots"
+  ],
+  "hook": "Timo's pouting face at the pouring rain with his football",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "It's raining",
+    "id": "c_its_raining"
+   },
+   {
+    "by": "timo",
+    "text": "I don't like rain",
+    "id": "c_i_dont_like_rain"
+   },
+   {
+    "by": "leila",
+    "text": "Take your umbrella!",
+    "tr": {
+     "nl": "Neem je paraplu mee!",
+     "de": "Nimm deinen Regenschirm!",
+     "fr": "Prends ton parapluie !",
+     "es": "¡Lleva tu paraguas!",
+     "it": "Prendi l'ombrello!",
+     "pt": "Leva o teu guarda-chuva!",
+     "tr": "Şemsiyeni al!",
+     "pl": "Weź parasol!",
+     "uk": "Візьми парасольку!",
+     "ar": "خذ مظلتك!",
+     "fa": "چترت رو بردار!",
+     "hi": "अपना छाता ले लो!",
+     "zh": "带上你的伞！",
+     "ja": "傘を持って行って！",
+     "ko": "우산 가져가!"
+    }
+   }
+  ],
+  "reply_show": "the rain is the downpour outside the door that Leila points at; Timo's dislike is his pout and crossed arms with the football; Leila's answer is the yellow umbrella and boots she holds out"
+ },
+ "c_can_i_have_the_menu": {
+  "kind": "scene",
+  "idea": "a customer sits down in a cafe, asks for the menu and the owner hands it to him",
+  "moment": "Adam has just sat down at an empty cafe table and raises his hand politely towards Zara; Zara walks over and hands him a closed folded menu card with a picture of a cup and a cake on the cover",
+  "show": [
+   "Adam at an empty cafe table raising a hand",
+   "Zara handing over a closed menu with a cup and cake picture",
+   "empty table with no food yet"
+  ],
+  "hook": "the closed menu passing from Zara's hand to Adam's",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "writing on the menu"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Here you are.",
+  "reply_show": "Zara handing the menu into Adam's reaching hand",
+  "reply_tr": {
+   "nl": "Alstublieft.",
+   "de": "Bitte schön.",
+   "fr": "Voilà.",
+   "es": "Aquí tiene.",
+   "it": "Ecco a lei.",
+   "pt": "Aqui está.",
+   "tr": "Buyurun.",
+   "pl": "Proszę bardzo.",
+   "uk": "Ось, будь ласка.",
+   "ar": "تفضّل.",
+   "fa": "بفرمایید.",
+   "hi": "यह लीजिए।",
+   "zh": "给您。",
+   "ja": "どうぞ。",
+   "ko": "여기 있어요."
+  }
+ },
+ "c_what_time_do_you_wake_up": {
+  "kind": "scene",
+  "idea": "two young people compare mornings: one wakes up at seven, the other is surprised that it's early",
+  "moment": "On a bench at the university, Nika with a big yawn and a takeaway coffee asks Adam; Adam answers proudly, and a thought cloud above him shows himself jumping out of bed as the sun rises behind his window with an alarm clock on the bedside table; Nika's eyes go wide and she leans back in surprise, nearly spilling her coffee",
+  "show": [
+   "Nika yawning with a takeaway coffee",
+   "thought cloud of Adam jumping out of bed at sunrise next to an alarm clock",
+   "Nika leaning back surprised"
+  ],
+  "hook": "the thought cloud of Adam springing out of bed at sunrise",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "clock numbers",
+   "sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "What time do you wake up?",
+    "id": "c_what_time_do_you_wake_up"
+   },
+   {
+    "by": "adam",
+    "text": "I wake up at 7",
+    "id": "c_i_wake_up_at_7"
+   },
+   {
+    "by": "nika",
+    "text": "Wow, that's early!",
+    "tr": {
+     "nl": "Wauw, dat is vroeg!",
+     "de": "Wow, das ist früh!",
+     "fr": "Waouh, c'est tôt !",
+     "es": "¡Vaya, qué temprano!",
+     "it": "Wow, è presto!",
+     "pt": "Uau, é cedo!",
+     "tr": "Vay, çok erken!",
+     "pl": "Wow, to wcześnie!",
+     "uk": "Ого, це рано!",
+     "ar": "واو، هذا مبكر!",
+     "fa": "وای، چه زود!",
+     "hi": "वाह, यह तो जल्दी है!",
+     "zh": "哇，好早啊！",
+     "ja": "わあ、早いね！",
+     "ko": "와, 일찍이다!"
+    }
+   }
+  ],
+  "reply_show": "Nika's question is her sleepy yawn with coffee turned to Adam; Adam's early waking is the thought cloud of him springing out of bed at sunrise beside an alarm clock; Nika's surprise is her wide eyes as she leans back"
+ },
+ "c_where_do_you_live": {
+  "kind": "scene",
+  "idea": "two new neighbours tell each other their homes: one lives in a flat, the other in a house",
+  "moment": "On a sunny street corner Rona with a football under her arm asks Adam; above Adam a thought cloud shows a tall apartment building with one lit window and Adam waving from its small balcony; above Rona a second thought cloud shows a small house with a garden and a football goal",
+  "show": [
+   "Rona with a football asking Adam",
+   "thought cloud of a tall apartment building with Adam on a small balcony",
+   "thought cloud of a small house with a garden"
+  ],
+  "hook": "the two thought clouds side by side: the tall block of flats and the small house",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "house numbers"
+  ],
+  "cast": [
+   "rona",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "rona",
+    "text": "Where do you live?",
+    "id": "c_where_do_you_live"
+   },
+   {
+    "by": "adam",
+    "text": "I live in a flat",
+    "id": "c_i_live_in_a_flat"
+   },
+   {
+    "by": "rona",
+    "text": "I live in a house.",
+    "tr": {
+     "nl": "Ik woon in een huis.",
+     "de": "Ich wohne in einem Haus.",
+     "fr": "J'habite dans une maison.",
+     "es": "Yo vivo en una casa.",
+     "it": "Io abito in una casa.",
+     "pt": "Eu moro numa casa.",
+     "tr": "Ben bir evde yaşıyorum.",
+     "pl": "Mieszkam w domu.",
+     "uk": "Я живу в будинку.",
+     "ar": "أنا أسكن في بيت.",
+     "fa": "من توی یه خونه زندگی می‌کنم.",
+     "hi": "मैं एक घर में रहती हूँ।",
+     "zh": "我住在一栋房子里。",
+     "ja": "私は一軒家に住んでいるよ。",
+     "ko": "나는 주택에 살아."
+    }
+   }
+  ],
+  "reply_show": "Rona's question is her friendly gesture towards Adam; Adam's flat is his thought cloud of the tall apartment block with him on its balcony; Rona's house is her thought cloud of a small house with a garden"
+ },
+ "c_happy_birthday": {
+  "kind": "scene",
+  "idea": "a little sister wishes her brother a happy birthday and gives him a present, and he thanks her",
+  "moment": "At the kitchen table with a cake with lit candles, Mia stretches up on tiptoe and holds out a wrapped present with a big bow to Timo; Timo, wearing a paper party hat, takes it with both hands and hugs her with a big grin",
+  "show": [
+   "cake with lit candles and balloons",
+   "Mia on tiptoe holding out a wrapped present",
+   "Timo in a party hat taking it and hugging her"
+  ],
+  "hook": "the birthday cake with candles and the present passing from Mia to Timo",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "numbers on candles"
+  ],
+  "cast": [
+   "mia",
+   "timo"
+  ],
+  "reply": "Thank you, Mia!",
+  "reply_show": "Timo taking the present with both hands and hugging Mia with a big grin",
+  "reply_tr": {
+   "nl": "Dankjewel, Mia!",
+   "de": "Danke, Mia!",
+   "fr": "Merci, Mia !",
+   "es": "¡Gracias, Mia!",
+   "it": "Grazie, Mia!",
+   "pt": "Obrigado, Mia!",
+   "tr": "Teşekkürler, Mia!",
+   "pl": "Dziękuję, Mia!",
+   "uk": "Дякую, Міє!",
+   "ar": "شكرًا يا ميا!",
+   "fa": "مرسی میا!",
+   "hi": "धन्यवाद, मिया!",
+   "zh": "谢谢你，米娅！",
+   "ja": "ありがとう、ミア！",
+   "ko": "고마워, 미아!"
+  }
+ },
+ "c_is_there_a_pharmacy_near_here": {
+  "kind": "scene",
+  "idea": "a grandfather with a bad cold asks a woman in the street for a pharmacy and she points to one next to them",
+  "moment": "On a city street Yusuf holds a tissue to his red nose and looks around lost; Leila smiles and points to a shop just a few steps away with a big green cross above its door and medicine boxes in the window",
+  "show": [
+   "Yusuf with a tissue at his red nose looking around",
+   "Leila pointing",
+   "pharmacy with a green cross and medicine boxes in the window a few steps away"
+  ],
+  "hook": "the green cross shop just behind them that Leila points to",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "yusuf",
+   "leila"
+  ],
+  "reply": "Yes, it's right there.",
+  "reply_show": "Leila pointing to the green cross pharmacy only a few steps away",
+  "reply_tr": {
+   "nl": "Ja, hij is daar.",
+   "de": "Ja, sie ist gleich da drüben.",
+   "fr": "Oui, elle est juste là.",
+   "es": "Sí, está justo ahí.",
+   "it": "Sì, è proprio lì.",
+   "pt": "Sim, é mesmo ali.",
+   "tr": "Evet, hemen orada.",
+   "pl": "Tak, jest tuż tam.",
+   "uk": "Так, вона ось там.",
+   "ar": "نعم، إنها هناك تمامًا.",
+   "fa": "بله، همون‌جاست.",
+   "hi": "हाँ, वह बिल्कुल वहाँ है।",
+   "zh": "有，就在那儿。",
+   "ja": "はい、すぐそこですよ。",
+   "ko": "네, 바로 저기 있어요."
+  }
+ },
+ "c_i_need_to_charge_my_phone": {
+  "kind": "scene",
+  "idea": "a young man's phone has an empty battery and he looks for a socket",
+  "moment": "In a cafe Adam holds up his phone whose screen shows only a red empty battery symbol; with the charger cable dangling from his other hand he looks around hopefully along the wall for a socket",
+  "show": [
+   "phone screen with a red empty battery symbol",
+   "charger cable dangling from Adam's hand",
+   "Adam searching the wall for a socket"
+  ],
+  "hook": "the red empty battery on the phone and the dangling charger",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "percentages"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_i_lost_my_boarding_pass": {
+  "kind": "scene",
+  "idea": "a traveller at the airport gate cannot find his boarding pass",
+  "moment": "At an airport gate with a plane outside the big window, Sam turns out his empty jacket pockets in panic, his open backpack on the floor with clothes spilling out; a thought cloud above him shows a long paper ticket with a plane picture",
+  "show": [
+   "Sam turning out empty pockets in panic",
+   "open backpack with clothes spilling out",
+   "thought cloud of a paper ticket with a plane picture",
+   "plane through the window"
+  ],
+  "hook": "the empty turned-out pockets under the thought cloud of the missing ticket",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "writing on the ticket"
+  ],
+  "cast": [
+   "sam"
+  ]
  }
 }
