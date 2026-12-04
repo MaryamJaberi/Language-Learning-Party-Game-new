@@ -12,6 +12,7 @@ export type ContentMode = 'smart' | 'offline' | 'online';
 export const CONTENT_MODES: ContentMode[] = ['smart', 'offline', 'online'];
 
 const MODE_KEY = 'dour_content_mode';
+const REMOTE_CONFIG_KEY = 'dour_remote_content_config';
 const CACHE_NAME = 'dour-content-v1';
 /** کش قدیمی Service Worker که پیش‌تر کارت‌ها را بی‌اجازه ذخیره می‌کرد */
 const LEGACY_CACHES = ['language-decks-cache'];
@@ -22,13 +23,77 @@ export const PUBLIC_SITE_URL = 'https://maryamjaberi.github.io/Language-Learning
 const hasWindow = () => typeof window !== 'undefined';
 const hasCaches = () => hasWindow() && 'caches' in window;
 
+export interface RemoteContentUrlConfig {
+  contentBaseUrl?: string;
+  imagesBaseUrl?: string;
+  version?: string;
+}
+
+export function getRemoteContentConfig(): RemoteContentUrlConfig {
+  if (!hasWindow()) return {};
+  try {
+    const raw = window.localStorage.getItem(REMOTE_CONFIG_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+export function setRemoteContentConfig(cfg: RemoteContentUrlConfig): void {
+  if (!hasWindow()) return;
+  try {
+    window.localStorage.setItem(REMOTE_CONFIG_KEY, JSON.stringify(cfg));
+  } catch {
+    // ignore storage errors
+  }
+}
+
+/**
+ * Resolves a relative content path (e.g. `data/decks/en.json` or `data/card-images/d_cat.webp`)
+ * against either a standard HTTP base URL or a Firebase Storage REST object base URL.
+ */
+export function resolveContentAssetUrl(baseUrl: string, relPath: string): string {
+  const cleanRel = relPath.replace(/^\//, '');
+  if (baseUrl.includes('firebasestorage.googleapis.com/v0/b/') && baseUrl.includes('/o/')) {
+    const encoded = encodeURIComponent(cleanRel);
+    const sep = baseUrl.endsWith('/') || baseUrl.endsWith('%2F') ? '' : '%2F';
+    const hasQuery = baseUrl.includes('?');
+    return `${baseUrl}${sep}${encoded}${hasQuery ? '&alt=media' : '?alt=media'}`;
+  }
+  const normalizedBase = baseUrl.endsWith('/') ? baseUrl : baseUrl + '/';
+  return normalizedBase + cleanRel;
+}
+
 export function getContentBaseUrl(): string {
+  const remote = getRemoteContentConfig();
+  if (remote.contentBaseUrl) {
+    return remote.contentBaseUrl;
+  }
   const env = (typeof import.meta !== 'undefined' && (import.meta as any).env) || {};
   const override = env.VITE_CONTENT_BASE_URL as string | undefined;
   if (override) return override.endsWith('/') ? override : override + '/';
   if (hasWindow() && window.location?.protocol === 'file:') return PUBLIC_SITE_URL;
   const base = (env.BASE_URL as string | undefined) || './';
   return base.endsWith('/') ? base : base + '/';
+}
+
+export function getImagesBaseUrl(): string {
+  const remote = getRemoteContentConfig();
+  if (remote.imagesBaseUrl) {
+    return remote.imagesBaseUrl;
+  }
+  return getContentBaseUrl();
+}
+
+export function resolveCardImageUrl(fileName: string): string {
+  const cleanFile = fileName.replace(/^\//, '');
+  const base = getImagesBaseUrl();
+  if (base.includes('card-images')) {
+    return resolveContentAssetUrl(base, cleanFile);
+  }
+  return resolveContentAssetUrl(base, `data/card-images/${cleanFile}`);
 }
 
 export function getContentMode(): ContentMode {
@@ -64,7 +129,7 @@ export async function removeLegacyCaches(): Promise<void> {
  * در حالت smart/offline: اول از حافظهٔ گوشی، و اگر اینترنت باشد بی‌صدا به‌روزش می‌کند.
  */
 export async function fetchContentJSON<T = unknown>(relPath: string): Promise<T> {
-  const url = getContentBaseUrl() + relPath.replace(/^\//, '');
+  const url = resolveContentAssetUrl(getContentBaseUrl(), relPath);
   const mode = getContentMode();
 
   if (mode === 'online' || !hasCaches()) {
@@ -104,7 +169,7 @@ export async function downloadLanguagesForOffline(
   let done = 0;
   onProgress?.(0, files.length);
   for (const f of files) {
-    const url = getContentBaseUrl() + f;
+    const url = resolveContentAssetUrl(getContentBaseUrl(), f);
     try {
       const res = await fetch(url, { cache: 'no-cache' });
       if (!res.ok) throw new Error(String(res.status));

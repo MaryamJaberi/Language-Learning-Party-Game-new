@@ -43,6 +43,16 @@ export interface DeckTranslationItem {
 let cachedMeta: CardMetaItem[] | null = null;
 const cachedDecks: Record<string, Record<string, DeckTranslationItem>> = {};
 
+/**
+ * Clears in-memory decks so the next load picks up freshly synced remote content.
+ */
+export function resetPhraseBankCache(): void {
+  cachedMeta = null;
+  for (const key of Object.keys(cachedDecks)) {
+    delete cachedDecks[key];
+  }
+}
+
 function getMetaCardsSync(): CardMetaItem[] {
   if (cachedMeta) return cachedMeta;
   if (typeof process !== 'undefined' && process.env?.VITEST) {

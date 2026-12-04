@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { fetchContentJSON, getContentBaseUrl } from '../contentStore';
+import { fetchContentJSON, resolveCardImageUrl } from '../contentStore';
 import CardScene from './CardScene';
 import { loadScene } from '../src/visual/sceneStore';
 
@@ -28,6 +28,14 @@ function loadTextIndex(lang?: string): Promise<Record<string, string>> {
     textIndexes[lang] = fetchContentJSON<Record<string, string>>(`data/card-images/text/${lang}.json`).catch(() => ({}));
   }
   return textIndexes[lang];
+}
+
+/** Clears cached image manifest & text indexes when remote content version updates. */
+export function resetCardImageCache(): void {
+  manifestPromise = null;
+  for (const k of Object.keys(textIndexes)) {
+    delete textIndexes[k];
+  }
 }
 
 /** همان نرمال‌سازی اسکریپت ingest.py: حروف کوچک، بدون نشانه‌های نگارشی. */
@@ -82,7 +90,7 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
       .then(async (m) => {
         const cid = sceneKey && m[sceneKey] ? sceneKey : await resolveConceptId(card, m);
         if (!alive) return;
-        if (cid) { const e = m[cid]; setRatio(e.w && e.h ? `${e.w} / ${e.h}` : '3 / 4'); setSrc(getContentBaseUrl() + 'data/card-images/' + e.file); setHasScene(false); return; }
+        if (cid) { const e = m[cid]; setRatio(e.w && e.h ? `${e.w} / ${e.h}` : '3 / 4'); setSrc(resolveCardImageUrl(e.file)); setHasScene(false); return; }
         const ok = sceneKey ? await loadScene(sceneKey).then((x) => !!x && !('none' in x)).catch(() => false) : false;
         if (alive) setHasScene(ok);
       })

@@ -15,7 +15,10 @@ import {
   OnlineDuelRoom
 } from './types';
 import { buildSessionCardPool } from './cardsData';
-import { preloadLanguageDecks, loadDecksIfNeeded } from './phraseBank';
+import { preloadLanguageDecks, loadDecksIfNeeded, resetPhraseBankCache } from './phraseBank';
+import { resetCardImageCache } from './components/CardImage';
+import { checkAndSyncRemoteContent } from './src/services/remoteContentService';
+import UpdateGate from './components/UpdateGate';
 import { getContentMode, downloadLanguagesForOffline, removeLegacyCaches } from './contentStore';
 import { getUniqueCardsForSession } from './contentEngine';
 import IntroScreen from './screens/IntroScreen';
@@ -48,6 +51,7 @@ import { auth, saveMatchToCloud, syncSettingsToCloud, initAuthRedirectHandler } 
 import { createOnlineDuelRoom, joinOnlineDuelRoom, findOnlineDuelMatch } from './onlineRoomService';
 import { onAuthStateChanged } from 'firebase/auth';
 import { migrateGuestWeakCardsToCloud } from './contentEngine';
+import { mergeDeviceHistoryToAccount, recordCardsSeen } from './src/engine/antiRepetition';
 import { getRandomCharacters } from './characters';
 import { isRtlLang } from './ui';
 import { setUiLanguage } from './i18n/runtime';
@@ -250,10 +254,22 @@ const App: React.FC = () => {
     initAuthRedirectHandler().catch(err => {
       console.warn('initAuthRedirectHandler error:', err);
     });
+    // Check remote content version on every app open & refresh offline cache when newer
+    const langs = [
+      settingsRef.current.language,
+      settingsRef.current.nativeLanguage,
+      ...(settingsRef.current.targetLanguages || []),
+    ].filter((l): l is Language => Boolean(l));
+    checkAndSyncRemoteContent(langs, () => {
+      resetPhraseBankCache();
+      resetCardImageCache();
+      preloadLanguageDecks(langs).catch(() => {});
+    }).catch(() => {});
     const unsubscribe = onAuthStateChanged(auth, (user) => {
       if (user) {
         syncSettingsToCloud(user.uid, settingsRef.current).catch(console.error);
         migrateGuestWeakCardsToCloud(user.uid).catch(console.error);
+        mergeDeviceHistoryToAccount(user.uid).catch(console.error);
       }
     });
     return () => unsubscribe();
@@ -353,6 +369,7 @@ const App: React.FC = () => {
       const card = sessionCardPool[currentPtr];
       if (card) {
         setCurrentCard(card);
+        recordCardsSeen([card.id]);
       }
       
       setSwapCooldown(20000);
@@ -437,6 +454,7 @@ const App: React.FC = () => {
 
     if (pool.length > 0) {
       setCurrentCard(pool[0]);
+      recordCardsSeen([pool[0].id]);
       setPoolPointer(1);
     }
 
@@ -917,6 +935,9 @@ const App: React.FC = () => {
           </button>
         </div>
       )}
+
+      {/* Remote Version Gate (Force Update / Optional Update Banner) */}
+      <UpdateGate language={settings.language} />
 
       {/* Offline PWA Connectivity Indicator */}
       <OfflineIndicator language={settings.language} />

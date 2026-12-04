@@ -1,7 +1,10 @@
 import path from 'path';
+import fs from 'fs';
 import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
+
+const pkg = JSON.parse(fs.readFileSync(path.resolve(__dirname, 'package.json'), 'utf-8'));
 
 export default defineConfig(() => {
     return {
@@ -148,6 +151,9 @@ export default defineConfig(() => {
         include: ['tests/**/*.{test,spec}.{ts,tsx}'],
         testTimeout: 25000,
         hookTimeout: 25000,
+      },
+      define: {
+        __APP_VERSION__: JSON.stringify(pkg.version || '1.1.4'),
       },
       resolve: {
         alias: {

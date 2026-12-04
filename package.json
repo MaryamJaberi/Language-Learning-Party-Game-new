@@ -11,6 +11,8 @@
     "test": "vitest run",
     "test:rules": "vitest run tests/firestore.rules.test.ts",
     "lint": "tsc --noEmit",
+    "content:dry-run": "node scripts/publish-content.mjs --dry-run",
+    "content:publish": "node scripts/publish-content.mjs",
     "deploy": "vite build"
   },
   "dependencies": {
