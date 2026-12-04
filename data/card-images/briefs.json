@@ -5105,5 +5105,337 @@
    "ja": "このケーキですか？",
    "ko": "이 케이크요?"
   }
+ },
+ "c_where_is_the_toilet": {
+  "kind": "scene",
+  "idea": "in a café a boy urgently needs the toilet and asks the waiter where it is",
+  "moment": "In a café, Timo stands with his knees pressed together, hopping a little, and looks up at Omid the waiter; Omid, holding a tray, points down a short corridor to a door with a simple toilet pictogram (a little person figure and a toilet bowl shape)",
+  "show": [
+   "Timo with knees pressed together, urgent face",
+   "Omid the waiter with a tray pointing down a corridor",
+   "a door with a toilet bowl pictogram, no writing"
+  ],
+  "hook": "Timo's crossed knees and the toilet-bowl pictogram on the door Omid points to",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "WC letters",
+   "bathtub",
+   "shower"
+  ],
+  "cast": [
+   "timo",
+   "omid"
+  ]
+ },
+ "c_what_time_does_it_close": {
+  "kind": "scene",
+  "idea": "a woman at a small shop asks when it closes, and the shopkeeper shows her the closing time on the clock",
+  "moment": "At the doorway of a small corner shop, Leila holds a shopping basket and looks at Yusuf the shopkeeper; Yusuf, holding the door key on a ring, points up at a round wall clock with no numbers whose hands are at six o'clock, while the sky outside is turning orange",
+  "show": [
+   "Leila with a shopping basket, asking",
+   "Yusuf the shopkeeper holding a key ring",
+   "round wall clock without numbers, hands at six",
+   "shop door, evening light"
+  ],
+  "hook": "the key ring in Yusuf's hand and his finger pointing at the clock: the time the shop locks",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "digital clock",
+   "open/closed sign"
+  ],
+  "cast": [
+   "leila",
+   "yusuf"
+  ],
+  "reply": "At six o'clock.",
+  "reply_show": "Yusuf points at the clock with hands at six while holding the key he will lock the door with",
+  "reply_tr": {
+   "nl": "Om zes uur.",
+   "de": "Um sechs Uhr.",
+   "fr": "À six heures.",
+   "es": "A las seis.",
+   "it": "Alle sei.",
+   "pt": "Às seis horas.",
+   "tr": "Saat altıda.",
+   "pl": "O szóstej.",
+   "uk": "О шостій.",
+   "ar": "في الساعة السادسة.",
+   "fa": "ساعت شش.",
+   "hi": "छह बजे।",
+   "zh": "六点。",
+   "ja": "六時です。",
+   "ko": "여섯 시에요."
+  }
+ },
+ "c_i_feel_sick": {
+  "kind": "scene",
+  "idea": "a father feels ill, the mother finds he has a fever, and he says he needs to see a doctor",
+  "moment": "On the sofa under a blanket, Sam looks pale and holds his stomach; Leila sits beside him reading a thermometer with a worried face; above Sam floats a thought cloud with a friendly doctor in a white coat with a stethoscope",
+  "show": [
+   "Sam pale under a blanket, hand on his stomach",
+   "Leila reading a thermometer, worried",
+   "thought cloud above Sam with a doctor in a white coat and stethoscope"
+  ],
+  "hook": "the thermometer in Leila's hand and the doctor in Sam's thought cloud",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "numbers on the thermometer",
+   "blood",
+   "hospital bed"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I feel sick.",
+    "id": "c_i_feel_sick"
+   },
+   {
+    "by": "leila",
+    "text": "You have a fever.",
+    "tr": {
+     "nl": "Je hebt koorts.",
+     "de": "Du hast Fieber.",
+     "fr": "Tu as de la fièvre.",
+     "es": "Tienes fiebre.",
+     "it": "Hai la febbre.",
+     "pt": "Você está com febre.",
+     "tr": "Ateşin var.",
+     "pl": "Masz gorączkę.",
+     "uk": "У тебе температура.",
+     "ar": "عندك حمّى.",
+     "fa": "تب داری.",
+     "hi": "तुम्हें बुखार है।",
+     "zh": "你发烧了。",
+     "ja": "熱があるね。",
+     "ko": "열이 있어요."
+    }
+   },
+   {
+    "by": "sam",
+    "text": "I need to see a doctor.",
+    "id": "c_i_need_to_see_a_doctor"
+   }
+  ],
+  "reply_show": "Sam's pale face and hand on his stomach show he feels sick; Leila's thermometer shows the fever; the doctor in Sam's thought cloud shows he needs to see a doctor"
+ },
+ "c_the_bill_please": {
+  "kind": "scene",
+  "idea": "after dinner in a restaurant a woman asks the waiter for the bill and he brings it",
+  "moment": "At a restaurant table with empty plates, Zara raises one hand towards the waiter and mimes signing in the air; Omid the waiter walks up holding a small dark bill folder on a little tray and offers it to her",
+  "show": [
+   "table with empty plates and glasses after a meal",
+   "Zara raising her hand and miming writing in the air",
+   "Omid the waiter offering a small bill folder on a tray"
+  ],
+  "hook": "Zara's air-signing hand and the bill folder Omid holds out to her",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "numbers on the bill",
+   "food still on the plates"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Here you are.",
+  "reply_show": "Omid holds the bill folder out to Zara with a small bow",
+  "reply_tr": {
+   "nl": "Alstublieft.",
+   "de": "Bitte schön.",
+   "fr": "Voilà.",
+   "es": "Aquí tiene.",
+   "it": "Ecco a lei.",
+   "pt": "Aqui está.",
+   "tr": "Buyurun.",
+   "pl": "Proszę bardzo.",
+   "uk": "Ось, будь ласка.",
+   "ar": "تفضّلي.",
+   "fa": "بفرمایید.",
+   "hi": "यह लीजिए।",
+   "zh": "给您。",
+   "ja": "どうぞ。",
+   "ko": "여기 있습니다."
+  }
+ },
+ "c_its_raining_heavily": {
+  "kind": "scene",
+  "idea": "a mother opens the door to heavy rain and her son sees his football game is off",
+  "moment": "Leila opens the front door and holds out her palm into pouring rain: thick streaks of rain, big puddles splashing on the street; behind her Timo, in football shirt and holding a football, drops his shoulders with a sad face",
+  "show": [
+   "front door open onto thick pouring rain and splashing puddles",
+   "Leila holding her palm out into the rain",
+   "Timo in a football shirt holding a football, disappointed"
+  ],
+  "hook": "the thick wall of rain splashing in puddles and Timo's football held in disappointment",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "sunshine",
+   "umbrella dancing"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "Oh no! No football today.",
+  "reply_show": "Timo hugs his football with drooping shoulders while the rain pours outside",
+  "reply_tr": {
+   "nl": "O nee! Vandaag geen voetbal.",
+   "de": "Oh nein! Heute kein Fußball.",
+   "fr": "Oh non ! Pas de foot aujourd'hui.",
+   "es": "¡Oh, no! Hoy no hay fútbol.",
+   "it": "Oh no! Niente calcio oggi.",
+   "pt": "Ah, não! Hoje não tem futebol.",
+   "tr": "Ah hayır! Bugün futbol yok.",
+   "pl": "O nie! Dziś nie ma piłki.",
+   "uk": "Ой, ні! Сьогодні без футболу.",
+   "ar": "أوه لا! لا كرة قدم اليوم.",
+   "fa": "ای وای! امروز فوتبال نداریم.",
+   "hi": "अरे नहीं! आज फ़ुटबॉल नहीं।",
+   "zh": "哦不！今天踢不了球了。",
+   "ja": "ああ！今日はサッカーなしだ。",
+   "ko": "아 안 돼! 오늘은 축구 못 해."
+  }
+ },
+ "c_where_is_my_bag": {
+  "kind": "scene",
+  "idea": "a boy can't find his school bag, his sister doesn't know where it is, and the mother finds it",
+  "moment": "In the hallway in the morning, Timo lifts a sofa cushion and searches with an empty hand spread wide; Mia shrugs with both palms up; in the doorway Leila holds up Timo's blue school bag with a smile, and Pepper the orange cat peeks out of it",
+  "show": [
+   "Timo searching under a cushion, worried",
+   "Mia shrugging with both palms up",
+   "Leila in the doorway holding up a blue school bag",
+   "Pepper the orange cat peeking out of the bag"
+  ],
+  "hook": "Mia's palms-up shrug next to Timo's search, and the found bag in Leila's raised hand",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "timo",
+   "mia",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "Where is my bag?",
+    "id": "c_where_is_my_bag"
+   },
+   {
+    "by": "mia",
+    "text": "I don't know.",
+    "id": "c_i_dont_know"
+   },
+   {
+    "by": "leila",
+    "text": "Here it is!",
+    "tr": {
+     "nl": "Hier is hij!",
+     "de": "Hier ist sie!",
+     "fr": "Le voilà !",
+     "es": "¡Aquí está!",
+     "it": "Eccolo!",
+     "pt": "Aqui está!",
+     "tr": "İşte burada!",
+     "pl": "Tutaj jest!",
+     "uk": "Ось він!",
+     "ar": "ها هي!",
+     "fa": "ایناهاش!",
+     "hi": "यह रहा!",
+     "zh": "在这儿！",
+     "ja": "ここにあるよ！",
+     "ko": "여기 있네!"
+    }
+   }
+  ],
+  "reply_show": "Timo's searching shows he asks for his bag; Mia's palms-up shrug shows she does not know; Leila holding up the bag shows she found it"
+ },
+ "c_where_is_the_station": {
+  "kind": "scene",
+  "idea": "a grandmother with a suitcase asks the way to the station and a man shows it is very close",
+  "moment": "On a city street, Rosa pulls a small suitcase and looks around; Omid points just around the corner, where the front of a railway station with a big round clock and a yellow train is clearly visible a few steps away",
+  "show": [
+   "Rosa pulling a small suitcase, looking around",
+   "Omid pointing around the corner",
+   "railway station front with a yellow train just a few steps away"
+  ],
+  "hook": "the station and its yellow train just around the corner, only a few steps from Rosa",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "station name",
+   "map"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Where is the station?",
+    "id": "c_where_is_the_station"
+   },
+   {
+    "by": "omid",
+    "text": "The station is near.",
+    "id": "c_the_station_is_near"
+   }
+  ],
+  "reply_show": "Rosa's suitcase and searching look ask for the station; Omid points to the station that is only a few steps away"
+ },
+ "c_i_go_to_school_by_bus": {
+  "kind": "scene",
+  "idea": "a boy goes to school by bus every morning",
+  "moment": "Early morning at a bus stop, Timo with his school backpack steps up into a city bus, the doors open; through the bus window the school building with a playground is visible further down the road",
+  "show": [
+   "Timo with a school backpack stepping into a city bus",
+   "open bus doors",
+   "school building with a playground down the road"
+  ],
+  "hook": "Timo's school backpack on the bus step, with the school waiting down the road",
+  "avoid": [
+   "text",
+   "speech bubbles",
+   "numbers",
+   "signs with writing",
+   "logos",
+   "bus number",
+   "route display"
+  ],
+  "cast": [
+   "timo"
+  ]
  }
 }
