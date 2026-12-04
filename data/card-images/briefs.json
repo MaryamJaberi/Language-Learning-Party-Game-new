@@ -3555,12 +3555,13 @@
  },
  "c_the_traffic_was_terrible_this_morning": {
   "kind": "scene",
-  "idea": "a man arrives at work late and stressed because of a very bad traffic jam this morning",
-  "moment": "Sam rushes into the office in the morning, tie crooked, hair messy, holding car keys and a briefcase, wiping his forehead with a tired, annoyed face; a big thought cloud above him shows a long line of cars stuck bumper to bumper on a road with himself in one car, honking",
+  "idea": "a man arrives late and stressed because of a very bad traffic jam this morning",
+  "moment": "In the morning Sam rushes into his sister Zara's small cafe, tie crooked, hair messy, holding car keys and a briefcase, wiping his forehead with a tired, annoyed face; a big thought cloud above him shows a long line of cars stuck bumper to bumper on a road with himself in one car; Zara behind the counter answers kindly and hands him a cup of hot coffee",
   "show": [
    "Sam rushing in with car keys, briefcase and a crooked tie",
    "thought cloud of a long traffic jam with Sam in one car",
-   "morning sun through the office window"
+   "morning sun through the cafe window",
+   "Zara behind the counter holding out a hot cup of coffee to Sam"
   ],
   "hook": "the thought cloud of the endless line of stuck cars",
   "avoid": [
@@ -3571,8 +3572,28 @@
    "road signs with writing"
   ],
   "cast": [
-   "sam"
-  ]
+   "sam",
+   "zara"
+  ],
+  "reply": "Oh no! Here is a coffee.",
+  "reply_show": "Zara smiles kindly and holds out a steaming cup of coffee to tired Sam",
+  "reply_tr": {
+   "nl": "O nee! Hier is een koffie.",
+   "de": "Oh nein! Hier ist ein Kaffee.",
+   "fr": "Oh non ! Voilà un café.",
+   "es": "¡Oh, no! Aquí tienes un café.",
+   "it": "Oh no! Ecco un caffè.",
+   "pt": "Ah, não! Aqui está um café.",
+   "tr": "Eyvah! Al, bir kahve.",
+   "pl": "Och nie! Masz kawę.",
+   "uk": "Ой, ні! Ось кава.",
+   "ar": "يا للأسف! تفضّل قهوة.",
+   "fa": "ای وای! بیا، یه قهوه.",
+   "hi": "अरे नहीं! यह लो कॉफ़ी।",
+   "zh": "哎呀！给你一杯咖啡。",
+   "ja": "あらら！コーヒーどうぞ。",
+   "ko": "어머! 커피 여기 있어요."
+  }
  },
  "c_can_you_recommend_a_good_restaurant": {
   "kind": "scene",
