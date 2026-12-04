@@ -4869,12 +4869,12 @@
  },
  "c_the_project_deadline_is_next_friday": {
   "kind": "scene",
-  "idea": "at work a team leader shows that the project must be finished by Friday next week",
-  "moment": "In an office, Zara stands at a big wall calendar with two weeks of empty squares and taps one square at the end of next week that is circled thick red; next to it on her desk is a tall stack of unfinished papers, and a small finish flag is stuck on the red square",
+  "idea": "at work an engineer shows his team that the project must be finished by Friday next week",
+  "moment": "In an office, Sam stands at a big wall calendar with two weeks of empty squares and taps one square at the end of next week that is circled thick red; next to it on his desk is a tall stack of unfinished papers, and a small finish flag is stuck on the red square",
   "show": [
    "big wall calendar with empty squares, no writing",
    "one square at the end of next week circled in red with a small finish flag",
-   "Zara tapping the red square",
+   "Sam tapping the red square",
    "a tall stack of unfinished papers on the desk"
   ],
   "hook": "the red-circled day with a finish flag next week and the tall pile of work still to do",
@@ -4887,7 +4887,7 @@
    "day names"
   ],
   "cast": [
-   "zara"
+   "sam"
   ]
  },
  "c_the_prices_have_gone_up": {
