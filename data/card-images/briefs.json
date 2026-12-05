@@ -6577,7 +6577,7 @@
  },
  "c_youre_welcome": {
   "kind": "scene",
-  "idea": "a man picks up a glove an old lady dropped; she thanks him and he answers with a friendly wave",
+  "idea": "an old lady thanks a man who picked up her dropped glove, and he answers that it was no trouble",
   "moment": "On a leafy autumn pavement, Sam has just handed a red knitted glove back to Rosa, who holds it to her chest with a grateful smile and a small bow of her head; Sam waves it off with an easy open palm and a modest smile",
   "show": [
    "Rosa holding the red glove to her chest, grateful",
@@ -6593,9 +6593,38 @@
    "logos"
   ],
   "cast": [
-   "sam",
-   "rosa"
-  ]
+   "rosa",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Thank you!",
+    "tr": {
+     "nl": "Dank je wel!",
+     "de": "Danke!",
+     "fr": "Merci !",
+     "es": "¡Gracias!",
+     "it": "Grazie!",
+     "pt": "Obrigada!",
+     "tr": "Teşekkürler!",
+     "pl": "Dziękuję!",
+     "uk": "Дякую!",
+     "ar": "شكرًا!",
+     "fa": "ممنون!",
+     "hi": "धन्यवाद!",
+     "zh": "谢谢！",
+     "ja": "ありがとう！",
+     "ko": "고마워요!"
+    }
+   },
+   {
+    "by": "sam",
+    "text": "You're welcome.",
+    "id": "c_youre_welcome"
+   }
+  ],
+  "reply_show": "Rosa's thanks is her holding the returned red glove to her chest with a small grateful bow; Sam's answer is his easy open-palm wave and modest smile"
  },
  "c_im_sorry": {
   "kind": "scene",
