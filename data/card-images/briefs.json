@@ -6577,7 +6577,7 @@
  },
  "c_youre_welcome": {
   "kind": "scene",
-  "idea": "a man picks up a glove an old lady dropped; she thanks him and he answers with a friendly wave",
+  "idea": "an old lady thanks a man who picked up her dropped glove, and he answers that it was no trouble",
   "moment": "On a leafy autumn pavement, Sam has just handed a red knitted glove back to Rosa, who holds it to her chest with a grateful smile and a small bow of her head; Sam waves it off with an easy open palm and a modest smile",
   "show": [
    "Rosa holding the red glove to her chest, grateful",
@@ -6593,9 +6593,38 @@
    "logos"
   ],
   "cast": [
-   "sam",
-   "rosa"
-  ]
+   "rosa",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Thank you!",
+    "tr": {
+     "nl": "Dank je wel!",
+     "de": "Danke!",
+     "fr": "Merci !",
+     "es": "¡Gracias!",
+     "it": "Grazie!",
+     "pt": "Obrigada!",
+     "tr": "Teşekkürler!",
+     "pl": "Dziękuję!",
+     "uk": "Дякую!",
+     "ar": "شكرًا!",
+     "fa": "ممنون!",
+     "hi": "धन्यवाद!",
+     "zh": "谢谢！",
+     "ja": "ありがとう！",
+     "ko": "고마워요!"
+    }
+   },
+   {
+    "by": "sam",
+    "text": "You're welcome.",
+    "id": "c_youre_welcome"
+   }
+  ],
+  "reply_show": "Rosa's thanks is her holding the returned red glove to her chest with a small grateful bow; Sam's answer is his easy open-palm wave and modest smile"
  },
  "c_im_sorry": {
   "kind": "scene",
@@ -6637,6 +6666,401 @@
    "zh": "没关系。",
    "ja": "大丈夫だよ。",
    "ko": "괜찮아."
+  }
+ },
+ "c_i_have_a_terrible_headache": {
+  "kind": "scene",
+  "idea": "a woman has a bad headache and her husband brings her water and a pill",
+  "moment": "In the living room Leila sits on the sofa with both hands pressed to her temples, eyes squeezed shut, a laptop pushed away; Sam walks in holding a glass of water and a small white pill on his open palm, with a worried caring face",
+  "show": [
+   "Leila pressing both hands to her temples, eyes shut",
+   "Sam bringing a glass of water and a small pill",
+   "laptop pushed aside on the coffee table"
+  ],
+  "hook": "Leila's hands pressed to her temples while Sam offers the glass of water and pill",
+  "avoid": [
+   "text",
+   "blood or injury",
+   "bandage",
+   "hospital"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Here, take this.",
+  "reply_show": "Sam holds out the glass of water and the small pill to Leila with a caring face",
+  "reply_tr": {
+   "nl": "Hier, neem dit.",
+   "de": "Hier, nimm das.",
+   "fr": "Tiens, prends ça.",
+   "es": "Toma, tómate esto.",
+   "it": "Tieni, prendi questa.",
+   "pt": "Toma, tome isto.",
+   "tr": "Al, bunu iç.",
+   "pl": "Proszę, weź to.",
+   "uk": "Ось, випий це.",
+   "ar": "تفضلي، خذي هذه.",
+   "fa": "بیا، اینو بخور.",
+   "hi": "लो, यह ले लो।",
+   "zh": "来，吃了这个。",
+   "ja": "はい、これを飲んで。",
+   "ko": "자, 이거 먹어."
+  }
+ },
+ "c_where_is_the_nearest_atm": {
+  "kind": "scene",
+  "idea": "a young man asks a student on the street where a cash machine is; she doesn't know, and he thanks her anyway",
+  "moment": "On a busy Dutch shopping street Adam holds up an empty open wallet toward Nika and mimes pressing buttons on a cash machine; a small thought cloud above him shows a cash machine with a banknote coming out; Nika shrugs with both palms up and an apologetic smile; Adam then gives a little thank-you wave",
+  "show": [
+   "Adam holding an empty open wallet",
+   "thought cloud with a cash machine giving a banknote",
+   "Nika shrugging with palms up and an apologetic smile"
+  ],
+  "hook": "the empty wallet and the cash-machine thought cloud against Nika's apologetic shrug",
+  "avoid": [
+   "text",
+   "numbers",
+   "bank logos",
+   "a real cash machine in the street"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Where is the nearest ATM?",
+    "id": "c_where_is_the_nearest_atm"
+   },
+   {
+    "by": "nika",
+    "text": "Sorry, I don't know.",
+    "id": "c_sorry_i_dont_know"
+   },
+   {
+    "by": "adam",
+    "text": "OK, thanks anyway.",
+    "tr": {
+     "nl": "Oké, toch bedankt.",
+     "de": "Okay, trotzdem danke.",
+     "fr": "D'accord, merci quand même.",
+     "es": "Vale, gracias de todos modos.",
+     "it": "Va bene, grazie lo stesso.",
+     "pt": "Tudo bem, obrigado mesmo assim.",
+     "tr": "Tamam, yine de teşekkürler.",
+     "pl": "Dobrze, i tak dziękuję.",
+     "uk": "Добре, все одно дякую.",
+     "ar": "حسنًا، شكرًا على أي حال.",
+     "fa": "باشه، به‌هرحال ممنون.",
+     "hi": "ठीक है, फिर भी धन्यवाद।",
+     "zh": "好的，还是谢谢你。",
+     "ja": "わかりました、とにかくありがとう。",
+     "ko": "알겠어요, 그래도 고마워요."
+    }
+   }
+  ],
+  "reply_show": "Adam's question is the empty wallet plus the cash-machine thought cloud; Nika's answer is her shrug with palms up and apologetic smile; Adam's thanks is his small friendly wave as he turns to go"
+ },
+ "c_i_dont_understand": {
+  "kind": "scene",
+  "idea": "a boy does not understand a maths problem; his older cousin kindly offers to show him again, more slowly",
+  "moment": "At a desk with an open exercise book, Timo scratches his head with a puzzled frown and a small thought cloud above him holds a tangled knot of scribble lines; Rona, smiling patiently, has turned to a clean page and is drawing one big simple circle with her pencil, ready to explain again slowly",
+  "show": [
+   "Timo scratching his head with a puzzled frown",
+   "thought cloud with a tangled knot of lines",
+   "Rona smiling patiently, drawing one big simple circle on a clean page"
+  ],
+  "hook": "the tangled scribble knot in Timo's thought cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters in the book",
+   "question marks"
+  ],
+  "cast": [
+   "timo",
+   "rona"
+  ],
+  "reply": "Let me show you again.",
+  "reply_show": "Rona smiles patiently and starts drawing a big simple circle on a clean page, to explain it again slowly",
+  "reply_tr": {
+   "nl": "Ik laat het je nog een keer zien.",
+   "de": "Ich zeige es dir noch einmal.",
+   "fr": "Je te montre encore une fois.",
+   "es": "Te lo enseño otra vez.",
+   "it": "Te lo faccio vedere di nuovo.",
+   "pt": "Eu te mostro de novo.",
+   "tr": "Sana bir daha göstereyim.",
+   "pl": "Pokażę ci jeszcze raz.",
+   "uk": "Я покажу тобі ще раз.",
+   "ar": "دعني أريك مرة أخرى.",
+   "fa": "بذار دوباره نشونت بدم.",
+   "hi": "मैं तुम्हें फिर से दिखाती हूँ।",
+   "zh": "我再给你演示一遍。",
+   "ja": "もう一回見せてあげるね。",
+   "ko": "다시 보여 줄게."
+  }
+ },
+ "c_it_is_ten_euros": {
+  "kind": "scene",
+  "idea": "a seller says the price of a scarf and the customer finds it too expensive",
+  "moment": "At an outdoor Dutch market stall full of colourful scarves, Omid the seller holds up a scarf in one hand and shows all ten fingers with both hands spread; Rosa, holding her small purse, leans back with wide eyes and lifts one hand palm-out as if pushing the price away",
+  "show": [
+   "Omid behind the stall showing all ten fingers",
+   "a colourful scarf",
+   "Rosa leaning back with a shocked face, palm out, holding a small purse"
+  ],
+  "hook": "Omid's ten spread fingers against Rosa's shocked push-away hand",
+  "avoid": [
+   "text",
+   "price tags with numbers",
+   "banknotes with numbers",
+   "signs"
+  ],
+  "cast": [
+   "omid",
+   "rosa"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "It is ten euros.",
+    "id": "c_it_is_ten_euros"
+   },
+   {
+    "by": "rosa",
+    "text": "This is too expensive.",
+    "id": "c_this_is_too_expensive"
+   }
+  ],
+  "reply_show": "the price is Omid's two hands showing ten fingers; Rosa's answer is her shocked lean-back with one hand pushing the price away while she clutches her purse"
+ },
+ "c_the_bus_is_late": {
+  "kind": "scene",
+  "idea": "two people wait at a bus stop; the bus is late, so they decide to walk",
+  "moment": "At a rainy-grey Dutch bus stop, Nika taps her wristwatch with an annoyed face and looks down the empty road; Sam next to her points along the pavement with two walking fingers and a cheerful shrug",
+  "show": [
+   "Nika tapping her wristwatch, annoyed",
+   "the empty road where the bus should come",
+   "Sam pointing along the pavement, making a walking gesture with two fingers"
+  ],
+  "hook": "Nika tapping her watch at the bus stop while the road stays empty",
+  "avoid": [
+   "text",
+   "bus numbers",
+   "timetable with writing",
+   "a bus in the picture"
+  ],
+  "cast": [
+   "nika",
+   "sam"
+  ],
+  "reply": "Let's walk.",
+  "reply_show": "Sam points along the pavement and makes a walking gesture with two fingers, smiling",
+  "reply_tr": {
+   "nl": "Laten we lopen.",
+   "de": "Lass uns zu Fuß gehen.",
+   "fr": "Allons-y à pied.",
+   "es": "Vamos andando.",
+   "it": "Andiamo a piedi.",
+   "pt": "Vamos a pé.",
+   "tr": "Yürüyelim.",
+   "pl": "Chodźmy pieszo.",
+   "uk": "Ходімо пішки.",
+   "ar": "لنمشِ.",
+   "fa": "بیا پیاده بریم.",
+   "hi": "चलो पैदल चलते हैं।",
+   "zh": "我们走路吧。",
+   "ja": "歩こう。",
+   "ko": "걸어가자."
+  }
+ },
+ "c_i_take_the_bus": {
+  "kind": "scene",
+  "idea": "a girl asks her friend how he gets to school; he says he takes the bus",
+  "moment": "In a school corridor in the morning, Rona asks Timo with a curious face; Timo proudly holds up his bus pass card on a lanyard, and a thought cloud above him shows a yellow city bus with himself waving from the window",
+  "show": [
+   "Rona asking with a curious face",
+   "Timo holding up a blank bus pass on a lanyard",
+   "thought cloud of a bus with Timo at the window"
+  ],
+  "hook": "the bus-pass card and the thought cloud of Timo waving from the bus window",
+  "avoid": [
+   "text",
+   "numbers on the bus",
+   "logos",
+   "a real bus in the corridor"
+  ],
+  "cast": [
+   "rona",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "rona",
+    "text": "How do you go to school?",
+    "tr": {
+     "nl": "Hoe ga jij naar school?",
+     "de": "Wie kommst du zur Schule?",
+     "fr": "Comment tu vas à l'école ?",
+     "es": "¿Cómo vas al colegio?",
+     "it": "Come vai a scuola?",
+     "pt": "Como você vai para a escola?",
+     "tr": "Okula nasıl gidiyorsun?",
+     "pl": "Jak dojeżdżasz do szkoły?",
+     "uk": "Як ти добираєшся до школи?",
+     "ar": "كيف تذهب إلى المدرسة؟",
+     "fa": "چطوری میری مدرسه؟",
+     "hi": "तुम स्कूल कैसे जाते हो?",
+     "zh": "你怎么去学校？",
+     "ja": "学校へはどうやって行くの？",
+     "ko": "학교에 어떻게 가?"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "I take the bus.",
+    "id": "c_i_take_the_bus"
+   }
+  ],
+  "reply_show": "Rona's question is her curious face and her finger pointing at Timo's school bag; Timo's answer is the bus pass he holds up and the thought cloud of himself waving from a bus window"
+ },
+ "c_i_feel_tired": {
+  "kind": "scene",
+  "idea": "a man feels tired after a long day at work; his wife brings him a cup of tea",
+  "moment": "Late in the evening Sam drops onto the sofa still in his work shirt, his work bag slipped to the floor, one shoe off, eyes half closed and mouth open in a big yawn; the window behind is dark with a moon; Leila comes in smiling kindly and holds out a steaming cup of tea to him; Pepper the orange cat curls up beside him",
+  "show": [
+   "Sam slumped on the sofa yawning, eyes half closed",
+   "work bag dropped on the floor, one shoe off",
+   "dark window with a moon",
+   "Leila holding out a steaming cup of tea to Sam"
+  ],
+  "hook": "the big yawn with the work bag dropped at his feet",
+  "avoid": [
+   "text",
+   "bed",
+   "pyjamas",
+   "clock with numbers"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Have some tea.",
+  "reply_show": "Leila holds out a steaming cup of tea to the tired Sam with a kind smile",
+  "reply_tr": {
+   "nl": "Neem een kopje thee.",
+   "de": "Trink einen Tee.",
+   "fr": "Prends un thé.",
+   "es": "Tómate un té.",
+   "it": "Prendi un tè.",
+   "pt": "Toma um chá.",
+   "tr": "Biraz çay iç.",
+   "pl": "Napij się herbaty.",
+   "uk": "Випий чаю.",
+   "ar": "اشرب بعض الشاي.",
+   "fa": "یه کم چای بخور.",
+   "hi": "थोड़ी चाय पी लो।",
+   "zh": "喝点茶吧。",
+   "ja": "お茶をどうぞ。",
+   "ko": "차 좀 마셔."
+  }
+ },
+ "c_the_shop_is_closed": {
+  "kind": "scene",
+  "idea": "a mother and daughter find the bakery closed because it is Sunday",
+  "moment": "In front of a small bakery with dark windows and the metal shutter half down, Mia presses her nose sadly against the dark glass; Leila holds Mia's hand and points at a small calendar card in the window, a row of seven plain squares with only the last square coloured red; Mia's thought cloud shows a croissant",
+  "show": [
+   "bakery with dark windows and shutter half down",
+   "Mia sad at the glass with a croissant thought cloud",
+   "Leila pointing at a row of seven plain squares with the last one red"
+  ],
+  "hook": "the dark bakery window and the row of seven squares with the last one red",
+  "avoid": [
+   "text",
+   "open or closed signs with writing",
+   "numbers",
+   "day names"
+  ],
+  "cast": [
+   "leila",
+   "mia"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "The shop is closed.",
+    "id": "c_the_shop_is_closed"
+   },
+   {
+    "by": "mia",
+    "text": "Why?",
+    "tr": {
+     "nl": "Waarom?",
+     "de": "Warum?",
+     "fr": "Pourquoi ?",
+     "es": "¿Por qué?",
+     "it": "Perché?",
+     "pt": "Por quê?",
+     "tr": "Neden?",
+     "pl": "Dlaczego?",
+     "uk": "Чому?",
+     "ar": "لماذا؟",
+     "fa": "چرا؟",
+     "hi": "क्यों?",
+     "zh": "为什么？",
+     "ja": "どうして？",
+     "ko": "왜요?"
+    }
+   },
+   {
+    "by": "leila",
+    "text": "The shop is closed on Sundays.",
+    "id": "c_the_shop_is_closed_on_sundays"
+   }
+  ],
+  "reply_show": "'closed' is the dark windows and half-down shutter; Mia's 'why' is her sad face at the glass with a croissant thought cloud and open palm; Leila's answer is her finger on the last red square of the seven"
+ },
+ "c_i_need_some_water_please": {
+  "kind": "scene",
+  "idea": "a hot, thirsty boy back from football asks his mother for water",
+  "moment": "In the kitchen Timo, red-faced and sweaty in football kit with a ball under his arm, holds out an empty glass with a pleading face, tongue a little out; Leila turns from the tap and fills the glass with cool water, smiling",
+  "show": [
+   "Timo red-faced and sweaty in football kit holding out an empty glass",
+   "Leila filling the glass at the tap",
+   "football under Timo's arm"
+  ],
+  "hook": "the empty glass held out by the sweaty, red-faced boy",
+  "avoid": [
+   "text",
+   "numbers on the kit",
+   "logos",
+   "juice or soda"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "Here you are.",
+  "reply_show": "Leila fills the glass at the tap and hands it back to Timo with a smile",
+  "reply_tr": {
+   "nl": "Alsjeblieft.",
+   "de": "Bitte schön.",
+   "fr": "Tiens, voilà.",
+   "es": "Aquí tienes.",
+   "it": "Ecco qua.",
+   "pt": "Aqui está.",
+   "tr": "Buyur.",
+   "pl": "Proszę bardzo.",
+   "uk": "Ось, тримай.",
+   "ar": "تفضل.",
+   "fa": "بفرما.",
+   "hi": "यह लो।",
+   "zh": "给你。",
+   "ja": "はい、どうぞ。",
+   "ko": "여기 있어."
   }
  }
 }
