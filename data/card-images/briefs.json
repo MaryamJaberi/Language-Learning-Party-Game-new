@@ -7970,13 +7970,14 @@
  },
  "c_the_flight_was_cancelled": {
   "kind": "scene",
-  "idea": "at the airport a traveller learns her flight will not go; she is stuck with her suitcase",
-  "moment": "In an airport hall Leila stands with her suitcase and passport, staring in shock at a big departure board where one row has a big red X; behind the big window an airplane stands still on the ground in heavy grey rain, other travellers sit on their suitcases",
+  "idea": "at the airport a traveller learns her flight will not go; her husband calms her down with a coffee while they wait",
+  "moment": "In an airport hall Leila stands with her suitcase and passport, staring in shock at a big departure board where one row has a big red X; behind the big window an airplane stands still on the ground in heavy grey rain; next to her Sam, calm and smiling, holds out a paper cup of coffee to her while holding a second cup himself",
   "show": [
-   "Leila with a suitcase and passport, shocked",
+   "Leila with a suitcase and passport, shocked, looking at the board",
    "departure board with one row crossed out by a big red X (no writing)",
    "airplane standing still outside in heavy rain",
-   "travellers sitting on suitcases waiting"
+   "Sam beside her offering her a paper coffee cup, holding his own cup",
+   "a small airport cafe counter behind them"
   ],
   "hook": "the big red X on the departure board while the plane stays on the ground",
   "avoid": [
@@ -7990,8 +7991,28 @@
    "fire"
   ],
   "cast": [
-   "leila"
-  ]
+   "leila",
+   "sam"
+  ],
+  "reply": "Oh no! Let's have a coffee.",
+  "reply_show": "Sam holds out a paper cup of coffee to Leila, a small cafe counter behind him",
+  "reply_tr": {
+   "nl": "O nee! Laten we koffie drinken.",
+   "de": "Oh nein! Lass uns einen Kaffee trinken.",
+   "fr": "Oh non ! Allons boire un café.",
+   "es": "¡Oh, no! Vamos a tomar un café.",
+   "it": "Oh no! Prendiamo un caffè.",
+   "pt": "Ah, não! Vamos tomar um café.",
+   "tr": "Olamaz! Hadi bir kahve içelim.",
+   "pl": "O nie! Napijmy się kawy.",
+   "uk": "О ні! Ходімо вип'ємо кави.",
+   "ar": "يا إلهي! لنشرب قهوة.",
+   "fa": "ای وای! بیا یه قهوه بخوریم.",
+   "hi": "अरे नहीं! चलो कॉफ़ी पीते हैं।",
+   "zh": "哦不！我们去喝杯咖啡吧。",
+   "ja": "ええっ！コーヒーでも飲もう。",
+   "ko": "아, 이런! 커피 한잔하자."
+  }
  },
  "c_it_is_eight_oclock": {
   "kind": "scene",
