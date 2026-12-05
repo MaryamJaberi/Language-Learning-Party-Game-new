@@ -6928,13 +6928,14 @@
   "reply_show": "Rona's question is her curious face and her finger pointing at Timo's school bag; Timo's answer is the bus pass he holds up and the thought cloud of himself waving from a bus window"
  },
  "c_i_feel_tired": {
-  "kind": "feeling",
-  "idea": "a man feels tired after a long day at work",
-  "moment": "Late in the evening Sam drops onto the sofa still in his work shirt, his bag slipped to the floor, tie loosened, one shoe off, eyes half closed and mouth open in a big yawn; the window behind is dark with a moon; Pepper the orange cat curls up on his lap",
+  "kind": "scene",
+  "idea": "a man feels tired after a long day at work; his wife brings him a cup of tea",
+  "moment": "Late in the evening Sam drops onto the sofa still in his work shirt, his work bag slipped to the floor, one shoe off, eyes half closed and mouth open in a big yawn; the window behind is dark with a moon; Leila comes in smiling kindly and holds out a steaming cup of tea to him; Pepper the orange cat curls up beside him",
   "show": [
    "Sam slumped on the sofa yawning, eyes half closed",
    "work bag dropped on the floor, one shoe off",
-   "dark window with a moon"
+   "dark window with a moon",
+   "Leila holding out a steaming cup of tea to Sam"
   ],
   "hook": "the big yawn with the work bag dropped at his feet",
   "avoid": [
@@ -6944,8 +6945,28 @@
    "clock with numbers"
   ],
   "cast": [
-   "sam"
-  ]
+   "sam",
+   "leila"
+  ],
+  "reply": "Have some tea.",
+  "reply_show": "Leila holds out a steaming cup of tea to the tired Sam with a kind smile",
+  "reply_tr": {
+   "nl": "Neem een kopje thee.",
+   "de": "Trink einen Tee.",
+   "fr": "Prends un thé.",
+   "es": "Tómate un té.",
+   "it": "Prendi un tè.",
+   "pt": "Toma um chá.",
+   "tr": "Biraz çay iç.",
+   "pl": "Napij się herbaty.",
+   "uk": "Випий чаю.",
+   "ar": "اشرب بعض الشاي.",
+   "fa": "یه کم چای بخور.",
+   "hi": "थोड़ी चाय पी लो।",
+   "zh": "喝点茶吧。",
+   "ja": "お茶をどうぞ。",
+   "ko": "차 좀 마셔."
+  }
  },
  "c_the_shop_is_closed": {
   "kind": "scene",
