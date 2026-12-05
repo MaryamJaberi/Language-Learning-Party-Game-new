@@ -8659,5 +8659,333 @@
    }
   ],
   "reply_show": "Yusuf's line is his shivering and white breath; Rosa's agreement is her nod at the frosty park; her offer is the red scarf she wraps around him"
+ },
+ "c_i_need_to_go_to_the_bank": {
+  "kind": "scene",
+  "idea": "at a market stall a man finds his wallet empty, says he must go to the bank, and his friend waits for him",
+  "moment": "At a flower stall on a town square Sam opens his wallet and it is completely empty; he points across the square to a bank building with columns and a cash machine in the wall; Mia holds the bunch of tulips and nods, ready to wait by the stall",
+  "show": [
+   "Sam holding an open, empty wallet",
+   "Sam pointing to a bank building with columns and a cash machine",
+   "Mia holding tulips, nodding, waiting"
+  ],
+  "hook": "the empty open wallet in Sam's hand and his arm pointing to the cash machine of the bank",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "coins",
+   "credit card",
+   "shopping bags"
+  ],
+  "cast": [
+   "sam",
+   "mia"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I need to go to the bank.",
+    "id": "c_i_need_to_go_to_the_bank"
+   },
+   {
+    "by": "sam",
+    "text": "I've got no cash on me",
+    "id": "c_ive_got_no_cash_on_me"
+   },
+   {
+    "by": "mia",
+    "text": "OK, I'll wait here.",
+    "tr": {
+     "nl": "Oké, ik wacht hier.",
+     "de": "Okay, ich warte hier.",
+     "fr": "D'accord, j'attends ici.",
+     "es": "Vale, te espero aquí.",
+     "it": "Va bene, aspetto qui.",
+     "pt": "Está bem, eu espero aqui.",
+     "tr": "Tamam, burada beklerim.",
+     "pl": "Dobrze, poczekam tutaj.",
+     "uk": "Добре, я почекаю тут.",
+     "ar": "حسنًا، سأنتظر هنا.",
+     "fa": "باشه، من همین‌جا منتظر می‌مونم.",
+     "hi": "ठीक है, मैं यहीं रुकती हूँ।",
+     "zh": "好的，我在这儿等。",
+     "ja": "いいよ、ここで待ってるね。",
+     "ko": "알았어, 여기서 기다릴게."
+    }
+   }
+  ],
+  "reply_show": "Sam's need is his arm pointing to the bank's cash machine; his 'no cash' is the empty open wallet; Mia's answer is her calm nod as she stays by the stall holding the tulips"
+ },
+ "c_i_need_to_buy_some_bread": {
+  "kind": "scene",
+  "idea": "at breakfast there is no bread left, the mother says she must buy bread and her son wants to come along",
+  "moment": "In a home kitchen in the morning Leila holds up an empty bread bag with only crumbs falling out over an empty bread board; Timo jumps off his chair and is already pulling on his jacket, shopping bag in hand",
+  "show": [
+   "Leila holding up an empty bread bag, crumbs falling",
+   "empty wooden bread board on the table",
+   "Timo pulling on his jacket with a cloth shopping bag"
+  ],
+  "hook": "the empty bread bag with crumbs falling onto the empty bread board",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "bakery",
+   "loaf of bread on table",
+   "shop"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "Can I come with you?",
+  "reply_show": "Timo eagerly pulls on his jacket with a shopping bag in his hand, looking up at Leila",
+  "reply_tr": {
+   "nl": "Mag ik mee?",
+   "de": "Kann ich mitkommen?",
+   "fr": "Je peux venir avec toi ?",
+   "es": "¿Puedo ir contigo?",
+   "it": "Posso venire con te?",
+   "pt": "Posso ir contigo?",
+   "tr": "Seninle gelebilir miyim?",
+   "pl": "Mogę iść z tobą?",
+   "uk": "Можна мені з тобою?",
+   "ar": "هل يمكنني أن آتي معك؟",
+   "fa": "منم می‌تونم باهات بیام؟",
+   "hi": "क्या मैं आपके साथ चल सकता हूँ?",
+   "zh": "我可以跟你一起去吗？",
+   "ja": "一緒に行ってもいい？",
+   "ko": "나도 같이 가도 돼요?"
+  }
+ },
+ "c_ich_h_tte_gern_zwei_br_tchen_bitte": {
+  "kind": "scene",
+  "idea": "at a bakery counter a grandmother orders two bread rolls, the baker asks if she wants anything else, and she chooses fresh orange juice",
+  "moment": "At a cosy bakery counter Rosa holds up two fingers; Adam the baker in a white apron and cap puts exactly two round bread rolls into a paper bag and looks at her questioningly; beside him an orange press squeezes fresh oranges into a glass, and Rosa points at it with her other hand",
+  "show": [
+   "Rosa holding up two fingers",
+   "Adam in white baker's apron putting two round rolls into a paper bag",
+   "an orange press with halved oranges filling a glass of orange juice",
+   "Rosa pointing at the juice"
+  ],
+  "hook": "Rosa's two fingers matching the two rolls, and the glass of fresh orange juice she points at",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price tags",
+   "cake display",
+   "coffee"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "I would like two bread rolls, please.",
+    "id": "c_ich_h_tte_gern_zwei_br_tchen_bitte"
+   },
+   {
+    "by": "adam",
+    "text": "Anything else?",
+    "tr": {
+     "nl": "Verder nog iets?",
+     "de": "Sonst noch etwas?",
+     "fr": "Autre chose ?",
+     "es": "¿Algo más?",
+     "it": "Altro?",
+     "pt": "Mais alguma coisa?",
+     "tr": "Başka bir şey?",
+     "pl": "Coś jeszcze?",
+     "uk": "Ще щось?",
+     "ar": "شيء آخر؟",
+     "fa": "چیز دیگه‌ای هم می‌خواید؟",
+     "hi": "और कुछ?",
+     "zh": "还要别的吗？",
+     "ja": "ほかに何か？",
+     "ko": "더 필요하신 거 있으세요?"
+    }
+   },
+   {
+    "by": "rosa",
+    "text": "Fresh orange juice",
+    "id": "c_fresh_orange_juice"
+   }
+  ],
+  "reply_show": "Rosa's order is her two fingers and the two rolls going into the bag; Adam's question is his raised eyebrows and open hand toward the counter; her choice is her finger pointing at the glass filling with fresh orange juice"
+ },
+ "c_we_are_going_to_the_cinema_tonight": {
+  "kind": "scene",
+  "idea": "in the evening two siblings tell their grandmother they are going to the cinema, and she wishes them a good time",
+  "moment": "In the evening at the open front door, Mia and Timo in jackets wave two cinema tickets with a film-reel picture; outside it is dark with a moon; Rosa in her cardigan stands in the hallway and waves goodbye with a warm smile",
+  "show": [
+   "Mia and Timo at the front door in jackets",
+   "two cinema tickets with a film-reel picture in Mia's hand",
+   "dark evening sky with moon outside",
+   "Rosa waving goodbye in the hallway"
+  ],
+  "hook": "the two cinema tickets with a film reel held up against the dark evening outside",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "popcorn",
+   "cinema screen",
+   "daylight",
+   "sun"
+  ],
+  "cast": [
+   "mia",
+   "timo",
+   "rosa"
+  ],
+  "reply": "Have fun!",
+  "reply_show": "Rosa waves goodbye with a warm smile",
+  "reply_tr": {
+   "nl": "Veel plezier!",
+   "de": "Viel Spaß!",
+   "fr": "Amusez-vous bien !",
+   "es": "¡Que os divirtáis!",
+   "it": "Divertitevi!",
+   "pt": "Divirtam-se!",
+   "tr": "İyi eğlenceler!",
+   "pl": "Bawcie się dobrze!",
+   "uk": "Гарно вам провести час!",
+   "ar": "استمتعا!",
+   "fa": "خوش بگذره!",
+   "hi": "मज़े करो!",
+   "zh": "玩得开心！",
+   "ja": "楽しんでね！",
+   "ko": "재밌게 놀아!"
+  }
+ },
+ "c_how_do_i_get_to_the_city_centre": {
+  "kind": "scene",
+  "idea": "a visitor at a station asks how to get to the city centre and is told to take the tram",
+  "moment": "Outside a small suburban station Nika with a rolling suitcase looks at Sam with a questioning face; Sam points to a blue tram arriving at the stop, and far behind it the old city centre skyline with a church tower and canal houses",
+  "show": [
+   "Nika with suitcase, questioning face",
+   "Sam pointing at an arriving tram",
+   "city-centre skyline with church tower and canal houses in the distance"
+  ],
+  "hook": "Sam's arm pointing to the tram that leads toward the distant church tower of the old centre",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "map",
+   "bus",
+   "taxi",
+   "car"
+  ],
+  "cast": [
+   "nika",
+   "sam"
+  ],
+  "reply": "Take the tram.",
+  "reply_show": "Sam points firmly at the tram arriving at the stop",
+  "reply_tr": {
+   "nl": "Neem de tram.",
+   "de": "Nimm die Straßenbahn.",
+   "fr": "Prends le tram.",
+   "es": "Coge el tranvía.",
+   "it": "Prendi il tram.",
+   "pt": "Apanha o elétrico.",
+   "tr": "Tramvaya bin.",
+   "pl": "Jedź tramwajem.",
+   "uk": "Їдь трамваєм.",
+   "ar": "اركب الترام.",
+   "fa": "با تراموا برو.",
+   "hi": "ट्राम ले लो।",
+   "zh": "坐有轨电车吧。",
+   "ja": "路面電車に乗ってね。",
+   "ko": "트램을 타세요."
+  }
+ },
+ "c_he_is_studying_for_an_exam": {
+  "kind": "scene",
+  "idea": "a young man is studying hard for an exam",
+  "moment": "At night at a desk under a lamp, Adam leans over open textbooks and a stack of flashcards, highlighting a page with a yellow marker; on the wall a calendar has one day circled in red, with a small exam-paper picture (blank lines and tick boxes) pinned next to it; a mug of tea and a dark window",
+  "show": [
+   "Adam highlighting a textbook under a desk lamp",
+   "stack of flashcards",
+   "circled day on a wall calendar with a blank exam sheet pinned beside it",
+   "dark night window"
+  ],
+  "hook": "the circled day on the calendar with the blank exam sheet, while he highlights his book late at night",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "laptop game",
+   "bed",
+   "sleeping"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_the_bus_stops_near_my_house": {
+  "kind": "scene",
+  "idea": "the bus stop is right next to someone's house",
+  "moment": "A woman steps out of her front door of a small Dutch brick house and the bus stop shelter with a bus pictogram is only a few steps away; a bus is just pulling in at the stop and she walks to it with her bag",
+  "show": [
+   "Leila stepping out of her front door",
+   "bus stop shelter just a few steps from the door",
+   "a bus pulling in"
+  ],
+  "hook": "the bus stop shelter only a few steps from Leila's own front door",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "route number",
+   "taxi",
+   "train"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_i_lost_my_passport": {
+  "kind": "scene",
+  "idea": "a traveller realises at the airport that her passport is gone",
+  "moment": "At an airport check-in desk Nika empties her backpack onto the desk in panic, searching through clothes, phone and a boarding pass, with a thought cloud above her showing the passport with a big question mark; the staff member behind the desk waits with an open hand",
+  "show": [
+   "Nika with panicked face emptying her backpack on the desk",
+   "thought cloud with a passport and a question mark",
+   "airport desk, staff hand held out waiting"
+  ],
+  "hook": "the passport shown only in her thought cloud with a question mark while her bag lies emptied",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "passport in her hand",
+   "police",
+   "suitcase on belt"
+  ],
+  "cast": [
+   "nika"
+  ]
  }
 }
