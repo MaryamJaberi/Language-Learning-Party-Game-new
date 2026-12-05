@@ -7858,14 +7858,15 @@
  },
  "c_is_there_a_pharmacy_nearby": {
   "kind": "scene",
-  "idea": "a woman with a bad cold asks a passer-by on the street if there is a pharmacy close by; he points to one just around the corner",
-  "moment": "On a city pavement Zara, with a red nose, holding a tissue to her nose, asks an older man; Yusuf smiles and points along the street to a nearby shop with a big green cross sign at the corner",
+  "idea": "a woman with a bad cold asks a passer-by if there is a pharmacy nearby; he points to the pharmacy just around the street corner and she thanks him",
+  "moment": "One single instant with exactly two people: on a city pavement Zara, with a red nose and a tissue in one hand, smiles gratefully with her other hand on her chest; next to her Yusuf points to the street corner, where the side of a shop with a big green cross sign peeks out just around the corner",
   "show": [
-   "Zara with a red nose and a tissue, asking",
-   "Yusuf pointing helpfully down the street",
-   "a small shop with a big green pharmacy cross at the corner, close by"
+   "exactly two people, each shown only once",
+   "Zara with a red nose and a tissue, grateful hand on her chest",
+   "Yusuf pointing helpfully to the street corner",
+   "a shop with a big green pharmacy cross just around the corner of the building, close by"
   ],
-  "hook": "the green pharmacy cross just a few steps away where Yusuf points",
+  "hook": "the green pharmacy cross peeking out just around the street corner where Yusuf points",
   "avoid": [
    "text",
    "letters",
@@ -7873,31 +7874,48 @@
    "logos",
    "speech bubbles",
    "hospital",
-   "ambulance"
+   "ambulance",
+   "the same person shown twice",
+   "a third person"
   ],
   "cast": [
    "zara",
    "yusuf"
   ],
-  "reply": "Yes, it's just over there.",
-  "reply_show": "Yusuf points to the green pharmacy cross only a few steps down the street",
-  "reply_tr": {
-   "nl": "Ja, daar is er een.",
-   "de": "Ja, gleich da drüben.",
-   "fr": "Oui, juste là-bas.",
-   "es": "Sí, está justo allí.",
-   "it": "Sì, è proprio lì.",
-   "pt": "Sim, fica logo ali.",
-   "tr": "Evet, hemen şurada.",
-   "pl": "Tak, tuż obok.",
-   "uk": "Так, ось там.",
-   "ar": "نعم، إنها هناك.",
-   "fa": "بله، همین‌جاست.",
-   "hi": "हाँ, बस वहीं है।",
-   "zh": "有，就在那边。",
-   "ja": "はい、すぐそこです。",
-   "ko": "네, 바로 저기요."
-  }
+  "reply_show": "Zara's question is her red nose, tissue and asking look; Yusuf's answer is his finger pointing to the green pharmacy cross just around the corner; her thanks is her grateful smile with a hand on her chest",
+  "lines": [
+   {
+    "by": "zara",
+    "text": "Is there a pharmacy nearby?",
+    "id": "c_is_there_a_pharmacy_nearby"
+   },
+   {
+    "by": "yusuf",
+    "text": "The pharmacy is around the corner.",
+    "id": "c_the_pharmacy_is_around_the_corner"
+   },
+   {
+    "by": "zara",
+    "text": "Thank you!",
+    "tr": {
+     "nl": "Dank u wel!",
+     "de": "Danke schön!",
+     "fr": "Merci !",
+     "es": "¡Gracias!",
+     "it": "Grazie!",
+     "pt": "Obrigada!",
+     "tr": "Teşekkürler!",
+     "pl": "Dziękuję!",
+     "uk": "Дякую!",
+     "ar": "شكرًا!",
+     "fa": "ممنون!",
+     "hi": "धन्यवाद!",
+     "zh": "谢谢！",
+     "ja": "ありがとう！",
+     "ko": "감사합니다!"
+    }
+   }
+  ]
  },
  "c_i_would_like_a_glass_of_water": {
   "kind": "scene",

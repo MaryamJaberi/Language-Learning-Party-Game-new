@@ -25859,9 +25859,18 @@
   "en": "Is there a pharmacy nearby?",
   "character": "omid",
   "file": "c_is_there_a_pharmacy_nearby.webp",
-  "prompt": "Illustration for a language-learning card for the phrase \"Is there a pharmacy nearby?\". What a learner must understand from the picture alone: a woman with a bad cold asks a passer-by on the street if there is a pharmacy close by; he points to one just around the corner. The moment: On a city pavement Zara, with a red nose, holding a tissue to her nose, asks an older man; Yusuf smiles and points along the street to a nearby shop with a big green cross sign at the corner. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Zara with a red nose and a tissue, asking, Yusuf pointing helpfully down the street, a small shop with a big green pharmacy cross at the corner, close by. The detail that makes it stick: the green pharmacy cross just a few steps away where Yusuf points. Two people talk: the first person says \"Is there a pharmacy nearby?\" and the second person answers \"Yes, it's just over there.\". Show the answer through action and objects, never as words: Yusuf points to the green pharmacy cross only a few steps down the street. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, letters, numbers, logos, speech bubbles, hospital, ambulance. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for a short conversation (Is there a pharmacy nearby? / The pharmacy is around the corner. / Thank you!). What a learner must understand from the picture alone: a woman with a bad cold asks a passer-by if there is a pharmacy nearby; he points to the pharmacy just around the street corner and she thanks him. The moment: One single instant with exactly two people: on a city pavement Zara, with a red nose and a tissue in one hand, smiles gratefully with her other hand on her chest; next to her Yusuf points to the street corner, where the side of a shop with a big green cross sign peeks out just around the corner. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: exactly two people, each shown only once, Zara with a red nose and a tissue, grateful hand on her chest, Yusuf pointing helpfully to the street corner, a shop with a big green pharmacy cross just around the corner of the building, close by. The detail that makes it stick: the green pharmacy cross peeking out just around the street corner where Yusuf points. A short conversation in 3 lines, in this order: Zara says \"Is there a pharmacy nearby?\"; Yusuf says \"The pharmacy is around the corner.\"; Zara says \"Thank you!\". Show what every line means through action and objects, never as words: Zara's question is her red nose, tissue and asking look; Yusuf's answer is his finger pointing to the green pharmacy cross just around the corner; her thanks is her grateful smile with a hand on her chest. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, letters, numbers, logos, speech bubbles, hospital, ambulance, the same person shown twice, a third person. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHc4IUlp3Y",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "زارا با دستمال و دست روی سینه، یوسف به صلیب سبز داروخانه اشاره می‌کند؛ تصویر اول (زارا دو بار) رد شد؛ داروخانه بیشتر کنار است تا پشت نبش"
+  },
   "situation": "Setting: in a doctor's examination room. Adam is talking. A doctor looks thoughtful and unsure. Adam is the one saying \"Is there a pharmacy nearby?\" to a doctor.",
   "cast": [
    "zara",
@@ -60345,15 +60354,17 @@
   "type": "sentence",
   "en": "The pharmacy is around the corner",
   "character": "rosa",
-  "file": "c_the_pharmacy_is_around_the_corner.webp",
+  "file": "c_is_there_a_pharmacy_nearby.webp",
   "prompt": "Card illustration for the phrase \"The pharmacy is around the corner\". Setting: in a doctor's examination room. Adam is smiling. A doctor is listening. Adam is the one saying \"The pharmacy is around the corner\" to a doctor. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Adam is smiling. A doctor is listening. Adam is the one saying \"The pharmacy is around the corner\" to a doctor.",
   "cast": [
    "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_is_there_a_pharmacy_nearby",
+  "skipReason": "in conversation card c_is_there_a_pharmacy_nearby"
  },
  {
   "order": 2647,
