@@ -8662,12 +8662,12 @@
  },
  "c_i_need_to_go_to_the_bank": {
   "kind": "scene",
-  "idea": "at a market stall a man finds his wallet empty, says he must go to the bank, and his friend waits for him",
-  "moment": "At a flower stall on a town square Sam opens his wallet and it is completely empty; he points across the square to a bank building with columns and a cash machine in the wall; Mia holds the bunch of tulips and nods, ready to wait by the stall",
+  "idea": "at a market stall a man finds his wallet empty, says he must go to the bank, and his wife waits for him",
+  "moment": "At a flower stall on a town square Sam opens his wallet and it is completely empty; he points across the square to a bank building with columns and a cash machine in the wall; Leila holds the bunch of tulips and nods, ready to wait by the stall",
   "show": [
    "Sam holding an open, empty wallet",
    "Sam pointing to a bank building with columns and a cash machine",
-   "Mia holding tulips, nodding, waiting"
+   "Leila holding tulips, nodding, waiting"
   ],
   "hook": "the empty open wallet in Sam's hand and his arm pointing to the cash machine of the bank",
   "avoid": [
@@ -8682,7 +8682,7 @@
   ],
   "cast": [
    "sam",
-   "mia"
+   "leila"
   ],
   "lines": [
    {
@@ -8696,7 +8696,7 @@
     "id": "c_ive_got_no_cash_on_me"
    },
    {
-    "by": "mia",
+    "by": "leila",
     "text": "OK, I'll wait here.",
     "tr": {
      "nl": "Oké, ik wacht hier.",
@@ -8717,7 +8717,7 @@
     }
    }
   ],
-  "reply_show": "Sam's need is his arm pointing to the bank's cash machine; his 'no cash' is the empty open wallet; Mia's answer is her calm nod as she stays by the stall holding the tulips"
+  "reply_show": "Sam's need is his arm pointing to the bank's cash machine; his 'no cash' is the empty open wallet; Leila's answer is her calm nod as she stays by the stall holding the tulips"
  },
  "c_i_need_to_buy_some_bread": {
   "kind": "scene",
