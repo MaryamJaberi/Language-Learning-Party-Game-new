@@ -8966,12 +8966,12 @@
  },
  "c_i_lost_my_passport": {
   "kind": "scene",
-  "idea": "a traveller realises at the airport that her passport is gone",
-  "moment": "At an airport check-in desk Nika empties her backpack onto the desk in panic, searching through clothes, phone and a boarding pass, with a thought cloud above her showing the passport with a big question mark; the staff member behind the desk waits with an open hand",
+  "idea": "a traveller realises at the airport check-in desk that her passport is gone, and the friendly staff member offers to help",
+  "moment": "At an airport check-in desk Nika empties her backpack onto the desk in panic, searching through clothes, phone and a boarding pass, with a thought cloud above her showing the passport with a big question mark; Omid in a blue airline uniform behind the desk leans over with a calm smile and helps look through her things",
   "show": [
    "Nika with panicked face emptying her backpack on the desk",
    "thought cloud with a passport and a question mark",
-   "airport desk, staff hand held out waiting"
+   "Omid in airline uniform behind the desk leaning over to help search, calm smile"
   ],
   "hook": "the passport shown only in her thought cloud with a question mark while her bag lies emptied",
   "avoid": [
@@ -8985,7 +8985,27 @@
    "suitcase on belt"
   ],
   "cast": [
-   "nika"
-  ]
+   "nika",
+   "omid"
+  ],
+  "reply": "Don't worry. I can help you.",
+  "reply_show": "Omid behind the check-in desk leans forward with a calm, kind smile and lifts a sweater from the emptied bag to help her look",
+  "reply_tr": {
+   "nl": "Geen zorgen. Ik kan je helpen.",
+   "de": "Keine Sorge. Ich kann dir helfen.",
+   "fr": "Ne t'inquiète pas. Je peux t'aider.",
+   "es": "No te preocupes. Puedo ayudarte.",
+   "it": "Non preoccuparti. Posso aiutarti.",
+   "pt": "Não te preocupes. Posso ajudar-te.",
+   "tr": "Merak etme. Sana yardım edebilirim.",
+   "pl": "Nie martw się. Mogę ci pomóc.",
+   "uk": "Не хвилюйся. Я можу тобі допомогти.",
+   "ar": "لا تقلقي. يمكنني مساعدتك.",
+   "fa": "نگران نباش. می‌تونم کمکت کنم.",
+   "hi": "चिंता मत करो। मैं तुम्हारी मदद कर सकता हूँ।",
+   "zh": "别担心，我可以帮你。",
+   "ja": "心配しないで。手伝いますよ。",
+   "ko": "걱정 마세요. 제가 도와드릴게요."
+  }
  }
 }
