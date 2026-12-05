@@ -7413,5 +7413,384 @@
    "ja": "このホテルはとてもいいですよ。",
    "ko": "이 호텔이 아주 좋아요."
   }
+ },
+ "c_i_need_to_change_money": {
+  "kind": "scene",
+  "idea": "a tourist who has only foreign banknotes asks a local where to change money; he points to the bank",
+  "moment": "On a sunny street Nika holds up a fan of strange purple foreign banknotes and looks at them puzzled, with a thought cloud of different green local banknotes; Adam beside her turns and points across the street to a bank building with a big round coin symbol above its door",
+  "show": [
+   "Nika holding a fan of purple foreign banknotes",
+   "thought cloud of green local banknotes",
+   "Adam pointing across the street",
+   "bank building with a big coin symbol over the door"
+  ],
+  "hook": "the purple notes in her hand versus the green notes in her thought cloud",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "currency signs",
+   "logos"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "The bank is over there.",
+  "reply_show": "Adam points across the street at the bank building with the big coin symbol",
+  "reply_tr": {
+   "nl": "De bank is daar.",
+   "de": "Die Bank ist da drüben.",
+   "fr": "La banque est là-bas.",
+   "es": "El banco está allí.",
+   "it": "La banca è lì.",
+   "pt": "O banco é ali.",
+   "tr": "Banka şurada.",
+   "pl": "Bank jest tam.",
+   "uk": "Банк он там.",
+   "ar": "البنك هناك.",
+   "fa": "بانک اون‌جاست.",
+   "hi": "बैंक वहाँ है।",
+   "zh": "银行在那边。",
+   "ja": "銀行はあそこです。",
+   "ko": "은행은 저기 있어요."
+  }
+ },
+ "c_can_we_reschedule_the_meeting": {
+  "kind": "scene",
+  "idea": "a colleague cannot make today's meeting and asks to move it; they agree on tomorrow morning",
+  "moment": "In a small office Sam stands at Zara's desk holding his phone, apologetic, with a thought cloud of himself rushing to the airport with a suitcase; Zara looks up from her laptop with a pen in hand; on the wall a big paper calendar of plain squares where Sam's finger moves a sticky note from today's square to the next square, and a round wall clock with no numerals has its hands at ten o'clock",
+  "show": [
+   "Sam apologetic with a thought cloud of himself running with a suitcase",
+   "Zara at her desk asking, pen raised",
+   "wall calendar of plain squares with a yellow sticky note being moved one square to the right",
+   "round wall clock without numerals"
+  ],
+  "hook": "Sam's finger sliding the yellow meeting note from today's square to tomorrow's square",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "day names",
+   "logos"
+  ],
+  "cast": [
+   "sam",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "Can we reschedule the meeting?",
+    "id": "c_can_we_reschedule_the_meeting"
+   },
+   {
+    "by": "zara",
+    "text": "What time shall we meet?",
+    "id": "c_what_time_shall_we_meet"
+   },
+   {
+    "by": "sam",
+    "text": "Tomorrow at ten.",
+    "tr": {
+     "nl": "Morgen om tien uur.",
+     "de": "Morgen um zehn.",
+     "fr": "Demain à dix heures.",
+     "es": "Mañana a las diez.",
+     "it": "Domani alle dieci.",
+     "pt": "Amanhã às dez.",
+     "tr": "Yarın saat onda.",
+     "pl": "Jutro o dziesiątej.",
+     "uk": "Завтра о десятій.",
+     "ar": "غداً في العاشرة.",
+     "fa": "فردا ساعت ده.",
+     "hi": "कल दस बजे।",
+     "zh": "明天十点。",
+     "ja": "明日の十時に。",
+     "ko": "내일 열 시에요."
+    }
+   }
+  ],
+  "reply_show": "Sam's request is the yellow note he moves off today's square while thinking of his trip; Zara's question is her raised pen and look at the clock; 'tomorrow at ten' is the note landing on the next square and the clock hands at ten"
+ },
+ "c_the_train_is_overcrowded": {
+  "kind": "scene",
+  "idea": "a train carriage is far too full of people",
+  "moment": "Inside a train carriage Omid is squeezed between many standing passengers, pressed against the door, holding his bag above his head; every seat is taken and people stand shoulder to shoulder, someone's elbow near his face; through the window the platform is visible",
+  "show": [
+   "Omid squeezed and uncomfortable inside a train carriage",
+   "many passengers standing packed tightly",
+   "all seats full",
+   "bag held above his head"
+  ],
+  "hook": "Omid's squashed face pressed between crowded passengers with his bag held over his head",
+  "avoid": [
+   "text",
+   "signs",
+   "numbers",
+   "logos"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_i_need_to_withdraw_some_cash": {
+  "kind": "scene",
+  "idea": "a woman needs cash; her husband asks a passer-by for the nearest cash machine and she points to it",
+  "moment": "At a weekend market stall Leila opens her empty purse upside down, only a bank card inside; Sam turns to Rona walking past and asks with an open hand; Rona smiles and points down the street to a cash machine in a wall, a person taking banknotes from it",
+  "show": [
+   "Leila with an empty open purse and a bank card",
+   "Sam asking Rona with an open hand",
+   "Rona pointing",
+   "cash machine in a wall down the street giving out banknotes",
+   "market stall with fruit"
+  ],
+  "hook": "the empty purse next to the cash machine giving out banknotes that Rona points at",
+  "avoid": [
+   "text",
+   "signs",
+   "numbers",
+   "logos",
+   "price tags"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "rona"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "I need to withdraw some cash.",
+    "id": "c_i_need_to_withdraw_some_cash"
+   },
+   {
+    "by": "sam",
+    "text": "Where is the nearest cash machine?",
+    "id": "c_where_is_the_nearest_cash_machine"
+   },
+   {
+    "by": "rona",
+    "text": "It's over there.",
+    "tr": {
+     "nl": "Hij is daar.",
+     "de": "Er ist da drüben.",
+     "fr": "Il est là-bas.",
+     "es": "Está allí.",
+     "it": "È lì.",
+     "pt": "Está ali.",
+     "tr": "Şurada.",
+     "pl": "Jest tam.",
+     "uk": "Он там.",
+     "ar": "إنه هناك.",
+     "fa": "اون‌جاست.",
+     "hi": "वह वहाँ है।",
+     "zh": "在那边。",
+     "ja": "あそこですよ。",
+     "ko": "저기 있어요."
+    }
+   }
+  ],
+  "reply_show": "Leila's need is her empty purse with only a card; Sam's question is his open hand turned to Rona; Rona's answer is her finger pointing at the cash machine giving out banknotes"
+ },
+ "c_i_booked_a_hotel_room": {
+  "kind": "scene",
+  "idea": "a traveller arrives at hotel reception, says she booked a room, and gets her key",
+  "moment": "At a hotel reception desk Nika arrives with a suitcase and shows her phone screen with a picture of a bed and a green tick; behind the desk Zara smiles and holds out a room key with a big wooden tag; a bell sits on the desk and a wall of key hooks is behind Zara",
+  "show": [
+   "Nika with a suitcase showing a phone with a bed picture and a green tick",
+   "Zara at reception handing over a key with a wooden tag",
+   "desk bell",
+   "wall of key hooks"
+  ],
+  "hook": "the green tick next to the bed on Nika's phone and the key passing into her hand",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "room numbers"
+  ],
+  "cast": [
+   "nika",
+   "zara"
+  ],
+  "reply": "Here is your key.",
+  "reply_show": "Zara holds out the room key with the wooden tag across the desk",
+  "reply_tr": {
+   "nl": "Hier is uw sleutel.",
+   "de": "Hier ist Ihr Schlüssel.",
+   "fr": "Voici votre clé.",
+   "es": "Aquí tiene su llave.",
+   "it": "Ecco la sua chiave.",
+   "pt": "Aqui está a sua chave.",
+   "tr": "Buyurun, anahtarınız.",
+   "pl": "Oto pani klucz.",
+   "uk": "Ось ваш ключ.",
+   "ar": "هذا مفتاحك.",
+   "fa": "این کلیدتونه.",
+   "hi": "यह आपकी चाबी है।",
+   "zh": "这是您的钥匙。",
+   "ja": "こちらが鍵です。",
+   "ko": "여기 열쇠 있습니다."
+  }
+ },
+ "c_i_play_tennis_every_weekend": {
+  "kind": "action",
+  "idea": "a girl plays tennis every weekend",
+  "moment": "On a green outdoor tennis court on a sunny morning Mia is in the middle of a forehand swing, the yellow ball just leaving her racket; on the fence beside the court hangs a little row of seven plain squares like a week where only the last two squares are coloured yellow with a small tennis ball drawn in each",
+  "show": [
+   "Mia mid-swing hitting a yellow tennis ball",
+   "green tennis court with net",
+   "week strip of seven plain squares on the fence, last two yellow with tennis balls"
+  ],
+  "hook": "the week strip where only the two weekend squares hold a tennis ball",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "day names",
+   "logos"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "c_the_train_is_delayed": {
+  "kind": "scene",
+  "idea": "the train is late, so an older couple waiting on the platform decide to have a coffee",
+  "moment": "On a station platform Yusuf looks at his wristwatch with a frown next to a departure board that shows only a train picture with a big orange clock symbol and an empty track with no train; Rosa smiles and points to a small station café beside them with steaming cups on the counter",
+  "show": [
+   "Yusuf frowning at his wristwatch",
+   "board with a train icon and an orange clock symbol",
+   "empty track with no train",
+   "Rosa pointing to a station café with steaming cups"
+  ],
+  "hook": "the empty track and the orange clock symbol next to the train icon",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Let's have a coffee.",
+  "reply_show": "Rosa points at the station café with steaming cups on the counter",
+  "reply_tr": {
+   "nl": "Laten we koffie drinken.",
+   "de": "Lass uns einen Kaffee trinken.",
+   "fr": "Prenons un café.",
+   "es": "Tomemos un café.",
+   "it": "Prendiamo un caffè.",
+   "pt": "Vamos tomar um café.",
+   "tr": "Hadi kahve içelim.",
+   "pl": "Napijmy się kawy.",
+   "uk": "Давай вип'ємо кави.",
+   "ar": "لنشرب قهوة.",
+   "fa": "بیا یه قهوه بخوریم.",
+   "hi": "चलो कॉफ़ी पीते हैं।",
+   "zh": "我们去喝杯咖啡吧。",
+   "ja": "コーヒーを飲みましょう。",
+   "ko": "커피 한잔해요."
+  }
+ },
+ "c_i_need_to_see_a_dentist": {
+  "kind": "feeling",
+  "idea": "a man has toothache and needs to go to the dentist",
+  "moment": "At home in the kitchen Omid holds his swollen red cheek with one hand, wincing in pain, a half-eaten red apple on the table in front of him; a thought cloud above him shows a dentist's chair with a big white tooth",
+  "show": [
+   "Omid wincing, hand on a swollen cheek",
+   "half-eaten apple on the table",
+   "thought cloud of a dentist chair and a big white tooth"
+  ],
+  "hook": "the thought cloud of the dentist chair with the big tooth above his swollen cheek",
+  "avoid": [
+   "text",
+   "blood",
+   "needles",
+   "numbers"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_do_you_accept_credit_cards": {
+  "kind": "scene",
+  "idea": "a customer at a bakery asks if he can pay by card; the baker says yes and holds out the card machine",
+  "moment": "In a warm bakery Adam holds a paper bag of bread and lifts up a blue bank card with a questioning look; behind the counter Leila in a baker's apron nods happily and holds out a small card payment machine towards him",
+  "show": [
+   "Adam with a bread bag holding up a blue bank card, questioning",
+   "Leila the baker nodding and holding out a card machine",
+   "bread loaves on shelves"
+  ],
+  "hook": "the blue card in Adam's hand and the card machine Leila holds out to it",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "prices"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "Yes, of course.",
+  "reply_show": "Leila nods and holds the card machine out towards Adam's card",
+  "reply_tr": {
+   "nl": "Ja, natuurlijk.",
+   "de": "Ja, natürlich.",
+   "fr": "Oui, bien sûr.",
+   "es": "Sí, claro.",
+   "it": "Sì, certo.",
+   "pt": "Sim, claro.",
+   "tr": "Evet, tabii.",
+   "pl": "Tak, oczywiście.",
+   "uk": "Так, звичайно.",
+   "ar": "نعم، بالطبع.",
+   "fa": "بله، حتماً.",
+   "hi": "हाँ, ज़रूर।",
+   "zh": "当然可以。",
+   "ja": "はい、もちろん。",
+   "ko": "네, 물론이죠."
+  }
+ },
+ "c_what_time_does_the_train_leave": {
+  "kind": "scene",
+  "idea": "a boy at the station asks when the train leaves; the ticket seller shows him it leaves at three",
+  "moment": "At a station ticket window Timo stands on tiptoe with a ticket in his hand, asking with a puzzled face; behind the glass Sam points to a big round station clock without numerals and with his other hand draws the hands at three o'clock in the air; a red train waits at the platform behind",
+  "show": [
+   "Timo with a ticket, asking",
+   "Sam behind the ticket window pointing at a round clock without numerals",
+   "clock hands at three o'clock",
+   "red train at the platform"
+  ],
+  "hook": "the clock hands showing three o'clock that Sam points to",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos"
+  ],
+  "cast": [
+   "timo",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "What time does the train leave?",
+    "id": "c_what_time_does_the_train_leave"
+   },
+   {
+    "by": "sam",
+    "text": "The train leaves at three.",
+    "id": "c_the_train_leaves_at_three"
+   }
+  ],
+  "reply_show": "Timo's question is his puzzled face and the ticket held up; Sam's answer is his finger pointing at the clock hands at three o'clock beside the waiting train"
  }
 }
