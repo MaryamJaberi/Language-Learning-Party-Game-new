@@ -8237,5 +8237,427 @@
    "ja": "傘を持っていって！",
    "ko": "우산 가져가!"
   }
+ },
+ "c_how_do_i_get_to_the_airport": {
+  "kind": "scene",
+  "idea": "a traveller asks how to get to the airport; a local says take the train, and the traveller asks how long it takes",
+  "moment": "At a Dutch station entrance there is ONE Adam only, on the left: he holds the handle of a big blue suitcase with one hand and taps his wristwatch with the other, eyebrows raised, a thought cloud of a plane above his head; Rona on the right faces him and points at a yellow train waiting at the platform behind her",
+  "show": [
+   "exactly one Adam, with a big suitcase, tapping his wristwatch, plane thought cloud",
+   "Rona facing him, pointing at a yellow train",
+   "yellow train at the platform"
+  ],
+  "hook": "the plane in Adam's thought cloud and the yellow train Rona points to",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "taxi",
+   "car",
+   "bus",
+   "airport building",
+   "the same person drawn twice",
+   "extra travellers"
+  ],
+  "cast": [
+   "adam",
+   "rona"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "How do I get to the airport?",
+    "id": "c_how_do_i_get_to_the_airport"
+   },
+   {
+    "by": "rona",
+    "text": "Take the train.",
+    "tr": {
+     "nl": "Neem de trein.",
+     "de": "Nimm den Zug.",
+     "fr": "Prends le train.",
+     "es": "Toma el tren.",
+     "it": "Prendi il treno.",
+     "pt": "Apanha o comboio.",
+     "tr": "Trene bin.",
+     "pl": "Jedź pociągiem.",
+     "uk": "Їдь потягом.",
+     "ar": "اركب القطار.",
+     "fa": "با قطار برو.",
+     "hi": "ट्रेन ले लो।",
+     "zh": "坐火车吧。",
+     "ja": "電車に乗って。",
+     "ko": "기차를 타세요."
+    }
+   },
+   {
+    "by": "adam",
+    "text": "How long does it take to get there?",
+    "id": "c_how_long_does_it_take_to_get_there"
+   }
+  ],
+  "reply_show": "Adam's first question is his suitcase and plane thought cloud; Rona's answer is her finger pointing at the yellow train; Adam's second question is his finger tapping his wristwatch with raised eyebrows (the same single Adam)"
+ },
+ "c_where_is_the_nearest_pharmacy": {
+  "kind": "scene",
+  "idea": "someone with a bad cold asks where the nearest pharmacy is; a neighbour points to it next to the supermarket",
+  "moment": "On a shopping street Omid with a red nose sneezes into a tissue and asks Zara; Zara points across the street to a small pharmacy with a big green cross, right next to a supermarket with shopping trolleys outside",
+  "show": [
+   "Omid with a red nose and a tissue, asking",
+   "Zara pointing",
+   "pharmacy with a big green cross",
+   "supermarket with trolleys right next to it"
+  ],
+  "hook": "the big green pharmacy cross right beside the supermarket trolleys",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "hospital",
+   "ambulance",
+   "pills close-up",
+   "red cross"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "It's next to the supermarket.",
+  "reply_show": "Zara points at the green-cross pharmacy standing right next to the supermarket with trolleys",
+  "reply_tr": {
+   "nl": "Naast de supermarkt.",
+   "de": "Neben dem Supermarkt.",
+   "fr": "À côté du supermarché.",
+   "es": "Al lado del supermercado.",
+   "it": "Accanto al supermercato.",
+   "pt": "Ao lado do supermercado.",
+   "tr": "Süpermarketin yanında.",
+   "pl": "Obok supermarketu.",
+   "uk": "Біля супермаркету.",
+   "ar": "بجانب السوبرماركت.",
+   "fa": "کنار سوپرمارکته.",
+   "hi": "सुपरमार्केट के बगल में।",
+   "zh": "在超市旁边。",
+   "ja": "スーパーの隣です。",
+   "ko": "슈퍼마켓 옆에 있어요."
+  }
+ },
+ "c_this_shirt_is_too_small": {
+  "kind": "scene",
+  "idea": "a boy tries on a shirt in a shop and it is much too small for him",
+  "moment": "In a clothes shop changing room Timo stands in front of a mirror in a tiny striped shirt: the sleeves end at his elbows, his tummy shows, buttons pulling apart; he holds his arms out stiffly with a funny frown; Leila outside the curtain holds a bigger shirt and laughs",
+  "show": [
+   "Timo in a far too small striped shirt, sleeves at elbows, tummy showing",
+   "mirror",
+   "Leila laughing with a bigger shirt"
+  ],
+  "hook": "sleeves ending at Timo's elbows and buttons pulling apart over his tummy",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price tags with numbers",
+   "too big clothes"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ]
+ },
+ "c_how_was_your_weekend": {
+  "kind": "scene",
+  "idea": "on Monday a colleague asks how the weekend was; she answers it was great, she went to the beach",
+  "moment": "In the office kitchen on Monday morning Sam with a coffee mug asks Nika; Nika, with a sunburnt pink nose and sunglasses pushed up on her head, happily holds up a big seashell, and a thought cloud above her shows her on a sunny beach with waves",
+  "show": [
+   "Sam with coffee, asking",
+   "Nika with sunburnt nose and sunglasses on her head holding a seashell",
+   "thought cloud of a sunny beach"
+  ],
+  "hook": "Nika's seashell and her beach thought cloud",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "calendar"
+  ],
+  "cast": [
+   "sam",
+   "nika"
+  ],
+  "reply": "Great! I went to the beach.",
+  "reply_show": "Nika's happy face, her seashell and the beach thought cloud",
+  "reply_tr": {
+   "nl": "Super! Ik ben naar het strand gegaan.",
+   "de": "Super! Ich war am Strand.",
+   "fr": "Super ! Je suis allée à la plage.",
+   "es": "¡Genial! Fui a la playa.",
+   "it": "Benissimo! Sono andata al mare.",
+   "pt": "Ótimo! Fui à praia.",
+   "tr": "Harika! Plaja gittim.",
+   "pl": "Super! Byłam na plaży.",
+   "uk": "Чудово! Я їздила на пляж.",
+   "ar": "رائع! ذهبت إلى الشاطئ.",
+   "fa": "عالی! رفتم ساحل.",
+   "hi": "बहुत बढ़िया! मैं समुद्र तट गई।",
+   "zh": "很好！我去了海边。",
+   "ja": "最高！ビーチに行ったの。",
+   "ko": "좋았어요! 바닷가에 갔어요."
+  }
+ },
+ "c_my_favorite_food_is_pizza": {
+  "kind": "scene",
+  "idea": "at family pizza night the children say pizza is their favourite food and it is very good; dad agrees it is delicious",
+  "moment": "At the family kitchen table a big round pizza is cut into slices; Mia hugs a slice to her cheek with shining eyes, Timo takes a huge bite with a thumbs-up, and Sam, holding the pizza box lid, closes his eyes in pleasure with a hand on his heart",
+  "show": [
+   "big round pizza on the table",
+   "Mia hugging a slice with shining eyes",
+   "Timo biting with thumbs-up",
+   "Sam eyes closed, hand on heart"
+  ],
+  "hook": "the big pizza in the middle that all three love",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "burger",
+   "pasta",
+   "restaurant"
+  ],
+  "cast": [
+   "mia",
+   "timo",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "My favorite food is pizza.",
+    "id": "c_my_favorite_food_is_pizza"
+   },
+   {
+    "by": "timo",
+    "text": "The food is very good.",
+    "id": "c_the_food_is_very_good"
+   },
+   {
+    "by": "sam",
+    "text": "The food is delicious.",
+    "id": "c_the_food_is_delicious"
+   }
+  ],
+  "reply_show": "Mia's line is her hugging the pizza slice; Timo's is his big bite and thumbs-up; Sam's is his closed eyes and hand on heart over the pizza"
+ },
+ "c_i_usually_wake_up_at_seven": {
+  "kind": "scene",
+  "idea": "every morning a girl wakes up at seven when her alarm clock rings",
+  "moment": "In her bedroom in early morning light Mia sits up in bed stretching her arms high with a big yawn; on the bedside table a round alarm clock with its hands at seven o'clock shakes; outside the window the sun is just rising",
+  "show": [
+   "Mia sitting up stretching and yawning",
+   "round alarm clock, hands at seven, no numerals",
+   "sunrise in the window"
+  ],
+  "hook": "the alarm clock hands at seven next to the sunrise",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "sound marks",
+   "night",
+   "moon"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "c_can_i_have_the_menu_please": {
+  "kind": "scene",
+  "idea": "at a cafe terrace a woman asks for the menu, the waiter gives it, and she orders a coffee",
+  "moment": "On a sunny canal-side cafe terrace Leila sits at a small round table and holds out her hand; Omid the waiter in a black apron hands her an open menu card with pictures of cups and cakes; a thought cloud above Leila shows a steaming cup of coffee",
+  "show": [
+   "Leila at a terrace table, hand out",
+   "Omid in a black apron handing her a menu with pictures",
+   "thought cloud of a steaming coffee cup",
+   "canal behind"
+  ],
+  "hook": "the menu passing from Omid's hand to Leila's and the coffee in Leila's thought cloud",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "tea",
+   "wine",
+   "indoor counter"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Can I have the menu, please?",
+    "id": "c_can_i_have_the_menu_please"
+   },
+   {
+    "by": "omid",
+    "text": "Here you are.",
+    "tr": {
+     "nl": "Alstublieft.",
+     "de": "Bitte schön.",
+     "fr": "Voilà.",
+     "es": "Aquí tiene.",
+     "it": "Ecco a lei.",
+     "pt": "Aqui tem.",
+     "tr": "Buyurun.",
+     "pl": "Proszę bardzo.",
+     "uk": "Ось, будь ласка.",
+     "ar": "تفضلي.",
+     "fa": "بفرمایید.",
+     "hi": "यह लीजिए।",
+     "zh": "给您。",
+     "ja": "どうぞ。",
+     "ko": "여기 있습니다."
+    }
+   },
+   {
+    "by": "leila",
+    "text": "I would like a coffee, please.",
+    "id": "c_i_would_like_a_coffee_please"
+   }
+  ],
+  "reply_show": "Leila's request is her outstretched hand; Omid's 'here you are' is the menu she hands over; Leila's order is the steaming coffee in her thought cloud"
+ },
+ "c_i_am_looking_for_the_station": {
+  "kind": "scene",
+  "idea": "a tourist with a backpack is looking for the train station and asks a man on a bike, who points to it across the bridge",
+  "moment": "On a canal bridge Nika with a big backpack turns a paper map upside down, puzzled; Yusuf stopped on his bicycle points over the canal to a big red-brick railway station with a clock tower and a train leaving",
+  "show": [
+   "Nika with backpack and paper map, puzzled",
+   "Yusuf on a bicycle pointing",
+   "red-brick station with a clock tower across the canal"
+  ],
+  "hook": "Yusuf's pointing arm leading to the station across the canal",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "suitcase",
+   "car",
+   "bus"
+  ],
+  "cast": [
+   "nika",
+   "yusuf"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "I am looking for the station.",
+    "id": "c_i_am_looking_for_the_station"
+   },
+   {
+    "by": "nika",
+    "text": "Where is the train station?",
+    "id": "c_where_is_the_train_station"
+   },
+   {
+    "by": "yusuf",
+    "text": "It's over there.",
+    "tr": {
+     "nl": "Daar is het.",
+     "de": "Da drüben.",
+     "fr": "C'est là-bas.",
+     "es": "Está por allí.",
+     "it": "È laggiù.",
+     "pt": "É ali.",
+     "tr": "Şurada.",
+     "pl": "Tam jest.",
+     "uk": "Он там.",
+     "ar": "إنها هناك.",
+     "fa": "اونجاست.",
+     "hi": "वह वहाँ है।",
+     "zh": "就在那边。",
+     "ja": "あそこですよ。",
+     "ko": "저기 있어요."
+    }
+   }
+  ],
+  "reply_show": "Nika's lines are her puzzled look at the upside-down map; Yusuf's answer is his arm pointing to the station across the canal"
+ },
+ "c_its_cold_outside": {
+  "kind": "scene",
+  "idea": "on a cold winter day an old man shivers and says it is cold; his wife agrees and gives him her scarf",
+  "moment": "On a frosty park path with bare trees and white frost, Yusuf in a thin jacket shivers, rubbing his hands, breath visible; Rosa in a warm coat wraps her long red knitted scarf around his neck",
+  "show": [
+   "Yusuf shivering, rubbing hands, breath white",
+   "Rosa wrapping her red scarf around his neck",
+   "frosty park, bare trees"
+  ],
+  "hook": "the red scarf Rosa wraps around shivering Yusuf",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "snowman",
+   "sun",
+   "umbrella",
+   "door"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "lines": [
+   {
+    "by": "yusuf",
+    "text": "It is cold today.",
+    "id": "c_it_is_cold_today"
+   },
+   {
+    "by": "rosa",
+    "text": "It's cold outside.",
+    "id": "c_its_cold_outside"
+   },
+   {
+    "by": "rosa",
+    "text": "Take my scarf.",
+    "tr": {
+     "nl": "Neem mijn sjaal.",
+     "de": "Nimm meinen Schal.",
+     "fr": "Prends mon écharpe.",
+     "es": "Toma mi bufanda.",
+     "it": "Prendi la mia sciarpa.",
+     "pt": "Leva o meu cachecol.",
+     "tr": "Atkımı al.",
+     "pl": "Weź mój szalik.",
+     "uk": "Візьми мій шарф.",
+     "ar": "خذ وشاحي.",
+     "fa": "شال‌گردنم رو بگیر.",
+     "hi": "मेरा मफलर ले लो।",
+     "zh": "戴上我的围巾。",
+     "ja": "私のマフラーを使って。",
+     "ko": "내 목도리 해요."
+    }
+   }
+  ],
+  "reply_show": "Yusuf's line is his shivering and white breath; Rosa's agreement is her nod at the frosty park; her offer is the red scarf she wraps around him"
  }
 }
