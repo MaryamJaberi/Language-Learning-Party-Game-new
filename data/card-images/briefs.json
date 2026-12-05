@@ -8241,11 +8241,11 @@
  "c_how_do_i_get_to_the_airport": {
   "kind": "scene",
   "idea": "a traveller asks how to get to the airport; a local says take the train, and the traveller asks how long it takes",
-  "moment": "At a Dutch station entrance Adam with a big suitcase and a thought cloud of a plane asks Rona; Rona points at a yellow train at the platform with a small plane drawn in a thought cloud above it; Adam then taps his wristwatch with a questioning look",
+  "moment": "At a Dutch station entrance there is ONE Adam only, on the left: he holds the handle of a big blue suitcase with one hand and taps his wristwatch with the other, eyebrows raised, a thought cloud of a plane above his head; Rona on the right faces him and points at a yellow train waiting at the platform behind her",
   "show": [
-   "Adam with a big suitcase, thought cloud of a plane",
-   "Rona pointing at a yellow train",
-   "Adam tapping his wristwatch, questioning"
+   "exactly one Adam, with a big suitcase, tapping his wristwatch, plane thought cloud",
+   "Rona facing him, pointing at a yellow train",
+   "yellow train at the platform"
   ],
   "hook": "the plane in Adam's thought cloud and the yellow train Rona points to",
   "avoid": [
@@ -8257,7 +8257,9 @@
    "taxi",
    "car",
    "bus",
-   "airport building"
+   "airport building",
+   "the same person drawn twice",
+   "extra travellers"
   ],
   "cast": [
    "adam",
@@ -8296,7 +8298,7 @@
     "id": "c_how_long_does_it_take_to_get_there"
    }
   ],
-  "reply_show": "Adam's first question is his suitcase and plane thought cloud; Rona's answer is her finger pointing at the yellow train; Adam's second question is him tapping his wristwatch with raised eyebrows"
+  "reply_show": "Adam's first question is his suitcase and plane thought cloud; Rona's answer is her finger pointing at the yellow train; Adam's second question is his finger tapping his wristwatch with raised eyebrows (the same single Adam)"
  },
  "c_where_is_the_nearest_pharmacy": {
   "kind": "scene",
