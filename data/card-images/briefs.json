@@ -6765,12 +6765,12 @@
  },
  "c_i_dont_understand": {
   "kind": "scene",
-  "idea": "a boy does not understand a maths problem his older cousin explains",
-  "moment": "At a desk with an open exercise book, Rona points with a pencil at a page covered in arrows and shapes, explaining quickly; Timo scratches his head with a puzzled frown, and a small thought cloud above him holds a tangled knot of scribble lines",
+  "idea": "a boy does not understand a maths problem; his older cousin kindly offers to show him again, more slowly",
+  "moment": "At a desk with an open exercise book, Timo scratches his head with a puzzled frown and a small thought cloud above him holds a tangled knot of scribble lines; Rona, smiling patiently, has turned to a clean page and is drawing one big simple circle with her pencil, ready to explain again slowly",
   "show": [
    "Timo scratching his head with a puzzled frown",
    "thought cloud with a tangled knot of lines",
-   "Rona pointing a pencil at the exercise book"
+   "Rona smiling patiently, drawing one big simple circle on a clean page"
   ],
   "hook": "the tangled scribble knot in Timo's thought cloud",
   "avoid": [
@@ -6782,7 +6782,26 @@
   "cast": [
    "timo",
    "rona"
-  ]
+  ],
+  "reply": "Let me show you again.",
+  "reply_show": "Rona smiles patiently and starts drawing a big simple circle on a clean page, to explain it again slowly",
+  "reply_tr": {
+   "nl": "Ik laat het je nog een keer zien.",
+   "de": "Ich zeige es dir noch einmal.",
+   "fr": "Je te montre encore une fois.",
+   "es": "Te lo enseño otra vez.",
+   "it": "Te lo faccio vedere di nuovo.",
+   "pt": "Eu te mostro de novo.",
+   "tr": "Sana bir daha göstereyim.",
+   "pl": "Pokażę ci jeszcze raz.",
+   "uk": "Я покажу тобі ще раз.",
+   "ar": "دعني أريك مرة أخرى.",
+   "fa": "بذار دوباره نشونت بدم.",
+   "hi": "मैं तुम्हें फिर से दिखाती हूँ।",
+   "zh": "我再给你演示一遍。",
+   "ja": "もう一回見せてあげるね。",
+   "ko": "다시 보여 줄게."
+  }
  },
  "c_it_is_ten_euros": {
   "kind": "scene",
