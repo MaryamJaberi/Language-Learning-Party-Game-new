@@ -6197,12 +6197,12 @@
  },
  "c_what_do_you_do_in_the_evening": {
   "kind": "scene",
-  "idea": "a girl asks her friend about her evenings; the friend likes watching films, and the girl does too",
-  "moment": "On a bench at the school gate at sunset, Mia asks Nika with a curious tilt of her head; Nika answers dreamily, a thought cloud above her shows herself at home on a beanbag with a big bowl of popcorn watching a film on a laptop under a starry window; Mia points at herself with a big grin",
+  "idea": "a woman asks her young friend about her evenings; the friend likes watching films, and the woman does too",
+  "moment": "On a bench at a tram stop at sunset, Zara asks Nika with a curious tilt of her head; Nika answers dreamily, a thought cloud above her shows herself at home on a beanbag with a big bowl of popcorn watching a film on a laptop under a starry window; Zara points at herself with a big grin",
   "show": [
    "the evening sun setting behind them",
    "Nika's thought cloud: Nika on a beanbag with popcorn watching a film on a laptop, moon in the window",
-   "Mia pointing at herself, delighted"
+   "Zara pointing at herself, delighted"
   ],
   "hook": "the thought cloud with popcorn and a film on the laptop at night",
   "avoid": [
@@ -6215,12 +6215,12 @@
    "cinema hall"
   ],
   "cast": [
-   "mia",
+   "zara",
    "nika"
   ],
   "lines": [
    {
-    "by": "mia",
+    "by": "zara",
     "text": "What do you do in the evening?",
     "id": "c_what_do_you_do_in_the_evening"
    },
@@ -6230,7 +6230,7 @@
     "id": "c_i_like_watching_films"
    },
    {
-    "by": "mia",
+    "by": "zara",
     "text": "Me too!",
     "tr": {
      "nl": "Ik ook!",
@@ -6251,7 +6251,7 @@
     }
    }
   ],
-  "reply_show": "the setting sun shows the question is about the evening; Nika's thought cloud of popcorn and a film on a laptop answers it; Mia pointing at herself with a big grin says 'me too'"
+  "reply_show": "the setting sun shows the question is about the evening; Nika's thought cloud of popcorn and a film on a laptop answers it; Zara pointing at herself with a big grin says 'me too'"
  },
  "c_can_i_use_the_internet": {
   "kind": "scene",
@@ -6416,11 +6416,11 @@
  },
  "c_can_i_sit_here": {
   "kind": "scene",
-  "idea": "in a full library a man with books asks a girl if he may sit at her table, and she says sure",
-  "moment": "In a busy library where every other table is full, Adam holds a pile of books and points at the empty chair across from Mia with a questioning look; Mia smiles and pulls the chair back for him with one hand",
+  "idea": "in a full library a man with books asks a young woman if he may sit at her table, and she says sure",
+  "moment": "In a busy library where every other table is full, Adam holds a pile of books and points at the empty chair across from Nika with a questioning look; Nika smiles and pulls the chair back for him with one hand",
   "show": [
    "Adam holding a pile of books, pointing at the empty chair",
-   "Mia pulling the empty chair out for him",
+   "Nika pulling the empty chair out for him",
    "other tables full of people in the background"
   ],
   "hook": "Mia pulling the empty chair out for Adam",
@@ -6435,10 +6435,10 @@
   ],
   "cast": [
    "adam",
-   "mia"
+   "nika"
   ],
   "reply": "Sure!",
-  "reply_show": "Mia pulls the empty chair back for Adam with a friendly smile",
+  "reply_show": "Nika pulls the empty chair back for Adam with a friendly smile",
   "reply_tr": {
    "nl": "Natuurlijk!",
    "de": "Klar!",
