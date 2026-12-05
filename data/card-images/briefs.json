@@ -7792,5 +7792,411 @@
    }
   ],
   "reply_show": "Timo's question is his puzzled face and the ticket held up; Sam's answer is his finger pointing at the clock hands at three o'clock beside the waiting train"
+ },
+ "c_do_you_like_sports": {
+  "kind": "scene",
+  "idea": "two young people get to know each other: she asks if he likes sports and which one; he loves football and plays it every weekend",
+  "moment": "In a park on a sunny Saturday Mia, holding a tennis racket, asks Adam with a curious smile; Adam nods eagerly and spins a football on one finger; a thought cloud above Adam shows himself kicking a ball on a green field with friends under a bright sun",
+  "show": [
+   "Mia with a tennis racket, asking with a curious smile",
+   "Adam nodding eagerly, a football in his hands",
+   "thought cloud: Adam playing football on a green field with friends on a sunny day"
+  ],
+  "hook": "the football in Adam's hands and the thought cloud of his weekend football game",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "a TV",
+   "a stadium crowd"
+  ],
+  "cast": [
+   "mia",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "Do you like sports?",
+    "id": "c_do_you_like_sports"
+   },
+   {
+    "by": "adam",
+    "text": "Yes, I do.",
+    "tr": {
+     "nl": "Ja, zeker.",
+     "de": "Ja, sehr.",
+     "fr": "Oui, j'adore.",
+     "es": "Sí, mucho.",
+     "it": "Sì, molto.",
+     "pt": "Sim, gosto.",
+     "tr": "Evet, severim.",
+     "pl": "Tak, lubię.",
+     "uk": "Так, люблю.",
+     "ar": "نعم، أحبها.",
+     "fa": "آره، دوست دارم.",
+     "hi": "हाँ, पसंद है।",
+     "zh": "喜欢。",
+     "ja": "はい、好きです。",
+     "ko": "네, 좋아해요."
+    }
+   },
+   {
+    "by": "mia",
+    "text": "What sports do you like?",
+    "id": "c_what_sports_do_you_like"
+   },
+   {
+    "by": "adam",
+    "text": "I play football on weekends.",
+    "id": "c_i_play_football_on_weekends"
+   }
+  ],
+  "reply_show": "Mia's questions are her curious face and her tennis racket; Adam's 'yes' is his eager nod; his answer is the football in his hands and the thought cloud of a weekend football game in the sun"
+ },
+ "c_is_there_a_pharmacy_nearby": {
+  "kind": "scene",
+  "idea": "a woman with a bad cold asks a passer-by on the street if there is a pharmacy close by; he points to one just around the corner",
+  "moment": "On a city pavement Zara, with a red nose, holding a tissue to her nose, asks an older man; Yusuf smiles and points along the street to a nearby shop with a big green cross sign at the corner",
+  "show": [
+   "Zara with a red nose and a tissue, asking",
+   "Yusuf pointing helpfully down the street",
+   "a small shop with a big green pharmacy cross at the corner, close by"
+  ],
+  "hook": "the green pharmacy cross just a few steps away where Yusuf points",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "hospital",
+   "ambulance"
+  ],
+  "cast": [
+   "zara",
+   "yusuf"
+  ],
+  "reply": "Yes, it's just over there.",
+  "reply_show": "Yusuf points to the green pharmacy cross only a few steps down the street",
+  "reply_tr": {
+   "nl": "Ja, daar is er een.",
+   "de": "Ja, gleich da drüben.",
+   "fr": "Oui, juste là-bas.",
+   "es": "Sí, está justo allí.",
+   "it": "Sì, è proprio lì.",
+   "pt": "Sim, fica logo ali.",
+   "tr": "Evet, hemen şurada.",
+   "pl": "Tak, tuż obok.",
+   "uk": "Так, ось там.",
+   "ar": "نعم، إنها هناك.",
+   "fa": "بله، همین‌جاست.",
+   "hi": "हाँ, बस वहीं है।",
+   "zh": "有，就在那边。",
+   "ja": "はい、すぐそこです。",
+   "ko": "네, 바로 저기요."
+  }
+ },
+ "c_i_would_like_a_glass_of_water": {
+  "kind": "scene",
+  "idea": "a thirsty woman in a café asks for a glass of water and the waiter brings it right away",
+  "moment": "In a small café Nika, red-faced and fanning herself after cycling, a bicycle helmet on the table, lifts one finger to order; Omid the waiter in an apron smiles and sets a tall clear glass of water with ice in front of her",
+  "show": [
+   "Nika hot and thirsty, fanning herself, bicycle helmet on the table",
+   "Omid the waiter in an apron putting down a glass of water",
+   "the clear glass of water with ice"
+  ],
+  "hook": "the tall clear glass of water arriving for the thirsty woman",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "coffee",
+   "juice",
+   "menu with writing"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ],
+  "reply": "Of course! Here you are.",
+  "reply_show": "Omid smiles and puts the glass of water down in front of Nika",
+  "reply_tr": {
+   "nl": "Natuurlijk! Alstublieft.",
+   "de": "Natürlich! Bitte schön.",
+   "fr": "Bien sûr ! Voilà.",
+   "es": "¡Claro! Aquí tiene.",
+   "it": "Certo! Ecco a lei.",
+   "pt": "Claro! Aqui está.",
+   "tr": "Tabii! Buyurun.",
+   "pl": "Oczywiście! Proszę.",
+   "uk": "Звичайно! Прошу.",
+   "ar": "بالطبع! تفضلي.",
+   "fa": "حتماً! بفرمایید.",
+   "hi": "ज़रूर! यह लीजिए।",
+   "zh": "好的！给您。",
+   "ja": "もちろん！どうぞ。",
+   "ko": "물론이죠! 여기 있어요."
+  }
+ },
+ "c_the_match_went_into_extra_time": {
+  "kind": "scene",
+  "idea": "the football match did not end at the normal time; it goes on longer, so the fans are still watching late",
+  "moment": "Late in the evening Sam and Timo sit on the sofa in front of the TV, leaning forward, tense; on the TV tired players drink water in a huddle while the coach talks to them before playing on; the wall clock shows it is much later than planned, Timo in pyjamas holds a pillow, an empty snack bowl on the table",
+  "show": [
+   "Sam and Timo on the sofa, tense and leaning forward",
+   "TV showing tired football players in a huddle, drinking water before playing on",
+   "wall clock with hands very late, Timo in pyjamas",
+   "empty snack bowl"
+  ],
+  "hook": "the tired players on TV getting ready to play on while the wall clock shows it is very late",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "scoreboard",
+   "trophy"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ]
+ },
+ "c_the_flight_was_cancelled": {
+  "kind": "scene",
+  "idea": "at the airport a traveller learns her flight will not go; she is stuck with her suitcase",
+  "moment": "In an airport hall Leila stands with her suitcase and passport, staring in shock at a big departure board where one row has a big red X; behind the big window an airplane stands still on the ground in heavy grey rain, other travellers sit on their suitcases",
+  "show": [
+   "Leila with a suitcase and passport, shocked",
+   "departure board with one row crossed out by a big red X (no writing)",
+   "airplane standing still outside in heavy rain",
+   "travellers sitting on suitcases waiting"
+  ],
+  "hook": "the big red X on the departure board while the plane stays on the ground",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "airplane flying",
+   "plane crash",
+   "fire"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_it_is_eight_oclock": {
+  "kind": "scene",
+  "idea": "mum tells her sleeping son it is already eight o'clock; he jumps up because he is late for school",
+  "moment": "In Timo's bedroom in the morning sun Leila stands at the door pointing at an alarm clock whose hands show eight o'clock; Timo jumps out of bed in pyjamas with wide eyes, grabbing his school bag, one sock on",
+  "show": [
+   "Leila at the door pointing at the alarm clock",
+   "alarm clock with hands at eight o'clock, no numerals",
+   "Timo jumping out of bed in shock, grabbing his school bag"
+  ],
+  "hook": "the clock hands at eight o'clock that make Timo jump out of bed",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digital clock",
+   "night sky"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "Oh no! I'm late!",
+  "reply_show": "Timo jumps out of bed in shock and grabs his school bag",
+  "reply_tr": {
+   "nl": "O nee! Ik ben te laat!",
+   "de": "Oh nein! Ich bin spät dran!",
+   "fr": "Oh non ! Je suis en retard !",
+   "es": "¡Oh, no! ¡Llego tarde!",
+   "it": "Oh no! Sono in ritardo!",
+   "pt": "Ai não! Estou atrasado!",
+   "tr": "Eyvah! Geç kaldım!",
+   "pl": "O nie! Spóźnię się!",
+   "uk": "Ой ні! Я запізнююся!",
+   "ar": "يا إلهي! تأخرت!",
+   "fa": "وای نه! دیرم شد!",
+   "hi": "अरे नहीं! मुझे देर हो गई!",
+   "zh": "哎呀！我迟到了！",
+   "ja": "あっ！遅刻だ！",
+   "ko": "어떡해! 늦었다!"
+  }
+ },
+ "c_she_is_a_doctor": {
+  "kind": "scene",
+  "idea": "a girl proudly tells her little brother that their aunt is a doctor who works in a hospital",
+  "moment": "Outside a big hospital building with a red cross on it, Mia points proudly through the glass entrance at Zara in a white coat with a stethoscope who waves at them; Timo looks up at the hospital, amazed, asking",
+  "show": [
+   "Mia pointing proudly",
+   "Zara in a white doctor's coat with a stethoscope, waving from the hospital entrance",
+   "Timo amazed, looking at the hospital",
+   "hospital building with a red cross"
+  ],
+  "hook": "Zara's white coat and stethoscope at the door of the hospital",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "blood",
+   "injections",
+   "ambulance crash"
+  ],
+  "cast": [
+   "mia",
+   "timo",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "She is a doctor.",
+    "id": "c_she_is_a_doctor"
+   },
+   {
+    "by": "timo",
+    "text": "Wow! Where does she work?",
+    "tr": {
+     "nl": "Wauw! Waar werkt ze?",
+     "de": "Wow! Wo arbeitet sie?",
+     "fr": "Waouh ! Où est-ce qu'elle travaille ?",
+     "es": "¡Guau! ¿Dónde trabaja?",
+     "it": "Wow! Dove lavora?",
+     "pt": "Uau! Onde ela trabalha?",
+     "tr": "Vay! Nerede çalışıyor?",
+     "pl": "Wow! Gdzie pracuje?",
+     "uk": "Ого! Де вона працює?",
+     "ar": "واو! أين تعمل؟",
+     "fa": "واو! کجا کار می‌کنه؟",
+     "hi": "वाह! वह कहाँ काम करती है?",
+     "zh": "哇！她在哪儿工作？",
+     "ja": "すごい！どこで働いているの？",
+     "ko": "와! 어디서 일해?"
+    }
+   },
+   {
+    "by": "mia",
+    "text": "She works in a hospital.",
+    "id": "c_she_works_in_a_hospital"
+   }
+  ],
+  "reply_show": "Mia's words are her proud finger pointing at Zara in the white coat and stethoscope; Timo's question is his amazed upward look; Mia's answer is the big hospital with the red cross where Zara stands at the door"
+ },
+ "c_what_time_do_you_start_work": {
+  "kind": "scene",
+  "idea": "two neighbours wait at a bus stop in the morning; he asks when she starts work, she shows nine on her watch and says she takes the bus to work",
+  "moment": "At a bus stop on an early morning Omid with a coffee cup asks Leila; Leila, in work clothes with a work bag, shows him her wristwatch with the hands at nine o'clock and points to a blue city bus arriving",
+  "show": [
+   "Omid with a coffee cup, asking",
+   "Leila in work clothes showing her wristwatch, hands at nine, no numerals",
+   "blue city bus arriving at the stop",
+   "bus stop shelter, morning light"
+  ],
+  "hook": "Leila's wristwatch at nine and the bus she points to",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "car",
+   "bicycle"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "What time do you start work?",
+    "id": "c_what_time_do_you_start_work"
+   },
+   {
+    "by": "leila",
+    "text": "At nine.",
+    "tr": {
+     "nl": "Om negen uur.",
+     "de": "Um neun.",
+     "fr": "À neuf heures.",
+     "es": "A las nueve.",
+     "it": "Alle nove.",
+     "pt": "Às nove.",
+     "tr": "Dokuzda.",
+     "pl": "O dziewiątej.",
+     "uk": "О дев'ятій.",
+     "ar": "في التاسعة.",
+     "fa": "ساعت نه.",
+     "hi": "नौ बजे।",
+     "zh": "九点。",
+     "ja": "九時です。",
+     "ko": "아홉 시요."
+    }
+   },
+   {
+    "by": "leila",
+    "text": "I take the bus to work.",
+    "id": "c_i_take_the_bus_to_work"
+   }
+  ],
+  "reply_show": "Omid's question is his curious face at the bus stop; Leila's 'at nine' is her wristwatch held up with the hands at nine; her last line is her finger pointing at the arriving bus while she holds her work bag"
+ },
+ "c_it_is_raining": {
+  "kind": "scene",
+  "idea": "a boy sees it is raining outside; his mum gives him an umbrella",
+  "moment": "At the front door Timo in a raincoat looks out at heavy rain falling and puddles on the street, holding out his open hand to feel the drops; behind him Leila hands him a big yellow umbrella with a smile",
+  "show": [
+   "Timo at the open front door, hand out, feeling the rain",
+   "heavy rain and puddles outside",
+   "Leila handing him a big yellow umbrella"
+  ],
+  "hook": "the heavy rain outside the door and the yellow umbrella Leila holds out",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "snow",
+   "sun"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "Take your umbrella!",
+  "reply_show": "Leila holds out a big yellow umbrella to Timo",
+  "reply_tr": {
+   "nl": "Neem je paraplu mee!",
+   "de": "Nimm deinen Regenschirm mit!",
+   "fr": "Prends ton parapluie !",
+   "es": "¡Lleva tu paraguas!",
+   "it": "Prendi l'ombrello!",
+   "pt": "Leva o guarda-chuva!",
+   "tr": "Şemsiyeni al!",
+   "pl": "Weź parasol!",
+   "uk": "Візьми парасольку!",
+   "ar": "خذ مظلتك!",
+   "fa": "چترت رو بردار!",
+   "hi": "अपना छाता ले लो!",
+   "zh": "带上你的伞！",
+   "ja": "傘を持っていって！",
+   "ko": "우산 가져가!"
+  }
  }
 }
