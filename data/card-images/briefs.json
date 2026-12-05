@@ -7795,10 +7795,10 @@
  },
  "c_do_you_like_sports": {
   "kind": "scene",
-  "idea": "two young people get to know each other: she asks if he likes sports and which one; he loves football and plays it every weekend",
-  "moment": "In a park on a sunny Saturday Mia, holding a tennis racket, asks Adam with a curious smile; Adam nods eagerly and spins a football on one finger; a thought cloud above Adam shows himself kicking a ball on a green field with friends under a bright sun",
+  "idea": "two young friends get to know each other: she asks if he likes sports and which one; he loves football and plays it every weekend",
+  "moment": "In a park on a sunny Saturday Nika, holding a tennis racket, asks Adam with a curious smile; Adam nods eagerly and spins a football on one finger; a thought cloud above Adam shows himself kicking a ball on a green field with friends under a bright sun",
   "show": [
-   "Mia with a tennis racket, asking with a curious smile",
+   "Nika with a tennis racket, asking with a curious smile",
    "Adam nodding eagerly, a football in his hands",
    "thought cloud: Adam playing football on a green field with friends on a sunny day"
   ],
@@ -7813,12 +7813,12 @@
    "a stadium crowd"
   ],
   "cast": [
-   "mia",
+   "nika",
    "adam"
   ],
   "lines": [
    {
-    "by": "mia",
+    "by": "nika",
     "text": "Do you like sports?",
     "id": "c_do_you_like_sports"
    },
@@ -7844,7 +7844,7 @@
     }
    },
    {
-    "by": "mia",
+    "by": "nika",
     "text": "What sports do you like?",
     "id": "c_what_sports_do_you_like"
    },
@@ -7854,7 +7854,7 @@
     "id": "c_i_play_football_on_weekends"
    }
   ],
-  "reply_show": "Mia's questions are her curious face and her tennis racket; Adam's 'yes' is his eager nod; his answer is the football in his hands and the thought cloud of a weekend football game in the sun"
+  "reply_show": "Nika's questions are her curious face and her tennis racket; Adam's 'yes' is his eager nod; his answer is the football in his hands and the thought cloud of a weekend football game in the sun"
  },
  "c_is_there_a_pharmacy_nearby": {
   "kind": "scene",
