@@ -6,7 +6,7 @@
 
 ## Dour: Language
 
-**Priority:** 2 · **Mode:** active · **Progress:** █░░░░░░░░░ 8% (2/25 issues closed) · **Total effort:** 220 h
+**Priority:** 2 · **Mode:** active · **Progress:** █░░░░░░░░░ 8% (2/25 issues closed) · **Total effort:** 219 h
 
 **Direction.** A free party game that Persian speakers learning Dutch or English can play for a whole evening on one phone at their CEFR level, shipping without card images first; images come later and a paid tier only after real users exist.
 
@@ -14,7 +14,7 @@
 
 | Milestone | Effort | Done | Progress |
 |---|---:|---:|---|
-| M1 — Baseline green | 35 h | 0 h | ░░░░░░░░░░ 0% (0/5) |
+| M1 — Baseline green | 34 h | 0 h | ░░░░░░░░░░ 0% (0/5) |
 | M2 — fa→nl and fa→en playable end to end without images | 72 h | 24 h | █░░░░░░░░░ 14% (1/7) |
 | M3 — Playtests with Persian-speaking learners | 26 h | 0 h | ░░░░░░░░░░ 0% (0/4) |
 | M4 — Real users | 20 h | 0 h | ░░░░░░░░░░ 0% (0/4) |
@@ -31,33 +31,33 @@ gantt
     Re-run the test suite and triage the 25 recorde… (3h) :dourlanguageM11, 0, 3
     Fix engine-level failing tests (dorAdaptiveEngi… (10h) :dourlanguageM12, 3, 13
     Fix UI-flow failing tests (userFlows  duelAndDi… (14h) :dourlanguageM13, 13, 27
-    Make the live URL /Language-Learning-Party-Game… (5h) :dourlanguageM14, 27, 32
-    Add a CI workflow that runs build and tests on … (3h) :dourlanguageM15, 32, 35
+    Keep /Language-Learning-Party-Game/ canonical  … (4h) :dourlanguageM14, 27, 31
+    Add a CI workflow that runs build and tests on … (3h) :dourlanguageM15, 31, 34
     section M2 fa→nl and fa→en playable end to end …
-    Training-wheel frameworks for nl  de  en and fa (24h) :done, dourlanguageM20, 35, 59
-    Make cards render cleanly with no image (6h) :dourlanguageM21, 59, 65
-    Build a curated evening deck for fa→nl and fa→e… (8h) :dourlanguageM22, 65, 73
-    Audit and fix the Persian interface on the even… (8h) :dourlanguageM23, 73, 81
-    Check nl and en training wheels with a Persian … (8h) :dourlanguageM24, 81, 89
-    Add end-to-end tests  a full 4-player evening r… (8h) :dourlanguageM25, 89, 97
-    Native-speaker review of the evening deck trans… (10h) :dourlanguageM26, 97, 107
+    Training-wheel frameworks for nl  de  en and fa (24h) :done, dourlanguageM20, 34, 58
+    Make cards render cleanly with no image (6h) :dourlanguageM21, 58, 64
+    Build a curated evening deck for fa→nl and fa→e… (8h) :dourlanguageM22, 64, 72
+    Audit and fix the Persian interface on the even… (8h) :dourlanguageM23, 72, 80
+    Check nl and en training wheels with a Persian … (8h) :dourlanguageM24, 80, 88
+    Add end-to-end tests  a full 4-player evening r… (8h) :dourlanguageM25, 88, 96
+    Native-speaker review of the evening deck trans… (10h) :dourlanguageM26, 96, 106
     section M3 Playtests with Persian-speaking lear…
-    Prepare a playtest kit  session script  observa… (4h) :dourlanguageM31, 107, 111
-    Run playtest session 1  a full evening with 4+ … (4h) :dourlanguageM32, 111, 115
-    Fix the stall points found in playtest session 1 (10h) :dourlanguageM33, 115, 125
-    Run playtest sessions 2 and 3 and log them (8h) :dourlanguageM34, 125, 133
+    Prepare a playtest kit  session script  observa… (4h) :dourlanguageM31, 106, 110
+    Run playtest session 1  a full evening with 4+ … (4h) :dourlanguageM32, 110, 114
+    Fix the stall points found in playtest session 1 (10h) :dourlanguageM33, 114, 124
+    Run playtest sessions 2 and 3 and log them (8h) :dourlanguageM34, 124, 132
     section M4 Real users
-    Finish the Play Console upload-key reset (2h) :crit, dourlanguageM41, 133, 135
-    Add an in-app feedback link and a simple feedba… (5h) :dourlanguageM42, 135, 140
-    Add basic cookieless usage counts (8h) :dourlanguageM43, 140, 148
-    Release the current build on Google Play and th… (5h) :dourlanguageM44, 148, 153
+    Finish the Play Console upload-key reset (2h) :crit, dourlanguageM41, 132, 134
+    Add an in-app feedback link and a simple feedba… (5h) :dourlanguageM42, 134, 139
+    Add basic cookieless usage counts (8h) :dourlanguageM43, 139, 147
+    Release the current build on Google Play and th… (5h) :dourlanguageM44, 147, 152
     section M5 Card images for fa→nl and fa→en deck…
-    Ship the first 245 Canva card images (30h) :done, dourlanguageM50, 153, 183
-    Reorder the image plan so evening-deck cards co… (4h) :dourlanguageM51, 183, 187
-    Make Canva images for the evening-deck cards (f… (24h) :dourlanguageM52, 187, 211
+    Ship the first 245 Canva card images (30h) :done, dourlanguageM50, 152, 182
+    Reorder the image plan so evening-deck cards co… (4h) :dourlanguageM51, 182, 186
+    Make Canva images for the evening-deck cards (f… (24h) :dourlanguageM52, 186, 210
     section M6 Paid tier design (parked until real …
-    Decide what the paid tier contains (3h) :crit, dourlanguageM61, 211, 214
-    Write the technical design for the paid tier (6h) :dourlanguageM62, 214, 220
+    Decide what the paid tier contains (3h) :crit, dourlanguageM61, 210, 213
+    Write the technical design for the paid tier (6h) :dourlanguageM62, 213, 219
 ```
 
 ### Done so far
@@ -73,7 +73,7 @@ gantt
 ### Next (unblocked)
 
 - `M1.1` [Re-run the test suite and triage the 25 recorded failures](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/69) — 3 h, claude
-- `M1.4` [Make the live URL /Language-Learning-Party-Game/ everywhere](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/72) — 5 h, both
+- `M1.4` [Keep /Language-Learning-Party-Game/ canonical; redirect the -new address](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/72) — 4 h, claude
 - `M4.1` [Finish the Play Console upload-key reset](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/85) — 2 h, maryam
 
 ### Blockers / waiting on Maryam
@@ -87,14 +87,14 @@ gantt
 
 ### M1 — Baseline green
 
-_The test suite is green or every remaining failure has a written reason, CI runs build and tests on every PR, and the live URL is /Language-Learning-Party-Game/ everywhere (GOALS.md criteria 1 and 2)._ · effort 35 h
+_The test suite is green or every remaining failure has a written reason, CI runs build and tests on every PR, and the live URL is /Language-Learning-Party-Game/ everywhere (GOALS.md criteria 1 and 2)._ · effort 34 h
 
 | Task | Effort | Size | Owner | Depends on | State |
 |---|---:|:-:|:-:|---|:-:|
 | `M1.1` [Re-run the test suite and triage the 25 recorded failures](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/69) | 3 h | S | claude | — | ⬜ |
 | `M1.2` [Fix engine-level failing tests (dorAdaptiveEngine, comprehensiveMasteryAndMatchmaking)](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/70) | 10 h | M | claude | [Language-Learning-Party-Game-new#69](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/69) | ⬜ |
 | `M1.3` [Fix UI-flow failing tests (userFlows, duelAndDiverseScenarios, setupScreenFull, challengeAndComboSystem, usability audit)](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/71) | 14 h | L | claude | [Language-Learning-Party-Game-new#69](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/69) | ⬜ |
-| `M1.4` [Make the live URL /Language-Learning-Party-Game/ everywhere](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/72) | 5 h | M | both | — | ⬜ |
+| `M1.4` [Keep /Language-Learning-Party-Game/ canonical; redirect the -new address](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/72) | 4 h | S | claude | — | ⬜ |
 | `M1.5` [Add a CI workflow that runs build and tests on every PR](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/73) | 3 h | S | claude | [Language-Learning-Party-Game-new#70](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/70), [Language-Learning-Party-Game-new#71](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/71) | ⬜ |
 
 ### M2 — fa→nl and fa→en playable end to end without images
