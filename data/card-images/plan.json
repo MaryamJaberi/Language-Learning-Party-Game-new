@@ -22053,16 +22053,19 @@
   "character": "mia",
   "file": "c_where_is_the_nearest_atm.webp",
   "prompt": "Card illustration for the phrase \"Sorry, I don't know\". Setting: in a cozy family living room. Rosa looks sad and is shrugging. Sam is listening. Rosa is the one saying \"Sorry, I don't know\" to Sam. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "skip",
+  "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa looks sad and is shrugging. Sam is listening. Rosa is the one saying \"Sorry, I don't know\" to Sam.",
   "cast": [
    "rosa",
    "sam"
   ],
   "genericSituation": false,
-  "groupOf": "c_where_is_the_nearest_atm",
-  "skipReason": "in conversation card c_where_is_the_nearest_atm"
+  "groupOf": "c_where_is_the_nearest_atm"
  },
  {
   "order": 963,
@@ -23441,14 +23444,30 @@
   "en": "My father is a doctor.",
   "character": "yusuf",
   "file": "c_my_father_is_a_doctor.webp",
-  "prompt": "Card illustration for the phrase \"My father is a doctor.\". Setting: in a doctor's examination room. Rosa is smiling. A doctor is listening. Rosa is the one saying \"My father is a doctor.\" to a doctor. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"My father is a doctor.\". What a learner must understand from the picture alone: a boy proudly shows that his father works as a doctor. The moment: In a bright clinic hallway Timo stands in front, beaming with pride and pointing up with both hands at Sam beside him; Sam wears a white doctor's coat with a stethoscope around his neck and holds a small clipboard, smiling down at his son with a hand on Timo's shoulder. Family-relation picture. When the word names a child's relative, Timo (the 8-year-old boy in the green dinosaur t-shirt) is the reference child. The relative named by the word is in full colour, in front and in the centre; the people who explain the link are drawn smaller and softer in the background. The relation must be readable from who touches whom. Must be visible: Timo in front, proud, pointing up at his father, Sam in a white doctor's coat with a stethoscope, clinic hallway with a plain red cross on a door. The detail that makes it stick: the stethoscope and white coat on the man whose hand rests on the boy's shoulder. Do not show: text, name badges with writing, blood, needles. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "done",
+  "canvaMediaId": "MAHc1yw4-i0",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Timo in green dinosaur-style shirt points proudly at Sam in white coat with stethoscope and clipboard; red cross on clinic door; Sam hand not on shoulder but clear relation"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Rosa is smiling. A doctor is listening. Rosa is the one saying \"My father is a doctor.\" to a doctor.",
   "cast": [
-   "rosa"
+   "timo",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "square"
  },
  {
   "order": 1021,
@@ -23535,15 +23554,18 @@
   "character": "sam",
   "file": "c_it_is_ten_euros.webp",
   "prompt": "Card illustration for the phrase \"This is too expensive.\". Setting: in a small grocery shop. Luca is smiling. A cashier is listening. Luca is the one saying \"This is too expensive.\" to a cashier. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "skip",
+  "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca is smiling. A cashier is listening. Luca is the one saying \"This is too expensive.\" to a cashier.",
   "cast": [
    "luca"
   ],
   "genericSituation": false,
-  "groupOf": "c_it_is_ten_euros",
-  "skipReason": "in conversation card c_it_is_ten_euros"
+  "groupOf": "c_it_is_ten_euros"
  },
  {
   "order": 1024,
@@ -23688,8 +23710,21 @@
   "character": "sam",
   "file": "c_the_shop_is_closed.webp",
   "prompt": "Illustration for a language-learning card for a short conversation (The shop is closed. / Why? / The shop is closed on Sundays.). What a learner must understand from the picture alone: a mother and daughter find the bakery closed because it is Sunday. The moment: In front of a small bakery with dark windows and the metal shutter half down, Mia presses her nose sadly against the dark glass; Leila holds Mia's hand and points at a small calendar card in the window, a row of seven plain squares with only the last square coloured red; Mia's thought cloud shows a croissant. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bakery with dark windows and shutter half down, Mia sad at the glass with a croissant thought cloud, Leila pointing at a row of seven plain squares with the last one red. The detail that makes it stick: the dark bakery window and the row of seven squares with the last one red. A short conversation in 3 lines, in this order: Leila says \"The shop is closed.\"; Mia says \"Why?\"; Leila says \"The shop is closed on Sundays.\". Show what every line means through action and objects, never as words: 'closed' is the dark windows and half-down shutter; Mia's 'why' is her sad face at the glass with a croissant thought cloud and open palm; Leila's answer is her finger on the last red square of the seven. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, open or closed signs with writing, numbers, day names. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHc1exXnb8",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Dark bakery with half-down shutter, Mia at glass with croissant thought cloud, Leila pointing at a row of squares with last one red; calendar card has a blank label strip"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca is smiling. A cashier is listening. Luca is the one saying \"The shop is closed.\" to a cashier.",
   "cast": [
    "leila",
@@ -23712,8 +23747,21 @@
   "character": "eva",
   "file": "c_i_need_some_water_please.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"I need some water, please.\". What a learner must understand from the picture alone: a hot, thirsty boy back from football asks his mother for water. The moment: In the kitchen Timo, red-faced and sweaty in football kit with a ball under his arm, holds out an empty glass with a pleading face, tongue a little out; Leila turns from the tap and fills the glass with cool water, smiling. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Timo red-faced and sweaty in football kit holding out an empty glass, Leila filling the glass at the tap, football under Timo's arm. The detail that makes it stick: the empty glass held out by the sweaty, red-faced boy. Two people talk: the first person says \"I need some water, please.\" and the second person answers \"Here you are.\". Show the answer through action and objects, never as words: Leila fills the glass at the tap and hands it back to Timo with a smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers on the kit, logos, juice or soda. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHc1QGcvKc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 1,
+   "correctness": 2,
+   "total": 9,
+   "note": "Sweaty red-faced Timo with football holds out empty glass; Leila fills a glass at the tap smiling; she fills a second glass rather than his"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling and is holding some water. Nika is listening. Tony is the one saying \"I need some water, please.\" to Nika.",
   "cast": [
    "timo",
@@ -23736,8 +23784,21 @@
   "character": "tony",
   "file": "c_the_bus_is_late.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"The bus is late.\". What a learner must understand from the picture alone: two people wait at a bus stop; the bus is late, so they decide to walk. The moment: At a rainy-grey Dutch bus stop, Nika taps her wristwatch with an annoyed face and looks down the empty road; Sam next to her points along the pavement with two walking fingers and a cheerful shrug. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Nika tapping her wristwatch, annoyed, the empty road where the bus should come, Sam pointing along the pavement, making a walking gesture with two fingers. The detail that makes it stick: Nika tapping her watch at the bus stop while the road stays empty. Two people talk: the first person says \"The bus is late.\" and the second person answers \"Let's walk.\". Show the answer through action and objects, never as words: Sam points along the pavement and makes a walking gesture with two fingers, smiling. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, bus numbers, timetable with writing, a bus in the picture. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHc1Xhoy-U",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Nika annoyed checking her watch at a bus shelter, empty wet road; Sam smiling points along the pavement; walking-fingers gesture not clear"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a city street. Omid is smiling and is running. Eva is listening. Omid is the one saying \"The bus is late.\" to Eva. A bus clearly visible.",
   "cast": [
    "nika",
@@ -23759,14 +23820,30 @@
   "en": "I want to buy a ticket.",
   "character": "eva",
   "file": "c_i_want_to_buy_a_ticket.webp",
-  "prompt": "Card illustration for the phrase \"I want to buy a ticket.\". Setting: in a small grocery shop. Rosa is smiling. A cashier is listening. Rosa is the one saying \"I want to buy a ticket.\" to a cashier. A table and a ticket clearly visible. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for a short conversation (I want to buy a ticket. / Single or return? / How much is a return ticket?). What a learner must understand from the picture alone: a traveller buys a train ticket at the station window and asks the price of a return ticket. The moment: At a train-station ticket window, Sam leans toward the glass holding his wallet open; behind the window Zara the ticket seller holds up two small blank tickets, one with a single straight arrow and one with a round there-and-back arrow; a train waits at the platform behind Sam; Sam points at the round-arrow ticket with a questioning face and coins in his palm. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: ticket window with Zara behind the glass, Sam with an open wallet and coins in his palm, two blank tickets: one with a straight arrow, one with a round there-and-back arrow, a train at the platform behind. The detail that makes it stick: the two tickets, straight arrow versus round there-and-back arrow, held up at the ticket window. A short conversation in 3 lines, in this order: Sam says \"I want to buy a ticket.\"; Zara says \"Single or return?\"; Sam says \"How much is a return ticket?\". Show what every line means through action and objects, never as words: 'buy a ticket' is Sam at the ticket window with his open wallet; 'single or return' is Zara holding up the straight-arrow ticket and the round-arrow ticket; Sam's question is his finger on the round-arrow ticket, coins in his palm and a questioning face. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, numbers, prices, place names, clock with numbers. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "done",
+  "canvaMediaId": "MAHc1_PbOuc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Zara behind ticket window holds straight-arrow and round-arrow tickets; Sam with open wallet points at the round one, questioning; yellow train behind; coins not clearly visible"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Rosa is smiling. A cashier is listening. Rosa is the one saying \"I want to buy a ticket.\" to a cashier. A table and a ticket clearly visible.",
   "cast": [
-   "rosa"
+   "sam",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1032,
@@ -23780,15 +23857,30 @@
   "en": "My phone is not working.",
   "character": "leila",
   "file": "c_my_phone_is_not_working.webp",
-  "prompt": "Card illustration for the phrase \"My phone is not working.\". Setting: in a cozy family living room. Adam is smiling and is holding a phone, talking on a phone. Yusuf is listening. Adam is the one saying \"My phone is not working.\" to Yusuf. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for a short conversation (My phone is not working. / Let me see. / Can I use your charger?). What a learner must understand from the picture alone: a woman's phone is not working; her husband looks and sees the battery is empty, so she asks to use his charger. The moment: On the sofa at home Leila holds out her phone with a completely black screen, frowning and tapping it; Sam leans over to look at it, and a thought cloud above them shows an empty red battery symbol; Leila points hopefully at a white charger cable sticking out of Sam's work bag on the floor. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Leila frowning, holding out a phone with a black screen, Sam leaning in to look, a thought cloud with an empty red battery symbol, a white charger cable sticking out of Sam's work bag, Leila pointing at it. The detail that makes it stick: the dead black phone screen next to the charger cable Leila points at. A short conversation in 3 lines, in this order: Leila says \"My phone is not working.\"; Sam says \"Let me see.\"; Leila says \"Can I use your charger?\". Show what every line means through action and objects, never as words: 'not working' is Leila's frown and the black screen she taps; 'let me see' is Sam leaning in to look with the empty red battery thought cloud; Leila's question is her hopeful finger on the white charger cable in Sam's work bag. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, numbers, percent signs, app icons with letters, logos. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "done",
+  "canvaMediaId": "MAHc16Pl-nA",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 8,
+   "note": "Leila frowns at black phone screen, Sam leans in, thought cloud with empty red battery; Leila points at Sam work bag but the white charger cable is hard to see"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling and is holding a phone, talking on a phone. Yusuf is listening. Adam is the one saying \"My phone is not working.\" to Yusuf.",
   "cast": [
-   "adam",
-   "yusuf"
+   "leila",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1033,
@@ -23802,14 +23894,18 @@
   "en": "Please call an ambulance.",
   "character": "ryan",
   "file": "c_please_call_an_ambulance.webp",
-  "prompt": "Card illustration for the phrase \"Please call an ambulance.\". Setting: in a doctor's examination room. Adam is smiling and is holding a phone, talking on a phone. A doctor is listening. Adam is the one saying \"Please call an ambulance.\" to a doctor. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Please call an ambulance.\". What a learner must understand from the picture alone: a man has fallen and hurt his leg; his wife asks a passer-by to call an ambulance and he phones at once. The moment: On a pavement Yusuf sits on the ground holding his ankle with a pained face, his walking stick fallen beside him; Rosa kneels next to him with one arm around him and the other hand stretched urgently toward Omid; Omid has his phone at his ear, already calling, with a small thought cloud of a white ambulance with a red cross. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Yusuf on the ground holding his ankle, pained, Rosa kneeling beside him, reaching urgently to Omid, Omid with his phone at his ear, thought cloud of a white ambulance with a red cross. The detail that makes it stick: Rosa's urgent reaching hand and Omid's phone with the ambulance thought cloud. Two people talk: the first person says \"Please call an ambulance.\" and the second person answers \"I'm calling now!\". Show the answer through action and objects, never as words: Omid holds the phone to his ear right away, the ambulance thought cloud above him. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, blood, wounds, numbers on the phone. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Adam is smiling and is holding a phone, talking on a phone. A doctor is listening. Adam is the one saying \"Please call an ambulance.\" to a doctor.",
   "cast": [
-   "adam"
+   "rosa",
+   "yusuf",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1034,
@@ -23850,15 +23946,17 @@
   "en": "The wifi password, please.",
   "character": "eva",
   "file": "c_the_wifi_password_please.webp",
-  "prompt": "Card illustration for the phrase \"The wifi password, please.\": a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The wifi password, please.\". What a learner must understand from the picture alone: a customer in a café asks for the wifi password and the waiter gives her a small card. The moment: In a cosy café Adam sits at a small table with his open laptop, showing the screen with a big wifi fan symbol crossed out in grey and asking with a polite smile; Zara the café owner in her saffron apron hands him a small card with a wifi fan symbol and a row of black dots. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Adam at a café table with an open laptop, laptop screen with a grey crossed-out wifi symbol, Zara in an apron handing over a small card with a wifi symbol and a row of dots, a coffee cup on the table. The detail that makes it stick: the small card with the wifi symbol and the row of dots passed across the table. Two people talk: the first person says \"The wifi password, please.\" and the second person answers \"Here you are.\". Show the answer through action and objects, never as words: Zara hands Adam the small card with the wifi symbol and a row of dots. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, letters, numbers, logos. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Nika is listening. Yusuf is the one saying \"The wifi password, please.\" to Nika.",
   "cast": [
-   "yusuf",
-   "nika"
+   "adam",
+   "zara"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1036,
@@ -23872,14 +23970,16 @@
   "en": "I study English every day.",
   "character": "nika",
   "file": "c_i_study_english_every_day.webp",
-  "prompt": "Card illustration for the phrase \"I study English every day.\". Setting: in a classroom. Rona is talking. A teacher is listening. Rona is the one saying \"I study English every day.\" to a teacher. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I study English every day.\". What a learner must understand from the picture alone: a teenage girl studies English every single day. The moment: At her desk in the evening Rona wears headphones and reads aloud from an open book with a small British flag on its cover, a notebook and pencil beside it; on the wall above the desk hangs a calendar of plain squares where every square has a green tick. Action picture: one person frozen in the middle of the action, the object of the action clearly visible, full body, simple background. Movement lines are allowed; sound marks are not. Must be visible: Rona at a desk reading an English book with headphones on, small British flag on the book cover, wall calendar of plain squares, every square ticked green. The detail that makes it stick: the calendar with a green tick in every square above the English book. Do not show: text, letters, numbers, day names. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a classroom. Rona is talking. A teacher is listening. Rona is the one saying \"I study English every day.\" to a teacher.",
   "cast": [
    "rona"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "square"
  },
  {
   "order": 1037,
@@ -23894,8 +23994,21 @@
   "character": "eva",
   "file": "c_where_is_the_nearest_atm.webp",
   "prompt": "Illustration for a language-learning card for a short conversation (Where is the nearest ATM? / Sorry, I don't know. / OK, thanks anyway.). What a learner must understand from the picture alone: a young man asks a student on the street where a cash machine is; she doesn't know, and he thanks her anyway. The moment: On a busy Dutch shopping street Adam holds up an empty open wallet toward Nika and mimes pressing buttons on a cash machine; a small thought cloud above him shows a cash machine with a banknote coming out; Nika shrugs with both palms up and an apologetic smile; Adam then gives a little thank-you wave. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Adam holding an empty open wallet, thought cloud with a cash machine giving a banknote, Nika shrugging with palms up and an apologetic smile. The detail that makes it stick: the empty wallet and the cash-machine thought cloud against Nika's apologetic shrug. A short conversation in 3 lines, in this order: Adam says \"Where is the nearest ATM?\"; Nika says \"Sorry, I don't know.\"; Adam says \"OK, thanks anyway.\". Show what every line means through action and objects, never as words: Adam's question is the empty wallet plus the cash-machine thought cloud; Nika's answer is her shrug with palms up and apologetic smile; Adam's thanks is his small friendly wave as he turns to go. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, numbers, bank logos, a real cash machine in the street. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHc1hNT46c",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Adam opens empty wallet with cash-machine thought cloud; Nika shrugs palms up, apologetic; Adam's thank-you wave not shown"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Rosa looks thoughtful and unsure and is with a hand on the chin. Nora is smiling and is pointing. Rosa is the one saying \"Where is the nearest ATM?\" to Nora.",
   "cast": [
    "adam",
@@ -23954,15 +24067,17 @@
   "en": "I left my bag on the train.",
   "character": "eva",
   "file": "c_i_left_my_bag_on_the_train.webp",
-  "prompt": "Card illustration for the phrase \"I left my bag on the train.\". Setting: on a train station platform. Omid is smiling. Sofia is listening. Omid is the one saying \"I left my bag on the train.\" to Sofia. A bag clearly visible. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (I left my bag on the train. / What colour is it? / It is red.). What a learner must understand from the picture alone: a man left his bag on the train and asks at the lost-and-found; the clerk finds it. The moment: At a lost-and-found counter in a station, Adam leans forward worried with his empty hands open; a thought cloud above him shows a red bag alone on a train seat; behind the counter Omid turns from a shelf of umbrellas and suitcases and lifts up a red bag, raising his eyebrows. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Adam worried with empty open hands, thought cloud of a red bag on a train seat, Omid at a shelf of lost things lifting a red bag, umbrellas and suitcases on the shelf. The detail that makes it stick: the red bag in Adam's thought cloud on the train seat and the same red bag in Omid's hands. A short conversation in 3 lines, in this order: Adam says \"I left my bag on the train.\"; Omid says \"What colour is it?\"; Adam says \"It is red.\". Show what every line means through action and objects, never as words: Adam's problem is his worried empty hands and the thought cloud of the red bag left on a train seat; Omid's question is his raised eyebrows as he turns to the shelf; 'it is red' is the red bag he lifts that matches the thought cloud. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, signs, numbers. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Omid is smiling. Sofia is listening. Omid is the one saying \"I left my bag on the train.\" to Sofia. A bag clearly visible.",
   "cast": [
-   "omid",
-   "sofia"
+   "adam",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1040,
@@ -23999,15 +24114,17 @@
   "en": "Can you recommend a hotel?",
   "character": "omid",
   "file": "c_can_you_recommend_a_hotel.webp",
-  "prompt": "Card illustration for the phrase \"Can you recommend a hotel?\". Setting: on a train station platform. Omid is smiling. Eva looks thoughtful and unsure. Omid is the one saying \"Can you recommend a hotel?\" to Eva. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Can you recommend a hotel?\". What a learner must understand from the picture alone: a tourist with a suitcase asks at the tourist information desk for a good hotel and is shown one on a map. The moment: At a tourist information desk Nika stands with a big suitcase and a backpack, tired, with a thought cloud of a bed; Zara behind the desk smiles and points with a pen at a hotel on a big unfolded city map, a little bed symbol beside the sea, giving a thumbs-up with her other hand. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Nika with a suitcase and backpack and a thought cloud of a bed, Zara at an information desk, big city map with a small bed symbol by the sea, Zara's thumbs-up. The detail that makes it stick: Zara's pen on the bed symbol on the map plus her thumbs-up. Two people talk: the first person says \"Can you recommend a hotel?\" and the second person answers \"This hotel is very nice.\". Show the answer through action and objects, never as words: Zara points at the bed symbol by the sea on the map and gives a thumbs-up. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, street names, numbers, logos, stars ratings. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Omid is smiling. Eva looks thoughtful and unsure. Omid is the one saying \"Can you recommend a hotel?\" to Eva.",
   "cast": [
-   "omid",
-   "eva"
+   "nika",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1042,
@@ -24401,8 +24518,21 @@
   "character": "luca",
   "file": "c_it_is_ten_euros.webp",
   "prompt": "Illustration for a language-learning card for a short conversation (It is ten euros. / This is too expensive.). What a learner must understand from the picture alone: a seller says the price of a scarf and the customer finds it too expensive. The moment: At an outdoor Dutch market stall full of colourful scarves, Omid the seller holds up a scarf in one hand and shows all ten fingers with both hands spread; Rosa, holding her small purse, leans back with wide eyes and lifts one hand palm-out as if pushing the price away. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Omid behind the stall showing all ten fingers, a colourful scarf, Rosa leaning back with a shocked face, palm out, holding a small purse. The detail that makes it stick: Omid's ten spread fingers against Rosa's shocked push-away hand. A short conversation in 2 lines, in this order: Omid says \"It is ten euros.\"; Rosa says \"This is too expensive.\". Show what every line means through action and objects, never as words: the price is Omid's two hands showing ten fingers; Rosa's answer is her shocked lean-back with one hand pushing the price away while she clutches her purse. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, price tags with numbers, banknotes with numbers, signs. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHc1oVohHs",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 8,
+   "note": "Omid at scarf stall holds up a scarf and one open hand (five fingers, not ten); Rosa leans back shocked with palm out, clutching purse"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Sam is talking. A cashier is listening. Sam is the one saying \"It is ten euros.\" to a cashier.",
   "cast": [
    "omid",
@@ -25129,15 +25259,18 @@
   "character": "eva",
   "file": "c_the_shop_is_closed.webp",
   "prompt": "Card illustration for the phrase \"The shop is closed on Sundays.\". Setting: in a small grocery shop. Eva is smiling. A cashier is listening. Eva is the one saying \"The shop is closed on Sundays.\" to a cashier. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "skip",
+  "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Eva is smiling. A cashier is listening. Eva is the one saying \"The shop is closed on Sundays.\" to a cashier.",
   "cast": [
    "eva"
   ],
   "genericSituation": false,
-  "groupOf": "c_the_shop_is_closed",
-  "skipReason": "in conversation card c_the_shop_is_closed"
+  "groupOf": "c_the_shop_is_closed"
  },
  {
   "order": 1092,
@@ -46616,16 +46749,21 @@
   "type": "question",
   "en": "Can I use your charger?",
   "character": "adam",
-  "file": "c_can_i_use_your_charger.webp",
+  "file": "c_my_phone_is_not_working.webp",
   "prompt": "Card illustration for the question \"Can I use your charger?\": a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sofia is talking. Nika looks thoughtful and unsure. Sofia is the one saying \"Can I use your charger?\" to Nika.",
   "cast": [
    "sofia",
    "nika"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "groupOf": "c_my_phone_is_not_working"
  },
  {
   "order": 2054,
@@ -47421,16 +47559,21 @@
   "type": "question",
   "en": "How much is a return ticket?",
   "character": "sofia",
-  "file": "c_how_much_is_a_return_ticket.webp",
+  "file": "c_i_want_to_buy_a_ticket.webp",
   "prompt": "Card illustration for the phrase \"How much is a return ticket?\". Setting: on a train station platform. Eva is talking. Sofia looks thoughtful and unsure. Eva is the one saying \"How much is a return ticket?\" to Sofia. A table and a ticket clearly visible. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is talking. Sofia looks thoughtful and unsure. Eva is the one saying \"How much is a return ticket?\" to Sofia. A table and a ticket clearly visible.",
   "cast": [
    "eva",
    "sofia"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_i_want_to_buy_a_ticket"
  },
  {
   "order": 2090,
