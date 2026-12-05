@@ -58,7 +58,7 @@ On the last recorded run (2026-11-18), **207 tests passed and 25 failed**. This 
 
 There are also these mismatches in the docs (found 2026-12-04):
 
-- **Live link**: `README.md` links to `.../Language-Learning-Party-Game/`. The app itself (`contentStore.ts` `PUBLIC_SITE_URL`) and the Android shell (`APP_URL` in `android-studio-project/app/build.gradle`) both use `.../Language-Learning-Party-Game-new/`, which is where `deploy.yml` publishes this repo. I could not check either URL from this environment.
+- **Live link (decided 2026-12-05)**: the canonical address is `.../Language-Learning-Party-Game/`. The released Android app (v1.2.13) already opens it, and the site repo publishes it. [PR #99](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/pull/99) points `contentStore.ts` and the `build.gradle` default at it and turns the old `.../Language-Learning-Party-Game-new/` address into a redirect.
 - **Card image progress in the brief is out of date**: the brief says "about 25 card images out of ~6,900". The plan and manifest show 245 done out of 7,705 concepts.
 
 ## Security Notes
@@ -89,6 +89,6 @@ There are also these mismatches in the docs (found 2026-12-04):
 
 ## Live Link
 
-- Web: https://maryamjaberi.github.io/Language-Learning-Party-Game/ (the link in `README.md`). The code and Android shell point to https://maryamjaberi.github.io/Language-Learning-Party-Game-new/ (see Known Bugs).
+- Web: https://maryamjaberi.github.io/Language-Learning-Party-Game/ (canonical; the old `-new` address redirects here once PR #99 is merged).
 - Android: the beta is on Google Play. The latest AAB and APK are in this repo's GitHub Releases (`dor-zaban.aab`, `dor-zaban.apk`).
 - AI Studio: `language-app-dour.ai.studio`, `language-learning-party-game.ai.studio` (from the brief).
