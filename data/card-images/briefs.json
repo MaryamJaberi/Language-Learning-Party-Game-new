@@ -9437,12 +9437,12 @@
  "c_how_much_is_the_rent": {
   "kind": "scene",
   "idea": "a young man looking at an empty flat to rent asks the landlord what it costs each month",
-  "moment": "In a bright empty flat with bare walls and one big window, Adam stands holding the door key the landlord Omid just gave him, his other hand opening his thin wallet with a worried questioning face, while Omid waits by the door with a folder under his arm",
+  "moment": "In a bright empty flat with bare walls and one big window, Adam stands holding the door key the landlord Yusuf just gave him, his other hand opening his thin wallet with a worried questioning face, while Yusuf waits by the door with a folder under his arm",
   "show": [
    "an empty flat with bare walls, a window and moving boxes nowhere",
    "Adam holding a house key in one hand",
    "Adam opening his thin wallet with a worried questioning look",
-   "Omid the landlord by the door with a closed folder"
+   "Yusuf the landlord by the door with a closed folder"
   ],
   "hook": "the house key in one hand and the open thin wallet in the other",
   "avoid": [
@@ -9458,16 +9458,16 @@
   ],
   "cast": [
    "adam",
-   "omid"
+   "yusuf"
   ]
  },
  "c_the_museum_is_free_on_sundays": {
   "kind": "scene",
   "idea": "on a Sunday a family walks into a museum without paying, because entry is free that day",
-  "moment": "At a museum entrance with a big painting and a dinosaur skeleton visible inside, the ticket lady Rona smiles and waves Sam, Mia and Timo straight through with an open hand, while Sam happily puts his wallet back in his pocket unopened; outside the window it is a calm sunny day-off morning with a church tower",
+  "moment": "At a museum entrance with a big painting and a dinosaur skeleton visible inside, Zara at the ticket desk smiles and waves Sam, Mia and Timo straight through with an open hand, while Sam happily puts his wallet back in his pocket unopened; outside the window it is a calm sunny day-off morning with a church tower",
   "show": [
    "museum entrance with a big framed painting and a dinosaur skeleton inside",
-   "Rona at the ticket desk waving the family through with an open hand",
+   "Zara at the ticket desk waving the family through with an open hand",
    "Sam putting his closed wallet back in his pocket",
    "Mia and Timo walking in excitedly"
   ],
@@ -9488,7 +9488,7 @@
    "sam",
    "mia",
    "timo",
-   "rona"
+   "zara"
   ]
  },
  "c_sorry": {
@@ -9627,13 +9627,13 @@
  "c_hoeveel_kost_dit": {
   "kind": "scene",
   "idea": "at an outdoor market a grandfather holds up a pineapple and asks the price; the seller shows two fingers",
-  "moment": "At a colourful fruit stall on a Dutch street market, Yusuf lifts a big pineapple with a curious questioning face; Rona the stallholder behind the crates smiles and holds up two fingers",
+  "moment": "At a colourful fruit stall on a Dutch street market, Yusuf lifts a big pineapple with a curious questioning face; Omid the stallholder behind the crates smiles and holds up two fingers",
   "show": [
    "a market stall with crates of fruit",
    "Yusuf lifting a pineapple, eyebrows raised",
-   "Rona behind the stall holding up two fingers"
+   "Omid behind the stall holding up two fingers"
   ],
-  "hook": "the lifted pineapple facing Rona's two raised fingers",
+  "hook": "the lifted pineapple facing Omid's two raised fingers",
   "avoid": [
    "text",
    "letters",
@@ -9647,10 +9647,10 @@
   ],
   "cast": [
    "yusuf",
-   "rona"
+   "omid"
   ],
   "reply": "Two euros.",
-  "reply_show": "Rona smiles and holds up two fingers",
+  "reply_show": "Omid smiles and holds up two fingers",
   "reply_tr": {
    "nl": "Twee euro.",
    "de": "Zwei Euro.",
