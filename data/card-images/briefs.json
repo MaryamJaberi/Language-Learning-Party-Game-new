@@ -10179,5 +10179,341 @@
   "cast": [
    "timo"
   ]
+ },
+ "c_im_fed_up_with_this": {
+  "kind": "scene",
+  "idea": "a man has had enough: the printer jams for the third time and he gives up",
+  "moment": "At home Sam stands by a small printer that is spitting out a crumpled, jammed sheet again; two more crumpled sheets lie on the floor; he throws both hands up, eyes closed, mouth tight, while Pepper the orange cat watches from the desk",
+  "show": [
+   "a printer with a crumpled sheet stuck in it",
+   "two crumpled sheets on the floor",
+   "Sam throwing both hands up with closed eyes and a tight mouth",
+   "Pepper the orange cat watching"
+  ],
+  "hook": "the pile of crumpled jammed sheets under Sam's raised hands",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "sound marks",
+   "smoke",
+   "fire",
+   "anger steam"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_im_running_late": {
+  "kind": "scene",
+  "idea": "a woman is in a hurry because she is late",
+  "moment": "In the morning Leila runs out of the front door with one shoe on and the other in her hand, a half-eaten toast in her mouth and her bag falling off her shoulder, glancing at the wall clock without numbers whose hands point far past the usual time",
+  "show": [
+   "Leila running out the door",
+   "one shoe on, one shoe in her hand",
+   "toast in her mouth",
+   "bag slipping off her shoulder",
+   "a plain wall clock with no numbers"
+  ],
+  "hook": "the shoe in her hand and the toast in her mouth while she runs",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the clock",
+   "alarm clock ringing marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_how_about_meeting_for_coffee": {
+  "kind": "scene",
+  "idea": "a woman suggests meeting for coffee and her friend happily says yes",
+  "moment": "On a sunny street Zara meets Nika by chance; Zara points to the small cafe terrace beside them with two empty chairs and a steaming cup on the table, eyebrows raised; Nika smiles broadly and already pulls out a chair",
+  "show": [
+   "Zara pointing at a cafe terrace table with two empty chairs",
+   "a steaming coffee cup on the table",
+   "Nika smiling and pulling out a chair"
+  ],
+  "hook": "Nika pulling out the cafe chair in answer to Zara's pointing hand",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "cafe sign",
+   "menu board",
+   "office desk",
+   "takeaway cups"
+  ],
+  "cast": [
+   "zara",
+   "nika"
+  ],
+  "reply": "Sure, I'd love to!",
+  "reply_show": "Nika smiles broadly and pulls out a chair at the cafe table to sit down",
+  "reply_tr": {
+   "nl": "Ja, graag!",
+   "de": "Ja, sehr gern!",
+   "fr": "Oui, avec plaisir !",
+   "es": "¡Claro, me encantaría!",
+   "it": "Certo, volentieri!",
+   "pt": "Claro, adoraria!",
+   "tr": "Tabii, çok isterim!",
+   "pl": "Jasne, chętnie!",
+   "uk": "Звісно, з радістю!",
+   "ar": "بالتأكيد، يسعدني ذلك!",
+   "fa": "آره، خیلی دوست دارم!",
+   "hi": "ज़रूर, मुझे अच्छा लगेगा!",
+   "zh": "好啊，我很乐意！",
+   "ja": "うん、ぜひ！",
+   "ko": "좋아, 꼭 가고 싶어!"
+  }
+ },
+ "c_why_dont_we_go_to_the_park": {
+  "kind": "scene",
+  "idea": "on a sunny day a girl suggests going to the park and her mother agrees it is a good plan",
+  "moment": "In the living room Mia stands at the open window with the sun outside, holding a ball and a kite and pointing out at the green park across the street; Leila closes her laptop with a smile and lifts a picnic basket",
+  "show": [
+   "Mia at the sunny window holding a ball and a kite",
+   "green trees of the park outside",
+   "Leila closing her laptop and lifting a picnic basket, smiling"
+  ],
+  "hook": "Mia's kite pointing to the park and Leila's picnic basket",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "rain",
+   "night"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "Why don't we go to the park?",
+    "id": "c_why_dont_we_go_to_the_park"
+   },
+   {
+    "by": "leila",
+    "text": "That sounds like a good plan",
+    "id": "c_that_sounds_like_a_good_plan"
+   }
+  ],
+  "reply_show": "Mia's suggestion is the ball and kite and her finger pointing at the sunny park; Leila's agreement is closing the laptop and lifting the picnic basket with a smile"
+ },
+ "c_did_you_enjoy_the_party": {
+  "kind": "scene",
+  "idea": "a mother asks her son if he enjoyed the party and he shows that it was great",
+  "moment": "In the evening Timo comes home through the front door still wearing a party hat, holding a balloon and a little bag of sweets, beaming; Leila bends toward him with a curious smile and raised eyebrows",
+  "show": [
+   "Timo at the door with a party hat, a balloon and a bag of sweets, beaming",
+   "confetti on his shoulders",
+   "Leila bending toward him with a curious smile"
+  ],
+  "hook": "the confetti still on Timo's shoulders and his huge grin",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "cake with candles",
+   "presents being wrapped",
+   "Mia"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "Yes, it was great!",
+  "reply_show": "Timo beams, throws his arms wide with the balloon, confetti still on his shoulders",
+  "reply_tr": {
+   "nl": "Ja, het was super!",
+   "de": "Ja, es war toll!",
+   "fr": "Oui, c'était génial !",
+   "es": "¡Sí, fue genial!",
+   "it": "Sì, è stato fantastico!",
+   "pt": "Sim, foi ótimo!",
+   "tr": "Evet, harikaydı!",
+   "pl": "Tak, było super!",
+   "uk": "Так, було чудово!",
+   "ar": "نعم، كانت رائعة!",
+   "fa": "آره، عالی بود!",
+   "hi": "हाँ, बहुत मज़ा आया!",
+   "zh": "嗯，太棒了！",
+   "ja": "うん、すごく楽しかった！",
+   "ko": "응, 정말 좋았어!"
+  }
+ },
+ "c_ive_got_a_cold": {
+  "kind": "scene",
+  "idea": "a boy tells his friend he has a cold and the friend wishes him well",
+  "moment": "Timo sits on the sofa wrapped in a blanket with a red nose, a box of tissues and a cup of tea, sneezing into a tissue; his friend Adam stands at the door with a football under his arm, stops, and holds out a bag of oranges with a kind worried smile",
+  "show": [
+   "Timo in a blanket with a red nose sneezing into a tissue",
+   "a tissue box and crumpled tissues",
+   "Adam at the door with a football under his arm",
+   "Adam holding out a bag of oranges"
+  ],
+  "hook": "Timo's red nose and tissues next to Adam's bag of oranges",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "thermometer numbers",
+   "hospital",
+   "pills"
+  ],
+  "cast": [
+   "timo",
+   "adam"
+  ],
+  "reply": "Oh no! Get well soon!",
+  "reply_show": "Adam holds out a bag of oranges with a kind, worried smile",
+  "reply_tr": {
+   "nl": "O nee! Beterschap!",
+   "de": "Oh nein! Gute Besserung!",
+   "fr": "Oh non ! Bon rétablissement !",
+   "es": "¡Oh, no! ¡Que te mejores!",
+   "it": "Oh no! Guarisci presto!",
+   "pt": "Ah, não! Melhoras!",
+   "tr": "Eyvah! Geçmiş olsun!",
+   "pl": "O nie! Zdrowiej szybko!",
+   "uk": "Ой ні! Одужуй швидше!",
+   "ar": "يا إلهي! سلامتك!",
+   "fa": "ای وای! زود خوب شی!",
+   "hi": "अरे नहीं! जल्दी ठीक हो जाओ!",
+   "zh": "哎呀！早日康复！",
+   "ja": "えっ！お大事に！",
+   "ko": "저런! 빨리 나아!"
+  }
+ },
+ "c_is_there_a_bus_to_the_airport": {
+  "kind": "scene",
+  "idea": "a young woman with a suitcase asks if there is a bus to the airport; a man points to the bus that is coming and she thanks him",
+  "moment": "At a bus stop Nika with a big rolling suitcase and a passport in her hand looks at Omid with raised eyebrows; Omid smiles and points at the bus arriving, which has a small airplane picture on its front; Nika puts her hand on her heart and smiles in thanks",
+  "show": [
+   "Nika at a bus stop with a big suitcase and a passport",
+   "Omid pointing at an arriving bus",
+   "a small airplane picture on the front of the bus",
+   "Nika's hand on her heart, smiling"
+  ],
+  "hook": "the airplane picture on the arriving bus that Omid points at",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "route numbers",
+   "timetable",
+   "airport building",
+   "plane in the sky"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "Is there a bus to the airport?",
+    "id": "c_is_there_a_bus_to_the_airport"
+   },
+   {
+    "by": "omid",
+    "text": "Yes, this one!",
+    "tr": {
+     "nl": "Ja, deze!",
+     "de": "Ja, dieser hier!",
+     "fr": "Oui, celui-ci !",
+     "es": "¡Sí, este!",
+     "it": "Sì, questo!",
+     "pt": "Sim, este!",
+     "tr": "Evet, bu!",
+     "pl": "Tak, ten!",
+     "uk": "Так, оцей!",
+     "ar": "نعم، هذا!",
+     "fa": "آره، همین!",
+     "hi": "हाँ, यही वाली!",
+     "zh": "有，就是这辆！",
+     "ja": "うん、これだよ！",
+     "ko": "네, 이거예요!"
+    }
+   },
+   {
+    "by": "nika",
+    "text": "Thank you!",
+    "tr": {
+     "nl": "Dank je!",
+     "de": "Danke!",
+     "fr": "Merci !",
+     "es": "¡Gracias!",
+     "it": "Grazie!",
+     "pt": "Obrigada!",
+     "tr": "Teşekkürler!",
+     "pl": "Dziękuję!",
+     "uk": "Дякую!",
+     "ar": "شكرًا!",
+     "fa": "ممنون!",
+     "hi": "धन्यवाद!",
+     "zh": "谢谢！",
+     "ja": "ありがとう！",
+     "ko": "고마워요!"
+    }
+   }
+  ],
+  "reply_show": "Nika's question is her suitcase and passport and her asking look at Omid; Omid's answer is his finger pointing at the arriving bus with the airplane picture; Nika's thanks is her hand on her heart and smile"
+ },
+ "c_this_one_is_better_than_the_other": {
+  "kind": "scene",
+  "idea": "in a shop a friend says one hat is better than the other, but the woman is not sure",
+  "moment": "In a clothes shop Leila stands at a mirror wearing a huge bright red hat with a feather; Nika holds up a simple blue hat next to it and nods at the blue one; Leila tilts her head, rubs her chin and wobbles her flat hand, unconvinced",
+  "show": [
+   "Leila at a mirror wearing a big red hat with a feather",
+   "Nika holding up a simple blue hat and nodding at it",
+   "Leila tilting her head, hand on chin, wobbling her other hand"
+  ],
+  "hook": "the two hats side by side: big red feathered one on Leila, simple blue one in Nika's hand",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price tags",
+   "shop sign"
+  ],
+  "cast": [
+   "nika",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "This one is better than the other",
+    "id": "c_this_one_is_better_than_the_other"
+   },
+   {
+    "by": "leila",
+    "text": "I'm not sure about that",
+    "id": "c_im_not_sure_about_that"
+   }
+  ],
+  "reply_show": "Nika's comparison is the blue hat held up beside the red one with a firm nod; Leila's doubt is her tilted head, hand on chin and wobbling flat hand"
  }
 }
