@@ -11149,15 +11149,15 @@
  "c_this_is_the_most_expensive_restaurant_in_town": {
   "kind": "scene",
   "idea": "a very fancy, very pricey restaurant: more expensive than any other in the town",
-  "moment": "In an elegant restaurant with chandeliers and white tablecloths, a waiter in a black suit places a huge white plate holding one tiny piece of food with a gold flake; Omid, sitting at the table, peeks at the open menu with wide eyes and a nervous grin, tugging his collar; Zara beside him looks around at the chandeliers, impressed",
+  "moment": "In an elegant restaurant with chandeliers and white tablecloths, a waiter in a black suit places a huge white plate holding one tiny piece of food with a gold flake; Zara, sitting at the table, looks around at the chandeliers and leans toward Omid, impressed, telling him; Omid, beside her, peeks at the open menu with wide eyes and a nervous grin and holds a thin, almost empty open wallet in his other hand",
   "show": [
    "chandeliers and white tablecloths",
    "waiter in a black suit",
    "huge plate with one tiny fancy bite",
-   "Omid peeking at the menu, wide-eyed, tugging his collar",
-   "Zara impressed by the room"
+   "Zara impressed, leaning toward Omid",
+   "Omid wide-eyed over the open menu, holding a thin almost empty wallet"
   ],
-  "hook": "Omid's shocked wide eyes over the open menu next to the tiny bite on the huge plate",
+  "hook": "Omid's shocked wide eyes over the open menu while he peeks into his nearly empty wallet",
   "avoid": [
    "text",
    "letters",
@@ -11170,9 +11170,28 @@
    "money signs"
   ],
   "cast": [
-   "omid",
-   "zara"
-  ]
+   "zara",
+   "omid"
+  ],
+  "reply": "Oh no, my wallet!",
+  "reply_show": "Omid answers with a nervous grin, wide eyes on the menu and his thin, almost empty wallet open in his hand",
+  "reply_tr": {
+   "nl": "O nee, mijn portemonnee!",
+   "de": "Oh nein, mein Geldbeutel!",
+   "fr": "Oh non, mon portefeuille !",
+   "es": "¡Ay no, mi cartera!",
+   "it": "Oh no, il mio portafoglio!",
+   "pt": "Ai não, a minha carteira!",
+   "tr": "Eyvah, cüzdanım!",
+   "pl": "O nie, mój portfel!",
+   "uk": "Ой ні, мій гаманець!",
+   "ar": "يا إلهي، محفظتي!",
+   "fa": "وای، کیف پولم!",
+   "hi": "अरे नहीं, मेरा बटुआ!",
+   "zh": "哎呀，我的钱包！",
+   "ja": "ああ、私のお財布が！",
+   "ko": "아이고, 내 지갑!"
+  }
  },
  "c_she_bought_a_new_phone_yesterday": {
   "kind": "scene",
