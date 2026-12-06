@@ -10909,5 +10909,409 @@
    "leila",
    "pepper"
   ]
+ },
+ "c_i_work_from_home": {
+  "kind": "scene",
+  "idea": "a woman does her job at home instead of going to an office",
+  "moment": "On a weekday morning Leila sits at the kitchen table in a cosy home, working on a laptop with a headset on, a coffee mug beside her; she wears a neat turquoise top but fluffy slippers under the table; Pepper the orange cat lies stretched out next to the laptop; through the window her bike stands unused against the garden fence",
+  "show": [
+   "Leila working at a laptop on the kitchen table",
+   "headset and coffee mug",
+   "fluffy slippers under the table",
+   "Pepper the cat lying next to the laptop",
+   "home kitchen background"
+  ],
+  "hook": "the neat work top above the table and the fluffy home slippers below it, with the cat on the desk",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "screen content",
+   "office building",
+   "colleagues in the room",
+   "clock"
+  ],
+  "cast": [
+   "leila",
+   "pepper"
+  ]
+ },
+ "c_im_off_tomorrow": {
+  "kind": "scene",
+  "idea": "a father tells his son he does not have to work tomorrow, so they can go to the beach; the boy is thrilled",
+  "moment": "In the evening at home Sam happily closes his laptop with one hand and with the other hand holds up a colourful beach ball and a bucket and spade; his work bag hangs on a hook; Timo jumps in the air in front of him with both arms up and a huge smile",
+  "show": [
+   "Sam closing his laptop, smiling",
+   "Sam holding up a beach ball and a bucket and spade",
+   "work bag hung on a hook",
+   "Timo jumping with arms up"
+  ],
+  "hook": "the laptop being shut while the beach ball is held up",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "calendar numbers",
+   "clock",
+   "screen content",
+   "beach background"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I'm off tomorrow.",
+    "id": "c_im_off_tomorrow"
+   },
+   {
+    "by": "sam",
+    "text": "Let's go to the beach!",
+    "tr": {
+     "nl": "Laten we naar het strand gaan!",
+     "de": "Lass uns an den Strand gehen!",
+     "fr": "Allons à la plage !",
+     "es": "¡Vamos a la playa!",
+     "it": "Andiamo al mare!",
+     "pt": "Vamos à praia!",
+     "tr": "Hadi plaja gidelim!",
+     "pl": "Chodźmy na plażę!",
+     "uk": "Ходімо на пляж!",
+     "ar": "هيا نذهب إلى الشاطئ!",
+     "fa": "بریم ساحل!",
+     "hi": "चलो समुद्र तट चलते हैं!",
+     "zh": "我们去海滩吧！",
+     "ja": "海に行こう！",
+     "ko": "바닷가에 가자!"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "I can't wait!",
+    "id": "c_i_cant_wait"
+   }
+  ],
+  "reply_show": "'I'm off tomorrow' is Sam happily shutting his laptop next to the hung-up work bag; 'beach' is the beach ball and bucket he holds up; Timo's 'I can't wait' is his excited jump with both arms up"
+ },
+ "c_she_is_the_tallest_in_her_class": {
+  "kind": "scene",
+  "idea": "one girl is taller than every other child in her class",
+  "moment": "In a school yard a class of about six 14-year-olds stands in a row for the class photo, lined up from shortest to tallest; Rona stands at the end of the row, clearly a head taller than everyone, smiling a bit shyly; a photographer kneels in front with a camera",
+  "show": [
+   "a row of six classmates of the same age, getting taller",
+   "Rona at the end, a head taller than all the others",
+   "a photographer with a camera in front",
+   "school yard background"
+  ],
+  "hook": "Rona's head sticking up clearly above the whole row of classmates",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "height chart",
+   "measuring tape",
+   "adults in the row",
+   "school name"
+  ],
+  "cast": [
+   "rona"
+  ]
+ },
+ "c_see_you_around": {
+  "kind": "scene",
+  "idea": "two young people casually say goodbye after a chat, without a fixed plan to meet again",
+  "moment": "Outside a university building on a sunny afternoon, Adam walks away with his backpack on one shoulder, turning back and giving a relaxed two-finger wave; Nika, holding a coffee cup and a stack of books, waves back with a friendly smile; other students walk around in the background",
+  "show": [
+   "Adam walking away, turning back with a relaxed wave",
+   "Nika with coffee and books waving back",
+   "students in the background",
+   "university building"
+  ],
+  "hook": "Adam's relaxed over-the-shoulder wave as he walks off",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "signs",
+   "clock",
+   "phone"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Yeah, see you!",
+  "reply_show": "Nika waves back with her free hand and a friendly smile",
+  "reply_tr": {
+   "nl": "Ja, doei!",
+   "de": "Ja, bis dann!",
+   "fr": "Ouais, à plus !",
+   "es": "¡Sí, nos vemos!",
+   "it": "Sì, ci vediamo!",
+   "pt": "Sim, até mais!",
+   "tr": "Evet, görüşürüz!",
+   "pl": "Jasne, na razie!",
+   "uk": "Так, бувай!",
+   "ar": "أكيد، أراك لاحقًا!",
+   "fa": "آره، می‌بینمت!",
+   "hi": "हाँ, फिर मिलेंगे!",
+   "zh": "好，回见！",
+   "ja": "うん、またね！",
+   "ko": "응, 또 봐!"
+  }
+ },
+ "c_my_car_is_faster_than_yours": {
+  "kind": "scene",
+  "idea": "a boy says his toy car is faster than his sister's; she protests and wants to race again",
+  "moment": "On a wooden floor in a living room, two toy cars race along a simple tape-line track: Timo's red toy car is far ahead at the finish; Timo kneels there with both fists up, grinning proudly; his little sister Mia, kneeling behind her slow yellow toy car, frowns with one hand on her hip and points back to the start line with the other",
+  "show": [
+   "two toy cars on the floor, a red one far ahead of a yellow one",
+   "Timo kneeling, fists up, proud grin",
+   "Mia frowning, hands on hips",
+   "a simple tape line on the floor as a track"
+  ],
+  "hook": "the red toy car far in front of the yellow one at the finish",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "numbers on cars",
+   "real cars",
+   "flags with writing"
+  ],
+  "cast": [
+   "timo",
+   "mia"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "My car is faster than yours!",
+    "id": "c_my_car_is_faster_than_yours"
+   },
+   {
+    "by": "mia",
+    "text": "No way!",
+    "tr": {
+     "nl": "Echt niet!",
+     "de": "Niemals!",
+     "fr": "Pas du tout !",
+     "es": "¡Qué va!",
+     "it": "Ma va'!",
+     "pt": "Nem pensar!",
+     "tr": "Hiç de değil!",
+     "pl": "Nie ma mowy!",
+     "uk": "Та ні!",
+     "ar": "مستحيل!",
+     "fa": "عمراً!",
+     "hi": "बिल्कुल नहीं!",
+     "zh": "才不是！",
+     "ja": "そんなことない！",
+     "ko": "말도 안 돼!"
+    }
+   },
+   {
+    "by": "mia",
+    "text": "Let's race again!",
+    "tr": {
+     "nl": "Nog een keer racen!",
+     "de": "Noch ein Rennen!",
+     "fr": "On refait la course !",
+     "es": "¡Otra carrera!",
+     "it": "Rifacciamo la gara!",
+     "pt": "Vamos correr de novo!",
+     "tr": "Bir daha yarışalım!",
+     "pl": "Jeszcze raz wyścig!",
+     "uk": "Давай ще раз наввипередки!",
+     "ar": "لنتسابق مرة أخرى!",
+     "fa": "دوباره مسابقه بدیم!",
+     "hi": "चलो फिर से रेस करते हैं!",
+     "zh": "再比一次！",
+     "ja": "もう一回競争しよう！",
+     "ko": "한 번 더 경주하자!"
+    }
+   }
+  ],
+  "reply_show": "Timo's boast is his proud fists-up grin next to the red car far ahead; Mia's 'No way!' is her frown with hands on hips; 'race again' is her pointing back to the start of the track"
+ },
+ "c_this_is_the_most_expensive_restaurant_in_town": {
+  "kind": "scene",
+  "idea": "a very fancy, very pricey restaurant: more expensive than any other in the town",
+  "moment": "In an elegant restaurant with chandeliers and white tablecloths, a waiter in a black suit places a huge white plate holding one tiny piece of food with a gold flake; Omid, sitting at the table, peeks at the open menu with wide eyes and a nervous grin, tugging his collar; Zara beside him looks around at the chandeliers, impressed",
+  "show": [
+   "chandeliers and white tablecloths",
+   "waiter in a black suit",
+   "huge plate with one tiny fancy bite",
+   "Omid peeking at the menu, wide-eyed, tugging his collar",
+   "Zara impressed by the room"
+  ],
+  "hook": "Omid's shocked wide eyes over the open menu next to the tiny bite on the huge plate",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "prices",
+   "writing on the menu",
+   "restaurant name",
+   "money signs"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ]
+ },
+ "c_she_bought_a_new_phone_yesterday": {
+  "kind": "scene",
+  "idea": "a girl got a new phone the day before and is still excited about it",
+  "moment": "In her room Nika sits on the bed proudly holding up a shiny new phone with both hands; next to her lie the opened phone box, a shopping bag from the day before and her old phone with a cracked screen; her face is bright with joy",
+  "show": [
+   "Nika holding up a shiny new phone",
+   "opened phone box and a shopping bag on the bed",
+   "an old phone with a cracked screen next to her",
+   "happy face"
+  ],
+  "hook": "the shiny new phone held up next to the old cracked one",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "screen content",
+   "brand logos",
+   "price tags"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_if_it_rains_we_will_stay_at_home": {
+  "kind": "scene",
+  "idea": "a mother says the family will stay at home if it rains; her son agrees and suggests a board game",
+  "moment": "In a hallway Leila looks out of the window at dark rain clouds gathering over the garden, holding a picnic basket that she is about to put down; Timo stands beside her already holding a board game box against his chest, nodding with a big grin",
+  "show": [
+   "window with dark rain clouds and first raindrops",
+   "Leila holding a picnic basket, looking at the clouds",
+   "Timo holding a board game box, smiling and nodding"
+  ],
+  "hook": "the picnic basket being put down while the boy holds up the board game, under the rain clouds",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing on the game box",
+   "umbrella in use",
+   "weather app"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "If it rains, we will stay at home.",
+    "id": "c_if_it_rains_we_will_stay_at_home"
+   },
+   {
+    "by": "timo",
+    "text": "Okay! Let's play a game.",
+    "tr": {
+     "nl": "Oké! Laten we een spelletje doen.",
+     "de": "Okay! Lass uns ein Spiel spielen.",
+     "fr": "D'accord ! On joue à un jeu.",
+     "es": "¡Vale! Juguemos a un juego.",
+     "it": "Va bene! Facciamo un gioco.",
+     "pt": "Tá! Vamos jogar um jogo.",
+     "tr": "Tamam! Hadi oyun oynayalım.",
+     "pl": "Dobra! Zagrajmy w grę.",
+     "uk": "Добре! Давай пограємо в гру.",
+     "ar": "حسنًا! لنلعب لعبة.",
+     "fa": "باشه! بیا بازی کنیم.",
+     "hi": "ठीक है! चलो एक खेल खेलते हैं।",
+     "zh": "好！我们来玩游戏吧。",
+     "ja": "いいよ！ゲームしよう。",
+     "ko": "좋아! 게임하자."
+    }
+   }
+  ],
+  "reply_show": "Leila's 'if it rains' is her look at the dark rain clouds with the picnic basket going down; Timo's answer is the board game box he holds up with a nod"
+ },
+ "c_if_i_have_time_ill_call_you": {
+  "kind": "scene",
+  "idea": "a busy son leaving his parents' house promises to call if he has time; his mother tells him not to work too late",
+  "moment": "At the front door of a cosy house in the evening, Sam steps out in a hurry with a laptop bag over his shoulder and makes a phone gesture at his ear (thumb and little finger out) while looking back; Rosa stands in the doorway in her cardigan, wagging a finger kindly with a caring smile; Yusuf waves from behind her",
+  "show": [
+   "Sam leaving with a laptop bag, phone gesture at his ear",
+   "Rosa in the doorway wagging a finger kindly",
+   "Yusuf waving behind her",
+   "evening light at the front door"
+  ],
+  "hook": "Sam's phone gesture as he hurries off with his work bag",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "clock",
+   "phone screen",
+   "house number"
+  ],
+  "cast": [
+   "sam",
+   "rosa",
+   "yusuf"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "If I have time, I'll call you.",
+    "id": "c_if_i_have_time_ill_call_you"
+   },
+   {
+    "by": "rosa",
+    "text": "Don't work too late!",
+    "id": "c_dont_work_too_late"
+   },
+   {
+    "by": "sam",
+    "text": "I won't, Mum!",
+    "tr": {
+     "nl": "Doe ik niet, mam!",
+     "de": "Mach ich nicht, Mama!",
+     "fr": "Promis, maman !",
+     "es": "¡Que no, mamá!",
+     "it": "Non lo farò, mamma!",
+     "pt": "Pode deixar, mãe!",
+     "tr": "Çalışmam anne!",
+     "pl": "Nie będę, mamo!",
+     "uk": "Не буду, мамо!",
+     "ar": "لن أفعل يا أمي!",
+     "fa": "نه مامان، قول می‌دم!",
+     "hi": "नहीं करूँगा, माँ!",
+     "zh": "不会的，妈！",
+     "ja": "しないよ、母さん！",
+     "ko": "안 그럴게요, 엄마!"
+    }
+   }
+  ],
+  "reply_show": "Sam's 'I'll call you' is his phone gesture while hurrying with the laptop bag; Rosa's 'don't work too late' is her kind finger-wag at the laptop bag; Sam's 'I won't' is his reassuring smile back at her"
  }
 }
