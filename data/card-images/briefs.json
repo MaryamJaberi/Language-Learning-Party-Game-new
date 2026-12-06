@@ -9007,5 +9007,431 @@
    "ja": "心配しないで。手伝いますよ。",
    "ko": "걱정 마세요. 제가 도와드릴게요."
   }
+ },
+ "c_a_table_for_two_please": {
+  "kind": "scene",
+  "idea": "a couple arrives at a restaurant door and asks for a table for two, the waiter leads them to a small table set for two, and the woman asks to see the menu",
+  "moment": "At the entrance of a cosy restaurant Sam holds up two fingers while holding Leila's hand; Omid the waiter in a black apron sweeps his arm toward a small empty table with exactly two chairs and two plates by the window; Leila, already looking at the folded menus tucked under Omid's arm, reaches out her hand toward them",
+  "show": [
+   "Sam holding up two fingers at the restaurant door",
+   "Leila next to him reaching toward the menus",
+   "Omid in a black waiter's apron with an inviting arm gesture toward the table",
+   "a small table with exactly two chairs and two plates",
+   "folded menus under Omid's arm"
+  ],
+  "hook": "Sam's two fingers matching the one table with exactly two chairs, and Leila's hand reaching for the menus",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "food on plates",
+   "bill",
+   "other guests at the table"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "A table for two, please.",
+    "id": "c_a_table_for_two_please"
+   },
+   {
+    "by": "omid",
+    "text": "Of course. This way, please.",
+    "tr": {
+     "nl": "Natuurlijk. Deze kant op, alstublieft.",
+     "de": "Natürlich. Hier entlang, bitte.",
+     "fr": "Bien sûr. Par ici, s'il vous plaît.",
+     "es": "Claro. Por aquí, por favor.",
+     "it": "Certo. Da questa parte, prego.",
+     "pt": "Claro. Por aqui, por favor.",
+     "tr": "Tabii. Bu taraftan, lütfen.",
+     "pl": "Oczywiście. Proszę tędy.",
+     "uk": "Звісно. Сюди, будь ласка.",
+     "ar": "بالطبع. من هنا، تفضلوا.",
+     "fa": "حتماً. از این طرف، بفرمایید.",
+     "hi": "ज़रूर। इधर आइए।",
+     "zh": "当然。这边请。",
+     "ja": "かしこまりました。こちらへどうぞ。",
+     "ko": "물론이죠. 이쪽으로 오세요."
+    }
+   },
+   {
+    "by": "leila",
+    "text": "Could I see the menu, please?",
+    "id": "c_could_i_see_the_menu_please"
+   }
+  ],
+  "reply_show": "Sam's request is his two fingers at the door; Omid's answer is his welcoming arm sweeping toward the table for two; Leila's question is her open hand reaching toward the menus under his arm"
+ },
+ "c_could_we_get_the_bill_please": {
+  "kind": "scene",
+  "idea": "after dinner an old couple asks for the bill, the waiter brings it, the grandmother asks if she can pay by card, and the waiter says yes and holds out the card machine",
+  "moment": "At a restaurant table with empty plates Yusuf makes the little air-writing gesture to ask for the bill; Adam the waiter puts a small closed bill folder on the table and at the same time holds out a card payment machine; Rosa holds up her blue bank card with a questioning look and Adam nods with a smile",
+  "show": [
+   "empty plates and glasses after dinner",
+   "Yusuf making the air-writing 'bill' gesture",
+   "Adam in waiter's apron putting a small closed bill folder on the table",
+   "Adam holding out a card payment machine",
+   "Rosa holding up a blue bank card, eyebrows raised",
+   "Adam nodding"
+  ],
+  "hook": "Rosa's raised bank card meeting the card machine Adam holds out, next to the bill folder",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "cash",
+   "banknotes",
+   "coins",
+   "food on plates",
+   "receipt with writing"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "yusuf",
+    "text": "Could we get the bill, please?",
+    "id": "c_could_we_get_the_bill_please"
+   },
+   {
+    "by": "adam",
+    "text": "Here you are.",
+    "tr": {
+     "nl": "Alstublieft.",
+     "de": "Bitte schön.",
+     "fr": "Voilà.",
+     "es": "Aquí tiene.",
+     "it": "Ecco a voi.",
+     "pt": "Aqui está.",
+     "tr": "Buyurun.",
+     "pl": "Proszę bardzo.",
+     "uk": "Ось, будь ласка.",
+     "ar": "تفضلوا.",
+     "fa": "بفرمایید.",
+     "hi": "यह लीजिए।",
+     "zh": "给您。",
+     "ja": "こちらです。",
+     "ko": "여기 있습니다."
+    }
+   },
+   {
+    "by": "rosa",
+    "text": "Do you take credit cards?",
+    "id": "c_do_you_take_credit_cards"
+   },
+   {
+    "by": "adam",
+    "text": "Yes, of course.",
+    "tr": {
+     "nl": "Ja, natuurlijk.",
+     "de": "Ja, natürlich.",
+     "fr": "Oui, bien sûr.",
+     "es": "Sí, claro.",
+     "it": "Sì, certo.",
+     "pt": "Sim, claro.",
+     "tr": "Evet, tabii.",
+     "pl": "Tak, oczywiście.",
+     "uk": "Так, звісно.",
+     "ar": "نعم، بالطبع.",
+     "fa": "بله، حتماً.",
+     "hi": "हाँ, ज़रूर।",
+     "zh": "可以，当然。",
+     "ja": "はい、もちろんです。",
+     "ko": "네, 물론이죠."
+    }
+   }
+  ],
+  "reply_show": "Yusuf's request is his air-writing gesture over the empty plates; Adam's 'here you are' is the bill folder he puts down; Rosa's question is her raised bank card and questioning face; Adam's yes is his nod and the card machine he holds out to her"
+ },
+ "c_how_much_is_this_jacket": {
+  "kind": "scene",
+  "idea": "in a clothes shop a woman holds up a jacket she likes and asks the price, and the shop assistant scans its hidden tag to check",
+  "moment": "In a small clothes shop Zara holds a bright turquoise jacket up against herself in front of a mirror, turning the empty sleeve over to look for the price tag with a curious face; Nika the shop assistant steps closer with a handheld price scanner and points it at the tag on the sleeve",
+  "show": [
+   "Zara holding a turquoise jacket against herself, searching the sleeve for the price",
+   "a small blank tag on the jacket sleeve",
+   "Nika as shop assistant with a handheld scanner aimed at the tag",
+   "a clothes rack behind them"
+  ],
+  "hook": "the tag on the jacket sleeve that Zara looks for and Nika scans",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price written on the tag",
+   "cash register",
+   "shopping bags full"
+  ],
+  "cast": [
+   "zara",
+   "nika"
+  ],
+  "reply": "Let me check.",
+  "reply_show": "Nika steps in with a handheld price scanner and points it at the tag on the jacket sleeve",
+  "reply_tr": {
+   "nl": "Even kijken.",
+   "de": "Ich schaue mal nach.",
+   "fr": "Je vais vérifier.",
+   "es": "Déjame ver.",
+   "it": "Controllo subito.",
+   "pt": "Deixe-me ver.",
+   "tr": "Bir bakayım.",
+   "pl": "Sprawdzę.",
+   "uk": "Зараз перевірю.",
+   "ar": "دعيني أتحقق.",
+   "fa": "بذارید ببینم.",
+   "hi": "मैं देखती हूँ।",
+   "zh": "我查一下。",
+   "ja": "確認しますね。",
+   "ko": "확인해 볼게요."
+  }
+ },
+ "c_how_much_does_this_cost": {
+  "kind": "scene",
+  "idea": "at an outdoor market a girl holds up a pineapple and asks the price, and the seller shows that it costs two euros",
+  "moment": "At a fruit stall at an outdoor market Mia lifts a big pineapple with both hands and looks at the seller with a questioning face; Omid the market seller behind the stall holds up two fingers and with his other hand shows two shiny coins in his open palm",
+  "show": [
+   "Mia lifting a pineapple with a questioning face",
+   "Omid behind a fruit stall holding up two fingers",
+   "two coins in Omid's open palm",
+   "crates of fruit on the stall"
+  ],
+  "hook": "Omid's two fingers and two coins answering the pineapple Mia lifts",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price signs",
+   "banknotes",
+   "cash register",
+   "scale with numbers"
+  ],
+  "cast": [
+   "mia",
+   "omid"
+  ],
+  "reply": "Two euros.",
+  "reply_show": "Omid holds up two fingers and shows two shiny coins in his other open palm",
+  "reply_tr": {
+   "nl": "Twee euro.",
+   "de": "Zwei Euro.",
+   "fr": "Deux euros.",
+   "es": "Dos euros.",
+   "it": "Due euro.",
+   "pt": "Dois euros.",
+   "tr": "İki avro.",
+   "pl": "Dwa euro.",
+   "uk": "Два євро.",
+   "ar": "يوروان.",
+   "fa": "دو یورو.",
+   "hi": "दो यूरो।",
+   "zh": "两欧元。",
+   "ja": "2ユーロです。",
+   "ko": "2유로예요."
+  }
+ },
+ "c_wheres_the_restroom": {
+  "kind": "scene",
+  "idea": "a boy in a café urgently needs the toilet and asks where it is, and the waitress points him to the door on the left",
+  "moment": "In a café Timo stands by the counter crossing his legs and shifting from foot to foot with an urgent face; Zara the waitress behind the counter points with her whole arm to a door on the left that has a simple toilet pictogram of a stick figure",
+  "show": [
+   "Timo crossing his legs with an urgent face",
+   "Zara the waitress pointing to the left",
+   "a door on the left with a simple stick-figure toilet pictogram"
+  ],
+  "hook": "Timo's crossed legs and the toilet-pictogram door Zara points to",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "toilet bowl",
+   "bathroom interior",
+   "other customers in focus"
+  ],
+  "cast": [
+   "timo",
+   "zara"
+  ],
+  "reply": "It's over there, on the left.",
+  "reply_show": "Zara points with her whole arm to the door on the left with the stick-figure toilet pictogram",
+  "reply_tr": {
+   "nl": "Daar, aan de linkerkant.",
+   "de": "Dort drüben, links.",
+   "fr": "Là-bas, à gauche.",
+   "es": "Allí, a la izquierda.",
+   "it": "È laggiù, a sinistra.",
+   "pt": "É ali, à esquerda.",
+   "tr": "Şurada, solda.",
+   "pl": "Tam, po lewej.",
+   "uk": "Он там, ліворуч.",
+   "ar": "هناك، على اليسار.",
+   "fa": "اون‌جاست، سمت چپ.",
+   "hi": "वहाँ है, बाईं तरफ़।",
+   "zh": "在那边，左边。",
+   "ja": "あちらの左側です。",
+   "ko": "저쪽 왼쪽에 있어요."
+  }
+ },
+ "c_i_have_an_appointment_at_three": {
+  "kind": "scene",
+  "idea": "a grandfather arrives at the doctor's reception and says he has an appointment at three o'clock, and the receptionist invites him to sit down",
+  "moment": "At a doctor's reception desk Yusuf points up at a big round wall clock whose hands show exactly three o'clock; Leila the receptionist in a light blue uniform smiles and gestures with an open hand toward a row of waiting-room chairs",
+  "show": [
+   "Yusuf at the reception desk pointing at the wall clock",
+   "a big round wall clock without numbers, short hand at three and long hand at twelve",
+   "Leila as receptionist gesturing to the waiting chairs",
+   "a row of empty waiting-room chairs"
+  ],
+  "hook": "the wall clock at exactly three o'clock that Yusuf points to",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "numbers on the clock",
+   "digital clock",
+   "medical instruments",
+   "injury"
+  ],
+  "cast": [
+   "yusuf",
+   "leila"
+  ],
+  "reply": "Please take a seat.",
+  "reply_show": "Leila smiles and gestures with an open hand toward the row of waiting-room chairs",
+  "reply_tr": {
+   "nl": "Neemt u alstublieft plaats.",
+   "de": "Bitte nehmen Sie Platz.",
+   "fr": "Asseyez-vous, s'il vous plaît.",
+   "es": "Siéntese, por favor.",
+   "it": "Si accomodi, prego.",
+   "pt": "Sente-se, por favor.",
+   "tr": "Lütfen oturun.",
+   "pl": "Proszę usiąść.",
+   "uk": "Сідайте, будь ласка.",
+   "ar": "تفضل بالجلوس.",
+   "fa": "لطفاً بنشینید.",
+   "hi": "कृपया बैठिए।",
+   "zh": "请坐。",
+   "ja": "どうぞおかけください。",
+   "ko": "앉으세요."
+  }
+ },
+ "c_what_are_you_doing_this_evening": {
+  "kind": "scene",
+  "idea": "after school one girl asks her friend about her plans for tonight, and the friend answers she is visiting her grandma",
+  "moment": "At the school gate in the afternoon Rona leans toward Mia with a curious face and points to the sky where the sun is going down; Mia smiles and above her a thought cloud shows her in the evening under a moon hugging grandma Rosa at Rosa's front door",
+  "show": [
+   "Rona with a curious face pointing to the setting sun",
+   "Mia smiling with her school backpack",
+   "thought cloud: Mia hugging Rosa at a front door under a moon"
+  ],
+  "hook": "Mia's thought cloud of the evening with the moon and grandma's hug",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "clock",
+   "calendar",
+   "phone screen"
+  ],
+  "cast": [
+   "rona",
+   "mia",
+   "rosa"
+  ],
+  "reply": "I'm visiting my grandma.",
+  "reply_show": "above Mia a thought cloud shows her hugging grandma Rosa at her front door under a moon",
+  "reply_tr": {
+   "nl": "Ik ga bij mijn oma op bezoek.",
+   "de": "Ich besuche meine Oma.",
+   "fr": "Je rends visite à ma grand-mère.",
+   "es": "Voy a visitar a mi abuela.",
+   "it": "Vado a trovare mia nonna.",
+   "pt": "Vou visitar a minha avó.",
+   "tr": "Büyükannemi ziyaret ediyorum.",
+   "pl": "Odwiedzam babcię.",
+   "uk": "Я йду в гості до бабусі.",
+   "ar": "سأزور جدتي.",
+   "fa": "می‌رم خونهٔ مادربزرگم.",
+   "hi": "मैं अपनी दादी से मिलने जा रही हूँ।",
+   "zh": "我要去看奶奶。",
+   "ja": "おばあちゃんの家に行くの。",
+   "ko": "할머니 댁에 가."
+  }
+ },
+ "c_sorry_i_didnt_catch_that_could_you_repeat_it": {
+  "kind": "scene",
+  "idea": "on a noisy train platform a man cannot hear what his friend just said and asks her to say it again",
+  "moment": "On a train platform a train rushes past in a blur of wind with Nika's hair and scarf blowing; Nika has just spoken with her mouth still open; Sam leans toward her cupping his hand behind his ear with an apologetic, confused face",
+  "show": [
+   "a train rushing past in a blur",
+   "Nika's hair and scarf blowing in the wind, mouth open mid-sentence",
+   "Sam leaning in with his hand cupped behind his ear, apologetic face"
+  ],
+  "hook": "Sam's hand cupped behind his ear while the loud train rushes past",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "sound marks",
+   "music notes",
+   "lightning lines",
+   "phone"
+  ],
+  "cast": [
+   "sam",
+   "nika"
+  ]
+ },
+ "c_green_salad": {
+  "kind": "object",
+  "idea": "a fresh green salad as a dish on the table",
+  "moment": "Leila places a big wooden bowl of fresh green salad on a family dinner table: crisp lettuce leaves, cucumber slices, green pepper and a few herbs, with salad servers sticking out",
+  "show": [
+   "a big wooden bowl full of green salad",
+   "lettuce, cucumber slices, green pepper",
+   "wooden salad servers",
+   "Leila's hands setting the bowl down"
+  ],
+  "hook": "the bowl that is only green: lettuce, cucumber and green pepper",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "tomatoes",
+   "meat",
+   "dressing bottle with label",
+   "other dishes in focus"
+  ],
+  "cast": [
+   "leila"
+  ]
  }
 }
