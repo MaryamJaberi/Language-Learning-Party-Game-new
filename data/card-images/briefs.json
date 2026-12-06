@@ -11196,14 +11196,15 @@
  "c_she_bought_a_new_phone_yesterday": {
   "kind": "scene",
   "idea": "a girl got a new phone the day before and is still excited about it",
-  "moment": "In her room Nika sits on the bed proudly holding up a shiny new phone with both hands; next to her lie the opened phone box, a shopping bag from the day before and her old phone with a cracked screen; her face is bright with joy",
+  "moment": "At a cafe table Nika proudly holds up a shiny new phone with both hands, bright with joy; on the table lie the opened phone box, a shopping bag and her old phone with a cracked screen; Adam, sitting next to her, points at Nika's new phone and tells Rona, who has just arrived; Rona leans in with her hands clasped and an amazed smile, admiring the new phone",
   "show": [
    "Nika holding up a shiny new phone",
-   "opened phone box and a shopping bag on the bed",
-   "an old phone with a cracked screen next to her",
-   "happy face"
+   "opened phone box and a shopping bag on the table",
+   "old phone with a cracked screen on the table",
+   "Adam pointing at Nika's new phone while telling Rona",
+   "Rona leaning in, admiring the phone"
   ],
-  "hook": "the shiny new phone held up next to the old cracked one",
+  "hook": "the shiny new phone held up next to the old cracked one on the table",
   "avoid": [
    "text",
    "letters",
@@ -11215,8 +11216,29 @@
    "price tags"
   ],
   "cast": [
+   "adam",
+   "rona",
    "nika"
-  ]
+  ],
+  "reply": "Wow, it's beautiful!",
+  "reply_show": "Rona leans in toward the new phone with clasped hands and an amazed smile",
+  "reply_tr": {
+   "nl": "Wauw, hij is mooi!",
+   "de": "Wow, das ist schön!",
+   "fr": "Waouh, il est beau !",
+   "es": "¡Guau, es precioso!",
+   "it": "Wow, è bellissimo!",
+   "pt": "Uau, é lindo!",
+   "tr": "Vay, çok güzel!",
+   "pl": "Wow, jest piękny!",
+   "uk": "Ого, який гарний!",
+   "ar": "واو، إنه جميل!",
+   "fa": "وای، چه قشنگه!",
+   "hi": "वाह, यह बहुत सुंदर है!",
+   "zh": "哇，真漂亮！",
+   "ja": "わあ、きれいだね！",
+   "ko": "와, 예쁘다!"
+  }
  },
  "c_if_it_rains_we_will_stay_at_home": {
   "kind": "scene",
