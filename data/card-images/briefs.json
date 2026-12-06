@@ -11149,15 +11149,15 @@
  "c_this_is_the_most_expensive_restaurant_in_town": {
   "kind": "scene",
   "idea": "a very fancy, very pricey restaurant: more expensive than any other in the town",
-  "moment": "In an elegant restaurant with chandeliers and white tablecloths, a waiter in a black suit places a huge white plate holding one tiny piece of food with a gold flake; Omid, sitting at the table, peeks at the open menu with wide eyes and a nervous grin, tugging his collar; Zara beside him looks around at the chandeliers, impressed",
+  "moment": "In an elegant restaurant with chandeliers and white tablecloths, a waiter in a black suit places a huge white plate holding one tiny piece of food with a gold flake; Zara, sitting at the table, looks around at the chandeliers and leans toward Omid, impressed, telling him; Omid, beside her, peeks at the open menu with wide eyes and a nervous grin and holds a thin, almost empty open wallet in his other hand",
   "show": [
    "chandeliers and white tablecloths",
    "waiter in a black suit",
    "huge plate with one tiny fancy bite",
-   "Omid peeking at the menu, wide-eyed, tugging his collar",
-   "Zara impressed by the room"
+   "Zara impressed, leaning toward Omid",
+   "Omid wide-eyed over the open menu, holding a thin almost empty wallet"
   ],
-  "hook": "Omid's shocked wide eyes over the open menu next to the tiny bite on the huge plate",
+  "hook": "Omid's shocked wide eyes over the open menu while he peeks into his nearly empty wallet",
   "avoid": [
    "text",
    "letters",
@@ -11170,21 +11170,41 @@
    "money signs"
   ],
   "cast": [
-   "omid",
-   "zara"
-  ]
+   "zara",
+   "omid"
+  ],
+  "reply": "Oh no, my wallet!",
+  "reply_show": "Omid answers with a nervous grin, wide eyes on the menu and his thin, almost empty wallet open in his hand",
+  "reply_tr": {
+   "nl": "O nee, mijn portemonnee!",
+   "de": "Oh nein, mein Geldbeutel!",
+   "fr": "Oh non, mon portefeuille !",
+   "es": "¡Ay no, mi cartera!",
+   "it": "Oh no, il mio portafoglio!",
+   "pt": "Ai não, a minha carteira!",
+   "tr": "Eyvah, cüzdanım!",
+   "pl": "O nie, mój portfel!",
+   "uk": "Ой ні, мій гаманець!",
+   "ar": "يا إلهي، محفظتي!",
+   "fa": "وای، کیف پولم!",
+   "hi": "अरे नहीं, मेरा बटुआ!",
+   "zh": "哎呀，我的钱包！",
+   "ja": "ああ、私のお財布が！",
+   "ko": "아이고, 내 지갑!"
+  }
  },
  "c_she_bought_a_new_phone_yesterday": {
   "kind": "scene",
   "idea": "a girl got a new phone the day before and is still excited about it",
-  "moment": "In her room Nika sits on the bed proudly holding up a shiny new phone with both hands; next to her lie the opened phone box, a shopping bag from the day before and her old phone with a cracked screen; her face is bright with joy",
+  "moment": "At a cafe table Nika proudly holds up a shiny new phone with both hands, bright with joy; on the table lie the opened phone box, a shopping bag and her old phone with a cracked screen; Adam, sitting next to her, points at Nika's new phone and tells Rona, who has just arrived; Rona leans in with her hands clasped and an amazed smile, admiring the new phone",
   "show": [
    "Nika holding up a shiny new phone",
-   "opened phone box and a shopping bag on the bed",
-   "an old phone with a cracked screen next to her",
-   "happy face"
+   "opened phone box and a shopping bag on the table",
+   "old phone with a cracked screen on the table",
+   "Adam pointing at Nika's new phone while telling Rona",
+   "Rona leaning in, admiring the phone"
   ],
-  "hook": "the shiny new phone held up next to the old cracked one",
+  "hook": "the shiny new phone held up next to the old cracked one on the table",
   "avoid": [
    "text",
    "letters",
@@ -11196,8 +11216,29 @@
    "price tags"
   ],
   "cast": [
+   "adam",
+   "rona",
    "nika"
-  ]
+  ],
+  "reply": "Wow, it's beautiful!",
+  "reply_show": "Rona leans in toward the new phone with clasped hands and an amazed smile",
+  "reply_tr": {
+   "nl": "Wauw, hij is mooi!",
+   "de": "Wow, das ist schön!",
+   "fr": "Waouh, il est beau !",
+   "es": "¡Guau, es precioso!",
+   "it": "Wow, è bellissimo!",
+   "pt": "Uau, é lindo!",
+   "tr": "Vay, çok güzel!",
+   "pl": "Wow, jest piękny!",
+   "uk": "Ого, який гарний!",
+   "ar": "واو، إنه جميل!",
+   "fa": "وای، چه قشنگه!",
+   "hi": "वाह, यह बहुत सुंदर है!",
+   "zh": "哇，真漂亮！",
+   "ja": "わあ、きれいだね！",
+   "ko": "와, 예쁘다!"
+  }
  },
  "c_if_it_rains_we_will_stay_at_home": {
   "kind": "scene",
@@ -11313,5 +11354,366 @@
    }
   ],
   "reply_show": "Sam's 'I'll call you' is his phone gesture while hurrying with the laptop bag; Rosa's 'don't work too late' is her kind finger-wag at the laptop bag; Sam's 'I won't' is his reassuring smile back at her"
+ },
+ "c_if_you_heat_water_it_boils": {
+  "kind": "scene",
+  "idea": "water that gets hot always starts to boil",
+  "moment": "In the kitchen Leila turns up the blue gas flame under a clear glass pot of water; big bubbles and steam rise, and Timo, standing on a step stool beside her, watches the bubbles with wide eyes",
+  "show": [
+   "blue gas flame under a clear glass pot",
+   "big bubbles and steam rising from the water",
+   "Leila's hand on the stove knob",
+   "Timo on a step stool watching closely"
+  ],
+  "hook": "the bubbles rising right above the blue flame, seen through the clear pot",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "tea bag",
+   "pasta",
+   "food in the pot"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ]
+ },
+ "c_i_usually_get_up_at_7_oclock": {
+  "kind": "scene",
+  "idea": "every normal morning she gets up at seven o'clock",
+  "moment": "Early morning sun in a bedroom: Mia sits up in bed stretching her arms, yawning; on the bedside table a round analogue alarm clock rings with its hands pointing at seven; through the window, the same small sun rising; her slippers wait neatly beside the bed as on every day",
+  "show": [
+   "Mia sitting up and stretching in bed",
+   "round alarm clock with hands at seven, no digits",
+   "morning sun at the window",
+   "slippers placed neatly by the bed"
+  ],
+  "hook": "the alarm clock hands at seven while she stretches, with slippers ready like every day",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the clock",
+   "digital clock",
+   "phone"
+  ],
+  "cast": [
+   "mia"
+  ]
+ },
+ "c_she_is_always_late_for_work": {
+  "kind": "scene",
+  "idea": "a colleague arrives late to work every day",
+  "moment": "In an office in the morning, Zara and Omid sit at their desks with coffee; through the glass door Nika rushes in out of breath, coat half on, hair messy, a croissant in her mouth; Zara tilts her head toward her with a knowing smile to Omid, and Omid rolls his eyes and nods",
+  "show": [
+   "Nika rushing in with coat half on and croissant",
+   "Zara and Omid at desks, already working with coffee",
+   "Zara looking at Omid with a knowing smile",
+   "Omid nodding with rolled eyes"
+  ],
+  "hook": "the half-on coat and croissant in her mouth while the others already have half-empty coffee cups",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "clock",
+   "numbers on the wall"
+  ],
+  "cast": [
+   "zara",
+   "omid",
+   "nika"
+  ],
+  "reply": "Yes, every day!",
+  "reply_show": "Omid rolls his eyes and nods at Zara, smiling, as Nika rushes in",
+  "reply_tr": {
+   "nl": "Ja, elke dag!",
+   "de": "Ja, jeden Tag!",
+   "fr": "Oui, tous les jours !",
+   "es": "¡Sí, todos los días!",
+   "it": "Sì, ogni giorno!",
+   "pt": "Sim, todo dia!",
+   "tr": "Evet, her gün!",
+   "pl": "Tak, codziennie!",
+   "uk": "Так, щодня!",
+   "ar": "نعم، كل يوم!",
+   "fa": "آره، هر روز!",
+   "hi": "हाँ, हर दिन!",
+   "zh": "是啊，天天如此！",
+   "ja": "うん、毎日ね！",
+   "ko": "응, 매일!"
+  }
+ },
+ "c_im_looking_for_a_new_job": {
+  "kind": "scene",
+  "idea": "a young man is searching for a new job and plans to apply to several",
+  "moment": "At a kitchen table in a small flat, Adam sits with a laptop and a newspaper open on the job pages, circling ads with a red pen; three printed CVs and envelopes lie in a stack beside him; Nika leans over his shoulder holding two mugs of tea and gives him a thumbs-up",
+  "show": [
+   "Adam circling ads in a newspaper with a red pen",
+   "laptop open beside him",
+   "stack of three envelopes with CVs",
+   "Nika giving a thumbs-up, holding tea"
+  ],
+  "hook": "the red circles on the job ads next to the stack of envelopes ready to send",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable writing on the newspaper or CVs",
+   "company logos"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "I'm looking for a new job.",
+    "id": "c_im_looking_for_a_new_job"
+   },
+   {
+    "by": "nika",
+    "text": "Good luck!",
+    "tr": {
+     "nl": "Succes!",
+     "de": "Viel Glück!",
+     "fr": "Bonne chance !",
+     "es": "¡Buena suerte!",
+     "it": "Buona fortuna!",
+     "pt": "Boa sorte!",
+     "tr": "İyi şanslar!",
+     "pl": "Powodzenia!",
+     "uk": "Удачі!",
+     "ar": "حظاً موفقاً!",
+     "fa": "موفق باشی!",
+     "hi": "शुभकामनाएँ!",
+     "zh": "祝你好运！",
+     "ja": "がんばって！",
+     "ko": "행운을 빌어!"
+    }
+   },
+   {
+    "by": "adam",
+    "text": "I'll apply for a few jobs this week.",
+    "id": "c_ill_apply_for_a_few_jobs_this_week"
+   }
+  ],
+  "reply_show": "'looking for a new job' is Adam circling ads; Nika's 'good luck' is her thumbs-up; 'apply for a few jobs' is the stack of envelopes he pats with his hand"
+ },
+ "c_i_have_a_meeting_at_10": {
+  "kind": "scene",
+  "idea": "a father must leave for a meeting at ten",
+  "moment": "In the hallway in the morning, Sam in a shirt and tie points at his wristwatch with one hand while holding a laptop bag with the other, a little hurried; Leila hands him a travel mug of coffee and a sandwich with a smile",
+  "show": [
+   "Sam in shirt and tie pointing at his wristwatch",
+   "laptop bag",
+   "Leila handing him a travel mug and a sandwich"
+  ],
+  "hook": "Sam tapping his wristwatch on his way out with the laptop bag",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the watch",
+   "wall clock"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Take your coffee!",
+  "reply_show": "Leila holds out a travel mug of coffee and a wrapped sandwich to him",
+  "reply_tr": {
+   "nl": "Neem je koffie mee!",
+   "de": "Nimm deinen Kaffee mit!",
+   "fr": "Prends ton café !",
+   "es": "¡Llévate el café!",
+   "it": "Prendi il caffè!",
+   "pt": "Leva o seu café!",
+   "tr": "Kahveni al!",
+   "pl": "Weź kawę!",
+   "uk": "Візьми каву!",
+   "ar": "خذ قهوتك!",
+   "fa": "قهوه‌ت رو ببر!",
+   "hi": "अपनी कॉफ़ी ले लो!",
+   "zh": "带上你的咖啡！",
+   "ja": "コーヒー持っていって！",
+   "ko": "커피 가져가!"
+  }
+ },
+ "c_let_me_think_about_it": {
+  "kind": "scene",
+  "idea": "a customer does not decide yet and wants time to think",
+  "moment": "At a market stall full of colourful rugs, Rosa stands with her hand on her chin, head tilted, looking at a big blue rug the seller holds up; her purse is still closed in her other hand; Omid, the seller, smiles and makes a calm open-hand gesture",
+  "show": [
+   "Rosa with hand on chin, thinking",
+   "closed purse in her hand",
+   "Omid holding up a big blue rug",
+   "Omid's calm open-hand gesture"
+  ],
+  "hook": "the hand on her chin and the purse still closed",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price tags",
+   "money changing hands"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "reply": "Take your time.",
+  "reply_show": "Omid smiles patiently and lowers one open hand, as if saying 'no hurry'",
+  "reply_tr": {
+   "nl": "Neem de tijd.",
+   "de": "Lassen Sie sich Zeit.",
+   "fr": "Prenez votre temps.",
+   "es": "Tómese su tiempo.",
+   "it": "Faccia con calma.",
+   "pt": "Fique à vontade.",
+   "tr": "Acele etmeyin.",
+   "pl": "Proszę się nie spieszyć.",
+   "uk": "Не поспішайте.",
+   "ar": "خذي وقتك.",
+   "fa": "عجله نکنید.",
+   "hi": "आराम से सोचिए।",
+   "zh": "慢慢考虑。",
+   "ja": "ごゆっくりどうぞ。",
+   "ko": "천천히 생각하세요."
+  }
+ },
+ "c_i_prefer_to_stay_at_home": {
+  "kind": "scene",
+  "idea": "she would rather stay home than go out",
+  "moment": "In the evening Nika stands at the open front door in a jacket, pointing outside toward the street lights with an inviting gesture; Mia, on the sofa under a blanket with a book, a cup of tea and Pepper the orange cat on her lap, smiles and shakes her head gently, patting the sofa",
+  "show": [
+   "Nika at the open door in a jacket, inviting",
+   "Mia cosy on the sofa under a blanket with tea, book and Pepper",
+   "Mia gently shaking her head and patting the sofa"
+  ],
+  "hook": "the cosy blanket, tea and cat against the open door to the dark street",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "TV screen",
+   "phone"
+  ],
+  "cast": [
+   "mia",
+   "nika"
+  ],
+  "reply": "Okay, have a nice evening!",
+  "reply_show": "Nika smiles and waves goodbye from the doorway",
+  "reply_tr": {
+   "nl": "Oké, fijne avond!",
+   "de": "Okay, schönen Abend!",
+   "fr": "D'accord, bonne soirée !",
+   "es": "Vale, ¡que pases buena noche!",
+   "it": "Va bene, buona serata!",
+   "pt": "Tá bom, boa noite!",
+   "tr": "Tamam, iyi akşamlar!",
+   "pl": "Dobrze, miłego wieczoru!",
+   "uk": "Гаразд, гарного вечора!",
+   "ar": "حسناً، أمسية سعيدة!",
+   "fa": "باشه، شب خوش!",
+   "hi": "ठीक है, शाम अच्छी हो!",
+   "zh": "好吧，祝你晚上愉快！",
+   "ja": "わかった、いい夜をね！",
+   "ko": "알았어, 좋은 저녁 보내!"
+  }
+ },
+ "c_i_watched_a_great_film_last_night": {
+  "kind": "scene",
+  "idea": "he tells a friend about a great film he saw last night; she has already seen it",
+  "moment": "In a university cafe, Adam excitedly holds up a cinema ticket stub and acts out a scene with big arm gestures; Nika laughs and points at herself, holding up her own identical ticket stub from her bag",
+  "show": [
+   "Adam holding up a ticket stub, acting out an exciting scene",
+   "Nika holding up an identical ticket stub, pointing at herself",
+   "small popcorn box on the table"
+  ],
+  "hook": "the two identical ticket stubs held up side by side",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing or numbers on the tickets",
+   "film posters",
+   "screens"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "I watched a great film last night.",
+    "id": "c_i_watched_a_great_film_last_night"
+   },
+   {
+    "by": "nika",
+    "text": "I have already seen that film.",
+    "id": "c_i_have_already_seen_that_film"
+   }
+  ],
+  "reply_show": "Adam's great film is his excited acting-out with the ticket; Nika's 'already seen' is her identical old ticket and finger pointing at herself"
+ },
+ "c_what_time_did_you_arrive": {
+  "kind": "scene",
+  "idea": "grandmother asks what time they arrived; they came late because of traffic",
+  "moment": "At the front door of the grandparents' house in the evening, Rosa opens the door, glancing at her wristwatch with a curious look; Zara and Omid stand on the doorstep with a cake box, Zara pointing back over her shoulder at a long queue of cars with red brake lights on the street behind them, making an apologetic face",
+  "show": [
+   "Rosa at the door checking her wristwatch",
+   "Zara and Omid on the doorstep with a cake box",
+   "Zara pointing back at a traffic jam of cars with red lights"
+  ],
+  "hook": "the traffic jam behind them that Zara points at",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the watch",
+   "car number plates"
+  ],
+  "cast": [
+   "rosa",
+   "zara",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "What time did you arrive?",
+    "id": "c_what_time_did_you_arrive"
+   },
+   {
+    "by": "zara",
+    "text": "We arrived late because of the traffic.",
+    "id": "c_we_arrived_late_because_of_the_traffic"
+   }
+  ],
+  "reply_show": "Rosa's question is her look at her wristwatch; Zara's answer is her apologetic face and finger pointing back at the traffic jam"
  }
 }
