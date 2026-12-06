@@ -9856,5 +9856,328 @@
    }
   ],
   "reply_show": "Sam's and Omid's requests are their two hands raised at the same time; Nika's 'one moment' is her raised finger and the two bill folders on her tray"
+ },
+ "c_how_was_your_holiday": {
+  "kind": "scene",
+  "idea": "a friend back at work asks how the holiday was and the other answers that they stayed in a nice hotel by the sea",
+  "moment": "Monday morning at the office coffee machine Nika, holding a mug, asks with a curious smile; Rona, suntanned with sunglasses pushed up on her head, answers happily, and a big thought cloud above Rona shows a white hotel right on a sunny beach with blue sea and a palm tree",
+  "show": [
+   "Nika with a mug, curious smile, turned to Rona",
+   "Rona suntanned, sunglasses on her head, smiling and gesturing",
+   "thought cloud above Rona with a white hotel by a sunny beach and blue sea"
+  ],
+  "hook": "the thought cloud of the white hotel on the beach above the suntanned Rona at the office",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "hotel sign",
+   "suitcase labels"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "How was your holiday?",
+    "id": "c_how_was_your_holiday"
+   },
+   {
+    "by": "rona",
+    "text": "We stayed in a nice hotel by the sea",
+    "id": "c_we_stayed_in_a_nice_hotel_by_the_sea"
+   }
+  ],
+  "reply_show": "Nika's question is her curious look at the suntanned Rona; Rona's answer is the thought cloud with the hotel by the sea"
+ },
+ "c_what_do_you_think_about_this_idea": {
+  "kind": "scene",
+  "idea": "a man shows a drawing of his plan and asks two colleagues what they think; one says it is a good idea and the other agrees completely",
+  "moment": "At a meeting table Sam holds up a big drawing of a little park with trees and a playground and looks at the others with raised eyebrows; Zara gives a firm thumbs-up and smiles; Omid nods strongly and points at Zara as if to say yes, exactly",
+  "show": [
+   "Sam holding up a big drawing of a park with trees and a playground (no writing)",
+   "Sam's questioning face with raised eyebrows",
+   "Zara giving a thumbs-up",
+   "Omid nodding and pointing at Zara"
+  ],
+  "hook": "Sam's drawing held up high and the thumbs-up next to Omid's pointing nod",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "charts",
+   "graphs",
+   "screens",
+   "whiteboard writing"
+  ],
+  "cast": [
+   "sam",
+   "zara",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "What do you think about this idea?",
+    "id": "c_what_do_you_think_about_this_idea"
+   },
+   {
+    "by": "zara",
+    "text": "In my opinion, it's a good idea",
+    "id": "c_in_my_opinion_its_a_good_idea"
+   },
+   {
+    "by": "omid",
+    "text": "I completely agree with you",
+    "id": "c_i_completely_agree_with_you"
+   }
+  ],
+  "reply_show": "Sam's question is the drawing he holds up with raised eyebrows; Zara's opinion is her thumbs-up; Omid's agreement is his strong nod while pointing at Zara"
+ },
+ "c_it_will_probably_rain_tomorrow": {
+  "kind": "scene",
+  "idea": "in the evening a woman sees rain clouds in the forecast for tomorrow and her husband puts her umbrella by her bag",
+  "moment": "In the evening living room Rosa points at the TV, where the weather map shows a dark grey cloud with rain drops; Yusuf, at the front door, hangs a yellow umbrella on her handbag and raises a finger kindly",
+  "show": [
+   "Rosa pointing at the TV weather map with a grey rain cloud and drops",
+   "evening window with a moon",
+   "Yusuf hanging a yellow umbrella on Rosa's handbag by the door",
+   "Yusuf raising a reminding finger"
+  ],
+  "hook": "the rain cloud on the TV and the yellow umbrella being hung on the handbag",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "temperature numbers",
+   "weather presenter",
+   "rain falling in the room"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "It will probably rain tomorrow",
+    "id": "c_it_will_probably_rain_tomorrow"
+   },
+   {
+    "by": "yusuf",
+    "text": "Don't forget your umbrella",
+    "id": "c_dont_forget_your_umbrella"
+   }
+  ],
+  "reply_show": "Rosa's sentence is her pointing at the rain cloud on the evening TV; Yusuf's reminder is the umbrella he hangs on her bag with a raised finger"
+ },
+ "c_are_you_going_to_come_to_the_party": {
+  "kind": "scene",
+  "idea": "a girl invites her brother to a party and he happily says yes",
+  "moment": "In the hallway Mia, wearing a party hat and holding a bunch of balloons, leans toward Timo with hopeful eyebrows; Timo grins and nods, already holding a wrapped present with a bow",
+  "show": [
+   "Mia with a party hat and balloons, hopeful face",
+   "Timo nodding with a big grin",
+   "a wrapped present with a bow in Timo's hands"
+  ],
+  "hook": "Timo's ready present answering Mia's balloons",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "cake with candles",
+   "calendar",
+   "cards with writing"
+  ],
+  "cast": [
+   "mia",
+   "timo"
+  ],
+  "reply": "Yes, of course!",
+  "reply_show": "Timo nods with a big grin and holds up the wrapped present, ready to go",
+  "reply_tr": {
+   "nl": "Ja, natuurlijk!",
+   "de": "Ja, natürlich!",
+   "fr": "Oui, bien sûr !",
+   "es": "¡Sí, claro!",
+   "it": "Sì, certo!",
+   "pt": "Sim, claro!",
+   "tr": "Evet, tabii ki!",
+   "pl": "Tak, oczywiście!",
+   "uk": "Так, звісно!",
+   "ar": "نعم، بالطبع!",
+   "fa": "آره، حتماً!",
+   "hi": "हाँ, ज़रूर!",
+   "zh": "当然会！",
+   "ja": "うん、もちろん！",
+   "ko": "응, 당연하지!"
+  }
+ },
+ "c_im_starving": {
+  "kind": "scene",
+  "idea": "a grandfather is very hungry and his wife brings the dinner",
+  "moment": "At the kitchen table Yusuf holds his stomach with both hands, slumped, an empty plate and fork in front of him; Rosa walks in smiling with a big steaming pot of soup",
+  "show": [
+   "Yusuf holding his stomach, slumped, very hungry face",
+   "empty plate and fork in front of him",
+   "Rosa carrying a big steaming pot towards the table"
+  ],
+  "hook": "the empty plate in front of Yusuf and the steaming pot arriving",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "clock",
+   "food already on the plate"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Dinner is ready!",
+  "reply_show": "Rosa arrives smiling with a big steaming pot of soup for the empty plate",
+  "reply_tr": {
+   "nl": "Het eten is klaar!",
+   "de": "Das Essen ist fertig!",
+   "fr": "Le dîner est prêt !",
+   "es": "¡La cena está lista!",
+   "it": "La cena è pronta!",
+   "pt": "O jantar está pronto!",
+   "tr": "Yemek hazır!",
+   "pl": "Obiad gotowy!",
+   "uk": "Вечеря готова!",
+   "ar": "العشاء جاهز!",
+   "fa": "شام حاضره!",
+   "hi": "खाना तैयार है!",
+   "zh": "晚饭好了！",
+   "ja": "ご飯できたよ！",
+   "ko": "저녁 다 됐어요!"
+  }
+ },
+ "c_lets_grab_a_coffee": {
+  "kind": "scene",
+  "idea": "a tired colleague invites another for a quick coffee and he gladly agrees",
+  "moment": "At the office in the afternoon Sam stands by Omid's desk and tilts his head towards the door, holding two empty takeaway cups; Omid, tired at his laptop, smiles, stands up and already reaches for his jacket",
+  "show": [
+   "Sam holding two empty takeaway coffee cups, nodding toward the door",
+   "Omid getting up from his desk, smiling",
+   "Omid reaching for his jacket"
+  ],
+  "hook": "the two empty takeaway cups and Omid jumping up for his jacket",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "coffee shop sign",
+   "screen content"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Good idea!",
+  "reply_show": "Omid smiles, stands up from his laptop and grabs his jacket to go",
+  "reply_tr": {
+   "nl": "Goed idee!",
+   "de": "Gute Idee!",
+   "fr": "Bonne idée !",
+   "es": "¡Buena idea!",
+   "it": "Buona idea!",
+   "pt": "Boa ideia!",
+   "tr": "İyi fikir!",
+   "pl": "Dobry pomysł!",
+   "uk": "Гарна ідея!",
+   "ar": "فكرة جيدة!",
+   "fa": "فکر خوبیه!",
+   "hi": "अच्छा विचार है!",
+   "zh": "好主意！",
+   "ja": "いいね！",
+   "ko": "좋은 생각이야!"
+  }
+ },
+ "c_i_went_to_the_cinema_last_night": {
+  "kind": "scene",
+  "idea": "a young man tells about yesterday evening when he went to the cinema",
+  "moment": "In the bright morning at breakfast Adam, still a bit sleepy with a cup of coffee, smiles and remembers; a big thought cloud above him shows him at night in a dark cinema seat with a box of popcorn, watching a glowing big screen",
+  "show": [
+   "Adam at a morning breakfast table with sunlight and a coffee cup",
+   "thought cloud showing Adam in a dark cinema seat with popcorn in front of a glowing screen",
+   "a small moon in the thought cloud's corner"
+  ],
+  "hook": "the dark cinema with popcorn inside the thought cloud above a sunny breakfast",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "movie poster",
+   "film title",
+   "ticket with writing"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_the_train_was_delayed_by_an_hour": {
+  "kind": "scene",
+  "idea": "a man waited a long time at the station because the train was an hour late",
+  "moment": "On a station platform Omid sits on a bench, bored, chin in his hand, his briefcase beside him; the big round platform clock above shows the long hand having gone round; the empty tracks stretch away with a train only just appearing far in the distance",
+  "show": [
+   "Omid sitting bored on a platform bench, chin in hand",
+   "a big round station clock without numerals",
+   "empty tracks with a small train far away just arriving"
+  ],
+  "hook": "the bored Omid under the big clock while the train is still far away",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "departure board",
+   "clock numerals",
+   "station name sign"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_you_must_be_kidding": {
+  "kind": "scene",
+  "idea": "a boy is shocked and can't believe what he sees: the cat has eaten his cake",
+  "moment": "In the kitchen Timo opens the fridge door and freezes with wide-open mouth and hands on his head; on the shelf is an empty plate with only crumbs, and Pepper the orange cat sits on the counter licking cream off his whiskers",
+  "show": [
+   "Timo at the open fridge, shocked, hands on his head",
+   "an empty plate with crumbs on the fridge shelf",
+   "Pepper the orange cat on the counter with cream on his whiskers"
+  ],
+  "hook": "Pepper's creamy whiskers next to the empty cake plate",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "exclamation marks",
+   "sound marks"
+  ],
+  "cast": [
+   "timo"
+  ]
  }
 }
