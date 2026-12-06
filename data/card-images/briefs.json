@@ -10208,16 +10208,17 @@
  },
  "c_im_running_late": {
   "kind": "scene",
-  "idea": "a woman is in a hurry because she is late",
-  "moment": "In the morning Leila runs out of the front door with one shoe on and the other in her hand, a half-eaten toast in her mouth and her bag falling off her shoulder, glancing at the wall clock without numbers whose hands point far past the usual time",
+  "idea": "a woman says she is late while running out, and her husband answers by holding up the keys she forgot",
+  "moment": "In the morning Leila runs out of the front door with one shoe on and the other in her hand, a half-eaten toast in her mouth and her bag slipping off her shoulder, glancing at a plain wall clock whose hands point far past the usual time; behind her in the hallway Sam in pyjamas leans forward holding up her house keys on a ring, eyebrows raised",
   "show": [
    "Leila running out the door",
    "one shoe on, one shoe in her hand",
    "toast in her mouth",
    "bag slipping off her shoulder",
-   "a plain wall clock with no numbers"
+   "a plain wall clock with no numbers",
+   "Sam in the hallway holding up a ring of house keys"
   ],
-  "hook": "the shoe in her hand and the toast in her mouth while she runs",
+  "hook": "the shoe in her hand and the toast in her mouth while Sam holds up the keys she forgot",
   "avoid": [
    "text",
    "letters",
@@ -10228,8 +10229,28 @@
    "alarm clock ringing marks"
   ],
   "cast": [
-   "leila"
-  ]
+   "leila",
+   "sam"
+  ],
+  "reply": "Wait! Your keys!",
+  "reply_show": "Sam holds up the forgotten house keys behind her as she rushes out",
+  "reply_tr": {
+   "nl": "Wacht! Je sleutels!",
+   "de": "Warte! Deine Schlüssel!",
+   "fr": "Attends ! Tes clés !",
+   "es": "¡Espera! ¡Tus llaves!",
+   "it": "Aspetta! Le tue chiavi!",
+   "pt": "Espera! As tuas chaves!",
+   "tr": "Bekle! Anahtarların!",
+   "pl": "Czekaj! Twoje klucze!",
+   "uk": "Зачекай! Твої ключі!",
+   "ar": "انتظري! مفاتيحك!",
+   "fa": "صبر کن! کلیدهات!",
+   "hi": "रुको! तुम्हारी चाबियाँ!",
+   "zh": "等等！你的钥匙！",
+   "ja": "待って！鍵！",
+   "ko": "잠깐! 열쇠!"
+  }
  },
  "c_how_about_meeting_for_coffee": {
   "kind": "scene",
