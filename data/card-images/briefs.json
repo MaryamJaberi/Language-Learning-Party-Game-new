@@ -10536,5 +10536,378 @@
    }
   ],
   "reply_show": "Nika's comparison is the blue hat held up beside the red one with a firm nod; Leila's doubt is her tilted head, hand on chin and wobbling flat hand"
+ },
+ "c_i_cant_come_tomorrow": {
+  "kind": "scene",
+  "idea": "a girl tells her friend she can't come tomorrow and asks to move their plan to another day; the friend agrees",
+  "moment": "In a hallway at home Mia stands in front of a big wall calendar with empty squares (no numbers); a round yellow smiley sticker sits on one square; Mia, with an apologetic face, peels the smiley sticker off and moves it a few squares further along; Nika stands next to her holding two tennis rackets, giving a thumbs-up with a big smile",
+  "show": [
+   "a wall calendar with plain empty squares",
+   "Mia moving a yellow smiley sticker to a later square, apologetic face",
+   "Nika holding two tennis rackets",
+   "Nika's thumbs-up and smile"
+  ],
+  "hook": "the smiley sticker being moved from one calendar square to a later one",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "numbers on the calendar",
+   "weekday names",
+   "month names",
+   "clock"
+  ],
+  "cast": [
+   "mia",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "I can't come tomorrow.",
+    "id": "c_i_cant_come_tomorrow"
+   },
+   {
+    "by": "mia",
+    "text": "Can we reschedule?",
+    "id": "c_can_we_reschedule"
+   },
+   {
+    "by": "nika",
+    "text": "Sure, no problem!",
+    "tr": {
+     "nl": "Tuurlijk, geen probleem!",
+     "de": "Klar, kein Problem!",
+     "fr": "Bien sûr, pas de problème !",
+     "es": "¡Claro, no pasa nada!",
+     "it": "Certo, nessun problema!",
+     "pt": "Claro, sem problema!",
+     "tr": "Tabii, sorun değil!",
+     "pl": "Jasne, nie ma problemu!",
+     "uk": "Звісно, без проблем!",
+     "ar": "طبعًا، لا مشكلة!",
+     "fa": "حتماً، مشکلی نیست!",
+     "hi": "ज़रूर, कोई बात नहीं!",
+     "zh": "当然，没问题！",
+     "ja": "もちろん、大丈夫だよ！",
+     "ko": "그럼, 괜찮아!"
+    }
+   }
+  ],
+  "reply_show": "Mia's 'can't come tomorrow' is her apologetic face as she peels the smiley off the next square; 'reschedule' is the sticker moving to a later square; Nika's 'sure' is her thumbs-up and smile"
+ },
+ "c_i_need_to_book_a_flight": {
+  "kind": "scene",
+  "idea": "a young woman says she needs to book a flight and her friend asks how long the flight takes",
+  "moment": "At a kitchen table Nika sits at an open laptop whose screen shows only a simple airplane picture; a small packed suitcase stands beside her chair; Adam leans over her shoulder with a cup in his hand and points at a round wall clock with no numbers, a curious, asking face",
+  "show": [
+   "Nika at a laptop showing a simple airplane picture",
+   "a small packed suitcase next to her",
+   "Adam leaning over, pointing at a round wall clock",
+   "Adam's curious asking face"
+  ],
+  "hook": "the airplane on the laptop screen and Adam pointing at the clock",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "numbers on the clock",
+   "prices",
+   "airport",
+   "plane in the sky",
+   "calendar"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "I need to book a flight.",
+    "id": "c_i_need_to_book_a_flight"
+   },
+   {
+    "by": "adam",
+    "text": "How long does the flight take?",
+    "id": "c_how_long_does_the_flight_take"
+   }
+  ],
+  "reply_show": "Nika's sentence is the airplane on her laptop and the suitcase; Adam's question is his finger pointing at the clock and his asking face"
+ },
+ "c_i_will_call_you_later": {
+  "kind": "scene",
+  "idea": "a boy leaving on his bike tells his friend he will call him later; the friend says OK",
+  "moment": "In the late afternoon in front of a house, Adam is already on his bike, riding away, looking back and holding his hand to his ear in a phone gesture (thumb and little finger out); Timo stands at the garden gate waving and nodding with a smile, his phone in his other hand",
+  "show": [
+   "Adam on his bike riding away, looking back",
+   "Adam's hand at his ear in the phone gesture",
+   "Timo at the gate waving, holding a phone",
+   "late-afternoon light"
+  ],
+  "hook": "Adam's phone gesture at his ear while he rides away",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "phone screen",
+   "sound marks",
+   "night"
+  ],
+  "cast": [
+   "adam",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "I will call you later.",
+    "id": "c_i_will_call_you_later"
+   },
+   {
+    "by": "timo",
+    "text": "OK, talk soon!",
+    "tr": {
+     "nl": "Oké, tot straks!",
+     "de": "Okay, bis bald!",
+     "fr": "D'accord, à plus !",
+     "es": "¡Vale, hablamos!",
+     "it": "Ok, a dopo!",
+     "pt": "Ok, até já!",
+     "tr": "Tamam, görüşürüz!",
+     "pl": "Dobra, na razie!",
+     "uk": "Добре, до зв'язку!",
+     "ar": "حسنًا، نتكلم قريبًا!",
+     "fa": "باشه، فعلاً!",
+     "hi": "ठीक है, बाद में बात करते हैं!",
+     "zh": "好的，回头聊！",
+     "ja": "うん、またね！",
+     "ko": "응, 이따 얘기해!"
+    }
+   }
+  ],
+  "reply_show": "Adam's sentence is his phone gesture while riding away; Timo's 'OK' is his wave and nod with the phone in his hand"
+ },
+ "c_it_drives_me_crazy": {
+  "kind": "scene",
+  "idea": "a grandmother is very annoyed by a loud drilling noise from the neighbours; the grandfather feels the same",
+  "moment": "In a cosy living room a cracked line runs through a picture frame tilted on the wall where a drill bit pokes through the wall from the neighbour's side with a little puff of dust; Rosa sits in her armchair with her knitting dropped in her lap, hands pressed over her ears, eyes squeezed, cross face; Yusuf next to her puts down his newspaper and also covers his ears, nodding at her",
+  "show": [
+   "a drill bit poking through the wall with a puff of dust",
+   "a tilted picture frame on the wall",
+   "Rosa covering her ears, cross face, knitting dropped",
+   "Yusuf also covering his ears, nodding"
+  ],
+  "hook": "the drill bit coming through the wall while both grandparents cover their ears",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "sound marks",
+   "music notes",
+   "lightning symbols",
+   "newspaper headlines"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Me too!",
+  "reply_show": "Yusuf also covers his ears and nods at Rosa",
+  "reply_tr": {
+   "nl": "Mij ook!",
+   "de": "Mich auch!",
+   "fr": "Moi aussi !",
+   "es": "¡A mí también!",
+   "it": "Anche a me!",
+   "pt": "A mim também!",
+   "tr": "Beni de!",
+   "pl": "Mnie też!",
+   "uk": "Мене теж!",
+   "ar": "وأنا أيضًا!",
+   "fa": "منم همین‌طور!",
+   "hi": "मुझे भी!",
+   "zh": "我也是！",
+   "ja": "私も！",
+   "ko": "나도!"
+  }
+ },
+ "c_ill_think_about_it": {
+  "kind": "scene",
+  "idea": "in a shop a girl is not sure about buying a jacket and says she will think about it; the shop assistant says take your time",
+  "moment": "In a small clothes shop Rona, the shop assistant, holds up a bright yellow raincoat on a hanger towards Mia; Mia stands with her hand on her chin, head tilted, a thought cloud above her showing the raincoat on one side and a small piggy bank on the other; Rona smiles calmly and lowers the raincoat a little, her other hand open in a relaxed 'no hurry' gesture",
+  "show": [
+   "Rona holding up a yellow raincoat on a hanger",
+   "Mia with hand on chin, head tilted",
+   "a thought cloud with the raincoat and a piggy bank",
+   "Rona's calm open-hand gesture"
+  ],
+  "hook": "Mia's thinking pose with the thought cloud weighing the raincoat against the piggy bank",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price tags",
+   "numbers",
+   "money notes",
+   "shop sign"
+  ],
+  "cast": [
+   "rona",
+   "mia"
+  ],
+  "reply": "Okay, take your time!",
+  "reply_show": "Rona smiles calmly, lowers the raincoat a little and shows an open, relaxed hand",
+  "reply_tr": {
+   "nl": "Oké, neem je tijd!",
+   "de": "Okay, lass dir Zeit!",
+   "fr": "D'accord, prenez votre temps !",
+   "es": "¡Vale, tómate tu tiempo!",
+   "it": "Va bene, prenditi il tuo tempo!",
+   "pt": "Tudo bem, sem pressa!",
+   "tr": "Tamam, acele etme!",
+   "pl": "Dobrze, nie ma pośpiechu!",
+   "uk": "Добре, не поспішай!",
+   "ar": "حسنًا، خذي وقتك!",
+   "fa": "باشه، عجله نکن!",
+   "hi": "ठीक है, आराम से सोचो!",
+   "zh": "好的，慢慢考虑！",
+   "ja": "いいですよ、ごゆっくり！",
+   "ko": "네, 천천히 생각하세요!"
+  }
+ },
+ "c_i_have_a_deadline_tomorrow": {
+  "kind": "scene",
+  "idea": "a father tells his son he has a deadline tomorrow and must work; the boy understands and wishes him good luck",
+  "moment": "In the evening at a home desk lit by a lamp, Sam sits at his laptop between tall stacks of papers, rubbing his tired eyes; a desk calendar with plain squares has one square circled in thick red; Timo stands beside him holding a football under one arm, slightly disappointed but smiling, patting his dad's shoulder with his other hand",
+  "show": [
+   "Sam at a laptop between tall stacks of papers, tired",
+   "a desk calendar with one square circled in red",
+   "Timo with a football under his arm",
+   "Timo patting Sam's shoulder"
+  ],
+  "hook": "the red circle on the calendar next to the paper stacks",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "numbers on the calendar",
+   "clock",
+   "office building"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ],
+  "reply": "Okay. Good luck, Dad!",
+  "reply_show": "Timo, holding his football, pats his dad's shoulder with a small encouraging smile",
+  "reply_tr": {
+   "nl": "Oké. Succes, pap!",
+   "de": "Okay. Viel Glück, Papa!",
+   "fr": "D'accord. Bonne chance, papa !",
+   "es": "Vale. ¡Suerte, papá!",
+   "it": "Va bene. In bocca al lupo, papà!",
+   "pt": "Tá bem. Boa sorte, pai!",
+   "tr": "Tamam. Kolay gelsin, baba!",
+   "pl": "Dobra. Powodzenia, tato!",
+   "uk": "Добре. Удачі, тату!",
+   "ar": "حسنًا. بالتوفيق يا أبي!",
+   "fa": "باشه. موفق باشی بابا!",
+   "hi": "ठीक है। गुड लक, पापा!",
+   "zh": "好的。加油，爸爸！",
+   "ja": "わかった。がんばってね、パパ！",
+   "ko": "알았어. 힘내요, 아빠!"
+  }
+ },
+ "c_if_you_study_hard_you_will_pass_the_exam": {
+  "kind": "scene",
+  "idea": "if you study hard, you will pass the exam: the hard work now leads to the good result later",
+  "moment": "Timo sits at his desk in the evening, surrounded by open books and notebooks, writing carefully with a pencil, a lamp on; above him a big thought cloud shows Timo at school holding up a test paper with a big green tick and jumping with joy while his teacher Leila claps",
+  "show": [
+   "Timo studying hard at a desk with open books and a lamp",
+   "a big thought cloud",
+   "in the cloud: Timo holding a paper with a big green tick, jumping with joy"
+  ],
+  "hook": "the thought cloud with the green-ticked test paper above the studying boy",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "grades",
+   "letters on the paper",
+   "red crosses",
+   "phone",
+   "TV"
+  ],
+  "cast": [
+   "timo"
+  ]
+ },
+ "c_i_totally_agree_with_you": {
+  "kind": "scene",
+  "idea": "two people share exactly the same opinion: one gives his view and the other agrees completely",
+  "moment": "In a museum Omid and Zara stand in front of a large painting of a bright sunset over the sea; Omid points at the painting with a delighted face and his other hand on his heart; Zara turns to him, nodding strongly with a big smile, both thumbs up",
+  "show": [
+   "a large painting of a sunset over the sea",
+   "Omid pointing at it, delighted",
+   "Zara nodding with both thumbs up",
+   "both with the same delighted expression"
+  ],
+  "hook": "Zara's strong nod and two thumbs up while both look delighted at the same painting",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "museum signs",
+   "frames with labels",
+   "crowds"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ]
+ },
+ "c_theyre_going_to_move_to_a_new_house": {
+  "kind": "scene",
+  "idea": "a couple is preparing to move to a new house soon: they are packing now, the new house is still in the future",
+  "moment": "In a half-empty living room full of taped cardboard boxes, Sam tapes a box shut while Leila holds up a photo of a small new house with a red door and a garden, both smiling at it excitedly; Pepper the orange cat sits inside an open box",
+  "show": [
+   "cardboard boxes in a half-empty living room",
+   "Sam taping a box",
+   "Leila holding up a photo of a new house with a red door",
+   "Pepper the cat sitting in an open box"
+  ],
+  "hook": "the photo of the new house with the red door held up over the packing boxes",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "moving truck logos",
+   "writing on the boxes",
+   "for-sale sign"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "pepper"
+  ]
  }
 }
