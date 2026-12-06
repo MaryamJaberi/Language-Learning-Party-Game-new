@@ -11715,5 +11715,285 @@
    }
   ],
   "reply_show": "Rosa's question is her look at her wristwatch; Zara's answer is her apologetic face and finger pointing back at the traffic jam"
+ },
+ "c_i_left_it_at_home": {
+  "kind": "scene",
+  "idea": "he forgot the board game at home; his friend says it is no problem",
+  "moment": "At Leila's front door on a game evening, Sam pats his empty open backpack with an embarrassed face, a thought cloud above him shows the board game box lying on his own table at home; Leila smiles warmly, waving her hand in a relaxed 'no problem' gesture, holding the door wide open, her own board game already set up on the table behind her",
+  "show": [
+   "Sam patting an empty open backpack, embarrassed",
+   "thought cloud with the game box on his table at home",
+   "Leila smiling and waving it off, door wide open",
+   "a board game already set up on the table behind Leila"
+  ],
+  "hook": "the empty backpack next to the thought cloud of the forgotten game",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing on the game box"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I left it at home.",
+    "id": "c_i_left_it_at_home"
+   },
+   {
+    "by": "leila",
+    "text": "It doesn't matter.",
+    "id": "c_it_doesnt_matter"
+   }
+  ],
+  "reply_show": "Sam's 'left it at home' is the empty backpack and the thought cloud of the game on his table; Leila's 'it doesn't matter' is her relaxed wave and the game already waiting on her table"
+ },
+ "c_is_the_doctor_running_late": {
+  "kind": "scene",
+  "idea": "in a doctor's waiting room a patient asks if the doctor is late; the receptionist apologises; a young man hates waiting",
+  "moment": "In a GP waiting room, Omid leans on the reception desk, tapping his wristwatch with a questioning look; Leila behind the desk gives an apologetic smile and points with an open hand to the chairs; on a chair nearby Adam slumps with arms crossed, puffing out his cheeks, one leg bouncing impatiently under a round wall clock without numbers",
+  "show": [
+   "Omid at the reception desk tapping his wristwatch",
+   "Leila behind the desk, apologetic, pointing to the chairs",
+   "Adam slumped on a waiting-room chair, arms crossed, cheeks puffed, leg bouncing",
+   "a plain round wall clock without numbers"
+  ],
+  "hook": "Adam's puffed cheeks and bouncing leg under the clock",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the clock or watch",
+   "medical gore"
+  ],
+  "cast": [
+   "omid",
+   "leila",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "Is the doctor running late?",
+    "id": "c_is_the_doctor_running_late"
+   },
+   {
+    "by": "leila",
+    "text": "Yes, sorry. Please take a seat.",
+    "tr": {
+     "nl": "Ja, sorry. Neemt u plaats.",
+     "de": "Ja, Entschuldigung. Bitte nehmen Sie Platz.",
+     "fr": "Oui, désolée. Asseyez-vous, s'il vous plaît.",
+     "es": "Sí, lo siento. Siéntese, por favor.",
+     "it": "Sì, mi scusi. Si accomodi, prego.",
+     "pt": "Sim, desculpe. Sente-se, por favor.",
+     "tr": "Evet, kusura bakmayın. Lütfen oturun.",
+     "pl": "Tak, przepraszam. Proszę usiąść.",
+     "uk": "Так, вибачте. Сідайте, будь ласка.",
+     "ar": "نعم، آسفة. تفضّل بالجلوس.",
+     "fa": "بله، ببخشید. لطفاً بنشینید.",
+     "hi": "हाँ, माफ़ कीजिए। कृपया बैठिए।",
+     "zh": "是的，抱歉。请坐。",
+     "ja": "はい、すみません。どうぞおかけください。",
+     "ko": "네, 죄송합니다. 앉아 계세요."
+    }
+   },
+   {
+    "by": "adam",
+    "text": "I can't stand waiting.",
+    "id": "c_i_cant_stand_waiting"
+   }
+  ],
+  "reply_show": "Omid's question is tapping his watch at the desk; Leila's answer is her apologetic smile and hand pointing to the chairs; Adam's 'can't stand waiting' is his slumped, puffed-cheek, leg-bouncing impatience"
+ },
+ "c_make_yourself_at_home": {
+  "kind": "scene",
+  "idea": "the host welcomes a guest and tells her to feel at home",
+  "moment": "Zara opens her front door to Nika, who carries a small suitcase; Zara sweeps one arm toward a cosy living room with a sofa, cushions and a steaming teapot on the table, and with the other hand offers a pair of soft slippers",
+  "show": [
+   "Zara with a welcoming arm sweep toward the cosy living room",
+   "Nika at the door with a small suitcase",
+   "pair of slippers held out to Nika",
+   "sofa, cushions and steaming teapot"
+  ],
+  "hook": "the slippers held out like a gift",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles"
+  ],
+  "cast": [
+   "zara",
+   "nika"
+  ],
+  "reply": "Thank you, that's very kind!",
+  "reply_show": "Nika smiles with one hand on her heart and reaches for the slippers",
+  "reply_tr": {
+   "nl": "Dank je, wat lief van je!",
+   "de": "Danke, das ist sehr nett!",
+   "fr": "Merci, c'est très gentil !",
+   "es": "¡Gracias, eres muy amable!",
+   "it": "Grazie, sei molto gentile!",
+   "pt": "Obrigada, você é muito gentil!",
+   "tr": "Teşekkürler, çok naziksiniz!",
+   "pl": "Dziękuję, to bardzo miłe!",
+   "uk": "Дякую, це дуже мило!",
+   "ar": "شكراً، هذا لطف كبير منك!",
+   "fa": "ممنون، خیلی لطف دارید!",
+   "hi": "धन्यवाद, आप बहुत दयालु हैं!",
+   "zh": "谢谢，你真好！",
+   "ja": "ありがとうございます、ご親切に！",
+   "ko": "고마워요, 정말 친절하시네요!"
+  }
+ },
+ "c_i_was_wondering_if": {
+  "kind": "scene",
+  "idea": "she politely and a bit shyly starts a request to her grandfather",
+  "moment": "In the living room Rona stands before Yusuf, who sits reading in his armchair; she holds a football under one arm, hands half-clasped, head tilted shyly, and glances toward the window where a sunny park with a goal is visible",
+  "show": [
+   "Rona with a football under her arm, shy polite posture, head tilted",
+   "Yusuf in an armchair with a newspaper-free book",
+   "window with a sunny park and a small football goal"
+  ],
+  "hook": "the football under her arm and her glance at the park",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing in the book"
+  ],
+  "cast": [
+   "rona",
+   "yusuf"
+  ],
+  "reply": "Of course! Let's go.",
+  "reply_show": "Yusuf puts the book down, smiles and reaches for his flat cap to stand up",
+  "reply_tr": {
+   "nl": "Natuurlijk! Kom, we gaan.",
+   "de": "Natürlich! Los geht's.",
+   "fr": "Bien sûr ! On y va.",
+   "es": "¡Claro! Vamos.",
+   "it": "Certo! Andiamo.",
+   "pt": "Claro! Vamos.",
+   "tr": "Tabii ki! Hadi gidelim.",
+   "pl": "Oczywiście! Chodźmy.",
+   "uk": "Звісно! Ходімо.",
+   "ar": "طبعاً! هيا بنا.",
+   "fa": "حتماً! بریم.",
+   "hi": "ज़रूर! चलो चलते हैं।",
+   "zh": "当然！我们走吧。",
+   "ja": "もちろん！行こう。",
+   "ko": "물론이지! 가자."
+  }
+ },
+ "c_she_didnt_come_to_the_meeting": {
+  "kind": "scene",
+  "idea": "a colleague was expected at the meeting but did not come",
+  "moment": "In a small office meeting room Sam and Adam sit at a table with notebooks; one chair is empty with an untouched cup of coffee in front of it; Sam points at the empty chair and shrugs, while Adam looks toward the closed door; a thought cloud above Sam shows Leila",
+  "show": [
+   "Sam pointing at the empty chair and shrugging",
+   "Adam looking at the closed door",
+   "empty chair with an untouched cup of coffee",
+   "thought cloud with Leila (ponytail, turquoise top)"
+  ],
+  "hook": "the full untouched coffee cup in front of the empty chair",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing in the notebooks",
+   "screens"
+  ],
+  "cast": [
+   "sam",
+   "adam",
+   "leila"
+  ]
+ },
+ "c_we_were_watching_tv_when_the_phone_rang": {
+  "kind": "scene",
+  "idea": "the family was watching TV together when the phone suddenly rang",
+  "moment": "In the evening Omid, Zara and Timo sit close together on the sofa with a bowl of popcorn, lit by the blue glow of a TV seen from the side; on the side table a phone vibrates with movement lines and everyone turns their head toward it in surprise, Timo spilling a little popcorn, Omid reaching for the phone",
+  "show": [
+   "family on the sofa with popcorn, lit by TV glow",
+   "TV seen from the side so its screen is not visible",
+   "phone on the side table shaking with movement lines",
+   "all three turning toward the phone, popcorn spilling"
+  ],
+  "hook": "the popcorn flying up as they all turn at once",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable screen content",
+   "musical notes"
+  ],
+  "cast": [
+   "omid",
+   "zara",
+   "timo"
+  ]
+ },
+ "c_he_was_cooking_dinner_while_she_was_setting_the_table": {
+  "kind": "scene",
+  "idea": "two things happen at the same time: he cooks dinner, she sets the table",
+  "moment": "In an open kitchen-dining room in the evening, Sam stands at the stove stirring a big steaming pot with a wooden spoon, while at the same moment Leila, a few steps away, lays plates, glasses and forks on the dining table; they smile at each other across the room",
+  "show": [
+   "Sam at the stove stirring a steaming pot",
+   "Leila placing plates and forks on the table",
+   "both busy at the same moment, smiling at each other"
+  ],
+  "hook": "the steam from the pot drifting toward the neatly set plates",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_they_left_early_because_they_were_tired": {
+  "kind": "scene",
+  "idea": "the grandparents left the party early because they were tired",
+  "moment": "At a lively evening birthday party with balloons, Nika and Adam still dance in the background; in the front Rosa and Yusuf, in their coats, walk out through the open door, Rosa yawning behind her hand and Yusuf rubbing his eyes, waving a sleepy goodbye",
+  "show": [
+   "Rosa yawning and Yusuf rubbing his eyes, in coats",
+   "them walking out through the open door",
+   "party with balloons and dancing Nika and Adam in the background"
+  ],
+  "hook": "the big yawn at the door while the party goes on",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing on balloons or banners"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf",
+   "nika",
+   "adam"
+  ]
  }
 }
