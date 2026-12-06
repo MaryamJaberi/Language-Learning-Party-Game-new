@@ -9433,5 +9433,409 @@
   "cast": [
    "leila"
   ]
+ },
+ "c_how_much_is_the_rent": {
+  "kind": "scene",
+  "idea": "a young man looking at an empty flat to rent asks the landlord what it costs each month",
+  "moment": "In a bright empty flat with bare walls and one big window, Adam stands holding the door key the landlord Omid just gave him, his other hand opening his thin wallet with a worried questioning face, while Omid waits by the door with a folder under his arm",
+  "show": [
+   "an empty flat with bare walls, a window and moving boxes nowhere",
+   "Adam holding a house key in one hand",
+   "Adam opening his thin wallet with a worried questioning look",
+   "Omid the landlord by the door with a closed folder"
+  ],
+  "hook": "the house key in one hand and the open thin wallet in the other",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "furniture",
+   "for rent sign",
+   "banknotes",
+   "coins"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ]
+ },
+ "c_the_museum_is_free_on_sundays": {
+  "kind": "scene",
+  "idea": "on a Sunday a family walks into a museum without paying, because entry is free that day",
+  "moment": "At a museum entrance with a big painting and a dinosaur skeleton visible inside, the ticket lady Rona smiles and waves Sam, Mia and Timo straight through with an open hand, while Sam happily puts his wallet back in his pocket unopened; outside the window it is a calm sunny day-off morning with a church tower",
+  "show": [
+   "museum entrance with a big framed painting and a dinosaur skeleton inside",
+   "Rona at the ticket desk waving the family through with an open hand",
+   "Sam putting his closed wallet back in his pocket",
+   "Mia and Timo walking in excitedly"
+  ],
+  "hook": "Sam's unopened wallet going back into his pocket while the ticket lady waves them in",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "tickets",
+   "banknotes",
+   "coins",
+   "calendar",
+   "price list"
+  ],
+  "cast": [
+   "sam",
+   "mia",
+   "timo",
+   "rona"
+  ]
+ },
+ "c_sorry": {
+  "kind": "scene",
+  "idea": "a boy bumps into a grandmother in the street, apologises, and she kindly says it is okay",
+  "moment": "On a pavement Timo, running with his football, has just bumped into Rosa and her bag of oranges tipped over; he stops with one hand on his chest and an apologetic face while picking up an orange for her, and Rosa smiles and waves her hand gently as if to say no problem",
+  "show": [
+   "a few oranges rolled out of Rosa's shopping bag on the pavement",
+   "Timo with a football under his arm, hand on his chest, apologetic face",
+   "Timo handing an orange back to Rosa",
+   "Rosa smiling and making a gentle never-mind wave"
+  ],
+  "hook": "Timo's hand on his chest as he hands back the rolled orange",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "crying",
+   "injury"
+  ],
+  "cast": [
+   "timo",
+   "rosa"
+  ],
+  "reply": "That's okay.",
+  "reply_show": "Rosa smiles and makes a gentle never-mind wave with her hand",
+  "reply_tr": {
+   "nl": "Geeft niet.",
+   "de": "Schon gut.",
+   "fr": "Ce n'est pas grave.",
+   "es": "No pasa nada.",
+   "it": "Non fa niente.",
+   "pt": "Tudo bem.",
+   "tr": "Önemli değil.",
+   "pl": "Nic się nie stało.",
+   "uk": "Нічого страшного.",
+   "ar": "لا بأس.",
+   "fa": "اشکالی نداره.",
+   "hi": "कोई बात नहीं।",
+   "zh": "没关系。",
+   "ja": "大丈夫よ。",
+   "ko": "괜찮아."
+  }
+ },
+ "c_where_is_the_nearest_subway_station": {
+  "kind": "scene",
+  "idea": "a tourist with a suitcase asks a local man where the closest metro is, and he points to the entrance just down the street",
+  "moment": "On a city street Nika, pulling a small suitcase and holding a folded paper map, looks lost and asks Sam; Sam turns and points down the street to a metro entrance with stairs going down under the ground, just a few steps away on the left",
+  "show": [
+   "Nika with a small suitcase and a folded map, looking lost",
+   "Sam pointing along the street",
+   "a metro entrance with stairs going down underground, close by on the left",
+   "a few city houses"
+  ],
+  "hook": "Sam's pointing arm leading the eye straight to the metro stairs going underground",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "metro logo",
+   "M sign",
+   "map with writing"
+  ],
+  "cast": [
+   "nika",
+   "sam"
+  ],
+  "reply": "It's over there, on the left.",
+  "reply_show": "Sam points to the metro stairs going underground a few steps away on the left",
+  "reply_tr": {
+   "nl": "Daar, aan de linkerkant.",
+   "de": "Da drüben, auf der linken Seite.",
+   "fr": "C'est là-bas, à gauche.",
+   "es": "Está allí, a la izquierda.",
+   "it": "È laggiù, a sinistra.",
+   "pt": "É ali, à esquerda.",
+   "tr": "Şurada, solda.",
+   "pl": "Tam, po lewej.",
+   "uk": "Он там, ліворуч.",
+   "ar": "إنها هناك، على اليسار.",
+   "fa": "اونجاست، سمت چپ.",
+   "hi": "वहाँ, बाईं तरफ़।",
+   "zh": "就在那边，左边。",
+   "ja": "あそこの左側ですよ。",
+   "ko": "저기 왼쪽에 있어요."
+  }
+ },
+ "c_un_croissant_et_un_caf_sil_vous_pla_t": {
+  "kind": "scene",
+  "idea": "a woman orders a croissant and a coffee at a cafe counter and the owner hands them over",
+  "moment": "In Zara's small morning cafe Leila stands at the counter pointing at a golden croissant in the glass case; Zara slides a plate with a croissant and a steaming cup of coffee across the counter towards her",
+  "show": [
+   "a glass case with golden croissants",
+   "Leila pointing at a croissant",
+   "Zara sliding a plate with one croissant and a steaming coffee cup to Leila"
+  ],
+  "hook": "the single croissant and steaming coffee cup sliding across the counter to Leila",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "menu board",
+   "cash register",
+   "price tags"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Here you are.",
+  "reply_show": "Zara slides the plate with the croissant and the steaming coffee across the counter to Leila",
+  "reply_tr": {
+   "nl": "Alstublieft.",
+   "de": "Bitte schön.",
+   "fr": "Voilà.",
+   "es": "Aquí tiene.",
+   "it": "Ecco a lei.",
+   "pt": "Aqui está.",
+   "tr": "Buyurun.",
+   "pl": "Proszę bardzo.",
+   "uk": "Ось, будь ласка.",
+   "ar": "تفضلي.",
+   "fa": "بفرمایید.",
+   "hi": "यह लीजिए।",
+   "zh": "给您。",
+   "ja": "どうぞ。",
+   "ko": "여기 있습니다."
+  }
+ },
+ "c_hoeveel_kost_dit": {
+  "kind": "scene",
+  "idea": "at an outdoor market a grandfather holds up a pineapple and asks the price; the seller shows two fingers",
+  "moment": "At a colourful fruit stall on a Dutch street market, Yusuf lifts a big pineapple with a curious questioning face; Rona the stallholder behind the crates smiles and holds up two fingers",
+  "show": [
+   "a market stall with crates of fruit",
+   "Yusuf lifting a pineapple, eyebrows raised",
+   "Rona behind the stall holding up two fingers"
+  ],
+  "hook": "the lifted pineapple facing Rona's two raised fingers",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price signs",
+   "chalkboard",
+   "banknotes",
+   "coins"
+  ],
+  "cast": [
+   "yusuf",
+   "rona"
+  ],
+  "reply": "Two euros.",
+  "reply_show": "Rona smiles and holds up two fingers",
+  "reply_tr": {
+   "nl": "Twee euro.",
+   "de": "Zwei Euro.",
+   "fr": "Deux euros.",
+   "es": "Dos euros.",
+   "it": "Due euro.",
+   "pt": "Dois euros.",
+   "tr": "İki euro.",
+   "pl": "Dwa euro.",
+   "uk": "Два євро.",
+   "ar": "يوروان.",
+   "fa": "دو یورو.",
+   "hi": "दो यूरो।",
+   "zh": "两欧元。",
+   "ja": "2ユーロです。",
+   "ko": "2유로예요."
+  }
+ },
+ "c_nice_to_meet_you_i_live_in_amsterdam": {
+  "kind": "scene",
+  "idea": "two young people meet for the first time, shake hands, she says she lives in Amsterdam and he says he does too",
+  "moment": "At a friendly party in a garden Nika shakes Adam's hand for the first time; above Nika a thought cloud shows Amsterdam canal houses with a bridge and bicycles; Adam points happily at himself with a surprised grin, and the same canal houses appear in a thought cloud above him",
+  "show": [
+   "Nika and Adam shaking hands",
+   "thought cloud above Nika with canal houses, a little bridge and bicycles",
+   "Adam pointing at himself with a surprised happy face",
+   "the same canal houses in a thought cloud above Adam"
+  ],
+  "hook": "the handshake under two matching thought clouds of the same canal houses",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "flags",
+   "street signs"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Me too!",
+  "reply_show": "Adam points happily at himself and the same canal houses appear in his own thought cloud",
+  "reply_tr": {
+   "nl": "Ik ook!",
+   "de": "Ich auch!",
+   "fr": "Moi aussi !",
+   "es": "¡Yo también!",
+   "it": "Anch'io!",
+   "pt": "Eu também!",
+   "tr": "Ben de!",
+   "pl": "Ja też!",
+   "uk": "Я теж!",
+   "ar": "وأنا أيضاً!",
+   "fa": "منم همین‌طور!",
+   "hi": "मैं भी!",
+   "zh": "我也是！",
+   "ja": "私も！",
+   "ko": "저도요!"
+  }
+ },
+ "c_could_i_have_a_glass_of_water_please": {
+  "kind": "scene",
+  "idea": "at a restaurant a boy asks for water, his mother asks for tea, and the waiter says of course",
+  "moment": "At a restaurant table Timo, thirsty, points to his empty glass; Leila holds up her hand towards a small tulip-shaped tea glass on the waiter's tray; Adam the waiter is already pouring water from a jug into Timo's glass, with a glass of tea on his tray, nodding",
+  "show": [
+   "Timo pointing at his empty glass",
+   "Leila gesturing toward a small tulip-shaped glass of tea on the tray",
+   "Adam in waiter's apron pouring water from a jug into Timo's glass",
+   "a tray with a glass of tea in Adam's other hand",
+   "Adam nodding"
+  ],
+  "hook": "water pouring into Timo's glass while the tea glass waits on the tray for Leila",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "menu",
+   "food on plates",
+   "bottles with labels"
+  ],
+  "cast": [
+   "timo",
+   "leila",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "Could I have a glass of water, please?",
+    "id": "c_could_i_have_a_glass_of_water_please"
+   },
+   {
+    "by": "leila",
+    "text": "A glass of tea, please",
+    "id": "c_bir_bardak_ay_l_tfen"
+   },
+   {
+    "by": "adam",
+    "text": "Of course.",
+    "tr": {
+     "nl": "Natuurlijk.",
+     "de": "Natürlich.",
+     "fr": "Bien sûr.",
+     "es": "Por supuesto.",
+     "it": "Certo.",
+     "pt": "Claro.",
+     "tr": "Tabii ki.",
+     "pl": "Oczywiście.",
+     "uk": "Звісно.",
+     "ar": "بالطبع.",
+     "fa": "حتماً.",
+     "hi": "ज़रूर।",
+     "zh": "当然。",
+     "ja": "かしこまりました。",
+     "ko": "물론이죠."
+    }
+   }
+  ],
+  "reply_show": "Timo's request is his pointing at his empty glass; Leila's order is her gesture to the tea glass on the tray; Adam's 'of course' is his nod while pouring the water"
+ },
+ "c_mag_ik_de_rekening_alstublieft": {
+  "kind": "scene",
+  "idea": "on a busy cafe terrace two customers at different tables ask for the bill at the same moment, and the waitress says one moment",
+  "moment": "On a sunny cafe terrace Sam at one small table and Omid at the next table both raise a hand at the same time towards Nika the waitress; Nika, holding a full tray of cups in one hand, lifts one finger of her other hand with a friendly smile; two small closed bill folders are on her tray",
+  "show": [
+   "Sam at one table raising his hand, empty coffee cup in front of him",
+   "Omid at the next table raising his hand too",
+   "Nika the waitress with a tray and two small closed bill folders on it",
+   "Nika lifting one finger, smiling"
+  ],
+  "hook": "two hands going up at the same time and Nika's one-moment finger",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "cash",
+   "banknotes",
+   "coins",
+   "receipt with writing",
+   "menu board"
+  ],
+  "cast": [
+   "sam",
+   "omid",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "May I have the bill, please?",
+    "id": "c_mag_ik_de_rekening_alstublieft"
+   },
+   {
+    "by": "omid",
+    "text": "The bill, please",
+    "id": "c_empty"
+   },
+   {
+    "by": "nika",
+    "text": "One moment, please!",
+    "tr": {
+     "nl": "Een momentje, alstublieft!",
+     "de": "Einen Moment, bitte!",
+     "fr": "Un instant, s'il vous plaît !",
+     "es": "¡Un momento, por favor!",
+     "it": "Un momento, per favore!",
+     "pt": "Um momento, por favor!",
+     "tr": "Bir dakika lütfen!",
+     "pl": "Chwileczkę, proszę!",
+     "uk": "Хвилинку, будь ласка!",
+     "ar": "لحظة من فضلكم!",
+     "fa": "یک لحظه لطفاً!",
+     "hi": "एक मिनट, कृपया!",
+     "zh": "请稍等！",
+     "ja": "少々お待ちください！",
+     "ko": "잠시만요!"
+    }
+   }
+  ],
+  "reply_show": "Sam's and Omid's requests are their two hands raised at the same time; Nika's 'one moment' is her raised finger and the two bill folders on her tray"
  }
 }
