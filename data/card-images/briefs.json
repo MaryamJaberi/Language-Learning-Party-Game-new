@@ -14118,13 +14118,14 @@
  "c_were_out_of_milk": {
   "kind": "scene",
   "idea": "in the kitchen a woman finds the milk is finished; her husband tells her to add it to the shopping list",
-  "moment": "In the morning kitchen Leila stands at the open fridge holding an empty milk carton upside down over a cereal bowl, with only one last drop falling; Sam, beside her, points at a small shopping-list notepad stuck on the fridge door and hands her a pen",
+  "moment": "In the morning kitchen Leila, disappointed with a small frown, shakes an empty milk carton upside down over a bowl of dry cereal: nothing comes out except one single tiny drop, and the bowl stays dry; the open fridge shelf behind her is empty where the milk should be; Sam, turned toward her, taps a shopping-list notepad stuck on the fridge door and holds out a pen to her",
   "show": [
-   "Leila holding an empty milk carton upside down, one last drop falling into a cereal bowl",
-   "the open fridge with no milk",
-   "Sam pointing at a shopping-list notepad on the fridge door with lines and small drawn pictures, handing her a pen"
+   "Leila frowning, shaking an empty milk carton upside down, only one single tiny drop, no stream of milk",
+   "a bowl of DRY cereal with no milk in it",
+   "the open fridge with an empty shelf",
+   "Sam turned toward Leila, tapping a shopping-list notepad on the fridge door and holding out a pen to her"
   ],
-  "hook": "the upside-down milk carton with one last drop, and the pen held out toward the shopping list",
+  "hook": "the upside-down carton giving only one tiny drop over dry cereal, and the pen held out toward the shopping list",
   "avoid": [
    "text",
    "letters",
@@ -14132,7 +14133,11 @@
    "logos",
    "speech bubbles",
    "readable words on the list",
-   "brand on the carton"
+   "brand on the carton",
+   "milk pouring",
+   "a stream of milk",
+   "milk in the bowl",
+   "smiling while pouring"
   ],
   "cast": [
    "leila",
