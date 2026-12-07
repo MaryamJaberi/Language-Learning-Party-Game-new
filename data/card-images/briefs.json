@@ -13027,13 +13027,14 @@
  },
  "c_the_kitchen_is_closed": {
   "kind": "scene",
-  "idea": "a hungry man arrives at a restaurant but the kitchen is already closed",
+  "idea": "a chef tells a hungry man the kitchen is already closed; the man is disappointed because he is hungry",
   "moment": "Late in the evening in a restaurant where chairs are already turned upside down on the tables, the chef Omid pulls down a metal shutter over the kitchen hatch and shrugs apologetically; Adam stands at the door, hungry, holding his stomach, his face falling",
   "show": [
    "chef Omid pulling down a metal shutter over the kitchen hatch",
    "chairs upside down on the tables",
    "Adam at the door, hungry, holding his stomach, disappointed",
-   "dark window with a moon"
+   "dark window with a moon",
+   "small thought cloud above Adam with a steaming plate of food"
   ],
   "hook": "the half-closed shutter over the kitchen hatch",
   "avoid": [
@@ -13048,6 +13049,25 @@
   "cast": [
    "omid",
    "adam"
-  ]
+  ],
+  "reply": "Oh no! I'm so hungry.",
+  "reply_show": "Adam holding his rumbling stomach with both hands, shoulders dropped, sad face, with a small thought cloud of a steaming plate of food",
+  "reply_tr": {
+   "nl": "O nee! Ik heb zo'n honger.",
+   "de": "Oh nein! Ich habe so einen Hunger.",
+   "fr": "Oh non ! J'ai très faim.",
+   "es": "¡Oh, no! Tengo mucha hambre.",
+   "it": "Oh no! Ho tanta fame.",
+   "pt": "Ah, não! Estou com tanta fome.",
+   "tr": "Olamaz! Çok açım.",
+   "pl": "O nie! Jestem taki głodny.",
+   "uk": "Ой, ні! Я такий голодний.",
+   "ar": "يا للأسف! أنا جائع جدًا.",
+   "fa": "ای وای! خیلی گرسنه‌ام.",
+   "hi": "अरे नहीं! मुझे बहुत भूख लगी है।",
+   "zh": "哦，不！我好饿。",
+   "ja": "えっ、そんな！すごくおなかがすいているのに。",
+   "ko": "아, 이런! 너무 배고파요."
+  }
  }
 }
