@@ -14535,12 +14535,12 @@
  "c_i_should_get_more_sleep": {
   "kind": "scene",
   "idea": "late at night a tired young man says he should sleep more; an older woman at home wishes him sleep well and he says good night",
-  "moment": "Late at night Adam sits at a desk in front of a glowing laptop, yawning widely with heavy eyes and dark rings, a moon and stars outside the window; Leila in a dressing gown at the doorway smiles warmly and switches off the desk lamp; Adam closes the laptop and waves goodnight on his way to the bed with a fluffy pillow",
+  "moment": "Late at night Adam, the only young man in the picture, sits at a desk in front of a glowing laptop, yawning widely with heavy eyes, one hand on the laptop lid half-closing it and the other hand raised in a small goodnight wave towards the doorway; a moon and stars outside the window; Leila in a dressing gown at the doorway smiles warmly and switches off the desk lamp, a made bed with a fluffy pillow waiting beside the desk",
   "show": [
-   "Adam yawning at a desk with heavy eyes, laptop glow",
+   "Adam ONCE only, yawning at the desk with heavy eyes, half-closing the laptop and waving to Leila",
    "moon and stars outside the window",
-   "Leila in a dressing gown switching off the lamp with a warm smile",
-   "Adam closing the laptop and waving goodnight towards his bed"
+   "Leila in a dressing gown at the doorway switching off the lamp with a warm smile",
+   "a made bed with a fluffy pillow next to the desk"
   ],
   "hook": "the big yawn in front of the late-night laptop and the lamp being switched off",
   "avoid": [
@@ -14550,7 +14550,10 @@
    "logos",
    "speech bubbles",
    "Zzz letters",
-   "coffee"
+   "coffee",
+   "Adam shown twice",
+   "a third person",
+   "a child"
   ],
   "cast": [
    "adam",
@@ -14589,6 +14592,6 @@
     }
    }
   ],
-  "reply_show": "'should get more sleep' is Adam's big yawn late at night with the moon outside; 'sleep well' is Leila switching off the lamp with a warm smile; 'good night' is Adam waving on his way to bed."
+  "reply_show": "'should get more sleep' is Adam's big yawn late at night with the moon outside; 'sleep well' is Leila switching off the lamp with a warm smile; 'good night' is Adam waving back to her while half-closing the laptop, the bed waiting beside him."
  }
 }
