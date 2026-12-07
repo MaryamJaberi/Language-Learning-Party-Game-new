@@ -11995,5 +11995,332 @@
    "nika",
    "adam"
   ]
+ },
+ "c_where_did_you_buy_that_jacket": {
+  "kind": "scene",
+  "idea": "a friend admires a new jacket and asks where it was bought; it came cheap from the market",
+  "moment": "On a school-yard bench Nika points admiringly at Rona's bright new saffron-yellow jacket with wide curious eyes; Rona proudly spreads her arms to show it off, and a thought cloud above Rona shows an outdoor market stall with jackets hanging on a rail and just two small coins in her hand",
+  "show": [
+   "Rona proudly showing off a new saffron-yellow jacket, arms spread",
+   "Nika pointing at the jacket, curious and admiring",
+   "thought cloud: an outdoor market stall with jackets on a rail and two small coins"
+  ],
+  "hook": "the market stall in the thought cloud next to the shiny new jacket",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price tags",
+   "brand labels"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ],
+  "reply": "At the market. It was cheap!",
+  "reply_show": "Rona's thought cloud of the market stall and the two small coins",
+  "reply_tr": {
+   "nl": "Op de markt. Hij was goedkoop!",
+   "de": "Auf dem Markt. Sie war billig!",
+   "fr": "Au marché. Elle n'était pas chère !",
+   "es": "En el mercado. ¡Era barata!",
+   "it": "Al mercato. Costava poco!",
+   "pt": "Na feira. Foi barata!",
+   "tr": "Pazardan. Çok ucuzdu!",
+   "pl": "Na targu. Była tania!",
+   "uk": "На ринку. Вона була дешева!",
+   "ar": "من السوق. كانت رخيصة!",
+   "fa": "از بازار. ارزون بود!",
+   "hi": "बाज़ार से। सस्ती थी!",
+   "zh": "在市场买的。很便宜！",
+   "ja": "市場で。安かったよ！",
+   "ko": "시장에서. 싸더라!"
+  }
+ },
+ "c_it_was_raining_when_we_left_the_house": {
+  "kind": "scene",
+  "idea": "at the moment they left home it was raining",
+  "moment": "Heavy rain pours on a Dutch brick street; Leila steps out of the front door, turning the key in the lock with one hand while opening a big umbrella with the other, and Timo in a yellow raincoat hops down the doorstep straight into a puddle, the open door still behind them",
+  "show": [
+   "heavy rain on a brick street",
+   "Leila locking the front door while opening an umbrella",
+   "Timo in a yellow raincoat jumping into a puddle on the doorstep"
+  ],
+  "hook": "the key turning in the door under the pouring rain",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "house numbers"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ]
+ },
+ "c_i_am_saving_up_for_a_holiday": {
+  "kind": "scene",
+  "idea": "she puts money aside, little by little, to pay for a holiday",
+  "moment": "At her desk Rona drops a coin into a round pink piggy bank, eyes closed with a dreamy smile; a thought cloud above shows a sunny beach with a palm tree and a small suitcase",
+  "show": [
+   "Rona dropping a coin into a pink piggy bank",
+   "dreamy smile",
+   "thought cloud: sunny beach, palm tree, small suitcase"
+  ],
+  "hook": "the coin going into the piggy bank below the beach dream",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing on the piggy bank"
+  ],
+  "cast": [
+   "rona"
+  ]
+ },
+ "c_have_you_seen_my_keys": {
+  "kind": "scene",
+  "idea": "he has lost his keys and asks; she shows him they are on the table",
+  "moment": "In a living room Adam, in his coat and ready to leave, frantically lifts a sofa cushion with a worried face, looking over his shoulder at Nika; Nika, holding a cup of tea, calmly points at the keys lying in plain sight on the kitchen table",
+  "show": [
+   "Adam in a coat lifting a sofa cushion, worried",
+   "Nika with a cup of tea pointing",
+   "a bunch of keys clearly on the table"
+  ],
+  "hook": "the keys in plain sight on the table while he searches under the cushion",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "They're on the table.",
+  "reply_show": "Nika's pointing finger and the keys clearly lying on the table",
+  "reply_tr": {
+   "nl": "Ze liggen op tafel.",
+   "de": "Sie liegen auf dem Tisch.",
+   "fr": "Elles sont sur la table.",
+   "es": "Están en la mesa.",
+   "it": "Sono sul tavolo.",
+   "pt": "Estão em cima da mesa.",
+   "tr": "Masanın üstünde.",
+   "pl": "Leżą na stole.",
+   "uk": "Вони на столі.",
+   "ar": "إنها على الطاولة.",
+   "fa": "روی میزن.",
+   "hi": "वे मेज़ पर हैं।",
+   "zh": "在桌子上。",
+   "ja": "テーブルの上だよ。",
+   "ko": "탁자 위에 있어."
+  }
+ },
+ "c_is_this_dish_spicy": {
+  "kind": "scene",
+  "idea": "a customer asks if a dish is spicy; the cook warns her it is very spicy",
+  "moment": "At an outdoor food-market stall Rosa leans forward and points at a steaming bowl topped with red chili peppers, eyebrows raised in a question; Omid behind the stall nods, fanning his open mouth with one hand as if it burns, and pushes a glass of water toward her with the other",
+  "show": [
+   "Rosa pointing at a bowl with red chili peppers, questioning look",
+   "Omid behind the stall fanning his mouth",
+   "a glass of water pushed toward Rosa"
+  ],
+  "hook": "Omid fanning his burning mouth over the chili bowl",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "menu boards with writing",
+   "fire or flames"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "reply": "Yes, very spicy! Be careful.",
+  "reply_show": "Omid's nod, hand fanning his mouth, and the glass of water he offers",
+  "reply_tr": {
+   "nl": "Ja, heel pittig! Pas op.",
+   "de": "Ja, sehr scharf! Vorsicht.",
+   "fr": "Oui, très épicé ! Attention.",
+   "es": "¡Sí, muy picante! Cuidado.",
+   "it": "Sì, molto piccante! Attenzione.",
+   "pt": "Sim, muito picante! Cuidado.",
+   "tr": "Evet, çok acı! Dikkat et.",
+   "pl": "Tak, bardzo ostre! Uważaj.",
+   "uk": "Так, дуже гостре! Обережно.",
+   "ar": "نعم، حارّ جداً! انتبه.",
+   "fa": "آره، خیلی تنده! مراقب باش.",
+   "hi": "हाँ, बहुत तीखा है! ध्यान से।",
+   "zh": "对，很辣！小心。",
+   "ja": "うん、すごく辛いよ！気をつけて。",
+   "ko": "응, 아주 매워! 조심해."
+  }
+ },
+ "c_what_would_you_like_to_drink": {
+  "kind": "scene",
+  "idea": "the cafe owner takes the order: he wants a coffee, she says no dessert",
+  "moment": "In a cosy cafe Zara in her saffron apron stands at a small table with a notepad, pen ready, looking attentively at her guests; Yusuf raises a finger and points at the coffee machine behind the counter where a cup is steaming; Rosa smiles and politely holds up her hand to stop a plate of cake that Zara offers on a tray",
+  "show": [
+   "Zara with apron and notepad taking the order",
+   "Yusuf pointing at a steaming cup at the coffee machine",
+   "Rosa politely holding up her hand to refuse a slice of cake"
+  ],
+  "hook": "Rosa's polite stop-hand in front of the cake",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing on the notepad",
+   "menu boards with writing"
+  ],
+  "cast": [
+   "zara",
+   "yusuf",
+   "rosa"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "What would you like to drink?",
+    "id": "c_what_would_you_like_to_drink"
+   },
+   {
+    "by": "yusuf",
+    "text": "I fancy a coffee.",
+    "id": "c_i_fancy_a_coffee"
+   },
+   {
+    "by": "rosa",
+    "text": "No dessert for me, thanks.",
+    "id": "c_no_dessert_for_me_thanks"
+   }
+  ],
+  "reply_show": "Zara's question is her notepad and attentive look; Yusuf's 'I fancy a coffee' is his finger pointing at the steaming cup; Rosa's 'no dessert for me' is her polite stop-hand in front of the cake"
+ },
+ "c_im_a_bit_nervous": {
+  "kind": "scene",
+  "idea": "a learner driver feels nervous; the instructor encourages her",
+  "moment": "Inside a small car on a quiet street, Nika grips the steering wheel tightly with both hands, shoulders up, biting her lip, a drop of sweat on her forehead; in the passenger seat Omid smiles warmly and gives her a big thumbs-up",
+  "show": [
+   "Nika gripping the steering wheel, shoulders up, biting her lip",
+   "Omid in the passenger seat with a big thumbs-up and warm smile",
+   "view of a quiet street through the windscreen"
+  ],
+  "hook": "her white-knuckle grip next to his big thumbs-up",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "licence plates",
+   "L-plates with letters"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "I'm a bit nervous.",
+    "id": "c_im_a_bit_nervous"
+   },
+   {
+    "by": "omid",
+    "text": "You're doing better than you think.",
+    "id": "c_youre_doing_better_than_you_think"
+   }
+  ],
+  "reply_show": "Nika's 'a bit nervous' is her tight grip and bitten lip; Omid's encouragement is his warm smile and big thumbs-up"
+ },
+ "c_this_tastes_amazing": {
+  "kind": "scene",
+  "idea": "a guest loves the food and sends praise to the cook",
+  "moment": "At a restaurant table Adam takes a bite, eyes closed in delight, hand on his heart; Nika beside him turns toward the open kitchen hatch and raises her glass toward the cook; in the hatch Sam in a white chef's hat beams proudly",
+  "show": [
+   "Adam eating with eyes closed in delight, hand on heart",
+   "Nika raising her glass toward the kitchen hatch",
+   "Sam in a chef's hat beaming in the kitchen hatch"
+  ],
+  "hook": "the glass raised toward the proud cook in the hatch",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "menu boards with writing"
+  ],
+  "cast": [
+   "adam",
+   "nika",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "This tastes amazing!",
+    "id": "c_this_tastes_amazing"
+   },
+   {
+    "by": "nika",
+    "text": "Compliments to the chef!",
+    "id": "c_compliments_to_the_chef"
+   }
+  ],
+  "reply_show": "Adam's 'tastes amazing' is his delighted closed eyes and hand on heart; Nika's 'compliments to the chef' is her glass raised toward Sam, who beams in the kitchen hatch"
+ },
+ "c_i_feel_a_bit_sick": {
+  "kind": "scene",
+  "idea": "a child feels unwell; his mother tells him to drink lots of water",
+  "moment": "On the sofa under a blanket Timo sits pale and slumped, one hand on his tummy; Leila kneels beside him, holding out a big glass of water and a full water jug, with a caring look",
+  "show": [
+   "Timo pale and slumped under a blanket, hand on tummy",
+   "Leila kneeling, offering a big glass of water",
+   "a full water jug"
+  ],
+  "hook": "the big glass and full jug held out to the pale boy",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "pills",
+   "medicine bottles",
+   "thermometer numbers"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "I feel a bit sick.",
+    "id": "c_i_feel_a_bit_sick"
+   },
+   {
+    "by": "leila",
+    "text": "Drink plenty of water.",
+    "id": "c_drink_plenty_of_water"
+   }
+  ],
+  "reply_show": "Timo's 'feel a bit sick' is his pale slumped body and hand on his tummy; Leila's 'drink plenty of water' is the big glass and the full jug she holds out"
  }
 }
