@@ -13521,12 +13521,13 @@
  },
  "c_i_wont_be_able_to_come_on_friday": {
   "kind": "scene",
-  "idea": "a woman cannot come to the party on Friday because she will be travelling",
-  "moment": "Zara stands at a wall calendar holding a party invitation card with balloons on it; she shakes her head sadly and points at one calendar day that has a small suitcase and airplane drawn on it, and the same day also has a tiny balloon drawing with a cross through it",
+  "idea": "Leila invites Zara to her party on Friday, but Zara cannot come because she will be travelling; Leila is sorry but wishes her a nice trip",
+  "moment": "In a cafe, Leila hands Zara a party invitation card with balloons on it; Zara, with a small packed suitcase beside her chair, shakes her head with a sorry face and points at a wall calendar where one day shows a small suitcase and airplane drawing and a crossed-out balloon; Leila makes a little sad face but smiles and waves toward the suitcase as if saying goodbye for the trip",
   "show": [
-   "Zara holding a party invitation with balloons",
-   "Zara shaking her head with a sorry face",
-   "calendar day with a suitcase and airplane drawing and a crossed-out balloon"
+   "Leila handing Zara a party invitation with balloons",
+   "Zara with a sorry face shaking her head, a small packed suitcase next to her",
+   "calendar day with a suitcase and airplane drawing and a crossed-out balloon",
+   "Leila's sorry-but-friendly smile, waving toward the suitcase"
   ],
   "hook": "one calendar day holding both the suitcase and the crossed-out party balloon",
   "avoid": [
@@ -13539,8 +13540,28 @@
    "readable dates"
   ],
   "cast": [
-   "zara"
-  ]
+   "zara",
+   "leila"
+  ],
+  "reply": "Oh no! Have a nice trip!",
+  "reply_show": "Leila's sorry face turning into a warm wave at Zara's packed suitcase",
+  "reply_tr": {
+   "nl": "O nee! Goede reis!",
+   "de": "Oh nein! Gute Reise!",
+   "fr": "Oh non ! Bon voyage !",
+   "es": "¡Oh, no! ¡Buen viaje!",
+   "it": "Oh no! Buon viaggio!",
+   "pt": "Ah, não! Boa viagem!",
+   "tr": "Olamaz! İyi yolculuklar!",
+   "pl": "Och nie! Miłej podróży!",
+   "uk": "Ой, ні! Гарної подорожі!",
+   "ar": "يا للأسف! رحلة سعيدة!",
+   "fa": "ای وای! سفر خوش!",
+   "hi": "अरे नहीं! आपकी यात्रा शुभ हो!",
+   "zh": "哎呀！旅途愉快！",
+   "ja": "えー、残念！いい旅を！",
+   "ko": "아, 아쉽다! 즐거운 여행 되세요!"
+  }
  },
  "c_i_must_finish_this_by_tomorrow": {
   "kind": "scene",
