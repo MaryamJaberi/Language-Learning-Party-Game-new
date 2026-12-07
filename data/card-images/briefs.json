@@ -13655,11 +13655,11 @@
  "c_what_do_you_think_of_the_new_manager": {
   "kind": "scene",
   "idea": "at work a man asks his colleague what she thinks of the new manager; she says the manager is very nice",
-  "moment": "In an office kitchen Adam, holding a coffee cup, leans toward Rona with a curious face and nods toward the background, where Zara, the new manager with a new lanyard badge, cheerfully offers a box of cakes to the team; Rona smiles warmly and gives a thumbs-up",
+  "moment": "In an office kitchen Adam, holding a coffee cup, leans toward Leila with a curious face and points his thumb toward the background, where Zara, the new manager (a woman with curly dark hair in a bun, wearing a smart lapis blazer instead of her apron, with a new lanyard badge), cheerfully hands cakes from an open box to two smiling office colleagues at their desks; Leila smiles warmly and gives a big thumbs-up",
   "show": [
-   "Adam with a coffee cup leaning in with a curious face, nodding toward Zara",
-   "Zara in the background with a blank badge on a lanyard, offering a box of cakes to colleagues",
-   "Rona smiling with a thumbs-up"
+   "Adam with a coffee cup leaning in with a curious face, pointing his thumb toward Zara",
+   "Zara clearly a woman in a lapis blazer with a blank lanyard badge, handing cakes from a box to two smiling colleagues at desks",
+   "Leila smiling with a big thumbs-up"
   ],
   "hook": "the new manager handing out cakes behind the two colleagues' quiet chat",
   "avoid": [
@@ -13669,15 +13669,17 @@
    "logos",
    "speech bubbles",
    "writing on badges",
-   "name tags with text"
+   "name tags with text",
+   "apron on the manager",
+   "a cafe counter"
   ],
   "cast": [
    "adam",
-   "rona",
+   "leila",
    "zara"
   ],
   "reply": "She's very nice!",
-  "reply_show": "Rona's warm smile and thumbs-up while Zara kindly shares cakes",
+  "reply_show": "Leila's warm smile and thumbs-up while Zara kindly shares cakes",
   "reply_tr": {
    "nl": "Ze is heel aardig!",
    "de": "Sie ist sehr nett!",
