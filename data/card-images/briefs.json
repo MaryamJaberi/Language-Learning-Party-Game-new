@@ -12704,5 +12704,370 @@
   "cast": [
    "omid"
   ]
+ },
+ "c_ive_got_a_temperature": {
+  "kind": "scene",
+  "idea": "at the doctor's a young man says he has a fever; the doctor asks how long; he says since yesterday",
+  "moment": "In a doctor's examination room Adam sits on the examination bench, red-cheeked and sweaty, holding a thermometer out to Zara, the doctor in a white coat with a stethoscope; Zara leans toward him with a questioning tilt of her head and holds up a small hourglass; a thought cloud above Adam shows yesterday: himself in bed under a blanket with a moon in the window",
+  "show": [
+   "Adam hot and sweaty on the examination bench holding a thermometer",
+   "Zara the doctor in a white coat with a stethoscope",
+   "Zara holding up a small hourglass, asking",
+   "thought cloud: Adam in bed at night under a blanket"
+  ],
+  "hook": "the hourglass in the doctor's hand next to Adam's 'yesterday in bed' thought cloud",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "temperature numbers on the thermometer",
+   "red crosses with writing"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "I've got a temperature.",
+    "id": "c_ive_got_a_temperature"
+   },
+   {
+    "by": "zara",
+    "text": "How long have you had these symptoms?",
+    "id": "c_how_long_have_you_had_these_symptoms"
+   },
+   {
+    "by": "adam",
+    "text": "Since yesterday.",
+    "tr": {
+     "nl": "Sinds gisteren.",
+     "de": "Seit gestern.",
+     "fr": "Depuis hier.",
+     "es": "Desde ayer.",
+     "it": "Da ieri.",
+     "pt": "Desde ontem.",
+     "tr": "Dünden beri.",
+     "pl": "Od wczoraj.",
+     "uk": "Від учора.",
+     "ar": "منذ الأمس.",
+     "fa": "از دیروز.",
+     "hi": "कल से।",
+     "zh": "从昨天开始。",
+     "ja": "昨日からです。",
+     "ko": "어제부터요."
+    }
+   }
+  ],
+  "reply_show": "Adam's fever is his red sweaty face and the thermometer; Zara's 'how long' is the hourglass and her questioning head tilt; 'since yesterday' is the thought cloud of Adam ill in bed last night"
+ },
+ "c_ill_write_you_a_prescription": {
+  "kind": "scene",
+  "idea": "a doctor writes a prescription; the grandmother asks how long the medicine takes to work; the doctor says about two days",
+  "moment": "At a doctor's wooden desk Omid in a white coat writes on a small prescription pad with a pen and slides a box of pills toward Rosa; Rosa, holding her handbag on her lap, points at the pill box with a curious look; Omid holds up two fingers, and beside him two small suns rise one after another over a little hill",
+  "show": [
+   "Omid the doctor writing on a small prescription pad",
+   "a pill box pushed across the desk",
+   "Rosa pointing at the pill box, curious",
+   "Omid holding up two fingers",
+   "two small suns over a hill (two days)"
+  ],
+  "hook": "Omid's two raised fingers next to the two little suns",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable writing on the pad",
+   "labels on the pill box"
+  ],
+  "cast": [
+   "omid",
+   "rosa"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "I'll write you a prescription.",
+    "id": "c_ill_write_you_a_prescription"
+   },
+   {
+    "by": "rosa",
+    "text": "How long does it take to work?",
+    "id": "c_how_long_does_it_take_to_work"
+   },
+   {
+    "by": "omid",
+    "text": "About two days.",
+    "tr": {
+     "nl": "Ongeveer twee dagen.",
+     "de": "Ungefähr zwei Tage.",
+     "fr": "Environ deux jours.",
+     "es": "Unos dos días.",
+     "it": "Circa due giorni.",
+     "pt": "Uns dois dias.",
+     "tr": "Yaklaşık iki gün.",
+     "pl": "Około dwóch dni.",
+     "uk": "Приблизно два дні.",
+     "ar": "حوالي يومين.",
+     "fa": "حدود دو روز.",
+     "hi": "लगभग दो दिन।",
+     "zh": "大约两天。",
+     "ja": "二日くらいです。",
+     "ko": "이틀 정도요."
+    }
+   }
+  ],
+  "reply_show": "the prescription is Omid writing on the pad; Rosa's question is her finger on the pill box; the answer is his two fingers and the two rising suns"
+ },
+ "c_i_passed_the_test": {
+  "kind": "scene",
+  "idea": "a girl tells her mother she passed the test; the mother is proud",
+  "moment": "Mia runs into the kitchen with her school bag still on, holding up a test paper with one huge green tick, jumping with joy; Leila at the counter opens her arms wide for a hug with a proud, happy smile",
+  "show": [
+   "Mia jumping, holding up a paper with a big green tick",
+   "school bag on her back",
+   "Leila opening her arms, proud and happy"
+  ],
+  "hook": "the huge green tick on Mia's paper",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "grades",
+   "readable writing on the paper",
+   "red marks"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ],
+  "reply": "Well done! I'm so proud of you.",
+  "reply_show": "Leila's wide-open arms and proud smile",
+  "reply_tr": {
+   "nl": "Goed gedaan! Ik ben zo trots op je.",
+   "de": "Gut gemacht! Ich bin so stolz auf dich.",
+   "fr": "Bravo ! Je suis si fière de toi.",
+   "es": "¡Muy bien! Estoy muy orgullosa de ti.",
+   "it": "Brava! Sono così orgogliosa di te.",
+   "pt": "Muito bem! Estou tão orgulhosa de você.",
+   "tr": "Aferin! Seninle gurur duyuyorum.",
+   "pl": "Brawo! Jestem z ciebie taka dumna.",
+   "uk": "Молодець! Я так тобою пишаюся.",
+   "ar": "أحسنتِ! أنا فخورة بكِ جدًا.",
+   "fa": "آفرین! خیلی بهت افتخار می‌کنم.",
+   "hi": "शाबाश! मुझे तुम पर बहुत गर्व है।",
+   "zh": "真棒！我真为你骄傲。",
+   "ja": "よくやったね！とても誇りに思うよ。",
+   "ko": "잘했어! 정말 자랑스러워."
+  }
+ },
+ "c_is_there_a_kids_menu": {
+  "kind": "scene",
+  "idea": "a father asks the waitress if there is a menu for children; she gives the boy a children's menu",
+  "moment": "At a restaurant table Sam holds a big dark grown-up menu and looks up at Nika, a waitress with a notepad, while Timo next to him looks bored; Nika smiles and hands Timo a small bright menu with pictures of a burger, a pizza slice and an ice cream, and a little box of crayons; Timo's face lights up",
+  "show": [
+   "Sam with a big dark grown-up menu, asking",
+   "Nika the waitress handing over a small bright picture menu",
+   "pictures of burger, pizza slice and ice cream on the small menu",
+   "a little box of crayons",
+   "Timo lighting up"
+  ],
+  "hook": "the small bright picture menu with crayons next to the big dark grown-up menu",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "prices",
+   "readable menu writing"
+  ],
+  "cast": [
+   "sam",
+   "nika",
+   "timo"
+  ],
+  "reply": "Yes, here you are.",
+  "reply_show": "Nika handing Timo the small picture menu and crayons",
+  "reply_tr": {
+   "nl": "Ja, alsjeblieft.",
+   "de": "Ja, bitte schön.",
+   "fr": "Oui, voilà.",
+   "es": "Sí, aquí tiene.",
+   "it": "Sì, ecco a lei.",
+   "pt": "Sim, aqui está.",
+   "tr": "Evet, buyurun.",
+   "pl": "Tak, proszę bardzo.",
+   "uk": "Так, ось, будь ласка.",
+   "ar": "نعم، تفضّل.",
+   "fa": "بله، بفرمایید.",
+   "hi": "हाँ, यह लीजिए।",
+   "zh": "有的，给您。",
+   "ja": "はい、どうぞ。",
+   "ko": "네, 여기 있어요."
+  }
+ },
+ "c_could_you_recommend_a_good_restaurant": {
+  "kind": "scene",
+  "idea": "a traveller asks the hotel receptionist for a good restaurant; she points to a pizza place on the map",
+  "moment": "At a small hotel reception desk Yusuf, with a suitcase beside him, rubs his stomach and raises his eyebrows in a hopeful question; Nika behind the desk spreads a paper street map and taps a spot marked with a tiny pizza drawing near the hotel with a smile, then points out of the window to the corner",
+  "show": [
+   "Yusuf with suitcase, rubbing his hungry stomach, asking",
+   "Nika at the reception desk",
+   "paper map with a tiny pizza drawing",
+   "Nika's finger on the pizza spot"
+  ],
+  "hook": "Nika's finger tapping the tiny pizza drawing on the map",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "street names",
+   "readable signs"
+  ],
+  "cast": [
+   "yusuf",
+   "nika"
+  ],
+  "reply": "There is a nice pizza place near here.",
+  "reply_show": "Nika's finger on the tiny pizza drawing close to the hotel on the map",
+  "reply_tr": {
+   "nl": "Er is een leuke pizzeria hier vlakbij.",
+   "de": "Hier in der Nähe gibt es eine gute Pizzeria.",
+   "fr": "Il y a une bonne pizzeria près d'ici.",
+   "es": "Hay una pizzería muy buena cerca de aquí.",
+   "it": "C'è una bella pizzeria qui vicino.",
+   "pt": "Há uma pizzaria boa aqui perto.",
+   "tr": "Yakında güzel bir pizzacı var.",
+   "pl": "Niedaleko jest dobra pizzeria.",
+   "uk": "Поруч є гарна піцерія.",
+   "ar": "يوجد مطعم بيتزا جيد قريب من هنا.",
+   "fa": "یه پیتزافروشی خوب همین نزدیکیه.",
+   "hi": "यहाँ पास में एक अच्छी पिज़्ज़ा की जगह है।",
+   "zh": "附近有一家不错的披萨店。",
+   "ja": "この近くにいいピザ屋がありますよ。",
+   "ko": "근처에 괜찮은 피자집이 있어요."
+  }
+ },
+ "c_hold_the_door_please": {
+  "kind": "scene",
+  "idea": "a man carrying a tall stack of boxes asks a girl to hold the door; she holds it open",
+  "moment": "At the glass entrance door of an apartment building Sam walks with a tall wobbling stack of cardboard boxes that hides half his face, the door is swinging shut; Rona, just inside, catches the door with one hand and holds it wide open with a friendly smile, stepping aside",
+  "show": [
+   "Sam carrying a tall wobbling stack of boxes",
+   "door swinging shut",
+   "Rona holding the door wide open with one hand, smiling"
+  ],
+  "hook": "Rona's hand catching the closing door just in front of the box stack",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "labels on the boxes",
+   "door signs"
+  ],
+  "cast": [
+   "sam",
+   "rona"
+  ],
+  "reply": "Sure, no problem!",
+  "reply_show": "Rona holding the door wide open with a friendly smile",
+  "reply_tr": {
+   "nl": "Tuurlijk, geen probleem!",
+   "de": "Klar, kein Problem!",
+   "fr": "Bien sûr, pas de problème !",
+   "es": "¡Claro, no hay problema!",
+   "it": "Certo, nessun problema!",
+   "pt": "Claro, sem problema!",
+   "tr": "Tabii, sorun değil!",
+   "pl": "Jasne, nie ma problemu!",
+   "uk": "Звісно, без проблем!",
+   "ar": "طبعًا، لا مشكلة!",
+   "fa": "حتماً، مشکلی نیست!",
+   "hi": "ज़रूर, कोई बात नहीं!",
+   "zh": "当然，没问题！",
+   "ja": "もちろん、いいですよ！",
+   "ko": "그럼요, 문제없어요!"
+  }
+ },
+ "c_i_lost_my_luggage": {
+  "kind": "scene",
+  "idea": "a woman's suitcase did not arrive at the airport",
+  "moment": "At an airport baggage belt that is now empty and still, Zara stands alone holding only a small baggage claim ticket and staring at the empty belt with a worried open mouth; in the background other travellers walk away happily pulling their suitcases; a thought cloud above Zara shows her own yellow suitcase",
+  "show": [
+   "empty, still baggage belt",
+   "Zara holding only a small ticket, worried",
+   "other travellers walking away with suitcases",
+   "thought cloud with her yellow suitcase"
+  ],
+  "hook": "the empty belt under Zara's thought cloud of her yellow suitcase",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "flight boards",
+   "readable signs"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_the_kitchen_is_closed": {
+  "kind": "scene",
+  "idea": "a chef tells a hungry man the kitchen is already closed; the man is disappointed because he is hungry",
+  "moment": "Late in the evening in a restaurant where chairs are already turned upside down on the tables, the chef Omid pulls down a metal shutter over the kitchen hatch and shrugs apologetically; Adam stands at the door, hungry, holding his stomach, his face falling",
+  "show": [
+   "chef Omid pulling down a metal shutter over the kitchen hatch",
+   "chairs upside down on the tables",
+   "Adam at the door, hungry, holding his stomach, disappointed",
+   "dark window with a moon",
+   "small thought cloud above Adam with a steaming plate of food"
+  ],
+  "hook": "the half-closed shutter over the kitchen hatch",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "clocks with numbers",
+   "open signs"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "Oh no! I'm so hungry.",
+  "reply_show": "Adam holding his rumbling stomach with both hands, shoulders dropped, sad face, with a small thought cloud of a steaming plate of food",
+  "reply_tr": {
+   "nl": "O nee! Ik heb zo'n honger.",
+   "de": "Oh nein! Ich habe so einen Hunger.",
+   "fr": "Oh non ! J'ai très faim.",
+   "es": "¡Oh, no! Tengo mucha hambre.",
+   "it": "Oh no! Ho tanta fame.",
+   "pt": "Ah, não! Estou com tanta fome.",
+   "tr": "Olamaz! Çok açım.",
+   "pl": "O nie! Jestem taki głodny.",
+   "uk": "Ой, ні! Я такий голодний.",
+   "ar": "يا للأسف! أنا جائع جدًا.",
+   "fa": "ای وای! خیلی گرسنه‌ام.",
+   "hi": "अरे नहीं! मुझे बहुत भूख लगी है।",
+   "zh": "哦，不！我好饿。",
+   "ja": "えっ、そんな！すごくおなかがすいているのに。",
+   "ko": "아, 이런! 너무 배고파요."
+  }
  }
 }
