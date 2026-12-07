@@ -12343,5 +12343,345 @@
    }
   ],
   "reply_show": "Timo's 'feel a bit sick' is his pale slumped body and hand on his tummy; Leila's 'drink plenty of water' is the big glass and the full jug she holds out"
+ },
+ "c_did_you_get_my_message": {
+  "kind": "scene",
+  "idea": "a wife phones to ask if her husband got her message; he has just seen it but is busy and will call back",
+  "moment": "Split scene: on the left Leila at home in the kitchen holds her phone to her ear with a questioning look, pointing at the phone; on the right Sam stands at a busy supermarket checkout with a full basket on his arm, his phone held up showing a big new-message envelope symbol, and he lifts one finger as if to say 'one moment'",
+  "show": [
+   "Leila on the phone in the kitchen, questioning look",
+   "Sam at a busy checkout with a full basket",
+   "Sam's phone screen showing a big envelope symbol",
+   "Sam raising one finger: one moment"
+  ],
+  "hook": "the big envelope symbol on Sam's phone while he holds up one finger",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "words on the phone screen",
+   "price tags with numbers"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Did you get my message?",
+    "id": "c_did_you_get_my_message"
+   },
+   {
+    "by": "sam",
+    "text": "I have just received your message.",
+    "id": "c_i_have_just_received_your_message"
+   },
+   {
+    "by": "sam",
+    "text": "I'll call you back.",
+    "id": "c_ill_call_you_back"
+   }
+  ],
+  "reply_show": "Leila's question is her pointing at her phone with a questioning look; Sam's 'just received' is the fresh envelope symbol on his screen; his 'call you back' is his raised one-finger 'one moment' at the busy checkout"
+ },
+ "c_is_this_seat_taken": {
+  "kind": "scene",
+  "idea": "in a dark cinema a man asks if the seat is taken; a woman says it is free",
+  "moment": "In a dark cinema with red velvet seats, lit by the glow of the big screen, Adam stands in the row holding a big tub of popcorn and points at an empty red seat; Nika, sitting next to it, smiles and sweeps her open hand toward the empty seat, inviting him to sit",
+  "show": [
+   "Adam holding popcorn, pointing at an empty red cinema seat",
+   "Nika smiling, open hand toward the empty seat",
+   "dark cinema with glowing screen"
+  ],
+  "hook": "the one empty red seat between Adam's pointing finger and Nika's inviting hand",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "film images with words",
+   "exit signs with letters"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "No, it's free. Sit down!",
+  "reply_show": "Nika's smile and open hand sweeping toward the empty seat",
+  "reply_tr": {
+   "nl": "Nee, hij is vrij. Ga zitten!",
+   "de": "Nein, der ist frei. Setz dich!",
+   "fr": "Non, elle est libre. Assieds-toi !",
+   "es": "No, está libre. ¡Siéntate!",
+   "it": "No, è libero. Siediti!",
+   "pt": "Não, está livre. Senta-te!",
+   "tr": "Hayır, boş. Otur!",
+   "pl": "Nie, jest wolne. Siadaj!",
+   "uk": "Ні, вільне. Сідай!",
+   "ar": "لا، إنه فارغ. اجلس!",
+   "fa": "نه، خالیه. بشین!",
+   "hi": "नहीं, खाली है। बैठ जाओ!",
+   "zh": "没有，是空的。坐吧！",
+   "ja": "いいえ、空いてるよ。どうぞ座って！",
+   "ko": "아니요, 비어 있어요. 앉으세요!"
+  }
+ },
+ "c_whats_the_password": {
+  "kind": "scene",
+  "idea": "a woman asks for the password; the man has forgotten it",
+  "moment": "At a desk Rona sits at a laptop whose screen shows a big closed padlock and a row of empty dots, and turns to Omid with an open questioning hand; Omid stands behind her scratching his head with an embarrassed grin, a thought cloud above him holding a key with a big question mark",
+  "show": [
+   "laptop screen with a big padlock and empty dots",
+   "Rona turning with a questioning open hand",
+   "Omid scratching his head, embarrassed",
+   "thought cloud: a key and a question mark"
+  ],
+  "hook": "Omid's thought cloud with a key and a question mark",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable characters on the screen"
+  ],
+  "cast": [
+   "rona",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "rona",
+    "text": "What's the password?",
+    "id": "c_whats_the_password"
+   },
+   {
+    "by": "omid",
+    "text": "I forgot my password.",
+    "id": "c_i_forgot_my_password"
+   }
+  ],
+  "reply_show": "Rona's question is her open hand toward the locked padlock screen; Omid's 'forgot' is his head-scratching and the key-with-question-mark thought cloud"
+ },
+ "c_i_think_it_will_be_sunny_tomorrow": {
+  "kind": "scene",
+  "idea": "a grandmother thinks tomorrow will be sunny; the grandfather suggests going to the beach",
+  "moment": "In the evening at a living-room window Rosa points out at a clear pink sunset sky, and a thought cloud above her shows a bright sun over tomorrow's garden; next to her Yusuf happily holds up a striped beach ball and a sun hat",
+  "show": [
+   "Rosa pointing at a clear sunset sky through the window",
+   "thought cloud with a bright sun",
+   "Yusuf holding up a beach ball and a sun hat"
+  ],
+  "hook": "Rosa's sun thought cloud next to Yusuf's beach ball",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "calendars",
+   "weather apps"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Great! Let's go to the beach.",
+  "reply_show": "Yusuf's happy face holding up the beach ball and sun hat",
+  "reply_tr": {
+   "nl": "Super! Laten we naar het strand gaan.",
+   "de": "Super! Lass uns an den Strand gehen.",
+   "fr": "Super ! Allons à la plage.",
+   "es": "¡Genial! Vamos a la playa.",
+   "it": "Ottimo! Andiamo al mare.",
+   "pt": "Ótimo! Vamos à praia.",
+   "tr": "Harika! Hadi plaja gidelim.",
+   "pl": "Super! Chodźmy na plażę.",
+   "uk": "Чудово! Ходімо на пляж.",
+   "ar": "رائع! هيا نذهب إلى الشاطئ.",
+   "fa": "عالیه! بریم ساحل.",
+   "hi": "बढ़िया! चलो समुद्र तट चलते हैं।",
+   "zh": "太好了！我们去海边吧。",
+   "ja": "いいね！海に行こう。",
+   "ko": "좋아요! 바닷가에 가요."
+  }
+ },
+ "c_this_is_the_first_time_i_have_tried_this_dish": {
+  "kind": "scene",
+  "idea": "a guest tries a new foreign dish for the first time; the host asks if he likes it",
+  "moment": "At a dinner table Adam holds chopsticks awkwardly and lifts his very first dumpling toward his mouth with curious, careful eyes; across the table Leila leans in with clasped hands and hopeful raised eyebrows, waiting for his reaction; a steaming basket of dumplings sits between them",
+  "show": [
+   "Adam awkwardly holding chopsticks with one dumpling, curious first-try look",
+   "Leila leaning in, hands clasped, hopeful eyebrows",
+   "steaming bamboo basket of dumplings"
+  ],
+  "hook": "the very first dumpling held awkwardly in chopsticks",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "menus"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "Do you like it?",
+  "reply_show": "Leila leaning in with clasped hands and hopeful eyebrows, waiting for his verdict",
+  "reply_tr": {
+   "nl": "Vind je het lekker?",
+   "de": "Schmeckt es dir?",
+   "fr": "Tu aimes ?",
+   "es": "¿Te gusta?",
+   "it": "Ti piace?",
+   "pt": "Gostas?",
+   "tr": "Beğendin mi?",
+   "pl": "Smakuje ci?",
+   "uk": "Тобі смакує?",
+   "ar": "هل يعجبك؟",
+   "fa": "دوستش داری؟",
+   "hi": "तुम्हें पसंद आया?",
+   "zh": "你喜欢吗？",
+   "ja": "気に入った？",
+   "ko": "맛있어요?"
+  }
+ },
+ "c_i_have_to_catch_the_last_train": {
+  "kind": "scene",
+  "idea": "a guest must leave a dinner party to catch the last train; the host tells her to hurry and his wife asks her to text when home",
+  "moment": "Late at night at the front door of a cosy house, Zara pulls on her coat in a rush, and a thought cloud above her shows a train leaving a dark platform; Omid points at the plain wall clock (no numbers) with both hands near the top, urging her; Leila waves goodbye holding up her phone",
+  "show": [
+   "Zara rushing into her coat at the door",
+   "thought cloud: a train leaving a night platform",
+   "Omid pointing at the wall clock with hands near the top",
+   "Leila waving and holding up her phone"
+  ],
+  "hook": "the departing-train thought cloud above the rushing guest",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the clock"
+  ],
+  "cast": [
+   "zara",
+   "omid",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "I have to catch the last train.",
+    "id": "c_i_have_to_catch_the_last_train"
+   },
+   {
+    "by": "omid",
+    "text": "You'd better hurry.",
+    "id": "c_youd_better_hurry"
+   },
+   {
+    "by": "leila",
+    "text": "Text me when you get home.",
+    "id": "c_text_me_when_you_get_home"
+   }
+  ],
+  "reply_show": "Zara's 'last train' is her rushing into her coat under the night-train thought cloud; Omid's 'hurry' is him pointing at the late clock; Leila's 'text me' is her waving with her phone held up"
+ },
+ "c_how_long_have_you_lived_here": {
+  "kind": "scene",
+  "idea": "a new neighbour asks an old man how long he has lived here; he has lived here for a very long time",
+  "moment": "In front of an old ivy-covered house, Nika, just moved in next door, holds a cardboard moving box and asks with a curious tilted head; Yusuf, leaning on his rake beside an enormous old tree, smiles proudly, and a thought cloud above him shows young Yusuf planting a tiny sapling at the same house",
+  "show": [
+   "Nika holding a moving box, curious head tilt",
+   "Yusuf leaning on a rake next to a huge old tree",
+   "old ivy-covered house",
+   "thought cloud: young Yusuf planting a tiny sapling"
+  ],
+  "hook": "the tiny sapling in the thought cloud next to the huge tree now",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "house numbers",
+   "writing on the box"
+  ],
+  "cast": [
+   "nika",
+   "yusuf"
+  ],
+  "reply": "For a very long time!",
+  "reply_show": "Yusuf's proud smile, the huge old tree and the thought cloud of him planting it as a young man",
+  "reply_tr": {
+   "nl": "Al heel lang!",
+   "de": "Schon sehr lange!",
+   "fr": "Depuis très longtemps !",
+   "es": "¡Desde hace muchísimo tiempo!",
+   "it": "Da tantissimo tempo!",
+   "pt": "Há muito tempo!",
+   "tr": "Çok uzun zamandır!",
+   "pl": "Od bardzo dawna!",
+   "uk": "Дуже давно!",
+   "ar": "منذ زمن طويل جداً!",
+   "fa": "خیلی وقته!",
+   "hi": "बहुत लंबे समय से!",
+   "zh": "很久很久了！",
+   "ja": "ずっと昔からだよ！",
+   "ko": "아주 오래됐어요!"
+  }
+ },
+ "c_the_atm_is_out_of_order": {
+  "kind": "scene",
+  "idea": "the cash machine is broken and gives no money",
+  "moment": "On a street, Sam stands in front of a cash machine in a wall whose screen is completely black and cracked, with red-and-white striped tape crossed over it and an orange traffic cone below; he holds his bank card in one hand and an empty open wallet in the other, shoulders dropped",
+  "show": [
+   "cash machine with a black cracked screen",
+   "red-and-white tape crossed over it, orange cone",
+   "Sam with bank card and empty wallet, shoulders dropped"
+  ],
+  "hook": "the striped tape crossed over the dead black screen",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "signs",
+   "bank names"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_the_traffic_is_terrible_today": {
+  "kind": "scene",
+  "idea": "the traffic is very bad today",
+  "moment": "From above a city street: a long jam of cars bumper to bumper stretches to the horizon; in the middle, in a small red car, Omid rests his forehead on the steering wheel in frustration, his coffee cup on the dashboard",
+  "show": [
+   "long jam of cars bumper to bumper to the horizon",
+   "Omid in a red car with his forehead on the steering wheel"
+  ],
+  "hook": "the endless line of cars around Omid's slumped head",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "licence plates",
+   "road signs with writing"
+  ],
+  "cast": [
+   "omid"
+  ]
  }
 }
