@@ -13565,13 +13565,13 @@
  },
  "c_i_must_finish_this_by_tomorrow": {
   "kind": "scene",
-  "idea": "a man has to finish his work before tomorrow morning",
-  "moment": "Late at night Sam sits at a desk lamp with a tall pile of papers, typing fast with a determined face, a dark window with a moon behind him; a thought cloud above him shows tomorrow morning: a rising sun and Sam handing a neat finished folder to a colleague",
+  "idea": "late at night a man has to finish his work before tomorrow morning; his wife understands and brings him tea",
+  "moment": "Late at night Sam sits at a desk lamp with a tall pile of papers, typing fast with a determined face, a dark window with a moon behind him; a thought cloud above him shows tomorrow morning: a rising sun and Sam handing a neat finished folder to a colleague; Leila in pajamas stands beside the desk and, with an understanding smile, puts a steaming cup of tea next to his laptop",
   "show": [
    "Sam typing fast at night with a determined face",
-   "tall pile of papers under a desk lamp",
-   "dark window with a moon",
-   "thought cloud: rising sun and Sam handing over a finished folder"
+   "tall pile of papers under a desk lamp, dark window with a moon",
+   "thought cloud: rising sun and Sam handing over a finished folder",
+   "Leila in pajamas smiling and setting a steaming cup of tea by the laptop"
   ],
   "hook": "the thought cloud of the morning sun and the finished folder handed over",
   "avoid": [
@@ -13584,8 +13584,28 @@
    "clocks with digits"
   ],
   "cast": [
-   "sam"
-  ]
+   "sam",
+   "leila"
+  ],
+  "reply": "OK. Here's some tea!",
+  "reply_show": "Leila's understanding smile as she sets a steaming cup of tea next to Sam's laptop",
+  "reply_tr": {
+   "nl": "Oké. Hier is wat thee!",
+   "de": "Okay. Hier ist ein Tee!",
+   "fr": "D'accord. Voilà du thé !",
+   "es": "Vale. ¡Aquí tienes un té!",
+   "it": "Va bene. Ecco un po' di tè!",
+   "pt": "Está bem. Aqui tens um chá!",
+   "tr": "Tamam. Al, biraz çay!",
+   "pl": "Dobrze. Masz tu herbatę!",
+   "uk": "Гаразд. Ось тобі чай!",
+   "ar": "حسنًا. تفضّل بعض الشاي!",
+   "fa": "باشه. این هم چای!",
+   "hi": "ठीक है। यह लो चाय!",
+   "zh": "好的。给你一杯茶！",
+   "ja": "わかった。はい、お茶どうぞ！",
+   "ko": "알았어. 여기 차 마셔!"
+  }
  },
  "c_the_prices_have_gone_up_a_lot": {
   "kind": "scene",
