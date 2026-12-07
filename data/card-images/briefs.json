@@ -13848,14 +13848,14 @@
  },
  "c_do_you_mind_if_i_sit_here": {
   "kind": "scene",
-  "idea": "in a full park a man politely asks a girl on a bench if he may sit there; she makes room and says yes",
-  "moment": "In a sunny park where every other bench is full of people, Omid holds a lunch sandwich and points politely at the free half of a bench; Mia, sitting with a book, slides her school bag off the bench to make room and sweeps her open hand to invite him",
+  "idea": "in a full park a man politely asks a young woman on a bench if he may sit there; she makes room and says yes",
+  "moment": "In a sunny park where every other bench is full of people, Omid holds a lunch sandwich and points politely at the free half of a bench; Nika, sitting with a book, slides her handbag off the bench to make room and sweeps her open hand to invite him",
   "show": [
    "other benches in the background full of people",
    "Omid with a sandwich pointing at the free half of the bench, polite face",
-   "Mia moving her bag off the bench and inviting him with an open hand"
+   "Nika moving her bag off the bench and inviting him with an open hand"
   ],
-  "hook": "Mia lifting her bag off the free half of the bench while all the other benches are full",
+  "hook": "Nika lifting her bag off the free half of the bench while all the other benches are full",
   "avoid": [
    "text",
    "letters",
@@ -13868,10 +13868,10 @@
   ],
   "cast": [
    "omid",
-   "mia"
+   "nika"
   ],
   "reply": "Not at all. Sit down, please!",
-  "reply_show": "Mia sliding her bag off the bench and inviting Omid with an open hand",
+  "reply_show": "Nika sliding her bag off the bench and inviting Omid with an open hand",
   "reply_tr": {
    "nl": "Nee hoor, ga zitten!",
    "de": "Nein, gar nicht! Setz dich ruhig.",
