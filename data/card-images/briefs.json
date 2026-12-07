@@ -13400,5 +13400,319 @@
    "ja": "ロックが大好きです！",
    "ko": "저는 록 음악을 정말 좋아해요!"
   }
+ },
+ "c_i_am_going_to_start_a_new_course_next_month": {
+  "kind": "scene",
+  "idea": "a woman tells her husband she will start a painting course next month; he is happy for her",
+  "moment": "At the kitchen table Leila proudly holds up a course flyer with a picture of a paintbrush and an easel, and with her other hand points at the next month's page of a wall calendar, which shows a small paintbrush drawing on its first day; Sam, across the table with a cup of tea, smiles widely and gives her a big thumbs-up",
+  "show": [
+   "Leila holding a flyer with a paintbrush and easel picture",
+   "Leila pointing at the next page of a wall calendar with a small paintbrush drawn on day one",
+   "Sam smiling with a big thumbs-up"
+  ],
+  "hook": "the paintbrush drawn on the first day of next month's calendar page",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable dates",
+   "month names",
+   "writing on the flyer"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "That's great!",
+  "reply_show": "Sam's wide smile and big thumbs-up",
+  "reply_tr": {
+   "nl": "Wat leuk!",
+   "de": "Das ist toll!",
+   "fr": "C'est génial !",
+   "es": "¡Qué bien!",
+   "it": "Fantastico!",
+   "pt": "Que ótimo!",
+   "tr": "Harika!",
+   "pl": "Świetnie!",
+   "uk": "Чудово!",
+   "ar": "هذا رائع!",
+   "fa": "چه عالی!",
+   "hi": "यह तो बढ़िया है!",
+   "zh": "太好了！",
+   "ja": "いいね！",
+   "ko": "잘됐다!"
+  }
+ },
+ "c_they_will_probably_arrive_late": {
+  "kind": "scene",
+  "idea": "the guests will probably be late because the traffic is terrible today",
+  "moment": "At a dinner table set for guests with two empty chairs, Leila looks at the wall clock with a slightly worried face; Sam turns his phone screen toward her, and the screen shows a picture of a long line of cars stuck in a traffic jam",
+  "show": [
+   "dinner table with two empty chairs and unused plates",
+   "Leila glancing at the wall clock",
+   "Sam showing his phone with a picture of a long traffic jam of cars"
+  ],
+  "hook": "the empty guest chairs next to the phone picture of a long traffic jam",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the clock",
+   "writing on the phone screen"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "They will probably arrive late.",
+    "id": "c_they_will_probably_arrive_late"
+   },
+   {
+    "by": "sam",
+    "text": "Traffic is terrible today.",
+    "id": "c_traffic_is_terrible_today"
+   }
+  ],
+  "reply_show": "'arrive late' is Leila looking at the clock beside two empty guest chairs; 'traffic is terrible' is the long jam of cars on Sam's phone"
+ },
+ "c_were_meeting_at_the_station_at_5": {
+  "kind": "scene",
+  "idea": "one friend says they meet at the station at five; the other says she will be a bit late",
+  "moment": "Two friends talk on a street corner; Nika points to a thought cloud showing a train station with a big round station clock whose hands show five o'clock and two smiling friends waving under it; Rona answers with an apologetic smile, one hand raised, and her own thought cloud shows the same station clock a little later, with herself running toward the station",
+  "show": [
+   "Nika pointing at her thought cloud: station with a round clock at five o'clock and two friends waving",
+   "Rona with an apologetic smile and raised hand",
+   "Rona's thought cloud: the same clock a little later and Rona running to the station"
+  ],
+  "hook": "the two station clocks: on time in Nika's cloud, a bit later in Rona's",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the clocks",
+   "station name signs"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "We're meeting at the station at 5.",
+    "id": "c_were_meeting_at_the_station_at_5"
+   },
+   {
+    "by": "rona",
+    "text": "I'll be a bit late.",
+    "id": "c_ill_be_a_bit_late"
+   }
+  ],
+  "reply_show": "'meeting at the station at 5' is Nika's cloud of the station clock at five with two friends; 'a bit late' is Rona's cloud of the clock a little later with her running"
+ },
+ "c_i_wont_be_able_to_come_on_friday": {
+  "kind": "scene",
+  "idea": "a woman cannot come to the party on Friday because she will be travelling",
+  "moment": "Zara stands at a wall calendar holding a party invitation card with balloons on it; she shakes her head sadly and points at one calendar day that has a small suitcase and airplane drawn on it, and the same day also has a tiny balloon drawing with a cross through it",
+  "show": [
+   "Zara holding a party invitation with balloons",
+   "Zara shaking her head with a sorry face",
+   "calendar day with a suitcase and airplane drawing and a crossed-out balloon"
+  ],
+  "hook": "one calendar day holding both the suitcase and the crossed-out party balloon",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "day names",
+   "readable dates"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_i_must_finish_this_by_tomorrow": {
+  "kind": "scene",
+  "idea": "a man has to finish his work before tomorrow morning",
+  "moment": "Late at night Sam sits at a desk lamp with a tall pile of papers, typing fast with a determined face, a dark window with a moon behind him; a thought cloud above him shows tomorrow morning: a rising sun and Sam handing a neat finished folder to a colleague",
+  "show": [
+   "Sam typing fast at night with a determined face",
+   "tall pile of papers under a desk lamp",
+   "dark window with a moon",
+   "thought cloud: rising sun and Sam handing over a finished folder"
+  ],
+  "hook": "the thought cloud of the morning sun and the finished folder handed over",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing on papers",
+   "clocks with digits"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_the_prices_have_gone_up_a_lot": {
+  "kind": "scene",
+  "idea": "at the supermarket a grandmother complains that prices have gone up a lot; her husband agrees everything is expensive",
+  "moment": "At a supermarket checkout Rosa holds up a very long receipt in shock, with only one small half-empty shopping bag; a thought cloud above her shows last year: a big full bag and a very short receipt; Yusuf next to her opens his empty wallet and nods with a sad smile",
+  "show": [
+   "Rosa shocked, holding a very long receipt",
+   "one small half-empty shopping bag",
+   "thought cloud: a big full bag with a very short receipt",
+   "Yusuf opening an empty wallet and nodding"
+  ],
+  "hook": "the long receipt for a small bag next to the cloud of a full bag with a short receipt",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "prices",
+   "digits on the receipt",
+   "shop logos"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Yes, everything is expensive!",
+  "reply_show": "Yusuf nodding with a sad smile while opening his empty wallet",
+  "reply_tr": {
+   "nl": "Ja, alles is duur!",
+   "de": "Ja, alles ist teuer!",
+   "fr": "Oui, tout est cher !",
+   "es": "¡Sí, todo está caro!",
+   "it": "Sì, è tutto caro!",
+   "pt": "Sim, está tudo caro!",
+   "tr": "Evet, her şey pahalı!",
+   "pl": "Tak, wszystko jest drogie!",
+   "uk": "Так, усе дороге!",
+   "ar": "نعم، كل شيء غالٍ!",
+   "fa": "آره، همه‌چیز گران است!",
+   "hi": "हाँ, सब कुछ महँगा है!",
+   "zh": "是啊，什么都贵！",
+   "ja": "うん、何でも高いね！",
+   "ko": "네, 다 비싸요!"
+  }
+ },
+ "c_what_do_you_think_of_the_new_manager": {
+  "kind": "scene",
+  "idea": "at work a man asks his colleague what she thinks of the new manager; she says the manager is very nice",
+  "moment": "In an office kitchen Adam, holding a coffee cup, leans toward Rona with a curious face and nods toward the background, where Zara, the new manager with a new lanyard badge, cheerfully offers a box of cakes to the team; Rona smiles warmly and gives a thumbs-up",
+  "show": [
+   "Adam with a coffee cup leaning in with a curious face, nodding toward Zara",
+   "Zara in the background with a blank badge on a lanyard, offering a box of cakes to colleagues",
+   "Rona smiling with a thumbs-up"
+  ],
+  "hook": "the new manager handing out cakes behind the two colleagues' quiet chat",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing on badges",
+   "name tags with text"
+  ],
+  "cast": [
+   "adam",
+   "rona",
+   "zara"
+  ],
+  "reply": "She's very nice!",
+  "reply_show": "Rona's warm smile and thumbs-up while Zara kindly shares cakes",
+  "reply_tr": {
+   "nl": "Ze is heel aardig!",
+   "de": "Sie ist sehr nett!",
+   "fr": "Elle est très gentille !",
+   "es": "¡Es muy simpática!",
+   "it": "È molto gentile!",
+   "pt": "Ela é muito simpática!",
+   "tr": "Çok iyi biri!",
+   "pl": "Jest bardzo miła!",
+   "uk": "Вона дуже мила!",
+   "ar": "إنها لطيفة جدًا!",
+   "fa": "خیلی مهربان است!",
+   "hi": "वह बहुत अच्छी हैं!",
+   "zh": "她人很好！",
+   "ja": "とても優しい人だよ！",
+   "ko": "정말 좋은 분이에요!"
+  }
+ },
+ "c_i_am_looking_forward_to_the_weekend": {
+  "kind": "scene",
+  "idea": "on Friday evening a father is happy the weekend is coming; the mother asks what to do; the boy wants to go to the beach",
+  "moment": "On a Friday evening in the hallway Sam has just dropped his work bag and stretches his arms up with a big happy smile; Leila, beside him, holds up a wall calendar page where the last two days are bright yellow with little suns and taps them with a questioning face; Timo runs in holding a bucket and spade, with a thought cloud of a sunny beach",
+  "show": [
+   "Sam stretching happily, work bag dropped on the floor",
+   "Leila tapping two bright yellow sunny days at the end of a calendar page with a questioning look",
+   "Timo with a bucket and spade",
+   "Timo's thought cloud: a sunny beach with waves"
+  ],
+  "hook": "the two sunny weekend days on the calendar and Timo's bucket and spade",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "day names",
+   "readable dates"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I am looking forward to the weekend.",
+    "id": "c_i_am_looking_forward_to_the_weekend"
+   },
+   {
+    "by": "leila",
+    "text": "What shall we do this weekend?",
+    "id": "c_what_shall_we_do_this_weekend"
+   },
+   {
+    "by": "timo",
+    "text": "Let's go to the beach!",
+    "tr": {
+     "nl": "Laten we naar het strand gaan!",
+     "de": "Lass uns an den Strand gehen!",
+     "fr": "Allons à la plage !",
+     "es": "¡Vamos a la playa!",
+     "it": "Andiamo al mare!",
+     "pt": "Vamos à praia!",
+     "tr": "Hadi plaja gidelim!",
+     "pl": "Chodźmy na plażę!",
+     "uk": "Ходімо на пляж!",
+     "ar": "لنذهب إلى الشاطئ!",
+     "fa": "بیایید برویم ساحل!",
+     "hi": "चलो समुद्र तट चलते हैं!",
+     "zh": "我们去海滩吧！",
+     "ja": "海に行こうよ！",
+     "ko": "바닷가에 가자!"
+    }
+   }
+  ],
+  "reply_show": "'looking forward to the weekend' is Sam's happy stretch after dropping his work bag; 'what shall we do' is Leila tapping the two sunny weekend days with a questioning look; 'the beach' is Timo with bucket and spade and his beach thought cloud"
  }
 }
