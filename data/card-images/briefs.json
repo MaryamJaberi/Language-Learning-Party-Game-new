@@ -13757,5 +13757,440 @@
    }
   ],
   "reply_show": "'looking forward to the weekend' is Sam's happy stretch after dropping his work bag; 'what shall we do' is Leila tapping the two sunny weekend days with a questioning look; 'the beach' is Timo with bucket and spade and his beach thought cloud"
+ },
+ "c_the_internet_is_not_working": {
+  "kind": "scene",
+  "idea": "a boy tells his father the internet is not working; the father goes to check the router",
+  "moment": "In the living room Timo holds up a tablet whose screen shows a grey spinning loading circle and a crossed-out wifi fan symbol, with a frustrated frown; Sam kneels by a small router on a shelf whose little lights are all red, and reaches to its cable",
+  "show": [
+   "Timo holding a tablet with a grey loading circle and a crossed-out wifi symbol, frowning",
+   "Sam kneeling by the router, reaching for its cable",
+   "the router's little lights all red"
+  ],
+  "hook": "the crossed-out wifi symbol on the tablet and the red lights on the router",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable screen text",
+   "brand names"
+  ],
+  "cast": [
+   "timo",
+   "sam"
+  ],
+  "reply": "Let me check the router.",
+  "reply_show": "Sam kneeling at the router with red lights and reaching for its cable",
+  "reply_tr": {
+   "nl": "Ik kijk even naar de router.",
+   "de": "Ich schaue mal nach dem Router.",
+   "fr": "Je vais vérifier la box.",
+   "es": "Voy a mirar el router.",
+   "it": "Controllo il router.",
+   "pt": "Vou verificar o modem.",
+   "tr": "Modeme bir bakayım.",
+   "pl": "Sprawdzę router.",
+   "uk": "Зараз перевірю роутер.",
+   "ar": "دعني أتحقق من الراوتر.",
+   "fa": "بگذار مودم را نگاه کنم.",
+   "hi": "मैं राउटर देखता हूँ।",
+   "zh": "我来看看路由器。",
+   "ja": "ルーターを見てみるね。",
+   "ko": "공유기 확인해 볼게요."
+  }
+ },
+ "c_the_service_at_the_restaurant_was_disappointing": {
+  "kind": "scene",
+  "idea": "at a restaurant an old couple are unhappy: the waiter ignores them, the food took too long and it arrived cold",
+  "moment": "At a restaurant table Rosa frowns and raises her hand toward the waiter, who stands in the background with his back turned, chatting on his phone; Yusuf rests his chin on his hand, bored, next to a candle burnt down to a tiny stub; in front of them two bowls of soup with no steam and a thin skin on top, and Rosa touches her bowl with a fingertip and pulls back with a disappointed face",
+  "show": [
+   "Rosa frowning with a raised hand",
+   "the waiter in the background, back turned, on his phone",
+   "Yusuf bored, chin on hand",
+   "a candle burnt down to a tiny stub",
+   "two bowls of soup with no steam and a skin on top"
+  ],
+  "hook": "the raised hand ignored by the waiter on his phone, the burnt-down candle and the steamless cold soup",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "menu text",
+   "prices",
+   "steam above the food"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "The service at the restaurant was disappointing.",
+    "id": "c_the_service_at_the_restaurant_was_disappointing"
+   },
+   {
+    "by": "yusuf",
+    "text": "The food took too long",
+    "id": "c_the_food_took_too_long"
+   },
+   {
+    "by": "rosa",
+    "text": "The food was cold when it arrived.",
+    "id": "c_the_food_was_cold_when_it_arrived"
+   }
+  ],
+  "reply_show": "'the service was disappointing' is Rosa's raised hand ignored by the waiter on his phone; 'the food took too long' is bored Yusuf beside the candle burnt down to a stub; 'the food was cold' is the steamless soup with a skin that Rosa touches and pulls back from."
+ },
+ "c_do_you_mind_if_i_sit_here": {
+  "kind": "scene",
+  "idea": "in a full park a man politely asks a girl on a bench if he may sit there; she makes room and says yes",
+  "moment": "In a sunny park where every other bench is full of people, Omid holds a lunch sandwich and points politely at the free half of a bench; Mia, sitting with a book, slides her school bag off the bench to make room and sweeps her open hand to invite him",
+  "show": [
+   "other benches in the background full of people",
+   "Omid with a sandwich pointing at the free half of the bench, polite face",
+   "Mia moving her bag off the bench and inviting him with an open hand"
+  ],
+  "hook": "Mia lifting her bag off the free half of the bench while all the other benches are full",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "cinema",
+   "train",
+   "seat numbers"
+  ],
+  "cast": [
+   "omid",
+   "mia"
+  ],
+  "reply": "Not at all. Sit down, please!",
+  "reply_show": "Mia sliding her bag off the bench and inviting Omid with an open hand",
+  "reply_tr": {
+   "nl": "Nee hoor, ga zitten!",
+   "de": "Nein, gar nicht! Setz dich ruhig.",
+   "fr": "Pas du tout, asseyez-vous !",
+   "es": "¡Para nada, siéntate!",
+   "it": "Per niente, siediti!",
+   "pt": "Claro que não, sente-se!",
+   "tr": "Hiç sorun değil, buyurun oturun!",
+   "pl": "Ależ skąd, proszę usiąść!",
+   "uk": "Зовсім ні, сідайте!",
+   "ar": "لا أبدًا، تفضّل اجلس!",
+   "fa": "نه اصلاً، بفرمایید بنشینید!",
+   "hi": "बिल्कुल नहीं, बैठिए!",
+   "zh": "不介意，请坐！",
+   "ja": "どうぞ、座ってください！",
+   "ko": "그럼요, 앉으세요!"
+  }
+ },
+ "c_im_not_sure_if_i_can_make_it": {
+  "kind": "scene",
+  "idea": "a woman invites a man to her party; he is not sure he can come because his week is full; she hopes he can",
+  "moment": "In an office corridor Nika hands Adam a colourful party invitation card decorated with balloons; Adam holds the card in one hand and in the other his phone showing a calendar packed with coloured blocks, tilting his head and wobbling his flat hand in a so-so gesture; Nika crosses her fingers with a hopeful smile",
+  "show": [
+   "Nika handing over a party invitation with balloons",
+   "Adam's phone with a calendar full of coloured blocks",
+   "Adam's unsure so-so hand gesture and tilted head",
+   "Nika crossing her fingers hopefully"
+  ],
+  "hook": "the balloon invitation in one hand and the overfull phone calendar in the other",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable dates",
+   "writing on the invitation"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "I hope you can come!",
+  "reply_show": "Nika crossing her fingers with a hopeful smile",
+  "reply_tr": {
+   "nl": "Ik hoop dat je kunt komen!",
+   "de": "Ich hoffe, du kannst kommen!",
+   "fr": "J'espère que tu pourras venir !",
+   "es": "¡Espero que puedas venir!",
+   "it": "Spero che tu possa venire!",
+   "pt": "Espero que você possa vir!",
+   "tr": "Umarım gelebilirsin!",
+   "pl": "Mam nadzieję, że przyjdziesz!",
+   "uk": "Сподіваюся, ти зможеш прийти!",
+   "ar": "أتمنى أن تستطيع المجيء!",
+   "fa": "امیدوارم بتوانی بیایی!",
+   "hi": "उम्मीद है तुम आ सकोगे!",
+   "zh": "希望你能来！",
+   "ja": "来られるといいな！",
+   "ko": "올 수 있으면 좋겠어요!"
+  }
+ },
+ "c_the_traffic_was_worse_than_usual_this_morning": {
+  "kind": "scene",
+  "idea": "a man arrives at work late and out of breath because the morning traffic was much worse than normal",
+  "moment": "In the morning Sam rushes into the office still in his coat, out of breath, car keys in hand, and points back at the big window, where an endless line of cars stands still on the road below in the low morning sun; Adam at his desk looks up and checks his wristwatch with raised eyebrows",
+  "show": [
+   "Sam in his coat, out of breath, car keys in hand, pointing at the window",
+   "through the window: an endless line of stopped cars on the road, low morning sun",
+   "Adam at his desk looking at his wristwatch"
+  ],
+  "hook": "the endless line of stopped cars through the office window behind breathless Sam",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "clock numbers",
+   "licence plates",
+   "car crash"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ]
+ },
+ "c_the_flight_attendant_was_very_helpful": {
+  "kind": "scene",
+  "idea": "on a plane a flight attendant kindly helps an old woman with her heavy bag",
+  "moment": "In a plane aisle Nika, a flight attendant in a lapis uniform with a small scarf, lifts Rosa's heavy suitcase into the overhead locker; Rosa, who could not lift it, stands beside her with both hands on her heart and a grateful smile",
+  "show": [
+   "Nika in a flight attendant uniform lifting a heavy suitcase into the overhead locker",
+   "Rosa with hands on her heart, smiling gratefully",
+   "plane seats and small oval windows"
+  ],
+  "hook": "the flight attendant lifting the old woman's heavy suitcase into the locker",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "airline logos",
+   "pilot",
+   "seat numbers"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ]
+ },
+ "c_the_client_requested_some_changes": {
+  "kind": "scene",
+  "idea": "after a video call with a client, a woman has to change her design because the client asked for changes",
+  "moment": "At her desk Leila is on a video call on her laptop: on the screen Adam, the client, points at a poster design and shakes his head; on the desk Leila holds the printed poster and draws big red circles and arrows on it with a red pen",
+  "show": [
+   "laptop screen with Adam pointing at the design",
+   "Leila marking the printed poster with red circles and arrows",
+   "a red pen"
+  ],
+  "hook": "the red circles and arrows on the poster while the client points on screen",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable writing on the poster",
+   "brand names"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ]
+ },
+ "c_the_flight_was_delayed_by_an_hour": {
+  "kind": "scene",
+  "idea": "at the airport a man sees his flight is an hour late; his wife suggests getting a coffee",
+  "moment": "At the airport gate Omid, holding his suitcase handle, sighs and points at the departure board where one row blinks red with a small clock symbol; a wall clock beside it has a curved arrow showing the minute hand going all the way round once; Zara points cheerfully toward a coffee kiosk with steaming cups",
+  "show": [
+   "Omid with a suitcase sighing and pointing at the departure board",
+   "one red blinking row with a small clock symbol on the board",
+   "a wall clock with a curved arrow showing one full turn of the minute hand",
+   "Zara pointing toward a coffee kiosk with steaming cups"
+  ],
+  "hook": "the red row on the board and the clock arrow going round one full turn",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable times",
+   "flight numbers",
+   "airline logos"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Let's have a coffee then.",
+  "reply_show": "Zara pointing cheerfully toward the coffee kiosk with steaming cups",
+  "reply_tr": {
+   "nl": "Laten we dan koffie drinken.",
+   "de": "Dann lass uns einen Kaffee trinken.",
+   "fr": "Alors, allons boire un café.",
+   "es": "Entonces vamos a tomar un café.",
+   "it": "Allora prendiamo un caffè.",
+   "pt": "Então vamos tomar um café.",
+   "tr": "O zaman bir kahve içelim.",
+   "pl": "To chodźmy na kawę.",
+   "uk": "Тоді ходімо вип'ємо кави.",
+   "ar": "إذن لنشرب قهوة.",
+   "fa": "پس بیا یک قهوه بخوریم.",
+   "hi": "तो चलो कॉफ़ी पीते हैं।",
+   "zh": "那我们去喝杯咖啡吧。",
+   "ja": "じゃあ、コーヒーを飲もう。",
+   "ko": "그럼 커피 마시러 가요."
+  }
+ },
+ "c_i_would_rather_stay_in_tonight": {
+  "kind": "scene",
+  "idea": "on a rainy evening a woman prefers to stay at home rather than go out; her husband agrees to watch a film",
+  "moment": "On a rainy evening, with rain streaming down the dark window, Zara sits on the sofa wrapped in a blanket with a mug of tea and pats the cushion beside her; Omid at the door has his coat half off and smiles, now holding the TV remote instead of his umbrella",
+  "show": [
+   "rain on a dark window",
+   "Zara cosy on the sofa in a blanket with tea, patting the cushion beside her",
+   "Omid by the door with his coat half off, holding the TV remote, umbrella left by the door"
+  ],
+  "hook": "the cosy blanket and tea against the rainy window, and Omid swapping his umbrella for the TV remote",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "party",
+   "nightclub"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Okay, let's watch a film.",
+  "reply_show": "Omid taking off his coat with a smile and holding up the TV remote",
+  "reply_tr": {
+   "nl": "Oké, laten we een film kijken.",
+   "de": "Okay, lass uns einen Film schauen.",
+   "fr": "D'accord, regardons un film.",
+   "es": "Vale, veamos una película.",
+   "it": "Va bene, guardiamo un film.",
+   "pt": "Tudo bem, vamos ver um filme.",
+   "tr": "Tamam, film izleyelim.",
+   "pl": "Dobrze, obejrzyjmy film.",
+   "uk": "Гаразд, подивімося фільм.",
+   "ar": "حسنًا، لنشاهد فيلمًا.",
+   "fa": "باشه، بیا فیلم ببینیم.",
+   "hi": "ठीक है, फ़िल्म देखते हैं।",
+   "zh": "好吧，我们看电影吧。",
+   "ja": "いいよ、映画を見よう。",
+   "ko": "좋아, 영화 보자."
+  }
+ },
+ "c_were_out_of_milk": {
+  "kind": "scene",
+  "idea": "in the kitchen a woman finds the milk is finished; her husband tells her to add it to the shopping list",
+  "moment": "In the morning kitchen Leila stands at the open fridge holding an empty milk carton upside down over a cereal bowl, with only one last drop falling; Sam, beside her, points at a small shopping-list notepad stuck on the fridge door and hands her a pen",
+  "show": [
+   "Leila holding an empty milk carton upside down, one last drop falling into a cereal bowl",
+   "the open fridge with no milk",
+   "Sam pointing at a shopping-list notepad on the fridge door with lines and small drawn pictures, handing her a pen"
+  ],
+  "hook": "the upside-down milk carton with one last drop, and the pen held out toward the shopping list",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable words on the list",
+   "brand on the carton"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "We're out of milk",
+    "id": "c_were_out_of_milk"
+   },
+   {
+    "by": "sam",
+    "text": "Add it to the shopping list",
+    "id": "c_add_it_to_the_shopping_list"
+   }
+  ],
+  "reply_show": "'out of milk' is Leila's upside-down empty carton with one last drop over the cereal bowl; 'add it to the shopping list' is Sam pointing at the notepad on the fridge and handing her a pen."
+ },
+ "c_whats_for_dinner": {
+  "kind": "scene",
+  "idea": "in the early evening a hungry boy asks what is for dinner; the father says he will cook tonight; the sister is happy it is pasta",
+  "moment": "In the early evening kitchen Timo holds his tummy and peeks at an empty cold stove with a curious hungry face; Sam ties on an apron and holds up a pot and a packet of pasta; Mia cheers with both arms up",
+  "show": [
+   "Timo holding his tummy, peeking at the empty stove",
+   "Sam tying on an apron, holding a pot and a pasta packet",
+   "Mia cheering with arms up",
+   "evening light through the window"
+  ],
+  "hook": "Sam putting on the apron with pot and pasta in hand while hungry Timo looks at the empty stove",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "brand on the packet",
+   "restaurant"
+  ],
+  "cast": [
+   "timo",
+   "sam",
+   "mia"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "What's for dinner?",
+    "id": "c_whats_for_dinner"
+   },
+   {
+    "by": "sam",
+    "text": "I'll cook tonight",
+    "id": "c_ill_cook_tonight"
+   },
+   {
+    "by": "mia",
+    "text": "Yummy, pasta!",
+    "tr": {
+     "nl": "Lekker, pasta!",
+     "de": "Lecker, Nudeln!",
+     "fr": "Miam, des pâtes !",
+     "es": "¡Qué rico, pasta!",
+     "it": "Che buono, la pasta!",
+     "pt": "Oba, macarrão!",
+     "tr": "Yaşasın, makarna!",
+     "pl": "Pycha, makaron!",
+     "uk": "Смакота, паста!",
+     "ar": "يمّي، معكرونة!",
+     "fa": "آخ جون، ماکارونی!",
+     "hi": "वाह, पास्ता!",
+     "zh": "太好了，意大利面！",
+     "ja": "やった、パスタだ！",
+     "ko": "와, 파스타다!"
+    }
+   }
+  ],
+  "reply_show": "'what's for dinner' is hungry Timo holding his tummy and peeking at the empty stove; 'I'll cook tonight' is Sam tying on an apron with a pot; 'pasta' is the pasta packet in Sam's hand and Mia cheering."
  }
 }
