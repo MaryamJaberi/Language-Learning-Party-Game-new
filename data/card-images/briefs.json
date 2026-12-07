@@ -13216,16 +13216,16 @@
  },
  "c_i_cant_stop_coughing": {
   "kind": "scene",
-  "idea": "a grandfather on a bus keeps coughing again and again",
-  "moment": "On a city bus Yusuf sits bent forward coughing hard into his elbow, eyes squeezed shut, his whole body shaking; a crumpled pile of used tissues lies on his lap and a cough drop box is open in his other hand; the passenger seats around him are calm",
+  "idea": "a grandfather on a bus keeps coughing again and again; his wife hands him water",
+  "moment": "On a city bus Yusuf sits bent forward coughing hard into his elbow, eyes squeezed shut, shoulders shaking, a crumpled pile of used tissues on his lap; Rosa in the seat beside him turns to him with a worried caring face and holds out an open bottle of water to him",
   "show": [
    "Yusuf bent forward coughing into his elbow",
    "small movement lines showing his shoulders shaking",
    "pile of used tissues on his lap",
-   "open box of cough drops",
+   "Rosa beside him holding out an open water bottle",
    "bus window and seats"
   ],
-  "hook": "the pile of used tissues on his lap while he coughs yet again into his elbow",
+  "hook": "the pile of used tissues on his lap while he coughs yet again, and Rosa's water bottle held out to him",
   "avoid": [
    "text",
    "letters",
@@ -13237,8 +13237,28 @@
    "fever thermometer"
   ],
   "cast": [
-   "yusuf"
-  ]
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Here, drink some water.",
+  "reply_show": "Rosa turning to Yusuf with a caring face, holding out an open water bottle right in front of him",
+  "reply_tr": {
+   "nl": "Hier, drink wat water.",
+   "de": "Hier, trink etwas Wasser.",
+   "fr": "Tiens, bois un peu d'eau.",
+   "es": "Toma, bebe un poco de agua.",
+   "it": "Tieni, bevi un po' d'acqua.",
+   "pt": "Toma, bebe um pouco de água.",
+   "tr": "Al, biraz su iç.",
+   "pl": "Masz, napij się wody.",
+   "uk": "Ось, випий трохи води.",
+   "ar": "تفضل، اشرب بعض الماء.",
+   "fa": "بیا، یه کم آب بخور.",
+   "hi": "लो, थोड़ा पानी पी लो।",
+   "zh": "给，喝点水吧。",
+   "ja": "はい、お水を飲んで。",
+   "ko": "자, 물 좀 마셔요."
+  }
  },
  "c_the_food_was_a_bit_too_spicy_for_me": {
   "kind": "scene",
