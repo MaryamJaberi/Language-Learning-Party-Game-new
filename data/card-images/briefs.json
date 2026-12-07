@@ -12064,12 +12064,12 @@
  },
  "c_i_am_saving_up_for_a_holiday": {
   "kind": "scene",
-  "idea": "she puts money aside, little by little, to pay for a holiday",
-  "moment": "At her desk Rona drops a coin into a round pink piggy bank, eyes closed with a dreamy smile; a thought cloud above shows a sunny beach with a palm tree and a small suitcase",
+  "idea": "she puts money aside, little by little, to pay for a holiday; her friend likes the idea and gives her a coin",
+  "moment": "At a desk in her room Rona drops a coin into a round pink piggy bank with a dreamy smile; a thought cloud above her shows a sunny beach with a palm tree and a small suitcase; Mia stands beside her, smiling, holding out one more coin toward the piggy bank",
   "show": [
    "Rona dropping a coin into a pink piggy bank",
-   "dreamy smile",
-   "thought cloud: sunny beach, palm tree, small suitcase"
+   "thought cloud: sunny beach, palm tree, small suitcase",
+   "Mia smiling, holding out another coin for the piggy bank"
   ],
   "hook": "the coin going into the piggy bank below the beach dream",
   "avoid": [
@@ -12078,11 +12078,32 @@
    "numbers",
    "logos",
    "speech bubbles",
-   "writing on the piggy bank"
+   "writing on the piggy bank",
+   "paper money"
   ],
   "cast": [
-   "rona"
-  ]
+   "rona",
+   "mia"
+  ],
+  "reply": "Good idea! Here is a coin for you.",
+  "reply_show": "Mia's smile and the extra coin she holds out to the piggy bank",
+  "reply_tr": {
+   "nl": "Goed idee! Hier is een munt voor je.",
+   "de": "Gute Idee! Hier ist eine Münze für dich.",
+   "fr": "Bonne idée ! Voilà une pièce pour toi.",
+   "es": "¡Buena idea! Aquí tienes una moneda.",
+   "it": "Buona idea! Ecco una moneta per te.",
+   "pt": "Boa ideia! Aqui tens uma moeda.",
+   "tr": "İyi fikir! Al, sana bir bozuk para.",
+   "pl": "Dobry pomysł! Masz tu monetę.",
+   "uk": "Гарна ідея! Ось тобі монетка.",
+   "ar": "فكرة جيدة! هذه قطعة نقود لك.",
+   "fa": "فکر خوبیه! بیا، این یه سکه برای تو.",
+   "hi": "अच्छा विचार! यह लो, तुम्हारे लिए एक सिक्का।",
+   "zh": "好主意！给你一枚硬币。",
+   "ja": "いいね！はい、コインどうぞ。",
+   "ko": "좋은 생각이야! 여기 동전 하나 줄게."
+  }
  },
  "c_have_you_seen_my_keys": {
   "kind": "scene",
