@@ -12642,11 +12642,12 @@
  "c_the_atm_is_out_of_order": {
   "kind": "scene",
   "idea": "the cash machine is broken and gives no money",
-  "moment": "On a street, Sam stands in front of a cash machine in a wall whose screen is completely black and cracked, with red-and-white striped tape crossed over it and an orange traffic cone below; he holds his bank card in one hand and an empty open wallet in the other, shoulders dropped",
+  "moment": "On a street, Sam stands in front of a cash machine in a wall whose screen is completely black and cracked, with red-and-white striped tape crossed over it and an orange traffic cone below; he holds his bank card and an empty open wallet, shoulders dropped, turning to Leila; Leila answers by pointing down the street to a second, working cash machine with a glowing blue screen next to a small train station",
   "show": [
-   "cash machine with a black cracked screen",
-   "red-and-white tape crossed over it, orange cone",
-   "Sam with bank card and empty wallet, shoulders dropped"
+   "cash machine with a black cracked screen, red-and-white tape crossed over it, orange cone",
+   "Sam with bank card and empty wallet, shoulders dropped",
+   "Leila pointing down the street",
+   "a second cash machine with a glowing screen next to a small train station with a train in the distance"
   ],
   "hook": "the striped tape crossed over the dead black screen",
   "avoid": [
@@ -12659,8 +12660,28 @@
    "bank names"
   ],
   "cast": [
-   "sam"
-  ]
+   "sam",
+   "leila"
+  ],
+  "reply": "There is another one near the station.",
+  "reply_show": "Leila points down the street to a second cash machine with a glowing screen beside a small train station, a train visible",
+  "reply_tr": {
+   "nl": "Er is er nog een bij het station.",
+   "de": "Am Bahnhof gibt es noch einen.",
+   "fr": "Il y en a un autre près de la gare.",
+   "es": "Hay otro cerca de la estación.",
+   "it": "Ce n'è un altro vicino alla stazione.",
+   "pt": "Tem outro perto da estação.",
+   "tr": "İstasyonun yanında bir tane daha var.",
+   "pl": "Przy dworcu jest drugi.",
+   "uk": "Біля вокзалу є ще один.",
+   "ar": "يوجد واحد آخر قرب المحطة.",
+   "fa": "یکی دیگه نزدیک ایستگاه هست.",
+   "hi": "स्टेशन के पास एक और है।",
+   "zh": "车站旁边还有一个。",
+   "ja": "駅の近くにもう一台あるよ。",
+   "ko": "역 근처에 하나 더 있어."
+  }
  },
  "c_the_traffic_is_terrible_today": {
   "kind": "scene",
