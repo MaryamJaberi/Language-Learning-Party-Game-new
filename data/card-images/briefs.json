@@ -14216,5 +14216,379 @@
    }
   ],
   "reply_show": "'what's for dinner' is hungry Timo holding his tummy and peeking at the empty stove; 'I'll cook tonight' is Sam tying on an apron with a pot; 'pasta' is the pasta packet in Sam's hand and Mia cheering."
+ },
+ "c_i_need_to_renew_my_prescription": {
+  "kind": "scene",
+  "idea": "at the doctor's a woman shows her empty pill box and asks for a new prescription; the doctor writes it and explains three times a day; she thanks him",
+  "moment": "In a bright doctor's office Leila holds up an empty pill box and an old prescription slip towards the desk; Omid in a white coat with a stethoscope hands her a fresh prescription slip and holds up three fingers, pointing at three small empty plates in a row on his desk (morning, noon, evening); Leila smiles with a hand on her heart",
+  "show": [
+   "Leila holding an empty pill box and an old prescription slip",
+   "Omid as the doctor in a white coat with a stethoscope, handing over a new prescription slip",
+   "Omid holding up three fingers",
+   "three small plates on the desk for morning, noon and evening meals",
+   "Leila smiling with a hand on her heart"
+  ],
+  "hook": "the empty pill box swapped for a fresh prescription slip, with the doctor's three raised fingers",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "pharmacy shelves",
+   "hospital bed",
+   "syringe",
+   "blood"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "I need to renew my prescription.",
+    "id": "c_i_need_to_renew_my_prescription"
+   },
+   {
+    "by": "omid",
+    "text": "Take this medicine three times a day",
+    "id": "c_take_this_medicine_three_times_a_day"
+   },
+   {
+    "by": "leila",
+    "text": "Thank you, doctor!",
+    "tr": {
+     "nl": "Dank u, dokter!",
+     "de": "Danke, Herr Doktor!",
+     "fr": "Merci, docteur !",
+     "es": "¡Gracias, doctor!",
+     "it": "Grazie, dottore!",
+     "pt": "Obrigada, doutor!",
+     "tr": "Teşekkürler, doktor!",
+     "pl": "Dziękuję, panie doktorze!",
+     "uk": "Дякую, лікарю!",
+     "ar": "شكرًا يا دكتور!",
+     "fa": "ممنون، آقای دکتر!",
+     "hi": "धन्यवाद, डॉक्टर!",
+     "zh": "谢谢您，医生！",
+     "ja": "ありがとうございます、先生！",
+     "ko": "감사합니다, 선생님!"
+    }
+   }
+  ],
+  "reply_show": "'renew my prescription' is Leila's empty pill box and old slip; 'three times a day' is the doctor's three fingers and the three meal plates; 'thank you' is Leila's smile with her hand on her heart."
+ },
+ "c_the_prices_have_gone_up_recently": {
+  "kind": "scene",
+  "idea": "in the supermarket an older woman is shocked that prices have gone up; her husband says they should buy less",
+  "moment": "In a supermarket aisle Rosa holds an almost empty open purse in one hand and a single small cheese in the other, eyebrows raised in shock at a shelf label with a big red up arrow; beside her Yusuf calmly puts a second item back on the shelf, leaving their basket with only bread and milk",
+  "show": [
+   "Rosa with an almost empty open purse, shocked face",
+   "a shelf label with a big red up arrow and no digits",
+   "Yusuf putting an item back on the shelf",
+   "a basket with only bread and milk"
+  ],
+  "hook": "the red up arrow on the shelf label and the almost empty purse",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "price digits",
+   "currency symbols",
+   "cashier"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Let's buy less.",
+  "reply_show": "Yusuf putting an item back on the shelf, leaving the basket almost empty",
+  "reply_tr": {
+   "nl": "Laten we minder kopen.",
+   "de": "Lass uns weniger kaufen.",
+   "fr": "Achetons moins.",
+   "es": "Compremos menos.",
+   "it": "Compriamo di meno.",
+   "pt": "Vamos comprar menos.",
+   "tr": "Daha az alalım.",
+   "pl": "Kupmy mniej.",
+   "uk": "Купімо менше.",
+   "ar": "لنشترِ أقل.",
+   "fa": "بیا کمتر بخریم.",
+   "hi": "चलो कम खरीदते हैं।",
+   "zh": "我们少买点吧。",
+   "ja": "少なめに買おう。",
+   "ko": "덜 사자."
+  }
+ },
+ "c_i_am_looking_for_a_job_in_marketing": {
+  "kind": "scene",
+  "idea": "a young woman is searching for a job in marketing",
+  "moment": "At a kitchen table Nika scrolls through job ads on a laptop with a hopeful face; next to her lies her portfolio, open to colourful advertising posters and a little bar chart going up, and a sticky note with a megaphone drawing is stuck on the laptop",
+  "show": [
+   "Nika at a laptop scrolling job ads (blocks of grey lines, no words)",
+   "an open portfolio with colourful advert posters and a rising bar chart",
+   "a sticky note with a megaphone drawing",
+   "a cup of coffee"
+  ],
+  "hook": "the job ads on the screen next to her portfolio of colourful adverts and the megaphone note",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "office meeting",
+   "handshake"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_i_usually_have_breakfast_at_eight": {
+  "kind": "scene",
+  "idea": "a man has his breakfast every day at eight o'clock",
+  "moment": "In a sunny kitchen Sam sits at the table eating toast and an egg with a cup of tea; the round wall clock above him shows eight o'clock with plain hands and no numerals; a wall calendar beside it has a small row of identical little breakfast-plate doodles on every day, showing it happens every day",
+  "show": [
+   "Sam eating toast and an egg with tea",
+   "a round wall clock without numerals, hands at eight o'clock",
+   "a wall calendar with a little plate doodle on every day",
+   "morning sun through the window"
+  ],
+  "hook": "the clock at eight above the breakfast, with the same plate doodle on every day of the calendar",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the clock",
+   "digits on the calendar",
+   "restaurant"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_the_delivery_is_late_again": {
+  "kind": "scene",
+  "idea": "a man complains on the phone that his delivery is late again; the customer service woman apologises",
+  "moment": "Split scene: on the left Adam stands at his open front door on the phone, tapping his wristwatch, looking at an empty doorstep; a thought cloud shows a parcel with a small calendar and two crossed-out days; on the right Nika in a call centre with a headset bows her head apologetically with a hand on her chest",
+  "show": [
+   "Adam at the open door, phone to ear, tapping his watch",
+   "empty doorstep",
+   "thought cloud with a parcel and a calendar with two crossed-out days",
+   "Nika with a headset at a desk, apologetic bow, hand on chest"
+  ],
+  "hook": "the empty doorstep and the crossed-out days for the parcel, answered by Nika's apologetic bow",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "delivery truck",
+   "courier",
+   "brand on the parcel"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "The delivery is late again.",
+    "id": "c_the_delivery_is_late_again"
+   },
+   {
+    "by": "nika",
+    "text": "Sorry for the inconvenience.",
+    "id": "c_sorry_for_the_inconvenience"
+   }
+  ],
+  "reply_show": "'late again' is the empty doorstep, Adam tapping his watch and two crossed-out days by the parcel; 'sorry for the inconvenience' is Nika's apologetic bow with hand on chest."
+ },
+ "c_i_need_to_submit_the_report_by_tomorrow": {
+  "kind": "scene",
+  "idea": "late at the office a woman must hand in her report tomorrow; a colleague offers help and she gladly accepts",
+  "moment": "In an office in the evening Zara sits stressed behind a tall pile of papers at her laptop, pointing at a desk calendar where tomorrow's square is circled in red; Omid comes over holding two mugs of coffee and pulls up a chair; Zara looks up relieved with a grateful smile and hands him half of the papers",
+  "show": [
+   "Zara behind a tall pile of papers, stressed, pointing at a desk calendar with tomorrow circled in red",
+   "Omid with two coffee mugs pulling up a chair",
+   "Zara handing him half of the papers with a relieved smile",
+   "dark window, evening"
+  ],
+  "hook": "tomorrow circled in red on the calendar, and the pile of papers being shared",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the calendar",
+   "boss shouting"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "I need to submit the report by tomorrow.",
+    "id": "c_i_need_to_submit_the_report_by_tomorrow"
+   },
+   {
+    "by": "omid",
+    "text": "Do you need help?",
+    "tr": {
+     "nl": "Heb je hulp nodig?",
+     "de": "Brauchst du Hilfe?",
+     "fr": "Tu as besoin d'aide ?",
+     "es": "¿Necesitas ayuda?",
+     "it": "Ti serve aiuto?",
+     "pt": "Precisa de ajuda?",
+     "tr": "Yardım lazım mı?",
+     "pl": "Potrzebujesz pomocy?",
+     "uk": "Тобі потрібна допомога?",
+     "ar": "هل تحتاجين مساعدة؟",
+     "fa": "کمک می‌خوای؟",
+     "hi": "क्या तुम्हें मदद चाहिए?",
+     "zh": "你需要帮忙吗？",
+     "ja": "手伝おうか？",
+     "ko": "도와줄까?"
+    }
+   },
+   {
+    "by": "zara",
+    "text": "Yes, please!",
+    "tr": {
+     "nl": "Ja, graag!",
+     "de": "Ja, bitte!",
+     "fr": "Oui, s'il te plaît !",
+     "es": "¡Sí, por favor!",
+     "it": "Sì, grazie!",
+     "pt": "Sim, por favor!",
+     "tr": "Evet, lütfen!",
+     "pl": "Tak, poproszę!",
+     "uk": "Так, будь ласка!",
+     "ar": "نعم، من فضلك!",
+     "fa": "آره، لطفاً!",
+     "hi": "हाँ, प्लीज़!",
+     "zh": "好的，谢谢！",
+     "ja": "うん、お願い！",
+     "ko": "응, 부탁해!"
+    }
+   }
+  ],
+  "reply_show": "'by tomorrow' is tomorrow circled in red and the tall paper pile; 'do you need help' is Omid bringing coffee and pulling up a chair; 'yes, please' is Zara handing him half the papers with a relieved smile."
+ },
+ "c_the_airport_shuttle_leaves_every_thirty_minutes": {
+  "kind": "scene",
+  "idea": "at the airport an information assistant tells a traveller the shuttle bus leaves every half hour; the traveller decides to wait",
+  "moment": "In an airport arrivals hall Nika at an information desk points out of the glass doors towards a small shuttle bus driving away, and with her other hand draws a half circle over a round clock without numerals showing a half hour shaded; Rona with a suitcase sits down on it by the shuttle stop with a relaxed smile",
+  "show": [
+   "Nika at an information desk pointing at a small shuttle bus outside",
+   "round clock without numerals with a half hour shaded",
+   "Rona sitting on her suitcase at the shuttle stop, relaxed",
+   "airplane visible through the window"
+  ],
+  "hook": "the shuttle bus leaving and the clock with a half hour shaded",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits",
+   "taxi",
+   "train"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ],
+  "reply": "Great, I'll wait here.",
+  "reply_show": "Rona sitting down on her suitcase at the shuttle stop with a relaxed smile",
+  "reply_tr": {
+   "nl": "Prima, ik wacht hier.",
+   "de": "Super, ich warte hier.",
+   "fr": "Parfait, j'attends ici.",
+   "es": "Genial, espero aquí.",
+   "it": "Perfetto, aspetto qui.",
+   "pt": "Ótimo, eu espero aqui.",
+   "tr": "Harika, burada beklerim.",
+   "pl": "Świetnie, poczekam tutaj.",
+   "uk": "Чудово, я почекаю тут.",
+   "ar": "رائع، سأنتظر هنا.",
+   "fa": "عالیه، همین‌جا منتظر می‌مونم.",
+   "hi": "बढ़िया, मैं यहीं इंतज़ार करूँगी।",
+   "zh": "太好了，我在这儿等。",
+   "ja": "よかった、ここで待ちます。",
+   "ko": "좋아요, 여기서 기다릴게요."
+  }
+ },
+ "c_i_should_get_more_sleep": {
+  "kind": "scene",
+  "idea": "late at night a tired young man says he should sleep more; an older woman at home wishes him sleep well and he says good night",
+  "moment": "Late at night Adam sits at a desk in front of a glowing laptop, yawning widely with heavy eyes and dark rings, a moon and stars outside the window; Leila in a dressing gown at the doorway smiles warmly and switches off the desk lamp; Adam closes the laptop and waves goodnight on his way to the bed with a fluffy pillow",
+  "show": [
+   "Adam yawning at a desk with heavy eyes, laptop glow",
+   "moon and stars outside the window",
+   "Leila in a dressing gown switching off the lamp with a warm smile",
+   "Adam closing the laptop and waving goodnight towards his bed"
+  ],
+  "hook": "the big yawn in front of the late-night laptop and the lamp being switched off",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "Zzz letters",
+   "coffee"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "I should get more sleep.",
+    "id": "c_i_should_get_more_sleep"
+   },
+   {
+    "by": "leila",
+    "text": "Sleep well",
+    "id": "c_sleep_well"
+   },
+   {
+    "by": "adam",
+    "text": "Good night!",
+    "tr": {
+     "nl": "Welterusten!",
+     "de": "Gute Nacht!",
+     "fr": "Bonne nuit !",
+     "es": "¡Buenas noches!",
+     "it": "Buonanotte!",
+     "pt": "Boa noite!",
+     "tr": "İyi geceler!",
+     "pl": "Dobranoc!",
+     "uk": "На добраніч!",
+     "ar": "تصبحين على خير!",
+     "fa": "شب بخیر!",
+     "hi": "शुभ रात्रि!",
+     "zh": "晚安！",
+     "ja": "おやすみなさい！",
+     "ko": "잘 자요!"
+    }
+   }
+  ],
+  "reply_show": "'should get more sleep' is Adam's big yawn late at night with the moon outside; 'sleep well' is Leila switching off the lamp with a warm smile; 'good night' is Adam waving on his way to bed."
  }
 }
