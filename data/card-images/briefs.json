@@ -13069,5 +13069,336 @@
    "ja": "えっ、そんな！すごくおなかがすいているのに。",
    "ko": "아, 이런! 너무 배고파요."
   }
+ },
+ "c_ive_got_a_headache": {
+  "kind": "scene",
+  "idea": "at the pharmacy a grandmother says she has a headache; the pharmacist gives her pills and tells her to take one after meals",
+  "moment": "At a pharmacy counter Rosa presses one hand to her forehead with eyes half closed in pain; across the counter Omid the pharmacist in a white coat slides a small box of pills to her and, with his other hand, points to a thought cloud showing a finished empty plate with a fork and then one single pill",
+  "show": [
+   "Rosa at the pharmacy counter with a hand on her aching forehead",
+   "small wavy pain lines around Rosa's head",
+   "Omid the pharmacist in a white coat sliding a pill box across the counter",
+   "thought cloud: an empty finished plate, then one single pill",
+   "shelves of plain medicine boxes behind"
+  ],
+  "hook": "the thought cloud of the empty plate followed by one single pill",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "labels on the boxes",
+   "red crosses with writing"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "I've got a headache.",
+    "id": "c_ive_got_a_headache"
+   },
+   {
+    "by": "omid",
+    "text": "Take one after meals.",
+    "id": "c_take_one_after_meals"
+   }
+  ],
+  "reply_show": "the headache is Rosa's hand on her forehead and her pained face; 'take one after meals' is Omid pointing to the thought cloud of an empty plate followed by one single pill"
+ },
+ "c_can_we_sit_outside": {
+  "kind": "scene",
+  "idea": "in a restaurant a woman asks the waiter if they can sit outside in the sun; he happily leads her to the terrace",
+  "moment": "Just inside the door of a small restaurant, Leila points out through the big open glass door to a sunny terrace with empty tables and a parasol; Adam the waiter, holding two menus, smiles and sweeps his arm toward the terrace, already taking a step outside",
+  "show": [
+   "Leila pointing out to the sunny terrace",
+   "sunny terrace with empty tables and a parasol, flowers in pots",
+   "dim indoor tables behind her",
+   "Adam the waiter with menus, arm sweeping toward the terrace, stepping outside"
+  ],
+  "hook": "Leila's pointing finger and Adam's sweeping arm both aimed at the sunny terrace table",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "menu writing",
+   "restaurant signs"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Sure, follow me.",
+  "reply_show": "Adam smiling and leading the way out with menus in hand, arm sweeping toward the sunny terrace",
+  "reply_tr": {
+   "nl": "Natuurlijk, loop maar mee.",
+   "de": "Klar, folgen Sie mir.",
+   "fr": "Bien sûr, suivez-moi.",
+   "es": "Claro, sígame.",
+   "it": "Certo, mi segua.",
+   "pt": "Claro, me acompanhe.",
+   "tr": "Tabii, beni takip edin.",
+   "pl": "Oczywiście, proszę za mną.",
+   "uk": "Звісно, ходіть за мною.",
+   "ar": "بالتأكيد، تفضلي معي.",
+   "fa": "حتماً، دنبالم بیایید.",
+   "hi": "ज़रूर, मेरे साथ आइए।",
+   "zh": "当然，请跟我来。",
+   "ja": "はい、こちらへどうぞ。",
+   "ko": "물론이죠, 따라오세요."
+  }
+ },
+ "c_are_there_still_tickets": {
+  "kind": "scene",
+  "idea": "at the cinema ticket window a girl asks if there are still tickets; the seller holds up the last two; her brother wants to sit near the front",
+  "moment": "At a cinema ticket window Mia leans on the counter with a hopeful face; behind the glass Nika the ticket seller holds up exactly two last tickets with a smile; next to Mia, Timo jumps excitedly and points at a simple seat plan on the counter, his finger on the very first row closest to the screen",
+  "show": [
+   "Mia hopeful at the ticket window",
+   "Nika behind the glass holding up two tickets",
+   "Timo pointing at the front row on a simple seat plan drawing with a screen shape at the top",
+   "film-reel poster shapes without writing"
+  ],
+  "hook": "the two last tickets in Nika's hand next to Timo's finger on the front row",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "writing on tickets",
+   "readable posters",
+   "seat numbers"
+  ],
+  "cast": [
+   "mia",
+   "nika",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "Are there still tickets?",
+    "id": "c_are_there_still_tickets"
+   },
+   {
+    "by": "nika",
+    "text": "Yes, two left.",
+    "tr": {
+     "nl": "Ja, er zijn er nog twee.",
+     "de": "Ja, noch zwei.",
+     "fr": "Oui, il en reste deux.",
+     "es": "Sí, quedan dos.",
+     "it": "Sì, ne restano due.",
+     "pt": "Sim, restam dois.",
+     "tr": "Evet, iki tane kaldı.",
+     "pl": "Tak, zostały dwa.",
+     "uk": "Так, залишилося два.",
+     "ar": "نعم، بقيت تذكرتان.",
+     "fa": "بله، دو تا مانده.",
+     "hi": "हाँ, दो बची हैं।",
+     "zh": "有，还剩两张。",
+     "ja": "はい、あと二枚です。",
+     "ko": "네, 두 장 남았어요."
+    }
+   },
+   {
+    "by": "timo",
+    "text": "Let's sit near the front!",
+    "id": "c_lets_sit_near_the_front"
+   }
+  ],
+  "reply_show": "Mia's question is her hopeful lean on the counter; 'two left' is Nika holding up exactly two tickets; 'near the front' is Timo's finger on the first row right under the screen on the seat plan"
+ },
+ "c_i_cant_stop_coughing": {
+  "kind": "scene",
+  "idea": "a grandfather on a bus keeps coughing again and again; his wife hands him water",
+  "moment": "On a city bus Yusuf sits bent forward coughing hard into his elbow, eyes squeezed shut, shoulders shaking, a crumpled pile of used tissues on his lap; Rosa in the seat beside him turns to him with a worried caring face and holds out an open bottle of water to him",
+  "show": [
+   "Yusuf bent forward coughing into his elbow",
+   "small movement lines showing his shoulders shaking",
+   "pile of used tissues on his lap",
+   "Rosa beside him holding out an open water bottle",
+   "bus window and seats"
+  ],
+  "hook": "the pile of used tissues on his lap while he coughs yet again, and Rosa's water bottle held out to him",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "sound marks",
+   "germs drawn as cartoons",
+   "fever thermometer"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Here, drink some water.",
+  "reply_show": "Rosa turning to Yusuf with a caring face, holding out an open water bottle right in front of him",
+  "reply_tr": {
+   "nl": "Hier, drink wat water.",
+   "de": "Hier, trink etwas Wasser.",
+   "fr": "Tiens, bois un peu d'eau.",
+   "es": "Toma, bebe un poco de agua.",
+   "it": "Tieni, bevi un po' d'acqua.",
+   "pt": "Toma, bebe um pouco de água.",
+   "tr": "Al, biraz su iç.",
+   "pl": "Masz, napij się wody.",
+   "uk": "Ось, випий трохи води.",
+   "ar": "تفضل، اشرب بعض الماء.",
+   "fa": "بیا، یه کم آب بخور.",
+   "hi": "लो, थोड़ा पानी पी लो।",
+   "zh": "给，喝点水吧。",
+   "ja": "はい、お水を飲んで。",
+   "ko": "자, 물 좀 마셔요."
+  }
+ },
+ "c_the_food_was_a_bit_too_spicy_for_me": {
+  "kind": "scene",
+  "idea": "after a dinner at a friend's home, a young woman found the food too spicy",
+  "moment": "At a home dinner table Nika sits with a bright red face and watery eyes, gulping a big glass of milk, one hand fanning her open mouth; in front of her a plate with half the curry left and several red chili peppers pushed to the side; across the table Adam, who cooked, holds the chili jar and makes an apologetic face",
+  "show": [
+   "Nika with a red face and watery eyes drinking a big glass of milk",
+   "Nika fanning her mouth",
+   "plate with curry half eaten and red chilies pushed aside",
+   "Adam holding a jar of red chilies, apologetic"
+  ],
+  "hook": "the red chilies pushed to the edge of Nika's half-eaten plate",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "fire coming from the mouth",
+   "labels on the jar"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ]
+ },
+ "c_i_missed_my_connecting_flight": {
+  "kind": "scene",
+  "idea": "a man arrives running at the gate too late; his next plane has already left",
+  "moment": "At an empty airport gate Sam, out of breath, has just stopped running, his small suitcase tipped over behind him and his tie flying; he presses both hands to the big window and stares at a plane that is already in the air taking off; the gate chairs are all empty",
+  "show": [
+   "Sam out of breath at the big window, hands on the glass",
+   "plane already in the air outside",
+   "empty gate chairs",
+   "fallen suitcase behind him",
+   "a second plane he just got off parked far away"
+  ],
+  "hook": "the empty gate chairs and the plane already climbing in the sky",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "departure boards",
+   "flight numbers",
+   "clocks with numbers"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_where_is_the_nearest_hospital": {
+  "kind": "scene",
+  "idea": "a man in a car urgently asks a woman on the street the way to the hospital; she points the way",
+  "moment": "On a city street Sam leans out of the open car window with a worried face; in the passenger seat Leila holds her arm wrapped in a towel, wincing; on the pavement Rona points firmly to the left down the street, where a big hospital building with an ambulance parked in front is visible",
+  "show": [
+   "Sam leaning out of the car window, worried",
+   "Leila in the passenger seat holding her arm wrapped in a towel",
+   "Rona on the pavement pointing left",
+   "hospital building with an ambulance in front at the end of the street"
+  ],
+  "hook": "Rona's pointing arm leading straight to the ambulance in front of the hospital",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "blood",
+   "street signs",
+   "writing on the ambulance"
+  ],
+  "cast": [
+   "sam",
+   "rona",
+   "leila"
+  ],
+  "reply": "It's over there, on the left.",
+  "reply_show": "Rona pointing firmly left down the street toward the hospital with the ambulance",
+  "reply_tr": {
+   "nl": "Daar, aan de linkerkant.",
+   "de": "Da drüben, auf der linken Seite.",
+   "fr": "C'est là-bas, à gauche.",
+   "es": "Está allí, a la izquierda.",
+   "it": "È laggiù, a sinistra.",
+   "pt": "É ali, à esquerda.",
+   "tr": "Şurada, solda.",
+   "pl": "Tam, po lewej.",
+   "uk": "Он там, ліворуч.",
+   "ar": "إنه هناك، على اليسار.",
+   "fa": "آنجاست، سمت چپ.",
+   "hi": "वह वहाँ है, बाईं ओर।",
+   "zh": "就在那边，左边。",
+   "ja": "あそこです、左側です。",
+   "ko": "저기요, 왼쪽에 있어요."
+  }
+ },
+ "c_what_kind_of_music_do_you_like": {
+  "kind": "scene",
+  "idea": "one young woman asks another what music she likes; she loves rock music",
+  "moment": "Two young women sit on a sofa at a house party; Nika holds out one earbud of her own toward Rona with a curious questioning face; Rona has big headphones around her neck, plays air guitar with both hands and grins wildly, and a thought cloud above her shows an electric guitar and a drum kit on a stage",
+  "show": [
+   "Nika offering an earbud with a curious face",
+   "Rona with big headphones around her neck playing air guitar, grinning",
+   "thought cloud: electric guitar and drum kit on a stage"
+  ],
+  "hook": "Rona's air guitar under the thought cloud of an electric guitar and drums",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "music notes",
+   "sound marks",
+   "band logos"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ],
+  "reply": "I love rock music!",
+  "reply_show": "Rona playing air guitar with a wild grin, with a thought cloud of an electric guitar and a drum kit",
+  "reply_tr": {
+   "nl": "Ik hou van rockmuziek!",
+   "de": "Ich liebe Rockmusik!",
+   "fr": "J'adore le rock !",
+   "es": "¡Me encanta el rock!",
+   "it": "Adoro la musica rock!",
+   "pt": "Eu adoro rock!",
+   "tr": "Rock müziğe bayılırım!",
+   "pl": "Uwielbiam rocka!",
+   "uk": "Я обожнюю рок!",
+   "ar": "أحب موسيقى الروك!",
+   "fa": "عاشق موسیقی راکم!",
+   "hi": "मुझे रॉक संगीत बहुत पसंद है!",
+   "zh": "我喜欢摇滚乐！",
+   "ja": "ロックが大好きです！",
+   "ko": "저는 록 음악을 정말 좋아해요!"
+  }
  }
 }
