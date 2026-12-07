@@ -14593,5 +14593,417 @@
    }
   ],
   "reply_show": "'should get more sleep' is Adam's big yawn late at night with the moon outside; 'sleep well' is Leila switching off the lamp with a warm smile; 'good night' is Adam waving back to her while half-closing the laptop, the bed waiting beside him."
+ },
+ "c_i_need_to_transfer_some_money": {
+  "kind": "scene",
+  "idea": "at the bank a young man says he needs to send money to someone; the clerk agrees and asks how much",
+  "moment": "At a bank counter Adam leans forward and points at a thought cloud above him showing coins flying with an arrow from his wallet to his grandmother Rosa far away waving from her little house; behind the counter Zara nods, fingers ready on the keyboard, and holds out an open palm with a questioning smile",
+  "show": [
+   "Adam at a bank counter, pointing up at his thought cloud",
+   "thought cloud: coins flying along an arrow from a wallet to an old woman waving at a small house",
+   "Zara behind the counter nodding, hands ready on the keyboard, open palm asking"
+  ],
+  "hook": "the arrow of coins flying from Adam's wallet to someone far away",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "cash being handed over the counter",
+   "digits on screens",
+   "a robbery"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Of course. How much?",
+  "reply_show": "Zara nods, hands ready on the keyboard, and holds out an open palm with a questioning smile",
+  "reply_tr": {
+   "nl": "Natuurlijk. Hoeveel?",
+   "de": "Natürlich. Wie viel?",
+   "fr": "Bien sûr. Combien ?",
+   "es": "Claro. ¿Cuánto?",
+   "it": "Certo. Quanto?",
+   "pt": "Claro. Quanto?",
+   "tr": "Tabii. Ne kadar?",
+   "pl": "Oczywiście. Ile?",
+   "uk": "Звичайно. Скільки?",
+   "ar": "بالتأكيد. كم؟",
+   "fa": "حتماً. چقدر؟",
+   "hi": "ज़रूर। कितने?",
+   "zh": "当然。多少钱？",
+   "ja": "もちろんです。いくらですか？",
+   "ko": "물론이죠. 얼마요?"
+  }
+ },
+ "c_the_referee_made_a_bad_decision": {
+  "kind": "scene",
+  "idea": "watching football on TV, the father is upset that the referee gave a wrong card; his son agrees it was no foul",
+  "moment": "On the sofa Sam throws both hands up in frustration at the TV; on the TV screen a referee holds up a red card to a player who clearly played only the ball, the ball still at his foot and the other player standing unhurt; Timo next to him shakes his head and points at the TV",
+  "show": [
+   "Sam on the sofa, both hands up, frustrated face",
+   "TV: referee holding up a red card to a player who only touched the ball",
+   "Timo shaking his head and pointing at the TV",
+   "a bowl of popcorn between them"
+  ],
+  "hook": "the red card held up while the player clearly only played the ball",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "blood",
+   "injured player",
+   "fighting",
+   "scoreboard with numbers"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ],
+  "reply": "That was not a foul!",
+  "reply_show": "Timo shakes his head and points at the TV where the player touched only the ball",
+  "reply_tr": {
+   "nl": "Dat was geen overtreding!",
+   "de": "Das war kein Foul!",
+   "fr": "Ce n'était pas une faute !",
+   "es": "¡Eso no fue falta!",
+   "it": "Non era fallo!",
+   "pt": "Isso não foi falta!",
+   "tr": "Bu faul değildi!",
+   "pl": "To nie był faul!",
+   "uk": "Це не був фол!",
+   "ar": "لم يكن ذلك خطأً!",
+   "fa": "اون خطا نبود!",
+   "hi": "वह फ़ाउल नहीं था!",
+   "zh": "那不是犯规！",
+   "ja": "あれはファウルじゃない！",
+   "ko": "그건 반칙이 아니었어!"
+  }
+ },
+ "c_what_are_your_plans_for_the_holiday": {
+  "kind": "scene",
+  "idea": "before the school holiday a young woman asks a girl about her holiday plans; the girl says she is going to the beach and gets wished a good time",
+  "moment": "On the last school day at the school gate, Nika with a backpack asks Rona with a curious face; Rona beams and holds up a bucket and spade, a thought cloud above her showing her family on a sunny beach with a sandcastle; Nika gives a thumbs up and waves happily",
+  "show": [
+   "Nika curious, leaning towards Rona",
+   "Rona beaming, holding a bucket and spade",
+   "thought cloud with a sunny beach and sandcastle",
+   "Nika's thumbs up"
+  ],
+  "hook": "the bucket and spade and the beach thought cloud as the answer to the question",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "calendar digits",
+   "airplane tickets with writing"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "What are your plans for the holiday?",
+    "id": "c_what_are_your_plans_for_the_holiday"
+   },
+   {
+    "by": "rona",
+    "text": "We're going to the beach!",
+    "tr": {
+     "nl": "We gaan naar het strand!",
+     "de": "Wir fahren ans Meer!",
+     "fr": "On va à la plage !",
+     "es": "¡Vamos a la playa!",
+     "it": "Andiamo al mare!",
+     "pt": "Vamos à praia!",
+     "tr": "Plaja gidiyoruz!",
+     "pl": "Jedziemy nad morze!",
+     "uk": "Ми їдемо на пляж!",
+     "ar": "سنذهب إلى الشاطئ!",
+     "fa": "می‌ریم ساحل!",
+     "hi": "हम समुद्र तट जा रहे हैं!",
+     "zh": "我们要去海边！",
+     "ja": "海に行くよ！",
+     "ko": "우리 바닷가에 가!"
+    }
+   },
+   {
+    "by": "nika",
+    "text": "Have fun!",
+    "tr": {
+     "nl": "Veel plezier!",
+     "de": "Viel Spaß!",
+     "fr": "Amuse-toi bien !",
+     "es": "¡Diviértete!",
+     "it": "Divertiti!",
+     "pt": "Divirta-se!",
+     "tr": "İyi eğlenceler!",
+     "pl": "Baw się dobrze!",
+     "uk": "Гарно відпочинь!",
+     "ar": "استمتعي!",
+     "fa": "خوش بگذره!",
+     "hi": "मज़े करो!",
+     "zh": "玩得开心！",
+     "ja": "楽しんでね！",
+     "ko": "재밌게 놀아!"
+    }
+   }
+  ],
+  "reply_show": "the question is Nika's curious lean; 'going to the beach' is Rona's bucket and spade and the beach thought cloud; 'have fun' is Nika's thumbs up and happy wave"
+ },
+ "c_she_scored_the_winning_goal": {
+  "kind": "scene",
+  "idea": "the girl kicked the last goal that won the match for her team",
+  "moment": "On a football pitch the ball has just hit the back of the net past a diving goalkeeper; Rona in her football jersey runs away from the goal with both arms up, and her teammates run to lift her onto their shoulders; Nika in the stands jumps up cheering",
+  "show": [
+   "ball in the net, goalkeeper diving and missing",
+   "Rona celebrating with arms up",
+   "teammates running to lift her",
+   "Nika cheering in the stands"
+  ],
+  "hook": "the ball in the net and the team lifting Rona, so she is the one who won it",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "scoreboard",
+   "trophy with writing",
+   "shirt numbers"
+  ],
+  "cast": [
+   "rona",
+   "nika"
+  ]
+ },
+ "c_i_need_to_cancel_my_appointment": {
+  "kind": "scene",
+  "idea": "at the doctor's reception a man cancels his appointment and asks to move it to Friday; the receptionist agrees",
+  "moment": "At a doctor's reception desk Sam crosses his hands in a 'no' gesture over a week planner on the counter with five empty day squares; Zara behind the desk lifts a yellow sticky note off the middle square and, smiling, sticks it on the last square of the week while Sam nods and gives a thumbs up",
+  "show": [
+   "Sam making a crossed-hands no gesture at the planner",
+   "week planner with five day squares, no letters",
+   "Zara moving a yellow sticky note from the middle square to the last square",
+   "Sam nodding with thumbs up"
+  ],
+  "hook": "the yellow sticky note moving from the middle of the week to the last day",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the planner",
+   "injection",
+   "hospital bed"
+  ],
+  "cast": [
+   "sam",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I need to cancel my appointment",
+    "id": "c_i_need_to_cancel_my_appointment"
+   },
+   {
+    "by": "zara",
+    "text": "Okay. Another day?",
+    "tr": {
+     "nl": "Oké. Een andere dag?",
+     "de": "Okay. Ein anderer Tag?",
+     "fr": "D'accord. Un autre jour ?",
+     "es": "Vale. ¿Otro día?",
+     "it": "Va bene. Un altro giorno?",
+     "pt": "Tudo bem. Outro dia?",
+     "tr": "Tamam. Başka bir gün?",
+     "pl": "Dobrze. Inny dzień?",
+     "uk": "Добре. Інший день?",
+     "ar": "حسناً. يوم آخر؟",
+     "fa": "باشه. یه روز دیگه؟",
+     "hi": "ठीक है। कोई और दिन?",
+     "zh": "好的。换一天吗？",
+     "ja": "わかりました。別の日にしますか？",
+     "ko": "네. 다른 날로요?"
+    }
+   },
+   {
+    "by": "sam",
+    "text": "Can we move it to Friday?",
+    "id": "c_can_we_move_it_to_friday"
+   },
+   {
+    "by": "zara",
+    "text": "Yes, Friday is fine.",
+    "tr": {
+     "nl": "Ja, vrijdag is goed.",
+     "de": "Ja, Freitag geht.",
+     "fr": "Oui, vendredi, c'est bon.",
+     "es": "Sí, el viernes está bien.",
+     "it": "Sì, venerdì va bene.",
+     "pt": "Sim, sexta está bom.",
+     "tr": "Evet, cuma olur.",
+     "pl": "Tak, piątek pasuje.",
+     "uk": "Так, п'ятниця підходить.",
+     "ar": "نعم، الجمعة مناسب.",
+     "fa": "آره، جمعه خوبه.",
+     "hi": "हाँ, शुक्रवार ठीक है।",
+     "zh": "好的，星期五可以。",
+     "ja": "はい、金曜日で大丈夫です。",
+     "ko": "네, 금요일 괜찮아요."
+    }
+   }
+  ],
+  "reply_show": "'cancel' is Sam's crossed-hands no over the planner; 'another day?' is Zara lifting the sticky note; 'move it to Friday' is the note going to the last day of the week; 'Friday is fine' is Zara sticking it there with a smile and Sam's thumbs up"
+ },
+ "c_the_hotel_is_fully_booked": {
+  "kind": "scene",
+  "idea": "at a hotel the receptionist says there are no free rooms left",
+  "moment": "In a small hotel lobby late in the evening Leila behind the reception desk shakes her head apologetically and points at the key board behind her where every hook is empty; Omid and Zara stand at the desk with suitcases, tired and disappointed",
+  "show": [
+   "Leila apologetic, pointing at the key board",
+   "key board with all hooks empty, no keys",
+   "Omid and Zara with suitcases, disappointed",
+   "dark window, evening"
+  ],
+  "hook": "the key board with every hook empty",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "room numbers",
+   "sign with writing",
+   "bed"
+  ],
+  "cast": [
+   "leila",
+   "omid",
+   "zara"
+  ]
+ },
+ "c_i_have_an_appointment_with_the_doctor_at_three": {
+  "kind": "scene",
+  "idea": "the grandfather tells someone he must see the doctor at three o'clock",
+  "moment": "In the hallway Yusuf puts on his coat and points at a round wall clock without numerals whose hands show three o'clock; above him a thought cloud shows a friendly doctor with a stethoscope waiting; Rosa hands him his hat",
+  "show": [
+   "Yusuf putting on his coat, pointing at the clock",
+   "round clock without numerals, hands at three o'clock",
+   "thought cloud: a doctor with a stethoscope",
+   "Rosa handing him a hat"
+  ],
+  "hook": "the clock hands at three next to the doctor in his thought cloud",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "numerals on the clock",
+   "hospital",
+   "syringe"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
+ },
+ "c_is_this_the_right_queue": {
+  "kind": "scene",
+  "idea": "at a government office a young man asks if he is in the right line; a woman says no and points to the other line",
+  "moment": "In a town hall waiting room with two lines of people, Adam holds a passport and looks unsure at the back of one line, asking Rosa in front of him; Rosa smiles kindly and points across the room to the other line, at whose counter a big passport picture hangs above the desk",
+  "show": [
+   "two separate lines of people",
+   "Adam holding a passport, unsure",
+   "Rosa pointing to the other line",
+   "a big passport picture above the far counter"
+  ],
+  "hook": "the passport in Adam's hand matching the passport picture above the other line",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "ticket numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "adam",
+   "rosa"
+  ],
+  "reply": "No, that one is over there.",
+  "reply_show": "Rosa smiles and points across the room to the other line under the passport picture",
+  "reply_tr": {
+   "nl": "Nee, die is daar.",
+   "de": "Nein, die ist da drüben.",
+   "fr": "Non, c'est celle-là, là-bas.",
+   "es": "No, es aquella de allí.",
+   "it": "No, è quella laggiù.",
+   "pt": "Não, é aquela ali.",
+   "tr": "Hayır, o şurada.",
+   "pl": "Nie, ta jest tam.",
+   "uk": "Ні, та черга там.",
+   "ar": "لا، ذلك هناك.",
+   "fa": "نه، اون یکیه، اونجا.",
+   "hi": "नहीं, वह वहाँ है।",
+   "zh": "不是，那边才是。",
+   "ja": "いいえ、あっちですよ。",
+   "ko": "아니요, 저쪽이에요."
+  }
+ },
+ "c_where_should_i_sign": {
+  "kind": "scene",
+  "idea": "signing a paper at an office, a woman asks where to sign and the clerk points to the place at the bottom",
+  "moment": "At an office desk Leila holds a pen above a long paper and looks up with a questioning face; across the desk Omid leans forward and taps a small empty line with a cross at the bottom of the page",
+  "show": [
+   "Leila with a pen hovering, questioning look",
+   "paper with grey lines only, no writing",
+   "Omid tapping the empty line with a small cross at the bottom"
+  ],
+  "hook": "Omid's finger on the little cross at the bottom of the page",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable writing on the paper",
+   "a stamp with letters"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "reply": "Here, at the bottom.",
+  "reply_show": "Omid leans over and taps the small cross on the empty line at the bottom of the paper",
+  "reply_tr": {
+   "nl": "Hier, onderaan.",
+   "de": "Hier, unten.",
+   "fr": "Ici, en bas.",
+   "es": "Aquí, abajo.",
+   "it": "Qui, in fondo.",
+   "pt": "Aqui, embaixo.",
+   "tr": "Burada, en altta.",
+   "pl": "Tutaj, na dole.",
+   "uk": "Тут, унизу.",
+   "ar": "هنا، في الأسفل.",
+   "fa": "اینجا، پایین.",
+   "hi": "यहाँ, नीचे।",
+   "zh": "这里，在最下面。",
+   "ja": "ここ、下のところです。",
+   "ko": "여기, 맨 아래요."
+  }
  }
 }
