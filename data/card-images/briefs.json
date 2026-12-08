@@ -16440,12 +16440,12 @@
  "c_someone_stole_my_phone": {
   "kind": "scene",
   "idea": "a woman suddenly finds her phone has been stolen and sees the thief running",
-  "moment": "At a busy tram stop Nika stands in shock, one hand inside her empty open handbag and the other pointing after a man in a dark hoodie who is running away down the street holding her pink phone; Rona beside her turns to look where Nika points, mouth open",
+  "moment": "At a busy tram stop Nika stands in shock, one hand inside her empty open handbag and the other pointing after a man in a dark hoodie who is running away down the street holding her pink phone; Rona beside her, worried, is already holding out her own phone to Nika so she can call for help",
   "show": [
    "Nika shocked, hand in her empty open handbag",
    "Nika pointing after the runner",
-   "man in a dark hoodie running away holding a pink phone",
-   "Rona turning to look",
+   "man in a dark hoodie running away holding a pink phone, small in the background",
+   "Rona holding out her own phone to Nika",
    "tram stop"
   ],
   "hook": "the pink phone in the running thief's hand and Nika's empty open handbag",
@@ -16464,7 +16464,26 @@
   "cast": [
    "nika",
    "rona"
-  ]
+  ],
+  "reply": "Oh no! Use my phone.",
+  "reply_show": "Rona, worried, holds out her own phone towards Nika with an open hand",
+  "reply_tr": {
+   "nl": "O nee! Gebruik mijn telefoon.",
+   "de": "Oh nein! Nimm mein Handy.",
+   "fr": "Oh non ! Prends mon téléphone.",
+   "es": "¡Ay, no! Usa mi teléfono.",
+   "it": "Oh no! Usa il mio telefono.",
+   "pt": "Ah, não! Usa o meu telefone.",
+   "tr": "Olamaz! Benim telefonumu kullan.",
+   "pl": "O nie! Weź mój telefon.",
+   "uk": "О ні! Візьми мій телефон.",
+   "ar": "يا إلهي! استخدمي هاتفي.",
+   "fa": "وای نه! با گوشی من زنگ بزن.",
+   "hi": "अरे नहीं! मेरा फ़ोन ले लो।",
+   "zh": "天哪！用我的手机吧。",
+   "ja": "えっ！私の携帯を使って。",
+   "ko": "어떡해! 내 폰 써."
+  }
  },
  "c_have_you_seen_that_series": {
   "kind": "scene",
@@ -16555,9 +16574,9 @@
  "c_im_not_very_hungry": {
   "kind": "scene",
   "idea": "a girl politely refuses a big portion because she is not very hungry",
-  "moment": "At the family dinner table Sam leans over with a big spoonful of pasta heading for Mia's plate; Mia holds her flat hand over her plate, which has only a tiny portion on it, and rests her other hand on her tummy with a polite little smile; next to her plate lies the crust of a big sandwich she has just eaten",
+  "moment": "At the family dinner table Sam stands with a big spoonful of pasta lifted from the pot towards Mia's plate; Mia holds her flat hand over her plate, which has only a tiny portion on it, and rests her other hand on her tummy with a polite little smile; next to her plate lies the crust of a big sandwich she has just eaten; Sam smiles kindly and is already turning the spoon back towards the pot",
   "show": [
-   "Sam leaning in with a big spoonful of pasta",
+   "Sam with a big spoonful of pasta turning back towards the pot, smiling kindly",
    "Mia's flat hand over her plate with a tiny portion",
    "Mia's other hand on her tummy, polite small smile",
    "leftover crust of a big sandwich beside her plate"
@@ -16577,6 +16596,469 @@
   "cast": [
    "mia",
    "sam"
+  ],
+  "reply": "Okay, no problem.",
+  "reply_show": "Sam smiles kindly with a small nod and moves the big spoonful back towards the pot",
+  "reply_tr": {
+   "nl": "Oké, geen probleem.",
+   "de": "Okay, kein Problem.",
+   "fr": "D'accord, pas de problème.",
+   "es": "Vale, no pasa nada.",
+   "it": "Va bene, nessun problema.",
+   "pt": "Está bem, sem problema.",
+   "tr": "Tamam, sorun değil.",
+   "pl": "Dobrze, nie ma problemu.",
+   "uk": "Добре, без проблем.",
+   "ar": "حسنًا، لا مشكلة.",
+   "fa": "باشه، اشکالی نداره.",
+   "hi": "ठीक है, कोई बात नहीं।",
+   "zh": "好的，没关系。",
+   "ja": "わかった、大丈夫だよ。",
+   "ko": "그래, 괜찮아."
+  }
+ },
+ "c_i_need_to_pick_the_kids_up_from_school": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a mother has to fetch the children from school and the father offers to go instead",
+  "moment": "Afternoon in the family hallway at home: Leila, in a work blazer with a laptop bag on her shoulder, stands by the coat hooks holding up the car keys and looking hurried; a thought cloud above her shows Timo and Mia with school backpacks waiting at a school gate; Sam, in a cosy jumper, smiles and gently reaches for the car keys with his other hand already on his coat, two small empty child booster seats visible on the floor by the door",
+  "show": [
+   "Leila by the coat hooks with car keys held up, hurried look, laptop bag on shoulder",
+   "thought cloud: Timo and Mia with backpacks waiting at a school gate",
+   "Sam smiling, reaching for the car keys, coat in his other hand",
+   "coat hooks, shoe rack and front door of a family hallway"
+  ],
+  "hook": "the thought cloud of the two children waiting at the school gate while the car keys pass from Leila to Sam",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "school name",
+   "clock"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "I can go!",
+  "reply_show": "Sam smiling and reaching for the car keys with his coat ready in his hand",
+  "reply_tr": {
+   "nl": "Ik kan gaan!",
+   "de": "Ich kann fahren!",
+   "fr": "Je peux y aller !",
+   "es": "¡Puedo ir yo!",
+   "it": "Posso andare io!",
+   "pt": "Eu posso ir!",
+   "tr": "Ben gidebilirim!",
+   "pl": "Mogę pojechać!",
+   "uk": "Я можу поїхати!",
+   "ar": "أستطيع أن أذهب!",
+   "fa": "من می‌تونم برم!",
+   "hi": "मैं जा सकता हूँ!",
+   "zh": "我可以去！",
+   "ja": "僕が行けるよ！",
+   "ko": "내가 갈 수 있어!"
+  }
+ },
+ "c_ill_put_the_children_to_bed": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "at bedtime the father takes the sleepy children to bed and the little boy begs for one more story",
+  "moment": "Evening in the family living room with a warm lamp: Sam stands up from the sofa with his arms open towards Timo and Mia, who are in pyjamas, yawning and rubbing their eyes; Leila on the sofa waves goodnight with a soft smile; Timo holds up a picture book with both hands towards Sam with big pleading eyes; through the window the moon and stars are visible",
+  "show": [
+   "Sam standing with open arms towards the children",
+   "Timo and Mia in pyjamas, yawning and rubbing their eyes",
+   "Timo holding up a picture book with pleading eyes",
+   "Leila on the sofa waving goodnight",
+   "window with moon and stars, warm lamp"
+  ],
+  "hook": "the yawning children in pyjamas and Timo pleading with the picture book",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "clock",
+   "words on the book cover"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo",
+   "mia"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I'll put the children to bed",
+    "id": "c_ill_put_the_children_to_bed"
+   },
+   {
+    "by": "leila",
+    "text": "Good night, kids!",
+    "tr": {
+     "nl": "Welterusten, jongens!",
+     "de": "Gute Nacht, Kinder!",
+     "fr": "Bonne nuit, les enfants !",
+     "es": "¡Buenas noches, niños!",
+     "it": "Buonanotte, bambini!",
+     "pt": "Boa noite, crianças!",
+     "tr": "İyi geceler çocuklar!",
+     "pl": "Dobranoc, dzieci!",
+     "uk": "На добраніч, діти!",
+     "ar": "تصبحون على خير يا أولاد!",
+     "fa": "شب بخیر بچه‌ها!",
+     "hi": "शुभ रात्रि, बच्चो!",
+     "zh": "孩子们，晚安！",
+     "ja": "おやすみ、みんな！",
+     "ko": "잘 자, 얘들아!"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "One more story, please!",
+    "tr": {
+     "nl": "Nog één verhaaltje, alsjeblieft!",
+     "de": "Noch eine Geschichte, bitte!",
+     "fr": "Encore une histoire, s'il te plaît !",
+     "es": "¡Un cuento más, por favor!",
+     "it": "Ancora una storia, per favore!",
+     "pt": "Só mais uma história, por favor!",
+     "tr": "Bir masal daha, lütfen!",
+     "pl": "Jeszcze jedną bajkę, proszę!",
+     "uk": "Ще одну казку, будь ласка!",
+     "ar": "قصة واحدة أخرى، من فضلك!",
+     "fa": "یه قصهٔ دیگه، لطفاً!",
+     "hi": "एक और कहानी, प्लीज़!",
+     "zh": "再讲一个故事吧，求你了！",
+     "ja": "もう一つお話して、お願い！",
+     "ko": "이야기 하나만 더요, 제발!"
+    }
+   }
+  ],
+  "reply_show": "'put the children to bed' is Sam's open arms towards the yawning children in pyjamas and the night window; 'Good night' is Leila waving from the sofa; 'one more story' is Timo holding up the picture book with pleading eyes"
+ },
+ "c_the_teacher_speaks_quite_fast": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in an evening language class a student whispers that the teacher speaks fast, his classmate agrees, and he asks the teacher to write it down",
+  "moment": "An evening language classroom with desks, notebooks, pencils and a whiteboard: Omid the teacher stands at the front talking quickly with a blur of fast movement lines around his waving hands; Adam at a desk leans towards Nika and whispers with wide confused eyes, his notebook almost empty; Nika nods and shrugs with a crossed-out messy scribble in her notebook; Adam's other hand is raised high towards the teacher; on the whiteboard Omid has drawn only simple pictures: an apple, a sun and a house",
+  "show": [
+   "Omid at the whiteboard talking fast, motion lines around his hands",
+   "Adam whispering to Nika with confused eyes, almost empty notebook",
+   "Nika nodding and shrugging over a messy notebook",
+   "Adam's other hand raised high towards the teacher",
+   "whiteboard with simple drawings of an apple, a sun and a house; desks, pencils"
+  ],
+  "hook": "Adam's raised hand and empty notebook while the teacher talks in a blur of motion lines",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "writing on the whiteboard",
+   "alphabet posters",
+   "clock"
+  ],
+  "cast": [
+   "adam",
+   "nika",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "The teacher speaks quite fast",
+    "id": "c_the_teacher_speaks_quite_fast"
+   },
+   {
+    "by": "nika",
+    "text": "Yes! I can't follow.",
+    "tr": {
+     "nl": "Ja! Ik kan het niet volgen.",
+     "de": "Ja! Ich komme nicht mit.",
+     "fr": "Oui ! Je n'arrive pas à suivre.",
+     "es": "¡Sí! No puedo seguirla.",
+     "it": "Sì! Non riesco a seguire.",
+     "pt": "Sim! Não consigo acompanhar.",
+     "tr": "Evet! Takip edemiyorum.",
+     "pl": "Tak! Nie nadążam.",
+     "uk": "Так! Я не встигаю.",
+     "ar": "نعم! لا أستطيع المتابعة.",
+     "fa": "آره! نمی‌تونم دنبالش کنم.",
+     "hi": "हाँ! मैं समझ नहीं पा रही।",
+     "zh": "是啊！我跟不上。",
+     "ja": "うん！ついていけない。",
+     "ko": "맞아! 못 따라가겠어."
+    }
+   },
+   {
+    "by": "adam",
+    "text": "Could you write that down?",
+    "id": "c_could_you_write_that_down"
+   }
+  ],
+  "reply_show": "'speaks quite fast' is Omid's blur of motion lines; 'I can't follow' is Nika's shrug over her messy notebook; 'write that down' is Adam's raised hand with his empty notebook and pencil"
+ },
+ "c_ill_make_flashcards_tonight": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a schoolboy plans to study with flashcards tonight and his little sister wants to help",
+  "moment": "Evening at the kitchen table at home under a lamp: Timo sits with a stack of small blank white cards, scissors and coloured pens, holding up one finished card with a drawing of a cat on it, a school textbook with pictures open beside him; little Mia climbs onto the chair next to him with a fistful of coloured pens, eager and smiling; the dark window shows the moon",
+  "show": [
+   "Timo with a stack of small blank cards, scissors, coloured pens",
+   "one finished card with a cat drawing held up by Timo",
+   "open school textbook with pictures only",
+   "little Mia on the chair next to him eagerly holding a fistful of coloured pens",
+   "lamp and dark window with the moon"
+  ],
+  "hook": "the stack of small cards with picture drawings that Timo is making under the evening lamp",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "words on the cards",
+   "words in the book",
+   "clock"
+  ],
+  "cast": [
+   "timo",
+   "mia"
+  ],
+  "reply": "Can I help?",
+  "reply_show": "little Mia climbing onto the chair next to Timo, eager and smiling, holding up a fistful of coloured pens",
+  "reply_tr": {
+   "nl": "Mag ik helpen?",
+   "de": "Kann ich helfen?",
+   "fr": "Je peux aider ?",
+   "es": "¿Puedo ayudar?",
+   "it": "Posso aiutare?",
+   "pt": "Posso ajudar?",
+   "tr": "Yardım edebilir miyim?",
+   "pl": "Mogę pomóc?",
+   "uk": "Можна допомогти?",
+   "ar": "هل أستطيع المساعدة؟",
+   "fa": "می‌تونم کمک کنم؟",
+   "hi": "क्या मैं मदद करूँ?",
+   "zh": "我能帮忙吗？",
+   "ja": "手伝っていい？",
+   "ko": "내가 도와줄까?"
+  }
+ },
+ "c_my_phone_is_dead": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "two people both need power and there is only one free socket",
+  "moment": "A living room with a sofa, coffee table and one wall socket near the floor: Omid kneels by the socket holding up his phone with a completely black screen and a phone charger plug in the other hand; Nika kneels beside him holding a laptop with a red empty-battery icon on the screen and her own laptop plug; both plugs point at the same single socket; Omid then smiles and moves his plug back, gesturing politely for Nika to go first",
+  "show": [
+   "Omid holding a phone with a black screen and a charger plug",
+   "Nika holding a laptop showing a red empty-battery icon and its plug",
+   "one single wall socket that both plugs point at",
+   "Omid smiling and gesturing 'you first' with an open hand",
+   "sofa and coffee table"
+  ],
+  "hook": "two plugs aimed at one single wall socket: the black phone and the empty laptop",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "percent sign",
+   "brand logos"
+  ],
+  "cast": [
+   "omid",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "My phone is dead",
+    "id": "c_my_phone_is_dead"
+   },
+   {
+    "by": "nika",
+    "text": "I need to charge my laptop",
+    "id": "c_i_need_to_charge_my_laptop"
+   },
+   {
+    "by": "omid",
+    "text": "You first!",
+    "tr": {
+     "nl": "Jij eerst!",
+     "de": "Du zuerst!",
+     "fr": "Toi d'abord !",
+     "es": "¡Tú primero!",
+     "it": "Prima tu!",
+     "pt": "Você primeiro!",
+     "tr": "Önce sen!",
+     "pl": "Ty pierwsza!",
+     "uk": "Ти перша!",
+     "ar": "أنتِ أولاً!",
+     "fa": "اول تو!",
+     "hi": "पहले तुम!",
+     "zh": "你先！",
+     "ja": "お先にどうぞ！",
+     "ko": "너 먼저!"
+    }
+   }
+  ],
+  "reply_show": "'phone is dead' is Omid's black phone screen; 'charge my laptop' is Nika's laptop with the red empty-battery icon and its plug; 'You first' is Omid moving his plug back with an open, polite hand"
+ },
+ "c_the_internet_is_down_again": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "the home internet stops working again and the partner suggests restarting the router",
+  "moment": "A home office corner with a desk, a laptop and a Wi-Fi router on a shelf: Sam sits at the desk with his hands in his hair, frustrated, the laptop screen showing only a grey spinning loading circle, the router's lights all red; Leila stands next to the shelf holding the router's power plug pulled out in her hand with a calm helpful smile",
+  "show": [
+   "Sam frustrated with hands in his hair",
+   "laptop with a grey spinning loading circle",
+   "router with red lights on a shelf",
+   "Leila holding the unplugged router power cable, calm smile"
+  ],
+  "hook": "the red lights on the router and the endless loading circle",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "error messages",
+   "brand logos",
+   "wifi bars with text"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Turn it off and on again!",
+  "reply_show": "Leila holding the router's power plug pulled out, ready to plug it back in, with a calm helpful smile",
+  "reply_tr": {
+   "nl": "Zet hem uit en weer aan!",
+   "de": "Schalt ihn aus und wieder an!",
+   "fr": "Éteins-le et rallume-le !",
+   "es": "¡Apágalo y vuelve a encenderlo!",
+   "it": "Spegnilo e riaccendilo!",
+   "pt": "Desliga e liga de novo!",
+   "tr": "Kapatıp tekrar aç!",
+   "pl": "Wyłącz i włącz ponownie!",
+   "uk": "Вимкни й увімкни знову!",
+   "ar": "أطفئه وشغّله من جديد!",
+   "fa": "خاموشش کن و دوباره روشنش کن!",
+   "hi": "इसे बंद करके फिर चालू करो!",
+   "zh": "关掉再重新打开！",
+   "ja": "一回消してまたつけて！",
+   "ko": "껐다가 다시 켜 봐!"
+  }
+ },
+ "c_theres_a_storm_coming": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a mother sees a storm coming and gives her son a jacket before he goes out to play football",
+  "moment": "At the open front door of a house with a garden: outside, big dark grey clouds roll in over the trees, a flash of lightning far away and the trees bending in the wind; Leila points at the dark clouds with one hand and holds out a rain jacket with the other; Timo stands in the doorway with a football under his arm and a disappointed, pleading face",
+  "show": [
+   "dark storm clouds, distant lightning and trees bending in the wind",
+   "Leila pointing at the clouds",
+   "Leila holding out a rain jacket",
+   "Timo in the doorway with a football under his arm, pleading face",
+   "front door, doormat and garden path"
+  ],
+  "hook": "the dark storm clouds over the garden and the rain jacket held out to the boy with the football",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "rain already pouring",
+   "umbrella"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "There's a storm coming",
+    "id": "c_theres_a_storm_coming"
+   },
+   {
+    "by": "timo",
+    "text": "But I want to play football!",
+    "tr": {
+     "nl": "Maar ik wil voetballen!",
+     "de": "Aber ich will Fußball spielen!",
+     "fr": "Mais je veux jouer au foot !",
+     "es": "¡Pero quiero jugar al fútbol!",
+     "it": "Ma voglio giocare a calcio!",
+     "pt": "Mas eu quero jogar futebol!",
+     "tr": "Ama futbol oynamak istiyorum!",
+     "pl": "Ale ja chcę grać w piłkę!",
+     "uk": "Але я хочу грати у футбол!",
+     "ar": "لكني أريد أن ألعب كرة القدم!",
+     "fa": "ولی من می‌خوام فوتبال بازی کنم!",
+     "hi": "पर मुझे फ़ुटबॉल खेलना है!",
+     "zh": "可是我想踢足球！",
+     "ja": "でもサッカーしたい！",
+     "ko": "그래도 축구하고 싶어요!"
+    }
+   },
+   {
+    "by": "leila",
+    "text": "Bring a jacket just in case",
+    "id": "c_bring_a_jacket_just_in_case"
+   }
+  ],
+  "reply_show": "'storm coming' is the dark clouds and distant lightning Leila points at; 'play football' is Timo's football under his arm and pleading face; 'bring a jacket' is the rain jacket Leila holds out to him"
+ },
+ "c_i_love_this_time_of_year": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a grandmother loves autumn",
+  "moment": "A park in autumn: Rosa walks on a path covered with red, orange and yellow leaves, her arms opened wide and her face lifted with a big happy smile, while leaves fall around her from golden trees; Biscuit the golden dog jumps playfully in a pile of leaves beside her; a few chestnuts and a pumpkin on a bench nearby",
+  "show": [
+   "Rosa with arms open wide and a big happy smile",
+   "red, orange and yellow leaves falling from golden trees",
+   "Biscuit jumping in a pile of leaves",
+   "chestnuts and a pumpkin on a park bench"
+  ],
+  "hook": "Rosa's open arms in the falling autumn leaves",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "snow",
+   "summer flowers"
+  ],
+  "cast": [
+   "rosa",
+   "biscuit"
   ]
  }
 }
