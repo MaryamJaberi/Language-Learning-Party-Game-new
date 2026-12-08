@@ -14895,13 +14895,13 @@
  },
  "c_i_have_an_appointment_with_the_doctor_at_three": {
   "kind": "scene",
-  "idea": "the grandfather tells someone he must see the doctor at three o'clock",
-  "moment": "In the hallway Yusuf puts on his coat and points at a round wall clock without numerals whose hands show three o'clock; above him a thought cloud shows a friendly doctor with a stethoscope waiting; Rosa hands him his hat",
+  "idea": "the grandfather tells his wife he must see the doctor at three o'clock; she hands him his hat and wishes him luck",
+  "moment": "In the hallway Yusuf puts on his coat and points at a round wall clock without numerals whose hands show three o'clock; above him a thought cloud shows a friendly doctor with a stethoscope waiting; Rosa, facing him, smiles and hands him his flat cap",
   "show": [
    "Yusuf putting on his coat, pointing at the clock",
    "round clock without numerals, hands at three o'clock",
    "thought cloud: a doctor with a stethoscope",
-   "Rosa handing him a hat"
+   "Rosa facing Yusuf, smiling, holding out his flat cap"
   ],
   "hook": "the clock hands at three next to the doctor in his thought cloud",
   "avoid": [
@@ -14917,7 +14917,26 @@
   "cast": [
    "yusuf",
    "rosa"
-  ]
+  ],
+  "reply": "Here is your hat. Good luck!",
+  "reply_show": "Rosa smiles warmly and holds out his flat cap to him with one hand, the other hand giving a small encouraging thumbs up",
+  "reply_tr": {
+   "nl": "Hier is je pet. Succes!",
+   "de": "Hier ist deine Mütze. Viel Glück!",
+   "fr": "Voici ta casquette. Bonne chance !",
+   "es": "Aquí tienes tu gorra. ¡Suerte!",
+   "it": "Ecco il tuo cappello. Buona fortuna!",
+   "pt": "Aqui está o teu boné. Boa sorte!",
+   "tr": "Al şapkanı. Kolay gelsin!",
+   "pl": "Masz swoją czapkę. Powodzenia!",
+   "uk": "Ось твій кашкет. Хай щастить!",
+   "ar": "تفضّل قبعتك. بالتوفيق!",
+   "fa": "بیا کلاهت. موفق باشی!",
+   "hi": "यह रही तुम्हारी टोपी। शुभकामनाएँ!",
+   "zh": "给你帽子。祝你顺利！",
+   "ja": "はい、帽子。気をつけてね！",
+   "ko": "여기 모자요. 잘 다녀와요!"
+  }
  },
  "c_is_this_the_right_queue": {
   "kind": "scene",
