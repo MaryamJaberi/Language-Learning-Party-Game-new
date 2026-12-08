@@ -16167,10 +16167,11 @@
  "c_theres_nowhere_to_park": {
   "kind": "scene",
   "idea": "a driver cannot find any free parking space",
-  "moment": "Seen from above at an angle: a car park where every single space is filled with colourful cars; Sam leans out of his car window in the driving lane, frowning, hand on forehead, looking along the full rows",
+  "moment": "Seen from above at an angle: a car park where every single space is filled with colourful cars; Sam sits at the wheel of his car in the driving lane, frowning, hand on forehead, looking along the full rows; Leila in the passenger seat leans toward him and points out of her window at a blue city bus driving past on the street just beyond the car park",
   "show": [
    "car park with every space full of cars",
-   "Sam in his car in the driving lane, frowning, hand on forehead",
+   "Sam at the wheel in the driving lane, frowning, hand on forehead",
+   "Leila in the passenger seat pointing at a city bus passing on the street",
    "rows of cars with no gap anywhere"
   ],
   "hook": "the long rows of parked cars with not one empty space",
@@ -16187,7 +16188,27 @@
    "P sign"
   ],
   "cast": [
-   "sam"
-  ]
+   "sam",
+   "leila"
+  ],
+  "reply": "Let's take the bus next time.",
+  "reply_show": "Leila points out of the car window at a city bus driving past on the street beside the full car park",
+  "reply_tr": {
+   "nl": "Laten we de volgende keer de bus nemen.",
+   "de": "Nächstes Mal nehmen wir den Bus.",
+   "fr": "La prochaine fois, prenons le bus.",
+   "es": "La próxima vez, vamos en autobús.",
+   "it": "La prossima volta prendiamo l'autobus.",
+   "pt": "Da próxima vez, vamos de ônibus.",
+   "tr": "Bir dahaki sefere otobüse binelim.",
+   "pl": "Następnym razem jedźmy autobusem.",
+   "uk": "Наступного разу поїдьмо автобусом.",
+   "ar": "لنركب الحافلة في المرة القادمة.",
+   "fa": "دفعهٔ بعد با اتوبوس بیاییم.",
+   "hi": "अगली बार बस से चलते हैं।",
+   "zh": "下次我们坐公交车吧。",
+   "ja": "次はバスで行こう。",
+   "ko": "다음엔 버스 타자."
+  }
  }
 }
