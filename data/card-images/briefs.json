@@ -16813,16 +16813,16 @@
  "c_ill_make_flashcards_tonight": {
   "kind": "scene",
   "cat": "CAT_EDUCATION",
-  "idea": "a girl plans to study with flashcards tonight and her little brother wants to help",
-  "moment": "Evening at the kitchen table at home under a lamp: Mia sits with a stack of blank white cards, scissors and coloured pens, already holding up one finished card with a drawing of a cat on it and a school textbook open beside her; Timo leans over the table next to her with a fistful of coloured pens, eager and smiling; the dark window shows the moon",
+  "idea": "a schoolboy plans to study with flashcards tonight and his little sister wants to help",
+  "moment": "Evening at the kitchen table at home under a lamp: Timo sits with a stack of small blank white cards, scissors and coloured pens, holding up one finished card with a drawing of a cat on it, a school textbook with pictures open beside him; little Mia climbs onto the chair next to him with a fistful of coloured pens, eager and smiling; the dark window shows the moon",
   "show": [
-   "Mia with a stack of blank cards, scissors, coloured pens",
-   "one finished card with a cat drawing held up",
-   "open textbook with pictures only",
-   "Timo eagerly holding a fistful of coloured pens",
+   "Timo with a stack of small blank cards, scissors, coloured pens",
+   "one finished card with a cat drawing held up by Timo",
+   "open school textbook with pictures only",
+   "little Mia on the chair next to him eagerly holding a fistful of coloured pens",
    "lamp and dark window with the moon"
   ],
-  "hook": "the stack of small cards with picture drawings that Mia is making under the evening lamp",
+  "hook": "the stack of small cards with picture drawings that Timo is making under the evening lamp",
   "avoid": [
    "text",
    "letters",
@@ -16836,11 +16836,11 @@
    "clock"
   ],
   "cast": [
-   "mia",
-   "timo"
+   "timo",
+   "mia"
   ],
   "reply": "Can I help?",
-  "reply_show": "Timo leaning over the table, eager and smiling, holding up a fistful of coloured pens",
+  "reply_show": "little Mia climbing onto the chair next to Timo, eager and smiling, holding up a fistful of coloured pens",
   "reply_tr": {
    "nl": "Mag ik helpen?",
    "de": "Kann ich helfen?",
