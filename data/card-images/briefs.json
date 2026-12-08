@@ -15430,12 +15430,12 @@
  "c_my_card_has_been_blocked": {
   "kind": "scene",
   "idea": "a woman at a cash machine cannot use her card because it is blocked",
-  "moment": "At a street cash machine Rona pulls her bank card back out of the slot with a shocked, frustrated face; the machine's screen shows only a big red padlock over a picture of a card; her empty open hand shows she got no money",
+  "moment": "At a street cash machine Rona pulls her bank card back out of the slot with a shocked, frustrated face and turns to her father Sam beside her; the machine's screen shows only a big red padlock over a picture of a card; Sam answers calmly, already opening his wallet for her",
   "show": [
    "cash machine on a street wall",
    "screen showing a big red padlock over a card picture",
-   "Rona pulling her card out, frustrated",
-   "Rona's other hand empty"
+   "Rona pulling her card out, frustrated, looking at Sam",
+   "Sam beside her, calm smile, opening his own wallet toward her"
   ],
   "hook": "the red padlock over the card picture on the screen",
   "avoid": [
@@ -15450,7 +15450,27 @@
    "money coming out"
   ],
   "cast": [
-   "rona"
-  ]
+   "rona",
+   "sam"
+  ],
+  "reply": "Don't worry, I can pay.",
+  "reply_show": "Sam smiles calmly and opens his wallet toward Rona, ready to pay for her",
+  "reply_tr": {
+   "nl": "Geen zorgen, ik kan betalen.",
+   "de": "Keine Sorge, ich kann bezahlen.",
+   "fr": "Ne t'inquiète pas, je peux payer.",
+   "es": "No te preocupes, yo puedo pagar.",
+   "it": "Non preoccuparti, posso pagare io.",
+   "pt": "Não se preocupe, eu posso pagar.",
+   "tr": "Merak etme, ben ödeyebilirim.",
+   "pl": "Nie martw się, mogę zapłacić.",
+   "uk": "Не хвилюйся, я можу заплатити.",
+   "ar": "لا تقلقي، أستطيع أن أدفع.",
+   "fa": "نگران نباش، من می‌تونم حساب کنم.",
+   "hi": "चिंता मत करो, मैं पैसे दे सकता हूँ।",
+   "zh": "别担心，我来付。",
+   "ja": "心配しないで、私が払えるよ。",
+   "ko": "걱정 마, 내가 낼 수 있어."
+  }
  }
 }
