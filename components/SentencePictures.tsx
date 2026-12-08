@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Volume2 } from 'lucide-react';
-import { loadManifest } from './CardImage';
+import { loadManifest, lineText, type DialogueLine } from './CardImage';
 import { fetchContentJSON, getContentBaseUrl } from '../contentStore';
 import { topicCategory, TOPIC_ORDER } from '../src/visual/topicCategories';
 import { tUI } from '../ui';
@@ -14,11 +14,14 @@ import { sound } from '../soundManager';
 type Meta = { conceptId: string; topic?: string; excluded?: boolean };
 type Deck = Record<string, { text: string }>;
 
-export interface Picture { file: string; ratio: string; cards: string[]; cat: string }
+export interface Picture { file: string; ratio: string; cards: string[]; cat: string; dialogue?: DialogueLine[] }
+
+const PET_NAMES: Record<string, string> = { pepper: 'Pepper', biscuit: 'Biscuit', coco: 'Coco' };
+const speakerName = (by: string) => PET_NAMES[by] || by.charAt(0).toUpperCase() + by.slice(1);
 
 /** تصویرهای جمله (کلیدهای غیر d_ در manifest) را بر اساس فایل گروه می‌کند و دستهٔ موضوعی می‌دهد. */
 export function groupPictures(
-  manifest: Record<string, { file: string; w?: number; h?: number }>,
+  manifest: Record<string, { file: string; w?: number; h?: number; cat?: string; dialogue?: DialogueLine[] }>,
   topicOf: Record<string, string | undefined>,
 ): Picture[] {
   const byFile = new Map<string, Picture>();
@@ -31,14 +34,23 @@ export function groupPictures(
     }
     // کارت اصلی تصویر (همنام فایل) اول می‌آید و دستهٔ موضوعی را تعیین می‌کند
     if (e.file === `${cid}.webp`) p.cards.unshift(cid); else p.cards.push(cid);
+    if (e.dialogue && !p.dialogue) p.dialogue = e.dialogue;
   }
-  for (const p of byFile.values()) p.cat = topicCategory(topicOf[p.cards[0]]);
+  for (const p of byFile.values()) {
+    // دستهٔ صحنه که برای هر تصویر تعیین شده (manifest.cat) بر موضوع خامِ بانک کارت مقدم است
+    const own = manifest[p.cards[0]]?.cat;
+    p.cat = own && (TOPIC_ORDER as readonly string[]).includes(own) ? own : topicCategory(topicOf[p.cards[0]]);
+  }
   return Array.from(byFile.values());
 }
 
-interface Props { target: string; native: string; isRTL: boolean; language: string }
+interface Props { target: string; native: string; isRTL: boolean; language: string; kind?: 'sentences' | 'dialogues' }
 
-export default function SentencePictures({ target, native, isRTL, language }: Props) {
+/**
+ * kind="sentences": تصویرهای یک‌جمله‌ای. kind="dialogues": کارت‌های گفت‌وگو، با خط‌های گفت‌وگو و گوینده‌ها.
+ * هر دو در همان دسته‌های موضوعی بازی.
+ */
+export default function SentencePictures({ target, native, isRTL, language, kind = 'sentences' }: Props) {
   const [pictures, setPictures] = useState<Picture[] | null>(null);
   const [decks, setDecks] = useState<Record<string, Deck>>({});
   const [cat, setCat] = useState<string | null>(null);
@@ -72,8 +84,14 @@ export default function SentencePictures({ target, native, isRTL, language }: Pr
   const nDeck = decks[native];
   // فقط تصویرهایی که دست‌کم یک جملهٔ آن به زبانِ یادگیری ترجمه دارد
   const visible = useMemo(
-    () => (pictures || []).filter((p) => tDeck && p.cards.some((c) => tDeck[c]?.text)),
-    [pictures, tDeck],
+    () => (pictures || []).filter((p) => {
+      if (!tDeck) return false;
+      if (kind === 'dialogues') {
+        return !!p.dialogue && p.dialogue.length > 1 && p.dialogue.every((l) => lineText(l, target));
+      }
+      return !p.dialogue && p.cards.some((c) => tDeck[c]?.text);
+    }),
+    [pictures, tDeck, kind, target],
   );
   const counts = useMemo(() => {
     const out: Record<string, number> = {};
@@ -88,7 +106,9 @@ export default function SentencePictures({ target, native, isRTL, language }: Pr
     return <p className="text-xs text-[var(--mute)] text-center py-6">{tx(isRTL, 'در حال بارگذاری…', 'Loading…')}</p>;
   }
   if (cats.length === 0) {
-    return <p className="text-xs text-[var(--mute)] text-center py-6">{tx(isRTL, 'هنوز برای این زبان جمله‌ای با تصویر نداریم.', 'No picture sentences for this language yet.')}</p>;
+    return <p className="text-xs text-[var(--mute)] text-center py-6">{kind === 'dialogues'
+          ? tx(isRTL, 'هنوز برای این زبان گفت‌وگوی تصویری نداریم.', 'No picture dialogues for this language yet.')
+          : tx(isRTL, 'هنوز برای این زبان جمله‌ای با تصویر نداریم.', 'No picture sentences for this language yet.')}</p>;
   }
 
   return (
@@ -121,6 +141,30 @@ export default function SentencePictures({ target, native, isRTL, language }: Pr
               className="block w-full h-auto rounded-xl object-cover"
               style={{ aspectRatio: p.ratio }}
             />
+            {kind === 'dialogues' && p.dialogue ? (
+              <div className="mt-1 space-y-0.5">
+                {p.dialogue.map((l, i) => {
+                  const text = lineText(l, target)!;
+                  const tr = lineText(l, native);
+                  return (
+                    <button
+                      key={i}
+                      type="button"
+                      onClick={() => sound.speak(text, target, { force: true })}
+                      className="group w-full rounded-xl px-2 py-1 text-start cursor-pointer hover:bg-[var(--bg)]"
+                    >
+                      <span className="block text-sm leading-snug" dir="auto" lang={target}>
+                        <span className="font-black text-[var(--lapis)]">{speakerName(l.by)}: </span>
+                        <span className="font-bold">{text}</span>
+                      </span>
+                      {tr && tr !== text && (
+                        <span className="block text-[11px] text-[var(--mute)] font-medium leading-snug" dir="auto" lang={native}>{tr}</span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            ) : (
             <div className="mt-1 space-y-1">
               {p.cards.filter((c) => tDeck[c]?.text).map((c) => (
                 <button
@@ -141,6 +185,7 @@ export default function SentencePictures({ target, native, isRTL, language }: Pr
                 </button>
               ))}
             </div>
+            )}
           </div>
         ))}
       </div>
