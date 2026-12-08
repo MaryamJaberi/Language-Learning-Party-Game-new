@@ -16440,12 +16440,12 @@
  "c_someone_stole_my_phone": {
   "kind": "scene",
   "idea": "a woman suddenly finds her phone has been stolen and sees the thief running",
-  "moment": "At a busy tram stop Nika stands in shock, one hand inside her empty open handbag and the other pointing after a man in a dark hoodie who is running away down the street holding her pink phone; Rona beside her turns to look where Nika points, mouth open",
+  "moment": "At a busy tram stop Nika stands in shock, one hand inside her empty open handbag and the other pointing after a man in a dark hoodie who is running away down the street holding her pink phone; Rona beside her, worried, is already holding out her own phone to Nika so she can call for help",
   "show": [
    "Nika shocked, hand in her empty open handbag",
    "Nika pointing after the runner",
-   "man in a dark hoodie running away holding a pink phone",
-   "Rona turning to look",
+   "man in a dark hoodie running away holding a pink phone, small in the background",
+   "Rona holding out her own phone to Nika",
    "tram stop"
   ],
   "hook": "the pink phone in the running thief's hand and Nika's empty open handbag",
@@ -16464,7 +16464,26 @@
   "cast": [
    "nika",
    "rona"
-  ]
+  ],
+  "reply": "Oh no! Use my phone.",
+  "reply_show": "Rona, worried, holds out her own phone towards Nika with an open hand",
+  "reply_tr": {
+   "nl": "O nee! Gebruik mijn telefoon.",
+   "de": "Oh nein! Nimm mein Handy.",
+   "fr": "Oh non ! Prends mon téléphone.",
+   "es": "¡Ay, no! Usa mi teléfono.",
+   "it": "Oh no! Usa il mio telefono.",
+   "pt": "Ah, não! Usa o meu telefone.",
+   "tr": "Olamaz! Benim telefonumu kullan.",
+   "pl": "O nie! Weź mój telefon.",
+   "uk": "О ні! Візьми мій телефон.",
+   "ar": "يا إلهي! استخدمي هاتفي.",
+   "fa": "وای نه! با گوشی من زنگ بزن.",
+   "hi": "अरे नहीं! मेरा फ़ोन ले लो।",
+   "zh": "天哪！用我的手机吧。",
+   "ja": "えっ！私の携帯を使って。",
+   "ko": "어떡해! 내 폰 써."
+  }
  },
  "c_have_you_seen_that_series": {
   "kind": "scene",
