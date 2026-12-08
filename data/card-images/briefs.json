@@ -16167,10 +16167,11 @@
  "c_theres_nowhere_to_park": {
   "kind": "scene",
   "idea": "a driver cannot find any free parking space",
-  "moment": "Seen from above at an angle: a car park where every single space is filled with colourful cars; Sam leans out of his car window in the driving lane, frowning, hand on forehead, looking along the full rows",
+  "moment": "Seen from above at an angle: a car park where every single space is filled with colourful cars; Sam sits at the wheel of his car in the driving lane, frowning, hand on forehead, looking along the full rows; Leila in the passenger seat leans toward him and points out of her window at a blue city bus driving past on the street just beyond the car park",
   "show": [
    "car park with every space full of cars",
-   "Sam in his car in the driving lane, frowning, hand on forehead",
+   "Sam at the wheel in the driving lane, frowning, hand on forehead",
+   "Leila in the passenger seat pointing at a city bus passing on the street",
    "rows of cars with no gap anywhere"
   ],
   "hook": "the long rows of parked cars with not one empty space",
@@ -16187,6 +16188,394 @@
    "P sign"
   ],
   "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Let's take the bus next time.",
+  "reply_show": "Leila points out of the car window at a city bus driving past on the street beside the full car park",
+  "reply_tr": {
+   "nl": "Laten we de volgende keer de bus nemen.",
+   "de": "Nächstes Mal nehmen wir den Bus.",
+   "fr": "La prochaine fois, prenons le bus.",
+   "es": "La próxima vez, vamos en autobús.",
+   "it": "La prossima volta prendiamo l'autobus.",
+   "pt": "Da próxima vez, vamos de ônibus.",
+   "tr": "Bir dahaki sefere otobüse binelim.",
+   "pl": "Następnym razem jedźmy autobusem.",
+   "uk": "Наступного разу поїдьмо автобусом.",
+   "ar": "لنركب الحافلة في المرة القادمة.",
+   "fa": "دفعهٔ بعد با اتوبوس بیاییم.",
+   "hi": "अगली बार बस से चलते हैं।",
+   "zh": "下次我们坐公交车吧。",
+   "ja": "次はバスで行こう。",
+   "ko": "다음엔 버스 타자."
+  }
+ },
+ "c_its_closed_on_sundays": {
+  "kind": "scene",
+  "idea": "a shop is shut because it is Sunday, so the family does something else",
+  "moment": "A quiet Sunday morning street with almost no one about: the small bakery has its grey metal shutter pulled down and dark windows; Grandpa Yusuf in his best jacket, a folded newspaper under his arm, points at the shutter and shakes his head kindly; Mia stands on her scooter in front of him, looking at the shutter and already pointing her other arm across the street to a sunny park where families stroll. Exactly two people in the foreground: one Yusuf and one Mia, each shown only once",
+  "show": [
+   "bakery with the metal shutter down and dark windows",
+   "Yusuf pointing at the shutter, shaking his head kindly",
+   "one single Mia on her scooter, pointing to the park",
+   "empty, quiet street",
+   "sunny park with strolling families across the street"
+  ],
+  "hook": "the pulled-down shutter on an empty, lazy-weekend street",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "opening-hours sign",
+   "calendar",
+   "clock",
+   "shop name",
+   "Mia drawn twice",
+   "duplicate characters"
+  ],
+  "cast": [
+   "yusuf",
+   "mia"
+  ],
+  "reply": "OK, let's go to the park!",
+  "reply_show": "Mia, on her scooter, points across the street to the sunny park",
+  "reply_tr": {
+   "nl": "Oké, dan gaan we naar het park!",
+   "de": "Okay, dann gehen wir in den Park!",
+   "fr": "D'accord, allons au parc !",
+   "es": "¡Vale, vamos al parque!",
+   "it": "Ok, andiamo al parco!",
+   "pt": "Tá bom, vamos ao parque!",
+   "tr": "Tamam, parka gidelim!",
+   "pl": "Dobra, chodźmy do parku!",
+   "uk": "Гаразд, ходімо в парк!",
+   "ar": "حسنًا، لنذهب إلى الحديقة!",
+   "fa": "باشه، بریم پارک!",
+   "hi": "ठीक है, पार्क चलते हैं!",
+   "zh": "好吧，那我们去公园！",
+   "ja": "じゃあ、公園に行こう！",
+   "ko": "알았어, 공원 가자!"
+  }
+ },
+ "c_i_failed_the_exam": {
+  "kind": "scene",
+  "idea": "a boy failed a test; his mother comforts him and he decides to study for the next one",
+  "moment": "At the kitchen table after school Timo slumps with his head low, holding up a test paper covered with a big red cross; Leila sits beside him with her hand on his shoulder and a warm, encouraging smile; with his other hand Timo pulls a tall stack of school books toward himself, a determined look starting on his face",
+  "show": [
+   "Timo slumped, holding a test paper with a big red cross",
+   "Leila's hand on Timo's shoulder, encouraging smile",
+   "tall stack of school books Timo pulls toward himself",
+   "kitchen table"
+  ],
+  "hook": "the paper with the big red cross in one hand and the stack of books pulled close with the other",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "grade letters",
+   "score",
+   "writing on the paper",
+   "book titles"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "I failed the exam",
+    "id": "c_i_failed_the_exam"
+   },
+   {
+    "by": "leila",
+    "text": "Don't worry. You can try again.",
+    "tr": {
+     "nl": "Geen zorgen. Je kunt het opnieuw proberen.",
+     "de": "Keine Sorge. Du kannst es noch mal versuchen.",
+     "fr": "Ne t'inquiète pas. Tu peux réessayer.",
+     "es": "No te preocupes. Puedes intentarlo otra vez.",
+     "it": "Non preoccuparti. Puoi riprovare.",
+     "pt": "Não se preocupe. Você pode tentar de novo.",
+     "tr": "Merak etme. Tekrar deneyebilirsin.",
+     "pl": "Nie martw się. Możesz spróbować jeszcze raz.",
+     "uk": "Не хвилюйся. Ти можеш спробувати ще раз.",
+     "ar": "لا تقلق. يمكنك المحاولة مرة أخرى.",
+     "fa": "نگران نباش. می‌تونی دوباره امتحان بدی.",
+     "hi": "चिंता मत करो। तुम फिर से कोशिश कर सकते हो।",
+     "zh": "别担心，你可以再试一次。",
+     "ja": "大丈夫。もう一度がんばれるよ。",
+     "ko": "걱정 마. 다시 해 보면 돼."
+    }
+   },
+   {
+    "by": "timo",
+    "text": "I need to study for an exam",
+    "id": "c_i_need_to_study_for_an_exam"
+   }
+  ],
+  "reply_show": "'failed' is the paper with the big red cross and Timo's low head; 'try again' is Leila's hand on his shoulder and her smile; 'study for an exam' is Timo pulling the stack of books toward him"
+ },
+ "c_whats_the_homework_for_tomorrow": {
+  "kind": "scene",
+  "idea": "children check their homework for tomorrow, so the evening plan changes",
+  "moment": "Evening in the living room: Mia, with her school bag open, looks up at her big brother Timo with a puzzled face; Timo holds up an open picture storybook and taps it; in the doorway Leila turns to Sam, who is holding a football and wearing sports shoes, and gently points at the children and their books; Sam lowers the ball",
+  "show": [
+   "Mia with an open school bag, looking up at Timo",
+   "Timo holding up an open picture storybook, tapping it",
+   "Leila in the doorway pointing at the children",
+   "Sam holding a football, lowering it"
+  ],
+  "hook": "the open storybook Timo holds up, and Sam's football lowered because of it",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "writing in the book",
+   "clock",
+   "blackboard"
+  ],
+  "cast": [
+   "mia",
+   "timo",
+   "leila",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "What's the homework for tomorrow?",
+    "id": "c_whats_the_homework_for_tomorrow"
+   },
+   {
+    "by": "timo",
+    "text": "Read this book!",
+    "tr": {
+     "nl": "Dit boek lezen!",
+     "de": "Dieses Buch lesen!",
+     "fr": "Lire ce livre !",
+     "es": "¡Leer este libro!",
+     "it": "Leggere questo libro!",
+     "pt": "Ler este livro!",
+     "tr": "Bu kitabı okumak!",
+     "pl": "Przeczytać tę książkę!",
+     "uk": "Прочитати цю книжку!",
+     "ar": "قراءة هذا الكتاب!",
+     "fa": "این کتاب رو بخونیم!",
+     "hi": "यह किताब पढ़नी है!",
+     "zh": "读这本书！",
+     "ja": "この本を読むこと！",
+     "ko": "이 책 읽기!"
+    }
+   },
+   {
+    "by": "leila",
+    "text": "They've got homework tonight",
+    "id": "c_theyve_got_homework_tonight"
+   }
+  ],
+  "reply_show": "'what's the homework' is Mia's puzzled look and open school bag; 'read this book' is Timo holding up and tapping the open storybook; 'they've got homework tonight' is Leila pointing at the children while Sam lowers his football"
+ },
+ "c_call_an_ambulance": {
+  "kind": "scene",
+  "idea": "someone is hurt and a bystander shouts to call an ambulance",
+  "moment": "On a park path a cyclist, Omid, lies on the ground beside his fallen bicycle, holding his leg in pain; Zara kneels next to him, one hand on his arm, and with the other points urgently at Adam; Adam, a few steps away, already has his phone to his ear, and a small thought cloud above him shows a white ambulance with a blue light",
+  "show": [
+   "Omid on the ground beside a fallen bicycle, holding his leg",
+   "Zara kneeling, pointing urgently at Adam",
+   "Adam with a phone at his ear",
+   "thought cloud above Adam with a white ambulance and blue light"
+  ],
+  "hook": "Zara's urgent pointing finger and the ambulance in the thought cloud above Adam's phone",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "blood",
+   "emergency number",
+   "writing on the ambulance"
+  ],
+  "cast": [
+   "zara",
+   "omid",
+   "adam"
+  ],
+  "reply": "I'm calling now!",
+  "reply_show": "Adam has his phone at his ear and raises his free hand; the ambulance appears in his thought cloud",
+  "reply_tr": {
+   "nl": "Ik bel nu!",
+   "de": "Ich rufe jetzt an!",
+   "fr": "J'appelle tout de suite !",
+   "es": "¡Ya estoy llamando!",
+   "it": "Sto chiamando adesso!",
+   "pt": "Estou ligando agora!",
+   "tr": "Hemen arıyorum!",
+   "pl": "Już dzwonię!",
+   "uk": "Я вже дзвоню!",
+   "ar": "أنا أتصل الآن!",
+   "fa": "همین الان دارم زنگ می‌زنم!",
+   "hi": "मैं अभी फ़ोन कर रहा हूँ!",
+   "zh": "我现在就打！",
+   "ja": "今かけてる！",
+   "ko": "지금 전화하고 있어요!"
+  }
+ },
+ "c_someone_stole_my_phone": {
+  "kind": "scene",
+  "idea": "a woman suddenly finds her phone has been stolen and sees the thief running",
+  "moment": "At a busy tram stop Nika stands in shock, one hand inside her empty open handbag and the other pointing after a man in a dark hoodie who is running away down the street holding her pink phone; Rona beside her turns to look where Nika points, mouth open",
+  "show": [
+   "Nika shocked, hand in her empty open handbag",
+   "Nika pointing after the runner",
+   "man in a dark hoodie running away holding a pink phone",
+   "Rona turning to look",
+   "tram stop"
+  ],
+  "hook": "the pink phone in the running thief's hand and Nika's empty open handbag",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "police",
+   "tram number",
+   "signs"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ]
+ },
+ "c_have_you_seen_that_series": {
+  "kind": "scene",
+  "idea": "a colleague asks about a TV series and the other has watched all of it in one go",
+  "moment": "Morning in an office kitchen: Rona holds up a tablet showing a frame from a fantasy series, a dragon flying over a castle, and looks at Adam with raised eyebrows; Adam, with sleepy red eyes, messy hair and a huge mug of coffee, nods eagerly; a thought cloud above Adam shows him on a sofa late at night in front of a TV, surrounded by empty snack bags, the moon in the window",
+  "show": [
+   "Rona holding up a tablet with a dragon over a castle",
+   "Adam with sleepy red eyes, messy hair and a huge coffee mug, nodding",
+   "thought cloud: Adam on a sofa at night in front of a TV, empty snack bags, moon in the window"
+  ],
+  "hook": "Adam's sleepy eyes and the night-time TV marathon in his thought cloud",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "logos on the tablet",
+   "streaming service names",
+   "clock"
+  ],
+  "cast": [
+   "rona",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "rona",
+    "text": "Have you seen that series?",
+    "id": "c_have_you_seen_that_series"
+   },
+   {
+    "by": "adam",
+    "text": "I binge-watched the whole series",
+    "id": "c_i_bingewatched_the_whole_series"
+   }
+  ],
+  "reply_show": "'that series' is the dragon-and-castle frame on Rona's tablet; 'binge-watched the whole series' is Adam's sleepy red eyes and the thought cloud of him on the sofa all night with empty snack bags"
+ },
+ "c_whats_your_favourite_film": {
+  "kind": "scene",
+  "idea": "one friend asks another about their favourite film and he names his kind of film",
+  "moment": "In a cinema foyer with big picture-only film posters on the wall (a rocket and astronaut, a cartoon cat, a cowboy on a horse), Nika holds a bucket of popcorn and turns to Adam with a curious smile; Adam beams and points straight at the poster with the rocket and the astronaut",
+  "show": [
+   "cinema foyer with three picture-only posters: rocket and astronaut, cartoon cat, cowboy",
+   "Nika holding popcorn, asking with a curious smile",
+   "Adam beaming and pointing at the rocket-and-astronaut poster"
+  ],
+  "hook": "Adam's finger picking the space poster out of the row of film posters",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "film titles",
+   "posters with writing",
+   "ticket prices"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "I love space films!",
+  "reply_show": "Adam beams and points at the poster with the rocket and the astronaut",
+  "reply_tr": {
+   "nl": "Ik hou van ruimtefilms!",
+   "de": "Ich liebe Weltraumfilme!",
+   "fr": "J'adore les films sur l'espace !",
+   "es": "¡Me encantan las películas del espacio!",
+   "it": "Adoro i film sullo spazio!",
+   "pt": "Eu adoro filmes sobre o espaço!",
+   "tr": "Uzay filmlerine bayılırım!",
+   "pl": "Uwielbiam filmy o kosmosie!",
+   "uk": "Я обожнюю фільми про космос!",
+   "ar": "أحب أفلام الفضاء!",
+   "fa": "عاشق فیلم‌های فضایی‌ام!",
+   "hi": "मुझे अंतरिक्ष वाली फ़िल्में बहुत पसंद हैं!",
+   "zh": "我超爱太空电影！",
+   "ja": "宇宙の映画が大好き！",
+   "ko": "우주 영화 정말 좋아해!"
+  }
+ },
+ "c_im_not_very_hungry": {
+  "kind": "scene",
+  "idea": "a girl politely refuses a big portion because she is not very hungry",
+  "moment": "At the family dinner table Sam leans over with a big spoonful of pasta heading for Mia's plate; Mia holds her flat hand over her plate, which has only a tiny portion on it, and rests her other hand on her tummy with a polite little smile; next to her plate lies the crust of a big sandwich she has just eaten",
+  "show": [
+   "Sam leaning in with a big spoonful of pasta",
+   "Mia's flat hand over her plate with a tiny portion",
+   "Mia's other hand on her tummy, polite small smile",
+   "leftover crust of a big sandwich beside her plate"
+  ],
+  "hook": "Mia's flat hand stopping the big spoonful over her tiny portion",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sick face",
+   "disgusted face"
+  ],
+  "cast": [
+   "mia",
    "sam"
   ]
  }
