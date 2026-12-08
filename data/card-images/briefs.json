@@ -16214,11 +16214,11 @@
  "c_its_closed_on_sundays": {
   "kind": "scene",
   "idea": "a shop is shut because it is Sunday, so the family does something else",
-  "moment": "A quiet Sunday morning street with almost no one about: the small bakery has its grey metal shutter pulled down and dark windows; Mia with her scooter tugs at the locked door; Grandpa Yusuf in his best jacket, a folded newspaper under his arm, points at the shutter and shakes his head kindly; across the street a sunny park where families stroll, and Mia is already turning her scooter toward it",
+  "moment": "A quiet Sunday morning street with almost no one about: the small bakery has its grey metal shutter pulled down and dark windows; Grandpa Yusuf in his best jacket, a folded newspaper under his arm, points at the shutter and shakes his head kindly; Mia stands on her scooter in front of him, looking at the shutter and already pointing her other arm across the street to a sunny park where families stroll. Exactly two people in the foreground: one Yusuf and one Mia, each shown only once",
   "show": [
    "bakery with the metal shutter down and dark windows",
-   "Mia with a scooter pulling at the locked door",
    "Yusuf pointing at the shutter, shaking his head kindly",
+   "one single Mia on her scooter, pointing to the park",
    "empty, quiet street",
    "sunny park with strolling families across the street"
   ],
@@ -16234,14 +16234,16 @@
    "opening-hours sign",
    "calendar",
    "clock",
-   "shop name"
+   "shop name",
+   "Mia drawn twice",
+   "duplicate characters"
   ],
   "cast": [
    "yusuf",
    "mia"
   ],
   "reply": "OK, let's go to the park!",
-  "reply_show": "Mia turns her scooter away from the shut bakery toward the sunny park across the street",
+  "reply_show": "Mia, on her scooter, points across the street to the sunny park",
   "reply_tr": {
    "nl": "Oké, dan gaan we naar het park!",
    "de": "Okay, dann gehen wir in den Park!",
