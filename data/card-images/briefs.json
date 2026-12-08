@@ -15044,5 +15044,392 @@
    "ja": "ここ、下のところです。",
    "ko": "여기, 맨 아래요."
   }
+ },
+ "c_i_need_to_renew_my_passport": {
+  "kind": "scene",
+  "idea": "at a passport office a man says his passport is old and must be renewed; the clerk asks for two photos and says it takes about two weeks",
+  "moment": "At a passport office desk Adam holds out an old, worn, faded passport with a bent corner; behind the desk Nika holds up two small passport photos of Adam between her fingers, and on the wall behind her a simple calendar grid has exactly two rows shaded green; Adam looks at the calendar and nods",
+  "show": [
+   "Adam holding out a worn, faded old passport",
+   "Nika holding up two small passport photos",
+   "wall calendar grid without numbers, two rows shaded green",
+   "Adam looking at the calendar, nodding"
+  ],
+  "hook": "the old worn passport next to the two small photos the clerk holds up",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the calendar",
+   "flags",
+   "police"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "I need to renew my passport",
+    "id": "c_i_need_to_renew_my_passport"
+   },
+   {
+    "by": "nika",
+    "text": "Bring two photos",
+    "id": "c_bring_two_photos"
+   },
+   {
+    "by": "adam",
+    "text": "How long will it take?",
+    "id": "c_how_long_will_it_take"
+   },
+   {
+    "by": "nika",
+    "text": "About two weeks.",
+    "tr": {
+     "nl": "Ongeveer twee weken.",
+     "de": "Ungefähr zwei Wochen.",
+     "fr": "Environ deux semaines.",
+     "es": "Unas dos semanas.",
+     "it": "Circa due settimane.",
+     "pt": "Cerca de duas semanas.",
+     "tr": "Yaklaşık iki hafta.",
+     "pl": "Około dwóch tygodni.",
+     "uk": "Приблизно два тижні.",
+     "ar": "حوالي أسبوعين.",
+     "fa": "حدود دو هفته.",
+     "hi": "लगभग दो हफ़्ते।",
+     "zh": "大约两个星期。",
+     "ja": "二週間くらいです。",
+     "ko": "2주 정도요."
+    }
+   }
+  ],
+  "reply_show": "'renew my passport' is Adam holding out the worn old passport; 'two photos' is Nika holding up two small photos; 'how long' is Adam looking up at the calendar; 'two weeks' is the two shaded rows on the calendar"
+ },
+ "c_where_do_i_apply": {
+  "kind": "scene",
+  "idea": "a woman with a folder asks where to apply; the clerk asks if she has an appointment and she realizes she must book one first",
+  "moment": "At an office counter Rona holds a folder of papers and looks around questioningly; Omid behind the counter points down at his desk and holds up a small booking card with an empty time slot and a little clock picture; Rona puts her free hand on her forehead in an 'oh no' realization and takes out her phone to book",
+  "show": [
+   "Rona holding a folder, questioning look",
+   "Omid pointing at his desk and holding up a booking card with a small clock picture",
+   "Rona with hand on forehead, realizing",
+   "Rona's phone in her other hand, screen showing a calendar icon only"
+  ],
+  "hook": "the booking card with the little clock that Omid holds up while Rona slaps her forehead",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits",
+   "queue ticket numbers"
+  ],
+  "cast": [
+   "rona",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "rona",
+    "text": "Where do I apply?",
+    "id": "c_where_do_i_apply"
+   },
+   {
+    "by": "omid",
+    "text": "Here. Do you have an appointment?",
+    "tr": {
+     "nl": "Hier. Heeft u een afspraak?",
+     "de": "Hier. Haben Sie einen Termin?",
+     "fr": "Ici. Vous avez un rendez-vous ?",
+     "es": "Aquí. ¿Tiene cita?",
+     "it": "Qui. Ha un appuntamento?",
+     "pt": "Aqui. Tem marcação?",
+     "tr": "Burada. Randevunuz var mı?",
+     "pl": "Tutaj. Ma pani umówioną wizytę?",
+     "uk": "Тут. У вас є запис?",
+     "ar": "هنا. هل لديك موعد؟",
+     "fa": "اینجا. وقت قبلی دارید؟",
+     "hi": "यहाँ। क्या आपके पास अपॉइंटमेंट है?",
+     "zh": "在这里。您有预约吗？",
+     "ja": "ここです。予約はありますか？",
+     "ko": "여기요. 예약하셨어요?"
+    }
+   },
+   {
+    "by": "rona",
+    "text": "I need an appointment first",
+    "id": "c_i_need_an_appointment_first"
+   }
+  ],
+  "reply_show": "'where do I apply' is Rona with her folder looking around; 'here, appointment?' is Omid pointing at his desk and holding up the booking card with a clock; 'I need an appointment first' is Rona's hand on her forehead as she takes out her phone"
+ },
+ "c_ill_confirm_tomorrow": {
+  "kind": "scene",
+  "idea": "at a hair salon desk a grandmother says she will confirm the booking tomorrow and asks for a reminder; the hairdresser agrees to text her",
+  "moment": "At a hair salon front desk with a mirror and scissors behind, Rosa points at a paper week planner on the desk at the square after today, where a small sun picture sits; Leila the hairdresser nods and holds up her phone whose screen shows a big bell icon; Rosa smiles and taps her own phone in her handbag",
+  "show": [
+   "hair salon desk with mirror and scissors in background",
+   "Rosa pointing at the next day's square with a small sun picture on a week planner",
+   "Leila holding up a phone with a big bell icon on the screen",
+   "Rosa's phone peeking out of her handbag"
+  ],
+  "hook": "Rosa's finger on tomorrow's square and the bell icon on Leila's phone",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on the planner",
+   "clock with numbers"
+  ],
+  "cast": [
+   "rosa",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "I'll confirm tomorrow",
+    "id": "c_ill_confirm_tomorrow"
+   },
+   {
+    "by": "leila",
+    "text": "No problem.",
+    "tr": {
+     "nl": "Geen probleem.",
+     "de": "Kein Problem.",
+     "fr": "Pas de problème.",
+     "es": "No hay problema.",
+     "it": "Nessun problema.",
+     "pt": "Sem problema.",
+     "tr": "Sorun değil.",
+     "pl": "Nie ma problemu.",
+     "uk": "Без проблем.",
+     "ar": "لا مشكلة.",
+     "fa": "مشکلی نیست.",
+     "hi": "कोई बात नहीं।",
+     "zh": "没问题。",
+     "ja": "大丈夫ですよ。",
+     "ko": "괜찮아요."
+    }
+   },
+   {
+    "by": "rosa",
+    "text": "Please send me a reminder",
+    "id": "c_please_send_me_a_reminder"
+   },
+   {
+    "by": "leila",
+    "text": "Sure, I'll text you.",
+    "tr": {
+     "nl": "Natuurlijk, ik stuur u een berichtje.",
+     "de": "Klar, ich schreibe Ihnen eine Nachricht.",
+     "fr": "Bien sûr, je vous envoie un message.",
+     "es": "Claro, le envío un mensaje.",
+     "it": "Certo, le mando un messaggio.",
+     "pt": "Claro, eu envio-lhe uma mensagem.",
+     "tr": "Tabii, size mesaj atarım.",
+     "pl": "Jasne, wyślę pani SMS-a.",
+     "uk": "Звісно, я вам напишу.",
+     "ar": "طبعاً، سأرسل لكِ رسالة.",
+     "fa": "حتماً، بهتون پیام می‌دم.",
+     "hi": "ज़रूर, मैं आपको मैसेज कर दूँगी।",
+     "zh": "好的，我给您发短信。",
+     "ja": "はい、メッセージを送りますね。",
+     "ko": "네, 문자 드릴게요."
+    }
+   }
+  ],
+  "reply_show": "'confirm tomorrow' is Rosa pointing at the next day's square with the sun; 'no problem' is Leila's nod; 'send me a reminder' is Rosa tapping her phone in her bag; 'I'll text you' is Leila holding up her phone with the bell icon"
+ },
+ "c_i_need_a_photocopy_of_this": {
+  "kind": "scene",
+  "idea": "at a copy shop a girl hands over a single paper and asks for a copy; the shop man takes it to the copy machine",
+  "moment": "In a small copy shop Mia holds out one sheet of paper with a simple drawing of a house on it; Adam behind the counter takes it with a smile and lifts the lid of a big grey photocopier, from whose tray an identical sheet with the same house drawing is already coming out",
+  "show": [
+   "Mia holding out one paper with a simple house drawing",
+   "Adam smiling, lifting the photocopier lid",
+   "identical copy of the house drawing coming out of the photocopier tray"
+  ],
+  "hook": "the same house drawing appearing twice: the original in Mia's hand and the copy sliding out of the machine",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "printer brand",
+   "computer screen"
+  ],
+  "cast": [
+   "mia",
+   "adam"
+  ],
+  "reply": "Sure, one moment.",
+  "reply_show": "Adam smiles and lifts the photocopier lid, and the copy is already sliding out",
+  "reply_tr": {
+   "nl": "Natuurlijk, een momentje.",
+   "de": "Klar, einen Moment.",
+   "fr": "Bien sûr, un instant.",
+   "es": "Claro, un momento.",
+   "it": "Certo, un attimo.",
+   "pt": "Claro, um momento.",
+   "tr": "Tabii, bir dakika.",
+   "pl": "Jasne, chwileczkę.",
+   "uk": "Звісно, хвилинку.",
+   "ar": "طبعاً، لحظة واحدة.",
+   "fa": "حتماً، یه لحظه.",
+   "hi": "ज़रूर, एक मिनट।",
+   "zh": "好的，稍等。",
+   "ja": "はい、少々お待ちください。",
+   "ko": "네, 잠시만요."
+  }
+ },
+ "c_where_can_i_get_this_form": {
+  "kind": "scene",
+  "idea": "a man holds up a used light-blue form and asks where to get a new one; a woman points to the rack of the same blue forms by the door",
+  "moment": "In a town hall hallway Sam holds up a light-blue form filled with grey scribbles and looks around with a questioning face; Zara, passing by, points to a wall rack near the door that is full of clean, empty light-blue forms of the same colour",
+  "show": [
+   "Sam holding a light-blue form with grey scribbles, questioning",
+   "Zara pointing",
+   "wall rack by the door full of clean light-blue forms"
+  ],
+  "hook": "the same light-blue colour on Sam's used form and the stack of new forms in the rack",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable writing on the forms",
+   "queue",
+   "passport"
+  ],
+  "cast": [
+   "sam",
+   "zara"
+  ],
+  "reply": "Over there, by the door.",
+  "reply_show": "Zara points to the rack of matching blue forms beside the door",
+  "reply_tr": {
+   "nl": "Daar, bij de deur.",
+   "de": "Da drüben, bei der Tür.",
+   "fr": "Là-bas, près de la porte.",
+   "es": "Allí, junto a la puerta.",
+   "it": "Laggiù, vicino alla porta.",
+   "pt": "Ali, ao pé da porta.",
+   "tr": "Şurada, kapının yanında.",
+   "pl": "Tam, przy drzwiach.",
+   "uk": "Там, біля дверей.",
+   "ar": "هناك، بجانب الباب.",
+   "fa": "اونجا، کنار در.",
+   "hi": "वहाँ, दरवाज़े के पास।",
+   "zh": "在那边，门旁边。",
+   "ja": "あそこ、ドアのそばです。",
+   "ko": "저기, 문 옆에요."
+  }
+ },
+ "c_id_like_to_withdraw_some_money": {
+  "kind": "scene",
+  "idea": "at a bank counter a grandfather with an empty wallet asks to take out some money; the bank clerk asks how much",
+  "moment": "At a bank counter Yusuf holds his bank card out in one hand and shows an open, empty wallet in the other; behind the glass counter Nika smiles, holds a small fan of green banknotes ready, and raises her eyebrows in a question",
+  "show": [
+   "Yusuf holding out a bank card",
+   "open empty wallet in Yusuf's other hand",
+   "Nika behind the counter holding a fan of green banknotes, questioning eyebrows"
+  ],
+  "hook": "the empty open wallet facing the fan of banknotes in the clerk's hand",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits on banknotes",
+   "currency symbols",
+   "ATM",
+   "robbery"
+  ],
+  "cast": [
+   "yusuf",
+   "nika"
+  ],
+  "reply": "How much would you like?",
+  "reply_show": "Nika holds the fan of banknotes ready and raises her eyebrows questioningly",
+  "reply_tr": {
+   "nl": "Hoeveel wilt u?",
+   "de": "Wie viel möchten Sie?",
+   "fr": "Combien voulez-vous ?",
+   "es": "¿Cuánto quiere?",
+   "it": "Quanto vuole?",
+   "pt": "Quanto deseja?",
+   "tr": "Ne kadar istersiniz?",
+   "pl": "Ile pan chce?",
+   "uk": "Скільки вам потрібно?",
+   "ar": "كم تريد؟",
+   "fa": "چقدر می‌خواید؟",
+   "hi": "कितने चाहिए?",
+   "zh": "您要取多少？",
+   "ja": "おいくらですか？",
+   "ko": "얼마나 찾으시겠어요?"
+  }
+ },
+ "c_i_need_this_stamped": {
+  "kind": "scene",
+  "idea": "a woman at an office counter shows a paper with an empty circle at the bottom where an official stamp must go",
+  "moment": "At an office counter Leila lays a paper on the desk and taps a big empty dotted circle at the bottom of the page; across the desk Omid holds a wooden rubber stamp lifted above a red ink pad, about to press it",
+  "show": [
+   "Leila tapping an empty dotted circle at the bottom of a paper",
+   "paper with grey lines only",
+   "Omid holding a wooden rubber stamp above a red ink pad"
+  ],
+  "hook": "the empty dotted circle under Leila's finger waiting for the rubber stamp",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "readable writing",
+   "letters inside the stamp",
+   "signature"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ]
+ },
+ "c_my_card_has_been_blocked": {
+  "kind": "scene",
+  "idea": "a woman at a cash machine cannot use her card because it is blocked",
+  "moment": "At a street cash machine Rona pulls her bank card back out of the slot with a shocked, frustrated face; the machine's screen shows only a big red padlock over a picture of a card; her empty open hand shows she got no money",
+  "show": [
+   "cash machine on a street wall",
+   "screen showing a big red padlock over a card picture",
+   "Rona pulling her card out, frustrated",
+   "Rona's other hand empty"
+  ],
+  "hook": "the red padlock over the card picture on the screen",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "digits",
+   "keypad numbers visible",
+   "bank logo",
+   "money coming out"
+  ],
+  "cast": [
+   "rona"
+  ]
  }
 }
