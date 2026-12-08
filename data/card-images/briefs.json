@@ -16748,12 +16748,12 @@
  "c_the_teacher_speaks_quite_fast": {
   "kind": "scene",
   "cat": "CAT_EDUCATION",
-  "idea": "in an adult language class a student whispers that the teacher speaks fast, his classmate agrees, and he asks the teacher to write it down",
-  "moment": "An evening language classroom with desks, notebooks, pencils and a whiteboard: Zara the teacher stands at the front talking quickly with a blur of fast movement lines around her waving hands; Adam at a desk leans towards Rona and whispers with wide confused eyes, his notebook almost empty; Rona nods and shrugs with a crossed-out messy scribble in her notebook; Adam's other hand is raised high towards the teacher; on the whiteboard Zara has drawn only simple pictures: an apple, a sun and a house",
+  "idea": "in an evening language class a student whispers that the teacher speaks fast, his classmate agrees, and he asks the teacher to write it down",
+  "moment": "An evening language classroom with desks, notebooks, pencils and a whiteboard: Omid the teacher stands at the front talking quickly with a blur of fast movement lines around his waving hands; Adam at a desk leans towards Nika and whispers with wide confused eyes, his notebook almost empty; Nika nods and shrugs with a crossed-out messy scribble in her notebook; Adam's other hand is raised high towards the teacher; on the whiteboard Omid has drawn only simple pictures: an apple, a sun and a house",
   "show": [
-   "Zara at the whiteboard talking fast, motion lines around her hands",
-   "Adam whispering to Rona with confused eyes, almost empty notebook",
-   "Rona nodding and shrugging over a messy notebook",
+   "Omid at the whiteboard talking fast, motion lines around his hands",
+   "Adam whispering to Nika with confused eyes, almost empty notebook",
+   "Nika nodding and shrugging over a messy notebook",
    "Adam's other hand raised high towards the teacher",
    "whiteboard with simple drawings of an apple, a sun and a house; desks, pencils"
   ],
@@ -16772,8 +16772,8 @@
   ],
   "cast": [
    "adam",
-   "rona",
-   "zara"
+   "nika",
+   "omid"
   ],
   "lines": [
    {
@@ -16782,7 +16782,7 @@
     "id": "c_the_teacher_speaks_quite_fast"
    },
    {
-    "by": "rona",
+    "by": "nika",
     "text": "Yes! I can't follow.",
     "tr": {
      "nl": "Ja! Ik kan het niet volgen.",
@@ -16808,7 +16808,7 @@
     "id": "c_could_you_write_that_down"
    }
   ],
-  "reply_show": "'speaks quite fast' is Zara's blur of motion lines; 'I can't follow' is Rona's shrug over her messy notebook; 'write that down' is Adam's raised hand with his empty notebook and pencil"
+  "reply_show": "'speaks quite fast' is Omid's blur of motion lines; 'I can't follow' is Nika's shrug over her messy notebook; 'write that down' is Adam's raised hand with his empty notebook and pencil"
  },
  "c_ill_make_flashcards_tonight": {
   "kind": "scene",
