@@ -15113,12 +15113,12 @@
  "c_where_do_i_apply": {
   "kind": "scene",
   "idea": "a woman with a folder asks where to apply; the clerk asks if she has an appointment and she realizes she must book one first",
-  "moment": "At an office counter Rona holds a folder of papers and looks around questioningly; Omid behind the counter points down at his desk and holds up a small booking card with an empty time slot and a little clock picture; Rona puts her free hand on her forehead in an 'oh no' realization and takes out her phone to book",
+  "moment": "At an office counter, one single moment: Rona (only ONE Rona in the picture) stands at the counter with a folder of papers tucked under one arm, her other hand on her forehead in an 'oh no' realization while holding her phone; Omid behind the counter points down at his desk and holds up a small booking card with an empty time slot and a little clock picture towards her",
   "show": [
-   "Rona holding a folder, questioning look",
+   "exactly two people: one Rona and one Omid, each shown only once",
+   "Rona with a folder under her arm, hand on forehead, realizing",
    "Omid pointing at his desk and holding up a booking card with a small clock picture",
-   "Rona with hand on forehead, realizing",
-   "Rona's phone in her other hand, screen showing a calendar icon only"
+   "Rona's phone in her hand, screen showing a calendar icon only"
   ],
   "hook": "the booking card with the little clock that Omid holds up while Rona slaps her forehead",
   "avoid": [
@@ -15128,7 +15128,9 @@
    "logos",
    "speech bubbles",
    "digits",
-   "queue ticket numbers"
+   "queue ticket numbers",
+   "the same person shown twice",
+   "comic panels or sequence"
   ],
   "cast": [
    "rona",
