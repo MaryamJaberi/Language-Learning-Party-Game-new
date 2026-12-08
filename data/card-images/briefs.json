@@ -15793,14 +15793,15 @@
  "c_this_one_is_cheaper_than_that_one": {
   "kind": "scene",
   "idea": "comparing two similar items in a shop: one costs less",
-  "moment": "In a clothes shop Mia holds up two almost identical scarves, one in each hand; the tag on the left scarf shows ONE small gold coin, the tag on the right scarf shows THREE gold coins; Mia lifts the one-coin scarf higher; Leila smiles, nods and holds out the shopping basket for it",
+  "moment": "In a clothes shop Mia holds up two almost identical blue scarves, one in each hand; each scarf has a BIG round white price tag, as big as Mia's hand: the left tag shows ONE large gold coin, the right tag shows THREE large gold coins stacked; Mia lifts the one-coin scarf higher and looks at Leila; Leila smiles, nods and holds out the shopping basket for it",
   "show": [
-   "Mia holding two similar scarves",
-   "left tag with one gold coin, right tag with three gold coins",
+   "Mia holding two similar blue scarves",
+   "big white round tag on the left scarf with one large gold coin",
+   "big white round tag on the right scarf with three large gold coins",
    "Mia lifting the one-coin scarf higher",
    "Leila holding out a shopping basket, nodding"
   ],
-  "hook": "the price tags: one coin versus three coins",
+  "hook": "the two big price tags in the foreground: one gold coin versus three gold coins",
   "avoid": [
    "text",
    "letters",
