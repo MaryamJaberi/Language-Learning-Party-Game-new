@@ -39,6 +39,9 @@ docs/card-image-logic.md را بخوان. فارسی جواب بده و فارس
 | معرفی پروژه و همهٔ تصمیم‌ها | `docs/project-brief.fa.md` |
 | یافته‌های علمی کمک‌های یادگیری (با درجهٔ شاهد و منبع) | `docs/learning-aids-log.md` |
 | منطق تصویر کارت | `docs/card-image-logic.md` |
+| وضعیت امروز با شمارش (انگلیسی) | `STATUS.md` |
+| پیش‌نویس هدف (هنوز تأییدنشده) | `GOALS.md` |
+| نقشهٔ ماشین‌های حالت (ناوبری و جریان بازی) | `docs/STATE_MACHINES.md` |
 | قاعده‌های همهٔ ابزارها | `AGENTS.md` |
 | دادهٔ خام بازی | پوشهٔ Google Drive پروژه |
 | اتاق فرمان همهٔ پروژه‌ها | `daneshsara-private/docs/atagh-farman.md` |
