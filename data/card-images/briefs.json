@@ -17878,5 +17878,207 @@
   "cast": [
    "rosa"
   ]
+ },
+ "c_shall_we_go_for_a_walk_after_dinner": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "at the family dinner table the father suggests a walk after dinner, the little daughter asks if the dog can come and the mother says yes but first finish your plate",
+  "moment": "In the family kitchen at the dinner table in the evening, plates of food, a bowl of salad, glasses of water and a jug on the table, a window showing a calm evening sky: Sam points with his thumb towards the front door with the dog leads hanging on a hook; Mia, on her chair, hugs Biscuit, the golden dog, who sits beside her with his tail wagging; Leila smiles and nods, pointing with her fork at the half-full plate in front of Mia",
+  "show": [
+   "family dinner table with plates, salad bowl, glasses and a jug",
+   "Sam pointing towards the door with dog leads on a hook",
+   "Mia hugging Biscuit the golden dog next to her chair",
+   "Leila nodding and pointing her fork at Mia's half-full plate",
+   "window with calm evening sky"
+  ],
+  "hook": "the dog lead on the hook Sam points at, and Leila's fork pointing at Mia's unfinished plate",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "clock"
+  ],
+  "cast": [
+   "sam",
+   "mia",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "Shall we go for a walk after dinner?",
+    "id": "c_shall_we_go_for_a_walk_after_dinner"
+   },
+   {
+    "by": "mia",
+    "text": "Can Biscuit come too?",
+    "tr": {
+     "nl": "Mag Biscuit ook mee?",
+     "de": "Darf Biscuit auch mit?",
+     "fr": "Biscuit peut venir aussi ?",
+     "es": "¿Biscuit también puede venir?",
+     "it": "Può venire anche Biscuit?",
+     "pt": "O Biscuit também pode ir?",
+     "tr": "Biscuit de gelebilir mi?",
+     "pl": "Biscuit też może iść?",
+     "uk": "А Біскіт теж може піти?",
+     "ar": "هل يمكن أن يأتي بسكويت أيضاً؟",
+     "fa": "بیسکویت هم بیاد؟",
+     "hi": "क्या बिस्किट भी चल सकता है?",
+     "zh": "Biscuit 也可以去吗？",
+     "ja": "ビスケットも行っていい？",
+     "ko": "비스킷도 같이 가도 돼요?"
+    }
+   },
+   {
+    "by": "leila",
+    "text": "Yes! But finish your plate first",
+    "tr": {
+     "nl": "Ja! Maar eerst je bord leegeten",
+     "de": "Ja! Aber iss zuerst deinen Teller leer",
+     "fr": "Oui ! Mais finis d'abord ton assiette",
+     "es": "¡Sí! Pero primero termina tu plato",
+     "it": "Sì! Ma prima finisci il piatto",
+     "pt": "Sim! Mas primeiro acaba o prato",
+     "tr": "Evet! Ama önce tabağını bitir",
+     "pl": "Tak! Ale najpierw zjedz wszystko",
+     "uk": "Так! Але спершу доїж",
+     "ar": "نعم! لكن أنهِ طبقك أولاً",
+     "fa": "آره! ولی اول غذات رو تموم کن",
+     "hi": "हाँ! पर पहले अपनी प्लेट खत्म करो",
+     "zh": "好！但先把饭吃完",
+     "ja": "うん！でも先にお皿を空にしてね",
+     "ko": "그래! 근데 먼저 밥 다 먹어"
+    }
+   }
+  ],
+  "reply_show": "'a walk after dinner' is Sam pointing at the door with the dog leads; 'can Biscuit come too' is Mia hugging the dog; 'finish your plate first' is Leila nodding and pointing her fork at Mia's half-full plate"
+ },
+ "c_dont_leave_wet_towels_on_the_bed": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "the mother finds a wet towel on her son's bed and tells him not to leave it there; he says sorry and runs to hang it up",
+  "moment": "In Timo's bedroom after his bath: Leila holds up a dripping wet blue towel between two fingers next to the bed, a dark wet patch on the duvet; Timo, with wet hair, runs towards her with an apologetic face and reaches for the towel; an empty towel hook on the door behind them; toys on a shelf, a small desk and a lamp",
+  "show": [
+   "Leila holding up a dripping wet towel",
+   "dark wet patch on the bed's duvet",
+   "Timo with wet hair reaching for the towel, apologetic",
+   "empty towel hook on the door",
+   "bed, toy shelf, small desk, lamp"
+  ],
+  "hook": "the dripping towel held above the wet patch on the bed, and the empty hook on the door",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "Sorry, Mum!",
+  "reply_show": "Timo runs to her with an apologetic face and reaches for the towel to hang it on the empty hook",
+  "reply_tr": {
+   "nl": "Sorry, mam!",
+   "de": "Entschuldigung, Mama!",
+   "fr": "Pardon, maman !",
+   "es": "¡Perdón, mamá!",
+   "it": "Scusa, mamma!",
+   "pt": "Desculpa, mãe!",
+   "tr": "Özür dilerim, anne!",
+   "pl": "Przepraszam, mamo!",
+   "uk": "Вибач, мамо!",
+   "ar": "آسف يا أمي!",
+   "fa": "ببخشید مامان!",
+   "hi": "सॉरी, मम्मी!",
+   "zh": "对不起，妈妈！",
+   "ja": "ごめんね、ママ！",
+   "ko": "죄송해요, 엄마!"
+  }
+ },
+ "c_the_screen_has_a_crack_in_it": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "in a phone repair shop a customer shows his phone with a cracked screen and the repairman says he can fix it tomorrow",
+  "moment": "At the counter of a small phone repair shop: Adam holds out his smartphone with a big spider-web crack across the dark screen, looking unhappy; Omid behind the counter wears a work apron and holds a small screwdriver, nodding confidently with a thumbs-up; on the counter lie a new spare screen and small tools; behind him shelves with phone cases and chargers, and a wall calendar showing a sun icon on the next square",
+  "show": [
+   "Adam holding out a phone with a big spider-web crack on the screen",
+   "Omid in a work apron with a small screwdriver giving a thumbs-up",
+   "new spare screen and small tools on the counter",
+   "shelves with phone cases and chargers",
+   "calendar with the next square marked by a sun icon"
+  ],
+  "hook": "the spider-web crack across the phone screen held out over the counter",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "brand logos",
+   "apps with names"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ],
+  "reply": "I can fix it tomorrow",
+  "reply_show": "Omid nods with a thumbs-up and a screwdriver, the spare screen ready on the counter and the next calendar day marked with a sun",
+  "reply_tr": {
+   "nl": "Ik kan het morgen maken",
+   "de": "Ich kann es morgen reparieren",
+   "fr": "Je peux le réparer demain",
+   "es": "Puedo arreglarlo mañana",
+   "it": "Posso ripararlo domani",
+   "pt": "Posso consertar amanhã",
+   "tr": "Yarın tamir edebilirim",
+   "pl": "Mogę to naprawić jutro",
+   "uk": "Я можу полагодити це завтра",
+   "ar": "يمكنني إصلاحه غداً",
+   "fa": "فردا می‌تونم درستش کنم",
+   "hi": "मैं इसे कल ठीक कर सकता हूँ",
+   "zh": "我明天可以修好",
+   "ja": "明日直せますよ",
+   "ko": "내일 고칠 수 있어요"
+  }
+ },
+ "c_shes_the_best_student_in_the_class": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in the classroom the teacher gives a girl a gold star award because she is the best student in the class, and her classmates clap",
+  "moment": "In a bright classroom with a whiteboard, desks, a bookshelf and a globe: Zara, the teacher, stands at the front and hands Rona a certificate with a big gold star; Rona beams proudly holding the certificate; Timo and two other classmates at their desks clap their hands, smiling",
+  "show": [
+   "Zara the teacher handing over a certificate with a big gold star",
+   "Rona beaming proudly",
+   "classmates at desks clapping",
+   "whiteboard, desks, bookshelf, globe"
+  ],
+  "hook": "the big gold star certificate handed to Rona at the front of the clapping class",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "trophies with writing",
+   "grades"
+  ],
+  "cast": [
+   "zara",
+   "rona",
+   "timo"
+  ]
  }
 }
