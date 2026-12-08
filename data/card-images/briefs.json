@@ -14869,11 +14869,12 @@
  "c_the_hotel_is_fully_booked": {
   "kind": "scene",
   "idea": "at a hotel the receptionist says there are no free rooms left",
-  "moment": "In a small hotel lobby late in the evening Leila behind the reception desk shakes her head apologetically and points at the key board behind her where every hook is empty; Omid and Zara stand at the desk with suitcases, tired and disappointed",
+  "moment": "In a small hotel lobby late in the evening Leila behind the reception desk shakes her head apologetically and points at the key board behind her where every hook is empty; Omid answers worried, looking at Zara, while Zara already holds out her phone showing a map with several pins",
   "show": [
    "Leila apologetic, pointing at the key board",
    "key board with all hooks empty, no keys",
-   "Omid and Zara with suitcases, disappointed",
+   "Omid with a suitcase, worried, palms up asking",
+   "Zara holding out a phone with a map and pins",
    "dark window, evening"
   ],
   "hook": "the key board with every hook empty",
@@ -14891,7 +14892,26 @@
    "leila",
    "omid",
    "zara"
-  ]
+  ],
+  "reply": "Oh no! Is there another hotel near here?",
+  "reply_show": "Omid turns to Zara with palms up and a worried face, and Zara holds out her phone with a map full of pins",
+  "reply_tr": {
+   "nl": "O nee! Is er nog een hotel hier in de buurt?",
+   "de": "Oh nein! Gibt es hier in der Nähe noch ein Hotel?",
+   "fr": "Oh non ! Il y a un autre hôtel près d'ici ?",
+   "es": "¡Oh, no! ¿Hay otro hotel cerca de aquí?",
+   "it": "Oh no! C'è un altro hotel qui vicino?",
+   "pt": "Ah, não! Tem outro hotel aqui perto?",
+   "tr": "Eyvah! Yakınlarda başka otel var mı?",
+   "pl": "O nie! Czy jest tu w pobliżu inny hotel?",
+   "uk": "Ой ні! Тут поблизу є інший готель?",
+   "ar": "يا للأسف! هل يوجد فندق آخر قريب من هنا؟",
+   "fa": "ای وای! این نزدیکی هتل دیگه‌ای هست؟",
+   "hi": "अरे नहीं! क्या यहाँ पास में कोई और होटल है?",
+   "zh": "哎呀！这附近还有别的酒店吗？",
+   "ja": "えっ！この近くにほかのホテルはありますか？",
+   "ko": "아이고! 이 근처에 다른 호텔 있어요?"
+  }
  },
  "c_i_have_an_appointment_with_the_doctor_at_three": {
   "kind": "scene",
