@@ -15113,12 +15113,12 @@
  "c_where_do_i_apply": {
   "kind": "scene",
   "idea": "a woman with a folder asks where to apply; the clerk asks if she has an appointment and she realizes she must book one first",
-  "moment": "At an office counter Rona holds a folder of papers and looks around questioningly; Omid behind the counter points down at his desk and holds up a small booking card with an empty time slot and a little clock picture; Rona puts her free hand on her forehead in an 'oh no' realization and takes out her phone to book",
+  "moment": "At an office counter, one single moment: Rona (only ONE Rona in the picture) stands at the counter with a folder of papers tucked under one arm, her other hand on her forehead in an 'oh no' realization while holding her phone; Omid behind the counter points down at his desk and holds up a small booking card with an empty time slot and a little clock picture towards her",
   "show": [
-   "Rona holding a folder, questioning look",
+   "exactly two people: one Rona and one Omid, each shown only once",
+   "Rona with a folder under her arm, hand on forehead, realizing",
    "Omid pointing at his desk and holding up a booking card with a small clock picture",
-   "Rona with hand on forehead, realizing",
-   "Rona's phone in her other hand, screen showing a calendar icon only"
+   "Rona's phone in her hand, screen showing a calendar icon only"
   ],
   "hook": "the booking card with the little clock that Omid holds up while Rona slaps her forehead",
   "avoid": [
@@ -15128,7 +15128,9 @@
    "logos",
    "speech bubbles",
    "digits",
-   "queue ticket numbers"
+   "queue ticket numbers",
+   "the same person shown twice",
+   "comic panels or sequence"
   ],
   "cast": [
    "rona",
@@ -15404,17 +15406,36 @@
   "cast": [
    "leila",
    "omid"
-  ]
+  ],
+  "reply": "Sure, one moment.",
+  "reply_show": "Omid smiles and nods as he brings the wooden stamp down towards the empty circle",
+  "reply_tr": {
+   "nl": "Natuurlijk, een momentje.",
+   "de": "Klar, einen Moment.",
+   "fr": "Bien sûr, un instant.",
+   "es": "Claro, un momento.",
+   "it": "Certo, un momento.",
+   "pt": "Claro, um momento.",
+   "tr": "Tabii, bir dakika.",
+   "pl": "Jasne, chwileczkę.",
+   "uk": "Звісно, хвилинку.",
+   "ar": "طبعًا، لحظة واحدة.",
+   "fa": "حتماً، یک لحظه.",
+   "hi": "ज़रूर, एक पल।",
+   "zh": "好的，稍等。",
+   "ja": "はい、少々お待ちください。",
+   "ko": "네, 잠시만요."
+  }
  },
  "c_my_card_has_been_blocked": {
   "kind": "scene",
   "idea": "a woman at a cash machine cannot use her card because it is blocked",
-  "moment": "At a street cash machine Rona pulls her bank card back out of the slot with a shocked, frustrated face; the machine's screen shows only a big red padlock over a picture of a card; her empty open hand shows she got no money",
+  "moment": "At a street cash machine Rona pulls her bank card back out of the slot with a shocked, frustrated face and turns to her father Sam beside her; the machine's screen shows only a big red padlock over a picture of a card; Sam answers calmly, already opening his wallet for her",
   "show": [
    "cash machine on a street wall",
    "screen showing a big red padlock over a card picture",
-   "Rona pulling her card out, frustrated",
-   "Rona's other hand empty"
+   "Rona pulling her card out, frustrated, looking at Sam",
+   "Sam beside her, calm smile, opening his own wallet toward her"
   ],
   "hook": "the red padlock over the card picture on the screen",
   "avoid": [
@@ -15429,7 +15450,369 @@
    "money coming out"
   ],
   "cast": [
-   "rona"
+   "rona",
+   "sam"
+  ],
+  "reply": "Don't worry, I can pay.",
+  "reply_show": "Sam smiles calmly and opens his wallet toward Rona, ready to pay for her",
+  "reply_tr": {
+   "nl": "Geen zorgen, ik kan betalen.",
+   "de": "Keine Sorge, ich kann bezahlen.",
+   "fr": "Ne t'inquiète pas, je peux payer.",
+   "es": "No te preocupes, yo puedo pagar.",
+   "it": "Non preoccuparti, posso pagare io.",
+   "pt": "Não se preocupe, eu posso pagar.",
+   "tr": "Merak etme, ben ödeyebilirim.",
+   "pl": "Nie martw się, mogę zapłacić.",
+   "uk": "Не хвилюйся, я можу заплатити.",
+   "ar": "لا تقلقي، أستطيع أن أدفع.",
+   "fa": "نگران نباش، من می‌تونم حساب کنم.",
+   "hi": "चिंता मत करो, मैं पैसे दे सकता हूँ।",
+   "zh": "别担心，我来付。",
+   "ja": "心配しないで、私が払えるよ。",
+   "ko": "걱정 마, 내가 낼 수 있어."
+  }
+ },
+ "c_i_need_to_renew_my_visa": {
+  "kind": "scene",
+  "idea": "a woman at the immigration office says her visa must be renewed; the clerk gives her the form and she asks how long it will take",
+  "moment": "At an immigration office counter Leila holds her open passport and points at a visa sticker whose little hourglass picture has almost run out of sand; Omid behind the counter slides a blank form across to her; Leila, taking the form, glances with a questioning face at a big wall calendar behind Omid where a star sits many squares ahead",
+  "show": [
+   "Leila's open passport with a visa sticker showing a nearly empty hourglass",
+   "Omid sliding a blank form with grey lines across the counter",
+   "Leila looking questioningly at the wall calendar",
+   "wall calendar with many empty squares and one star far ahead"
+  ],
+  "hook": "the nearly empty hourglass on the visa sticker in Leila's passport",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "flags",
+   "logos",
+   "speech bubbles",
+   "police",
+   "queue tickets"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "I need to renew my visa",
+    "id": "c_i_need_to_renew_my_visa"
+   },
+   {
+    "by": "omid",
+    "text": "Here's the form.",
+    "tr": {
+     "nl": "Hier is het formulier.",
+     "de": "Hier ist das Formular.",
+     "fr": "Voici le formulaire.",
+     "es": "Aquí tiene el formulario.",
+     "it": "Ecco il modulo.",
+     "pt": "Aqui está o formulário.",
+     "tr": "Buyurun, form burada.",
+     "pl": "Oto formularz.",
+     "uk": "Ось формуляр.",
+     "ar": "تفضّلي، هذه الاستمارة.",
+     "fa": "بفرمایید، این فرمشه.",
+     "hi": "यह रहा फ़ॉर्म।",
+     "zh": "这是表格。",
+     "ja": "こちらが用紙です。",
+     "ko": "여기 양식이에요."
+    }
+   },
+   {
+    "by": "leila",
+    "text": "How long is the processing time?",
+    "id": "c_how_long_is_the_processing_time"
+   }
+  ],
+  "reply_show": "'renew my visa' is Leila pointing at the nearly empty hourglass on her visa sticker; 'here's the form' is Omid sliding the blank form to her; 'how long?' is Leila's questioning look at the calendar with the star far ahead"
+ },
+ "c_i_need_to_open_a_bank_account": {
+  "kind": "scene",
+  "idea": "a young man at a bank desk wants to open a new account; the bank worker asks for his passport",
+  "moment": "At a bank advice desk Adam sits with a brand-new empty bank card shape drawn on a leaflet in front of him and points to it eagerly; Nika across the desk, smiling, holds out her open hand and points to a small passport picture on her desk sign, while Adam already pulls his passport from his jacket",
+  "show": [
+   "Adam at a bank desk pointing to a leaflet with a picture of a new blank bank card",
+   "Nika the bank worker holding out her open hand",
+   "small passport picture on the desk",
+   "Adam pulling a passport out of his jacket"
+  ],
+  "hook": "Adam pulling out his passport while Nika holds out her hand for it",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "logos",
+   "speech bubbles",
+   "cash machine",
+   "money notes"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Do you have your passport?",
+  "reply_show": "Nika holds out her open hand and points to the passport picture; Adam pulls his passport out of his jacket",
+  "reply_tr": {
+   "nl": "Heeft u uw paspoort bij u?",
+   "de": "Haben Sie Ihren Pass dabei?",
+   "fr": "Vous avez votre passeport ?",
+   "es": "¿Tiene su pasaporte?",
+   "it": "Ha il passaporto?",
+   "pt": "Tem o seu passaporte?",
+   "tr": "Pasaportunuz yanınızda mı?",
+   "pl": "Ma pan paszport?",
+   "uk": "У вас є паспорт?",
+   "ar": "هل معك جواز سفرك؟",
+   "fa": "پاسپورتتون همراهتونه؟",
+   "hi": "क्या आपके पास पासपोर्ट है?",
+   "zh": "您带护照了吗？",
+   "ja": "パスポートはお持ちですか？",
+   "ko": "여권 있으세요?"
+  }
+ },
+ "c_id_like_to_transfer_some_money": {
+  "kind": "scene",
+  "idea": "someone sends money from her phone to another person's account",
+  "moment": "On a sofa at home Nika taps 'send' on her phone; a dotted arc of gold coins flies from her phone screen across to Adam's phone in Adam's hand, and Adam's screen lights up with a coin picture as he smiles",
+  "show": [
+   "Nika tapping her phone",
+   "dotted arc of small gold coins flying from Nika's phone to Adam's phone",
+   "Adam's phone lighting up with a coin picture",
+   "sofa at home"
+  ],
+  "hook": "the arc of gold coins flying from one phone to the other",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "cash machine",
+   "bank counter",
+   "paper money"
+  ],
+  "cast": [
+   "nika",
+   "adam"
   ]
+ },
+ "c_drive_safe": {
+  "kind": "scene",
+  "idea": "saying goodbye at night to a friend who drives home, asking her to send a message when she arrives",
+  "moment": "At night in front of Leila's house Nika sits in her small car with the window down and the headlights on, waving; Leila bends to the window with a caring face, one hand on the car roof, and with the other hand mimes typing on a phone; a small thought cloud above Leila shows Nika's phone sending a little heart message",
+  "show": [
+   "Nika in a small car with window down and headlights on, waving",
+   "Leila bending to the car window, hand on the roof",
+   "Leila miming typing on a phone",
+   "dark evening sky with a moon",
+   "thought cloud: a phone sending a heart"
+  ],
+  "hook": "Leila miming typing on a phone at the car window at night",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "number plate characters",
+   "logos",
+   "speech bubbles",
+   "seatbelt warning"
+  ],
+  "cast": [
+   "leila",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Drive safe",
+    "id": "c_drive_safe"
+   },
+   {
+    "by": "nika",
+    "text": "Thanks, see you!",
+    "tr": {
+     "nl": "Bedankt, tot ziens!",
+     "de": "Danke, bis bald!",
+     "fr": "Merci, à bientôt !",
+     "es": "¡Gracias, hasta luego!",
+     "it": "Grazie, a presto!",
+     "pt": "Obrigada, até logo!",
+     "tr": "Teşekkürler, görüşürüz!",
+     "pl": "Dzięki, na razie!",
+     "uk": "Дякую, бувай!",
+     "ar": "شكرًا، أراكِ لاحقًا!",
+     "fa": "مرسی، می‌بینمت!",
+     "hi": "धन्यवाद, फिर मिलेंगे!",
+     "zh": "谢谢，回头见！",
+     "ja": "ありがとう、またね！",
+     "ko": "고마워, 또 봐!"
+    }
+   },
+   {
+    "by": "leila",
+    "text": "Text me when you're home",
+    "id": "c_text_me_when_youre_home"
+   }
+  ],
+  "reply_show": "'drive safe' is Leila's caring hand on the car roof at night; 'thanks, see you' is Nika waving from the car; 'text me when you're home' is Leila miming typing and the thought cloud of a phone sending a heart"
+ },
+ "c_ill_put_a_reminder_in": {
+  "kind": "scene",
+  "idea": "someone sets a reminder on his phone so he will not forget an event",
+  "moment": "In the hallway Leila hands Sam a party invitation card with a birthday cake picture; Sam, holding his phone up, taps it and a big bell icon pops up over a calendar square with a little cake picture on his screen",
+  "show": [
+   "Leila holding out an invitation card with a cake picture",
+   "Sam tapping his phone",
+   "phone screen: bell icon over a calendar square with a small cake"
+  ],
+  "hook": "the bell icon popping up over the cake square on Sam's phone",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "clock",
+   "speech bubbles",
+   "logos"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_lets_pick_this_up_tomorrow": {
+  "kind": "scene",
+  "idea": "two colleagues stop working late and agree to continue the next day",
+  "moment": "Late evening in an office, dark window with a moon; Adam stretches, closes his laptop halfway and points to the morning sun picture on a desk calendar's next square; Nika, putting on her coat and lifting a half-finished pile of papers onto the desk, nods and smiles at him",
+  "show": [
+   "dark office window with a moon",
+   "Adam closing his laptop halfway and pointing to the next square on a desk calendar with a small sun",
+   "Nika putting on her coat, nodding",
+   "half-finished pile of papers left on the desk"
+  ],
+  "hook": "Adam's finger on the next calendar square with the morning sun, while the window is dark",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "clock face",
+   "logos",
+   "speech bubbles"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Let's pick this up tomorrow",
+    "id": "c_lets_pick_this_up_tomorrow"
+   },
+   {
+    "by": "nika",
+    "text": "We'll talk tomorrow",
+    "id": "c_well_talk_tomorrow"
+   }
+  ],
+  "reply_show": "'pick this up tomorrow' is Adam closing his laptop and pointing to the sunny next square; 'we'll talk tomorrow' is Nika nodding while putting on her coat to leave"
+ },
+ "c_what_do_you_mean": {
+  "kind": "scene",
+  "idea": "a boy does not understand what he was told and asks for an explanation",
+  "moment": "In a park Yusuf hands Timo a hand-drawn map; Timo holds it upside down, frowning, shrugging with one open palm up; Yusuf laughs and reaches over to turn the map the right way round",
+  "show": [
+   "Timo holding a hand-drawn map upside down, frowning",
+   "Timo's open palm up in a shrug",
+   "Yusuf laughing, turning the map around with one hand",
+   "park path and a tree"
+  ],
+  "hook": "the upside-down map in Timo's hand being turned by Yusuf",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "compass letters",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "timo",
+   "yusuf"
+  ],
+  "reply": "Turn it around!",
+  "reply_show": "Yusuf laughs and turns the upside-down map the right way round in Timo's hands",
+  "reply_tr": {
+   "nl": "Draai hem om!",
+   "de": "Dreh sie um!",
+   "fr": "Retourne-la !",
+   "es": "¡Dale la vuelta!",
+   "it": "Girala!",
+   "pt": "Vira ao contrário!",
+   "tr": "Ters çevir!",
+   "pl": "Odwróć ją!",
+   "uk": "Переверни її!",
+   "ar": "اقلبها!",
+   "fa": "برعکسش کن!",
+   "hi": "इसे उल्टा करो!",
+   "zh": "把它倒过来！",
+   "ja": "反対にしてごらん！",
+   "ko": "거꾸로 돌려 봐!"
+  }
+ },
+ "c_this_one_is_cheaper_than_that_one": {
+  "kind": "scene",
+  "idea": "comparing two similar items in a shop: one costs less",
+  "moment": "In a clothes shop Mia holds up two almost identical scarves, one in each hand; the tag on the left scarf shows ONE small gold coin, the tag on the right scarf shows THREE gold coins; Mia lifts the one-coin scarf higher; Leila smiles, nods and holds out the shopping basket for it",
+  "show": [
+   "Mia holding two similar scarves",
+   "left tag with one gold coin, right tag with three gold coins",
+   "Mia lifting the one-coin scarf higher",
+   "Leila holding out a shopping basket, nodding"
+  ],
+  "hook": "the price tags: one coin versus three coins",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "currency symbols",
+   "logos",
+   "speech bubbles",
+   "cash register"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ],
+  "reply": "Great, let's take it.",
+  "reply_show": "Leila nods with a smile and holds out the shopping basket towards the one-coin scarf",
+  "reply_tr": {
+   "nl": "Top, die nemen we.",
+   "de": "Super, den nehmen wir.",
+   "fr": "Super, on le prend.",
+   "es": "Genial, nos lo llevamos.",
+   "it": "Ottimo, lo prendiamo.",
+   "pt": "Ótimo, vamos levar.",
+   "tr": "Harika, bunu alalım.",
+   "pl": "Super, bierzemy go.",
+   "uk": "Чудово, беремо його.",
+   "ar": "رائع، لنأخذه.",
+   "fa": "عالیه، همینو برداریم.",
+   "hi": "बढ़िया, यही ले लेते हैं।",
+   "zh": "太好了，就买这个吧。",
+   "ja": "いいね、これにしよう。",
+   "ko": "좋아, 이걸로 하자."
+  }
  }
 }
