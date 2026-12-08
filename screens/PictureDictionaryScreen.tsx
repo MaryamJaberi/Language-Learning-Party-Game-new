@@ -10,6 +10,7 @@ import { tx, txt, uiDigits } from '../i18n/runtime';
 import { sound } from '../soundManager';
 import { TrainingWheelText } from '../components/trainingWheels/TrainingWheelText';
 import type { LanguageCard } from '../types';
+import SentencePictures from '../components/SentencePictures';
 
 /**
  * دیکشنری تصویری: همهٔ واژه‌های دنیای تصویری «دور»، دسته به دسته.
@@ -58,6 +59,8 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
     return n === toDictLang(targetLanguage, 'en') ? (n === 'fa' ? 'en' : 'fa') : n;
   });
   const [catId, setCatId] = useState(LEXICON[0].id);
+  // «واژه‌ها» (دنیای تصویری) یا «جمله‌ها» (کارت‌های تصویری بازی، در دسته‌های موضوعی بازی)
+  const [mode, setMode] = useState<'words' | 'sentences' | 'dialogues'>('words');
   // تصویرهای Canva دیکشنری (d_<id>)؛ تا ساخته نشده‌اند، طرح موقت با کد نشان داده می‌شود
   const [images, setImages] = useState<Record<string, string>>({});
   const art = useArt();
@@ -115,6 +118,25 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
           <LangPick value={native} onChange={(l) => { setNative(l); if (l === target) setTarget(l === 'en' ? 'nl' : 'en'); }} label={tx(isRTL, 'زبان من:', 'My language:')} />
         </div>
 
+        <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--panel)] p-0.5" role="tablist" aria-label={tx(isRTL, 'بخش دیکشنری', 'Dictionary section')}>
+          {([['words', 'واژه‌ها', 'Words'], ['sentences', 'جمله‌ها', 'Sentences'], ['dialogues', 'گفت‌وگوها', 'Dialogues']] as const).map(([k, fa, en]) => (
+            <button
+              key={k}
+              type="button"
+              role="tab"
+              aria-selected={mode === k}
+              data-testid={`dict-mode-${k}`}
+              onClick={() => { sound.playClick(); setMode(k); }}
+              className={`min-h-[36px] px-3 rounded-lg text-xs font-black cursor-pointer ${mode === k ? 'bg-[var(--lapis)] text-white' : 'text-[var(--ink)]'}`}
+            >
+              {tx(isRTL, fa, en)}
+            </button>
+          ))}
+        </div>
+
+        {mode !== 'words' ? (
+          <SentencePictures kind={mode} target={target} native={native} isRTL={isRTL} language={language} />
+        ) : (<>
         <div className="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1" role="tablist">
           {LEXICON.map((c) => (
             <button
@@ -157,6 +179,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
             </button>
           ))}
         </div>
+        </>)}
       </div>
     </div>
   );

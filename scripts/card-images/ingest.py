@@ -53,9 +53,15 @@ def add_dialogues(manifest, plan, db):
         if cid and cid not in tr:
             tr[cid] = {l: str((v or {}).get("text", "")).split(" / ")[0].strip() for l, v in (c.get("translations") or {}).items() if (v or {}).get("text")}
     lead_of = {p["conceptId"]: p.get("groupOf") or p["conceptId"] for p in plan}
+    # دستهٔ موضوعیِ صحنه: از بریف (cat) یا فهرست جدای data/card-images/scene-cats.json
+    sc_path = os.path.join(ROOT, "data/card-images/scene-cats.json")
+    scene_cats = json.load(open(sc_path, encoding="utf-8")) if os.path.exists(sc_path) else {}
     for cid, m in manifest.items():
         lead = lead_of.get(cid, cid)
         b = briefs.get(lead)
+        cat = (b or {}).get("cat") or scene_cats.get(lead)
+        if cat:
+            m["cat"] = cat  # دستهٔ موضوعی صحنه برای دیکشنری تصویری (مریم، آذر ۱۴۰۵)
         if not b: continue
         lines = dialogue_lines(lead, b, lambda x: tr.get(x, {}).get("en", ""))
         if not lines: continue
