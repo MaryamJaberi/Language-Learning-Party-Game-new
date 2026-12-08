@@ -60,7 +60,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
   });
   const [catId, setCatId] = useState(LEXICON[0].id);
   // «واژه‌ها» (دنیای تصویری) یا «جمله‌ها» (کارت‌های تصویری بازی، در دسته‌های موضوعی بازی)
-  const [mode, setMode] = useState<'words' | 'sentences'>('words');
+  const [mode, setMode] = useState<'words' | 'sentences' | 'dialogues'>('words');
   // تصویرهای Canva دیکشنری (d_<id>)؛ تا ساخته نشده‌اند، طرح موقت با کد نشان داده می‌شود
   const [images, setImages] = useState<Record<string, string>>({});
   const art = useArt();
@@ -119,7 +119,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
         </div>
 
         <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--panel)] p-0.5" role="tablist" aria-label={tx(isRTL, 'بخش دیکشنری', 'Dictionary section')}>
-          {([['words', 'واژه‌ها', 'Words'], ['sentences', 'جمله‌ها و گفت‌وگوها', 'Sentences']] as const).map(([k, fa, en]) => (
+          {([['words', 'واژه‌ها', 'Words'], ['sentences', 'جمله‌ها', 'Sentences'], ['dialogues', 'گفت‌وگوها', 'Dialogues']] as const).map(([k, fa, en]) => (
             <button
               key={k}
               type="button"
@@ -134,8 +134,8 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
           ))}
         </div>
 
-        {mode === 'sentences' ? (
-          <SentencePictures target={target} native={native} isRTL={isRTL} language={language} />
+        {mode !== 'words' ? (
+          <SentencePictures kind={mode} target={target} native={native} isRTL={isRTL} language={language} />
         ) : (<>
         <div className="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1" role="tablist">
           {LEXICON.map((c) => (
