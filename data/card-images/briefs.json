@@ -15668,11 +15668,12 @@
  "c_ill_put_a_reminder_in": {
   "kind": "scene",
   "idea": "someone sets a reminder on his phone so he will not forget an event",
-  "moment": "In the hallway Leila hands Sam a party invitation card with a birthday cake picture; Sam, holding his phone up, taps it and a big bell icon pops up over a calendar square with a little cake picture on his screen",
+  "moment": "In the hallway Leila hands Sam a party invitation card with a birthday cake picture; Sam, holding his phone up, taps it and a big bell icon pops up over a calendar square with a little cake picture on his screen; Leila smiles and playfully wags one finger at him",
   "show": [
    "Leila holding out an invitation card with a cake picture",
    "Sam tapping his phone",
-   "phone screen: bell icon over a calendar square with a small cake"
+   "phone screen: bell icon over a calendar square with a small cake",
+   "Leila smiling and wagging one finger playfully"
   ],
   "hook": "the bell icon popping up over the cake square on Sam's phone",
   "avoid": [
@@ -15687,7 +15688,26 @@
   "cast": [
    "sam",
    "leila"
-  ]
+  ],
+  "reply": "Good, don't forget!",
+  "reply_show": "Leila smiles and playfully wags her finger at Sam while he sets the bell reminder",
+  "reply_tr": {
+   "nl": "Goed, niet vergeten!",
+   "de": "Gut, nicht vergessen!",
+   "fr": "Bien, n'oublie pas !",
+   "es": "Bien, ¡no lo olvides!",
+   "it": "Bene, non dimenticare!",
+   "pt": "Ótimo, não esqueça!",
+   "tr": "İyi, unutma!",
+   "pl": "Dobrze, nie zapomnij!",
+   "uk": "Добре, не забудь!",
+   "ar": "جيد، لا تنسَ!",
+   "fa": "خوبه، یادت نره!",
+   "hi": "ठीक है, भूलना मत!",
+   "zh": "好，别忘了！",
+   "ja": "よし、忘れないでね！",
+   "ko": "좋아, 잊지 마!"
+  }
  },
  "c_lets_pick_this_up_tomorrow": {
   "kind": "scene",
