@@ -16574,9 +16574,9 @@
  "c_im_not_very_hungry": {
   "kind": "scene",
   "idea": "a girl politely refuses a big portion because she is not very hungry",
-  "moment": "At the family dinner table Sam leans over with a big spoonful of pasta heading for Mia's plate; Mia holds her flat hand over her plate, which has only a tiny portion on it, and rests her other hand on her tummy with a polite little smile; next to her plate lies the crust of a big sandwich she has just eaten",
+  "moment": "At the family dinner table Sam stands with a big spoonful of pasta lifted from the pot towards Mia's plate; Mia holds her flat hand over her plate, which has only a tiny portion on it, and rests her other hand on her tummy with a polite little smile; next to her plate lies the crust of a big sandwich she has just eaten; Sam smiles kindly and is already turning the spoon back towards the pot",
   "show": [
-   "Sam leaning in with a big spoonful of pasta",
+   "Sam with a big spoonful of pasta turning back towards the pot, smiling kindly",
    "Mia's flat hand over her plate with a tiny portion",
    "Mia's other hand on her tummy, polite small smile",
    "leftover crust of a big sandwich beside her plate"
@@ -16596,6 +16596,25 @@
   "cast": [
    "mia",
    "sam"
-  ]
+  ],
+  "reply": "Okay, no problem.",
+  "reply_show": "Sam smiles kindly with a small nod and moves the big spoonful back towards the pot",
+  "reply_tr": {
+   "nl": "Oké, geen probleem.",
+   "de": "Okay, kein Problem.",
+   "fr": "D'accord, pas de problème.",
+   "es": "Vale, no pasa nada.",
+   "it": "Va bene, nessun problema.",
+   "pt": "Está bem, sem problema.",
+   "tr": "Tamam, sorun değil.",
+   "pl": "Dobrze, nie ma problemu.",
+   "uk": "Добре, без проблем.",
+   "ar": "حسنًا، لا مشكلة.",
+   "fa": "باشه، اشکالی نداره.",
+   "hi": "ठीक है, कोई बात नहीं।",
+   "zh": "好的，没关系。",
+   "ja": "わかった、大丈夫だよ。",
+   "ko": "그래, 괜찮아."
+  }
  }
 }
