@@ -18078,5 +18078,449 @@
   "cast": [
    "rona"
   ]
+ },
+ "c_i_cant_log_in_it_says_the_password_is_wrong": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "at home a boy cannot log in to his laptop because the password is wrong; his father asks if caps lock is on; the boy says no, he needs to reset his password",
+  "moment": "At the desk in the family study with a laptop, a mouse, a desk lamp and a router with small lights on a shelf: Timo sits frowning at the laptop, whose screen shows a login box with a row of password dots and a big red cross; Sam leans over his shoulder and points at the caps lock key on the keyboard; Timo shakes his head and points at a round 'reset' arrow icon on the screen",
+  "show": [
+   "Timo frowning at a laptop",
+   "laptop screen with a login box, password dots and a big red cross",
+   "Sam leaning in and pointing at the caps lock key",
+   "round circular-arrow reset icon on the screen",
+   "desk, mouse, lamp, router on a shelf"
+  ],
+  "hook": "the big red cross next to the password dots on the laptop screen",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "brand logos",
+   "words on the screen"
+  ],
+  "cast": [
+   "timo",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "I can't log in; it says the password is wrong",
+    "id": "c_i_cant_log_in_it_says_the_password_is_wrong"
+   },
+   {
+    "by": "sam",
+    "text": "Is caps lock on?",
+    "tr": {
+     "nl": "Staat caps lock aan?",
+     "de": "Ist die Feststelltaste an?",
+     "fr": "Le verrouillage majuscule est activé ?",
+     "es": "¿Está activado el bloqueo de mayúsculas?",
+     "it": "Il blocco maiuscole è attivo?",
+     "pt": "O caps lock está ligado?",
+     "tr": "Caps lock açık mı?",
+     "pl": "Masz włączony caps lock?",
+     "uk": "Увімкнено caps lock?",
+     "ar": "هل زر الأحرف الكبيرة مفعّل؟",
+     "fa": "کپس‌لاک روشنه؟",
+     "hi": "क्या कैप्स लॉक ऑन है?",
+     "zh": "大写锁定开着吗？",
+     "ja": "キャップスロックがオンになってる？",
+     "ko": "캡스락 켜져 있어?"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "No. I need to reset my password",
+    "id": "c_i_need_to_reset_my_password"
+   }
+  ],
+  "reply_show": "'password is wrong' is the red cross by the password dots; 'is caps lock on' is Sam pointing at the caps lock key; 'I need to reset my password' is Timo shaking his head and pointing at the circular reset arrow"
+ },
+ "c_can_you_share_your_screen": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "in a video call a woman asks her colleague to share his screen, he says he will, and then she can see his chart",
+  "moment": "At a kitchen table at home with a laptop, a headset, a cup of tea and a notebook: Nika wears a headset and looks at her laptop; on the laptop screen Adam appears in a small video window in the corner, clicking, while the big part of the screen now shows his shared slide with a simple bar chart; Nika smiles and gives a thumbs-up to the screen",
+  "show": [
+   "Nika with a headset at a laptop",
+   "Adam in a small video window on the laptop screen",
+   "the shared slide with a simple bar chart filling the screen",
+   "Nika giving a thumbs-up",
+   "kitchen table, cup of tea, notebook"
+  ],
+  "hook": "Adam's small video window in the corner while his bar-chart slide fills the rest of the screen",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "brand logos",
+   "app names"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "Can you share your screen?",
+    "id": "c_can_you_share_your_screen"
+   },
+   {
+    "by": "adam",
+    "text": "I'll share my screen",
+    "id": "c_ill_share_my_screen"
+   },
+   {
+    "by": "nika",
+    "text": "Yes, I can see it!",
+    "tr": {
+     "nl": "Ja, ik zie het!",
+     "de": "Ja, ich sehe es!",
+     "fr": "Oui, je le vois !",
+     "es": "¡Sí, lo veo!",
+     "it": "Sì, lo vedo!",
+     "pt": "Sim, estou a ver!",
+     "tr": "Evet, görüyorum!",
+     "pl": "Tak, widzę!",
+     "uk": "Так, бачу!",
+     "ar": "نعم، أراها!",
+     "fa": "آره، می‌بینمش!",
+     "hi": "हाँ, मुझे दिख रहा है!",
+     "zh": "好，我看到了！",
+     "ja": "うん、見えるよ！",
+     "ko": "네, 보여요!"
+    }
+   }
+  ],
+  "reply_show": "'can you share your screen' is Nika looking at Adam's small video window; 'I'll share my screen' is Adam clicking; 'I can see it' is the bar chart filling the screen and Nika's thumbs-up"
+ },
+ "c_the_battery_dies_so_quickly": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a young man complains that his phone battery dies so quickly, and his friend hands him a charger",
+  "moment": "In a living room on the sofa, with a coffee table, a cushion and a plant: Adam holds up his phone whose screen shows an almost empty red battery icon, with an annoyed face; Rona, beside him, holds out a white charging cable and plug towards him, pointing at the wall socket next to the sofa",
+  "show": [
+   "Adam holding up a phone with an almost empty red battery icon",
+   "Rona holding out a charging cable and plug",
+   "wall socket next to the sofa",
+   "sofa, coffee table, cushion, plant"
+  ],
+  "hook": "the almost empty red battery icon on the phone",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "percent sign",
+   "brand logos"
+  ],
+  "cast": [
+   "adam",
+   "rona"
+  ],
+  "reply": "Here, use my charger",
+  "reply_show": "Rona holds out her charging cable and points at the wall socket",
+  "reply_tr": {
+   "nl": "Hier, gebruik mijn oplader",
+   "de": "Hier, nimm mein Ladegerät",
+   "fr": "Tiens, prends mon chargeur",
+   "es": "Toma, usa mi cargador",
+   "it": "Tieni, usa il mio caricabatterie",
+   "pt": "Toma, usa o meu carregador",
+   "tr": "Al, benim şarj aletimi kullan",
+   "pl": "Proszę, weź moją ładowarkę",
+   "uk": "Ось, візьми мою зарядку",
+   "ar": "تفضّل، استخدم شاحني",
+   "fa": "بیا، شارژر منو بردار",
+   "hi": "लो, मेरा चार्जर ले लो",
+   "zh": "给，用我的充电器",
+   "ja": "はい、私の充電器を使って",
+   "ko": "자, 내 충전기 써"
+  }
+ },
+ "c_could_you_feed_the_cat_while_im_away": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "before a trip the mother asks her daughter to feed the cat while she is away; the girl asks twice a day? and the mother says yes, morning and evening",
+  "moment": "In the family hallway at home with a coat rack, a small suitcase by the front door and a cat bowl on the floor: Leila, in her coat, holds a box of cat food out to Mia; Mia holds up two fingers with a questioning face; Pepper the orange cat sits by the empty bowl looking up; through the window a rising sun on one side of the frame and a moon on the other side",
+  "show": [
+   "Leila in a coat beside a small suitcase handing a box of cat food to Mia",
+   "Mia holding up two fingers",
+   "Pepper the orange cat by an empty food bowl",
+   "coat rack, front door, window with a sun on one side and a moon on the other"
+  ],
+  "hook": "the suitcase by the door and the box of cat food passing from Leila to Mia",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "leila",
+   "mia"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Could you feed the cat while I'm away?",
+    "id": "c_could_you_feed_the_cat_while_im_away"
+   },
+   {
+    "by": "mia",
+    "text": "Two times a day?",
+    "tr": {
+     "nl": "Twee keer per dag?",
+     "de": "Zweimal am Tag?",
+     "fr": "Deux fois par jour ?",
+     "es": "¿Dos veces al día?",
+     "it": "Due volte al giorno?",
+     "pt": "Duas vezes por dia?",
+     "tr": "Günde iki kez mi?",
+     "pl": "Dwa razy dziennie?",
+     "uk": "Двічі на день?",
+     "ar": "مرتين في اليوم؟",
+     "fa": "روزی دو بار؟",
+     "hi": "दिन में दो बार?",
+     "zh": "一天两次吗？",
+     "ja": "一日二回？",
+     "ko": "하루에 두 번?"
+    }
+   },
+   {
+    "by": "leila",
+    "text": "Yes, morning and evening",
+    "tr": {
+     "nl": "Ja, 's ochtends en 's avonds",
+     "de": "Ja, morgens und abends",
+     "fr": "Oui, le matin et le soir",
+     "es": "Sí, por la mañana y por la noche",
+     "it": "Sì, mattina e sera",
+     "pt": "Sim, de manhã e à noite",
+     "tr": "Evet, sabah ve akşam",
+     "pl": "Tak, rano i wieczorem",
+     "uk": "Так, зранку і ввечері",
+     "ar": "نعم، صباحاً ومساءً",
+     "fa": "آره، صبح و شب",
+     "hi": "हाँ, सुबह और शाम",
+     "zh": "对，早上和晚上",
+     "ja": "うん、朝と夜",
+     "ko": "응, 아침이랑 저녁"
+    }
+   }
+  ],
+  "reply_show": "'while I'm away' is the suitcase and Leila's coat; 'feed the cat' is the box of cat food, the empty bowl and Pepper; 'two times a day' is Mia's two fingers; 'morning and evening' is the sun and moon in the window"
+ },
+ "c_i_need_to_hand_this_in_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a boy doing a school project at his desk says he must hand it in tomorrow; his mother offers help and he gladly says yes",
+  "moment": "At Timo's desk in the evening with a half-finished poster about planets, coloured pencils, glue, scissors, a school bag and a desk lamp: Timo looks stressed and points at a school timetable pinned on the wall where tomorrow's square has a small star; Leila stands next to him holding a glue stick out, smiling; Timo nods happily, reaching for it",
+  "show": [
+   "Timo at his desk with a half-finished planet poster",
+   "coloured pencils, glue, scissors, school bag, desk lamp",
+   "Timo pointing at a pinned timetable with a star on the next square",
+   "Leila holding out a glue stick",
+   "dark evening window"
+  ],
+  "hook": "the half-finished poster on the desk and the star on tomorrow's square of the timetable",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "I need to hand this in tomorrow",
+    "id": "c_i_need_to_hand_this_in_tomorrow"
+   },
+   {
+    "by": "leila",
+    "text": "Do you need help?",
+    "tr": {
+     "nl": "Heb je hulp nodig?",
+     "de": "Brauchst du Hilfe?",
+     "fr": "Tu as besoin d'aide ?",
+     "es": "¿Necesitas ayuda?",
+     "it": "Hai bisogno di aiuto?",
+     "pt": "Precisas de ajuda?",
+     "tr": "Yardım ister misin?",
+     "pl": "Potrzebujesz pomocy?",
+     "uk": "Тобі допомогти?",
+     "ar": "هل تحتاج مساعدة؟",
+     "fa": "کمک می‌خوای؟",
+     "hi": "मदद चाहिए?",
+     "zh": "需要帮忙吗？",
+     "ja": "手伝おうか？",
+     "ko": "도와줄까?"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "Yes, please!",
+    "tr": {
+     "nl": "Ja, graag!",
+     "de": "Ja, bitte!",
+     "fr": "Oui, s'il te plaît !",
+     "es": "¡Sí, por favor!",
+     "it": "Sì, grazie!",
+     "pt": "Sim, por favor!",
+     "tr": "Evet, lütfen!",
+     "pl": "Tak, proszę!",
+     "uk": "Так, будь ласка!",
+     "ar": "نعم، من فضلك!",
+     "fa": "آره، لطفاً!",
+     "hi": "हाँ, प्लीज़!",
+     "zh": "好的，谢谢！",
+     "ja": "うん、お願い！",
+     "ko": "응, 부탁해!"
+    }
+   }
+  ],
+  "reply_show": "'hand this in tomorrow' is the half-finished poster and Timo pointing at the star on tomorrow's square; 'do you need help' is Leila holding out the glue stick; 'yes please' is Timo nodding happily and reaching for it"
+ },
+ "c_the_match_was_called_off_because_of_rain": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a boy in his football kit is sad because the match was called off because of heavy rain; his father comforts him: next week",
+  "moment": "At the big living-room window, heavy rain pouring outside over a flooded football field with puddles and a goal, dark grey clouds: Timo in a football shirt and boots, holding a football, presses his hand to the wet glass, disappointed; Sam kneels beside him with a hand on his shoulder and points at a wall calendar where a football drawing is moved to the next row",
+  "show": [
+   "window with heavy rain over a flooded football field with puddles and a goal",
+   "dark grey clouds",
+   "Timo in football kit holding a ball, disappointed",
+   "Sam kneeling with a hand on his shoulder",
+   "wall calendar with a small football drawn on the next week's row"
+  ],
+  "hook": "the heavy rain over the flooded, empty football field",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "timo",
+   "sam"
+  ],
+  "reply": "Never mind. We can play next week",
+  "reply_show": "Sam's comforting hand on Timo's shoulder and Sam pointing at the football drawn on next week's row of the calendar",
+  "reply_tr": {
+   "nl": "Geeft niet. We kunnen volgende week spelen",
+   "de": "Macht nichts. Wir können nächste Woche spielen",
+   "fr": "Ce n'est pas grave. On peut jouer la semaine prochaine",
+   "es": "No pasa nada. Podemos jugar la semana que viene",
+   "it": "Non importa. Possiamo giocare la settimana prossima",
+   "pt": "Não faz mal. Podemos jogar na próxima semana",
+   "tr": "Boş ver. Gelecek hafta oynarız",
+   "pl": "Nic nie szkodzi. Zagramy w przyszłym tygodniu",
+   "uk": "Нічого. Зіграємо наступного тижня",
+   "ar": "لا بأس. يمكننا اللعب الأسبوع القادم",
+   "fa": "عیبی نداره. هفتهٔ بعد بازی می‌کنیم",
+   "hi": "कोई बात नहीं। अगले हफ़्ते खेल लेंगे",
+   "zh": "没关系，我们下周再踢",
+   "ja": "大丈夫。来週やろう",
+   "ko": "괜찮아. 다음 주에 하자"
+  }
+ },
+ "c_ill_cycle_if_the_weather_holds": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a man about to leave says he will cycle if the weather stays dry; his wife hands him a raincoat just in case",
+  "moment": "In the front garden by the house in the morning, sky half sunny and half with a grey cloud coming: Sam in a bike helmet stands beside his bicycle, looking up at the sky with one hand shading his eyes; Leila at the front door holds out a folded yellow raincoat towards him; a few flowers and a hedge in the garden",
+  "show": [
+   "Sam in a bike helmet next to his bicycle looking up at the sky",
+   "sky half sunny, one grey cloud approaching",
+   "Leila at the front door holding out a yellow raincoat",
+   "front garden with flowers and a hedge"
+  ],
+  "hook": "Sam glancing up at the half-sunny sky with one grey cloud, hand on his bike",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Take a raincoat, just in case",
+  "reply_show": "Leila holds out a folded yellow raincoat towards him while the grey cloud comes closer",
+  "reply_tr": {
+   "nl": "Neem een regenjas mee, voor het geval dat",
+   "de": "Nimm eine Regenjacke mit, nur für den Fall",
+   "fr": "Prends un imperméable, au cas où",
+   "es": "Llévate un chubasquero, por si acaso",
+   "it": "Prendi un impermeabile, non si sa mai",
+   "pt": "Leva um impermeável, por precaução",
+   "tr": "Yağmurluk al, ne olur ne olmaz",
+   "pl": "Weź płaszcz przeciwdeszczowy, na wszelki wypadek",
+   "uk": "Візьми дощовик, про всяк випадок",
+   "ar": "خذ معطف المطر، احتياطاً",
+   "fa": "بارونی‌ات رو بردار، شاید لازم شد",
+   "hi": "रेनकोट ले लो, एहतियात के लिए",
+   "zh": "带件雨衣吧，以防万一",
+   "ja": "念のためレインコートを持っていって",
+   "ko": "혹시 모르니 우비 가져가"
+  }
+ },
+ "c_i_spend_too_much_time_on_my_phone": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a young woman realises she spends too much time on her phone: it is late at night and she is still scrolling while her book lies unread",
+  "moment": "In her bedroom at night, a dark window with the moon, a bed with a closed book and a cup of cold tea on the bedside table: Rona sits in bed, lit by the glow of her phone, scrolling with her thumb, eyes tired; a thought cloud above her shows the same scene in daylight, so she has been scrolling all day",
+  "show": [
+   "Rona in bed at night scrolling her glowing phone, tired eyes",
+   "dark window with the moon",
+   "closed book and cold cup of tea on the bedside table",
+   "thought cloud with the same scrolling in daylight"
+  ],
+  "hook": "the phone glow on her tired face in the dark room, the book left closed",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "app names",
+   "brand logos"
+  ],
+  "cast": [
+   "rona"
+  ]
  }
 }
