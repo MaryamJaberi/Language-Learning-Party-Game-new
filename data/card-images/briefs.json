@@ -17060,5 +17060,416 @@
    "rosa",
    "biscuit"
   ]
+ },
+ "c_whose_turn_is_it_to_do_the_dishes": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "after a family dinner the mother asks whose turn it is to wash up, the little sister points at her brother and he groans",
+  "moment": "In the family kitchen after dinner: a sink piled high with dirty plates, pots and cups next to a drying rack and a dish brush; Leila stands by the sink holding out yellow rubber gloves and looking from one child to the other; Mia points at Timo with her whole arm and a cheeky grin; Timo slumps his shoulders and puts his hands on his cheeks in a groan",
+  "show": [
+   "sink piled high with dirty plates, pots and cups",
+   "Leila holding out yellow rubber gloves",
+   "Mia pointing at Timo with a cheeky grin",
+   "Timo groaning with hands on his cheeks",
+   "drying rack, dish brush, kitchen table with empty plates"
+  ],
+  "hook": "the yellow rubber gloves held out over the pile of dirty dishes while Mia points at Timo",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "chore chart",
+   "clock"
+  ],
+  "cast": [
+   "leila",
+   "mia",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Whose turn is it to do the dishes?",
+    "id": "c_whose_turn_is_it_to_do_the_dishes"
+   },
+   {
+    "by": "mia",
+    "text": "It's Timo's turn!",
+    "tr": {
+     "nl": "Timo is aan de beurt!",
+     "de": "Timo ist dran!",
+     "fr": "C'est le tour de Timo !",
+     "es": "¡Le toca a Timo!",
+     "it": "Tocca a Timo!",
+     "pt": "É a vez do Timo!",
+     "tr": "Sıra Timo'da!",
+     "pl": "Teraz kolej Timo!",
+     "uk": "Черга Тімо!",
+     "ar": "إنه دور تيمو!",
+     "fa": "نوبتِ تیموئه!",
+     "hi": "टिमो की बारी है!",
+     "zh": "轮到蒂莫了！",
+     "ja": "ティモの番だよ！",
+     "ko": "티모 차례야!"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "Oh no!",
+    "tr": {
+     "nl": "O nee!",
+     "de": "Oh nein!",
+     "fr": "Oh non !",
+     "es": "¡Oh, no!",
+     "it": "Oh no!",
+     "pt": "Ah, não!",
+     "tr": "Olamaz!",
+     "pl": "O nie!",
+     "uk": "О ні!",
+     "ar": "أوه لا!",
+     "fa": "ای وای!",
+     "hi": "अरे नहीं!",
+     "zh": "哦，不！",
+     "ja": "えー、やだ！",
+     "ko": "아, 안 돼!"
+    }
+   }
+  ],
+  "reply_show": "'whose turn' is Leila holding out the rubber gloves over the dirty dishes and looking at both children; 'Timo's turn' is Mia pointing at Timo; 'oh no' is Timo groaning with his hands on his cheeks"
+ },
+ "c_were_saving_for_a_family_holiday": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "the father explains the family is putting money aside for a holiday and the little girl dreams of the beach",
+  "moment": "In the family living room at the coffee table: Sam kneels and drops a coin into a big glass jar already half full of coins; a thought cloud above the jar shows the whole family on a sunny beach with a beach ball; Mia leans on the table with her chin in her hands, eyes shining, holding a small plastic bucket and spade",
+  "show": [
+   "Sam dropping a coin into a big glass jar half full of coins",
+   "thought cloud: the family on a sunny beach with a beach ball",
+   "Mia with chin in her hands, eyes shining, holding a toy bucket and spade",
+   "sofa, coffee table and rug of a family living room"
+  ],
+  "hook": "the coin falling into the jar under the thought cloud of the family beach holiday",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "banknotes with numbers",
+   "price tags"
+  ],
+  "cast": [
+   "sam",
+   "mia"
+  ],
+  "reply": "Can we go to the beach?",
+  "reply_show": "Mia holding up a toy bucket and spade with shining eyes, next to the thought cloud of the beach",
+  "reply_tr": {
+   "nl": "Kunnen we naar het strand?",
+   "de": "Können wir an den Strand gehen?",
+   "fr": "On peut aller à la plage ?",
+   "es": "¿Podemos ir a la playa?",
+   "it": "Possiamo andare al mare?",
+   "pt": "Podemos ir à praia?",
+   "tr": "Plaja gidebilir miyiz?",
+   "pl": "Możemy pojechać nad morze?",
+   "uk": "А можна поїхати на море?",
+   "ar": "هل يمكننا الذهاب إلى الشاطئ؟",
+   "fa": "می‌تونیم بریم کنار دریا؟",
+   "hi": "क्या हम समुद्र तट पर जा सकते हैं?",
+   "zh": "我们能去海边吗？",
+   "ja": "海に行ける？",
+   "ko": "바닷가에 갈 수 있어요?"
+  }
+ },
+ "c_the_kids_are_at_school": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "grandma visits with a cake for the children, the mother tells her they are at school, so the two women have tea and cake together",
+  "moment": "At the open front door of the family home in the morning: Rosa stands on the doormat holding a cake on a plate with both hands and looking past Leila into the empty hallway; two small children's coats are missing from the empty coat hooks; Leila in the doorway gestures towards a thought cloud that shows Timo and Mia sitting at desks in a classroom; behind Leila a small table with a teapot and two cups is visible",
+  "show": [
+   "Rosa at the front door holding a cake on a plate",
+   "Leila in the doorway",
+   "thought cloud: Timo and Mia at desks in a classroom",
+   "empty children's coat hooks in the hallway",
+   "small table with a teapot and two cups"
+  ],
+  "hook": "the thought cloud of the children in the classroom while grandma stands at the door with the cake",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "school name",
+   "clock"
+  ],
+  "cast": [
+   "leila",
+   "rosa"
+  ],
+  "reply": "Then let's have tea and cake!",
+  "reply_show": "Rosa smiling and lifting the cake towards the teapot and two cups on the small table behind Leila",
+  "reply_tr": {
+   "nl": "Dan drinken we thee met taart!",
+   "de": "Dann trinken wir Tee und essen Kuchen!",
+   "fr": "Alors, prenons le thé avec le gâteau !",
+   "es": "¡Entonces, tomemos té con pastel!",
+   "it": "Allora prendiamo tè e torta!",
+   "pt": "Então vamos tomar chá com bolo!",
+   "tr": "O zaman çay içip pasta yiyelim!",
+   "pl": "To napijmy się herbaty i zjedzmy ciasto!",
+   "uk": "Тоді поп'ємо чаю з тортом!",
+   "ar": "إذن لنشرب الشاي ونأكل الكعكة!",
+   "fa": "پس بیا چای و کیک بخوریم!",
+   "hi": "तो चलो चाय और केक लेते हैं!",
+   "zh": "那我们喝茶吃蛋糕吧！",
+   "ja": "じゃあ、お茶とケーキにしよう！",
+   "ko": "그럼 차랑 케이크 먹자!"
+  }
+ },
+ "c_the_exam_is_next_friday": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "the teacher announces the exam date, one student worries he must start revising and a classmate offers to study together",
+  "moment": "In a bright language-school classroom with a whiteboard, desks and a wall calendar: Omid, the teacher, stands at the front and taps a wall calendar where one day square is circled in red, with a stack of exam papers face down on his desk; Adam at his desk clutches his head and stares at a thick textbook; Nika at the next desk leans over and holds up her colourful notebook to share with him, smiling",
+  "show": [
+   "Omid the teacher tapping a wall calendar with one day square circled in red",
+   "stack of exam papers face down on the teacher's desk",
+   "Adam clutching his head over a thick textbook",
+   "Nika leaning over, holding out her colourful notebook to Adam",
+   "whiteboard, student desks, pencils and school bags"
+  ],
+  "hook": "the red circle on the calendar and Adam clutching his head over the thick textbook",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "writing on the whiteboard",
+   "numbers on the calendar",
+   "clock"
+  ],
+  "cast": [
+   "omid",
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "The exam is next Friday",
+    "id": "c_the_exam_is_next_friday"
+   },
+   {
+    "by": "adam",
+    "text": "I need to revise tonight",
+    "id": "c_i_need_to_revise_tonight"
+   },
+   {
+    "by": "nika",
+    "text": "Let's study together!",
+    "tr": {
+     "nl": "Laten we samen studeren!",
+     "de": "Lass uns zusammen lernen!",
+     "fr": "Révisons ensemble !",
+     "es": "¡Estudiemos juntos!",
+     "it": "Studiamo insieme!",
+     "pt": "Vamos estudar juntos!",
+     "tr": "Birlikte çalışalım!",
+     "pl": "Uczmy się razem!",
+     "uk": "Давай вчитися разом!",
+     "ar": "لندرس معًا!",
+     "fa": "بیا با هم درس بخونیم!",
+     "hi": "चलो साथ में पढ़ते हैं!",
+     "zh": "我们一起学习吧！",
+     "ja": "一緒に勉強しよう！",
+     "ko": "같이 공부하자!"
+    }
+   }
+  ],
+  "reply_show": "'the exam' is the teacher tapping the red-circled day on the calendar with the exam papers on his desk; 'revise' is Adam clutching his head over the thick textbook; 'study together' is Nika holding out her notebook to share with him"
+ },
+ "c_ill_go_over_my_notes_tonight": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a student plans an evening of reading back through her class notes",
+  "moment": "Evening in a student bedroom: Nika sits at her desk under a warm desk lamp, a dark window with the moon behind her, and runs a yellow highlighter along the lines of an open notebook full of scribbled notes; a pile of loose note pages and a mug of tea next to her; her school bag is open and the notebook has clearly just come out of it",
+  "show": [
+   "Nika at a desk under a warm lamp",
+   "open notebook full of scribbled lines being highlighted in yellow",
+   "pile of loose note pages",
+   "mug of tea",
+   "dark window with the moon",
+   "open school bag"
+  ],
+  "hook": "the yellow highlighter running over her own scribbled notes under the lamp at night",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "readable writing",
+   "clock",
+   "laptop"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_the_battery_is_at_5_percent": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a young man's phone is almost empty and his friend offers her charger",
+  "moment": "In a cosy cafe corner with a wall socket by the table: Adam holds up his phone towards Nika with a worried face; the phone screen shows only a big battery icon with a tiny red sliver; Nika, smiling, pulls a white charger cable out of her bag and holds out the plug towards the wall socket",
+  "show": [
+   "Adam holding up his phone with a worried face",
+   "phone screen with a big almost-empty battery icon in red",
+   "Nika pulling a charger cable out of her bag",
+   "wall socket next to the cafe table",
+   "two cups of coffee on the table"
+  ],
+  "hook": "the almost-empty red battery icon on the phone and the charger cable coming out of Nika's bag",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "percent sign",
+   "brand logos"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Here, use my charger!",
+  "reply_show": "Nika smiling and holding out the charger cable towards Adam and the wall socket",
+  "reply_tr": {
+   "nl": "Hier, gebruik mijn oplader!",
+   "de": "Hier, nimm mein Ladegerät!",
+   "fr": "Tiens, prends mon chargeur !",
+   "es": "¡Toma, usa mi cargador!",
+   "it": "Tieni, usa il mio caricatore!",
+   "pt": "Toma, usa o meu carregador!",
+   "tr": "Al, benim şarj aletimi kullan!",
+   "pl": "Masz, weź moją ładowarkę!",
+   "uk": "Ось, візьми мою зарядку!",
+   "ar": "تفضّل، استخدم شاحني!",
+   "fa": "بیا، از شارژر من استفاده کن!",
+   "hi": "लो, मेरा चार्जर इस्तेमाल करो!",
+   "zh": "给，用我的充电器吧！",
+   "ja": "はい、私の充電器を使って！",
+   "ko": "자, 내 충전기 써!"
+  }
+ },
+ "c_the_wifi_password_is_on_the_fridge": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a guest wants to get online and the host points to the note with the Wi-Fi password stuck on the fridge",
+  "moment": "In a family kitchen: Adam, a visitor, holds his open laptop and looks around unsure; Leila points with her whole arm at a small paper note held by a magnet on the fridge door; the note shows only a drawn Wi-Fi fan symbol and wavy scribble lines; a small Wi-Fi router sits on the kitchen counter with green lights",
+  "show": [
+   "Adam holding an open laptop, looking unsure",
+   "Leila pointing at the fridge",
+   "small paper note with a drawn Wi-Fi fan symbol and wavy scribbles, held by a magnet on the fridge door",
+   "Wi-Fi router with green lights on the counter",
+   "kitchen counter, kettle and fridge"
+  ],
+  "hook": "the little note with the Wi-Fi symbol under a magnet on the fridge door",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "readable password",
+   "brand logos"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ]
+ },
+ "c_whats_the_forecast_for_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a boy asks about tomorrow's weather, his father says it might snow and the boy cheers",
+  "moment": "Late afternoon by the living-room window with grey winter clouds outside and bare trees: Timo stands by the window looking up at his father; Sam holds his phone showing a big weather icon of a grey cloud with snowflakes and points out of the window at the heavy grey sky; a first snowflake drifts past the glass; Timo jumps with both fists in the air, a thought cloud above him showing a snowman and a sledge",
+  "show": [
+   "grey winter sky and bare trees through the window",
+   "Sam holding a phone with a snow-cloud weather icon",
+   "Sam pointing at the grey sky",
+   "Timo jumping with both fists in the air",
+   "thought cloud: snowman and a sledge",
+   "a single snowflake outside the glass"
+  ],
+  "hook": "the snow-cloud icon on the phone and the thought cloud of the snowman over the jumping boy",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "temperatures",
+   "snow already covering the ground"
+  ],
+  "cast": [
+   "timo",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "What's the forecast for tomorrow?",
+    "id": "c_whats_the_forecast_for_tomorrow"
+   },
+   {
+    "by": "sam",
+    "text": "They say it might snow",
+    "id": "c_they_say_it_might_snow"
+   },
+   {
+    "by": "timo",
+    "text": "Yay! Snow!",
+    "tr": {
+     "nl": "Joepie! Sneeuw!",
+     "de": "Juhu! Schnee!",
+     "fr": "Youpi ! De la neige !",
+     "es": "¡Bien! ¡Nieve!",
+     "it": "Evviva! La neve!",
+     "pt": "Oba! Neve!",
+     "tr": "Yaşasın! Kar!",
+     "pl": "Hura! Śnieg!",
+     "uk": "Ура! Сніг!",
+     "ar": "رائع! ثلج!",
+     "fa": "آخ‌جون! برف!",
+     "hi": "वाह! बर्फ़!",
+     "zh": "太好了！下雪了！",
+     "ja": "やった！雪だ！",
+     "ko": "야호! 눈이다!"
+    }
+   }
+  ],
+  "reply_show": "'what's the forecast' is Timo looking up at his father by the window; 'it might snow' is the snow-cloud icon on Sam's phone, the grey sky he points at and the first snowflake; 'yay, snow' is Timo jumping with fists up and the snowman thought cloud"
  }
 }
