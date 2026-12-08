@@ -15581,11 +15581,11 @@
  "c_id_like_to_transfer_some_money": {
   "kind": "scene",
   "idea": "someone sends money from her phone to another person's account",
-  "moment": "On a sofa at home Nika taps 'send' on her phone; a dotted arc of gold coins flies from her phone screen across to Mia's phone in Mia's hand, and Mia's screen lights up with a coin picture as she smiles",
+  "moment": "On a sofa at home Nika taps 'send' on her phone; a dotted arc of gold coins flies from her phone screen across to Adam's phone in Adam's hand, and Adam's screen lights up with a coin picture as he smiles",
   "show": [
    "Nika tapping her phone",
-   "dotted arc of small gold coins flying from Nika's phone to Mia's phone",
-   "Mia's phone lighting up with a coin picture",
+   "dotted arc of small gold coins flying from Nika's phone to Adam's phone",
+   "Adam's phone lighting up with a coin picture",
    "sofa at home"
   ],
   "hook": "the arc of gold coins flying from one phone to the other",
@@ -15602,7 +15602,7 @@
   ],
   "cast": [
    "nika",
-   "mia"
+   "adam"
   ]
  },
  "c_drive_safe": {
