@@ -20424,9 +20424,9 @@
   "kind": "scene",
   "cat": "CAT_EDUCATION",
   "idea": "two students in a university classroom worry about an assignment due on Friday at midnight and decide to go to the library",
-  "moment": "In a university classroom after the lesson: Nika sits at a desk with an open laptop and a tall pile of books, holding her head with a worried face and pointing at a wall calendar where the Friday column is circled in red; Adam stands beside her, pointing at a round wall clock whose hands both point straight up; Nika is already standing up, grabbing her books and nodding toward an open door that shows library shelves",
+  "moment": "In a university classroom after the lesson, exactly two people: Nika, shown ONCE, is half-standing up from her desk with an open laptop, hugging a tall pile of books to her chest with a worried face, and nodding toward an open door on the right that shows library bookshelves; on the wall behind her a calendar has one column circled in red; Adam stands next to her, turned to her, pointing up at a round wall clock whose two hands both point straight up",
   "show": [
-   "Nika with laptop and a tall pile of books",
+   "Nika (only once) half-standing at her desk with an open laptop, hugging a tall pile of books",
    "wall calendar with one column circled in red, no numbers",
    "round wall clock with both hands pointing straight up, no numbers",
    "Adam pointing at the clock",
@@ -20443,6 +20443,7 @@
    "speech bubbles",
    "question marks",
    "sound marks",
+   "a second copy of Nika, more than two people",
    "the same person twice",
    "comic panels or a before/after split",
    "numbers on the clock or calendar",
@@ -20485,7 +20486,7 @@
     }
    }
   ],
-  "reply_show": "'assignment by Friday' is Nika's laptop, books and the circled calendar column; 'midnight' is Adam pointing at the clock with both hands straight up; 'library' is Nika getting up and nodding to the door with bookshelves"
+  "reply_show": "'assignment by Friday' is Nika's laptop, books and the circled calendar column behind her; 'midnight' is Adam pointing at the clock with both hands straight up; 'library' is Nika rising from her chair and nodding to the open door with bookshelves"
  },
  "c_i_passed_by_one_mark": {
   "kind": "scene",
