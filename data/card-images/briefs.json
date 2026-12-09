@@ -18499,15 +18499,16 @@
  "c_i_spend_too_much_time_on_my_phone": {
   "kind": "scene",
   "cat": "CAT_TECH",
-  "idea": "a young woman realises she spends too much time on her phone: it is late at night and she is still scrolling while her book lies unread",
-  "moment": "In her bedroom at night, a dark window with the moon, a bed with a closed book and a cup of cold tea on the bedside table: Rona sits in bed, lit by the glow of her phone, scrolling with her thumb, eyes tired; a thought cloud above her shows the same scene in daylight, so she has been scrolling all day",
+  "idea": "a girl sitting on the sofa realises she spends too much time on her phone; her friend comes in with a football and invites her to go outside and play",
+  "moment": "In a living room on a sunny afternoon: Rona slumps on the sofa with tired eyes, her phone in her hand, a phone charger cable and an empty crisps bowl beside her; she looks at the phone with a guilty, fed-up face and lowers it; a thought cloud above her shows a big pile of phones, meaning hours and hours of scrolling; Nika stands in the open front door holding a football under her arm and points outside to a sunny green park with a goal",
   "show": [
-   "Rona in bed at night scrolling her glowing phone, tired eyes",
-   "dark window with the moon",
-   "closed book and cold cup of tea on the bedside table",
-   "thought cloud with the same scrolling in daylight"
+   "Rona on the sofa lowering her phone with a guilty, fed-up face",
+   "phone charger cable and empty crisps bowl next to her",
+   "thought cloud with many hours of scrolling (a tall stack of phones)",
+   "Nika in the open doorway holding a football, pointing outside",
+   "sunny green park with a small football goal through the door"
   ],
-  "hook": "the phone glow on her tired face in the dark room, the book left closed",
+  "hook": "Rona slumped with the phone indoors while sunshine and a football wait at the open door",
   "avoid": [
    "text",
    "letters",
@@ -18517,10 +18518,31 @@
    "speech bubbles",
    "question marks",
    "app names",
-   "brand logos"
+   "brand logos",
+   "clocks with numbers"
   ],
   "cast": [
-   "rona"
-  ]
+   "rona",
+   "nika"
+  ],
+  "reply": "Let's go outside and play!",
+  "reply_show": "Nika in the open doorway holding a football and pointing to the sunny park with a goal",
+  "reply_tr": {
+   "nl": "Kom, we gaan buiten spelen!",
+   "de": "Komm, wir spielen draußen!",
+   "fr": "Viens, on va jouer dehors !",
+   "es": "¡Vamos a jugar fuera!",
+   "it": "Andiamo a giocare fuori!",
+   "pt": "Vamos brincar lá fora!",
+   "tr": "Hadi dışarıda oynayalım!",
+   "pl": "Chodźmy pobawić się na dworze!",
+   "uk": "Ходімо гратися надворі!",
+   "ar": "هيا نلعب في الخارج!",
+   "fa": "بیا بریم بیرون بازی کنیم!",
+   "hi": "चलो बाहर खेलते हैं!",
+   "zh": "我们去外面玩吧！",
+   "ja": "外で遊ぼうよ！",
+   "ko": "밖에 나가서 놀자!"
+  }
  }
 }
