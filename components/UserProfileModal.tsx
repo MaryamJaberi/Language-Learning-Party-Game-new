@@ -90,6 +90,8 @@ export const UserProfileModal: React.FC<Props> = ({
   onOpenLeitner
 }) => {
   const [activeTab, setActiveTab] = useState<ProfileTab>(initialTab);
+  const [avatarFailed, setAvatarFailed] = useState(false);
+  useEffect(() => { setAvatarFailed(false); }, [currentUser?.photoURL]);
   const [leitnerState, setLeitnerState] = useState(getLeitnerState());
   const [records, setRecords] = useState<PersonalRecords>(getPersonalRecords());
   const [leaderboard, setLeaderboard] = useState<LeaderboardEntry[]>([]);
@@ -351,10 +353,11 @@ export const UserProfileModal: React.FC<Props> = ({
         <div className="bg-[var(--panel)] px-4 sm:px-5 pt-4 pb-3 border-b border-[var(--line)] shrink-0">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-3 min-w-0">
-              {currentUser?.photoURL ? (
+              {currentUser?.photoURL && !avatarFailed ? (
                 <img 
                   src={currentUser.photoURL} 
                   alt="Avatar" 
+                  onError={() => setAvatarFailed(true)}
                   className="w-11 h-11 rounded-full border border-[var(--line)] shadow-xs object-cover shrink-0" 
                   referrerPolicy="no-referrer"
                 />

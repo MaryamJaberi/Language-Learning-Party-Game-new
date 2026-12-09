@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { fetchContentJSON, getContentBaseUrl } from '../contentStore';
 import CardScene from './CardScene';
 import { loadScene } from '../src/visual/sceneStore';
+import { ResilientImg } from '../src/visual/ArtImage';
 
 /**
  * تصویر کارت. تصویرها بر اساس conceptId نام‌گذاری شده‌اند، پس یک تصویر برای همهٔ زبان‌های یک کارت کار می‌کند.
@@ -94,6 +95,7 @@ async function resolveConceptId(card: CardLike, manifest: Manifest): Promise<str
 
 export default function CardImage({ card, className = '' }: { card?: CardLike | null; className?: string }) {
   const [src, setSrc] = useState<string | null>(null);
+  const [resolvedCid, setResolvedCid] = useState<string | undefined>(undefined);
   const [ratio, setRatio] = useState('3 / 4');
   const [hasScene, setHasScene] = useState<boolean | null>(null);
   const [failed, setFailed] = useState(false);
@@ -105,6 +107,7 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
   useEffect(() => {
     let alive = true;
     setSrc(null);
+    setResolvedCid(undefined);
     setFailed(false);
     setHasScene(null);
     setDialogue(null);
@@ -113,7 +116,15 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
       .then(async (m) => {
         const cid = sceneKey && m[sceneKey] ? sceneKey : await resolveConceptId(card, m);
         if (!alive) return;
-        if (cid) { const e = m[cid]; if (e.dialogue) setDialogue({ lines: e.dialogue, own: cid }); setRatio(e.w && e.h ? `${e.w} / ${e.h}` : '3 / 4'); setSrc(getContentBaseUrl() + 'data/card-images/' + e.file); setHasScene(false); return; }
+        if (cid) {
+          const e = m[cid];
+          setResolvedCid(cid);
+          if (e.dialogue) setDialogue({ lines: e.dialogue, own: cid });
+          setRatio(e.w && e.h ? `${e.w} / ${e.h}` : '3 / 4');
+          setSrc(getContentBaseUrl() + 'data/card-images/' + e.file);
+          setHasScene(false);
+          return;
+        }
         const ok = sceneKey ? await loadScene(sceneKey).then((x) => !!x && !('none' in x)).catch(() => false) : false;
         if (alive) setHasScene(ok);
       })
@@ -124,17 +135,18 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
 
-  if (hasScene && !src) return <CardScene sceneKey={sceneKey} className={className} />;
-  if (failed && sceneKey) return <CardScene sceneKey={sceneKey} className={className} />;
+  const fallbackKey = sceneKey || resolvedCid;
+  if (hasScene && !src) return <CardScene sceneKey={fallbackKey} className={className} />;
+  if (failed && fallbackKey) return <CardScene sceneKey={fallbackKey} className={className} />;
   if (!src || failed) return null;
   const img = (
-    <img
+    <ResilientImg
       src={src}
       alt=""
       aria-hidden="true"
       loading="lazy"
       decoding="async"
-      onError={() => setFailed(true)}
+      onFail={() => setFailed(true)}
       className={`card-image block mx-auto rounded-2xl border border-[var(--line)] object-cover shadow-xs ${className}`}
       style={{ aspectRatio: ratio, maxHeight: '28vh', width: 'auto', maxWidth: '100%' }}
     />
