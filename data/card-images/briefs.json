@@ -20992,7 +20992,7 @@
   "kind": "scene",
   "cat": "CAT_FOOD",
   "idea": "a sleepy man in the kitchen would like a coffee; his wife makes one and asks about milk and sugar; he wants just milk",
-  "moment": "In a home kitchen in the morning: Omid, in his blue polo with sleepy half-closed eyes, leans on the counter and looks longingly at the coffee machine; Zara stands at the machine as fresh coffee pours into a mug, holding a milk carton in one hand and a sugar bowl in the other, offering both; Omid points at the milk carton",
+  "moment": "In a home kitchen in the morning: on the right a coffee machine pours fresh coffee into a mug; Zara stands in the middle facing Omid, holding out a white milk carton in her left hand and a small sugar bowl with a spoon in her right hand; Omid stands on the left in his blue polo, yawning with sleepy half-closed eyes, his arm stretched out so his index finger clearly touches the milk carton while he shakes his head at the sugar bowl",
   "show": [
    "coffee machine pouring coffee into a mug",
    "Zara holding a milk carton and a sugar bowl",
@@ -21000,7 +21000,7 @@
    "kitchen counter with a kettle, a bread board and a fruit bowl",
    "cupboards and a window with morning sun"
   ],
-  "hook": "Omid pointing at the milk carton, not the sugar bowl",
+  "hook": "Omid's finger touching the milk carton while the sugar bowl stays untouched",
   "avoid": [
    "text",
    "letters",
