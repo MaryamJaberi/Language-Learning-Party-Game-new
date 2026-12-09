@@ -19473,5 +19473,451 @@
    }
   ],
   "reply_show": "'hot' is Omid sweating and fanning himself by the radiator; 'cold' is Zara shivering under the blanket with her tea"
+ },
+ "c_is_this_the_right_platform": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a train station a young man with a suitcase asks a student if this is the right platform; she points to the departure board where the platform icon has changed, and he hurries off thanking her",
+  "moment": "On a Dutch train platform: Adam with a rolling suitcase and a paper ticket in his hand looks unsure and turns to Nika, who points up at a departure screen showing a train icon with a big curved arrow pointing to the other platform across the tracks; a yellow train waits on the OTHER platform; Adam already takes a step towards the stairs, waving thanks",
+  "show": [
+   "Adam with a rolling suitcase and a ticket, unsure",
+   "Nika pointing at the departure screen",
+   "departure screen with a train icon and a curved arrow, no writing",
+   "a yellow train waiting at the other platform",
+   "platform edge with a yellow line",
+   "stairs to the underpass",
+   "bench"
+  ],
+  "hook": "the curved arrow on the screen pointing to the train on the other platform",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "platform numbers",
+   "clock with numbers"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Is this the right platform?",
+    "id": "c_is_this_the_right_platform"
+   },
+   {
+    "by": "nika",
+    "text": "No, the platform has changed.",
+    "id": "c_the_platform_has_changed"
+   },
+   {
+    "by": "adam",
+    "text": "Oh no! Thank you!",
+    "tr": {
+     "nl": "O nee! Dank je!",
+     "de": "Oh nein! Danke!",
+     "fr": "Oh non ! Merci !",
+     "es": "¡Oh, no! ¡Gracias!",
+     "it": "Oh no! Grazie!",
+     "pt": "Ah, não! Obrigado!",
+     "tr": "Eyvah! Teşekkürler!",
+     "pl": "O nie! Dziękuję!",
+     "uk": "Ой, ні! Дякую!",
+     "ar": "يا إلهي! شكرًا!",
+     "fa": "وای نه! مرسی!",
+     "hi": "अरे नहीं! धन्यवाद!",
+     "zh": "哎呀！谢谢！",
+     "ja": "えっ！ありがとう！",
+     "ko": "아이고! 고마워요!"
+    }
+   }
+  ],
+  "reply_show": "'is this the right platform' is Adam showing his ticket with an unsure face; 'the platform has changed' is Nika pointing at the arrow on the screen towards the train on the other side; 'oh no, thank you' is Adam hurrying towards the stairs, waving"
+ },
+ "c_how_often_does_the_bus_run": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a bus stop a teenager asks an older man how often the bus comes; he answers that it comes very often and points: the next bus is already coming",
+  "moment": "At a city bus stop with a glass shelter: Rona with a sports bag looks at the empty road and asks Omid, who sits on the bench; Omid smiles and points down the road where a blue city bus is just coming round the corner, and the bus stop pole shows a simple bus icon",
+  "show": [
+   "Rona with a sports bag asking, looking down the road",
+   "Omid on the bench pointing down the road",
+   "blue city bus coming round the corner",
+   "glass bus shelter",
+   "bus stop pole with a bus icon",
+   "bicycle rack"
+  ],
+  "hook": "the bus already appearing at the corner while Omid points",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "timetable",
+   "route numbers on the bus",
+   "clock"
+  ],
+  "cast": [
+   "rona",
+   "omid"
+  ],
+  "reply": "Every ten minutes. Look, here it comes!",
+  "reply_show": "Omid points cheerfully at the blue bus just coming round the corner",
+  "reply_tr": {
+   "nl": "Elke tien minuten. Kijk, daar komt hij!",
+   "de": "Alle zehn Minuten. Schau, da kommt er!",
+   "fr": "Toutes les dix minutes. Regarde, le voilà !",
+   "es": "Cada diez minutos. ¡Mira, ahí viene!",
+   "it": "Ogni dieci minuti. Guarda, eccolo!",
+   "pt": "A cada dez minutos. Olha, lá vem ele!",
+   "tr": "On dakikada bir. Bak, geliyor!",
+   "pl": "Co dziesięć minut. Patrz, już jedzie!",
+   "uk": "Кожні десять хвилин. Дивись, ось він їде!",
+   "ar": "كل عشر دقائق. انظري، ها هو قادم!",
+   "fa": "هر ده دقیقه. ببین، داره میاد!",
+   "hi": "हर दस मिनट में। देखो, वह आ रही है!",
+   "zh": "每十分钟一班。看，来了！",
+   "ja": "十分ごとだよ。ほら、来た！",
+   "ko": "십 분마다요. 봐요, 저기 와요!"
+  }
+ },
+ "c_i_skipped_lunch_so_im_starving": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a hungry boy comes into the kitchen saying he skipped lunch and is starving; his mother, cooking, hands him an apple because dinner is almost ready",
+  "moment": "In the family kitchen: Timo drops his school bag by the door, holds his tummy and leans on the counter with a droopy hungry face; his untouched lunch box sits open on the counter, still full with a sandwich; Leila at the stove stirs a big pot of soup and hands him a red apple with a warm smile",
+  "show": [
+   "Timo holding his tummy, hungry",
+   "the open lunch box still full with a sandwich",
+   "Leila stirring a pot on the stove",
+   "Leila handing a red apple",
+   "school bag on the floor",
+   "fruit bowl",
+   "kitchen table with plates"
+  ],
+  "hook": "the still-full lunch box next to the hungry boy",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "clock"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "Dinner is almost ready. Have an apple!",
+  "reply_show": "Leila stirs the steaming pot and hands Timo a red apple",
+  "reply_tr": {
+   "nl": "Het eten is bijna klaar. Neem een appel!",
+   "de": "Das Essen ist fast fertig. Nimm einen Apfel!",
+   "fr": "Le dîner est presque prêt. Prends une pomme !",
+   "es": "La cena está casi lista. ¡Toma una manzana!",
+   "it": "La cena è quasi pronta. Prendi una mela!",
+   "pt": "O jantar está quase pronto. Pegue uma maçã!",
+   "tr": "Yemek neredeyse hazır. Bir elma al!",
+   "pl": "Obiad jest prawie gotowy. Weź jabłko!",
+   "uk": "Вечеря майже готова. Візьми яблуко!",
+   "ar": "العشاء جاهز تقريبًا. خذ تفاحة!",
+   "fa": "شام تقریباً آماده‌ست. یه سیب بخور!",
+   "hi": "खाना लगभग तैयार है। एक सेब ले लो!",
+   "zh": "晚饭快好了。吃个苹果吧！",
+   "ja": "晩ごはんはもうすぐだよ。りんごを食べて！",
+   "ko": "저녁 거의 다 됐어. 사과 먹어!"
+  }
+ },
+ "c_ill_pick_up_some_milk_on_the_way_back": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a man leaving the house says he will buy milk on his way back; his wife, holding the empty milk carton at the open fridge, adds: and some bread",
+  "moment": "In the kitchen by the front door: Sam in his coat with a cloth shopping bag over his shoulder and keys in hand turns back towards Leila; Leila stands at the open fridge holding up an empty milk carton upside down and points at an empty bread basket on the table",
+  "show": [
+   "Sam in a coat with keys and a cloth shopping bag",
+   "Leila holding an empty milk carton upside down",
+   "open fridge with almost empty shelves",
+   "empty bread basket",
+   "kitchen table",
+   "coat hooks by the door"
+  ],
+  "hook": "the upside-down empty milk carton next to the empty bread basket",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "brand labels on the carton"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Great! And some bread, please.",
+  "reply_show": "Leila holds up the empty milk carton and points at the empty bread basket",
+  "reply_tr": {
+   "nl": "Top! En ook wat brood, alsjeblieft.",
+   "de": "Super! Und etwas Brot, bitte.",
+   "fr": "Super ! Et du pain, s'il te plaît.",
+   "es": "¡Genial! Y un poco de pan, por favor.",
+   "it": "Ottimo! E anche del pane, per favore.",
+   "pt": "Ótimo! E um pouco de pão, por favor.",
+   "tr": "Harika! Biraz da ekmek, lütfen.",
+   "pl": "Super! I trochę chleba, proszę.",
+   "uk": "Чудово! І трохи хліба, будь ласка.",
+   "ar": "رائع! وبعض الخبز من فضلك.",
+   "fa": "عالیه! یه کم نون هم بگیر لطفاً.",
+   "hi": "बढ़िया! और थोड़ी ब्रेड भी, प्लीज़।",
+   "zh": "太好了！再买点面包吧。",
+   "ja": "いいね！パンもお願い。",
+   "ko": "좋아! 빵도 좀 사 와 줘."
+  }
+ },
+ "c_did_you_watch_the_match": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "two football fans meet the morning after a match; one asks if the other watched it, the other says the team played well, and they cheer about the goal",
+  "moment": "Outside a football club canteen by the pitch on a sunny morning: Omid in a team scarf holds up a football and asks Sam, who wears the same team scarf; Sam answers with a thumbs-up and both raise their arms in a joyful goal celebration; behind them a green pitch with a goal and a net bulging with a ball",
+  "show": [
+   "Omid with a team scarf holding a football",
+   "Sam with the same team scarf, thumbs up",
+   "both cheering with raised arms",
+   "football pitch with a goal",
+   "net bulging with a ball",
+   "club bench"
+  ],
+  "hook": "matching team scarves and the ball in the bulging net behind them",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "scoreboard",
+   "shirt numbers"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "Did you watch the match?",
+    "id": "c_did_you_watch_the_match"
+   },
+   {
+    "by": "sam",
+    "text": "Yes! The team played well today.",
+    "id": "c_the_team_played_well_today"
+   },
+   {
+    "by": "omid",
+    "text": "What a goal!",
+    "tr": {
+     "nl": "Wat een doelpunt!",
+     "de": "Was für ein Tor!",
+     "fr": "Quel but !",
+     "es": "¡Qué golazo!",
+     "it": "Che gol!",
+     "pt": "Que golaço!",
+     "tr": "Ne gol ama!",
+     "pl": "Co za gol!",
+     "uk": "Який гол!",
+     "ar": "يا له من هدف!",
+     "fa": "عجب گلی بود!",
+     "hi": "क्या गोल था!",
+     "zh": "多漂亮的进球！",
+     "ja": "すごいゴールだったね！",
+     "ko": "골 진짜 멋졌어!"
+    }
+   }
+  ],
+  "reply_show": "'did you watch the match' is Omid holding up the football with a curious smile; 'the team played well' is Sam's thumbs-up and matching scarf; 'what a goal' is both cheering towards the ball in the net"
+ },
+ "c_i_used_to_play_football": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a grandfather shows his grandson an old photo of himself as a young football player; the boy, holding a ball, asks him to play together",
+  "moment": "In the grandparents' living room: Yusuf sits in an armchair holding an old faded photo album open on a photo of a young man in a football kit kicking a ball; Timo stands beside him holding a football under his arm, eyes wide, pointing towards the garden door; Rosa smiles from the sofa with knitting",
+  "show": [
+   "Yusuf holding an open photo album",
+   "faded photo of a young footballer in the album",
+   "Timo with a football under his arm",
+   "garden door open to a small lawn",
+   "Rosa knitting on the sofa",
+   "armchair",
+   "old trophy on a shelf without writing"
+  ],
+  "hook": "the faded photo of young Yusuf kicking a ball next to Timo's real ball",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "writing on the trophy",
+   "shirt numbers"
+  ],
+  "cast": [
+   "yusuf",
+   "timo",
+   "rosa"
+  ],
+  "reply": "Really? Let's play together!",
+  "reply_show": "Timo holds up his football and points excitedly at the open garden door",
+  "reply_tr": {
+   "nl": "Echt? Laten we samen spelen!",
+   "de": "Wirklich? Lass uns zusammen spielen!",
+   "fr": "C'est vrai ? Jouons ensemble !",
+   "es": "¿De verdad? ¡Juguemos juntos!",
+   "it": "Davvero? Giochiamo insieme!",
+   "pt": "Sério? Vamos jogar juntos!",
+   "tr": "Gerçekten mi? Hadi birlikte oynayalım!",
+   "pl": "Naprawdę? Zagrajmy razem!",
+   "uk": "Справді? Пограймо разом!",
+   "ar": "حقًا؟ هيا نلعب معًا!",
+   "fa": "واقعاً؟ بیا با هم بازی کنیم!",
+   "hi": "सच में? चलो साथ खेलते हैं!",
+   "zh": "真的吗？我们一起踢吧！",
+   "ja": "ほんと？いっしょにやろう！",
+   "ko": "정말요? 같이 해요!"
+  }
+ },
+ "c_i_work_from_home_on_fridays": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a woman works at home on a relaxed Friday: laptop on the kitchen table, slippers, the cat beside her",
+  "moment": "At a sunny kitchen table at home: Zara in a cosy cardigan and fluffy slippers types on a laptop with a mug of tea, relaxed at home instead of at the office; Pepper the orange cat sleeps next to the laptop; on the wall a simple weekly row of five boxes where the last box has a little house drawing while the other four show a small office building drawing; her work bag hangs unused on the hook",
+  "show": [
+   "Zara working on a laptop at the kitchen table",
+   "fluffy slippers",
+   "mug of tea",
+   "Pepper the orange cat next to the laptop",
+   "week chart: four office-building pictures and a house picture in the last box",
+   "work bag hanging on a hook"
+  ],
+  "hook": "the week chart where only the last day shows a house instead of an office",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "writing on the chart",
+   "screen content"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_the_app_keeps_crashing": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a mother is annoyed that an app keeps crashing; her son asks if she updated it, and she realises she needs to update the app",
+  "moment": "On the sofa at home: Leila holds up her phone with a frustrated face, the screen showing a simple sad broken-app icon; Timo leans over from beside her and taps the phone, showing her a round circular update arrow icon; Leila's face changes to 'aha' with a raised finger",
+  "show": [
+   "Leila holding her phone, frustrated",
+   "phone screen with a broken app icon",
+   "Timo tapping the phone, pointing at a circular update arrow icon",
+   "Leila's 'aha' raised finger",
+   "sofa with cushions",
+   "coffee table"
+  ],
+  "hook": "the circular update arrow Timo points at on the phone",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "readable screen text"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "The app keeps crashing.",
+    "id": "c_the_app_keeps_crashing"
+   },
+   {
+    "by": "timo",
+    "text": "Did you update it?",
+    "tr": {
+     "nl": "Heb je hem geüpdatet?",
+     "de": "Hast du sie aktualisiert?",
+     "fr": "Tu l'as mise à jour ?",
+     "es": "¿La actualizaste?",
+     "it": "L'hai aggiornata?",
+     "pt": "Você atualizou?",
+     "tr": "Güncelledin mi?",
+     "pl": "Zaktualizowałaś ją?",
+     "uk": "Ти її оновила?",
+     "ar": "هل حدّثتِه؟",
+     "fa": "آپدیتش کردی؟",
+     "hi": "क्या आपने उसे अपडेट किया?",
+     "zh": "你更新了吗？",
+     "ja": "アップデートした？",
+     "ko": "업데이트했어요?"
+    }
+   },
+   {
+    "by": "leila",
+    "text": "Oh! I need to update the app.",
+    "id": "c_i_need_to_update_the_app"
+   }
+  ],
+  "reply_show": "'keeps crashing' is Leila's frustrated face and the broken-app icon; 'did you update it' is Timo pointing at the circular update arrow; 'I need to update the app' is Leila's 'aha' raised finger"
+ },
+ "c_the_train_is_packed": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a train carriage is completely full of people; a girl is squeezed between standing passengers",
+  "moment": "Inside a crowded Dutch train carriage: every seat is taken and the aisle is full of standing people holding the overhead rails; Rona with a backpack is squeezed in the middle, holding a rail with one hand, cheeks puffed, eyebrows raised; bikes and suitcases crowd the doorway",
+  "show": [
+   "Rona squeezed in the middle, holding a rail",
+   "all seats taken",
+   "many standing passengers holding rails",
+   "backpacks and suitcases",
+   "train windows with passing fields"
+  ],
+  "hook": "Rona squeezed shoulder to shoulder with no free space anywhere",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "signs on the train"
+  ],
+  "cast": [
+   "rona"
+  ]
  }
 }
