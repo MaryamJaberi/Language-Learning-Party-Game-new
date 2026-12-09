@@ -22189,14 +22189,15 @@
  "c_its_boiling_today": {
   "kind": "scene",
   "cat": "CAT_NATURE",
-  "idea": "on a very hot summer day a woman in a park feels the heat strongly",
-  "moment": "In a sunny park at midday under a blazing sun: Zara sits on a bench fanning herself with a straw hat, sweat drops on her forehead and red cheeks; her ice cream cone melts and drips onto her hand; Biscuit the golden dog lies flat in the shade under the bench panting with his tongue out; the grass is dry and yellow",
+  "idea": "on a very hot summer day a woman in a park says how hot it is and her husband brings her a cold drink",
+  "moment": "In a sunny park at midday under a blazing sun: Zara sits on a bench fanning herself with a straw hat, sweat drops on her forehead and red cheeks, her ice cream cone melting and dripping onto her hand; Omid walks up from a small kiosk holding out a cold bottle of water with drops on it toward her, smiling; Biscuit the golden dog lies flat in the shade under the bench panting",
   "show": [
    "big blazing sun in a clear sky",
    "Zara fanning herself with a straw hat, sweating",
    "melting ice cream dripping on her hand",
+   "Omid holding out an ice-cold bottle of water to Zara",
    "Biscuit panting in the shade under the bench",
-   "dry yellow grass, a tree and a water fountain"
+   "dry yellow grass, a tree and a small ice cream kiosk with no writing"
   ],
   "hook": "the ice cream melting and dripping in the heat",
   "avoid": [
@@ -22213,7 +22214,27 @@
    "thermometer numbers"
   ],
   "cast": [
-   "zara"
-  ]
+   "zara",
+   "omid"
+  ],
+  "reply": "Here, have some cold water!",
+  "reply_show": "Omid holds out an ice-cold bottle of water with cold drops on it to Zara",
+  "reply_tr": {
+   "nl": "Hier, neem wat koud water!",
+   "de": "Hier, trink etwas kaltes Wasser!",
+   "fr": "Tiens, bois un peu d'eau fraîche !",
+   "es": "¡Toma, bebe un poco de agua fría!",
+   "it": "Tieni, bevi un po' d'acqua fresca!",
+   "pt": "Toma, bebe um pouco de água gelada!",
+   "tr": "Al, biraz soğuk su iç!",
+   "pl": "Proszę, napij się zimnej wody!",
+   "uk": "Ось, випий холодної води!",
+   "ar": "تفضلي، اشربي بعض الماء البارد!",
+   "fa": "بیا، یه کم آب خنک بخور!",
+   "hi": "लो, थोड़ा ठंडा पानी पियो!",
+   "zh": "给，喝点凉水吧！",
+   "ja": "はい、冷たい水を飲んで！",
+   "ko": "자, 시원한 물 좀 마셔!"
+  }
  }
 }
