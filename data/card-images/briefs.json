@@ -21287,14 +21287,15 @@
  "c_ill_vacuum_after_lunch": {
   "kind": "scene",
   "cat": "CAT_EVERYDAY",
-  "idea": "a father eating lunch looks at crumbs on the floor; the vacuum cleaner stands ready for after lunch",
-  "moment": "At a dining table at home: Sam eats a sandwich at the table and points with his thumb at the vacuum cleaner standing ready next to the table; crumbs lie on the floor under his chair; Biscuit the golden dog sniffs the crumbs",
+  "idea": "a father eating lunch sees crumbs on the floor and promises to vacuum after lunch; his wife is happy with that",
+  "moment": "At a dining table at home: Sam sits eating a sandwich and points with his thumb at the vacuum cleaner standing ready next to the table; crumbs lie on the floor under his chair; Biscuit the golden dog sniffs the crumbs; Leila sits across the table with her salad, smiling at Sam and giving a thumbs-up",
   "show": [
    "Sam eating a sandwich at the table",
    "vacuum cleaner standing beside the table",
    "crumbs on the floor",
    "Biscuit the golden dog sniffing crumbs",
-   "plate, glass of water and a bowl of salad on the table"
+   "plate, glass of water and a bowl of salad on the table",
+   "Leila across the table smiling with a thumbs-up"
   ],
   "hook": "the vacuum cleaner waiting next to Sam's half-eaten sandwich",
   "avoid": [
@@ -21311,7 +21312,27 @@
   ],
   "cast": [
    "sam",
-   "biscuit"
-  ]
+   "biscuit",
+   "leila"
+  ],
+  "reply": "Great, thank you!",
+  "reply_show": "'I'll vacuum after lunch' is Sam's half-eaten sandwich and his thumb pointing at the waiting vacuum cleaner above the crumbs; 'great, thank you' is Leila's smile and thumbs-up toward Sam",
+  "reply_tr": {
+   "nl": "Super, dank je!",
+   "de": "Super, danke!",
+   "fr": "Super, merci !",
+   "es": "¡Genial, gracias!",
+   "it": "Ottimo, grazie!",
+   "pt": "Ótimo, obrigada!",
+   "tr": "Harika, teşekkürler!",
+   "pl": "Super, dziękuję!",
+   "uk": "Чудово, дякую!",
+   "ar": "رائع، شكرًا!",
+   "fa": "عالیه، مرسی!",
+   "hi": "बढ़िया, धन्यवाद!",
+   "zh": "太好了，谢谢！",
+   "ja": "いいね、ありがとう！",
+   "ko": "좋아, 고마워!"
+  }
  }
 }
