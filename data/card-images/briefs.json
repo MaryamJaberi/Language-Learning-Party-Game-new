@@ -20869,5 +20869,470 @@
   "cast": [
    "sam"
   ]
+ },
+ "c_i_didnt_get_the_email": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a man tells his colleague the email never arrived; she promises to send the details by email and he gives a thumbs-up",
+  "moment": "In a bright open office: Sam sits at his desk in front of a laptop whose screen shows an empty inbox (just a plain white panel with one closed envelope icon crossed out); he turns to Leila with open palms and a puzzled face; Leila, standing by the next desk, holds her own laptop and taps it with one finger while nodding, a small paper-plane envelope icon flying from her laptop toward his",
+  "show": [
+   "Sam at his office desk with a laptop showing an empty inbox panel",
+   "Leila standing with an open laptop, tapping it",
+   "a small paper-plane envelope flying from her laptop to his",
+   "office desk with a mug, a desk lamp and a stack of folders",
+   "a printer and a potted plant in the background",
+   "office chairs and a window with city view"
+  ],
+  "hook": "the paper-plane envelope flying from Leila's laptop to Sam's empty inbox",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on screens",
+   "email addresses"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I didn't get the email.",
+    "id": "c_i_didnt_get_the_email"
+   },
+   {
+    "by": "leila",
+    "text": "I'll send you the details by email.",
+    "id": "c_ill_send_you_the_details_by_email"
+   },
+   {
+    "by": "sam",
+    "text": "Got it, thanks!",
+    "tr": {
+     "nl": "Ik heb hem, bedankt!",
+     "de": "Hab sie, danke!",
+     "fr": "Je l'ai, merci !",
+     "es": "¡Ya lo tengo, gracias!",
+     "it": "Ricevuta, grazie!",
+     "pt": "Recebi, obrigado!",
+     "tr": "Geldi, teşekkürler!",
+     "pl": "Mam, dzięki!",
+     "uk": "Отримав, дякую!",
+     "ar": "وصلني، شكرًا!",
+     "fa": "رسید، ممنون!",
+     "hi": "मिल गया, धन्यवाद!",
+     "zh": "收到了，谢谢！",
+     "ja": "届いた、ありがとう！",
+     "ko": "받았어요, 고마워요!"
+    }
+   }
+  ],
+  "reply_show": "'didn't get the email' is Sam's empty inbox and his open palms; 'I'll send the details' is Leila tapping her laptop with the envelope flying toward him; 'got it' is Sam's thumbs-up as the envelope lands"
+ },
+ "c_good_luck_with_the_presentation": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "before a work presentation a colleague wishes a nervous man good luck; he answers that he is a bit nervous",
+  "moment": "In an office meeting room doorway: Adam holds a laptop and a clicker, with a small bead of sweat and a tight nervous smile; behind him a projector screen shows only a simple bar chart picture and people sit at a long table; Nika, in the corridor, gives him two thumbs-up with crossed fingers on one hand and a big encouraging smile",
+  "show": [
+   "Adam with a laptop and a presentation clicker, nervous smile",
+   "Nika giving thumbs-up with crossed fingers",
+   "meeting room with a long table, chairs and a projector screen showing a simple bar chart",
+   "colleagues sitting at the table waiting",
+   "a water jug and glasses on the table"
+  ],
+  "hook": "Nika's crossed fingers next to the waiting projector screen",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the screen",
+   "numbers on the chart"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Thanks! I'm a bit nervous.",
+  "reply_show": "Adam's tight nervous smile and the bead of sweat as he grips the laptop",
+  "reply_tr": {
+   "nl": "Bedankt! Ik ben een beetje zenuwachtig.",
+   "de": "Danke! Ich bin ein bisschen nervös.",
+   "fr": "Merci ! Je suis un peu nerveux.",
+   "es": "¡Gracias! Estoy un poco nervioso.",
+   "it": "Grazie! Sono un po' nervoso.",
+   "pt": "Obrigado! Estou um pouco nervoso.",
+   "tr": "Teşekkürler! Biraz gerginim.",
+   "pl": "Dzięki! Trochę się denerwuję.",
+   "uk": "Дякую! Я трохи нервую.",
+   "ar": "شكرًا! أنا متوتر قليلًا.",
+   "fa": "ممنون! یه کم استرس دارم.",
+   "hi": "धन्यवाद! मैं थोड़ा घबराया हुआ हूँ।",
+   "zh": "谢谢！我有点紧张。",
+   "ja": "ありがとう！ちょっと緊張してる。",
+   "ko": "고마워요! 좀 긴장돼요."
+  }
+ },
+ "c_i_wouldnt_say_no_to_a_coffee": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a sleepy man in the kitchen would like a coffee; his wife makes one and asks about milk and sugar; he wants just milk",
+  "moment": "In a home kitchen in the morning: on the right a coffee machine pours fresh coffee into a mug; Zara stands in the middle facing Omid, holding out a white milk carton in her left hand and a small sugar bowl with a spoon in her right hand; Omid stands on the left in his blue polo, yawning with sleepy half-closed eyes, his arm stretched out so his index finger clearly touches the milk carton while he shakes his head at the sugar bowl",
+  "show": [
+   "coffee machine pouring coffee into a mug",
+   "Zara holding a milk carton and a sugar bowl",
+   "Omid sleepy, pointing at the milk carton",
+   "kitchen counter with a kettle, a bread board and a fruit bowl",
+   "cupboards and a window with morning sun"
+  ],
+  "hook": "Omid's finger touching the milk carton while the sugar bowl stays untouched",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "brand names on the carton"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "I wouldn't say no to a coffee.",
+    "id": "c_i_wouldnt_say_no_to_a_coffee"
+   },
+   {
+    "by": "zara",
+    "text": "Milk and sugar?",
+    "tr": {
+     "nl": "Melk en suiker?",
+     "de": "Milch und Zucker?",
+     "fr": "Lait et sucre ?",
+     "es": "¿Leche y azúcar?",
+     "it": "Latte e zucchero?",
+     "pt": "Leite e açúcar?",
+     "tr": "Süt ve şeker?",
+     "pl": "Mleko i cukier?",
+     "uk": "Молоко і цукор?",
+     "ar": "حليب وسكر؟",
+     "fa": "شیر و شکر؟",
+     "hi": "दूध और चीनी?",
+     "zh": "加牛奶和糖吗？",
+     "ja": "ミルクと砂糖は？",
+     "ko": "우유랑 설탕?"
+    }
+   },
+   {
+    "by": "omid",
+    "text": "Just milk, please.",
+    "tr": {
+     "nl": "Alleen melk, graag.",
+     "de": "Nur Milch, bitte.",
+     "fr": "Juste du lait, s'il te plaît.",
+     "es": "Solo leche, por favor.",
+     "it": "Solo latte, per favore.",
+     "pt": "Só leite, por favor.",
+     "tr": "Sadece süt, lütfen.",
+     "pl": "Tylko mleko, proszę.",
+     "uk": "Лише молоко, будь ласка.",
+     "ar": "حليب فقط، من فضلك.",
+     "fa": "فقط شیر، لطفاً.",
+     "hi": "बस दूध, प्लीज़।",
+     "zh": "只要牛奶，谢谢。",
+     "ja": "ミルクだけお願い。",
+     "ko": "우유만 주세요."
+    }
+   }
+  ],
+  "reply_show": "'wouldn't say no to a coffee' is sleepy Omid looking at the coffee machine; 'milk and sugar?' is Zara offering the carton and the sugar bowl; 'just milk' is Omid pointing only at the milk carton"
+ },
+ "c_i_try_to_eat_healthy": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a girl at the open fridge takes an apple instead of the chocolate cake; her big brother happily takes the cake",
+  "moment": "In a family kitchen: the fridge door is open; Mia holds a shiny red apple and pushes a plate of chocolate cake away with her other hand; Timo, next to her, grins and reaches with both hands for the cake",
+  "show": [
+   "open fridge with vegetables, milk, yogurt and a chocolate cake on a plate",
+   "Mia holding a red apple, pushing the cake away",
+   "Timo grinning and reaching for the cake",
+   "fruit bowl on the counter",
+   "kitchen table and chairs"
+  ],
+  "hook": "Mia choosing the apple while pushing the cake toward Timo",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "brand names"
+  ],
+  "cast": [
+   "mia",
+   "timo"
+  ],
+  "reply": "More cake for me, then!",
+  "reply_show": "Timo grinning and grabbing the plate of cake with both hands",
+  "reply_tr": {
+   "nl": "Meer taart voor mij dan!",
+   "de": "Dann mehr Kuchen für mich!",
+   "fr": "Plus de gâteau pour moi, alors !",
+   "es": "¡Entonces más tarta para mí!",
+   "it": "Allora più torta per me!",
+   "pt": "Então mais bolo para mim!",
+   "tr": "O zaman bana daha çok pasta!",
+   "pl": "To więcej ciasta dla mnie!",
+   "uk": "Тоді більше торта мені!",
+   "ar": "إذن كعك أكثر لي!",
+   "fa": "پس کیک بیشتر برای من!",
+   "hi": "तो मेरे लिए और केक!",
+   "zh": "那我多吃点蛋糕！",
+   "ja": "じゃあケーキはもっと僕に！",
+   "ko": "그럼 케이크는 내가 더!"
+  }
+ },
+ "c_if_it_rains_well_stay_in": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "grandparents planned a walk; dark clouds come and it starts raining, so they stay in and play cards",
+  "moment": "In a cosy living room by a big window, ONLY two elderly people, both standing: outside, dark grey clouds and raindrops on the glass over a park with trees; Rosa stands on the left by the window wearing her coat, holding a closed umbrella, looking out at the rain with a small disappointed face; Yusuf stands on the right next to her, his left arm stretched out pointing at the raindrops on the window, his right hand holding up a fan of playing cards toward Rosa, grinning",
+  "show": [
+   "big window with raindrops and dark clouds over a park",
+   "Rosa holding a coat and a closed umbrella",
+   "Yusuf pointing at the rain and holding playing cards",
+   "sofa, a small table with two cups of tea",
+   "a rug and a lamp",
+   "Pepper the orange cat curled on the sofa"
+  ],
+  "hook": "Yusuf's playing cards held up next to the rainy window",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "numbers or letters on the cards",
+   "a child or any third person",
+   "anyone sitting"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf",
+   "pepper"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "If it rains, we'll stay in.",
+    "id": "c_if_it_rains_well_stay_in"
+   },
+   {
+    "by": "yusuf",
+    "text": "Look! It's raining.",
+    "tr": {
+     "nl": "Kijk! Het regent.",
+     "de": "Schau! Es regnet.",
+     "fr": "Regarde ! Il pleut.",
+     "es": "¡Mira! Está lloviendo.",
+     "it": "Guarda! Piove.",
+     "pt": "Olha! Está chovendo.",
+     "tr": "Bak! Yağmur yağıyor.",
+     "pl": "Patrz! Pada deszcz.",
+     "uk": "Дивись! Іде дощ.",
+     "ar": "انظري! إنها تمطر.",
+     "fa": "ببین! بارون میاد.",
+     "hi": "देखो! बारिश हो रही है।",
+     "zh": "看！下雨了。",
+     "ja": "見て！雨だ。",
+     "ko": "봐! 비 와."
+    }
+   },
+   {
+    "by": "rosa",
+    "text": "Cards, then!",
+    "tr": {
+     "nl": "Dan kaarten!",
+     "de": "Dann Karten!",
+     "fr": "Alors, les cartes !",
+     "es": "¡Pues a las cartas!",
+     "it": "Allora carte!",
+     "pt": "Então, cartas!",
+     "tr": "O zaman kâğıt oyunu!",
+     "pl": "To w karty!",
+     "uk": "Тоді карти!",
+     "ar": "إذن لنلعب الورق!",
+     "fa": "پس پاسور!",
+     "hi": "तो फिर ताश!",
+     "zh": "那就打牌吧！",
+     "ja": "じゃあトランプね！",
+     "ko": "그럼 카드 게임!"
+    }
+   }
+  ],
+  "reply_show": "'if it rains' is Rosa with coat and umbrella looking at the clouds; 'it's raining' is Yusuf pointing at raindrops on the glass; 'cards, then' is Yusuf holding up the deck of cards"
+ },
+ "c_i_forgot_to_pack_my_charger": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "in a hotel room a young woman finds her phone battery empty and no charger in her bag; her friend offers his charger",
+  "moment": "In a hotel room: Nika sits on the bed with an open suitcase, holding a phone whose screen shows only a red empty battery shape, and digging in the suitcase with a worried face; Adam, at the desk by the socket, holds out a white charger cable toward her with a friendly smile",
+  "show": [
+   "open suitcase on the bed with clothes",
+   "Nika holding a phone with an empty red battery shape on the screen",
+   "Adam holding out a charger cable",
+   "desk with a wall socket and a lamp",
+   "bed, bedside table and curtains"
+  ],
+  "hook": "the empty red battery on Nika's phone and Adam's outstretched charger cable",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "percent signs"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Use mine!",
+  "reply_show": "Adam holding out his charger cable toward Nika",
+  "reply_tr": {
+   "nl": "Gebruik de mijne!",
+   "de": "Nimm meins!",
+   "fr": "Prends le mien !",
+   "es": "¡Usa el mío!",
+   "it": "Usa il mio!",
+   "pt": "Usa o meu!",
+   "tr": "Benimkini kullan!",
+   "pl": "Weź moją!",
+   "uk": "Візьми мою!",
+   "ar": "استخدمي شاحني!",
+   "fa": "مال منو بردار!",
+   "hi": "मेरा ले लो!",
+   "zh": "用我的吧！",
+   "ja": "僕のを使って！",
+   "ko": "내 거 써!"
+  }
+ },
+ "c_i_need_to_charge_my_laptop_overnight": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "at bedtime a boy plugs his laptop into the charger on his desk so it is full in the morning",
+  "moment": "In a child's bedroom at night: moon and stars in the dark window; Timo in pyjamas, yawning, plugs a charger cable into his closed laptop on the desk; a small glowing light on the laptop and a battery shape on its lid that is only a little filled",
+  "show": [
+   "Timo in pyjamas plugging a charger into a laptop",
+   "closed laptop with a small glowing charging light",
+   "wall socket with the plug",
+   "night window with moon and stars",
+   "bed with a pillow and a desk lamp"
+  ],
+  "hook": "the charging light on the laptop under the night window",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clock with numbers"
+  ],
+  "cast": [
+   "timo"
+  ]
+ },
+ "c_ill_vacuum_after_lunch": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a father eating lunch sees crumbs on the floor and promises to vacuum after lunch; his wife is happy with that",
+  "moment": "At a dining table at home: Sam sits eating a sandwich and points with his thumb at the vacuum cleaner standing ready next to the table; crumbs lie on the floor under his chair; Biscuit the golden dog sniffs the crumbs; Leila sits across the table with her salad, smiling at Sam and giving a thumbs-up",
+  "show": [
+   "Sam eating a sandwich at the table",
+   "vacuum cleaner standing beside the table",
+   "crumbs on the floor",
+   "Biscuit the golden dog sniffing crumbs",
+   "plate, glass of water and a bowl of salad on the table",
+   "Leila across the table smiling with a thumbs-up"
+  ],
+  "hook": "the vacuum cleaner waiting next to Sam's half-eaten sandwich",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split"
+  ],
+  "cast": [
+   "sam",
+   "biscuit",
+   "leila"
+  ],
+  "reply": "Great, thank you!",
+  "reply_show": "'I'll vacuum after lunch' is Sam's half-eaten sandwich and his thumb pointing at the waiting vacuum cleaner above the crumbs; 'great, thank you' is Leila's smile and thumbs-up toward Sam",
+  "reply_tr": {
+   "nl": "Super, dank je!",
+   "de": "Super, danke!",
+   "fr": "Super, merci !",
+   "es": "¡Genial, gracias!",
+   "it": "Ottimo, grazie!",
+   "pt": "Ótimo, obrigada!",
+   "tr": "Harika, teşekkürler!",
+   "pl": "Super, dziękuję!",
+   "uk": "Чудово, дякую!",
+   "ar": "رائع، شكرًا!",
+   "fa": "عالیه، مرسی!",
+   "hi": "बढ़िया, धन्यवाद!",
+   "zh": "太好了，谢谢！",
+   "ja": "いいね、ありがとう！",
+   "ko": "좋아, 고마워!"
+  }
  }
 }
