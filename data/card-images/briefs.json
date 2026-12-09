@@ -21761,5 +21761,459 @@
    "ja": "大丈夫。手伝うよ！",
    "ko": "걱정 마. 내가 도와줄게!"
   }
+ },
+ "c_ill_take_the_bins_out": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "at home in the evening the father offers to take the rubbish bins out, the mother reminds him to take his coat because it is cold and rainy, and he thanks her",
+  "moment": "In the family hallway by the open front door in the evening: Sam, in just a shirt, carries a full black rubbish bag in each hand toward the door; outside it is dark, windy and rainy and two wheelie bins stand by the path; Leila steps out of the kitchen holding out his warm jacket to him with a caring look; Sam turns back to her with a grateful smile",
+  "show": [
+   "Sam carrying two full rubbish bags toward the open front door",
+   "Leila holding out a warm jacket to Sam",
+   "dark rainy evening outside with two wheelie bins by the path",
+   "coat hooks, a shoe rack and a doormat in the hallway",
+   "kitchen door behind Leila"
+  ],
+  "hook": "the rubbish bags in Sam's hands and the jacket Leila holds out",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clock faces",
+   "writing on the bins"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I'll take the bins out.",
+    "id": "c_ill_take_the_bins_out"
+   },
+   {
+    "by": "leila",
+    "text": "Don't forget your coat!",
+    "id": "c_dont_forget_your_coat"
+   },
+   {
+    "by": "sam",
+    "text": "Thank you!",
+    "tr": {
+     "nl": "Dank je!",
+     "de": "Danke!",
+     "fr": "Merci !",
+     "es": "¡Gracias!",
+     "it": "Grazie!",
+     "pt": "Obrigado!",
+     "tr": "Teşekkürler!",
+     "pl": "Dziękuję!",
+     "uk": "Дякую!",
+     "ar": "شكرًا!",
+     "fa": "ممنون!",
+     "hi": "धन्यवाद!",
+     "zh": "谢谢！",
+     "ja": "ありがとう！",
+     "ko": "고마워!"
+    }
+   }
+  ],
+  "reply_show": "'take the bins out' is Sam carrying the rubbish bags to the door with the bins outside; 'don't forget your coat' is Leila holding out his jacket toward the cold rain; 'thank you' is Sam's grateful smile as he turns to take it"
+ },
+ "c_does_it_hurt_when_i_press_here": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a doctor presses gently on a patient's tummy and asks if it hurts; the patient winces a little; the doctor asks how long he has had it",
+  "moment": "In a doctor's examination room: Adam lies on the examination bench with his hoodie pulled up a little, wincing slightly with one hand near his stomach; Zara, the doctor in a white coat with a stethoscope around her neck, presses two fingers gently on the side of his tummy and looks at his face with a calm, questioning look",
+  "show": [
+   "Adam lying on an examination bench, wincing a little",
+   "Zara in a white coat with a stethoscope pressing gently on his tummy",
+   "paper sheet on the bench, a small sink, a desk with a computer and a blood-pressure cuff",
+   "an anatomy poster with no writing"
+  ],
+  "hook": "the doctor's two fingers pressing on the tummy and Adam's small wince",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "blood",
+   "needles",
+   "screens with writing"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "Does it hurt when I press here?",
+    "id": "c_does_it_hurt_when_i_press_here"
+   },
+   {
+    "by": "adam",
+    "text": "Yes, a little.",
+    "tr": {
+     "nl": "Ja, een beetje.",
+     "de": "Ja, ein bisschen.",
+     "fr": "Oui, un peu.",
+     "es": "Sí, un poco.",
+     "it": "Sì, un po'.",
+     "pt": "Sim, um pouco.",
+     "tr": "Evet, biraz.",
+     "pl": "Tak, trochę.",
+     "uk": "Так, трохи.",
+     "ar": "نعم، قليلًا.",
+     "fa": "آره، یه کم.",
+     "hi": "हाँ, थोड़ा।",
+     "zh": "嗯，有一点。",
+     "ja": "はい、少し。",
+     "ko": "네, 조금요."
+    }
+   },
+   {
+    "by": "zara",
+    "text": "How long have you had this?",
+    "id": "c_how_long_have_you_had_this"
+   }
+  ],
+  "reply_show": "'does it hurt when I press here' is Zara's fingers pressing the tummy and her questioning look; 'yes, a little' is Adam's small wince with his hand near his stomach; 'how long have you had this' is Zara leaning in, listening, with her other hand resting on a notepad"
+ },
+ "c_is_there_a_direct_train": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at the station ticket window a traveller asks if there is a direct train; the clerk says no, and she understands she has to change trains",
+  "moment": "At a train station ticket window: Nika with a backpack and a small suitcase leans toward the glass window; behind it Omid, the ticket clerk with a railway cap, shakes his head kindly and points at a simple route map on the counter where one coloured line stops at a dot and a second line of another colour continues from that dot; Nika traces the two lines with her finger, nodding as she understands; a yellow train waits at the platform behind her",
+  "show": [
+   "ticket window with glass and a small counter",
+   "Omid with a railway cap shaking his head and pointing at a route map",
+   "route map with two coloured lines meeting at one dot (no names)",
+   "Nika with backpack and suitcase tracing the two lines with her finger",
+   "yellow train at the platform, a bench and a station clock without numbers"
+  ],
+  "hook": "the route map where one line ends and another line continues from the same dot",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "station names",
+   "departure boards with writing"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "Is there a direct train?",
+    "id": "c_is_there_a_direct_train"
+   },
+   {
+    "by": "omid",
+    "text": "No, sorry.",
+    "tr": {
+     "nl": "Nee, sorry.",
+     "de": "Nein, tut mir leid.",
+     "fr": "Non, désolé.",
+     "es": "No, lo siento.",
+     "it": "No, mi dispiace.",
+     "pt": "Não, desculpe.",
+     "tr": "Hayır, üzgünüm.",
+     "pl": "Nie, przykro mi.",
+     "uk": "Ні, на жаль.",
+     "ar": "لا، آسف.",
+     "fa": "نه، متأسفم.",
+     "hi": "नहीं, माफ़ कीजिए।",
+     "zh": "没有，抱歉。",
+     "ja": "いいえ、すみません。",
+     "ko": "아니요, 죄송해요."
+    }
+   },
+   {
+    "by": "nika",
+    "text": "I need to change trains.",
+    "id": "c_i_need_to_change_trains"
+   }
+  ],
+  "reply_show": "'is there a direct train' is Nika leaning to the window with her luggage; 'no, sorry' is Omid shaking his head kindly; 'I need to change trains' is Nika tracing the two coloured lines that meet at one dot on the map"
+ },
+ "c_its_freezing_outside": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a boy opens the front door onto a snowy, icy garden and feels how cold it is; his mother holds out a hat and gloves",
+  "moment": "At the open front door on a winter morning: outside is a snowy garden with icicles hanging from the roof, a frozen birdbath and a small snowman; Timo in his coat stands in the doorway hugging himself and shivering, his breath a little white cloud; Leila behind him holds out a woolly hat and a pair of gloves",
+  "show": [
+   "snowy garden with icicles, a frozen birdbath and a small snowman",
+   "Timo shivering and hugging himself in the doorway, breath visible",
+   "Leila holding out a woolly hat and gloves",
+   "boots on the doormat"
+  ],
+  "hook": "Timo's white breath cloud and the icicles at the door",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "thermometer numbers"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "Put on your hat and gloves!",
+  "reply_show": "Leila holds out a woolly hat and a pair of gloves to Timo",
+  "reply_tr": {
+   "nl": "Zet je muts op en doe je handschoenen aan!",
+   "de": "Zieh deine Mütze und Handschuhe an!",
+   "fr": "Mets ton bonnet et tes gants !",
+   "es": "¡Ponte el gorro y los guantes!",
+   "it": "Metti il cappello e i guanti!",
+   "pt": "Põe o gorro e as luvas!",
+   "tr": "Bereni ve eldivenlerini tak!",
+   "pl": "Załóż czapkę i rękawiczki!",
+   "uk": "Одягни шапку й рукавички!",
+   "ar": "البس قبعتك وقفازيك!",
+   "fa": "کلاه و دستکشت رو بپوش!",
+   "hi": "टोपी और दस्ताने पहन लो!",
+   "zh": "戴上帽子和手套！",
+   "ja": "帽子と手袋をつけて！",
+   "ko": "모자랑 장갑 써!"
+  }
+ },
+ "c_they_won_in_the_last_minute": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at a football stadium a girl jumps up cheering because her team scored and won right at the end; her coach next to her cheers too",
+  "moment": "In the stands of a small football stadium in the evening: Rona in a team scarf jumps up with both arms in the air, shouting with joy; next to her Omid hugs a football and laughs; down on the pitch players in blue shirts pile on top of each other celebrating near the goal, the ball still in the net; the referee holds a whistle to his mouth, ending the match",
+  "show": [
+   "Rona jumping with both arms up in a team scarf",
+   "Omid laughing and cheering next to her",
+   "players in blue piling on each other near the goal",
+   "the ball in the net",
+   "the referee with the whistle at his mouth",
+   "floodlights and stands with happy fans"
+  ],
+  "hook": "the ball still in the net while the referee blows the final whistle",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "scoreboard",
+   "shirt numbers",
+   "clock faces"
+  ],
+  "cast": [
+   "rona",
+   "omid"
+  ],
+  "reply": "What a match!",
+  "reply_show": "Omid laughs, punches the air and turns to Rona with a huge grin",
+  "reply_tr": {
+   "nl": "Wat een wedstrijd!",
+   "de": "Was für ein Spiel!",
+   "fr": "Quel match !",
+   "es": "¡Qué partido!",
+   "it": "Che partita!",
+   "pt": "Que jogo!",
+   "tr": "Ne maçtı ama!",
+   "pl": "Co za mecz!",
+   "uk": "Оце матч!",
+   "ar": "يا لها من مباراة!",
+   "fa": "چه بازی‌ای!",
+   "hi": "क्या मैच था!",
+   "zh": "多精彩的比赛！",
+   "ja": "すごい試合だ！",
+   "ko": "정말 대단한 경기야!"
+  }
+ },
+ "c_i_froze_in_the_oral_exam": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "after a speaking exam a student tells a friend that she went blank and could not speak; the friend comforts her",
+  "moment": "In a school corridor outside a classroom door: Nika slumps on a bench with her notes on her lap and an embarrassed face; above her a thought cloud shows her sitting stiff and silent at a table facing an examiner with a pen and a recorder; Adam sits down beside her with two cups of tea and puts a friendly hand on her shoulder",
+  "show": [
+   "school corridor with lockers, a noticeboard with no writing and a classroom door",
+   "Nika slumped on a bench with her notes",
+   "thought cloud: Nika frozen silent at a table facing an examiner with a small recorder",
+   "Adam with two cups of tea and a hand on her shoulder"
+  ],
+  "hook": "the thought cloud of Nika sitting stiff and silent in front of the examiner",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on notes"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Don't worry. You can try again.",
+  "reply_show": "Adam offers Nika a cup of tea and pats her shoulder with an encouraging smile",
+  "reply_tr": {
+   "nl": "Maak je geen zorgen. Je kunt het opnieuw proberen.",
+   "de": "Keine Sorge. Du kannst es noch mal versuchen.",
+   "fr": "Ne t'inquiète pas. Tu peux réessayer.",
+   "es": "No te preocupes. Puedes intentarlo otra vez.",
+   "it": "Non preoccuparti. Puoi riprovare.",
+   "pt": "Não se preocupe. Você pode tentar de novo.",
+   "tr": "Merak etme. Tekrar deneyebilirsin.",
+   "pl": "Nie martw się. Możesz spróbować jeszcze raz.",
+   "uk": "Не хвилюйся. Можеш спробувати ще раз.",
+   "ar": "لا تقلقي. يمكنك المحاولة مرة أخرى.",
+   "fa": "نگران نباش. می‌تونی دوباره امتحان کنی.",
+   "hi": "चिंता मत करो। तुम फिर से कोशिश कर सकती हो।",
+   "zh": "别担心，你可以再试一次。",
+   "ja": "大丈夫。また挑戦できるよ。",
+   "ko": "걱정 마. 다시 해 보면 돼."
+  }
+ },
+ "c_were_behind_schedule": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "at work in the late afternoon the manager points at a project plan that is behind; a colleague offers to stay late",
+  "moment": "In an office in the late afternoon with an orange sky in the window: Sam stands at a whiteboard project plan made of coloured bars and sticky notes, pointing worriedly at a bar that stops short of a red line; Adam at his desk next to it, with a pile of folders, rolls up his sleeves and gives a ready thumbs up",
+  "show": [
+   "whiteboard with coloured bars, sticky notes and a red line, no writing",
+   "Sam pointing worriedly at a short bar",
+   "Adam at his desk rolling up his sleeves with a thumbs up",
+   "pile of folders, laptop, desk lamp and a coffee mug",
+   "orange evening sky in the window"
+  ],
+  "hook": "the coloured bar that stops short of the red line",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clock faces",
+   "screens with writing"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "We're behind schedule.",
+    "id": "c_were_behind_schedule"
+   },
+   {
+    "by": "adam",
+    "text": "I'll stay late if needed.",
+    "id": "c_ill_stay_late_if_needed"
+   }
+  ],
+  "reply_show": "'behind schedule' is Sam pointing worriedly at the bar that stops short of the red line; 'I'll stay late' is Adam rolling up his sleeves with a thumbs up while the evening sky turns orange"
+ },
+ "c_im_running_a_few_minutes_late": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a young woman hurrying along the street is late and phones a friend to say she will arrive a few minutes late",
+  "moment": "On a Dutch street in the morning: Nika half-runs along the pavement with her phone to her ear and a half-eaten piece of toast in her other hand, her scarf flying and one shoelace untied; ahead at the corner a café with a friend's empty chair waiting at an outside table",
+  "show": [
+   "Nika hurrying with phone to her ear and toast in her hand",
+   "scarf flying and an untied shoelace",
+   "pavement, bicycles parked, brick houses",
+   "café corner ahead with an empty chair at a table"
+  ],
+  "hook": "the hurried half-run with the phone at her ear and toast in hand",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clock faces",
+   "watches"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_its_boiling_today": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "on a very hot summer day a woman in a park feels the heat strongly",
+  "moment": "In a sunny park at midday under a blazing sun: Zara sits on a bench fanning herself with a straw hat, sweat drops on her forehead and red cheeks; her ice cream cone melts and drips onto her hand; Biscuit the golden dog lies flat in the shade under the bench panting with his tongue out; the grass is dry and yellow",
+  "show": [
+   "big blazing sun in a clear sky",
+   "Zara fanning herself with a straw hat, sweating",
+   "melting ice cream dripping on her hand",
+   "Biscuit panting in the shade under the bench",
+   "dry yellow grass, a tree and a water fountain"
+  ],
+  "hook": "the ice cream melting and dripping in the heat",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "thermometer numbers"
+  ],
+  "cast": [
+   "zara"
+  ]
  }
 }
