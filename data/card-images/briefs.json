@@ -20322,12 +20322,13 @@
  "c_the_washing_machine_is_making_a_strange_noise": {
   "kind": "scene",
   "cat": "CAT_EVERYDAY",
-  "idea": "a washing machine is behaving strangely and a woman is worried",
-  "moment": "In a small laundry corner at home: a front-loading washing machine full of spinning clothes is shaking and has moved a little away from the wall, a sock is stuck in the door seal; Leila, holding a laundry basket, leans in with one hand cupped at her ear and a puzzled, worried face; Pepper the orange cat has jumped back with its fur up",
+  "idea": "a washing machine is shaking and noisy; a woman notices it and her husband rushes to switch it off",
+  "moment": "In a small laundry corner at home: a front-loading washing machine full of spinning clothes is shaking and has moved a little away from the wall, a sock is stuck in the door seal; Leila, holding a laundry basket, leans in with one hand cupped at her ear and a puzzled, worried face; Sam hurries in from the doorway and reaches out to press the machine's round power button; Pepper the orange cat has jumped back with its fur up",
   "show": [
    "front-loading washing machine shaking, slightly moved from the wall",
    "sock stuck in the door seal",
    "Leila with a laundry basket, hand cupped at her ear",
+   "Sam reaching for the round power button of the machine",
    "Pepper the cat startled",
    "laundry detergent bottle on a shelf"
   ],
@@ -20346,8 +20347,28 @@
    "motion lines that look like letters"
   ],
   "cast": [
-   "leila"
-  ]
+   "leila",
+   "sam"
+  ],
+  "reply": "Switch it off!",
+  "reply_show": "Sam hurries over and reaches for the machine's round power button",
+  "reply_tr": {
+   "nl": "Zet hem uit!",
+   "de": "Schalt sie aus!",
+   "fr": "Éteins-la !",
+   "es": "¡Apágala!",
+   "it": "Spegnila!",
+   "pt": "Desliga!",
+   "tr": "Kapat onu!",
+   "pl": "Wyłącz ją!",
+   "uk": "Вимкни її!",
+   "ar": "أطفئها!",
+   "fa": "خاموشش کن!",
+   "hi": "इसे बंद करो!",
+   "zh": "快关掉它！",
+   "ja": "止めて！",
+   "ko": "꺼!"
+  }
  },
  "c_i_skipped_breakfast": {
   "kind": "scene",
