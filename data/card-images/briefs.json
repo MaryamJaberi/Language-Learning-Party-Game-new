@@ -18499,15 +18499,16 @@
  "c_i_spend_too_much_time_on_my_phone": {
   "kind": "scene",
   "cat": "CAT_TECH",
-  "idea": "a young woman realises she spends too much time on her phone: it is late at night and she is still scrolling while her book lies unread",
-  "moment": "In her bedroom at night, a dark window with the moon, a bed with a closed book and a cup of cold tea on the bedside table: Rona sits in bed, lit by the glow of her phone, scrolling with her thumb, eyes tired; a thought cloud above her shows the same scene in daylight, so she has been scrolling all day",
+  "idea": "a girl sitting on the sofa realises she spends too much time on her phone; her friend comes in with a football and invites her to go outside and play",
+  "moment": "In a living room on a sunny afternoon: Rona slumps on the sofa with tired eyes, her phone in her hand, a phone charger cable and an empty crisps bowl beside her; she looks at the phone with a guilty, fed-up face and lowers it; a thought cloud above her shows a big pile of phones, meaning hours and hours of scrolling; Nika stands in the open front door holding a football under her arm and points outside to a sunny green park with a goal",
   "show": [
-   "Rona in bed at night scrolling her glowing phone, tired eyes",
-   "dark window with the moon",
-   "closed book and cold cup of tea on the bedside table",
-   "thought cloud with the same scrolling in daylight"
+   "Rona on the sofa lowering her phone with a guilty, fed-up face",
+   "phone charger cable and empty crisps bowl next to her",
+   "thought cloud with many hours of scrolling (a tall stack of phones)",
+   "Nika in the open doorway holding a football, pointing outside",
+   "sunny green park with a small football goal through the door"
   ],
-  "hook": "the phone glow on her tired face in the dark room, the book left closed",
+  "hook": "Rona slumped with the phone indoors while sunshine and a football wait at the open door",
   "avoid": [
    "text",
    "letters",
@@ -18517,10 +18518,520 @@
    "speech bubbles",
    "question marks",
    "app names",
-   "brand logos"
+   "brand logos",
+   "clocks with numbers"
   ],
   "cast": [
-   "rona"
+   "rona",
+   "nika"
+  ],
+  "reply": "Let's go outside and play!",
+  "reply_show": "Nika in the open doorway holding a football and pointing to the sunny park with a goal",
+  "reply_tr": {
+   "nl": "Kom, we gaan buiten spelen!",
+   "de": "Komm, wir spielen draußen!",
+   "fr": "Viens, on va jouer dehors !",
+   "es": "¡Vamos a jugar fuera!",
+   "it": "Andiamo a giocare fuori!",
+   "pt": "Vamos brincar lá fora!",
+   "tr": "Hadi dışarıda oynayalım!",
+   "pl": "Chodźmy pobawić się na dworze!",
+   "uk": "Ходімо гратися надворі!",
+   "ar": "هيا نلعب في الخارج!",
+   "fa": "بیا بریم بیرون بازی کنیم!",
+   "hi": "चलो बाहर खेलते हैं!",
+   "zh": "我们去外面玩吧！",
+   "ja": "外で遊ぼうよ！",
+   "ko": "밖에 나가서 놀자!"
+  }
+ },
+ "pat_fa_verb_endings_6": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "at home the father tells the mother the children are playing, the mother calls that dinner is ready, and the boy begs for five more minutes",
+  "moment": "Early evening in the family living room next to the open kitchen: Timo and Mia kneel on a round rug, building a tall tower of wooden blocks next to a toy train; Sam stands by the sofa and points at them with a smile, looking at Leila; Leila stands at the dining table holding a steaming pot with oven gloves, the table set with plates; Timo looks up holding up a whole hand with five fingers spread, begging",
+  "show": [
+   "Timo and Mia playing with wooden blocks and a toy train on a rug",
+   "Sam pointing at the playing children",
+   "Leila holding a steaming pot with oven gloves",
+   "dining table set with plates and glasses",
+   "Timo holding up five spread fingers",
+   "sofa, rug, lamp"
+  ],
+  "hook": "the children absorbed in their block tower while the steaming dinner pot waits",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "clock"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo",
+   "mia"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "The kids are playing.",
+    "id": "pat_fa_verb_endings_6"
+   },
+   {
+    "by": "leila",
+    "text": "Dinner is ready!",
+    "tr": {
+     "nl": "Het eten is klaar!",
+     "de": "Das Essen ist fertig!",
+     "fr": "Le dîner est prêt !",
+     "es": "¡La cena está lista!",
+     "it": "La cena è pronta!",
+     "pt": "O jantar está pronto!",
+     "tr": "Yemek hazır!",
+     "pl": "Obiad gotowy!",
+     "uk": "Вечеря готова!",
+     "ar": "العشاء جاهز!",
+     "fa": "شام آماده است!",
+     "hi": "खाना तैयार है!",
+     "zh": "晚饭做好了！",
+     "ja": "ごはんできたよ！",
+     "ko": "저녁 다 됐어!"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "Five more minutes!",
+    "tr": {
+     "nl": "Nog vijf minuutjes!",
+     "de": "Noch fünf Minuten!",
+     "fr": "Encore cinq minutes !",
+     "es": "¡Cinco minutos más!",
+     "it": "Ancora cinque minuti!",
+     "pt": "Só mais cinco minutos!",
+     "tr": "Beş dakika daha!",
+     "pl": "Jeszcze pięć minut!",
+     "uk": "Ще п'ять хвилин!",
+     "ar": "خمس دقائق أخرى!",
+     "fa": "پنج دقیقه دیگه!",
+     "hi": "बस पाँच मिनट और!",
+     "zh": "再玩五分钟！",
+     "ja": "あと5分！",
+     "ko": "5분만 더!"
+    }
+   }
+  ],
+  "reply_show": "'the kids are playing' is Timo and Mia building blocks on the rug with Sam pointing at them; 'dinner is ready' is Leila holding the steaming pot at the set table; 'five more minutes' is Timo holding up five spread fingers"
+ },
+ "c_my_sister_has_just_had_a_baby": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a man happily tells his wife that his sister has just had a baby, showing a photo; she is delighted and asks if it is a boy or a girl",
+  "moment": "In the family kitchen in the morning: Sam, beaming, holds his phone out towards Leila; the phone screen shows a photo of Zara in a hospital bed holding a tiny newborn wrapped in a pink blanket; Leila puts both hands to her cheeks with a big delighted smile; a kettle and two mugs on the counter",
+  "show": [
+   "Sam holding out his phone with a big smile",
+   "phone screen with a photo of Zara holding a newborn in a pink blanket",
+   "Leila with both hands on her cheeks, delighted",
+   "kitchen counter with kettle and two mugs"
+  ],
+  "hook": "the newborn in a pink blanket in Zara's arms on the phone photo",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "My sister has just had a baby",
+    "id": "c_my_sister_has_just_had_a_baby"
+   },
+   {
+    "by": "leila",
+    "text": "How lovely! A boy or a girl?",
+    "tr": {
+     "nl": "Wat leuk! Een jongen of een meisje?",
+     "de": "Wie schön! Junge oder Mädchen?",
+     "fr": "Super ! Un garçon ou une fille ?",
+     "es": "¡Qué bonito! ¿Niño o niña?",
+     "it": "Che bello! Maschio o femmina?",
+     "pt": "Que lindo! Menino ou menina?",
+     "tr": "Ne güzel! Kız mı erkek mi?",
+     "pl": "Cudownie! Chłopiec czy dziewczynka?",
+     "uk": "Як чудово! Хлопчик чи дівчинка?",
+     "ar": "يا للروعة! ولد أم بنت؟",
+     "fa": "چه خوب! پسره یا دختر؟",
+     "hi": "कितना अच्छा! लड़का या लड़की?",
+     "zh": "太好了！男孩还是女孩？",
+     "ja": "よかったね！男の子？女の子？",
+     "ko": "정말 좋다! 아들이야, 딸이야?"
+    }
+   },
+   {
+    "by": "sam",
+    "text": "A girl!",
+    "tr": {
+     "nl": "Een meisje!",
+     "de": "Ein Mädchen!",
+     "fr": "Une fille !",
+     "es": "¡Una niña!",
+     "it": "Una femmina!",
+     "pt": "Uma menina!",
+     "tr": "Kız!",
+     "pl": "Dziewczynka!",
+     "uk": "Дівчинка!",
+     "ar": "بنت!",
+     "fa": "دختر!",
+     "hi": "लड़की!",
+     "zh": "女孩！",
+     "ja": "女の子！",
+     "ko": "딸이야!"
+    }
+   }
+  ],
+  "reply_show": "'my sister has had a baby' is the phone photo of Zara holding the newborn; 'how lovely' is Leila's hands on her cheeks; 'a girl' is the pink blanket around the baby"
+ },
+ "c_i_should_go_to_bed_earlier": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a sleepy girl at breakfast realises she should go to bed earlier",
+  "moment": "Family breakfast table in the morning, sunlight through the window: Mia, still in yellow pyjamas with messy pigtails and tired half-closed eyes, yawns widely over her bowl of cereal, her head propped on one hand, holding her teddy bear under one arm; a thought cloud above her shows her own bed with a moon over it",
+  "show": [
+   "Mia yawning over a cereal bowl in yellow pyjamas",
+   "messy pigtails, tired half-closed eyes, head on one hand",
+   "teddy bear under her arm",
+   "thought cloud with a bed and a moon",
+   "breakfast table with milk, juice and toast, morning sun in the window"
+  ],
+  "hook": "Mia's huge yawn with the thought cloud of her bed under a moon",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "clock"
+  ],
+  "cast": [
+   "mia"
   ]
+ },
+ "pat_en_articles_6": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "at a language school reception a young man asks about the course; it is full, so he asks about a waiting list and the receptionist hands him a form",
+  "moment": "At the reception desk of a language school: Adam leans on the desk, asking; behind the desk Nika slides a clipboard with a form and a pen towards him; behind them a glass door shows a full classroom, every desk taken; a rack of brochures with flag pictures, a plant and a globe on the desk",
+  "show": [
+   "Adam at the reception desk",
+   "Nika behind the desk sliding a clipboard with a form and a pen",
+   "glass door to a full classroom with every seat taken",
+   "brochure rack with flag pictures",
+   "globe and plant on the desk"
+  ],
+  "hook": "the full classroom behind the glass door and the clipboard pushed to Adam",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "I need some information about the course.",
+    "id": "pat_en_articles_6"
+   },
+   {
+    "by": "nika",
+    "text": "Sorry, the course is full.",
+    "tr": {
+     "nl": "Sorry, de cursus is vol.",
+     "de": "Tut mir leid, der Kurs ist voll.",
+     "fr": "Désolée, le cours est complet.",
+     "es": "Lo siento, el curso está lleno.",
+     "it": "Mi dispiace, il corso è pieno.",
+     "pt": "Desculpe, o curso está cheio.",
+     "tr": "Üzgünüm, kurs dolu.",
+     "pl": "Przykro mi, kurs jest pełny.",
+     "uk": "Вибачте, курс заповнений.",
+     "ar": "آسفة، الدورة ممتلئة.",
+     "fa": "ببخشید، کلاس پر است.",
+     "hi": "माफ़ कीजिए, कोर्स भर गया है।",
+     "zh": "抱歉，课程满了。",
+     "ja": "すみません、コースは満員です。",
+     "ko": "죄송해요, 강좌가 다 찼어요."
+    }
+   },
+   {
+    "by": "adam",
+    "text": "Is there a waiting list?",
+    "id": "c_is_there_a_waiting_list"
+   },
+   {
+    "by": "nika",
+    "text": "Yes. Write your name here.",
+    "tr": {
+     "nl": "Ja. Schrijf hier je naam.",
+     "de": "Ja. Schreiben Sie hier Ihren Namen.",
+     "fr": "Oui. Écrivez votre nom ici.",
+     "es": "Sí. Escriba su nombre aquí.",
+     "it": "Sì. Scriva qui il suo nome.",
+     "pt": "Sim. Escreva seu nome aqui.",
+     "tr": "Evet. Adınızı buraya yazın.",
+     "pl": "Tak. Proszę wpisać tu nazwisko.",
+     "uk": "Так. Напишіть тут своє ім'я.",
+     "ar": "نعم. اكتب اسمك هنا.",
+     "fa": "بله. اسمت را اینجا بنویس.",
+     "hi": "हाँ। अपना नाम यहाँ लिखिए।",
+     "zh": "有。请在这里写你的名字。",
+     "ja": "はい。ここに名前を書いてください。",
+     "ko": "네. 여기에 이름을 쓰세요."
+    }
+   }
+  ],
+  "reply_show": "'information about the course' is Adam asking at the language school desk with flag brochures; 'the course is full' is the full classroom behind the glass door; 'waiting list' and 'write your name here' are Nika sliding the clipboard with the form and pen to Adam"
+ },
+ "pat_nl_common_mistakes_9": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a girl arriving early in the classroom asks when the class starts; the teacher points at the clock and tells her to sit down",
+  "moment": "In a bright classroom with empty desks and chairs, a blank whiteboard and backpacks on hooks: Rona has just come in with her backpack, looking at Zara the teacher; Zara, standing at the teacher's desk with a pile of books, points at a round wall clock without numbers whose hands are a few minutes before the top, and with her other hand points at an empty desk",
+  "show": [
+   "Rona arriving with a backpack",
+   "empty desks and chairs",
+   "Zara at the teacher's desk pointing at a wall clock without numbers",
+   "Zara's other hand pointing at an empty desk",
+   "blank whiteboard, backpacks on hooks, pile of books"
+  ],
+  "hook": "the teacher pointing at the wall clock in the still-empty classroom",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "numbers on the clock",
+   "writing on the whiteboard"
+  ],
+  "cast": [
+   "rona",
+   "zara"
+  ],
+  "reply": "In five minutes. Sit down, please.",
+  "reply_show": "Zara points at the wall clock and then at an empty desk for Rona",
+  "reply_tr": {
+   "nl": "Over vijf minuten. Ga maar zitten.",
+   "de": "In fünf Minuten. Setz dich bitte.",
+   "fr": "Dans cinq minutes. Assieds-toi, s'il te plaît.",
+   "es": "En cinco minutos. Siéntate, por favor.",
+   "it": "Tra cinque minuti. Siediti, per favore.",
+   "pt": "Em cinco minutos. Sente-se, por favor.",
+   "tr": "Beş dakika sonra. Otur lütfen.",
+   "pl": "Za pięć minut. Usiądź, proszę.",
+   "uk": "За п'ять хвилин. Сідай, будь ласка.",
+   "ar": "بعد خمس دقائق. اجلسي من فضلك.",
+   "fa": "پنج دقیقه دیگه. لطفاً بشین.",
+   "hi": "पाँच मिनट में। बैठ जाओ, प्लीज़।",
+   "zh": "五分钟后。请坐。",
+   "ja": "あと5分よ。座ってね。",
+   "ko": "5분 후에. 앉으렴."
+  }
+ },
+ "pat_de_separable_6": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in class a boy says he does not understand the sum on the board; the teacher kindly explains it again with apples",
+  "moment": "In a classroom: Timo sits at his desk with an open exercise book, one hand raised and the other scratching his head, a confused face; at the whiteboard Zara the teacher turns to him with a warm smile and holds up three real red apples in her hands, next to a drawing of apples on the board; classmates' desks around",
+  "show": [
+   "Timo with a raised hand scratching his head, confused",
+   "open exercise book on his desk",
+   "Zara at the whiteboard holding up three red apples with a friendly smile",
+   "drawing of apples on the whiteboard",
+   "school desks"
+  ],
+  "hook": "the confused raised hand meeting the teacher's real apples",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "math symbols",
+   "writing on the board"
+  ],
+  "cast": [
+   "timo",
+   "zara"
+  ],
+  "reply": "No problem. Look, I'll show you.",
+  "reply_show": "Zara smiles and holds up three real apples to explain again",
+  "reply_tr": {
+   "nl": "Geen probleem. Kijk, ik laat het zien.",
+   "de": "Kein Problem. Schau, ich zeige es dir.",
+   "fr": "Pas de problème. Regarde, je te montre.",
+   "es": "No pasa nada. Mira, te lo enseño.",
+   "it": "Nessun problema. Guarda, ti faccio vedere.",
+   "pt": "Sem problema. Olha, eu te mostro.",
+   "tr": "Sorun değil. Bak, göstereyim.",
+   "pl": "Nie ma sprawy. Patrz, pokażę ci.",
+   "uk": "Нічого. Дивись, я покажу.",
+   "ar": "لا مشكلة. انظر، سأريك.",
+   "fa": "اشکالی نداره. ببین، نشونت می‌دم.",
+   "hi": "कोई बात नहीं। देखो, मैं दिखाती हूँ।",
+   "zh": "没关系。看，我给你演示。",
+   "ja": "大丈夫。見て、やってみせるね。",
+   "ko": "괜찮아. 봐, 보여 줄게."
+  }
+ },
+ "pat_en_tenses_7": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "on a walk in the park the grandmother sees dark clouds and says it will rain; the grandfather asks if she has an umbrella and she shows it",
+  "moment": "In a green park by a duck pond with trees and a bench: Rosa points up at big dark grey rain clouds rolling in over the trees; Yusuf next to her, in a flat cap, looks up and then at her bag; Rosa pulls a folded blue umbrella out of her handbag; two ducks on the pond; the first drops falling",
+  "show": [
+   "Rosa pointing up at dark grey clouds",
+   "Yusuf in a flat cap looking at her",
+   "Rosa pulling a folded blue umbrella out of her handbag",
+   "duck pond with two ducks, trees, park bench",
+   "first raindrops"
+  ],
+  "hook": "the dark clouds over the park and the umbrella coming out of the handbag",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "bicycle",
+   "raincoat"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Look at those clouds — it’s going to rain.",
+    "id": "pat_en_tenses_7"
+   },
+   {
+    "by": "yusuf",
+    "text": "Are you taking an umbrella?",
+    "id": "pat_nl_separable_2"
+   },
+   {
+    "by": "rosa",
+    "text": "Yes, here it is!",
+    "tr": {
+     "nl": "Ja, hier is hij!",
+     "de": "Ja, hier ist er!",
+     "fr": "Oui, le voilà !",
+     "es": "¡Sí, aquí está!",
+     "it": "Sì, eccolo!",
+     "pt": "Sim, aqui está!",
+     "tr": "Evet, işte burada!",
+     "pl": "Tak, mam go!",
+     "uk": "Так, ось він!",
+     "ar": "نعم، ها هي!",
+     "fa": "آره، ایناهاش!",
+     "hi": "हाँ, यह रहा!",
+     "zh": "带了，在这儿！",
+     "ja": "うん、ここにあるよ！",
+     "ko": "응, 여기 있어!"
+    }
+   }
+  ],
+  "reply_show": "'look at those clouds' is Rosa pointing up at the dark clouds; 'going to rain' is the first drops; 'are you taking an umbrella' is Yusuf looking at her bag; 'here it is' is Rosa pulling the blue umbrella out"
+ },
+ "pat_fa_ezafe_7": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "on a sunny morning a woman opens the door and says the weather is really nice; she suggests a walk and her husband agrees, the dog already holding its lead",
+  "moment": "At the open front door of a house on a bright sunny day with a clear blue sky, a tree with green leaves and flowers in the front garden: Zara stands in the doorway stretching one arm out to the sunshine with a happy face; Omid behind her is putting on his trainers and smiles; Biscuit the golden dog sits between them, wagging, holding his red lead in his mouth",
+  "show": [
+   "Zara at the open front door enjoying the sunshine",
+   "clear blue sky with a bright sun",
+   "tree, flowers and garden path",
+   "Omid putting on trainers and smiling",
+   "Biscuit the golden dog holding his red lead in his mouth"
+  ],
+  "hook": "Biscuit holding his own lead in his mouth under the bright sun",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "clouds",
+   "umbrella"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "The weather is really nice today.",
+    "id": "pat_fa_ezafe_7"
+   },
+   {
+    "by": "zara",
+    "text": "How about going for a walk?",
+    "id": "c_how_about_going_for_a_walk"
+   },
+   {
+    "by": "omid",
+    "text": "Good idea! Biscuit is ready.",
+    "tr": {
+     "nl": "Goed idee! Biscuit is er klaar voor.",
+     "de": "Gute Idee! Biscuit ist bereit.",
+     "fr": "Bonne idée ! Biscuit est prêt.",
+     "es": "¡Buena idea! Biscuit está listo.",
+     "it": "Buona idea! Biscuit è pronto.",
+     "pt": "Boa ideia! O Biscuit está pronto.",
+     "tr": "İyi fikir! Biscuit hazır.",
+     "pl": "Dobry pomysł! Biscuit jest gotowy.",
+     "uk": "Гарна ідея! Біскіт уже готовий.",
+     "ar": "فكرة جيدة! بسكويت جاهز.",
+     "fa": "فکر خوبیه! بیسکویت آماده‌ست.",
+     "hi": "अच्छा विचार! बिस्किट तैयार है।",
+     "zh": "好主意！饼干已经准备好了。",
+     "ja": "いいね！ビスケットも準備オーケー。",
+     "ko": "좋은 생각이야! 비스킷도 준비됐어."
+    }
+   }
+  ],
+  "reply_show": "'the weather is nice' is the clear sky and Zara stretching into the sunshine; 'going for a walk' is the open door and garden path; 'good idea' is Omid smiling while putting on trainers; 'Biscuit is ready' is the dog holding his lead"
  }
 }
