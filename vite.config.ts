@@ -72,20 +72,20 @@ export default defineConfig(() => {
                 handler: 'CacheFirst',
                 options: { cacheName: 'dour-lazy-code', expiration: { maxEntries: 40, maxAgeSeconds: 60 * 60 * 24 * 60 }, cacheableResponse: { statuses: [0, 200] } },
               },
-              // تصویرهای کارت و دیکشنری (data/card-images): هر کدام یک بار دانلود
+              // تصویرهای کارت و دیکشنری (data/card-images): هر کدام یک بار دانلود (فقط پاسخ ۲۰۰ معتبر کش شود)
               {
                 urlPattern: /\/data\/card-images\/.*\.webp$/i,
                 handler: 'CacheFirst',
-                options: { cacheName: 'dour-card-images', expiration: { maxEntries: 600, maxAgeSeconds: 60 * 60 * 24 * 180 }, cacheableResponse: { statuses: [0, 200] } },
+                options: { cacheName: 'dour-card-images-v2', expiration: { maxEntries: 1200, maxAgeSeconds: 60 * 60 * 24 * 180 }, cacheableResponse: { statuses: [200] } },
               },
-              // تکه‌های Canva صحنه‌ها (data/art): هر کدام یک بار دانلود و بعد از حافظه خوانده می‌شود
+              // تکه‌های Canva صحنه‌ها (data/art): هر کدام یک بار دانلود و بعد از حافظه خوانده می‌شود (فقط پاسخ ۲۰۰ معتبر)
               {
                 urlPattern: /\/data\/art\/.*\.webp$/i,
                 handler: 'CacheFirst',
                 options: {
-                  cacheName: 'dour-art',
-                  expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 180 },
-                  cacheableResponse: { statuses: [0, 200] },
+                  cacheName: 'dour-art-v2',
+                  expiration: { maxEntries: 600, maxAgeSeconds: 60 * 60 * 24 * 180 },
+                  cacheableResponse: { statuses: [200] },
                 },
               },
               // کارت‌های زبان (data/decks) را خود اپ با contentStore.ts ذخیره می‌کند،

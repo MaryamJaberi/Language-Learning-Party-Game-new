@@ -87,6 +87,8 @@ const IntroScreen: React.FC<Props> = ({
   const [mascotBounce, setMascotBounce] = useState(false);
   const [partyEmote, setPartyEmote] = useState<string | null>(null);
   const [user, setUser] = useState<User | null>(null);
+  const [avatarFailed, setAvatarFailed] = useState(false);
+  useEffect(() => { setAvatarFailed(false); }, [user?.photoURL]);
   const [isAuthLoading, setIsAuthLoading] = useState(false);
   const [isInstallModalOpen, setIsInstallModalOpen] = useState(false);
   const [deferredPrompt, setDeferredPrompt] = useState<any>(null);
@@ -306,8 +308,14 @@ const IntroScreen: React.FC<Props> = ({
             className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-slate-100 dark:hover:bg-slate-800 text-[var(--ink)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
             title={t.userProfileTitle || (tx(isRTL, 'پروفایل کاربری', 'User Profile'))}
           >
-            {user?.photoURL ? (
-              <img src={user.photoURL} alt="avatar" className="w-7 h-7 rounded-full border border-[var(--line)] object-cover" referrerPolicy="no-referrer" />
+            {user?.photoURL && !avatarFailed ? (
+              <img
+                src={user.photoURL}
+                alt="avatar"
+                onError={() => setAvatarFailed(true)}
+                className="w-7 h-7 rounded-full border border-[var(--line)] object-cover"
+                referrerPolicy="no-referrer"
+              />
             ) : (
               <UserIcon size={20} />
             )}
