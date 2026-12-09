@@ -19478,7 +19478,7 @@
   "kind": "scene",
   "cat": "CAT_TRANSPORT",
   "idea": "at a train station a young man with a suitcase asks a student if this is the right platform; she points to the departure board where the platform icon has changed, and he hurries off thanking her",
-  "moment": "On a Dutch train platform: Adam with a rolling suitcase and a paper ticket in his hand looks unsure and turns to Nika, who points up at a departure screen showing a train icon with a big curved arrow pointing to the other platform across the tracks; a yellow train waits on the OTHER platform; Adam already takes a step towards the stairs, waving thanks",
+  "moment": "ONE single moment on a Dutch train platform, each person appears only once: Adam with a rolling suitcase holds out a paper ticket with an unsure face, already half-turned towards the stairs; Nika stands next to him and points up at a departure screen showing a train icon with a big curved arrow pointing to the other platform across the tracks, where a yellow train waits; Adam raises his free hand in a quick thank-you wave",
   "show": [
    "Adam with a rolling suitcase and a ticket, unsure",
    "Nika pointing at the departure screen",
@@ -19498,7 +19498,9 @@
    "speech bubbles",
    "question marks",
    "platform numbers",
-   "clock with numbers"
+   "clock with numbers",
+   "the same person twice",
+   "comic panels or a before/after split"
   ],
   "cast": [
    "adam",
@@ -19642,7 +19644,7 @@
   "kind": "scene",
   "cat": "CAT_FOOD",
   "idea": "a man leaving the house says he will buy milk on his way back; his wife, holding the empty milk carton at the open fridge, adds: and some bread",
-  "moment": "In the kitchen by the front door: Sam in his coat with a cloth shopping bag over his shoulder and keys in hand turns back towards Leila; Leila stands at the open fridge holding up an empty milk carton upside down and points at an empty bread basket on the table",
+  "moment": "In the kitchen by the front door: Sam in his coat with a cloth shopping bag over his shoulder and keys in hand turns back towards Leila; Leila stands at the open, nearly empty fridge and shakes an empty milk carton UPSIDE DOWN (opening pointing to the floor, not a single drop falls), and with her other hand points clearly at an empty bread basket on the table",
   "show": [
    "Sam in a coat with keys and a cloth shopping bag",
    "Leila holding an empty milk carton upside down",
@@ -19651,7 +19653,7 @@
    "kitchen table",
    "coat hooks by the door"
   ],
-  "hook": "the upside-down empty milk carton next to the empty bread basket",
+  "hook": "the milk carton held upside down with nothing coming out, while Leila's other hand points at the empty bread basket",
   "avoid": [
    "text",
    "letters",
@@ -19804,15 +19806,14 @@
  "c_i_work_from_home_on_fridays": {
   "kind": "scene",
   "cat": "CAT_WORK",
-  "idea": "a woman works at home on a relaxed Friday: laptop on the kitchen table, slippers, the cat beside her",
-  "moment": "At a sunny kitchen table at home: Zara in a cosy cardigan and fluffy slippers types on a laptop with a mug of tea, relaxed at home instead of at the office; Pepper the orange cat sleeps next to the laptop; on the wall a simple weekly row of five boxes where the last box has a little house drawing while the other four show a small office building drawing; her work bag hangs unused on the hook",
+  "idea": "a woman tells her husband she works from home on Fridays, while he must go to the office",
+  "moment": "Morning at home: Zara in a cosy cardigan and fluffy slippers sits at the sunny kitchen table with a laptop and a mug of tea, Pepper the orange cat asleep next to the laptop, and tells Omid; Omid stands at the front door in a coat with his work bag and keys, about to leave for the office; on the wall a simple weekly row of five boxes: four show a small office building drawing, the last shows a little house drawing",
   "show": [
-   "Zara working on a laptop at the kitchen table",
-   "fluffy slippers",
+   "Zara working on a laptop at the kitchen table in fluffy slippers",
    "mug of tea",
    "Pepper the orange cat next to the laptop",
-   "week chart: four office-building pictures and a house picture in the last box",
-   "work bag hanging on a hook"
+   "Omid at the open front door in a coat with a work bag",
+   "week chart: four office-building pictures and a house picture in the last box"
   ],
   "hook": "the week chart where only the last day shows a house instead of an office",
   "avoid": [
@@ -19827,14 +19828,34 @@
    "screen content"
   ],
   "cast": [
-   "zara"
-  ]
+   "zara",
+   "omid"
+  ],
+  "reply": "Lucky you!",
+  "reply_show": "Omid at the door, dressed for work with his bag, smiles and points at Zara's slippers with a playful, slightly jealous face",
+  "reply_tr": {
+   "nl": "Jij boft!",
+   "de": "Du Glückliche!",
+   "fr": "Quelle chance !",
+   "es": "¡Qué suerte!",
+   "it": "Che fortuna!",
+   "pt": "Que sorte!",
+   "tr": "Ne şanslısın!",
+   "pl": "Szczęściara!",
+   "uk": "Пощастило тобі!",
+   "ar": "يا لك من محظوظة!",
+   "fa": "خوش به حالت!",
+   "hi": "तुम कितनी भाग्यशाली हो!",
+   "zh": "你真幸运！",
+   "ja": "いいなあ！",
+   "ko": "좋겠다!"
+  }
  },
  "c_the_app_keeps_crashing": {
   "kind": "scene",
   "cat": "CAT_TECH",
   "idea": "a mother is annoyed that an app keeps crashing; her son asks if she updated it, and she realises she needs to update the app",
-  "moment": "On the sofa at home: Leila holds up her phone with a frustrated face, the screen showing a simple sad broken-app icon; Timo leans over from beside her and taps the phone, showing her a round circular update arrow icon; Leila's face changes to 'aha' with a raised finger",
+  "moment": "ONE single moment on the sofa at home, each person appears only once: Leila, still a little frustrated, holds up her phone whose screen shows a simple sad broken-app icon; Timo leans over from beside her and taps a round circular update arrow icon on the same phone; Leila raises her other index finger in an 'aha' gesture",
   "show": [
    "Leila holding her phone, frustrated",
    "phone screen with a broken app icon",
@@ -19852,7 +19873,9 @@
    "logos",
    "speech bubbles",
    "question marks",
-   "readable screen text"
+   "readable screen text",
+   "the same person twice",
+   "comic panels or a before/after split"
   ],
   "cast": [
    "leila",
