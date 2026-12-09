@@ -19998,15 +19998,14 @@
   "kind": "scene",
   "cat": "CAT_FAMILY",
   "idea": "a granddaughter on a video call tells her far-away grandmother that she misses her",
-  "moment": "Mia sits on the sofa in the living room holding a tablet in both hands; on the tablet screen grandma Rosa waves from her own kitchen; Mia presses the tablet to her chest in a hug with a soft longing smile, a small thought cloud above her shows her and grandma hugging; on the shelf a framed photo-like drawing of Mia with Rosa",
+  "moment": "Mia sits on the sofa in the living room holding a big tablet in both hands, the screen turned sideways so the viewer can see it; on the tablet screen grandma Rosa, in her own far-away kitchen, smiles back; Mia leans her cheek against the edge of the tablet with a soft, longing smile and a small sad tilt of her head, one hand touching the screen near grandma's face",
   "show": [
-   "Mia on the sofa hugging a tablet",
-   "grandma Rosa waving on the tablet screen",
-   "thought cloud of Mia and Rosa hugging",
-   "framed picture of Mia and Rosa on a shelf",
+   "Mia on the sofa holding a tablet with the screen visible to the viewer",
+   "grandma Rosa on the tablet screen in her kitchen",
+   "Mia's hand touching the screen",
    "cushions"
   ],
-  "hook": "Mia hugging the tablet that shows her grandmother",
+  "hook": "Mia leaning lovingly against the tablet that shows her grandmother",
   "avoid": [
    "text",
    "letters",
@@ -20018,7 +20017,9 @@
    "sound marks",
    "the same person twice",
    "comic panels or a before/after split",
-   "readable screen text"
+   "readable screen text",
+   "thought clouds",
+   "framed pictures"
   ],
   "cast": [
    "mia",
