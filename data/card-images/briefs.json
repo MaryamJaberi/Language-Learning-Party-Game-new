@@ -21715,11 +21715,11 @@
   "kind": "scene",
   "cat": "CAT_WORK",
   "idea": "just before a meeting, the office printer jams again and a man pulls out crumpled paper in frustration",
-  "moment": "In an office: Sam, holding a laptop under one arm, bends at a big office printer with its front flap open and pulls out a crumpled, torn sheet of paper; a red warning light blinks on the printer; behind him through a glass wall, colleagues already sit around a meeting table waiting",
+  "moment": "In an office: Sam, holding a laptop under one arm, bends at a big office printer with its front flap open and pulls out a crumpled, torn sheet of paper while looking back at Adam; a red warning light blinks on the printer; Adam, a young colleague, hurries over with a calm smile, holding out a fresh stack of paper; behind them through a glass wall, colleagues already sit around a meeting table waiting",
   "show": [
    "big office printer with the flap open and a red light",
-   "Sam pulling out a crumpled sheet of paper",
-   "laptop under his arm",
+   "Sam pulling out a crumpled sheet of paper, laptop under his arm",
+   "Adam hurrying over with a neat stack of white paper, kind helpful face",
    "meeting room behind a glass wall with people waiting at a table",
    "desk, chair and a plant"
   ],
@@ -21739,7 +21739,27 @@
    "screens with writing"
   ],
   "cast": [
-   "sam"
-  ]
+   "sam",
+   "adam"
+  ],
+  "reply": "Don't worry. I can help you!",
+  "reply_show": "Adam hurries to Sam with a fresh stack of paper and a calm, helpful smile, one hand reaching toward the printer",
+  "reply_tr": {
+   "nl": "Geen zorgen. Ik help je!",
+   "de": "Keine Sorge. Ich helfe dir!",
+   "fr": "Ne t'inquiète pas. Je t'aide !",
+   "es": "No te preocupes. ¡Te ayudo!",
+   "it": "Non preoccuparti. Ti aiuto io!",
+   "pt": "Não se preocupe. Eu te ajudo!",
+   "tr": "Merak etme. Sana yardım ederim!",
+   "pl": "Nie martw się. Pomogę ci!",
+   "uk": "Не хвилюйся. Я тобі допоможу!",
+   "ar": "لا تقلق. سأساعدك!",
+   "fa": "نگران نباش. کمکت می‌کنم!",
+   "hi": "चिंता मत करो। मैं तुम्हारी मदद करता हूँ!",
+   "zh": "别担心，我来帮你！",
+   "ja": "大丈夫。手伝うよ！",
+   "ko": "걱정 마. 내가 도와줄게!"
+  }
  }
 }
