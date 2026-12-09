@@ -4,6 +4,7 @@ import { getContentBaseUrl } from '../contentStore';
 import { ArrowLeft, ArrowRight, Volume2, BookOpenText } from 'lucide-react';
 import LexThumb from '../src/visual/LexThumb';
 import ArtThumb, { artHasVisual } from '../src/visual/ArtThumb';
+import { ResilientImg } from '../src/visual/ArtImage';
 import { useArt } from '../src/visual/ArtScene';
 import { LEXICON, type LexEntry } from '../src/visual/lexicon';
 import { tx, txt, uiDigits } from '../i18n/runtime';
@@ -63,6 +64,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
   const [mode, setMode] = useState<'words' | 'sentences' | 'dialogues'>('words');
   // تصویرهای Canva دیکشنری (d_<id>)؛ تا ساخته نشده‌اند، طرح موقت با کد نشان داده می‌شود
   const [images, setImages] = useState<Record<string, string>>({});
+  const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
   const art = useArt();
   useEffect(() => {
     let alive = true;
@@ -164,8 +166,16 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
               className="group rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-1.5 text-center cursor-pointer active:scale-[0.97] transition-transform"
               data-testid={`dict-${entry.id}`}
             >
-              {images[`d_${entry.id}`] ? (
-                <img src={images[`d_${entry.id}`]} alt={entry[target]} loading="lazy" decoding="async" className="block w-full h-auto rounded-xl object-cover" style={{ aspectRatio: '1 / 1', objectPosition: '50% 35%' }} />
+              {images[`d_${entry.id}`] && !failedImages[`d_${entry.id}`] ? (
+                <ResilientImg
+                  src={images[`d_${entry.id}`]}
+                  alt={entry[target]}
+                  loading="lazy"
+                  decoding="async"
+                  onFail={() => setFailedImages((prev) => ({ ...prev, [`d_${entry.id}`]: true }))}
+                  className="block w-full h-auto rounded-xl object-cover"
+                  style={{ aspectRatio: '1 / 1', objectPosition: '50% 35%' }}
+                />
               ) : art && artHasVisual(art, entry.visual) ? (
                 <ArtThumb visual={entry.visual} art={art} title={entry[target]} className="block w-full h-auto rounded-xl" />
               ) : (

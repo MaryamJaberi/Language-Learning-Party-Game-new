@@ -11,8 +11,10 @@ import { FAMILY, lookFor } from './people';
 import { FAMILY_PETS } from './animals';
 import { EffectMark } from './effects';
 import { W, H } from './places';
-import { fetchContentJSON, getContentBaseUrl } from '../../contentStore';
+import { fetchContentJSON } from '../../contentStore';
 import { propMeta } from './propMeta';
+import { ArtSvgImage, artAssetUrl } from './ArtImage';
+import Scene from './Scene';
 
 type Piece = { w: number; h: number; reach?: 'left' | 'right' };
 export interface ArtIndex {
@@ -37,7 +39,7 @@ export function useArt(): ArtIndex | null {
   }, []);
   return art;
 }
-const url = (p: string) => getContentBaseUrl() + 'data/art/' + p + '.webp';
+const url = (p: string) => artAssetUrl(p);
 
 /** خط پای آدم‌ها در صحنهٔ Canva (پس‌زمینه‌ها کف بلندتری دارند تا صحنهٔ کدی) */
 export const ART_FOOT = 252;
@@ -124,7 +126,7 @@ function effectAt(pl: Placed, id: Effect): [number, number] {
 
 const SCENE_WIDE: Effect[] = ['rain', 'snow'];
 
-export function ArtSceneContent({ spec, art }: { spec: SceneSpec; art: ArtIndex }) {
+export function ArtSceneContent({ spec, art, onFail }: { spec: SceneSpec; art: ArtIndex; onFail?: () => void }) {
   const placeId = PLACE_ALIAS[spec.place] || spec.place;
   const bg = art.places[placeId];
   const placed = spec.actors.map((a) => placeActor(art, a));
@@ -146,7 +148,7 @@ export function ArtSceneContent({ spec, art }: { spec: SceneSpec; art: ArtIndex 
       <g key={`p${front ? 'f' : 'b'}${k}`}>
         {grounded && <ellipse cx={p.x} cy={bottom - 2} rx={w * 0.46} ry={Math.max(3, Math.min(7, w * 0.05))} fill="#5A3C1E" opacity={0.16} />}
         {onTable && !grounded && <ellipse cx={p.x} cy={bottom - 1} rx={w * 0.4} ry={2.2} fill="#5A3C1E" opacity={0.18} />}
-        <image href={url('props/' + p.id)} x={p.x - w / 2} y={bottom - h} width={w} height={h} />
+        <ArtSvgImage href={url('props/' + p.id)} x={p.x - w / 2} y={bottom - h} width={w} height={h} onFail={onFail} />
       </g>
     );
   });
@@ -172,7 +174,7 @@ export function ArtSceneContent({ spec, art }: { spec: SceneSpec; art: ArtIndex 
           const pc = art.props[id];
           const k = Math.min(34 / pc.w, 34 / pc.h);
           const w = pc.w * k, h = pc.h * k;
-          return <image key={id} href={url('props/' + id)} x={bx + pad + i * cell + (cell - w) / 2} y={by + (bh - h) / 2} width={w} height={h} />;
+          return <ArtSvgImage key={id} href={url('props/' + id)} x={bx + pad + i * cell + (cell - w) / 2} y={by + (bh - h) / 2} width={w} height={h} onFail={onFail} />;
         })}
       </g>
     );
@@ -180,7 +182,7 @@ export function ArtSceneContent({ spec, art }: { spec: SceneSpec; art: ArtIndex 
   return (
     <g>
       {bg ? (
-        <image href={url('places/' + placeId)} x={0} y={-3} width={W} height={W * (bg.h / bg.w)} preserveAspectRatio="xMidYMid slice" />
+        <ArtSvgImage href={url('places/' + placeId)} x={0} y={-3} width={W} height={W * (bg.h / bg.w)} preserveAspectRatio="xMidYMid slice" onFail={onFail} />
       ) : (
         <rect width={W} height={H} fill="#FBF5EA" />
       )}
@@ -195,16 +197,17 @@ export function ArtSceneContent({ spec, art }: { spec: SceneSpec; art: ArtIndex 
         return (
           <g key={i}>
             <ellipse cx={pl.x} cy={pl.foot - 2} rx={pl.w * 0.42} ry={5} fill="#5A3C1E" opacity={0.16} />
-            <image
+            <ArtSvgImage
               href={pl.src}
               x={pl.mirror ? -(pl.x + pl.w / 2) : pl.x - pl.w / 2}
               y={pl.foot - pl.h}
               width={pl.w}
               height={pl.h}
               transform={pl.mirror ? 'scale(-1,1)' : undefined}
+              onFail={onFail}
             />
             {holds && (
-              <image href={url('props/' + a.holds)} x={pl.x + pl.w * 0.35 * pl.f - (hh * holds.w / holds.h) / 2} y={pl.foot - pl.h * 0.6} width={hh * holds.w / holds.h} height={hh} />
+              <ArtSvgImage href={url('props/' + a.holds)} x={pl.x + pl.w * 0.35 * pl.f - (hh * holds.w / holds.h) / 2} y={pl.foot - pl.h * 0.6} width={hh * holds.w / holds.h} height={hh} onFail={onFail} />
             )}
           </g>
         );
@@ -220,17 +223,27 @@ export function ArtSceneContent({ spec, art }: { spec: SceneSpec; art: ArtIndex 
   );
 }
 
-/** صحنهٔ کامل. اگر تکه‌های Canva هنوز بار نشده‌اند، null برمی‌گرداند تا والد طرح کدی را نشان دهد. */
+/** صحنهٔ کامل. اگر تکه‌ای بار نشود، بی‌وقفه به طرح کدی (Scene) برمی‌گردد تا آیکون شکسته دیده نشود. */
 export default function ArtScene({ spec, art, className = '', title }: { spec: SceneSpec; art: ArtIndex; className?: string; title?: string }) {
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    setFailed(false);
+  }, [spec]);
+
+  if (failed) {
+    return <Scene spec={spec} className={className} />;
+  }
   return (
     <svg viewBox={`0 0 ${W} ${H}`} className={className} role="img" aria-label={title || spec.caption || ''} xmlns="http://www.w3.org/2000/svg">
-      <ArtSceneContent spec={spec} art={art} />
+      <ArtSceneContent spec={spec} art={art} onFail={() => setFailed(true)} />
     </svg>
   );
 }
 
-/** آیا همهٔ آدم‌های صحنه تکهٔ Canva دارند؟ اگر نه، طرح کدی بهتر است تا صحنهٔ نیمه‌کاره. */
+/** آیا همهٔ آدم‌ها و پس‌زمینهٔ صحنه تکهٔ Canva دارند؟ اگر نه، طرح کدی بهتر است تا صحنهٔ نیمه‌کاره. */
 export function artCovers(art: ArtIndex, spec: SceneSpec): boolean {
+  const placeId = PLACE_ALIAS[spec.place] || spec.place;
+  if (placeId && !art.places[placeId]) return false;
   return spec.actors.every((a) => artShowsActor(art, a));
 }
 

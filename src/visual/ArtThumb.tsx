@@ -1,12 +1,13 @@
 /** تصویر مربعی واژهٔ دیکشنری از تکه‌های Canva (همتای LexThumb). */
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import type { Visual } from './lexicon';
-import { ArtSceneContent, placeActor, artShowsActor, ART_FOOT, type ArtIndex } from './ArtScene';
+import { ArtSceneContent, placeActor, artShowsActor, artCovers, ART_FOOT, type ArtIndex } from './ArtScene';
 import { FAMILY_PETS } from './animals';
 import { W, H } from './places';
-import { getContentBaseUrl } from '../../contentStore';
+import { ArtSvgImage, artAssetUrl } from './ArtImage';
+import LexThumb from './LexThumb';
 
-const url = (p: string) => getContentBaseUrl() + 'data/art/' + p + '.webp';
+const url = (p: string) => artAssetUrl(p);
 const S = 120;
 
 function fit(w: number, h: number, box: number) {
@@ -21,11 +22,21 @@ export function artHasVisual(art: ArtIndex, v: Visual): boolean {
     case 'prop': return !!art.props[v.id] && (v.with || []).every((id) => !!art.props[id]);
     case 'animal': return !!art.animals[FAMILY_PETS[v.id] || v.id];
     case 'place': return !!art.places[v.id === 'hospital' ? 'doctor' : v.id === 'outside' ? 'park' : v.id];
-    case 'scene': return v.spec.actors.every((a) => artShowsActor(art, a));
+    case 'scene': return artCovers(art, v.spec);
   }
 }
 
 export default function ArtThumb({ visual, art, className = '', title }: { visual: Visual; art: ArtIndex; className?: string; title?: string }) {
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    setFailed(false);
+  }, [visual]);
+
+  if (failed) {
+    return <LexThumb visual={visual} className={className} title={title} />;
+  }
+
+  const handleFail = () => setFailed(true);
   let body: React.ReactNode = null;
   let viewBox = `0 0 ${S} ${S}`;
   const disc = <circle cx={60} cy={62} r={50} fill="#FFFFFF" opacity={0.75} />;
@@ -41,7 +52,7 @@ export default function ArtThumb({ visual, art, className = '', title }: { visua
       body = (
         <>
           {disc}
-          <image href={pl.src} x={pl.mirror ? -(x + w) : x} y={y} width={w} height={h} transform={pl.mirror ? 'scale(-1,1)' : undefined} />
+          <ArtSvgImage href={pl.src} x={pl.mirror ? -(x + w) : x} y={y} width={w} height={h} transform={pl.mirror ? 'scale(-1,1)' : undefined} onFail={handleFail} />
         </>
       );
       break;
@@ -59,12 +70,12 @@ export default function ArtThumb({ visual, art, className = '', title }: { visua
           // هر شیء در قاب هم‌اندازه، کمی هم‌پوشان تا هیچ‌کدام ریز نشود
           const { w, h } = fit(q.w, q.h, 64);
           const cx = 18 + step / 2 + i * step;
-          return <image key={id} href={url('props/' + id)} x={cx - w / 2} y={62 - h / 2} width={w} height={h} />;
+          return <ArtSvgImage key={id} href={url('props/' + id)} x={cx - w / 2} y={62 - h / 2} width={w} height={h} onFail={handleFail} />;
         })}</>;
         break;
       }
       const { w, h } = fit(p.w, p.h, 88);
-      body = <>{ground}<image href={url('props/' + visual.id)} x={60 - w / 2} y={62 - h / 2} width={w} height={h} /></>;
+      body = <>{ground}<ArtSvgImage href={url('props/' + visual.id)} x={60 - w / 2} y={62 - h / 2} width={w} height={h} onFail={handleFail} /></>;
       break;
     }
     case 'animal': {
@@ -72,19 +83,19 @@ export default function ArtThumb({ visual, art, className = '', title }: { visua
       const p = art.animals[id];
       if (!p) break;
       const { w, h } = fit(p.w, p.h, 94);
-      body = <>{disc}<image href={url('animals/' + id)} x={60 - w / 2} y={62 - h / 2} width={w} height={h} /></>;
+      body = <>{disc}<ArtSvgImage href={url('animals/' + id)} x={60 - w / 2} y={62 - h / 2} width={w} height={h} onFail={handleFail} /></>;
       break;
     }
     case 'place': {
       const id = visual.id === 'hospital' ? 'doctor' : visual.id === 'outside' ? 'park' : visual.id;
       if (!art.places[id]) break;
-      body = <image href={url('places/' + id)} x={-60} y={0} width={240} height={160} preserveAspectRatio="xMidYMid slice" />;
+      body = <ArtSvgImage href={url('places/' + id)} x={-60} y={0} width={240} height={160} preserveAspectRatio="xMidYMid slice" onFail={handleFail} />;
       if (visual.night) {
         // شب: آسمان تیره، ماه و چند ستاره؛ با تیرگیِ کم صحنه شبیه غروب می‌شد
         const stars = [[18, 14], [44, 24], [70, 10], [92, 30], [30, 38], [104, 12]];
         body = <>{body}<rect width={S} height={S} fill="#0E1638" opacity={0.6} />
           {stars.map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r={1.6} fill="#FFF6C8" />)}
-          {art.props.moon && <image href={url('props/moon')} x={78} y={6} width={30} height={30} />}</>;
+          {art.props.moon && <ArtSvgImage href={url('props/moon')} x={78} y={6} width={30} height={30} onFail={handleFail} />}</>;
       }
       break;
     }
@@ -97,7 +108,7 @@ export default function ArtThumb({ visual, art, className = '', title }: { visua
       const x0 = Math.max(0, Math.min(W - size, cx - size / 2));
       const y0 = Math.max(0, ART_FOOT + 6 - size);
       viewBox = `${x0} ${y0} ${size} ${size}`;
-      body = <ArtSceneContent spec={visual.spec} art={art} />;
+      body = <ArtSceneContent spec={visual.spec} art={art} onFail={handleFail} />;
       break;
     }
   }

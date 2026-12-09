@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { loadManifest, lineText, type DialogueLine } from './CardImage';
+import CardScene from './CardScene';
+import { ResilientImg } from '../src/visual/ArtImage';
 import { fetchContentJSON, getContentBaseUrl } from '../contentStore';
 import { topicCategory, TOPIC_ORDER } from '../src/visual/topicCategories';
 import { tUI } from '../ui';
@@ -54,6 +56,7 @@ export default function SentencePictures({ target, native, isRTL, language, kind
   const [pictures, setPictures] = useState<Picture[] | null>(null);
   const [decks, setDecks] = useState<Record<string, Deck>>({});
   const [cat, setCat] = useState<string | null>(null);
+  const [failedFiles, setFailedFiles] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     let alive = true;
@@ -133,14 +136,19 @@ export default function SentencePictures({ target, native, isRTL, language, kind
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" role="list" aria-label={txt(isRTL, '{0} تصویر', '{0} pictures', [counts[active!] || 0])}>
         {visible.filter((p) => p.cat === active).map((p) => (
           <div key={p.file} role="listitem" className="rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-1.5" data-testid={`sentence-pic-${p.cards[0]}`}>
-            <img
-              src={getContentBaseUrl() + 'data/card-images/' + p.file}
-              alt=""
-              loading="lazy"
-              decoding="async"
-              className="block w-full h-auto rounded-xl object-cover"
-              style={{ aspectRatio: p.ratio }}
-            />
+            {failedFiles[p.file] ? (
+              <CardScene sceneKey={p.cards[0]} className="w-full" />
+            ) : (
+              <ResilientImg
+                src={getContentBaseUrl() + 'data/card-images/' + p.file}
+                alt=""
+                loading="lazy"
+                decoding="async"
+                onFail={() => setFailedFiles((prev) => ({ ...prev, [p.file]: true }))}
+                className="block w-full h-auto rounded-xl object-cover"
+                style={{ aspectRatio: p.ratio }}
+              />
+            )}
             {kind === 'dialogues' && p.dialogue ? (
               <div className="mt-1 space-y-0.5">
                 {p.dialogue.map((l, i) => {
