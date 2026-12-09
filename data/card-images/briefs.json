@@ -18912,15 +18912,15 @@
   "kind": "scene",
   "cat": "CAT_NATURE",
   "idea": "on a walk in the park the grandmother sees dark clouds and says it will rain; the grandfather asks if she has an umbrella and she shows it",
-  "moment": "In a green park by a duck pond with trees and a bench: Rosa points up at big dark grey rain clouds rolling in over the trees; Yusuf next to her, in a flat cap, looks up and then at her bag; Rosa pulls a folded blue umbrella out of her handbag; two ducks on the pond; the first drops falling",
+  "moment": "In a green park by a duck pond with trees and a bench: Rosa points up with one hand at big dark grey rain clouds rolling in over the trees; with her other hand she holds up a big closed bright blue umbrella that she has just pulled out of her open handbag, the umbrella clearly visible against her cardigan; Yusuf next to her, in a flat cap, looks at the blue umbrella with a relieved smile; two ducks on the pond; the first drops falling",
   "show": [
    "Rosa pointing up at dark grey clouds",
-   "Yusuf in a flat cap looking at her",
-   "Rosa pulling a folded blue umbrella out of her handbag",
+   "a big closed bright blue umbrella held up in Rosa's other hand, just out of her open handbag",
+   "Yusuf in a flat cap looking at the umbrella, relieved",
    "duck pond with two ducks, trees, park bench",
    "first raindrops"
   ],
-  "hook": "the dark clouds over the park and the umbrella coming out of the handbag",
+  "hook": "the big bright blue umbrella held up under the dark clouds",
   "avoid": [
    "text",
    "letters",
@@ -18969,7 +18969,7 @@
     }
    }
   ],
-  "reply_show": "'look at those clouds' is Rosa pointing up at the dark clouds; 'going to rain' is the first drops; 'are you taking an umbrella' is Yusuf looking at her bag; 'here it is' is Rosa pulling the blue umbrella out"
+  "reply_show": "'look at those clouds' is Rosa pointing up at the dark clouds; 'going to rain' is the first drops; 'are you taking an umbrella' is Yusuf looking at the umbrella; 'here it is' is the big blue umbrella Rosa holds up from her open handbag"
  },
  "pat_fa_ezafe_7": {
   "kind": "scene",
