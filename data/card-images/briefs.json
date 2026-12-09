@@ -19942,5 +19942,461 @@
   "cast": [
    "rona"
   ]
+ },
+ "c_the_majority_wins": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a family votes on dinner by raising hands; three want pizza, one wants soup, so pizza wins",
+  "moment": "Evening at the family dining table at home: Timo, Mia and Sam raise their hands high under one shared thought cloud showing a pizza; Leila alone raises her hand under a small thought cloud with a bowl of soup and smiles, accepting; Sam counts the raised hands with his other pointing finger; Mia cheers",
+  "show": [
+   "family dining table with plates, glasses and forks",
+   "three raised hands under a pizza thought cloud",
+   "one raised hand under a soup-bowl thought cloud",
+   "Sam counting hands with a pointing finger",
+   "Mia cheering"
+  ],
+  "hook": "three hands under the pizza cloud against one hand under the soup cloud",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split"
+  ],
+  "cast": [
+   "sam",
+   "timo",
+   "mia",
+   "leila"
+  ],
+  "reply": "Yes! Pizza tonight!",
+  "reply_show": "Mia cheers with both arms up under the big pizza cloud",
+  "reply_tr": {
+   "nl": "Ja! Vanavond pizza!",
+   "de": "Ja! Heute Abend Pizza!",
+   "fr": "Oui ! Pizza ce soir !",
+   "es": "¡Sí! ¡Pizza esta noche!",
+   "it": "Sì! Pizza stasera!",
+   "pt": "Sim! Pizza hoje à noite!",
+   "tr": "Evet! Bu akşam pizza!",
+   "pl": "Tak! Dziś wieczorem pizza!",
+   "uk": "Так! Сьогодні піца!",
+   "ar": "نعم! بيتزا الليلة!",
+   "fa": "آره! امشب پیتزا!",
+   "hi": "हाँ! आज रात पिज़्ज़ा!",
+   "zh": "太好了！今晚吃披萨！",
+   "ja": "やった！今夜はピザ！",
+   "ko": "좋아! 오늘 밤은 피자!"
+  }
+ },
+ "c_i_miss_you": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a granddaughter on a video call tells her far-away grandmother that she misses her",
+  "moment": "Mia sits on the sofa in the living room holding a big tablet in both hands, the screen turned sideways so the viewer can see it; on the tablet screen grandma Rosa, in her own far-away kitchen, smiles back; Mia leans her cheek against the edge of the tablet with a soft, longing smile and a small sad tilt of her head, one hand touching the screen near grandma's face",
+  "show": [
+   "Mia on the sofa holding a tablet with the screen visible to the viewer",
+   "grandma Rosa on the tablet screen in her kitchen",
+   "Mia's hand touching the screen",
+   "cushions"
+  ],
+  "hook": "Mia leaning lovingly against the tablet that shows her grandmother",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "readable screen text",
+   "thought clouds",
+   "framed pictures"
+  ],
+  "cast": [
+   "mia",
+   "rosa"
+  ],
+  "reply": "I miss you too!",
+  "reply_show": "on the screen Rosa holds her hand on her heart and blows a kiss back",
+  "reply_tr": {
+   "nl": "Ik mis jou ook!",
+   "de": "Ich vermisse dich auch!",
+   "fr": "Tu me manques aussi !",
+   "es": "¡Yo también te echo de menos!",
+   "it": "Anche tu mi manchi!",
+   "pt": "Também sinto sua falta!",
+   "tr": "Ben de seni özledim!",
+   "pl": "Ja też za tobą tęsknię!",
+   "uk": "Я теж за тобою сумую!",
+   "ar": "وأنا أيضًا أشتاق إليكِ!",
+   "fa": "منم دلم برات تنگ شده!",
+   "hi": "मुझे भी तुम्हारी याद आती है!",
+   "zh": "我也想你！",
+   "ja": "私も会いたいよ！",
+   "ko": "나도 보고 싶어!"
+  }
+ },
+ "c_i_missed_the_last_bus": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a young man reaches the bus stop at night just as the last bus drives away, and his friend suggests a taxi",
+  "moment": "Late night at a city bus stop with a shelter and a street lamp: Adam, out of breath, arrives running with his arm stretched toward the bus that is already driving away, its red back lights small in the distance; the bus stop timetable board is empty of other buses and the street is dark and quiet; Nika stands beside him and waves her arm at a yellow taxi coming the other way",
+  "show": [
+   "bus stop shelter at night",
+   "Adam running with arm out toward the leaving bus",
+   "bus driving away with red back lights",
+   "dark quiet street, moon",
+   "Nika waving at a yellow taxi"
+  ],
+  "hook": "the bus driving away from Adam's outstretched hand at night",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clock faces"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Let's take a taxi.",
+  "reply_show": "Nika waves down a yellow taxi coming toward them",
+  "reply_tr": {
+   "nl": "Laten we een taxi nemen.",
+   "de": "Nehmen wir ein Taxi.",
+   "fr": "Prenons un taxi.",
+   "es": "Tomemos un taxi.",
+   "it": "Prendiamo un taxi.",
+   "pt": "Vamos pegar um táxi.",
+   "tr": "Hadi taksiye binelim.",
+   "pl": "Weźmy taksówkę.",
+   "uk": "Візьмімо таксі.",
+   "ar": "لنأخذ سيارة أجرة.",
+   "fa": "بیا تاکسی بگیریم.",
+   "hi": "चलो टैक्सी ले लेते हैं।",
+   "zh": "我们打车吧。",
+   "ja": "タクシーに乗ろう。",
+   "ko": "택시 타자."
+  }
+ },
+ "c_personally_i_prefer_tea": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a grandfather offers coffee; the grandmother says she prefers tea, so he puts the kettle on",
+  "moment": "ONE moment in the grandparents' cosy kitchen, each person once: Yusuf stands at the counter holding a coffee jar in one hand and already switching on an electric kettle with the other; Rosa sits at the small kitchen table, smiling, holding up an empty teacup and pointing at a teapot and a box of tea bags beside her, with a small thought cloud of a cup of tea; a plate of biscuits on the table",
+  "show": [
+   "kitchen counter with an electric kettle",
+   "Yusuf with a coffee jar switching on the kettle",
+   "Rosa at the table holding up an empty teacup",
+   "teapot and tea bags",
+   "thought cloud with a cup of tea",
+   "plate of biscuits"
+  ],
+  "hook": "Rosa's raised teacup and tea thought cloud next to Yusuf's unused coffee jar",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Personally, I prefer tea.",
+    "id": "c_personally_i_prefer_tea"
+   },
+   {
+    "by": "yusuf",
+    "text": "I'll put the kettle on.",
+    "id": "c_ill_put_the_kettle_on"
+   },
+   {
+    "by": "rosa",
+    "text": "Thank you, dear!",
+    "tr": {
+     "nl": "Dank je, lieverd!",
+     "de": "Danke, mein Lieber!",
+     "fr": "Merci, mon chéri !",
+     "es": "¡Gracias, cariño!",
+     "it": "Grazie, caro!",
+     "pt": "Obrigada, querido!",
+     "tr": "Teşekkürler canım!",
+     "pl": "Dziękuję, kochanie!",
+     "uk": "Дякую, любий!",
+     "ar": "شكرًا يا عزيزي!",
+     "fa": "مرسی عزیزم!",
+     "hi": "धन्यवाद, प्रिय!",
+     "zh": "谢谢你，亲爱的！",
+     "ja": "ありがとう、あなた。",
+     "ko": "고마워요, 여보!"
+    }
+   }
+  ],
+  "reply_show": "'prefer tea' is Rosa's raised teacup and tea cloud while Yusuf holds the coffee jar; 'put the kettle on' is Yusuf switching on the kettle; 'thank you, dear' is Rosa's warm smile toward him"
+ },
+ "c_whats_your_favourite_team": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a football-loving girl asks a young man his favourite team; he says he is not into sports; she invites him to play",
+  "moment": "ONE moment at the edge of a small park football pitch with a goal and a few kids playing behind: Rona in her football jersey and a team scarf holds a football under her arm and points at him curiously; Adam sits on a bench with an open book, shrugging with both palms up and an apologetic smile; Rona then tosses the ball gently toward him and waves him over to the pitch",
+  "show": [
+   "park football pitch with a goal",
+   "Rona in a football jersey and scarf with a ball",
+   "Adam on a bench with an open book, shrugging",
+   "kids playing football in the background"
+  ],
+  "hook": "jersey-and-ball Rona facing book-reading, shrugging Adam",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "team crests"
+  ],
+  "cast": [
+   "rona",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "rona",
+    "text": "What's your favourite team?",
+    "id": "c_whats_your_favourite_team"
+   },
+   {
+    "by": "adam",
+    "text": "I'm not into sports.",
+    "id": "c_im_not_into_sports"
+   },
+   {
+    "by": "rona",
+    "text": "Come and play with us!",
+    "tr": {
+     "nl": "Kom met ons spelen!",
+     "de": "Komm, spiel mit uns!",
+     "fr": "Viens jouer avec nous !",
+     "es": "¡Ven a jugar con nosotros!",
+     "it": "Vieni a giocare con noi!",
+     "pt": "Vem jogar com a gente!",
+     "tr": "Gel bizimle oyna!",
+     "pl": "Chodź z nami pograć!",
+     "uk": "Ходи грати з нами!",
+     "ar": "تعال والعب معنا!",
+     "fa": "بیا با ما بازی کن!",
+     "hi": "आओ, हमारे साथ खेलो!",
+     "zh": "来和我们一起玩吧！",
+     "ja": "一緒に遊ぼうよ！",
+     "ko": "같이 놀자!"
+    }
+   }
+  ],
+  "reply_show": "'favourite team' is Rona's jersey, scarf and curious pointing; 'not into sports' is Adam's shrug with his book; 'come and play' is Rona waving him toward the pitch with the ball"
+ },
+ "c_hes_in_a_meeting_right_now": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a visitor asks for a man at an office reception; the receptionist says he is in a meeting, and they arrange another time",
+  "moment": "ONE moment at an office reception desk: Zara sits behind the desk and points over her shoulder at a glass-walled meeting room where Sam sits at a table with colleagues and a chart on a screen; Omid stands at the desk holding a folder, nodding; Zara holds an open desk calendar with blank squares and a pen ready",
+  "show": [
+   "reception desk with a computer and a plant",
+   "Zara pointing back at the glass meeting room",
+   "Sam inside the meeting room with two colleagues and a chart",
+   "Omid with a folder at the desk",
+   "open desk calendar with blank squares and a pen"
+  ],
+  "hook": "Sam visible through the glass, busy in the meeting, while Omid waits at reception",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "readable screen text",
+   "writing on the calendar"
+  ],
+  "cast": [
+   "zara",
+   "omid",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "He's in a meeting right now.",
+    "id": "c_hes_in_a_meeting_right_now"
+   },
+   {
+    "by": "omid",
+    "text": "Could we arrange a meeting?",
+    "id": "c_could_we_arrange_a_meeting"
+   },
+   {
+    "by": "zara",
+    "text": "Sure! How about tomorrow?",
+    "tr": {
+     "nl": "Natuurlijk! Wat dacht u van morgen?",
+     "de": "Gern! Wie wäre es mit morgen?",
+     "fr": "Bien sûr ! Demain, ça vous va ?",
+     "es": "¡Claro! ¿Qué tal mañana?",
+     "it": "Certo! Che ne dice di domani?",
+     "pt": "Claro! Que tal amanhã?",
+     "tr": "Tabii! Yarına ne dersiniz?",
+     "pl": "Oczywiście! Może jutro?",
+     "uk": "Звісно! Як щодо завтра?",
+     "ar": "بالتأكيد! ما رأيك في الغد؟",
+     "fa": "حتماً! فردا چطوره؟",
+     "hi": "ज़रूर! कल कैसा रहेगा?",
+     "zh": "当然！明天怎么样？",
+     "ja": "もちろんです！明日はいかがですか？",
+     "ko": "물론이죠! 내일 어떠세요?"
+    }
+   }
+  ],
+  "reply_show": "'in a meeting' is Zara pointing at Sam in the glass room; 'arrange a meeting' is Omid with his folder leaning in; 'how about tomorrow' is Zara with the open calendar and pen"
+ },
+ "c_the_signal_is_weak_in_this_area": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a man in the countryside can't get phone signal",
+  "moment": "On a grassy hill in the countryside with a few trees and sheep: Omid stands on tiptoe holding his phone as high as he can, squinting up at it with a frustrated face; above the phone a simple signal icon shows only one small bar filled and the other three empty",
+  "show": [
+   "Omid on tiptoe holding his phone high",
+   "signal icon with only one bar filled",
+   "green hills, trees, a couple of sheep",
+   "no buildings or masts nearby"
+  ],
+  "hook": "the phone held high showing just one signal bar",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_the_washing_machine_is_making_a_strange_noise": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a washing machine is shaking and noisy; a woman notices it and her husband rushes to switch it off",
+  "moment": "In a small laundry corner at home: a front-loading washing machine full of spinning clothes is shaking and has moved a little away from the wall, a sock is stuck in the door seal; Leila, holding a laundry basket, leans in with one hand cupped at her ear and a puzzled, worried face; Sam hurries in from the doorway and reaches out to press the machine's round power button; Pepper the orange cat has jumped back with its fur up",
+  "show": [
+   "front-loading washing machine shaking, slightly moved from the wall",
+   "sock stuck in the door seal",
+   "Leila with a laundry basket, hand cupped at her ear",
+   "Sam reaching for the round power button of the machine",
+   "Pepper the cat startled",
+   "laundry detergent bottle on a shelf"
+  ],
+  "hook": "Leila's hand at her ear while the machine shakes out of place",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "motion lines that look like letters"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Switch it off!",
+  "reply_show": "Sam hurries over and reaches for the machine's round power button",
+  "reply_tr": {
+   "nl": "Zet hem uit!",
+   "de": "Schalt sie aus!",
+   "fr": "Éteins-la !",
+   "es": "¡Apágala!",
+   "it": "Spegnila!",
+   "pt": "Desliga!",
+   "tr": "Kapat onu!",
+   "pl": "Wyłącz ją!",
+   "uk": "Вимкни її!",
+   "ar": "أطفئها!",
+   "fa": "خاموشش کن!",
+   "hi": "इसे बंद करो!",
+   "zh": "快关掉它！",
+   "ja": "止めて！",
+   "ko": "꺼!"
+  }
+ },
+ "c_i_skipped_breakfast": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a girl in a hurry left her breakfast untouched and is now hungry",
+  "moment": "Morning in the family kitchen: Mia, with her school bag on her back, stands by the kitchen door holding her rumbling stomach with a hungry face, looking back at the kitchen table where a full bowl of cereal with milk, an untouched toast and a full glass of orange juice wait on her place mat; a wall clock with no numbers",
+  "show": [
+   "Mia with a school bag holding her stomach",
+   "untouched full bowl of cereal, toast and orange juice on the table",
+   "kitchen door",
+   "fridge and counter"
+  ],
+  "hook": "the full, untouched breakfast left behind on the table",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clock numbers"
+  ],
+  "cast": [
+   "mia"
+  ]
  }
 }
