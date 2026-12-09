@@ -20294,11 +20294,12 @@
  "c_the_signal_is_weak_in_this_area": {
   "kind": "scene",
   "cat": "CAT_TECH",
-  "idea": "a man in the countryside can't get phone signal",
-  "moment": "On a grassy hill in the countryside with a few trees and sheep: Omid stands on tiptoe holding his phone as high as he can, squinting up at it with a frustrated face; above the phone a simple signal icon shows only one small bar filled and the other three empty",
+  "idea": "a man on a country walk can't get phone signal; his wife points him to the top of the hill",
+  "moment": "On a grassy path in the Dutch countryside with a few trees and sheep: Omid stands on tiptoe holding his phone as high as he can, squinting up at it with a frustrated face; above the phone a simple signal icon shows only one small bar filled and the other three empty; next to him Zara smiles and points up the path to the top of a higher green hill, where a small bench stands",
   "show": [
    "Omid on tiptoe holding his phone high",
    "signal icon with only one bar filled",
+   "Zara pointing up to the top of a higher hill with a small bench",
    "green hills, trees, a couple of sheep",
    "no buildings or masts nearby"
   ],
@@ -20316,8 +20317,28 @@
    "comic panels or a before/after split"
   ],
   "cast": [
-   "omid"
-  ]
+   "omid",
+   "zara"
+  ],
+  "reply": "Go up the hill!",
+  "reply_show": "Zara points up the path to the top of the higher hill",
+  "reply_tr": {
+   "nl": "Ga de heuvel op!",
+   "de": "Geh auf den Hügel!",
+   "fr": "Monte sur la colline !",
+   "es": "¡Sube la colina!",
+   "it": "Sali sulla collina!",
+   "pt": "Sobe o morro!",
+   "tr": "Tepeye çık!",
+   "pl": "Wejdź na wzgórze!",
+   "uk": "Піднімись на пагорб!",
+   "ar": "اصعد التلّ!",
+   "fa": "برو بالای تپه!",
+   "hi": "पहाड़ी पर चढ़ जाओ!",
+   "zh": "去山坡上面！",
+   "ja": "丘の上に行って！",
+   "ko": "언덕 위로 올라가!"
+  }
  },
  "c_the_washing_machine_is_making_a_strange_noise": {
   "kind": "scene",
