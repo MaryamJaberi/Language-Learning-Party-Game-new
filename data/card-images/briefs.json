@@ -19033,5 +19033,445 @@
    }
   ],
   "reply_show": "'the weather is nice' is the clear sky and Zara stretching into the sunshine; 'going for a walk' is the open door and garden path; 'good idea' is Omid smiling while putting on trainers; 'Biscuit is ready' is the dog holding his lead"
+ },
+ "pat_de_cases_8": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "at home a father finds a ringing pink phone on the sofa; the boy says it belongs to his sister, the little girl runs in happily and the father hands it to her",
+  "moment": "In the family living room: Sam stands by the sofa holding up a small pink phone that is ringing, with a puzzled face; Timo sits on the rug with a toy car and points towards the doorway; Mia runs in through the doorway with open arms and a big smile, her pink phone case matching her pink hair clips",
+  "show": [
+   "Sam holding up a ringing pink phone, puzzled",
+   "Timo on the rug pointing at his sister",
+   "Mia running in with open arms",
+   "sofa with cushions",
+   "rug",
+   "toy car",
+   "lamp",
+   "bookshelf"
+  ],
+  "hook": "the pink phone matching Mia's pink hair clips",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "phone screen content"
+  ],
+  "cast": [
+   "sam",
+   "timo",
+   "mia"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "The phone belongs to my sister.",
+    "id": "pat_de_cases_8"
+   },
+   {
+    "by": "mia",
+    "text": "It's mine! Thank you, Dad!",
+    "tr": {
+     "nl": "Hij is van mij! Dank je, papa!",
+     "de": "Das ist meins! Danke, Papa!",
+     "fr": "C'est le mien ! Merci, papa !",
+     "es": "¡Es mío! ¡Gracias, papá!",
+     "it": "È mio! Grazie, papà!",
+     "pt": "É meu! Obrigada, papai!",
+     "tr": "O benim! Teşekkürler, baba!",
+     "pl": "To mój! Dziękuję, tato!",
+     "uk": "Це мій! Дякую, тату!",
+     "ar": "إنه لي! شكرًا يا بابا!",
+     "fa": "مال منه! مرسی بابا!",
+     "hi": "यह मेरा है! धन्यवाद, पापा!",
+     "zh": "是我的！谢谢爸爸！",
+     "ja": "わたしの！ありがとう、パパ！",
+     "ko": "내 거야! 고마워요, 아빠!"
+    }
+   },
+   {
+    "by": "sam",
+    "text": "Here you are.",
+    "tr": {
+     "nl": "Alsjeblieft.",
+     "de": "Bitte schön.",
+     "fr": "Tiens.",
+     "es": "Aquí tienes.",
+     "it": "Ecco qua.",
+     "pt": "Aqui está.",
+     "tr": "Al bakalım.",
+     "pl": "Proszę.",
+     "uk": "Тримай.",
+     "ar": "تفضلي.",
+     "fa": "بفرما.",
+     "hi": "यह लो।",
+     "zh": "给你。",
+     "ja": "はい、どうぞ。",
+     "ko": "여기 있어."
+    }
+   }
+  ],
+  "reply_show": "'belongs to my sister' is Timo pointing at Mia while Sam holds up the pink phone; 'it's mine' is Mia running in with open arms; 'here you are' is Sam holding the phone out to her"
+ },
+ "c_theres_leftovers_in_the_fridge": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "after school a hungry boy looks for food; his mother points to the fridge where yesterday's dinner is waiting in boxes, and he is delighted",
+  "moment": "In the family kitchen in the afternoon: Timo, school bag still on his back, holds his tummy with a hungry face; Leila at the counter smiles and points at the fridge; the fridge door is open showing glass boxes with rice and stew, a bowl of pasta and a jug of milk; Timo's face lights up",
+  "show": [
+   "Timo with school bag holding his tummy",
+   "Leila pointing at the fridge",
+   "open fridge with glass food boxes of rice, stew and pasta",
+   "microwave",
+   "kitchen counter",
+   "plates"
+  ],
+  "hook": "the open fridge full of glass boxes of yesterday's dinner",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "Great! I'm so hungry.",
+  "reply_show": "Timo's face lights up, he reaches for a box in the fridge while holding his tummy",
+  "reply_tr": {
+   "nl": "Super! Ik heb zo'n honger.",
+   "de": "Super! Ich habe so einen Hunger.",
+   "fr": "Super ! J'ai très faim.",
+   "es": "¡Genial! Tengo mucha hambre.",
+   "it": "Fantastico! Ho tanta fame.",
+   "pt": "Ótimo! Estou com muita fome.",
+   "tr": "Harika! Çok açım.",
+   "pl": "Super! Jestem bardzo głodny.",
+   "uk": "Чудово! Я такий голодний.",
+   "ar": "رائع! أنا جائع جدًا.",
+   "fa": "عالیه! خیلی گشنمه.",
+   "hi": "बढ़िया! मुझे बहुत भूख लगी है।",
+   "zh": "太好了！我好饿。",
+   "ja": "やった！すごくおなかすいた。",
+   "ko": "좋아요! 너무 배고파요."
+  }
+ },
+ "pat_de_cases_4": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a little girl secretly shows her mother a wrapped present and whispers that it is for her brother; the mother puts a finger to her lips: it's a surprise",
+  "moment": "In the hallway at home: Mia stands on tiptoe holding a wrapped present with a big ribbon, whispering to Leila, who bends down and holds a finger to her lips with a smile; through the doorway behind them Timo plays a video game on the sofa, not noticing; a few balloons by the door",
+  "show": [
+   "Mia holding a wrapped present with a ribbon",
+   "Leila bending down with a finger on her lips",
+   "Timo on the sofa in the next room not noticing",
+   "balloons",
+   "hallway with coats on hooks"
+  ],
+  "hook": "the finger on the lips while the brother sits unaware in the next room",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "birthday cake candles with numbers"
+  ],
+  "cast": [
+   "mia",
+   "leila",
+   "timo"
+  ],
+  "reply": "Shh! It's a surprise.",
+  "reply_show": "Leila holds a finger to her lips and glances at Timo, who does not see the present",
+  "reply_tr": {
+   "nl": "Sst! Het is een verrassing.",
+   "de": "Pst! Das ist eine Überraschung.",
+   "fr": "Chut ! C'est une surprise.",
+   "es": "¡Shh! Es una sorpresa.",
+   "it": "Shh! È una sorpresa.",
+   "pt": "Psiu! É surpresa.",
+   "tr": "Şşş! Bu bir sürpriz.",
+   "pl": "Ciii! To niespodzianka.",
+   "uk": "Тсс! Це сюрприз.",
+   "ar": "صه! إنها مفاجأة.",
+   "fa": "هیس! سورپرایزه.",
+   "hi": "श्श! यह सरप्राइज़ है।",
+   "zh": "嘘！这是个惊喜。",
+   "ja": "しーっ！サプライズだよ。",
+   "ko": "쉿! 깜짝 선물이야."
+  }
+ },
+ "c_could_you_write_that_down_for_me": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in an adult language class a student cannot catch a new word and asks the teacher to write it down; the teacher hands her a small card with the word",
+  "moment": "In a bright classroom of an evening language course: Nika sits at a desk with an open notebook and pen, leaning forward with a puzzled face and one hand cupped behind her ear; Leila the teacher stands at her desk and smiles while handing her a small white card with neat scribbles; a whiteboard, a world map and other students' desks behind",
+  "show": [
+   "Nika at a desk with open notebook and pen, hand behind her ear",
+   "Leila handing a small card",
+   "whiteboard",
+   "world map on the wall",
+   "desks and chairs",
+   "bookshelf with dictionaries"
+  ],
+  "hook": "the small card passing from teacher to student",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "readable writing on the card or board"
+  ],
+  "cast": [
+   "nika",
+   "leila"
+  ],
+  "reply": "Of course. Here you are.",
+  "reply_show": "Leila smiles and hands Nika the small card; Nika's notebook is ready to copy it",
+  "reply_tr": {
+   "nl": "Natuurlijk. Alsjeblieft.",
+   "de": "Natürlich. Bitte schön.",
+   "fr": "Bien sûr. Voilà.",
+   "es": "Claro. Aquí tienes.",
+   "it": "Certo. Ecco qua.",
+   "pt": "Claro. Aqui está.",
+   "tr": "Tabii. Buyurun.",
+   "pl": "Oczywiście. Proszę.",
+   "uk": "Звісно. Ось, тримай.",
+   "ar": "بالطبع. تفضلي.",
+   "fa": "حتماً. بفرمایید.",
+   "hi": "ज़रूर। यह लो।",
+   "zh": "当然。给你。",
+   "ja": "もちろん。はい、どうぞ。",
+   "ko": "물론이죠. 여기요."
+  }
+ },
+ "c_how_long_have_you_been_studying_english": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "two students chat at the start of an English class; she has been studying for a year and comes to class every Monday",
+  "moment": "In a language school classroom before the lesson: Adam, a new student, sits down next to Nika with a brand-new thin English book; Nika has a thick, well-used English book full of colourful sticky notes and a small British flag in a pen pot on her desk; she smiles proudly; a wall calendar with one weekday column marked by a row of ticks (no numbers)",
+  "show": [
+   "Adam with a new thin book, curious",
+   "Nika with a thick used book full of sticky notes",
+   "small British flag in a pen pot",
+   "calendar with a column of ticks",
+   "whiteboard",
+   "desks"
+  ],
+  "hook": "the thin new book next to the thick book full of sticky notes",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "How long have you been studying English?",
+    "id": "c_how_long_have_you_been_studying_english"
+   },
+   {
+    "by": "nika",
+    "text": "For one year.",
+    "tr": {
+     "nl": "Een jaar.",
+     "de": "Seit einem Jahr.",
+     "fr": "Depuis un an.",
+     "es": "Desde hace un año.",
+     "it": "Da un anno.",
+     "pt": "Há um ano.",
+     "tr": "Bir yıldır.",
+     "pl": "Od roku.",
+     "uk": "Уже рік.",
+     "ar": "منذ سنة.",
+     "fa": "یک ساله.",
+     "hi": "एक साल से।",
+     "zh": "一年了。",
+     "ja": "一年です。",
+     "ko": "1년 됐어요."
+    }
+   },
+   {
+    "by": "nika",
+    "text": "I attend class every Monday.",
+    "id": "pat_en_common_mistakes_3"
+   }
+  ],
+  "reply_show": "'how long' is Adam's thin new book next to Nika's thick, well-used one; 'one year' is the many sticky notes; 'every Monday' is the calendar with one column of ticks"
+ },
+ "pat_en_modals_4": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "at a picnic in the park a woman sees a dark cloud and says it might rain later; her husband smiles and shows the umbrella he brought",
+  "moment": "In a green park with trees and a pond: Sam and Leila sit on a picnic blanket with a basket, sandwiches and a thermos; the sky is sunny over them but one big dark grey cloud is coming from the side; Leila points up at the cloud with a worried face; Sam grins and holds up a closed blue umbrella",
+  "show": [
+   "Leila pointing at a dark cloud",
+   "sunny sky with one dark grey cloud coming",
+   "Sam holding up a closed blue umbrella",
+   "picnic blanket, basket, sandwiches, thermos",
+   "trees, pond, ducks"
+  ],
+  "hook": "the one dark cloud over a sunny picnic and the ready umbrella",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "rain falling"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "No problem. I have an umbrella.",
+  "reply_show": "Sam grins and holds up the closed blue umbrella",
+  "reply_tr": {
+   "nl": "Geen probleem. Ik heb een paraplu.",
+   "de": "Kein Problem. Ich habe einen Regenschirm.",
+   "fr": "Pas de problème. J'ai un parapluie.",
+   "es": "No pasa nada. Tengo un paraguas.",
+   "it": "Nessun problema. Ho un ombrello.",
+   "pt": "Sem problema. Eu tenho um guarda-chuva.",
+   "tr": "Sorun değil. Şemsiyem var.",
+   "pl": "Nie ma problemu. Mam parasol.",
+   "uk": "Не проблема. У мене є парасолька.",
+   "ar": "لا مشكلة. معي مظلة.",
+   "fa": "مشکلی نیست. چتر دارم.",
+   "hi": "कोई बात नहीं। मेरे पास छाता है।",
+   "zh": "没问题，我带伞了。",
+   "ja": "大丈夫。かさがあるよ。",
+   "ko": "괜찮아. 우산 있어."
+  }
+ },
+ "pat_en_articles_2": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "two friends arrive at the beach on a bright day; she is amazed by the good weather, he says it has been sunny all week, and she runs to swim",
+  "moment": "On a Dutch beach with dunes, blue sea and a bright sun in a clear sky: Nika in a sun hat throws her arms up happily towards the sun; Adam with a tanned face and sunglasses pushed up on his head carries a beach bag and a parasol and smiles knowingly; Nika already holds a swim ring, heading for the water",
+  "show": [
+   "Nika in a sun hat with arms up to the sun",
+   "bright sun and clear blue sky",
+   "Adam tanned with sunglasses, beach bag and parasol",
+   "swim ring",
+   "sea with small waves",
+   "dunes and beach grass",
+   "sand"
+  ],
+  "hook": "Nika's arms thrown up to the sun with a swim ring ready",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "clouds"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "What good weather!",
+    "id": "pat_en_articles_2"
+   },
+   {
+    "by": "adam",
+    "text": "The weather has been sunny for a week.",
+    "id": "pat_en_have_been_4"
+   },
+   {
+    "by": "nika",
+    "text": "Let's swim!",
+    "tr": {
+     "nl": "Laten we zwemmen!",
+     "de": "Lass uns schwimmen!",
+     "fr": "Allons nager !",
+     "es": "¡Vamos a nadar!",
+     "it": "Andiamo a nuotare!",
+     "pt": "Vamos nadar!",
+     "tr": "Hadi yüzelim!",
+     "pl": "Chodźmy pływać!",
+     "uk": "Ходімо плавати!",
+     "ar": "هيا نسبح!",
+     "fa": "بریم شنا!",
+     "hi": "चलो तैरते हैं!",
+     "zh": "我们去游泳吧！",
+     "ja": "泳ごう！",
+     "ko": "수영하자!"
+    }
+   }
+  ],
+  "reply_show": "'what good weather' is Nika throwing her arms up to the bright sun; 'sunny for a week' is Adam's tanned face and sunglasses; 'let's swim' is the swim ring and the sea"
+ },
+ "pat_nl_common_mistakes_2": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "in the same living room one person is too hot and the other is too cold",
+  "moment": "In a cosy living room: on the left Omid sits in an armchair red-faced and sweating, fanning himself with a magazine, a glass of iced water beside him, next to a warm radiator; on the right Zara sits on the sofa wrapped in a thick blanket with a woolly hat and a steaming cup of tea, shivering; they look at each other",
+  "show": [
+   "Omid sweating and fanning himself next to a radiator",
+   "glass of iced water",
+   "Zara wrapped in a blanket with a woolly hat, shivering",
+   "steaming tea",
+   "armchair and sofa",
+   "window"
+  ],
+  "hook": "one sweating with a fan and one shivering under a blanket in the same room",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "thermometer numbers"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "I'm hot in here.",
+    "id": "pat_nl_common_mistakes_2"
+   },
+   {
+    "by": "zara",
+    "text": "I'm cold in here.",
+    "id": "pat_de_common_mistakes_2"
+   }
+  ],
+  "reply_show": "'hot' is Omid sweating and fanning himself by the radiator; 'cold' is Zara shivering under the blanket with her tea"
  }
 }
