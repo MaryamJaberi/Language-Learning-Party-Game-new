@@ -19806,15 +19806,14 @@
  "c_i_work_from_home_on_fridays": {
   "kind": "scene",
   "cat": "CAT_WORK",
-  "idea": "a woman works at home on a relaxed Friday: laptop on the kitchen table, slippers, the cat beside her",
-  "moment": "At a sunny kitchen table at home: Zara in a cosy cardigan and fluffy slippers types on a laptop with a mug of tea, relaxed at home instead of at the office; Pepper the orange cat sleeps next to the laptop; on the wall a simple weekly row of five boxes where the last box has a little house drawing while the other four show a small office building drawing; her work bag hangs unused on the hook",
+  "idea": "a woman tells her husband she works from home on Fridays, while he must go to the office",
+  "moment": "Morning at home: Zara in a cosy cardigan and fluffy slippers sits at the sunny kitchen table with a laptop and a mug of tea, Pepper the orange cat asleep next to the laptop, and tells Omid; Omid stands at the front door in a coat with his work bag and keys, about to leave for the office; on the wall a simple weekly row of five boxes: four show a small office building drawing, the last shows a little house drawing",
   "show": [
-   "Zara working on a laptop at the kitchen table",
-   "fluffy slippers",
+   "Zara working on a laptop at the kitchen table in fluffy slippers",
    "mug of tea",
    "Pepper the orange cat next to the laptop",
-   "week chart: four office-building pictures and a house picture in the last box",
-   "work bag hanging on a hook"
+   "Omid at the open front door in a coat with a work bag",
+   "week chart: four office-building pictures and a house picture in the last box"
   ],
   "hook": "the week chart where only the last day shows a house instead of an office",
   "avoid": [
@@ -19829,8 +19828,28 @@
    "screen content"
   ],
   "cast": [
-   "zara"
-  ]
+   "zara",
+   "omid"
+  ],
+  "reply": "Lucky you!",
+  "reply_show": "Omid at the door, dressed for work with his bag, smiles and points at Zara's slippers with a playful, slightly jealous face",
+  "reply_tr": {
+   "nl": "Jij boft!",
+   "de": "Du Glückliche!",
+   "fr": "Quelle chance !",
+   "es": "¡Qué suerte!",
+   "it": "Che fortuna!",
+   "pt": "Que sorte!",
+   "tr": "Ne şanslısın!",
+   "pl": "Szczęściara!",
+   "uk": "Пощастило тобі!",
+   "ar": "يا لك من محظوظة!",
+   "fa": "خوش به حالت!",
+   "hi": "तुम कितनी भाग्यशाली हो!",
+   "zh": "你真幸运！",
+   "ja": "いいなあ！",
+   "ko": "좋겠다!"
+  }
  },
  "c_the_app_keeps_crashing": {
   "kind": "scene",
