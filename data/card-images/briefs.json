@@ -20294,11 +20294,12 @@
  "c_the_signal_is_weak_in_this_area": {
   "kind": "scene",
   "cat": "CAT_TECH",
-  "idea": "a man in the countryside can't get phone signal",
-  "moment": "On a grassy hill in the countryside with a few trees and sheep: Omid stands on tiptoe holding his phone as high as he can, squinting up at it with a frustrated face; above the phone a simple signal icon shows only one small bar filled and the other three empty",
+  "idea": "a man on a country walk can't get phone signal; his wife points him to the top of the hill",
+  "moment": "On a grassy path in the Dutch countryside with a few trees and sheep: Omid stands on tiptoe holding his phone as high as he can, squinting up at it with a frustrated face; above the phone a simple signal icon shows only one small bar filled and the other three empty; next to him Zara smiles and points up the path to the top of a higher green hill, where a small bench stands",
   "show": [
    "Omid on tiptoe holding his phone high",
    "signal icon with only one bar filled",
+   "Zara pointing up to the top of a higher hill with a small bench",
    "green hills, trees, a couple of sheep",
    "no buildings or masts nearby"
   ],
@@ -20316,8 +20317,28 @@
    "comic panels or a before/after split"
   ],
   "cast": [
-   "omid"
-  ]
+   "omid",
+   "zara"
+  ],
+  "reply": "Go up the hill!",
+  "reply_show": "Zara points up the path to the top of the higher hill",
+  "reply_tr": {
+   "nl": "Ga de heuvel op!",
+   "de": "Geh auf den Hügel!",
+   "fr": "Monte sur la colline !",
+   "es": "¡Sube la colina!",
+   "it": "Sali sulla collina!",
+   "pt": "Sobe o morro!",
+   "tr": "Tepeye çık!",
+   "pl": "Wejdź na wzgórze!",
+   "uk": "Піднімись на пагорб!",
+   "ar": "اصعد التلّ!",
+   "fa": "برو بالای تپه!",
+   "hi": "पहाड़ी पर चढ़ जाओ!",
+   "zh": "去山坡上面！",
+   "ja": "丘の上に行って！",
+   "ko": "언덕 위로 올라가!"
+  }
  },
  "c_the_washing_machine_is_making_a_strange_noise": {
   "kind": "scene",
@@ -20397,6 +20418,456 @@
   ],
   "cast": [
    "mia"
+  ]
+ },
+ "c_i_have_to_hand_in_the_assignment_by_friday": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "two students in a university classroom worry about an assignment due on Friday at midnight and decide to go to the library",
+  "moment": "In a university classroom after the lesson, exactly two people: Nika, shown ONCE, is half-standing up from her desk with an open laptop, hugging a tall pile of books to her chest with a worried face, and nodding toward an open door on the right that shows library bookshelves; on the wall behind her a calendar has one column circled in red; Adam stands next to her, turned to her, pointing up at a round wall clock whose two hands both point straight up",
+  "show": [
+   "Nika (only once) half-standing at her desk with an open laptop, hugging a tall pile of books",
+   "wall calendar with one column circled in red, no numbers",
+   "round wall clock with both hands pointing straight up, no numbers",
+   "Adam pointing at the clock",
+   "whiteboard, desks and chairs of a classroom",
+   "open door with library bookshelves behind it"
+  ],
+  "hook": "the red circle on the calendar and the clock hands pointing up at midnight",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "a second copy of Nika, more than two people",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "numbers on the clock or calendar",
+   "writing on the whiteboard"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "I have to hand in the assignment by Friday.",
+    "id": "c_i_have_to_hand_in_the_assignment_by_friday"
+   },
+   {
+    "by": "adam",
+    "text": "The deadline is midnight.",
+    "id": "c_the_deadline_is_midnight"
+   },
+   {
+    "by": "nika",
+    "text": "Let's go to the library!",
+    "tr": {
+     "nl": "Kom, we gaan naar de bibliotheek!",
+     "de": "Lass uns in die Bibliothek gehen!",
+     "fr": "Allons à la bibliothèque !",
+     "es": "¡Vamos a la biblioteca!",
+     "it": "Andiamo in biblioteca!",
+     "pt": "Vamos para a biblioteca!",
+     "tr": "Hadi kütüphaneye gidelim!",
+     "pl": "Chodźmy do biblioteki!",
+     "uk": "Ходімо до бібліотеки!",
+     "ar": "هيا نذهب إلى المكتبة!",
+     "fa": "بریم کتابخونه!",
+     "hi": "चलो लाइब्रेरी चलते हैं!",
+     "zh": "我们去图书馆吧！",
+     "ja": "図書館に行こう！",
+     "ko": "도서관에 가자!"
+    }
+   }
+  ],
+  "reply_show": "'assignment by Friday' is Nika's laptop, books and the circled calendar column behind her; 'midnight' is Adam pointing at the clock with both hands straight up; 'library' is Nika rising from her chair and nodding to the open door with bookshelves"
+ },
+ "c_i_passed_by_one_mark": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a student just barely passed an exam and her friend congratulates her with relief",
+  "moment": "In a school corridor with lockers and a notice board: Nika holds up her exam paper with a big green tick, wiping her forehead with relief; on the paper a simple bar shows the score just one tiny step above a red pass line; Adam gives her a high five, laughing",
+  "show": [
+   "school corridor with lockers and a notice board with pinned pictures",
+   "exam paper with a big green tick",
+   "score bar just one tiny step above a red pass line",
+   "Nika wiping her forehead with relief",
+   "Adam giving a high five"
+  ],
+  "hook": "the score bar only just above the red pass line",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "readable writing on the paper"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Phew! Well done!",
+  "reply_show": "Adam laughs and gives Nika a high five",
+  "reply_tr": {
+   "nl": "Pfoe! Goed gedaan!",
+   "de": "Puh! Gut gemacht!",
+   "fr": "Ouf ! Bravo !",
+   "es": "¡Uf! ¡Bien hecho!",
+   "it": "Uff! Brava!",
+   "pt": "Ufa! Parabéns!",
+   "tr": "Oh be! Aferin!",
+   "pl": "Uff! Brawo!",
+   "uk": "Фух! Молодець!",
+   "ar": "يا للراحة! أحسنتِ!",
+   "fa": "آخیش! آفرین!",
+   "hi": "उफ़! शाबाश!",
+   "zh": "呼！干得好！",
+   "ja": "ふう！よくやったね！",
+   "ko": "휴! 잘했어!"
+  }
+ },
+ "c_turn_your_camera_on": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "on a family video call grandpa's camera is off; his daughter-in-law on screen asks him to turn it on and his grandson shows him the button",
+  "moment": "In grandpa's living room: Yusuf sits at a laptop on a table, looking puzzled; the laptop screen shows a video call with two tiles: one tile shows Leila waving and pointing at the camera, the other tile is dark grey with a small crossed-out camera icon; Timo leans in next to Yusuf and points at the camera button on the screen",
+  "show": [
+   "laptop on a table in a cosy living room",
+   "video call with Leila waving in one tile",
+   "dark grey tile with a crossed-out camera icon",
+   "Yusuf looking puzzled at the laptop",
+   "Timo pointing at the camera button",
+   "small camera dot at the top of the laptop"
+  ],
+  "hook": "the dark tile with the crossed-out camera next to Leila's waving tile",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "readable screen text"
+  ],
+  "cast": [
+   "leila",
+   "yusuf",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Turn your camera on!",
+    "id": "c_turn_your_camera_on"
+   },
+   {
+    "by": "yusuf",
+    "text": "How?",
+    "tr": {
+     "nl": "Hoe?",
+     "de": "Wie?",
+     "fr": "Comment ?",
+     "es": "¿Cómo?",
+     "it": "Come?",
+     "pt": "Como?",
+     "tr": "Nasıl?",
+     "pl": "Jak?",
+     "uk": "Як?",
+     "ar": "كيف؟",
+     "fa": "چطوری؟",
+     "hi": "कैसे?",
+     "zh": "怎么弄？",
+     "ja": "どうやって？",
+     "ko": "어떻게?"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "Press here, Grandpa!",
+    "tr": {
+     "nl": "Druk hier, opa!",
+     "de": "Drück hier, Opa!",
+     "fr": "Appuie ici, papi !",
+     "es": "¡Pulsa aquí, abuelo!",
+     "it": "Premi qui, nonno!",
+     "pt": "Carrega aqui, vovô!",
+     "tr": "Buraya bas, dede!",
+     "pl": "Naciśnij tutaj, dziadku!",
+     "uk": "Натисни тут, дідусю!",
+     "ar": "اضغط هنا يا جدّي!",
+     "fa": "اینجا رو بزن، بابابزرگ!",
+     "hi": "यहाँ दबाइए, दादाजी!",
+     "zh": "按这里，爷爷！",
+     "ja": "ここを押して、おじいちゃん！",
+     "ko": "여기 누르세요, 할아버지!"
+    }
+   }
+  ],
+  "reply_show": "'turn your camera on' is Leila on screen pointing at her camera next to the dark tile; 'how?' is Yusuf's puzzled face; 'press here' is Timo pointing at the camera button"
+ },
+ "c_the_alarm_didnt_go_off": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a man oversleeps because his alarm clock didn't ring; his wife, already dressed, hurries him",
+  "moment": "In a bedroom in the morning with bright sun through the curtains: Sam sits up in bed in pyjamas with messy hair, holding a silent alarm clock and staring at it in shock; Leila, fully dressed with her bag on her shoulder, stands at the door pointing at her wristwatch and waving him to get up",
+  "show": [
+   "bed with a messy duvet",
+   "Sam in pyjamas holding an alarm clock",
+   "bright sun through the curtains",
+   "Leila dressed with a bag, pointing at her watch",
+   "bedside table with glasses and a lamp",
+   "clothes on a chair"
+  ],
+  "hook": "Sam staring at the silent alarm clock in his hand while the sun is already high",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "numbers on the clock",
+   "ringing lines around the clock"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Quick! You're late!",
+  "reply_show": "Leila points at her watch and waves Sam out of bed",
+  "reply_tr": {
+   "nl": "Snel! Je bent laat!",
+   "de": "Schnell! Du bist spät dran!",
+   "fr": "Vite ! Tu es en retard !",
+   "es": "¡Rápido! ¡Llegas tarde!",
+   "it": "Presto! Sei in ritardo!",
+   "pt": "Rápido! Estás atrasado!",
+   "tr": "Çabuk! Geç kaldın!",
+   "pl": "Szybko! Jesteś spóźniony!",
+   "uk": "Швидше! Ти запізнюєшся!",
+   "ar": "بسرعة! تأخّرت!",
+   "fa": "زود باش! دیرت شده!",
+   "hi": "जल्दी करो! तुम लेट हो!",
+   "zh": "快点！你要迟到了！",
+   "ja": "急いで！遅刻だよ！",
+   "ko": "빨리! 늦었어!"
+  }
+ },
+ "c_its_a_bit_on_the_salty_side_for_my_taste": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a man tastes the soup his wife is cooking and finds it too salty; she adds water",
+  "moment": "In a home kitchen: a big pot of soup steams on the stove; Omid holds a wooden spoon near his mouth with a puckered, squinting face; a salt shaker lies tipped over next to the pot with a little pile of salt; Zara, in her apron, laughs and pours a jug of water into the pot",
+  "show": [
+   "pot of soup on the stove",
+   "Omid with a wooden spoon and puckered face",
+   "tipped-over salt shaker with spilled salt",
+   "Zara pouring water from a jug into the pot",
+   "kitchen counter with chopped vegetables, cutting board and a knife",
+   "pans hanging on the wall"
+  ],
+  "hook": "Omid's puckered face next to the tipped-over salt shaker",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Oops! More water, then.",
+  "reply_show": "Zara laughs and pours water from a jug into the pot",
+  "reply_tr": {
+   "nl": "Oeps! Dan meer water.",
+   "de": "Ups! Dann mehr Wasser.",
+   "fr": "Oups ! Alors, plus d'eau.",
+   "es": "¡Uy! Pues más agua.",
+   "it": "Ops! Allora più acqua.",
+   "pt": "Ops! Então mais água.",
+   "tr": "Eyvah! O zaman biraz su.",
+   "pl": "Ups! To więcej wody.",
+   "uk": "Ой! Тоді більше води.",
+   "ar": "أوه! إذن ماء أكثر.",
+   "fa": "اوه! پس آب بیشتر.",
+   "hi": "उफ़! तो थोड़ा और पानी।",
+   "zh": "哎呀！那就多加点水。",
+   "ja": "あら！じゃあ水を足すね。",
+   "ko": "앗! 그럼 물을 더 넣을게."
+  }
+ },
+ "c_i_need_new_running_shoes": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "after a run a young man shows his worn-out running shoe with a hole; a girl suggests going to buy new ones together",
+  "moment": "On a running path in a park: Adam sits on a bench in sports clothes, sweaty, holding up one running shoe with a big hole in the toe and the sole coming loose; his big toe in a sock sticks out of the other shoe; Rona in her football jersey points at the hole with a grin, holding a ball under her other arm",
+  "show": [
+   "park running path with trees",
+   "Adam in sports clothes on a bench",
+   "running shoe with a big hole and a loose sole",
+   "sock toe sticking out of the other shoe",
+   "Rona with a football pointing at the hole",
+   "water bottle on the bench"
+  ],
+  "hook": "the big hole in the shoe Adam holds up",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split"
+  ],
+  "cast": [
+   "adam",
+   "rona"
+  ],
+  "reply": "Look at that hole!",
+  "reply_show": "Rona grins and points at the hole in the shoe",
+  "reply_tr": {
+   "nl": "Kijk dat gat!",
+   "de": "Schau dir das Loch an!",
+   "fr": "Regarde ce trou !",
+   "es": "¡Mira ese agujero!",
+   "it": "Guarda che buco!",
+   "pt": "Olha esse buraco!",
+   "tr": "Şu deliğe bak!",
+   "pl": "Patrz, jaka dziura!",
+   "uk": "Подивись на цю дірку!",
+   "ar": "انظر إلى هذا الثقب!",
+   "fa": "اون سوراخ رو ببین!",
+   "hi": "वो छेद तो देखो!",
+   "zh": "看那个洞！",
+   "ja": "その穴を見て！",
+   "ko": "저 구멍 좀 봐!"
+  }
+ },
+ "c_is_this_the_right_direction_for_the_centre": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a train platform a man asks a young woman if the train goes to the city centre; she says the doors are closing and he jumps on",
+  "moment": "On a station platform: a train stands with its doors open and a small light above the door blinking; Omid holds a paper map and points toward the train with a questioning face; Nika, with a backpack, nods and waves him quickly toward the open door; above the platform a sign shows only a pictogram of a train and an arrow pointing toward a small city skyline icon",
+  "show": [
+   "station platform with a yellow line",
+   "train with open doors and a blinking light above the door",
+   "Omid holding a paper map, pointing at the train",
+   "Nika with a backpack waving him to the door",
+   "sign with only a train pictogram, an arrow and a city skyline icon",
+   "bench and a clock without numbers"
+  ],
+  "hook": "the blinking light above the open train door while Nika waves Omid in",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the signs",
+   "platform numbers"
+  ],
+  "cast": [
+   "omid",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "Is this the right direction for the centre?",
+    "id": "c_is_this_the_right_direction_for_the_centre"
+   },
+   {
+    "by": "nika",
+    "text": "Yes! The doors are about to close!",
+    "id": "c_the_doors_are_about_to_close"
+   },
+   {
+    "by": "omid",
+    "text": "Thank you!",
+    "tr": {
+     "nl": "Dank je!",
+     "de": "Danke!",
+     "fr": "Merci !",
+     "es": "¡Gracias!",
+     "it": "Grazie!",
+     "pt": "Obrigado!",
+     "tr": "Teşekkürler!",
+     "pl": "Dziękuję!",
+     "uk": "Дякую!",
+     "ar": "شكرًا!",
+     "fa": "ممنون!",
+     "hi": "धन्यवाद!",
+     "zh": "谢谢！",
+     "ja": "ありがとう！",
+     "ko": "고마워요!"
+    }
+   }
+  ],
+  "reply_show": "'right direction for the centre' is Omid's map and the sign arrow to the city icon; 'doors are about to close' is the blinking light and Nika waving him in; 'thank you' is Omid hurrying to the door with a grateful smile"
+ },
+ "c_im_on_my_lunch_break": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "an office worker is on his lunch break, eating a sandwich outside his office",
+  "moment": "On a sunny bench in front of an office building with big glass windows: Sam, with an office badge on a lanyard and rolled-up sleeves, sits relaxed and bites into a sandwich; a lunch box with an apple and a drink is beside him; his closed laptop bag leans against the bench; through the windows behind him colleagues sit at desks with computers",
+  "show": [
+   "office building with big windows and people at desks inside",
+   "Sam with an office badge on a lanyard",
+   "sandwich, lunch box with an apple, a drink",
+   "closed laptop bag leaning on the bench",
+   "trees and a bike rack"
+  ],
+  "hook": "Sam relaxing with his sandwich outside while colleagues work behind the windows",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the badge"
+  ],
+  "cast": [
+   "sam"
   ]
  }
 }
