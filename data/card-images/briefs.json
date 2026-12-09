@@ -21334,5 +21334,412 @@
    "ja": "いいね、ありがとう！",
    "ko": "좋아, 고마워!"
   }
+ },
+ "c_could_you_sign_the_permission_slip_before_tonight": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a boy brings a school form home and asks his mother to sign it before tonight; she agrees and he hands her a pen",
+  "moment": "In a family kitchen in the late afternoon: Timo, with his school backpack still on his back, stands at the kitchen table holding out a single sheet of paper with a blank signature line toward Leila; Leila, cutting vegetables at the counter, turns to him and opens her empty hand, looking around for a pen; Timo's other hand already holds out a blue pen to her",
+  "show": [
+   "Timo with a school backpack holding out a sheet of paper",
+   "the paper with only grey scribble lines and an empty signature line, no readable writing",
+   "Timo holding out a pen",
+   "Leila at the kitchen counter with a cutting board and vegetables, her open empty hand",
+   "kitchen table, fridge, cooker and a window with evening light"
+  ],
+  "hook": "the sheet of paper and the pen held out by Timo toward his mother",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "readable writing on the paper",
+   "a school building"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "timo",
+    "text": "Could you sign the permission slip before tonight?",
+    "id": "c_could_you_sign_the_permission_slip_before_tonight"
+   },
+   {
+    "by": "leila",
+    "text": "Of course. Where's a pen?",
+    "tr": {
+     "nl": "Natuurlijk. Waar is een pen?",
+     "de": "Klar. Wo ist ein Stift?",
+     "fr": "Bien sûr. Où est un stylo ?",
+     "es": "Claro. ¿Dónde hay un bolígrafo?",
+     "it": "Certo. Dov'è una penna?",
+     "pt": "Claro. Cadê uma caneta?",
+     "tr": "Tabii. Kalem nerede?",
+     "pl": "Jasne. Gdzie jest długopis?",
+     "uk": "Звісно. Де ручка?",
+     "ar": "طبعاً. أين القلم؟",
+     "fa": "حتماً. خودکار کجاست؟",
+     "hi": "ज़रूर। पेन कहाँ है?",
+     "zh": "当然。笔在哪儿？",
+     "ja": "いいよ。ペンはどこ？",
+     "ko": "물론이지. 펜 어디 있어?"
+    }
+   },
+   {
+    "by": "timo",
+    "text": "Here, Mum!",
+    "tr": {
+     "nl": "Hier, mam!",
+     "de": "Hier, Mama!",
+     "fr": "Tiens, maman !",
+     "es": "¡Toma, mamá!",
+     "it": "Ecco, mamma!",
+     "pt": "Aqui, mãe!",
+     "tr": "Al, anne!",
+     "pl": "Proszę, mamo!",
+     "uk": "Ось, мамо!",
+     "ar": "تفضّلي يا أمي!",
+     "fa": "بفرما، مامان!",
+     "hi": "ये लो, माँ!",
+     "zh": "给，妈妈！",
+     "ja": "はい、ママ！",
+     "ko": "여기요, 엄마!"
+    }
+   }
+  ],
+  "reply_show": "'could you sign the slip' is Timo holding out the paper with the empty signature line; 'where's a pen' is Leila's open empty hand and searching look; 'here' is Timo's other hand holding out the pen"
+ },
+ "c_i_struggle_to_keep_up_with_the_reading_list": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a student in the library has a huge pile of books to read and feels overwhelmed; her friend sits down to read with her",
+  "moment": "In a university library at a long wooden table: Nika sits behind a very tall leaning stack of thick books, one open book in front of her, her head resting on her hand with a tired overwhelmed face; Adam pulls out the chair next to her, holding his own book and smiling, ready to read together",
+  "show": [
+   "very tall stack of thick books on the table in front of Nika",
+   "Nika tired with her head on her hand over an open book",
+   "Adam pulling out the chair beside her with a book in his hand",
+   "library bookshelves, a table lamp and a laptop"
+  ],
+  "hook": "the towering stack of books next to tired Nika",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "titles or writing on book spines"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Let's read together!",
+  "reply_show": "'I struggle to keep up with the reading list' is the towering stack of books and Nika's tired face; 'let's read together' is Adam sitting down beside her with his own open book",
+  "reply_tr": {
+   "nl": "Laten we samen lezen!",
+   "de": "Lass uns zusammen lesen!",
+   "fr": "Lisons ensemble !",
+   "es": "¡Leamos juntos!",
+   "it": "Leggiamo insieme!",
+   "pt": "Vamos ler juntos!",
+   "tr": "Birlikte okuyalım!",
+   "pl": "Poczytajmy razem!",
+   "uk": "Давай читати разом!",
+   "ar": "لنقرأ معاً!",
+   "fa": "بیا با هم بخونیم!",
+   "hi": "चलो साथ में पढ़ते हैं!",
+   "zh": "我们一起读吧！",
+   "ja": "一緒に読もう！",
+   "ko": "같이 읽자!"
+  }
+ },
+ "c_the_match_has_been_called_off_because_of_the_pitch": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "the football coach tells a young player the match is cancelled because the pitch is flooded; she is disappointed and asks about next week",
+  "moment": "At the edge of a football pitch after heavy rain: the grass is covered with big brown puddles and mud, a goal stands in the water; Omid, the coach with a whistle around his neck, holds a football under one arm and makes a crossing 'no' gesture with his other hand over the puddles; Rona in her football kit and boots stands next to him with drooping shoulders and a disappointed face, pointing forward hopefully with one finger",
+  "show": [
+   "football pitch with big puddles and mud",
+   "a goal standing in water",
+   "Omid with a whistle holding a football and making a 'no' crossing gesture",
+   "Rona in football kit and boots looking disappointed",
+   "grey clouds, a bench and a fence"
+  ],
+  "hook": "the flooded pitch with the goal standing in puddles",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "shirt numbers",
+   "a scoreboard",
+   "rain falling heavily now"
+  ],
+  "cast": [
+   "omid",
+   "rona"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "The match has been called off because of the pitch.",
+    "id": "c_the_match_has_been_called_off_because_of_the_pitch"
+   },
+   {
+    "by": "rona",
+    "text": "Oh no! Next week, then?",
+    "tr": {
+     "nl": "O nee! Dan volgende week?",
+     "de": "Oh nein! Dann nächste Woche?",
+     "fr": "Oh non ! La semaine prochaine, alors ?",
+     "es": "¡Oh, no! ¿Entonces la semana que viene?",
+     "it": "Oh no! Allora la settimana prossima?",
+     "pt": "Ah, não! Então na semana que vem?",
+     "tr": "Olamaz! O zaman haftaya mı?",
+     "pl": "O nie! To w przyszłym tygodniu?",
+     "uk": "О ні! Тоді наступного тижня?",
+     "ar": "أوه لا! الأسبوع القادم إذن؟",
+     "fa": "ای وای! پس هفتهٔ بعد؟",
+     "hi": "अरे नहीं! तो अगले हफ़्ते?",
+     "zh": "哦不！那下周吗？",
+     "ja": "えー！じゃあ来週？",
+     "ko": "아, 안 돼! 그럼 다음 주에?"
+    }
+   },
+   {
+    "by": "omid",
+    "text": "Yes, next week.",
+    "tr": {
+     "nl": "Ja, volgende week.",
+     "de": "Ja, nächste Woche.",
+     "fr": "Oui, la semaine prochaine.",
+     "es": "Sí, la semana que viene.",
+     "it": "Sì, la settimana prossima.",
+     "pt": "Sim, na semana que vem.",
+     "tr": "Evet, haftaya.",
+     "pl": "Tak, w przyszłym tygodniu.",
+     "uk": "Так, наступного тижня.",
+     "ar": "نعم، الأسبوع القادم.",
+     "fa": "آره، هفتهٔ بعد.",
+     "hi": "हाँ, अगले हफ़्ते।",
+     "zh": "对，下周。",
+     "ja": "うん、来週ね。",
+     "ko": "응, 다음 주에."
+    }
+   }
+  ],
+  "reply_show": "'called off because of the pitch' is the flooded pitch and Omid's crossing 'no' gesture; 'next week, then?' is Rona's disappointed face and hopeful pointing; 'yes, next week' is Omid's kind nod while holding the ball"
+ },
+ "c_ill_wait_for_the_next_one_this_ones_packed": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a tram stop the arriving tram is completely full, so a young man decides to wait for the next one and his companion stays with him",
+  "moment": "At a city tram stop: a tram stands with its doors open, packed tight with passengers pressed against the doors and windows; Adam, with a backpack, steps back from the doors and points with his thumb down the track to where a second tram is visible far away; Zara stands beside him holding a shopping bag, nodding and stepping back too",
+  "show": [
+   "tram with open doors, crammed full of people pressed against the glass",
+   "Adam stepping back and pointing with his thumb at a second tram far down the track",
+   "Zara beside him nodding with a shopping bag",
+   "tram stop shelter, bench and rails"
+  ],
+  "hook": "the crammed tram doors next to the small second tram far away",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "route numbers",
+   "a timetable with writing",
+   "destination signs with text"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "OK, I'll wait with you.",
+  "reply_show": "'I'll wait for the next one, this one's packed' is the crammed tram and Adam's thumb pointing at the next tram far away; 'I'll wait with you' is Zara nodding and stepping back with him",
+  "reply_tr": {
+   "nl": "Oké, ik wacht met je mee.",
+   "de": "Okay, ich warte mit dir.",
+   "fr": "D'accord, j'attends avec toi.",
+   "es": "Vale, espero contigo.",
+   "it": "Ok, aspetto con te.",
+   "pt": "Tá bom, eu espero com você.",
+   "tr": "Tamam, seninle beklerim.",
+   "pl": "Dobra, poczekam z tobą.",
+   "uk": "Добре, я почекаю з тобою.",
+   "ar": "حسناً، سأنتظر معك.",
+   "fa": "باشه، با تو منتظر می‌مونم.",
+   "hi": "ठीक है, मैं तुम्हारे साथ इंतज़ार करूँगी।",
+   "zh": "好，我和你一起等。",
+   "ja": "わかった、一緒に待つよ。",
+   "ko": "알았어, 같이 기다릴게."
+  }
+ },
+ "c_ill_hotspot_you_from_my_phone": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a man's laptop has lost the internet at home; his wife shares the internet from her phone so it works again",
+  "moment": "In a living room: Sam sits at a small desk in front of an open laptop whose screen shows a big grey wifi symbol with a red cross; the wifi router on the shelf behind him has dark lights; Leila stands next to him holding her phone toward the laptop, the phone screen showing a glowing wifi signal with curved waves reaching toward the laptop; Sam looks up at her relieved and smiling",
+  "show": [
+   "open laptop with a grey wifi symbol crossed in red",
+   "router on the shelf with dark lights",
+   "Leila holding her phone with glowing wifi waves going toward the laptop",
+   "Sam at the desk looking relieved",
+   "sofa, lamp and plant in the living room"
+  ],
+  "hook": "the glowing wifi waves from Leila's phone reaching Sam's crossed-out laptop",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "app icons with writing"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Thanks! It works now.",
+  "reply_show": "'I'll hotspot you from my phone' is Leila holding her phone with wifi waves reaching the laptop; 'it works now' is Sam's relieved smile",
+  "reply_tr": {
+   "nl": "Bedankt! Nu werkt het.",
+   "de": "Danke! Jetzt geht's.",
+   "fr": "Merci ! Ça marche maintenant.",
+   "es": "¡Gracias! Ya funciona.",
+   "it": "Grazie! Ora funziona.",
+   "pt": "Valeu! Agora funciona.",
+   "tr": "Teşekkürler! Şimdi çalışıyor.",
+   "pl": "Dzięki! Teraz działa.",
+   "uk": "Дякую! Тепер працює.",
+   "ar": "شكراً! الآن يعمل.",
+   "fa": "مرسی! حالا کار می‌کنه.",
+   "hi": "धन्यवाद! अब चल रहा है।",
+   "zh": "谢谢！现在可以了。",
+   "ja": "ありがとう！今つながった。",
+   "ko": "고마워! 이제 돼."
+  }
+ },
+ "c_ill_water_the_plants_before_we_go": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "before leaving on a trip, a grandfather waters the house plants while the suitcases wait at the door",
+  "moment": "In the hallway by the front door of a home: Yusuf, already wearing his flat cap, pours water from a green watering can into a big potted plant on the windowsill; two packed suitcases stand by the front door; Rosa in her coat waits by the suitcases holding her handbag and looking at him patiently",
+  "show": [
+   "Yusuf pouring water from a watering can into a potted plant",
+   "several plants on the windowsill",
+   "two packed suitcases by the front door",
+   "Rosa in a coat waiting with her handbag",
+   "coat rack and front door"
+  ],
+  "hook": "the watering can pouring next to the packed suitcases at the door",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "luggage tags with writing"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
+ },
+ "c_i_need_to_recycle_these_bottles": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a young woman brings a heavy bag of empty glass bottles to the bottle bank by the park",
+  "moment": "Outside at the edge of a green park: Nika holds up a heavy cloth bag full of empty glass bottles that clink together, and pushes one green bottle into the round hole of a big green bottle bank container; trees, grass and a path behind her",
+  "show": [
+   "Nika with a bag full of empty glass bottles",
+   "one bottle going into the round hole of a green bottle bank",
+   "green, brown and clear bottles",
+   "trees, grass and a park path"
+  ],
+  "hook": "the bottle going into the round hole of the bottle bank",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "recycling symbols",
+   "labels on bottles"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_the_printers_jammed_again_at_the_worst_moment": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "just before a meeting, the office printer jams again and a man pulls out crumpled paper in frustration",
+  "moment": "In an office: Sam, holding a laptop under one arm, bends at a big office printer with its front flap open and pulls out a crumpled, torn sheet of paper; a red warning light blinks on the printer; behind him through a glass wall, colleagues already sit around a meeting table waiting",
+  "show": [
+   "big office printer with the flap open and a red light",
+   "Sam pulling out a crumpled sheet of paper",
+   "laptop under his arm",
+   "meeting room behind a glass wall with people waiting at a table",
+   "desk, chair and a plant"
+  ],
+  "hook": "the crumpled paper stuck in the open printer",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clock faces",
+   "screens with writing"
+  ],
+  "cast": [
+   "sam"
+  ]
  }
 }
