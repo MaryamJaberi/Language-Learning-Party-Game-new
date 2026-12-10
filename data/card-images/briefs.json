@@ -23900,13 +23900,13 @@
   "kind": "scene",
   "cat": "CAT_HEALTH",
   "idea": "at the pharmacy a man with a headache asks for medicine; the pharmacist gives him tablets and tells him to see a doctor if it does not go away; he thanks her",
-  "moment": "In a bright pharmacy with shelves of medicine boxes and a counter: Omid holds one hand to his forehead with a pained face; Zara, the pharmacist in a white coat behind the counter, hands him a small box of tablets and with her other hand points at a thought cloud above her that shows a doctor with a stethoscope; Omid takes the box and nods gratefully",
+  "moment": "In a bright pharmacy with shelves of medicine boxes and a counter: exactly TWO people only, one on each side of the counter. On the left, ONE Omid stands at the counter, his left hand pressed to his forehead with a pained face, his right hand reaching out to take a small box of tablets; on the right, Zara, the pharmacist in a white coat behind the counter, hands him the box and with her other hand points up at a thought cloud above her that shows a doctor with a stethoscope",
   "show": [
    "pharmacy counter and shelves of medicine boxes",
-   "Omid with a hand on his forehead, pained face",
+   "exactly two people: Omid on the left, Zara on the right",
+   "Omid with one hand on his forehead and the other hand taking the box",
    "Zara as pharmacist in a white coat handing over a small box of tablets",
-   "thought cloud above Zara with a doctor holding a stethoscope",
-   "Omid nodding gratefully as he takes the box"
+   "thought cloud above Zara with a doctor holding a stethoscope"
   ],
   "hook": "Omid's hand on his aching forehead as he takes the box of tablets",
   "avoid": [
@@ -23921,7 +23921,9 @@
    "the same person twice",
    "comic panels or a before/after split",
    "writing on medicine boxes",
-   "green cross signs with letters"
+   "green cross signs with letters",
+   "a second Omid or any third person",
+   "motion lines or pain marks around heads"
   ],
   "cast": [
    "omid",
@@ -23960,7 +23962,7 @@
     }
    }
   ],
-  "reply_show": "Omid holds his aching forehead; Zara hands him tablets and points at a thought cloud of a doctor; Omid nods gratefully"
+  "reply_show": "Omid holds his aching forehead with one hand and takes the tablets with the other; Zara points at a thought cloud of a doctor"
  },
  "c_shes_taking_an_evening_course": {
   "kind": "scene",
