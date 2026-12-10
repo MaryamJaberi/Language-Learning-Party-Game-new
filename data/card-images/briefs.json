@@ -24788,5 +24788,307 @@
    "ja": "大丈夫、私が家にいるよ！",
    "ko": "걱정 마, 나 집에 있어!"
   }
+ },
+ "c_ill_have_mine_without_onions": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "an older couple orders burgers in a restaurant; she wants hers without onions and he orders the same",
+  "moment": "In a small restaurant with wooden tables, open menus, glasses of water and a basket of bread: Rosa points at a burger picture in her menu and pushes a small pile of onion rings away with her hand; Yusuf points at Rosa's menu and nods; Zara as the waitress writes on a notepad and holds up two fingers with a smile",
+  "show": [
+   "restaurant table with menus, water glasses and a bread basket",
+   "Rosa pointing at a burger picture and pushing onion rings away",
+   "Yusuf pointing at Rosa's menu",
+   "Zara the waitress with notepad and pen holding up two fingers"
+  ],
+  "hook": "Rosa's hand pushing the onions away from the burger picture",
+  "avoid": [
+   "text",
+   "writing on menus or notepad",
+   "prices",
+   "numbers"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "I'll have mine without onions",
+    "id": "c_ill_have_mine_without_onions"
+   },
+   {
+    "by": "yusuf",
+    "text": "I'll have whatever she's having",
+    "id": "c_ill_have_whatever_shes_having"
+   },
+   {
+    "by": "zara",
+    "text": "Two burgers, no onions!",
+    "tr": {
+     "nl": "Twee burgers, zonder ui!",
+     "de": "Zwei Burger, ohne Zwiebeln!",
+     "fr": "Deux burgers, sans oignons !",
+     "es": "¡Dos hamburguesas, sin cebolla!",
+     "it": "Due hamburger, senza cipolla!",
+     "pt": "Dois hambúrgueres, sem cebola!",
+     "tr": "İki hamburger, soğansız!",
+     "pl": "Dwa burgery, bez cebuli!",
+     "uk": "Два бургери, без цибулі!",
+     "ar": "برغران، بدون بصل!",
+     "fa": "دو تا برگر، بدون پیاز!",
+     "hi": "दो बर्गर, बिना प्याज़ के!",
+     "zh": "两个汉堡，不要洋葱！",
+     "ja": "ハンバーガー二つ、玉ねぎ抜きで！",
+     "ko": "버거 두 개, 양파 빼고요!"
+    }
+   }
+  ],
+  "reply_show": "Rosa pushes the onions away from the burger picture; Yusuf points at her menu meaning 'the same'; Zara holds up two fingers over her notepad"
+ },
+ "c_the_deadline_is_friday": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "colleagues in an office: the deadline is Friday, one will stay late, the other brings coffee",
+  "moment": "In an open office in the evening with desks, computers, a wall calendar where the last weekday square is circled in red, and a dark window: Adam taps the circled square on the wall calendar with a worried face; Sam at his desk rolls up his sleeves and keeps typing at his computer; Adam then holds a coffee pot, ready to pour into Sam's mug",
+  "show": [
+   "office desks with computers",
+   "wall calendar with one day square circled in red, no numbers",
+   "Adam tapping the calendar",
+   "Sam rolling up his sleeves at his computer",
+   "dark evening window",
+   "coffee pot and mug"
+  ],
+  "hook": "the red circle on the calendar next to the dark evening window",
+  "avoid": [
+   "text",
+   "numbers on the calendar",
+   "readable screens",
+   "the same person twice"
+  ],
+  "cast": [
+   "adam",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "The deadline is Friday",
+    "id": "c_the_deadline_is_friday"
+   },
+   {
+    "by": "sam",
+    "text": "I'll stay late if I have to",
+    "id": "c_ill_stay_late_if_i_have_to"
+   },
+   {
+    "by": "adam",
+    "text": "Thanks! I'll make coffee.",
+    "tr": {
+     "nl": "Bedankt! Ik zet koffie.",
+     "de": "Danke! Ich mache Kaffee.",
+     "fr": "Merci ! Je fais du café.",
+     "es": "¡Gracias! Hago café.",
+     "it": "Grazie! Faccio il caffè.",
+     "pt": "Obrigado! Vou fazer café.",
+     "tr": "Sağ ol! Kahve yapayım.",
+     "pl": "Dzięki! Zrobię kawę.",
+     "uk": "Дякую! Я зроблю каву.",
+     "ar": "شكرًا! سأُعدّ القهوة.",
+     "fa": "مرسی! من قهوه درست می‌کنم.",
+     "hi": "धन्यवाद! मैं कॉफ़ी बनाता हूँ।",
+     "zh": "谢谢！我去煮咖啡。",
+     "ja": "ありがとう！コーヒーをいれるね。",
+     "ko": "고마워! 내가 커피 탈게."
+    }
+   }
+  ],
+  "reply_show": "Adam points at the red-circled calendar day; Sam rolls up his sleeves at his computer in front of the dark window; Adam holds a coffee pot over Sam's mug"
+ },
+ "c_ill_send_you_a_screenshot": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a young man will send a picture of his computer screen to a friend's phone",
+  "moment": "At a home desk with a laptop, a keyboard, headphones and a wifi router: Adam presses a key on his laptop and a small copy of the laptop screen picture flies along a dotted arrow to Nika's phone; Nika, standing next to him, holds up her phone and nods with a smile",
+  "show": [
+   "desk with laptop, headphones and a wifi router",
+   "Adam pressing a key on the laptop",
+   "small copy of the screen flying along a dotted arrow to the phone",
+   "Nika holding her phone and nodding"
+  ],
+  "hook": "the small copy of the laptop screen flying to Nika's phone",
+  "avoid": [
+   "text",
+   "readable screens",
+   "logos",
+   "icons with letters"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Thanks! I'll look at it on my phone.",
+  "reply_show": "Nika holds up her phone, which shows the same small screen picture, and nods with a smile",
+  "reply_tr": {
+   "nl": "Bedankt! Ik kijk ernaar op mijn telefoon.",
+   "de": "Danke! Ich schaue es mir auf dem Handy an.",
+   "fr": "Merci ! Je regarde sur mon téléphone.",
+   "es": "¡Gracias! Lo miro en mi móvil.",
+   "it": "Grazie! Lo guardo sul telefono.",
+   "pt": "Obrigada! Vou ver no meu celular.",
+   "tr": "Teşekkürler! Telefonumdan bakarım.",
+   "pl": "Dzięki! Zobaczę na telefonie.",
+   "uk": "Дякую! Подивлюся в телефоні.",
+   "ar": "شكرًا! سأنظر إليها على هاتفي.",
+   "fa": "مرسی! روی گوشی‌ام نگاهش می‌کنم.",
+   "hi": "धन्यवाद! मैं इसे अपने फ़ोन पर देखूँगी।",
+   "zh": "谢谢！我用手机看看。",
+   "ja": "ありがとう！スマホで見るね。",
+   "ko": "고마워! 휴대폰으로 볼게."
+  }
+ },
+ "c_i_went_to_the_cinema_yesterday": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a girl tells a boy she went to the cinema yesterday and saw a great film",
+  "moment": "In front of the local cinema with a ticket booth and a popcorn machine visible through the glass doors and film posters with only pictures: Rona holds an empty popcorn bucket and gives a big thumbs up; a thought cloud above her shows herself in a red cinema seat eating popcorn in front of a big screen with a friendly dragon; Timo looks up at her with curious eyes",
+  "show": [
+   "cinema front with ticket booth and popcorn machine behind glass doors",
+   "picture-only film posters",
+   "Rona with an empty popcorn bucket giving a thumbs up",
+   "thought cloud: Rona in a cinema seat with popcorn in front of a big screen with a dragon",
+   "Timo looking up curiously"
+  ],
+  "hook": "the thought cloud of Rona in the cinema seat watching the dragon film",
+  "avoid": [
+   "text",
+   "titles on posters",
+   "numbers",
+   "logos"
+  ],
+  "cast": [
+   "rona",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "rona",
+    "text": "I went to the cinema yesterday",
+    "id": "c_i_went_to_the_cinema_yesterday"
+   },
+   {
+    "by": "timo",
+    "text": "Was it good?",
+    "tr": {
+     "nl": "Was het leuk?",
+     "de": "War es gut?",
+     "fr": "C'était bien ?",
+     "es": "¿Estuvo bien?",
+     "it": "Era bello?",
+     "pt": "Foi bom?",
+     "tr": "Güzel miydi?",
+     "pl": "Było fajnie?",
+     "uk": "Було добре?",
+     "ar": "هل كان جيدًا؟",
+     "fa": "خوب بود؟",
+     "hi": "कैसा था?",
+     "zh": "好看吗？",
+     "ja": "よかった？",
+     "ko": "재미있었어?"
+    }
+   },
+   {
+    "by": "rona",
+    "text": "I saw a great film",
+    "id": "c_i_saw_a_great_film"
+   }
+  ],
+  "reply_show": "Rona shows the cinema and her empty popcorn bucket; Timo looks up curiously; Rona's thumbs up and the thought cloud of the dragon film show it was great"
+ },
+ "c_ill_be_back_before_dark": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a boy goes for a walk with the dog in the park in the late afternoon and promises to be back before dark; his mother hands him a jacket",
+  "moment": "At a garden gate that opens onto a park path with trees, a pond and a low orange sun over the trees: Timo holds Biscuit the golden dog on a lead and points at the sun; Leila at the gate holds out a jacket to him with a caring smile",
+  "show": [
+   "garden gate opening onto a park with trees and a pond",
+   "low orange sun just above the trees",
+   "Timo with Biscuit on a lead pointing at the sun",
+   "Leila holding out a jacket"
+  ],
+  "hook": "Timo pointing at the low sun just above the trees",
+  "avoid": [
+   "text",
+   "a clock",
+   "night sky",
+   "the same person twice"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "OK, take your jacket!",
+  "reply_show": "Leila holds out Timo's jacket to him at the gate",
+  "reply_tr": {
+   "nl": "Oké, neem je jas mee!",
+   "de": "Okay, nimm deine Jacke mit!",
+   "fr": "D'accord, prends ta veste !",
+   "es": "¡Vale, llévate la chaqueta!",
+   "it": "Va bene, prendi la giacca!",
+   "pt": "Tá bom, leva o casaco!",
+   "tr": "Tamam, ceketini al!",
+   "pl": "Dobrze, weź kurtkę!",
+   "uk": "Добре, візьми куртку!",
+   "ar": "حسنًا، خذ سترتك!",
+   "fa": "باشه، کاپشنت رو بردار!",
+   "hi": "ठीक है, अपनी जैकेट ले लो!",
+   "zh": "好的，带上你的外套！",
+   "ja": "いいよ、ジャケットを持っていってね！",
+   "ko": "그래, 재킷 챙겨 가!"
+  }
+ },
+ "c_the_postman_left_a_card": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "the postman came while nobody was home and left a small card instead of the parcel",
+  "moment": "In the hallway of a house just inside the front door: Leila picks up a small blank card from the doormat under the letterbox with a surprised face; a thought cloud above her shows a postman with a parcel ringing at the closed door with nobody answering",
+  "show": [
+   "front door with a letterbox",
+   "doormat",
+   "Leila holding a small blank card",
+   "thought cloud: postman with a parcel at the closed door"
+  ],
+  "hook": "the postman with the parcel in the thought cloud while Leila only has the small card",
+  "avoid": [
+   "text",
+   "writing on the card",
+   "house numbers",
+   "logos on the postman"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_we_should_recycle_more_than_we_do": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "looking at a full rubbish bin, a woman thinks the family should recycle more",
+  "moment": "In a family kitchen: Leila stands next to an overflowing grey rubbish bin full of plastic bottles, glass jars and paper; next to it are three empty coloured recycling bins (blue, green, yellow); she holds a plastic bottle and a glass jar, looking from the full bin to the empty recycling bins with a thoughtful face",
+  "show": [
+   "kitchen with counter and sink",
+   "overflowing grey rubbish bin with bottles, jars and paper",
+   "three empty coloured recycling bins",
+   "Leila holding a bottle and a jar"
+  ],
+  "hook": "the overflowing rubbish bin next to the empty recycling bins",
+  "avoid": [
+   "text",
+   "recycling symbols with letters",
+   "logos"
+  ],
+  "cast": [
+   "leila"
+  ]
  }
 }
