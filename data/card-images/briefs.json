@@ -25411,15 +25411,15 @@
   "kind": "scene",
   "cat": "CAT_TRAVEL",
   "idea": "at a hotel reception a traveller with a suitcase asks if there is a shuttle to the train station; the receptionist points at the small hotel bus waiting outside",
-  "moment": "At a hotel reception desk with a bell, a key rack and a big window: Sam stands with a rolling suitcase and a thought cloud showing a train; Rona behind the desk smiles and points through the window at a small white minibus waiting at the door",
+  "moment": "At a hotel reception desk with a bell, a key rack and a big window: Sam stands with a rolling suitcase and a thought cloud showing a train; Leila behind the desk smiles and points through the window at a small white minibus waiting at the door",
   "show": [
    "hotel reception desk with a bell and a key rack",
    "Sam with a rolling suitcase",
    "thought cloud with a train above Sam",
-   "Rona pointing through the window",
+   "Leila pointing through the window",
    "small white minibus waiting outside the hotel door"
   ],
-  "hook": "Rona pointing at the minibus outside while Sam thinks of the train",
+  "hook": "Leila pointing at the minibus outside while Sam thinks of the train",
   "avoid": [
    "text",
    "signs with writing",
@@ -25428,10 +25428,10 @@
   ],
   "cast": [
    "sam",
-   "rona"
+   "leila"
   ],
   "reply": "Yes, it's outside. It leaves in five minutes.",
-  "reply_show": "Rona points through the window at the minibus waiting at the door",
+  "reply_show": "Leila points through the window at the minibus waiting at the door",
   "reply_tr": {
    "nl": "Ja, hij staat buiten. Hij vertrekt over vijf minuten.",
    "de": "Ja, er steht draußen. Er fährt in fünf Minuten.",
