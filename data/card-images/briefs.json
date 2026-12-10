@@ -23597,5 +23597,502 @@
    "rosa",
    "yusuf"
   ]
+ },
+ "c_lets_not_rush_into_it": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a furniture shop the husband wants to buy a big sofa right away; the wife calmly holds his arm and says let's not rush, and he agrees to think about it",
+  "moment": "In a bright furniture shop with sofas, lamps and rugs: Sam stands eagerly beside a big turquoise sofa, already pulling his wallet out of his pocket; Leila gently puts her hand on his arm, palm calm, with a relaxed smile and slightly raised eyebrows; Sam stops, wallet half out, and scratches his head thoughtfully",
+  "show": [
+   "big turquoise sofa in a furniture shop, other sofas, floor lamps and rugs around",
+   "Sam eagerly pulling out his wallet",
+   "Leila's hand gently on Sam's arm, calm smile",
+   "Sam pausing, scratching his head, thinking"
+  ],
+  "hook": "Leila's calm hand stopping Sam's wallet halfway out of his pocket",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "price tags",
+   "shop signs with writing",
+   "a salesperson"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "OK, let's think about it.",
+  "reply_show": "Sam stops with his wallet half out and scratches his head, thinking",
+  "reply_tr": {
+   "nl": "Oké, laten we erover nadenken.",
+   "de": "Okay, lass uns darüber nachdenken.",
+   "fr": "D'accord, réfléchissons-y.",
+   "es": "Vale, pensémoslo.",
+   "it": "Va bene, pensiamoci.",
+   "pt": "Está bem, vamos pensar nisso.",
+   "tr": "Tamam, biraz düşünelim.",
+   "pl": "Dobrze, zastanówmy się.",
+   "uk": "Гаразд, подумаймо.",
+   "ar": "حسنًا، لنفكر في الأمر.",
+   "fa": "باشه، بیا بهش فکر کنیم.",
+   "hi": "ठीक है, सोचते हैं।",
+   "zh": "好吧，我们再想想。",
+   "ja": "わかった、考えよう。",
+   "ko": "알았어, 생각해 보자."
+  }
+ },
+ "c_i_have_been_waiting_for_the_bus_for_twenty_minutes": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "an old woman has waited a long time at the bus stop and is tired; her husband points: the bus is finally coming",
+  "moment": "At a bus shelter on a cold autumn street: Rosa sits on the bench in a warm coat, tired, chin on her hand, a little pile of fallen leaves around her shoes showing she has been there long; Yusuf stands next to her, happily pointing down the street where a city bus is just coming round the corner; a bus stop pole, a bin and a tree with falling leaves",
+  "show": [
+   "bus shelter with bench, bus stop pole without a sign plate",
+   "Rosa sitting tired, chin on hand, in a warm coat",
+   "fallen leaves piled around Rosa's shoes",
+   "Yusuf pointing happily down the street",
+   "a city bus coming round the corner"
+  ],
+  "hook": "Rosa's tired face and the leaves piled on her shoes while the bus finally appears",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "timetables",
+   "route numbers",
+   "clocks",
+   "watches with digits",
+   "bus destination signs"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Look, here it comes!",
+  "reply_show": "Yusuf points happily at the bus coming round the corner",
+  "reply_tr": {
+   "nl": "Kijk, daar komt hij!",
+   "de": "Schau, da kommt er!",
+   "fr": "Regarde, le voilà !",
+   "es": "¡Mira, ahí viene!",
+   "it": "Guarda, eccolo!",
+   "pt": "Olha, aí vem ele!",
+   "tr": "Bak, işte geliyor!",
+   "pl": "Patrz, już jedzie!",
+   "uk": "Дивись, ось він їде!",
+   "ar": "انظري، ها هو قادم!",
+   "fa": "نگاه کن، داره میاد!",
+   "hi": "देखो, वो आ रही है!",
+   "zh": "看，车来了！",
+   "ja": "ほら、来たよ！",
+   "ko": "봐, 저기 온다!"
+  }
+ },
+ "c_could_you_tell_me_when_we_reach_central_station": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a train a passenger with a suitcase asks the conductor to tell her when they reach the central station; he says it is the next stop",
+  "moment": "Inside a Dutch intercity train carriage with blue seats and big windows: Nika sits with a suitcase beside her and a map on her lap, looking up and asking politely; Yusuf, the conductor in a dark blue uniform and cap with a ticket scanner on his belt, smiles and points out of the window, where a big station building with a curved glass roof is coming into view",
+  "show": [
+   "train carriage with blue seats and big windows",
+   "Nika sitting with a suitcase and a map, asking politely",
+   "Yusuf as conductor in dark blue uniform and cap",
+   "Yusuf pointing out of the window",
+   "a big station with a curved glass roof coming into view outside"
+  ],
+  "hook": "the conductor pointing at the big glass-roofed station appearing in the window",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "station name signs",
+   "platform numbers",
+   "screens with text",
+   "writing on the map"
+  ],
+  "cast": [
+   "nika",
+   "yusuf"
+  ],
+  "reply": "Yes, it's the next stop.",
+  "reply_show": "Yusuf smiles and points out of the window at the big glass-roofed station coming into view",
+  "reply_tr": {
+   "nl": "Ja, het is de volgende halte.",
+   "de": "Ja, das ist die nächste Haltestelle.",
+   "fr": "Oui, c'est le prochain arrêt.",
+   "es": "Sí, es la próxima parada.",
+   "it": "Sì, è la prossima fermata.",
+   "pt": "Sim, é a próxima parada.",
+   "tr": "Evet, bir sonraki durak.",
+   "pl": "Tak, to następny przystanek.",
+   "uk": "Так, це наступна зупинка.",
+   "ar": "نعم، إنها المحطة التالية.",
+   "fa": "بله، ایستگاه بعدیه.",
+   "hi": "हाँ, अगला स्टॉप है।",
+   "zh": "是的，下一站就是。",
+   "ja": "はい、次の駅です。",
+   "ko": "네, 다음 역이에요."
+  }
+ },
+ "c_dont_forget_to_lock_up": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a couple leaves the house; the wife reminds the husband to lock the door, and he says he will leave the key under the mat",
+  "moment": "In front of their house in the morning: Leila stands by the open car on the driveway holding her bag and points back at the front door with a reminding look; Sam, at the closed front door, has just turned the key and is bending down, lifting the corner of the doormat to slip the key under it; a potted plant by the door and a bike against the wall",
+  "show": [
+   "front door of a Dutch brick house, closed",
+   "Sam bending at the door, lifting the corner of the doormat with a key in his hand",
+   "Leila by the car pointing back at the door with a reminding look",
+   "potted plant by the door, a bike against the wall"
+  ],
+  "hook": "the key going under the lifted corner of the doormat",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "house numbers",
+   "writing on the doormat",
+   "number plates"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Don't forget to lock up",
+    "id": "c_dont_forget_to_lock_up"
+   },
+   {
+    "by": "sam",
+    "text": "I'll leave the key under the mat",
+    "id": "c_ill_leave_the_key_under_the_mat"
+   }
+  ],
+  "reply_show": "Leila points back at the door, reminding him; Sam has locked it and is putting the key under the lifted doormat"
+ },
+ "c_ill_put_the_bins_out_tonight": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "in the evening the father takes the full rubbish bag out to the bins; his son holds a glass jar and asks which bin it goes in; the father points at the green glass bin",
+  "moment": "Evening in front of the house under a street lamp: Sam carries a full rubbish bag towards three wheelie bins of different colours, grey, blue and green; Timo stands next to him holding up an empty glass jar with a questioning face; Sam points at the green bin, which has a picture of a bottle on its lid; a dark blue sky with a moon",
+  "show": [
+   "three wheelie bins: grey, blue and green, with simple pictures on the lids (a bag, paper, a bottle)",
+   "Sam carrying a full rubbish bag, pointing at the green bin",
+   "Timo holding up an empty glass jar, puzzled",
+   "evening sky with a moon, a street lamp"
+  ],
+  "hook": "Timo's glass jar held up next to the three coloured bins",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the bins",
+   "house numbers"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "I'll put the bins out tonight",
+    "id": "c_ill_put_the_bins_out_tonight"
+   },
+   {
+    "by": "timo",
+    "text": "Which bin does this go in?",
+    "id": "c_which_bin_does_this_go_in"
+   },
+   {
+    "by": "sam",
+    "text": "The green one. It's for glass.",
+    "tr": {
+     "nl": "De groene. Die is voor glas.",
+     "de": "Die grüne. Die ist für Glas.",
+     "fr": "La verte. C'est pour le verre.",
+     "es": "El verde. Es para el vidrio.",
+     "it": "Quello verde. È per il vetro.",
+     "pt": "O verde. É para vidro.",
+     "tr": "Yeşil olana. O cam için.",
+     "pl": "Do zielonego. Jest na szkło.",
+     "uk": "У зелений. Він для скла.",
+     "ar": "الأخضر. إنه للزجاج.",
+     "fa": "سبزه. مال شیشه‌ست.",
+     "hi": "हरे वाले में। वो काँच के लिए है।",
+     "zh": "绿色那个，是放玻璃的。",
+     "ja": "緑のだよ。ガラス用なんだ。",
+     "ko": "초록색이야. 유리용이거든."
+    }
+   }
+  ],
+  "reply_show": "Sam carries the rubbish bag out in the evening; Timo holds up a glass jar, puzzled; Sam points at the green bin with a bottle picture on the lid"
+ },
+ "c_while_i_was_cooking_the_phone_rang": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a woman is busy cooking when her phone suddenly lights up and buzzes on the counter, and she turns to it with a wooden spoon still in her hand",
+  "moment": "In a home kitchen: Leila stands at the stove stirring a steaming pot of soup with a wooden spoon; on the counter beside her the phone screen lights up brightly and the phone shakes; she turns her head towards it in surprise, the spoon still in the pot; chopped vegetables on a board, a pan, a kettle",
+  "show": [
+   "Leila at the stove stirring a steaming pot with a wooden spoon",
+   "a phone on the counter with a brightly lit blank screen, shaking",
+   "Leila turning her head to the phone in surprise",
+   "chopping board with vegetables, a kettle"
+  ],
+  "hook": "the lit-up phone shaking on the counter while her spoon is still in the soup",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing or icons on the phone screen",
+   "music notes"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_i_need_something_for_a_headache": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at the pharmacy a man with a headache asks for medicine; the pharmacist gives him tablets and tells him to see a doctor if it does not go away; he thanks her",
+  "moment": "In a bright pharmacy with shelves of medicine boxes and a counter: Omid holds one hand to his forehead with a pained face; Zara, the pharmacist in a white coat behind the counter, hands him a small box of tablets and with her other hand points at a thought cloud above her that shows a doctor with a stethoscope; Omid takes the box and nods gratefully",
+  "show": [
+   "pharmacy counter and shelves of medicine boxes",
+   "Omid with a hand on his forehead, pained face",
+   "Zara as pharmacist in a white coat handing over a small box of tablets",
+   "thought cloud above Zara with a doctor holding a stethoscope",
+   "Omid nodding gratefully as he takes the box"
+  ],
+  "hook": "Omid's hand on his aching forehead as he takes the box of tablets",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on medicine boxes",
+   "green cross signs with letters"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "omid",
+    "text": "I need something for a headache",
+    "id": "c_i_need_something_for_a_headache"
+   },
+   {
+    "by": "zara",
+    "text": "You'd better see a doctor if it doesn't go away",
+    "id": "c_youd_better_see_a_doctor_if_it_doesnt_go_away"
+   },
+   {
+    "by": "omid",
+    "text": "OK, thank you.",
+    "tr": {
+     "nl": "Oké, dank u.",
+     "de": "Okay, danke.",
+     "fr": "D'accord, merci.",
+     "es": "Vale, gracias.",
+     "it": "Va bene, grazie.",
+     "pt": "Está bem, obrigado.",
+     "tr": "Tamam, teşekkürler.",
+     "pl": "Dobrze, dziękuję.",
+     "uk": "Добре, дякую.",
+     "ar": "حسنًا، شكرًا.",
+     "fa": "باشه، ممنون.",
+     "hi": "ठीक है, धन्यवाद।",
+     "zh": "好的，谢谢。",
+     "ja": "わかりました、ありがとう。",
+     "ko": "네, 감사합니다."
+    }
+   }
+  ],
+  "reply_show": "Omid holds his aching forehead; Zara hands him tablets and points at a thought cloud of a doctor; Omid nods gratefully"
+ },
+ "c_shes_taking_an_evening_course": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a grandmother goes to a class in the evening after the day is over, and learns happily with other adults",
+  "moment": "In an adult evening classroom: the windows show a dark blue night sky with a moon and street lamps; Rosa sits at a desk with a notebook and pen, raising her hand eagerly with a proud smile; two other adult students sit at desks nearby; Nika, the teacher, stands at a whiteboard with a simple drawing of the world map and smiles at Rosa",
+  "show": [
+   "classroom windows showing night sky with a moon",
+   "Rosa at a desk with notebook, raising her hand eagerly",
+   "two other adult students",
+   "Nika as the teacher at the whiteboard with a simple world map drawing"
+  ],
+  "hook": "grandmother Rosa raising her hand in class while the moon shines through the window",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the whiteboard",
+   "letters in the notebook",
+   "clocks",
+   "children"
+  ],
+  "cast": [
+   "rosa",
+   "nika"
+  ]
+ },
+ "c_the_course_turned_out_to_be_harder_than_expected": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a student in the library is overwhelmed because the course is much harder than he thought; a classmate suggests studying together",
+  "moment": "In a quiet library with tall bookshelves: Adam sits at a table behind a tall pile of thick books, both hands in his hair, overwhelmed, an open book in front of him; Nika sits down beside him with her own notebook, points at herself and then at his book with a warm smile, offering to help; desk lamps on the long table",
+  "show": [
+   "library with tall bookshelves and desk lamps",
+   "Adam behind a tall pile of thick books, hands in his hair, overwhelmed",
+   "Nika sitting down beside him with a notebook, smiling and offering help"
+  ],
+  "hook": "the tall pile of thick books towering over Adam's worried head",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on book covers",
+   "titles on spines",
+   "formulas"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Let's study together!",
+  "reply_show": "Nika sits down beside Adam with her notebook, smiles and points at herself and at his book",
+  "reply_tr": {
+   "nl": "Laten we samen studeren!",
+   "de": "Lass uns zusammen lernen!",
+   "fr": "Étudions ensemble !",
+   "es": "¡Estudiemos juntos!",
+   "it": "Studiamo insieme!",
+   "pt": "Vamos estudar juntos!",
+   "tr": "Birlikte çalışalım!",
+   "pl": "Uczmy się razem!",
+   "uk": "Давай вчитися разом!",
+   "ar": "لندرس معًا!",
+   "fa": "بیا با هم درس بخونیم!",
+   "hi": "चलो साथ में पढ़ते हैं!",
+   "zh": "我们一起学习吧！",
+   "ja": "一緒に勉強しよう！",
+   "ko": "같이 공부하자!"
+  }
+ },
+ "c_ive_been_skipping_breakfast_lately": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "in the morning the father rushes out with only coffee and admits he has been skipping breakfast; the mother hands him a banana and a sandwich to take",
+  "moment": "In a family kitchen in the morning: Sam, in his coat with his bag on his shoulder, drinks coffee standing up by the door, guiltily looking at the breakfast table full of bread, cheese, eggs and juice that he has not touched; Leila, smiling, holds out a banana and a wrapped sandwich to him; morning sun through the window",
+  "show": [
+   "breakfast table with bread, cheese, boiled eggs and orange juice, untouched",
+   "Sam in coat with bag, holding a coffee mug, looking guilty",
+   "Leila holding out a banana and a wrapped sandwich",
+   "morning sun through the kitchen window"
+  ],
+  "hook": "Sam with only a coffee mug next to the full, untouched breakfast table",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clocks",
+   "writing on packaging"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Take this with you!",
+  "reply_show": "Leila smiles and holds out a banana and a wrapped sandwich to Sam",
+  "reply_tr": {
+   "nl": "Neem dit mee!",
+   "de": "Nimm das mit!",
+   "fr": "Prends ça avec toi !",
+   "es": "¡Llévate esto!",
+   "it": "Porta questo con te!",
+   "pt": "Leva isto contigo!",
+   "tr": "Bunu yanına al!",
+   "pl": "Weź to ze sobą!",
+   "uk": "Візьми це з собою!",
+   "ar": "خذ هذا معك!",
+   "fa": "اینو با خودت ببر!",
+   "hi": "ये साथ ले जाओ!",
+   "zh": "把这个带上！",
+   "ja": "これ持って行って！",
+   "ko": "이거 가져가!"
+  }
  }
 }
