@@ -25476,21 +25476,42 @@
  "c_ill_bring_a_ball_in_case_the_courts_are_free": {
   "kind": "scene",
   "cat": "CAT_SPORTS",
-  "idea": "a boy packs a basketball into his bag at home, thinking about the outdoor court that might be empty",
-  "moment": "In a hallway at home with a coat rack and shoes: Timo puts an orange basketball into his open sports bag, with a thought cloud above him showing an empty outdoor basketball court with a hoop in the sun",
+  "idea": "a boy packs a basketball into his bag in case the outdoor court is free; his sister, getting ready to go with him, answers that she will bring water",
+  "moment": "In a hallway at home with a coat rack and trainers: Timo puts an orange basketball into his open sports bag, with a thought cloud above him showing an empty outdoor basketball court with a hoop in the sun; Mia, already in trainers, turns to him smiling and holds up two water bottles",
   "show": [
    "hallway with coat rack and trainers",
-   "Timo putting a basketball into an open sports bag",
-   "thought cloud with an empty outdoor basketball court and hoop"
+   "Timo putting an orange basketball into an open sports bag",
+   "thought cloud with an empty outdoor basketball court and hoop",
+   "Mia holding up two water bottles towards Timo"
   ],
-  "hook": "the empty court in the thought cloud while the ball goes into the bag",
+  "hook": "the empty court in the thought cloud while the ball goes into the bag and Mia lifts the water bottles",
   "avoid": [
    "text",
    "numbers",
    "other players"
   ],
   "cast": [
-   "timo"
-  ]
+   "timo",
+   "mia"
+  ],
+  "reply": "Good idea! I'll bring water.",
+  "reply_show": "Mia holds up two water bottles towards Timo and smiles",
+  "reply_tr": {
+   "nl": "Goed idee! Ik neem water mee.",
+   "de": "Gute Idee! Ich bringe Wasser mit.",
+   "fr": "Bonne idée ! J'apporte de l'eau.",
+   "es": "¡Buena idea! Yo llevo agua.",
+   "it": "Buona idea! Io porto l'acqua.",
+   "pt": "Boa ideia! Eu levo água.",
+   "tr": "İyi fikir! Ben su getiririm.",
+   "pl": "Dobry pomysł! Wezmę wodę.",
+   "uk": "Гарна ідея! Я візьму воду.",
+   "ar": "فكرة جيدة! سأحضر الماء.",
+   "fa": "فکر خوبیه! من آب میارم.",
+   "hi": "अच्छा विचार! मैं पानी लाऊँगी।",
+   "zh": "好主意！我带水。",
+   "ja": "いいね！私は水を持っていくね。",
+   "ko": "좋은 생각이야! 나는 물을 가져갈게."
+  }
  }
 }
