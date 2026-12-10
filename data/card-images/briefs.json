@@ -24383,7 +24383,7 @@
   "kind": "scene",
   "cat": "CAT_NATURE",
   "idea": "planning a picnic in the garden, mum says that if it rains they will have the picnic inside; her son hopes for sun",
-  "moment": "In a green garden with a tree, flowers and a picnic blanket with a basket on the grass: a dark rain cloud is coming over the tree; Leila points at the dark cloud with one hand and with the other at the house's open door, where a blanket is spread on the living room floor; Timo, holding the picnic basket, looks up at the sky with crossed fingers",
+  "moment": "In a green garden next to the house: a dark rain cloud is coming over the tree (no rain falling yet); Leila stands between the garden and the wide-open glass patio door, one arm raised pointing at the dark cloud and the other arm clearly pointing through the open door into the living room, where a second red-and-white checked picnic blanket with plates and cups is already spread on the floor, clearly visible; Timo, holding the picnic basket, looks up at the sky and holds up one hand with crossed fingers, hopeful",
   "show": [
    "garden with grass, a tree and flowers",
    "picnic blanket and basket",
@@ -24392,7 +24392,7 @@
    "a blanket on the living room floor seen through the door",
    "Timo with crossed fingers looking at the sky"
   ],
-  "hook": "the picnic blanket outside and a second blanket waiting inside the house",
+  "hook": "the same red-and-white checked picnic blanket twice: one on the grass outside and one ready on the living room floor, with Leila pointing from the cloud to the indoor one",
   "avoid": [
    "text",
    "letters",
@@ -24434,15 +24434,16 @@
  "c_my_luggage_hasnt_come_out_yet": {
   "kind": "scene",
   "cat": "CAT_TRAVEL",
-  "idea": "at the airport a traveller is still waiting for her suitcase on the baggage belt while others have already taken theirs",
-  "moment": "At an airport baggage hall with a long empty baggage carousel: Rona stands alone at the belt with an empty luggage trolley, looking worriedly at the opening where bags come out; only one strange bag goes round, not hers; a thought cloud above her shows her own bright yellow suitcase",
+  "idea": "at the airport a girl tells an airport worker her suitcase has not come out on the baggage belt yet, and he calms her: it is coming",
+  "moment": "At an airport baggage hall: Rona stands at the nearly empty baggage carousel with an empty luggage trolley, looking worried and turning to Omid, a friendly airport worker in a bright orange safety vest; Omid smiles and points to the rubber flap where bags come out, where the corner of a bright yellow suitcase is just starting to peek through; a thought cloud above Rona shows her bright yellow suitcase",
   "show": [
-   "airport baggage carousel with the opening where bags come out",
-   "Rona with an empty luggage trolley",
-   "a nearly empty belt",
-   "thought cloud with a bright yellow suitcase"
+   "airport baggage carousel with the rubber flap where bags come out",
+   "Rona with an empty luggage trolley and a worried face",
+   "Omid in an orange airport safety vest pointing at the flap",
+   "only the corner of a bright yellow suitcase peeking through the flap",
+   "thought cloud above Rona with the same bright yellow suitcase"
   ],
-  "hook": "the empty trolley next to the nearly empty belt and the yellow suitcase only in her thought cloud",
+  "hook": "the empty trolley, the yellow suitcase in her thought cloud and only its corner peeking through the flap",
   "avoid": [
    "text",
    "letters",
@@ -24458,8 +24459,28 @@
    "airline logos"
   ],
   "cast": [
-   "rona"
-  ]
+   "rona",
+   "omid"
+  ],
+  "reply": "Don't worry, it's coming!",
+  "reply_show": "Omid smiles calmly and points at the flap where the corner of the yellow suitcase is just appearing",
+  "reply_tr": {
+   "nl": "Geen zorgen, hij komt eraan!",
+   "de": "Keine Sorge, er kommt gleich!",
+   "fr": "Ne t'inquiète pas, elle arrive !",
+   "es": "¡No te preocupes, ya viene!",
+   "it": "Non preoccuparti, sta arrivando!",
+   "pt": "Não se preocupe, já está vindo!",
+   "tr": "Merak etme, geliyor!",
+   "pl": "Nie martw się, już jedzie!",
+   "uk": "Не хвилюйся, вже їде!",
+   "ar": "لا تقلقي، إنها قادمة!",
+   "fa": "نگران نباش، داره میاد!",
+   "hi": "चिंता मत करो, आ रहा है!",
+   "zh": "别担心，马上就出来了！",
+   "ja": "心配しないで、もうすぐ出てくるよ！",
+   "ko": "걱정 마, 곧 나와!"
+  }
  },
  "c_its_freezing_in_here": {
   "kind": "scene",
@@ -24491,5 +24512,281 @@
   "cast": [
    "yusuf"
   ]
+ },
+ "c_ive_been_coughing_all_night": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at the doctor's, a tired grandfather says he coughed all night and the doctor tells him to stay home if he has a fever",
+  "moment": "In a bright doctor's consulting room with a desk, an examination bed, a stethoscope and an ear thermometer: Yusuf sits on the chair, tired with dark rings under his eyes, coughing into his elbow; a small thought cloud above him shows him awake in bed at night under a moon; Adam the doctor in a white coat with a stethoscope holds up an ear thermometer showing a red warning light and points toward a small picture of a cosy bed with a blanket on the wall",
+  "show": [
+   "doctor's room with desk, examination bed and stethoscope",
+   "Yusuf tired, coughing into his elbow",
+   "thought cloud: Yusuf awake in bed at night with a moon",
+   "Adam in a white coat holding an ear thermometer with a red light",
+   "Adam pointing at a picture of a cosy bed"
+  ],
+  "hook": "the night-time thought cloud of Yusuf awake in bed and the thermometer with the red light",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "numbers on the thermometer",
+   "writing on the desk"
+  ],
+  "cast": [
+   "yusuf",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "yusuf",
+    "text": "I've been coughing all night",
+    "id": "c_ive_been_coughing_all_night"
+   },
+   {
+    "by": "adam",
+    "text": "You should stay home if you've got a fever",
+    "id": "c_you_should_stay_home_if_youve_got_a_fever"
+   }
+  ],
+  "reply_show": "Yusuf's line is the night thought cloud and his cough; Adam's answer is the thermometer with the red light and his hand pointing at the picture of a bed"
+ },
+ "c_the_baby_is_teething": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a baby is getting its first teeth, so it cries and chews on a teething ring while mum comforts it",
+  "moment": "In a family living room with a sofa, a play mat and toys: Leila sits on the sofa holding a small baby with red cheeks who is drooling and chewing hard on a colourful teething ring; one tiny white tooth is just visible in the baby's lower gum; Leila gently rubs the baby's cheek; Sam brings a cold teething ring from the kitchen",
+  "show": [
+   "living room with sofa, play mat and toys",
+   "Leila holding a baby with red cheeks",
+   "baby chewing a colourful teething ring, drooling",
+   "one tiny white tooth visible in the baby's lower gum",
+   "Sam bringing a second, cold teething ring"
+  ],
+  "hook": "the baby's single tiny new tooth and the teething ring in its mouth",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "a bottle of medicine",
+   "tears like a waterfall"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Here, try this cold one.",
+  "reply_show": "Sam holds out a second, cold teething ring toward the baby",
+  "reply_tr": {
+   "nl": "Hier, probeer deze koude.",
+   "de": "Hier, versuch den kalten.",
+   "fr": "Tiens, essaie celui-ci, il est froid.",
+   "es": "Toma, prueba este frío.",
+   "it": "Ecco, prova questo freddo.",
+   "pt": "Toma, experimenta este gelado.",
+   "tr": "Al, şu soğuk olanı dene.",
+   "pl": "Masz, spróbuj tego zimnego.",
+   "uk": "Ось, спробуй цей холодний.",
+   "ar": "تفضّلي، جرّبي هذه الباردة.",
+   "fa": "بیا، این سرده رو امتحان کن.",
+   "hi": "लो, यह ठंडा वाला आज़माओ।",
+   "zh": "来，试试这个凉的。",
+   "ja": "はい、この冷たいのを試して。",
+   "ko": "자, 이 차가운 거 써 봐."
+  }
+ },
+ "c_she_realised_she_had_left_her_phone_at_home": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "at the bus stop a young woman suddenly realises her phone is still at home",
+  "moment": "At a city bus stop with a shelter and a bus arriving: Nika pats the empty pockets of her coat and opens her empty bag, with a shocked face and her mouth open; a thought cloud above her shows her phone lying on the kitchen table at home next to a cup of tea",
+  "show": [
+   "bus stop with a shelter and a bus arriving",
+   "Nika patting her empty coat pockets",
+   "Nika's open empty bag",
+   "thought cloud with a phone on a kitchen table next to a cup of tea"
+  ],
+  "hook": "the phone only in the thought cloud, on the kitchen table at home",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "a phone in her hand",
+   "writing on the bus"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_ill_text_the_teacher_that_shell_be_late_this_morning": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in the morning the father says he will text the teacher that his daughter will be late for school",
+  "moment": "In a family hallway in the morning with a coat rack and school bags: Mia, still sleepy in pyjamas with messy pigtails, holds her school bag and one shoe; Sam typing on his phone looks at her kindly; a thought cloud above Sam shows a classroom with a teacher at the board and Mia's empty desk",
+  "show": [
+   "hallway with coat rack and a school bag",
+   "Mia sleepy in pyjamas holding her school bag and one shoe",
+   "Sam typing on his phone",
+   "thought cloud: classroom with a teacher and an empty little desk"
+  ],
+  "hook": "the empty desk in the classroom thought cloud while Mia is still in pyjamas",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "readable phone screen",
+   "a clock with numbers"
+  ],
+  "cast": [
+   "sam",
+   "mia"
+  ],
+  "reply": "Sorry, Dad! I'm getting ready.",
+  "reply_show": "Mia hurries, pulling on her shoe with an apologetic smile",
+  "reply_tr": {
+   "nl": "Sorry, papa! Ik maak me klaar.",
+   "de": "Entschuldigung, Papa! Ich mache mich fertig.",
+   "fr": "Pardon, papa ! Je me prépare.",
+   "es": "¡Perdón, papá! Ya me preparo.",
+   "it": "Scusa, papà! Mi preparo.",
+   "pt": "Desculpa, pai! Estou me arrumando.",
+   "tr": "Pardon baba! Hazırlanıyorum.",
+   "pl": "Przepraszam, tato! Już się szykuję.",
+   "uk": "Вибач, тату! Я збираюся.",
+   "ar": "آسفة يا بابا! أنا أستعد.",
+   "fa": "ببخشید بابا! دارم حاضر می‌شم.",
+   "hi": "सॉरी पापा! मैं तैयार हो रही हूँ।",
+   "zh": "对不起，爸爸！我在准备了。",
+   "ja": "ごめんね、パパ！今準備してる。",
+   "ko": "미안해요, 아빠! 준비하고 있어요."
+  }
+ },
+ "c_i_used_to_cook_a_lot_more_than_i_do_now": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "grandma says she used to cook much more, and her grandson suggests cooking together",
+  "moment": "In a home kitchen with a stove, pots and a fridge: on the table are two takeaway boxes; Rosa looks a little sad at a big old cooking pot on a high shelf; a thought cloud above her shows her younger self at the stove with many steaming pots; Timo, wearing a small apron, holds up a wooden spoon and a bag of vegetables, smiling",
+  "show": [
+   "kitchen with stove, fridge and pots",
+   "two takeaway boxes on the table",
+   "Rosa looking at a big old pot on a shelf",
+   "thought cloud: Rosa at a stove full of steaming pots",
+   "Timo in a small apron with a wooden spoon and vegetables"
+  ],
+  "hook": "the busy stove in the thought cloud next to the takeaway boxes today",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "logos on the takeaway boxes"
+  ],
+  "cast": [
+   "rosa",
+   "timo"
+  ],
+  "reply": "Let's cook together, Grandma!",
+  "reply_show": "Timo holds up a wooden spoon and a bag of vegetables with an inviting smile",
+  "reply_tr": {
+   "nl": "Laten we samen koken, oma!",
+   "de": "Lass uns zusammen kochen, Oma!",
+   "fr": "Cuisinons ensemble, mamie !",
+   "es": "¡Cocinemos juntos, abuela!",
+   "it": "Cuciniamo insieme, nonna!",
+   "pt": "Vamos cozinhar juntos, vovó!",
+   "tr": "Hadi birlikte yemek yapalım, babaanne!",
+   "pl": "Gotujmy razem, babciu!",
+   "uk": "Давай готувати разом, бабусю!",
+   "ar": "لنطبخ معًا يا جدتي!",
+   "fa": "بیا با هم آشپزی کنیم، مادربزرگ!",
+   "hi": "चलो साथ में खाना बनाएँ, दादी!",
+   "zh": "奶奶，我们一起做饭吧！",
+   "ja": "おばあちゃん、一緒に料理しよう！",
+   "ko": "할머니, 같이 요리해요!"
+  }
+ },
+ "c_i_must_have_left_my_keys_in_the_caf": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "at the front door a man cannot find his keys and thinks he left them in the cafe; his wife opens the door for him",
+  "moment": "At the front door of a Dutch terraced house with a doormat and a plant pot: Omid pats his empty jacket pockets with a puzzled face; a thought cloud above him shows a bunch of keys lying on a cafe table next to a coffee cup; Zara opens the door from inside, holding up her own keys with a kind smile",
+  "show": [
+   "front door of a house with a doormat and a plant pot",
+   "Omid patting empty jacket pockets",
+   "thought cloud: keys on a cafe table next to a coffee cup",
+   "Zara opening the door from inside, holding up her own keys"
+  ],
+  "hook": "the keys in the thought cloud on the cafe table",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "house numbers",
+   "cafe sign with writing"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Don't worry, I'm home!",
+  "reply_show": "Zara opens the door from inside and holds up her own keys with a smile",
+  "reply_tr": {
+   "nl": "Geen zorgen, ik ben thuis!",
+   "de": "Keine Sorge, ich bin zu Hause!",
+   "fr": "Ne t'inquiète pas, je suis là !",
+   "es": "¡Tranquilo, estoy en casa!",
+   "it": "Tranquillo, sono a casa!",
+   "pt": "Não se preocupe, estou em casa!",
+   "tr": "Merak etme, evdeyim!",
+   "pl": "Spokojnie, jestem w domu!",
+   "uk": "Не хвилюйся, я вдома!",
+   "ar": "لا تقلق، أنا في البيت!",
+   "fa": "نگران نباش، من خونه‌ام!",
+   "hi": "चिंता मत करो, मैं घर पर हूँ!",
+   "zh": "别担心，我在家！",
+   "ja": "大丈夫、私が家にいるよ！",
+   "ko": "걱정 마, 나 집에 있어!"
+  }
  }
 }
