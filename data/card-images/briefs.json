@@ -22445,15 +22445,15 @@
  "c_i_usually_go_swimming_on_sundays": {
   "kind": "scene",
   "cat": "CAT_SPORTS",
-  "idea": "a girl at the swimming pool says she usually swims on Sundays and a family friend in the next lane says he does too and invites her to race",
-  "moment": "Sunday morning at a bright indoor swimming pool: Rona in a swimsuit, swim cap and goggles on her forehead sits on the pool edge with her feet in the water, a sports bag and towel beside her; in the next lane Omid, in goggles and a swim cap, holds on to the lane rope, grins and points down the lane as if to say 'let's race'; a lifeguard chair and lane ropes behind them",
+  "idea": "a girl arriving at the swimming pool says she usually swims on Sundays and a family friend arriving too says he does too and invites her to race",
+  "moment": "Sunday morning at the entrance hall of a bright indoor swimming pool, seen through a big window: Rona, fully dressed in a hoodie and track pants, arrives carrying a sports bag with a rolled towel and holding swimming goggles; beside her Omid, fully dressed in his blue polo shirt with a towel over his shoulder and goggles in his hand, grins and points through the window at the pool lanes as if to say 'let's race'; behind the window the blue pool with lane ropes and a lifeguard chair",
   "show": [
-   "Rona on the pool edge in swim cap with goggles on her forehead, towel and sports bag beside her",
-   "Omid in the water in the next lane holding the lane rope, grinning and pointing down the lane",
-   "blue lane ropes, starting blocks without numbers, lifeguard chair",
-   "sunny windows of an indoor pool"
+   "Rona fully dressed in a hoodie, holding swimming goggles, a sports bag with a rolled towel",
+   "Omid fully dressed with a towel over his shoulder, grinning and pointing at the pool lanes",
+   "big window onto a blue indoor pool with lane ropes and a lifeguard chair",
+   "benches and a coat hook in the entrance hall"
   ],
-  "hook": "Omid pointing down the lane to challenge Rona to a race",
+  "hook": "both holding goggles and Omid pointing at the pool lanes to challenge Rona to a race",
   "avoid": [
    "text",
    "letters",
@@ -22467,14 +22467,15 @@
    "comic panels or a before/after split",
    "clock",
    "lane numbers",
-   "calendar"
+   "calendar",
+   "people in the water"
   ],
   "cast": [
    "rona",
    "omid"
   ],
   "reply": "Me too! Let's race!",
-  "reply_show": "Omid in the next lane grinning and pointing down the lane, ready to race",
+  "reply_show": "Omid grins, holds up his own goggles and points at the pool lanes, ready to race",
   "reply_tr": {
    "nl": "Ik ook! Zullen we racen?",
    "de": "Ich auch! Lass uns um die Wette schwimmen!",
