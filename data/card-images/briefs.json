@@ -25170,14 +25170,14 @@
   "kind": "scene",
   "cat": "CAT_CITY",
   "idea": "a young man has shut his flat door and left his key inside; the neighbour asks where his key is and he points through the window at the key on the table",
-  "moment": "In a block of flats corridor with numbered-free doors, a doormat, a potted plant and a small hall window: Adam stands outside his closed front door with a shopping bag, pulling his empty trouser pocket inside out; through the small window next to the door a key ring is visible lying on a table inside; Nika, the neighbour, has opened her door across the corridor and looks at him with a hand on her cheek",
+  "moment": "In a block of flats corridor: on the left, a LARGE clear window next to Adam's closed front door shows the inside of his flat, where a small table stands with a big bright yellow key ring lying on it, drawn large and obvious; Adam stands outside his closed door with a shopping bag, pulling his empty trouser pocket inside out and pointing with his other hand through the window at the key; on the right Nika, the neighbour, has opened her door and looks at him worried, hand on her cheek",
   "show": [
    "apartment corridor with two doors, a doormat and a potted plant",
-   "Adam outside his closed door with a shopping bag and an empty pocket turned out",
-   "a key ring lying on a table, seen through the small window beside his door",
+   "a large window beside Adam's door showing a table inside with a big yellow key ring on it",
+   "Adam outside his closed door with a shopping bag, empty pocket turned out, pointing through the window at the key",
    "Nika at her open door across the corridor, worried"
   ],
-  "hook": "the key ring on the table seen through the window while Adam's pocket is empty",
+  "hook": "the big yellow key ring clearly visible on the table inside, behind the window, while Adam's pocket is empty",
   "avoid": [
    "text",
    "door numbers",
