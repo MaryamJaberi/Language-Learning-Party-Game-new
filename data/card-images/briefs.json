@@ -23375,14 +23375,14 @@
   "kind": "scene",
   "cat": "CAT_EDUCATION",
   "idea": "in class the boy was dreaming about football and did not hear the teacher; he says sorry and the teacher kindly points at the board",
-  "moment": "In a primary school classroom: Timo sits at his desk with an open exercise book, just startled out of a daydream, a fading thought cloud with a football still above his head, one hand on his chest in apology and an embarrassed smile; Zara, the teacher, stands at the whiteboard with a marker and kindly points at a simple drawing of a big tree with apples on the board; other desks with pencil cases, a globe on the cupboard and children's drawings on the wall",
+  "moment": "In a primary school classroom: Timo sits at his desk with an open exercise book, looking up at the teacher with raised eyebrows and a sheepish, guilty half-smile, one hand pressed flat on his chest in apology; directly above HIS head floats a big thought cloud connected to his head by three small bubbles, and inside the cloud is a football flying into a goal net, so we see he was daydreaming; Zara, the teacher, stands at the whiteboard with a marker and kindly points at a simple drawing of a big tree with apples on the board; other desks with pencil cases and a globe on the cupboard",
   "show": [
-   "Timo at a school desk, embarrassed, hand on chest, with a fading thought cloud of a football",
+   "Timo at a school desk looking up sheepishly, hand on chest",
+   "a big thought cloud above Timo's head, joined to his head by small bubbles, with a football flying into a goal net inside",
    "Zara as teacher at the whiteboard, pointing with a marker at a drawing of an apple tree",
-   "open exercise book and pencil case on the desk",
-   "globe on a cupboard, children's drawings on the wall"
+   "open exercise book and pencil case on the desk, globe on a cupboard"
   ],
-  "hook": "the fading football thought cloud above Timo while the teacher points at the board",
+  "hook": "the daydream thought cloud with a football rising from Timo's head while the teacher points at the board",
   "avoid": [
    "text",
    "letters",
@@ -23397,7 +23397,9 @@
    "writing on the board",
    "letters in the exercise book",
    "alphabet posters",
-   "clocks"
+   "clocks",
+   "a football anywhere except inside Timo's thought cloud",
+   "footballs drawn on the wall"
   ],
   "cast": [
    "timo",
