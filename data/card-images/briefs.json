@@ -24434,15 +24434,16 @@
  "c_my_luggage_hasnt_come_out_yet": {
   "kind": "scene",
   "cat": "CAT_TRAVEL",
-  "idea": "at the airport a traveller is still waiting for her suitcase on the baggage belt while others have already taken theirs",
-  "moment": "At an airport baggage hall with a long empty baggage carousel: Rona stands alone at the belt with an empty luggage trolley, looking worriedly at the opening where bags come out; only one strange bag goes round, not hers; a thought cloud above her shows her own bright yellow suitcase",
+  "idea": "at the airport a girl tells an airport worker her suitcase has not come out on the baggage belt yet, and he calms her: it is coming",
+  "moment": "At an airport baggage hall: Rona stands at the nearly empty baggage carousel with an empty luggage trolley, looking worried and turning to Omid, a friendly airport worker in a bright orange safety vest; Omid smiles and points to the rubber flap where bags come out, where the corner of a bright yellow suitcase is just starting to peek through; a thought cloud above Rona shows her bright yellow suitcase",
   "show": [
-   "airport baggage carousel with the opening where bags come out",
-   "Rona with an empty luggage trolley",
-   "a nearly empty belt",
-   "thought cloud with a bright yellow suitcase"
+   "airport baggage carousel with the rubber flap where bags come out",
+   "Rona with an empty luggage trolley and a worried face",
+   "Omid in an orange airport safety vest pointing at the flap",
+   "only the corner of a bright yellow suitcase peeking through the flap",
+   "thought cloud above Rona with the same bright yellow suitcase"
   ],
-  "hook": "the empty trolley next to the nearly empty belt and the yellow suitcase only in her thought cloud",
+  "hook": "the empty trolley, the yellow suitcase in her thought cloud and only its corner peeking through the flap",
   "avoid": [
    "text",
    "letters",
@@ -24458,8 +24459,28 @@
    "airline logos"
   ],
   "cast": [
-   "rona"
-  ]
+   "rona",
+   "omid"
+  ],
+  "reply": "Don't worry, it's coming!",
+  "reply_show": "Omid smiles calmly and points at the flap where the corner of the yellow suitcase is just appearing",
+  "reply_tr": {
+   "nl": "Geen zorgen, hij komt eraan!",
+   "de": "Keine Sorge, er kommt gleich!",
+   "fr": "Ne t'inquiète pas, elle arrive !",
+   "es": "¡No te preocupes, ya viene!",
+   "it": "Non preoccuparti, sta arrivando!",
+   "pt": "Não se preocupe, já está vindo!",
+   "tr": "Merak etme, geliyor!",
+   "pl": "Nie martw się, już jedzie!",
+   "uk": "Не хвилюйся, вже їде!",
+   "ar": "لا تقلقي، إنها قادمة!",
+   "fa": "نگران نباش، داره میاد!",
+   "hi": "चिंता मत करो, आ रहा है!",
+   "zh": "别担心，马上就出来了！",
+   "ja": "心配しないで、もうすぐ出てくるよ！",
+   "ko": "걱정 마, 곧 나와!"
+  }
  },
  "c_its_freezing_in_here": {
   "kind": "scene",
