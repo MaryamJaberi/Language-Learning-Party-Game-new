@@ -24096,5 +24096,400 @@
    "ja": "これ持って行って！",
    "ko": "이거 가져가!"
   }
+ },
+ "c_could_you_store_our_luggage": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at a hotel reception a couple ask the receptionist to keep their suitcases and ask for a map of the area; he takes the suitcases and hands them a folded map",
+  "moment": "At a small hotel reception desk with a bell, room keys hanging on a board and a luggage rack behind: exactly THREE people. On the left Leila pushes two suitcases toward the desk with one hand and asks; next to her Sam holds out his open hand for a map; on the right behind the desk Omid, the receptionist in a neat waistcoat, lifts one suitcase onto the luggage rack with one hand and hands Sam a folded paper map with the other",
+  "show": [
+   "hotel reception desk with a bell and a board of room keys",
+   "exactly three people: Leila, Sam and Omid",
+   "Leila pushing two suitcases toward the desk",
+   "Omid behind the desk lifting a suitcase onto the luggage rack",
+   "Omid handing Sam a folded map with no writing"
+  ],
+  "hook": "the suitcases going from Leila's hands onto the hotel's luggage rack while the map goes to Sam",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the map",
+   "numbers on the room keys",
+   "a fourth person"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Could you store our luggage?",
+    "id": "c_could_you_store_our_luggage"
+   },
+   {
+    "by": "sam",
+    "text": "Do you have a map of the area?",
+    "id": "c_do_you_have_a_map_of_the_area"
+   },
+   {
+    "by": "omid",
+    "text": "Of course. Here you are.",
+    "tr": {
+     "nl": "Natuurlijk. Alstublieft.",
+     "de": "Natürlich. Bitte schön.",
+     "fr": "Bien sûr. Voilà.",
+     "es": "Claro. Aquí tiene.",
+     "it": "Certo. Ecco a voi.",
+     "pt": "Claro. Aqui está.",
+     "tr": "Tabii. Buyurun.",
+     "pl": "Oczywiście. Proszę bardzo.",
+     "uk": "Звичайно. Ось, будь ласка.",
+     "ar": "بالطبع. تفضّلوا.",
+     "fa": "حتماً. بفرمایید.",
+     "hi": "ज़रूर। यह लीजिए।",
+     "zh": "当然。给您。",
+     "ja": "もちろんです。どうぞ。",
+     "ko": "물론이죠. 여기 있습니다."
+    }
+   }
+  ],
+  "reply_show": "Leila pushes the suitcases toward the desk, Sam holds out his hand, Omid lifts a suitcase onto the rack and hands Sam a folded map"
+ },
+ "c_i_prefer_reading_to_watching_tv": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "grandmother prefers reading a book to watching TV; her granddaughter asks her to read a story aloud instead",
+  "moment": "In a cosy family living room with a sofa, a lamp, a bookshelf and a TV: Rosa sits in an armchair with an open book, turning her shoulder away from the switched-on TV and holding the book up happily; Mia runs to her holding out a picture book, smiling",
+  "show": [
+   "living room with sofa, lamp, bookshelf and a TV",
+   "Rosa in an armchair holding an open book, turned away from the TV",
+   "the TV switched on with a plain coloured screen",
+   "Mia holding out a picture book to Rosa"
+  ],
+  "hook": "Rosa turning away from the glowing TV toward her book",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the book covers",
+   "pictures with text on the TV screen",
+   "a remote control in Rosa's hand"
+  ],
+  "cast": [
+   "rosa",
+   "mia"
+  ],
+  "reply": "OK! Read me a story, please!",
+  "reply_show": "Mia runs to Rosa and holds out a picture book with an eager smile",
+  "reply_tr": {
+   "nl": "Oké! Lees me een verhaal voor, alsjeblieft!",
+   "de": "Okay! Lies mir bitte eine Geschichte vor!",
+   "fr": "D'accord ! Lis-moi une histoire, s'il te plaît !",
+   "es": "¡Vale! ¡Léeme un cuento, por favor!",
+   "it": "Va bene! Leggimi una storia, per favore!",
+   "pt": "Está bem! Lê-me uma história, por favor!",
+   "tr": "Tamam! Bana bir hikâye oku lütfen!",
+   "pl": "Dobrze! Przeczytaj mi bajkę, proszę!",
+   "uk": "Добре! Почитай мені казку, будь ласка!",
+   "ar": "حسنًا! اقرئي لي قصة من فضلك!",
+   "fa": "باشه! لطفاً برام قصه بخون!",
+   "hi": "ठीक है! मुझे कहानी पढ़कर सुनाओ, प्लीज़!",
+   "zh": "好的！请给我读个故事吧！",
+   "ja": "いいよ！お話を読んで！",
+   "ko": "좋아요! 이야기 읽어 주세요!"
+  }
+ },
+ "c_the_book_is_better_than_the_film": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "after a film, one friend says the book was better; the other liked the film",
+  "moment": "In a cinema foyer with a popcorn counter and a big plain film poster on the wall: Nika walks out holding up a thick book with the same picture as the poster, her other hand making a so-so gesture toward the screen doors; Adam beside her holds a popcorn bucket and gives a big thumbs up with a delighted face",
+  "show": [
+   "cinema foyer with popcorn counter and doors to the screen",
+   "a film poster showing a dragon picture with no writing",
+   "Nika holding up a thick book with the same dragon picture on the cover",
+   "Nika's so-so hand gesture",
+   "Adam with a popcorn bucket and a thumbs up"
+  ],
+  "hook": "the book cover and the poster show the same dragon, and Nika lifts the book higher",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "title text on the poster or book",
+   "ticket numbers"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Really? I loved the film!",
+  "reply_show": "Adam gives a big thumbs up with a delighted face, holding his popcorn bucket",
+  "reply_tr": {
+   "nl": "Echt? Ik vond de film geweldig!",
+   "de": "Wirklich? Ich fand den Film toll!",
+   "fr": "Vraiment ? J'ai adoré le film !",
+   "es": "¿En serio? ¡Me encantó la película!",
+   "it": "Davvero? Il film mi è piaciuto tantissimo!",
+   "pt": "A sério? Eu adorei o filme!",
+   "tr": "Gerçekten mi? Ben filmi çok sevdim!",
+   "pl": "Naprawdę? Mnie film bardzo się podobał!",
+   "uk": "Справді? А мені фільм дуже сподобався!",
+   "ar": "حقًا؟ أنا أحببت الفيلم!",
+   "fa": "واقعاً؟ من که فیلم رو خیلی دوست داشتم!",
+   "hi": "सच में? मुझे तो फ़िल्म बहुत पसंद आई!",
+   "zh": "真的吗？我很喜欢这部电影！",
+   "ja": "本当？私は映画が大好きだったよ！",
+   "ko": "정말? 난 영화가 너무 좋았어!"
+  }
+ },
+ "c_that_was_delicious_compliments_to_the_chef": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant a guest praises the meal to the waiter, asks for a vegetarian dessert, and he offers apple cake",
+  "moment": "In a cosy restaurant with small tables, candles and an open kitchen behind where a chef in a white hat is cooking: Zara sits at a table with an empty clean plate and gives a cheerful thumbs up toward the chef in the kitchen; Adam the waiter, with an apron and a notepad, stands beside her and holds out a plate with a slice of apple cake",
+  "show": [
+   "restaurant table with candle and an empty clean plate",
+   "chef in a white hat in the open kitchen behind",
+   "Zara giving a thumbs up toward the chef",
+   "Adam the waiter in an apron holding out a slice of apple cake",
+   "a few apples on the cake slice"
+  ],
+  "hook": "Zara's empty plate and thumbs up toward the chef while the apple cake arrives",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the menu or notepad",
+   "meat on the dessert plate"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "zara",
+    "text": "That was delicious, compliments to the chef",
+    "id": "c_that_was_delicious_compliments_to_the_chef"
+   },
+   {
+    "by": "zara",
+    "text": "Is there a vegetarian dessert?",
+    "id": "c_is_there_a_vegetarian_dessert"
+   },
+   {
+    "by": "adam",
+    "text": "Yes, the apple cake.",
+    "tr": {
+     "nl": "Ja, de appeltaart.",
+     "de": "Ja, den Apfelkuchen.",
+     "fr": "Oui, le gâteau aux pommes.",
+     "es": "Sí, la tarta de manzana.",
+     "it": "Sì, la torta di mele.",
+     "pt": "Sim, o bolo de maçã.",
+     "tr": "Evet, elmalı kek.",
+     "pl": "Tak, szarlotka.",
+     "uk": "Так, яблучний пиріг.",
+     "ar": "نعم، كعكة التفاح.",
+     "fa": "بله، کیک سیب.",
+     "hi": "हाँ, सेब का केक।",
+     "zh": "有，苹果蛋糕。",
+     "ja": "はい、アップルケーキです。",
+     "ko": "네, 사과 케이크요."
+    }
+   }
+  ],
+  "reply_show": "Zara shows her empty plate with a thumbs up to the chef; Adam holds out a slice of apple cake"
+ },
+ "c_the_meeting_has_been_postponed_until_next_week": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "at the office a colleague says the meeting is moved to next week; the other is relieved because she must finish her report by Friday",
+  "moment": "In an open-plan office with desks, laptops, a plant and a wall calendar: Adam stands by the wall calendar and moves a big red meeting sticker from this week's row down to next week's row, with a curved arrow; Zara at her desk, a thick report folder and a pile of papers in front of her, throws her hands up in relief",
+  "show": [
+   "office with desks, laptops and a plant",
+   "wall calendar grid with no numbers",
+   "Adam moving a red sticker one row down with a curved arrow",
+   "Zara at her desk with a thick report folder and papers",
+   "Zara's relieved face and raised hands"
+  ],
+  "hook": "the red meeting sticker moving one row down on the calendar",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "numbers or day names on the calendar",
+   "writing on the report",
+   "clocks"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "The meeting has been postponed until next week.",
+    "id": "c_the_meeting_has_been_postponed_until_next_week"
+   },
+   {
+    "by": "zara",
+    "text": "I need to finish this report by Friday.",
+    "id": "c_i_need_to_finish_this_report_by_friday"
+   }
+  ],
+  "reply_show": "Adam moves the red sticker one week later on the calendar; Zara, relieved, holds her thick report folder"
+ },
+ "c_if_it_rains_on_saturday_well_move_the_picnic_indoors": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "planning a picnic in the garden, mum says that if it rains they will have the picnic inside; her son hopes for sun",
+  "moment": "In a green garden with a tree, flowers and a picnic blanket with a basket on the grass: a dark rain cloud is coming over the tree; Leila points at the dark cloud with one hand and with the other at the house's open door, where a blanket is spread on the living room floor; Timo, holding the picnic basket, looks up at the sky with crossed fingers",
+  "show": [
+   "garden with grass, a tree and flowers",
+   "picnic blanket and basket",
+   "a dark rain cloud coming over the tree",
+   "Leila pointing at the cloud and at the open door of the house",
+   "a blanket on the living room floor seen through the door",
+   "Timo with crossed fingers looking at the sky"
+  ],
+  "hook": "the picnic blanket outside and a second blanket waiting inside the house",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "rain already falling on them",
+   "calendars"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "OK, but I hope it's sunny!",
+  "reply_show": "Timo holds the basket and crosses his fingers, looking hopefully at the sky",
+  "reply_tr": {
+   "nl": "Oké, maar ik hoop dat het zonnig is!",
+   "de": "Okay, aber ich hoffe, es ist sonnig!",
+   "fr": "D'accord, mais j'espère qu'il fera beau !",
+   "es": "Vale, ¡pero espero que haga sol!",
+   "it": "Va bene, ma spero che ci sia il sole!",
+   "pt": "Está bem, mas espero que esteja sol!",
+   "tr": "Tamam, ama umarım güneşli olur!",
+   "pl": "Dobrze, ale mam nadzieję, że będzie słonecznie!",
+   "uk": "Добре, але я сподіваюся, що буде сонячно!",
+   "ar": "حسنًا، لكن أتمنى أن يكون الجو مشمسًا!",
+   "fa": "باشه، ولی امیدوارم آفتابی باشه!",
+   "hi": "ठीक है, पर मुझे उम्मीद है धूप होगी!",
+   "zh": "好吧，但我希望是晴天！",
+   "ja": "わかった、でも晴れるといいな！",
+   "ko": "알았어요, 하지만 맑았으면 좋겠어요!"
+  }
+ },
+ "c_my_luggage_hasnt_come_out_yet": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at the airport a traveller is still waiting for her suitcase on the baggage belt while others have already taken theirs",
+  "moment": "At an airport baggage hall with a long empty baggage carousel: Rona stands alone at the belt with an empty luggage trolley, looking worriedly at the opening where bags come out; only one strange bag goes round, not hers; a thought cloud above her shows her own bright yellow suitcase",
+  "show": [
+   "airport baggage carousel with the opening where bags come out",
+   "Rona with an empty luggage trolley",
+   "a nearly empty belt",
+   "thought cloud with a bright yellow suitcase"
+  ],
+  "hook": "the empty trolley next to the nearly empty belt and the yellow suitcase only in her thought cloud",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "flight numbers or screens with text",
+   "airline logos"
+  ],
+  "cast": [
+   "rona"
+  ]
+ },
+ "c_its_freezing_in_here": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "it is very cold inside the room",
+  "moment": "In a living room with a wide-open window where snow blows in, Yusuf sits on the sofa wrapped in a thick blanket up to his chin, shivering, holding a hot cup of tea in both hands; Pepper the orange cat is curled up tightly against him",
+  "show": [
+   "living room with a sofa",
+   "wide-open window with snow blowing in",
+   "Yusuf wrapped in a thick blanket, shivering",
+   "hot cup of tea in his hands",
+   "Pepper the orange cat curled up against him"
+  ],
+  "hook": "snow blowing in through the open window onto the indoor floor",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "thermometers with numbers",
+   "a second person"
+  ],
+  "cast": [
+   "yusuf"
+  ]
  }
 }
