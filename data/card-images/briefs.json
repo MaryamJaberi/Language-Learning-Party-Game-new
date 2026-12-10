@@ -22159,15 +22159,16 @@
  "c_im_running_a_few_minutes_late": {
   "kind": "scene",
   "cat": "CAT_EVERYDAY",
-  "idea": "a young woman hurrying along the street is late and phones a friend to say she will arrive a few minutes late",
-  "moment": "On a Dutch street in the morning: Nika half-runs along the pavement with her phone to her ear and a half-eaten piece of toast in her other hand, her scarf flying and one shoelace untied; ahead at the corner a café with a friend's empty chair waiting at an outside table",
+  "idea": "a young woman hurrying along the street phones her friend to say she is a few minutes late, and the friend, already relaxed at the café, says it's no problem and he will wait",
+  "moment": "A Dutch street on a sunny morning: in the foreground Nika half-runs along the pavement with her phone to her ear and a half-eaten piece of toast in her other hand, her scarf flying and one shoelace untied; a little further ahead at the corner café, Adam sits calmly at an outside table with his phone to his ear and a relaxed smile, leaning back, two cups of coffee and a small plate of cake waiting on the table and a free chair pulled out for her",
   "show": [
-   "Nika hurrying with phone to her ear and toast in her hand",
-   "scarf flying and an untied shoelace",
-   "pavement, bicycles parked, brick houses",
-   "café corner ahead with an empty chair at a table"
+   "Nika in the foreground hurrying with phone to her ear and toast in her hand",
+   "her scarf flying and an untied shoelace",
+   "Adam at the café table further back, phone to his ear, relaxed smile, leaning back",
+   "two coffee cups, a slice of cake and an empty chair pulled out at his table",
+   "pavement, parked bicycles, brick houses, café awning"
   ],
-  "hook": "the hurried half-run with the phone at her ear and toast in hand",
+  "hook": "the contrast between hurried Nika with toast and phone and calm smiling Adam waiting with two coffees and a free chair",
   "avoid": [
    "text",
    "letters",
@@ -22183,8 +22184,28 @@
    "watches"
   ],
   "cast": [
-   "nika"
-  ]
+   "nika",
+   "adam"
+  ],
+  "reply": "No problem, I'll wait.",
+  "reply_show": "Adam relaxed and smiling at the café table with his phone, two coffees and a chair ready for her",
+  "reply_tr": {
+   "nl": "Geen probleem, ik wacht.",
+   "de": "Kein Problem, ich warte.",
+   "fr": "Pas de problème, je t'attends.",
+   "es": "No pasa nada, te espero.",
+   "it": "Nessun problema, ti aspetto.",
+   "pt": "Sem problema, eu espero.",
+   "tr": "Sorun değil, beklerim.",
+   "pl": "Nie ma problemu, poczekam.",
+   "uk": "Без проблем, я почекаю.",
+   "ar": "لا مشكلة، سأنتظر.",
+   "fa": "اشکالی نداره، منتظر می‌مونم.",
+   "hi": "कोई बात नहीं, मैं इंतज़ार करूँगा।",
+   "zh": "没问题，我等你。",
+   "ja": "大丈夫、待ってるよ。",
+   "ko": "괜찮아, 기다릴게."
+  }
  },
  "c_its_boiling_today": {
   "kind": "scene",
@@ -22235,6 +22256,425 @@
    "zh": "给，喝点凉水吧！",
    "ja": "はい、冷たい水を飲んで！",
    "ko": "자, 시원한 물 좀 마셔!"
+  }
+ },
+ "c_could_we_have_some_more_bread": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a family at a restaurant table asks the waitress for more bread and then for water, and she brings both",
+  "moment": "Evening in a cosy Dutch restaurant. Exactly three people: Sam and his son Timo sit side by side at a table with a checked tablecloth and bowls of soup, and the waitress Zara stands at the table. Sam, on the left, lifts the EMPTY wicker bread basket high towards Zara; Zara, in her saffron apron, smiles and arrives with a FULL basket of fresh bread in one hand and a big glass water jug in the other; Timo, the only child, sits on the right next to Sam and holds up his empty glass towards the jug",
+  "show": [
+   "Sam holding up an empty bread basket",
+   "Zara the waitress in a saffron apron bringing a full bread basket and a water jug",
+   "Timo holding up his empty glass",
+   "restaurant table with soup bowls, cutlery, napkins and a small candle",
+   "other tables and a bar counter softly in the background"
+  ],
+  "hook": "the empty bread basket held up by Sam meeting the full basket and water jug that Zara brings",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "menus with writing",
+   "price boards",
+   "a second child",
+   "more than three people at the table",
+   "children holding the bread basket"
+  ],
+  "cast": [
+   "sam",
+   "zara",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "Could we have some more bread?",
+    "id": "c_could_we_have_some_more_bread"
+   },
+   {
+    "by": "zara",
+    "text": "Of course! Here you are.",
+    "tr": {
+     "nl": "Natuurlijk! Alstublieft.",
+     "de": "Natürlich! Bitte schön.",
+     "fr": "Bien sûr ! Voilà.",
+     "es": "¡Claro! Aquí tiene.",
+     "it": "Certo! Ecco a voi.",
+     "pt": "Claro! Aqui está.",
+     "tr": "Tabii! Buyurun.",
+     "pl": "Oczywiście! Proszę bardzo.",
+     "uk": "Звичайно! Прошу.",
+     "ar": "بالطبع! تفضلوا.",
+     "fa": "حتماً! بفرمایید.",
+     "hi": "ज़रूर! यह लीजिए।",
+     "zh": "当然！给您。",
+     "ja": "もちろんです！どうぞ。",
+     "ko": "물론이죠! 여기 있습니다."
+    }
+   },
+   {
+    "by": "timo",
+    "text": "Could we have some water for the table?",
+    "id": "c_could_we_have_some_water_for_the_table"
+   }
+  ],
+  "reply_show": "Sam lifts the empty bread basket, Zara arrives with a full basket and a water jug, Timo holds up his empty glass towards the jug"
+ },
+ "c_the_bin_needs_emptying": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "in the family kitchen the mother notices the full rubbish bin, the boy offers to take the rubbish out and she thanks him",
+  "moment": "Family kitchen after dinner: a pedal bin is so full that the lid will not close and a banana peel and an empty milk carton stick out; Leila, drying a plate at the sink, points at it with a tired look; Timo is already pulling the full bin bag out and tying it with a proud face, his trainers on and the back door to the garden open with a big outdoor wheelie bin visible outside",
+  "show": [
+   "overflowing kitchen bin with the lid up and rubbish sticking out",
+   "Leila at the sink with a tea towel pointing at the bin",
+   "Timo tying the full bin bag, proud face",
+   "open back door with a big wheelie bin outside",
+   "kitchen with sink, cupboards, a fridge and a table with plates"
+  ],
+  "hook": "the overflowing bin with its lid stuck open and Timo already tying the bag",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "words on the milk carton",
+   "recycling symbols"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "The bin needs emptying.",
+    "id": "c_the_bin_needs_emptying"
+   },
+   {
+    "by": "timo",
+    "text": "I'll take the rubbish out.",
+    "id": "c_ill_take_the_rubbish_out"
+   },
+   {
+    "by": "leila",
+    "text": "Thank you, Timo!",
+    "tr": {
+     "nl": "Dankjewel, Timo!",
+     "de": "Danke, Timo!",
+     "fr": "Merci, Timo !",
+     "es": "¡Gracias, Timo!",
+     "it": "Grazie, Timo!",
+     "pt": "Obrigada, Timo!",
+     "tr": "Teşekkürler, Timo!",
+     "pl": "Dziękuję, Timo!",
+     "uk": "Дякую, Тімо!",
+     "ar": "شكرًا يا تيمو!",
+     "fa": "مرسی تیمو!",
+     "hi": "धन्यवाद, टिमो!",
+     "zh": "谢谢你，蒂莫！",
+     "ja": "ありがとう、ティモ！",
+     "ko": "고마워, 티모!"
+    }
+   }
+  ],
+  "reply_show": "Leila points at the overflowing bin, Timo ties the bag and heads to the open back door, Leila smiles with thanks"
+ },
+ "c_ill_skip_dessert": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "after a big family dinner the grandfather is too full and says no to dessert, while the grandmother offers him a slice of cake",
+  "moment": "At the grandparents' dining table after dinner: empty dinner plates are pushed aside; Yusuf leans back in his chair patting his round full belly with one hand and holding up the other palm in a polite 'no'; Rosa stands beside him holding out a plate with a big slice of apple cake and cream, raising her eyebrows in surprise; the rest of the apple cake sits on the table",
+  "show": [
+   "Yusuf leaning back, patting his full belly, palm raised to say no",
+   "Rosa holding out a plate with a big slice of apple cake and cream",
+   "empty dinner plates pushed aside, the whole apple cake on the table",
+   "dining room with a teapot, cups and a window"
+  ],
+  "hook": "Yusuf's raised palm and full belly in front of the tempting slice of apple cake",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Are you sure? It's apple cake!",
+  "reply_show": "Rosa holding the slice of apple cake closer to him with surprised raised eyebrows",
+  "reply_tr": {
+   "nl": "Weet je het zeker? Het is appeltaart!",
+   "de": "Bist du sicher? Es ist Apfelkuchen!",
+   "fr": "Tu es sûr ? C'est un gâteau aux pommes !",
+   "es": "¿Seguro? ¡Es tarta de manzana!",
+   "it": "Sei sicuro? È torta di mele!",
+   "pt": "Tem certeza? É torta de maçã!",
+   "tr": "Emin misin? Elmalı kek bu!",
+   "pl": "Na pewno? To szarlotka!",
+   "uk": "Ти впевнений? Це яблучний пиріг!",
+   "ar": "هل أنت متأكد؟ إنها كعكة التفاح!",
+   "fa": "مطمئنی؟ کیک سیبه‌ها!",
+   "hi": "पक्का? यह सेब का केक है!",
+   "zh": "你确定吗？这是苹果蛋糕哦！",
+   "ja": "本当に？アップルケーキよ！",
+   "ko": "정말? 사과 케이크인데!"
+  }
+ },
+ "c_i_usually_go_swimming_on_sundays": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a girl arriving at the swimming pool says she usually swims on Sundays and a family friend arriving too says he does too and invites her to race",
+  "moment": "Sunday morning at the entrance hall of a bright indoor swimming pool, seen through a big window: Rona, fully dressed in a hoodie and track pants, arrives carrying a sports bag with a rolled towel and holding swimming goggles; beside her Omid, fully dressed in his blue polo shirt with a towel over his shoulder and goggles in his hand, grins and points through the window at the pool lanes as if to say 'let's race'; behind the window the blue pool with lane ropes and a lifeguard chair",
+  "show": [
+   "Rona fully dressed in a hoodie, holding swimming goggles, a sports bag with a rolled towel",
+   "Omid fully dressed with a towel over his shoulder, grinning and pointing at the pool lanes",
+   "big window onto a blue indoor pool with lane ropes and a lifeguard chair",
+   "benches and a coat hook in the entrance hall"
+  ],
+  "hook": "both holding goggles and Omid pointing at the pool lanes to challenge Rona to a race",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clock",
+   "lane numbers",
+   "calendar",
+   "people in the water"
+  ],
+  "cast": [
+   "rona",
+   "omid"
+  ],
+  "reply": "Me too! Let's race!",
+  "reply_show": "Omid grins, holds up his own goggles and points at the pool lanes, ready to race",
+  "reply_tr": {
+   "nl": "Ik ook! Zullen we racen?",
+   "de": "Ich auch! Lass uns um die Wette schwimmen!",
+   "fr": "Moi aussi ! On fait la course ?",
+   "es": "¡Yo también! ¡Hagamos una carrera!",
+   "it": "Anch'io! Facciamo una gara!",
+   "pt": "Eu também! Vamos apostar corrida!",
+   "tr": "Ben de! Hadi yarışalım!",
+   "pl": "Ja też! Ścigajmy się!",
+   "uk": "Я теж! Давай наввипередки!",
+   "ar": "وأنا أيضًا! هيا نتسابق!",
+   "fa": "منم همین‌طور! بیا مسابقه بدیم!",
+   "hi": "मैं भी! चलो रेस लगाएँ!",
+   "zh": "我也是！我们比赛吧！",
+   "ja": "僕も！競争しよう！",
+   "ko": "나도! 시합하자!"
+  }
+ },
+ "c_the_bus_was_so_packed_i_couldnt_get_on": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "the bus was so full of people that the man at the bus stop could not get on and it drove away without him",
+  "moment": "A rainy morning at a Dutch bus stop: a city bus is pulling away, completely crammed with passengers whose faces and hands press against the windows and the closing doors; Sam stands on the pavement with his briefcase and umbrella, one hand still reaching out towards the doors, his mouth open in disbelief; a puddle splashes at the kerb",
+  "show": [
+   "city bus driving away, crammed with passengers pressed against windows and doors",
+   "Sam at the bus stop with briefcase and umbrella, hand reaching out in disbelief",
+   "bus shelter without signs, wet pavement, a puddle",
+   "brick houses and bicycles in the background"
+  ],
+  "hook": "the passengers squashed against the bus windows while Sam is left behind with his hand out",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "route numbers",
+   "bus timetable",
+   "destination display"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_have_you_backed_up_your_photos": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a granddaughter asks her grandfather if he has saved a copy of his photos; he has not and asks her for help",
+  "moment": "At the grandparents' living-room table: Nika sits with an open laptop and a cable in her hand, looking at Yusuf with a serious, caring face; Yusuf holds his old phone in both hands and hands it to her with a hopeful, slightly worried smile; above him a thought cloud shows many small family photos (Timo, Mia, Rosa, a birthday cake) floating out of the phone; on the laptop screen a grid of empty photo frames waits",
+  "show": [
+   "Nika at an open laptop holding a charging cable, caring serious face",
+   "Yusuf handing her his old phone with a hopeful worried smile",
+   "thought cloud of family photos coming out of the phone",
+   "laptop screen with a grid of empty picture frames",
+   "living-room table with a teapot, reading glasses and a plant"
+  ],
+  "hook": "the thought cloud of precious family photos above the phone Yusuf hands to Nika",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "app icons with writing",
+   "warning messages"
+  ],
+  "cast": [
+   "nika",
+   "yusuf"
+  ],
+  "reply": "No. Can you help me?",
+  "reply_show": "Yusuf handing his phone to Nika with a hopeful smile while she holds the cable ready",
+  "reply_tr": {
+   "nl": "Nee. Kun je me helpen?",
+   "de": "Nein. Kannst du mir helfen?",
+   "fr": "Non. Tu peux m'aider ?",
+   "es": "No. ¿Me ayudas?",
+   "it": "No. Mi puoi aiutare?",
+   "pt": "Não. Você pode me ajudar?",
+   "tr": "Hayır. Bana yardım eder misin?",
+   "pl": "Nie. Możesz mi pomóc?",
+   "uk": "Ні. Допоможеш мені?",
+   "ar": "لا. هل يمكنك مساعدتي؟",
+   "fa": "نه. می‌تونی کمکم کنی؟",
+   "hi": "नहीं। क्या तुम मेरी मदद कर सकती हो?",
+   "zh": "没有。你能帮我吗？",
+   "ja": "いや。手伝ってくれる？",
+   "ko": "아니. 도와줄 수 있어?"
+  }
+ },
+ "c_ill_grab_a_quick_shower": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a young man comes home sweaty from a run and says he will take a quick shower; his friend who is cooking says dinner is almost ready",
+  "moment": "Early evening in a small shared flat: Adam has just come in the front door in running clothes, red-faced and sweaty, a towel over his shoulder and his trainers in his hand, walking towards the open bathroom door where the shower is visible; in the open kitchen Nika stirs a big pot of pasta on the stove, turning to him with a wooden spoon raised and a friendly smile, two plates already on the little table",
+  "show": [
+   "Adam in sweaty running clothes with a towel over his shoulder and trainers in his hand",
+   "open bathroom door with a shower behind it",
+   "Nika at the stove stirring a pot of pasta, wooden spoon raised",
+   "small table set with two plates",
+   "coat hooks and a front door of a shared flat"
+  ],
+  "hook": "sweaty Adam with the towel heading for the shower while Nika's pasta is nearly ready",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clock"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "OK, dinner is almost ready!",
+  "reply_show": "Nika at the stove turning with the wooden spoon raised, pasta steaming and two plates on the table",
+  "reply_tr": {
+   "nl": "Oké, het eten is bijna klaar!",
+   "de": "Okay, das Essen ist fast fertig!",
+   "fr": "D'accord, le dîner est presque prêt !",
+   "es": "¡Vale, la cena está casi lista!",
+   "it": "Ok, la cena è quasi pronta!",
+   "pt": "Tá, o jantar está quase pronto!",
+   "tr": "Tamam, yemek neredeyse hazır!",
+   "pl": "Dobra, kolacja prawie gotowa!",
+   "uk": "Добре, вечеря майже готова!",
+   "ar": "حسنًا، العشاء جاهز تقريبًا!",
+   "fa": "باشه، شام تقریباً آماده‌ست!",
+   "hi": "ठीक है, खाना लगभग तैयार है!",
+   "zh": "好的，晚饭快好了！",
+   "ja": "わかった、夕ご飯もうすぐできるよ！",
+   "ko": "알았어, 저녁 거의 다 됐어!"
+  }
+ },
+ "c_ive_signed_up_for_a_language_course": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a woman has just registered for a language course at a language school and proudly receives her new coursebook",
+  "moment": "At the reception desk of a small language school: Leila has just signed the registration form with a pen and tells the receptionist Zara proudly; Zara smiles and hands her a brand-new coursebook with a picture of a world map on the cover; behind a glass wall a small class of adult learners sits around a table with a teacher pointing at a whiteboard with simple pictures of an apple and a house",
+  "show": [
+   "Leila at the reception desk with a pen over the signed form, proud smile",
+   "Zara behind the desk handing over a new coursebook with a welcoming smile",
+   "glass wall with a small adult class and a teacher at a whiteboard with pictures only",
+   "plant, chairs and a coat stand in the school reception"
+  ],
+  "hook": "Leila taking her brand-new coursebook while the language class is visible behind the glass",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "words on the whiteboard",
+   "words on the book cover",
+   "flags with writing"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Welcome! Here is your book.",
+  "reply_show": "Zara holds the new coursebook out to Leila across the desk with a warm, welcoming smile and an open hand",
+  "reply_tr": {
+   "nl": "Welkom! Hier is je boek.",
+   "de": "Willkommen! Hier ist dein Buch.",
+   "fr": "Bienvenue ! Voici ton livre.",
+   "es": "¡Bienvenida! Aquí tienes tu libro.",
+   "it": "Benvenuta! Ecco il tuo libro.",
+   "pt": "Bem-vinda! Aqui está o seu livro.",
+   "tr": "Hoş geldiniz! İşte kitabınız.",
+   "pl": "Witamy! Oto twoja książka.",
+   "uk": "Ласкаво просимо! Ось ваша книжка.",
+   "ar": "أهلًا بكِ! هذا كتابكِ.",
+   "fa": "خوش اومدی! این کتابته.",
+   "hi": "स्वागत है! यह रही आपकी किताब।",
+   "zh": "欢迎！这是你的书。",
+   "ja": "ようこそ！これがあなたの本です。",
+   "ko": "환영해요! 여기 책이에요."
   }
  }
 }
