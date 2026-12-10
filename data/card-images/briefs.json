@@ -22159,15 +22159,16 @@
  "c_im_running_a_few_minutes_late": {
   "kind": "scene",
   "cat": "CAT_EVERYDAY",
-  "idea": "a young woman hurrying along the street is late and phones a friend to say she will arrive a few minutes late",
-  "moment": "On a Dutch street in the morning: Nika half-runs along the pavement with her phone to her ear and a half-eaten piece of toast in her other hand, her scarf flying and one shoelace untied; ahead at the corner a café with a friend's empty chair waiting at an outside table",
+  "idea": "a young woman hurrying along the street phones her friend to say she is a few minutes late, and the friend, already relaxed at the café, says it's no problem and he will wait",
+  "moment": "A Dutch street on a sunny morning: in the foreground Nika half-runs along the pavement with her phone to her ear and a half-eaten piece of toast in her other hand, her scarf flying and one shoelace untied; a little further ahead at the corner café, Adam sits calmly at an outside table with his phone to his ear and a relaxed smile, leaning back, two cups of coffee and a small plate of cake waiting on the table and a free chair pulled out for her",
   "show": [
-   "Nika hurrying with phone to her ear and toast in her hand",
-   "scarf flying and an untied shoelace",
-   "pavement, bicycles parked, brick houses",
-   "café corner ahead with an empty chair at a table"
+   "Nika in the foreground hurrying with phone to her ear and toast in her hand",
+   "her scarf flying and an untied shoelace",
+   "Adam at the café table further back, phone to his ear, relaxed smile, leaning back",
+   "two coffee cups, a slice of cake and an empty chair pulled out at his table",
+   "pavement, parked bicycles, brick houses, café awning"
   ],
-  "hook": "the hurried half-run with the phone at her ear and toast in hand",
+  "hook": "the contrast between hurried Nika with toast and phone and calm smiling Adam waiting with two coffees and a free chair",
   "avoid": [
    "text",
    "letters",
@@ -22183,8 +22184,28 @@
    "watches"
   ],
   "cast": [
-   "nika"
-  ]
+   "nika",
+   "adam"
+  ],
+  "reply": "No problem, I'll wait.",
+  "reply_show": "Adam relaxed and smiling at the café table with his phone, two coffees and a chair ready for her",
+  "reply_tr": {
+   "nl": "Geen probleem, ik wacht.",
+   "de": "Kein Problem, ich warte.",
+   "fr": "Pas de problème, je t'attends.",
+   "es": "No pasa nada, te espero.",
+   "it": "Nessun problema, ti aspetto.",
+   "pt": "Sem problema, eu espero.",
+   "tr": "Sorun değil, beklerim.",
+   "pl": "Nie ma problemu, poczekam.",
+   "uk": "Без проблем, я почекаю.",
+   "ar": "لا مشكلة، سأنتظر.",
+   "fa": "اشکالی نداره، منتظر می‌مونم.",
+   "hi": "कोई बात नहीं, मैं इंतज़ार करूँगा।",
+   "zh": "没问题，我等你。",
+   "ja": "大丈夫、待ってるよ。",
+   "ko": "괜찮아, 기다릴게."
+  }
  },
  "c_its_boiling_today": {
   "kind": "scene",
