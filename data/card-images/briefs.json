@@ -25518,26 +25518,26 @@
   "kind": "scene",
   "cat": "CAT_FOOD",
   "idea": "at a family dinner a guest is offered bread but cannot eat gluten; the host gives her a bowl of rice instead",
-  "moment": "At a kitchen dining table with plates, glasses, a salad bowl and a pot on the stove behind: Leila holds out a basket of bread rolls; Zara lifts one hand in a polite no, with a small thought cloud showing a wheat ear crossed out; Leila's other hand already slides a bowl of white rice towards Zara",
+  "moment": "At a kitchen dining table with plates, glasses, a salad bowl and a pot on the stove behind: Zara holds out a basket of bread rolls; Leila lifts one hand in a polite no, with a small thought cloud showing a wheat ear crossed out; Zara's other hand already slides a bowl of white rice towards Leila",
   "show": [
    "home kitchen table with plates, glasses and a salad bowl",
-   "Leila holding out a basket of bread rolls",
-   "Zara lifting one hand in a polite no",
+   "Zara holding out a basket of bread rolls",
+   "Leila lifting one hand in a polite no",
    "thought cloud with a wheat ear crossed out",
-   "Leila sliding a bowl of rice towards Zara"
+   "Zara sliding a bowl of rice towards Leila"
   ],
-  "hook": "the crossed-out wheat ear in Zara's thought cloud next to the bread basket",
+  "hook": "the crossed-out wheat ear in Leila's thought cloud next to the bread basket",
   "avoid": [
    "text",
    "labels on food",
    "sad faces"
   ],
   "cast": [
-   "zara",
-   "leila"
+   "leila",
+   "zara"
   ],
   "reply": "No problem! Have some rice.",
-  "reply_show": "Leila smiles and slides a bowl of rice towards Zara",
+  "reply_show": "Zara smiles and slides a bowl of rice towards Leila",
   "reply_tr": {
    "nl": "Geen probleem! Neem wat rijst.",
    "de": "Kein Problem! Nimm etwas Reis.",
