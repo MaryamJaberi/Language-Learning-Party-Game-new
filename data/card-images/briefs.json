@@ -22676,5 +22676,429 @@
    "ja": "ようこそ！これがあなたの本です。",
    "ko": "환영해요! 여기 책이에요."
   }
+ },
+ "c_have_you_updated_to_the_latest_version": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "at the breakfast table the daughter asks her father whether he updated his phone; he proudly says it updated by itself during the night, and she tells him to restart it",
+  "moment": "Morning in the family kitchen: Sam sits at the table with a cup of coffee and holds up his smartphone, its screen showing a big green tick inside a circle; the charging cable still hangs from the phone to a socket; through the window the early morning sun rises; Mia leans over his shoulder with her own phone in her hand, pointing at his screen with a curious face, then making a little 'switch off and on' gesture with her finger on the side button",
+  "show": [
+   "Sam at the kitchen table holding up his phone with a big green tick on the screen",
+   "charging cable from the phone to a wall socket",
+   "cup of coffee and a bowl of cereal",
+   "Mia leaning over his shoulder pointing at his phone",
+   "window with the morning sun rising",
+   "kitchen with fridge, kettle and toaster"
+  ],
+  "hook": "the phone still on its night charger showing a big green tick in the morning sun",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the screen",
+   "progress percentages",
+   "app icons with writing"
+  ],
+  "cast": [
+   "mia",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "Have you updated to the latest version?",
+    "id": "c_have_you_updated_to_the_latest_version"
+   },
+   {
+    "by": "sam",
+    "text": "The update installed overnight",
+    "id": "c_the_update_installed_overnight"
+   },
+   {
+    "by": "mia",
+    "text": "Great! Now restart it.",
+    "tr": {
+     "nl": "Top! Start hem nu opnieuw op.",
+     "de": "Super! Jetzt starte es neu.",
+     "fr": "Super ! Maintenant, redémarre-le.",
+     "es": "¡Genial! Ahora reinícialo.",
+     "it": "Ottimo! Ora riavvialo.",
+     "pt": "Ótimo! Agora reinicia.",
+     "tr": "Harika! Şimdi yeniden başlat.",
+     "pl": "Super! Teraz go uruchom ponownie.",
+     "uk": "Чудово! Тепер перезапусти його.",
+     "ar": "رائع! أعد تشغيله الآن.",
+     "fa": "عالیه! حالا ری‌استارتش کن.",
+     "hi": "बढ़िया! अब इसे रीस्टार्ट करो।",
+     "zh": "太好了！现在重启一下。",
+     "ja": "いいね！じゃあ再起動して。",
+     "ko": "좋아! 이제 다시 켜 봐."
+    }
+   }
+  ],
+  "reply_show": "Mia points at Sam's phone with a curious face; Sam proudly shows the green tick with the charger still plugged in and the morning sun outside; Mia mimes pressing the side button"
+ },
+ "c_i_need_to_sort_out_a_sim_card": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a woman in a phone shop asks for a new SIM card and the shop assistant holds one out ready for her phone",
+  "moment": "Inside a small bright phone shop: Leila stands at the counter holding her phone with its small SIM tray pulled out and empty; behind the counter Omid, the shop assistant in a turquoise shop polo shirt, smiles and holds out a tiny SIM card on its plastic card frame together with a little SIM pin tool; on the wall behind him rows of phones, chargers and headphones hang on hooks",
+  "show": [
+   "Leila at the counter holding her phone with the empty SIM tray pulled out",
+   "Omid behind the counter holding out a small SIM card in its card frame and a SIM pin",
+   "wall display of phones, chargers, cables and headphones",
+   "glass counter with phone cases"
+  ],
+  "hook": "the empty SIM tray in Leila's phone and the tiny new SIM card Omid holds out",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "brand logos",
+   "price tags",
+   "writing on the SIM card",
+   "writing on the wall"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "reply": "Sure! Here is a new one.",
+  "reply_show": "Omid holds the new SIM card out across the counter with a helpful smile, right next to Leila's empty SIM tray",
+  "reply_tr": {
+   "nl": "Natuurlijk! Hier is een nieuwe.",
+   "de": "Klar! Hier ist eine neue.",
+   "fr": "Bien sûr ! En voici une nouvelle.",
+   "es": "¡Claro! Aquí tiene una nueva.",
+   "it": "Certo! Eccone una nuova.",
+   "pt": "Claro! Aqui está um novo.",
+   "tr": "Tabii! İşte yenisi.",
+   "pl": "Jasne! Oto nowa.",
+   "uk": "Звісно! Ось нова.",
+   "ar": "بالتأكيد! هذه واحدة جديدة.",
+   "fa": "حتماً! این یکی جدیده.",
+   "hi": "ज़रूर! यह रहा नया।",
+   "zh": "当然！这是一张新的。",
+   "ja": "もちろん！新しいのをどうぞ。",
+   "ko": "물론이죠! 여기 새 거예요."
+  }
+ },
+ "c_excuse_me_is_this_the_right_platform": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a train station an old woman with a suitcase asks a man if she is on the right platform; he nods and points at the waiting train, and the conductor at the door warns that the doors are closing",
+  "moment": "On a Dutch station platform next to a yellow and blue train with open doors: Rosa pulls a small suitcase and looks up at Omid with an unsure, polite face, one hand raised to ask; Omid, a fellow traveller with a backpack, nods and points at the open train door right next to them; at that door Adam, the train conductor in a dark uniform and cap, holds up one hand as a warning and blows a whistle, the doors starting to slide",
+  "show": [
+   "Rosa with a small suitcase and an unsure polite face",
+   "Omid with a backpack nodding and pointing at the train door",
+   "Adam as conductor in uniform and cap at the open door, hand raised, whistle in his mouth",
+   "yellow and blue train with sliding doors",
+   "platform with a bench, a clock without numbers and a yellow safety line"
+  ],
+  "hook": "the conductor's raised hand at the half-closing train door while Rosa hurries with her suitcase",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "platform numbers",
+   "destination boards",
+   "timetables",
+   "writing on the train"
+  ],
+  "cast": [
+   "rosa",
+   "omid",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Excuse me, is this the right platform?",
+    "id": "c_excuse_me_is_this_the_right_platform"
+   },
+   {
+    "by": "omid",
+    "text": "Yes, it's this train!",
+    "tr": {
+     "nl": "Ja, het is deze trein!",
+     "de": "Ja, es ist dieser Zug!",
+     "fr": "Oui, c'est ce train !",
+     "es": "¡Sí, es este tren!",
+     "it": "Sì, è questo treno!",
+     "pt": "Sim, é este comboio!",
+     "tr": "Evet, bu tren!",
+     "pl": "Tak, to ten pociąg!",
+     "uk": "Так, це цей потяг!",
+     "ar": "نعم، إنه هذا القطار!",
+     "fa": "آره، همین قطاره!",
+     "hi": "हाँ, यही ट्रेन है!",
+     "zh": "对，就是这趟车！",
+     "ja": "はい、この電車です！",
+     "ko": "네, 이 기차예요!"
+    }
+   },
+   {
+    "by": "adam",
+    "text": "Mind the closing doors",
+    "id": "c_mind_the_closing_doors"
+   }
+  ],
+  "reply_show": "Rosa asks with a raised hand, Omid nods and points at the open train door, Adam at the door raises his hand and blows his whistle as the doors begin to close"
+ },
+ "c_the_traffic_is_gridlocked": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "the cars in the street are stuck bumper to bumper and nothing moves",
+  "moment": "A city street seen from slightly above: cars stand bumper to bumper in every lane, with red brake lights glowing, all the way to the horizon; in the front car Sam sits behind the wheel with his hands on the steering wheel and his head back, sighing, while a cyclist rides easily past on the bike lane next to the traffic",
+  "show": [
+   "long rows of cars standing bumper to bumper in every lane",
+   "red brake lights",
+   "Sam in the front car with hands on the wheel, sighing",
+   "a cyclist riding past freely in the bike lane",
+   "traffic light and brick buildings along the street"
+  ],
+  "hook": "the endless rows of stopped cars next to the free-moving cyclist",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "number plates",
+   "road signs with writing",
+   "car brand logos"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_ive_had_this_cough_for_over_a_week": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "in the doctor's room an old man says he has been coughing for over a week; the doctor gives him medicine and tells him to take two tablets after meals",
+  "moment": "In a calm doctor's room: Yusuf sits on the chair beside the desk, coughing into his elbow, a scarf around his neck; Zara, the doctor in a white coat with a stethoscope around her neck, leans forward and holds out a small medicine box, holding up two fingers with her other hand; on the desk a small wall calendar with eight days crossed off with simple lines, a computer, a blood pressure cuff; behind them an examination bed with a paper sheet",
+  "show": [
+   "Yusuf on the patient chair coughing into his elbow, scarf around his neck",
+   "Zara as doctor in a white coat with stethoscope, holding out a medicine box and showing two fingers",
+   "small calendar with many days crossed off by lines",
+   "desk with a computer and a blood pressure cuff",
+   "examination bed and a sink with soap"
+  ],
+  "hook": "Yusuf coughing next to the calendar with a whole week crossed off, and the doctor showing two fingers with the medicine box",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the medicine box",
+   "eye chart with letters",
+   "dates on the calendar"
+  ],
+  "cast": [
+   "yusuf",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "yusuf",
+    "text": "I've had this cough for over a week",
+    "id": "c_ive_had_this_cough_for_over_a_week"
+   },
+   {
+    "by": "zara",
+    "text": "Take two tablets after meals",
+    "id": "c_take_two_tablets_after_meals"
+   },
+   {
+    "by": "yusuf",
+    "text": "Thank you, doctor.",
+    "tr": {
+     "nl": "Dank u, dokter.",
+     "de": "Danke, Frau Doktor.",
+     "fr": "Merci, docteur.",
+     "es": "Gracias, doctora.",
+     "it": "Grazie, dottoressa.",
+     "pt": "Obrigado, doutora.",
+     "tr": "Teşekkürler, doktor hanım.",
+     "pl": "Dziękuję, pani doktor.",
+     "uk": "Дякую, лікарко.",
+     "ar": "شكرًا يا دكتورة.",
+     "fa": "ممنون، خانم دکتر.",
+     "hi": "धन्यवाद, डॉक्टर।",
+     "zh": "谢谢您，医生。",
+     "ja": "ありがとうございます、先生。",
+     "ko": "감사합니다, 선생님."
+    }
+   }
+  ],
+  "reply_show": "Yusuf coughs into his elbow beside the crossed-off calendar; Zara holds out the medicine box and shows two fingers; Yusuf takes the box with a grateful nod"
+ },
+ "c_the_meeting_has_been_postponed": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a colleague tells a woman that the meeting has been moved to later, and she relaxes and goes back to her work",
+  "moment": "In a small open-plan office: Adam leans into the doorway of the meeting room, which is empty with chairs pushed in, and points back at it with an apologetic shrug; Zara, already standing up with her laptop and notebook under her arm, stops and smiles with relief, putting the laptop back on her desk next to a mug of coffee; on the wall a big round clock and a paper calendar where one day has a simple arrow moving a coloured sticky note to the next day",
+  "show": [
+   "Adam in the doorway of an empty meeting room with an apologetic shrug",
+   "Zara with laptop and notebook under her arm, relieved smile, putting them back on her desk",
+   "empty meeting room with a table and pushed-in chairs",
+   "wall calendar with a sticky note moved by an arrow to the next day",
+   "office desks with plants and a coffee mug"
+  ],
+  "hook": "the empty meeting room and the sticky note moved one day later on the calendar",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the calendar",
+   "writing on the sticky note",
+   "clock numbers"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Good, I can finish my work.",
+  "reply_show": "Zara puts her laptop back on her desk with a relieved smile and sits down again with her coffee",
+  "reply_tr": {
+   "nl": "Fijn, dan kan ik mijn werk afmaken.",
+   "de": "Gut, dann kann ich meine Arbeit fertig machen.",
+   "fr": "Bien, je peux finir mon travail.",
+   "es": "Bien, puedo terminar mi trabajo.",
+   "it": "Bene, posso finire il mio lavoro.",
+   "pt": "Ótimo, posso acabar o meu trabalho.",
+   "tr": "Güzel, işimi bitirebilirim.",
+   "pl": "Dobrze, mogę skończyć pracę.",
+   "uk": "Добре, я можу закінчити роботу.",
+   "ar": "جيد، يمكنني إنهاء عملي.",
+   "fa": "خوبه، می‌تونم کارم رو تموم کنم.",
+   "hi": "अच्छा, मैं अपना काम पूरा कर सकती हूँ।",
+   "zh": "好，我可以把工作做完了。",
+   "ja": "よかった、仕事を終わらせられる。",
+   "ko": "좋아요, 일을 끝낼 수 있겠네요."
+  }
+ },
+ "c_even_if_it_rains_the_picnics_still_on": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "grey clouds come over the park, but the mother says the family picnic will happen anyway, and the boy happily brings a big umbrella",
+  "moment": "In a green park with trees and a pond: dark grey clouds roll in and the first raindrops fall; Leila spreads a picnic blanket on the grass with a basket full of sandwiches, apples and a thermos, looking up at the clouds with a determined, cheerful face; Timo runs towards her holding a big open turquoise umbrella over the blanket, laughing; ducks on the pond and Biscuit the golden dog sniffing the basket",
+  "show": [
+   "dark grey clouds and first raindrops",
+   "Leila spreading a picnic blanket, basket with sandwiches, apples and a thermos",
+   "Timo running in with a big open umbrella, laughing",
+   "trees, grass and a pond with ducks",
+   "Biscuit the golden dog sniffing the basket"
+  ],
+  "hook": "the picnic blanket under a big umbrella while the rain clouds roll in",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "lightning",
+   "a storm with damage"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "Yay! I'll bring the umbrella!",
+  "reply_show": "Timo runs in laughing and holds the big open umbrella over the picnic blanket",
+  "reply_tr": {
+   "nl": "Joepie! Ik neem de paraplu mee!",
+   "de": "Juhu! Ich bringe den Regenschirm!",
+   "fr": "Youpi ! J'apporte le parapluie !",
+   "es": "¡Bien! ¡Traigo el paraguas!",
+   "it": "Evviva! Porto l'ombrello!",
+   "pt": "Boa! Eu trago o guarda-chuva!",
+   "tr": "Yaşasın! Şemsiyeyi getiririm!",
+   "pl": "Hurra! Przyniosę parasol!",
+   "uk": "Ура! Я принесу парасольку!",
+   "ar": "رائع! سأحضر المظلة!",
+   "fa": "آخ جون! من چتر رو میارم!",
+   "hi": "वाह! मैं छाता लाता हूँ!",
+   "zh": "耶！我来拿伞！",
+   "ja": "やった！傘を持ってくるね！",
+   "ko": "야호! 내가 우산 가져올게!"
+  }
+ },
+ "c_ive_lost_my_passport": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at the airport a woman searches her bag in panic because her passport is not there",
+  "moment": "In an airport departure hall near the check-in desks: Nika kneels next to her open suitcase, clothes, a hairbrush and a toothbrush bag thrown out on the floor, holding her empty travel wallet upside down with a shocked, panicked face; her boarding pass is in the wallet but the slot for the passport is empty; behind her travellers with trolleys queue at the check-in desk and a plane is visible through the big windows",
+  "show": [
+   "Nika kneeling by an open suitcase with clothes spilled out",
+   "empty travel wallet held upside down, empty passport slot",
+   "shocked panicked face",
+   "check-in desks with a queue of travellers and trolleys",
+   "big windows with a plane outside"
+  ],
+  "hook": "the empty passport slot in the upside-down travel wallet",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the boarding pass",
+   "flags",
+   "airline logos",
+   "departure boards"
+  ],
+  "cast": [
+   "nika"
+  ]
  }
 }
