@@ -25090,5 +25090,407 @@
   "cast": [
    "leila"
   ]
+ },
+ "c_could_we_have_some_water_while_we_look_at_the_menu": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "an older couple sits down in a restaurant, opens the menus and asks the waitress for water; she brings a jug and asks still or sparkling, and the husband chooses still",
+  "moment": "At a restaurant table with a tablecloth, two open menus, empty glasses, cutlery and a small vase: Rosa holds an open menu in one hand and lifts her empty glass towards Zara the waitress; Zara arrives with a big glass jug of plain water in one hand and a green bottle with bubbles in the other, holding both up as a choice; Yusuf points at the plain water jug",
+  "show": [
+   "restaurant table with tablecloth, cutlery and a small vase",
+   "two open menus",
+   "Rosa lifting her empty glass while holding a menu",
+   "Zara the waitress holding up a jug of plain water and a green bottle with bubbles",
+   "Yusuf pointing at the plain water jug"
+  ],
+  "hook": "the empty glasses on the table next to the open menus while Zara holds up the jug and the bubbly bottle",
+  "avoid": [
+   "text",
+   "writing on the menus",
+   "prices",
+   "food on the table"
+  ],
+  "cast": [
+   "rosa",
+   "zara",
+   "yusuf"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Could we have some water while we look at the menu?",
+    "id": "c_could_we_have_some_water_while_we_look_at_the_menu"
+   },
+   {
+    "by": "zara",
+    "text": "Of course! Still or sparkling?",
+    "tr": {
+     "nl": "Natuurlijk! Plat of bruisend?",
+     "de": "Natürlich! Still oder mit Kohlensäure?",
+     "fr": "Bien sûr ! Plate ou gazeuse ?",
+     "es": "¡Claro! ¿Sin gas o con gas?",
+     "it": "Certo! Naturale o frizzante?",
+     "pt": "Claro! Sem gás ou com gás?",
+     "tr": "Tabii! Sade mi, maden suyu mu?",
+     "pl": "Oczywiście! Niegazowana czy gazowana?",
+     "uk": "Звісно! Негазовану чи газовану?",
+     "ar": "طبعًا! عادي أم فوّار؟",
+     "fa": "حتماً! معمولی یا گازدار؟",
+     "hi": "ज़रूर! सादा या सोडा वाला?",
+     "zh": "当然！要无气的还是有气的？",
+     "ja": "もちろんです！普通の水ですか、炭酸水ですか？",
+     "ko": "물론이죠! 일반 물이요, 탄산수요?"
+    }
+   },
+   {
+    "by": "yusuf",
+    "text": "Still, please.",
+    "tr": {
+     "nl": "Plat, graag.",
+     "de": "Still, bitte.",
+     "fr": "Plate, s'il vous plaît.",
+     "es": "Sin gas, por favor.",
+     "it": "Naturale, per favore.",
+     "pt": "Sem gás, por favor.",
+     "tr": "Sade lütfen.",
+     "pl": "Niegazowaną, poproszę.",
+     "uk": "Негазовану, будь ласка.",
+     "ar": "عادي، من فضلك.",
+     "fa": "معمولی، لطفاً.",
+     "hi": "सादा, कृपया।",
+     "zh": "无气的，谢谢。",
+     "ja": "普通の水をお願いします。",
+     "ko": "일반 물로 주세요."
+    }
+   }
+  ],
+  "reply_show": "Rosa lifts her empty glass over the open menu; Zara holds up the plain jug and the bubbly bottle as a choice; Yusuf points at the plain jug"
+ },
+ "c_i_locked_myself_out_of_the_flat": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a young man has shut his flat door and left his key inside; the neighbour asks where his key is and he points through the window at the key on the table",
+  "moment": "In a block of flats corridor with numbered-free doors, a doormat, a potted plant and a small hall window: Adam stands outside his closed front door with a shopping bag, pulling his empty trouser pocket inside out; through the small window next to the door a key ring is visible lying on a table inside; Nika, the neighbour, has opened her door across the corridor and looks at him with a hand on her cheek",
+  "show": [
+   "apartment corridor with two doors, a doormat and a potted plant",
+   "Adam outside his closed door with a shopping bag and an empty pocket turned out",
+   "a key ring lying on a table, seen through the small window beside his door",
+   "Nika at her open door across the corridor, worried"
+  ],
+  "hook": "the key ring on the table seen through the window while Adam's pocket is empty",
+  "avoid": [
+   "text",
+   "door numbers",
+   "a locksmith",
+   "night"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "I locked myself out of the flat",
+    "id": "c_i_locked_myself_out_of_the_flat"
+   },
+   {
+    "by": "nika",
+    "text": "Oh no! Where's your key?",
+    "tr": {
+     "nl": "O nee! Waar is je sleutel?",
+     "de": "Oh nein! Wo ist dein Schlüssel?",
+     "fr": "Oh non ! Où est ta clé ?",
+     "es": "¡Oh, no! ¿Dónde está tu llave?",
+     "it": "Oh no! Dov'è la tua chiave?",
+     "pt": "Ah, não! Cadê a sua chave?",
+     "tr": "Olamaz! Anahtarın nerede?",
+     "pl": "O nie! Gdzie twój klucz?",
+     "uk": "Ой, ні! Де твій ключ?",
+     "ar": "يا إلهي! أين مفتاحك؟",
+     "fa": "وای نه! کلیدت کجاست؟",
+     "hi": "अरे नहीं! तुम्हारी चाबी कहाँ है?",
+     "zh": "哎呀！你的钥匙呢？",
+     "ja": "あら！鍵はどこ？",
+     "ko": "어머! 열쇠는 어디 있어?"
+    }
+   },
+   {
+    "by": "adam",
+    "text": "My key is still inside.",
+    "id": "pat_nl_quick_1"
+   }
+  ],
+  "reply_show": "Adam shows his empty pocket in front of the closed door; Nika looks worried from her door; the key lies on the table behind the window"
+ },
+ "c_do_you_take_cards": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at the bakery counter a woman asks if she can pay by card; the baker holds out the card machine, and after paying she asks for a receipt",
+  "moment": "At a bakery counter with bread loaves on shelves, croissants in a glass display and a paper bag of rolls on the counter: Leila holds up a bank card; Zara the baker behind the counter holds out a small card machine towards her with a smile, and a short paper receipt is already curling out of the machine",
+  "show": [
+   "bakery shelves with bread and a glass display of croissants",
+   "paper bag of rolls on the counter",
+   "Leila holding up a bank card",
+   "Zara holding out a card machine",
+   "a short blank paper receipt curling out of the machine"
+  ],
+  "hook": "Leila's card held up towards the card machine Zara holds out",
+  "avoid": [
+   "text",
+   "numbers on the machine",
+   "coins",
+   "prices"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Do you take cards?",
+    "id": "c_do_you_take_cards"
+   },
+   {
+    "by": "zara",
+    "text": "Yes! Just tap here.",
+    "tr": {
+     "nl": "Ja! Houd hem hier maar tegen.",
+     "de": "Ja! Einfach hier hinhalten.",
+     "fr": "Oui ! Posez-la ici.",
+     "es": "¡Sí! Acérquela aquí.",
+     "it": "Sì! Basta appoggiarla qui.",
+     "pt": "Sim! É só encostar aqui.",
+     "tr": "Evet! Buraya dokundurun.",
+     "pl": "Tak! Proszę przyłożyć tutaj.",
+     "uk": "Так! Просто прикладіть сюди.",
+     "ar": "نعم! فقط قرّبيها هنا.",
+     "fa": "بله! فقط اینجا نگهش دارید.",
+     "hi": "हाँ! बस यहाँ टैप करें।",
+     "zh": "可以！在这里刷一下就行。",
+     "ja": "はい！ここにタッチしてください。",
+     "ko": "네! 여기에 대세요."
+    }
+   },
+   {
+    "by": "leila",
+    "text": "Could I have a receipt, please?",
+    "id": "c_could_i_have_a_receipt_please"
+   }
+  ],
+  "reply_show": "Leila holds up her card; Zara holds out the card machine; a blank receipt curls out of the machine and Leila reaches for it"
+ },
+ "c_could_you_send_the_wifi_password_again_it_dropped": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "on the sofa a girl's laptop lost the wifi; she asks her brother to send the password again and he types it on his phone",
+  "moment": "In a living room with a sofa, a coffee table and a wifi router with blinking lights on a shelf: Mia sits with a laptop on her knees and points at the screen, which shows only a big wifi fan symbol crossed out; Timo sitting next to her types on his phone, and a small envelope flies from his phone to her laptop along a dotted line",
+  "show": [
+   "living room sofa and coffee table",
+   "wifi router with lights on a shelf",
+   "Mia with a laptop showing a crossed-out wifi symbol",
+   "Timo typing on his phone",
+   "a small envelope flying from his phone to her laptop"
+  ],
+  "hook": "the crossed-out wifi symbol on Mia's laptop screen",
+  "avoid": [
+   "text",
+   "letters or numbers on any screen",
+   "a written password"
+  ],
+  "cast": [
+   "mia",
+   "timo"
+  ],
+  "reply": "Sure, I'll send it now.",
+  "reply_show": "Timo types on his phone and a small envelope flies along a dotted line to Mia's laptop",
+  "reply_tr": {
+   "nl": "Tuurlijk, ik stuur het nu.",
+   "de": "Klar, ich schicke es dir gleich.",
+   "fr": "Bien sûr, je te l'envoie maintenant.",
+   "es": "Claro, te lo mando ahora.",
+   "it": "Certo, te la mando subito.",
+   "pt": "Claro, mando agora.",
+   "tr": "Tabii, hemen gönderiyorum.",
+   "pl": "Jasne, zaraz ci wyślę.",
+   "uk": "Звісно, зараз надішлю.",
+   "ar": "طبعًا، سأرسلها الآن.",
+   "fa": "حتماً، الان می‌فرستم.",
+   "hi": "ज़रूर, अभी भेजता हूँ।",
+   "zh": "好的，我现在发给你。",
+   "ja": "いいよ、今送るね。",
+   "ko": "그래, 지금 보낼게."
+  }
+ },
+ "c_i_feel_dizzy": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "in the kitchen a grandmother feels dizzy and holds her head; the granddaughter helps her sit down and brings water",
+  "moment": "In a home kitchen with a table, chairs, a fridge and a sink: Rosa stands holding the back of a chair with one hand and her forehead with the other, small swirl lines circling around her head; Mia pulls out the chair for her and holds a glass of water",
+  "show": [
+   "home kitchen with table, chairs, fridge and sink",
+   "Rosa holding a chair and her forehead",
+   "small swirl lines circling around Rosa's head",
+   "Mia pulling out the chair and holding a glass of water"
+  ],
+  "hook": "the swirl lines around Rosa's head while she holds on to the chair",
+  "avoid": [
+   "text",
+   "blood",
+   "an ambulance",
+   "pills"
+  ],
+  "cast": [
+   "rosa",
+   "mia"
+  ],
+  "reply": "Sit down. I'll get you some water.",
+  "reply_show": "Mia pulls out the chair for Rosa and holds out a glass of water",
+  "reply_tr": {
+   "nl": "Ga zitten. Ik haal wat water voor je.",
+   "de": "Setz dich. Ich hole dir Wasser.",
+   "fr": "Assieds-toi. Je vais te chercher de l'eau.",
+   "es": "Siéntate. Te traigo agua.",
+   "it": "Siediti. Ti prendo un po' d'acqua.",
+   "pt": "Senta aí. Vou pegar água para você.",
+   "tr": "Otur. Sana su getireyim.",
+   "pl": "Usiądź. Przyniosę ci wody.",
+   "uk": "Сідай. Я принесу тобі води.",
+   "ar": "اجلسي. سأحضر لك بعض الماء.",
+   "fa": "بشین. برات آب میارم.",
+   "hi": "बैठ जाइए। मैं आपके लिए पानी लाती हूँ।",
+   "zh": "坐下吧。我给你拿点水。",
+   "ja": "座って。お水を持ってくるね。",
+   "ko": "앉으세요. 물 갖다 드릴게요."
+  }
+ },
+ "c_could_you_look_after_my_plants_while_im_away": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "before a trip a woman visits her neighbour with a key and a watering can and asks him to look after her plants; he happily agrees",
+  "moment": "At the neighbour's front door, with a rolling suitcase standing behind Zara on the landing: Zara holds out a house key and a small watering can; behind her through her own open door three potted plants stand on a windowsill; Omid at his door takes the watering can and gives a thumbs-up",
+  "show": [
+   "two front doors on a landing",
+   "rolling suitcase behind Zara",
+   "Zara holding out a house key and a watering can",
+   "three potted plants on a windowsill through the open door",
+   "Omid taking the watering can with a thumbs-up"
+  ],
+  "hook": "Zara handing over the watering can and key with the suitcase behind her",
+  "avoid": [
+   "text",
+   "plane",
+   "calendar"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Of course! I'll water them every day.",
+  "reply_show": "Omid takes the watering can and gives a thumbs-up",
+  "reply_tr": {
+   "nl": "Natuurlijk! Ik geef ze elke dag water.",
+   "de": "Natürlich! Ich gieße sie jeden Tag.",
+   "fr": "Bien sûr ! Je les arroserai tous les jours.",
+   "es": "¡Claro! Las riego todos los días.",
+   "it": "Certo! Le annaffierò ogni giorno.",
+   "pt": "Claro! Vou regar todos os dias.",
+   "tr": "Tabii! Onları her gün sularım.",
+   "pl": "Jasne! Będę je podlewać codziennie.",
+   "uk": "Звісно! Поливатиму їх щодня.",
+   "ar": "طبعًا! سأسقيها كل يوم.",
+   "fa": "حتماً! هر روز آبشون می‌دم.",
+   "hi": "ज़रूर! मैं रोज़ उन्हें पानी दूँगा।",
+   "zh": "当然！我每天给它们浇水。",
+   "ja": "もちろん！毎日水をあげるよ。",
+   "ko": "물론이죠! 매일 물 줄게요."
+  }
+ },
+ "c_is_there_a_shuttle_to_the_station": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at a hotel reception a traveller with a suitcase asks if there is a shuttle to the train station; the receptionist points at the small hotel bus waiting outside",
+  "moment": "At a hotel reception desk with a bell, a key rack and a big window: Sam stands with a rolling suitcase and a thought cloud showing a train; Rona behind the desk smiles and points through the window at a small white minibus waiting at the door",
+  "show": [
+   "hotel reception desk with a bell and a key rack",
+   "Sam with a rolling suitcase",
+   "thought cloud with a train above Sam",
+   "Rona pointing through the window",
+   "small white minibus waiting outside the hotel door"
+  ],
+  "hook": "Rona pointing at the minibus outside while Sam thinks of the train",
+  "avoid": [
+   "text",
+   "signs with writing",
+   "clock",
+   "airplane"
+  ],
+  "cast": [
+   "sam",
+   "rona"
+  ],
+  "reply": "Yes, it's outside. It leaves in five minutes.",
+  "reply_show": "Rona points through the window at the minibus waiting at the door",
+  "reply_tr": {
+   "nl": "Ja, hij staat buiten. Hij vertrekt over vijf minuten.",
+   "de": "Ja, er steht draußen. Er fährt in fünf Minuten.",
+   "fr": "Oui, elle est dehors. Elle part dans cinq minutes.",
+   "es": "Sí, está fuera. Sale en cinco minutos.",
+   "it": "Sì, è qui fuori. Parte tra cinque minuti.",
+   "pt": "Sim, está lá fora. Sai daqui a cinco minutos.",
+   "tr": "Evet, dışarıda. Beş dakika sonra kalkıyor.",
+   "pl": "Tak, stoi na zewnątrz. Odjeżdża za pięć minut.",
+   "uk": "Так, він надворі. Відправляється за п'ять хвилин.",
+   "ar": "نعم، إنها في الخارج. تنطلق بعد خمس دقائق.",
+   "fa": "بله، بیرونه. پنج دقیقه دیگه حرکت می‌کنه.",
+   "hi": "हाँ, बाहर खड़ी है। पाँच मिनट में निकलेगी।",
+   "zh": "有，就在外面。五分钟后出发。",
+   "ja": "はい、外にあります。5分後に出発します。",
+   "ko": "네, 밖에 있어요. 5분 후에 출발해요."
+  }
+ },
+ "c_ill_take_a_ticket_and_wait_my_turn": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in a busy town hall waiting room a woman pulls a number ticket from the machine and sits down to wait her turn",
+  "moment": "In a town hall waiting room with a row of plastic chairs, a few people waiting and service counters at the back: Leila pulls a small paper ticket from a red ticket machine on a stand, holding a folder of papers under her arm, and looks towards the free chair",
+  "show": [
+   "town hall waiting room with plastic chairs and service counters",
+   "red ticket machine on a stand",
+   "Leila pulling a blank paper ticket from the machine",
+   "folder of papers under her arm",
+   "one free chair in the row"
+  ],
+  "hook": "the small paper ticket coming out of the red machine in Leila's hand",
+  "avoid": [
+   "text",
+   "numbers on the ticket or screens",
+   "flags",
+   "police"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_ill_bring_a_ball_in_case_the_courts_are_free": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a boy packs a basketball into his bag at home, thinking about the outdoor court that might be empty",
+  "moment": "In a hallway at home with a coat rack and shoes: Timo puts an orange basketball into his open sports bag, with a thought cloud above him showing an empty outdoor basketball court with a hoop in the sun",
+  "show": [
+   "hallway with coat rack and trainers",
+   "Timo putting a basketball into an open sports bag",
+   "thought cloud with an empty outdoor basketball court and hoop"
+  ],
+  "hook": "the empty court in the thought cloud while the ball goes into the bag",
+  "avoid": [
+   "text",
+   "numbers",
+   "other players"
+  ],
+  "cast": [
+   "timo"
+  ]
  }
 }
