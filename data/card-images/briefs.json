@@ -22626,10 +22626,10 @@
   "kind": "scene",
   "cat": "CAT_EDUCATION",
   "idea": "a woman has just registered for a language course at a language school and proudly receives her new coursebook",
-  "moment": "At the reception desk of a small language school: Leila has just signed the registration form with a pen and happily receives a brand-new coursebook with a picture of a speech-free world map on the cover from the friendly receptionist; behind a glass wall a small class of adult learners sits around a table with a teacher pointing at a whiteboard with simple pictures of an apple and a house",
+  "moment": "At the reception desk of a small language school: Leila has just signed the registration form with a pen and tells the receptionist Zara proudly; Zara smiles and hands her a brand-new coursebook with a picture of a world map on the cover; behind a glass wall a small class of adult learners sits around a table with a teacher pointing at a whiteboard with simple pictures of an apple and a house",
   "show": [
-   "Leila at the reception desk holding a pen over a signed form, receiving a new coursebook",
-   "receptionist handing over the book with a smile",
+   "Leila at the reception desk with a pen over the signed form, proud smile",
+   "Zara behind the desk handing over a new coursebook with a welcoming smile",
    "glass wall with a small adult class and a teacher at a whiteboard with pictures only",
    "plant, chairs and a coat stand in the school reception"
   ],
@@ -22650,7 +22650,27 @@
    "flags with writing"
   ],
   "cast": [
-   "leila"
-  ]
+   "leila",
+   "zara"
+  ],
+  "reply": "Welcome! Here is your book.",
+  "reply_show": "Zara holds the new coursebook out to Leila across the desk with a warm, welcoming smile and an open hand",
+  "reply_tr": {
+   "nl": "Welkom! Hier is je boek.",
+   "de": "Willkommen! Hier ist dein Buch.",
+   "fr": "Bienvenue ! Voici ton livre.",
+   "es": "¡Bienvenida! Aquí tienes tu libro.",
+   "it": "Benvenuta! Ecco il tuo libro.",
+   "pt": "Bem-vinda! Aqui está o seu livro.",
+   "tr": "Hoş geldiniz! İşte kitabınız.",
+   "pl": "Witamy! Oto twoja książka.",
+   "uk": "Ласкаво просимо! Ось ваша книжка.",
+   "ar": "أهلًا بكِ! هذا كتابكِ.",
+   "fa": "خوش اومدی! این کتابته.",
+   "hi": "स्वागत है! यह रही आपकी किताब।",
+   "zh": "欢迎！这是你的书。",
+   "ja": "ようこそ！これがあなたの本です。",
+   "ko": "환영해요! 여기 책이에요."
+  }
  }
 }
