@@ -23100,5 +23100,476 @@
   "cast": [
    "nika"
   ]
+ },
+ "c_validate_your_ticket": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a tram the ticket inspector tells a passenger to validate his ticket; the passenger asks if the ticket works all day, and the inspector says yes",
+  "moment": "Inside a bright Dutch tram with seats, poles and big windows showing a canal street: Adam, the ticket inspector in a dark blue uniform jacket and cap, points at the small yellow ticket validator box on the pole; Omid holds his paper ticket against the validator and looks up with a questioning face; above Omid a small thought cloud shows a sun moving in an arc from morning to a moon at night, Adam smiles and nods",
+  "show": [
+   "Adam as ticket inspector in a dark blue uniform and cap, pointing at the yellow validator box",
+   "Omid holding a blank paper ticket at the validator with a questioning face",
+   "thought cloud with a sun arc from sunrise to moon",
+   "tram seats, grab poles, big windows with canal houses outside"
+  ],
+  "hook": "the paper ticket touching the yellow validator box while the thought cloud shows a whole day from sun to moon",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the ticket",
+   "route numbers",
+   "screens with text",
+   "clocks"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Validate your ticket",
+    "id": "c_validate_your_ticket"
+   },
+   {
+    "by": "omid",
+    "text": "Is this ticket valid for the whole day?",
+    "id": "c_is_this_ticket_valid_for_the_whole_day"
+   },
+   {
+    "by": "adam",
+    "text": "Yes, all day!",
+    "tr": {
+     "nl": "Ja, de hele dag!",
+     "de": "Ja, den ganzen Tag!",
+     "fr": "Oui, toute la journée !",
+     "es": "¡Sí, todo el día!",
+     "it": "Sì, tutto il giorno!",
+     "pt": "Sim, o dia todo!",
+     "tr": "Evet, bütün gün!",
+     "pl": "Tak, cały dzień!",
+     "uk": "Так, увесь день!",
+     "ar": "نعم، طوال اليوم!",
+     "fa": "بله، تمام روز!",
+     "hi": "हाँ, पूरे दिन!",
+     "zh": "是的，一整天！",
+     "ja": "はい、一日中です！",
+     "ko": "네, 하루 종일요!"
+    }
+   }
+  ],
+  "reply_show": "Adam points at the validator; Omid holds his ticket to it and wonders, with a thought cloud of the sun moving to the moon; Adam smiles and nods"
+ },
+ "c_enjoy_your_meal": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a waiter brings the plates and wishes the guests a good meal; the guest asks for more water because the jug is empty, and the waiter happily agrees",
+  "moment": "In a cosy small restaurant: Adam, the waiter with a white apron, has just put two plates of pasta and salad on the table and makes a friendly open-hand gesture; Sam, sitting with Leila, holds up the empty glass water jug and smiles at Adam; Adam already reaches for a full water jug on the counter behind him; on the table two empty water glasses, cutlery, a candle and a small flower vase",
+  "show": [
+   "Adam as waiter in a white apron serving plates with an open-hand gesture",
+   "Sam holding up an empty glass water jug",
+   "Leila sitting with Sam, smiling at her plate",
+   "two empty glasses, plates of pasta and salad, cutlery, candle, flower vase",
+   "a full water jug on the counter behind Adam"
+  ],
+  "hook": "the empty water jug held up next to the fresh plates of food",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "menus with writing",
+   "prices",
+   "wine bottles with labels"
+  ],
+  "cast": [
+   "adam",
+   "sam",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Enjoy your meal",
+    "id": "c_enjoy_your_meal"
+   },
+   {
+    "by": "sam",
+    "text": "Could we have some more water?",
+    "id": "c_could_we_have_some_more_water"
+   },
+   {
+    "by": "adam",
+    "text": "Of course!",
+    "tr": {
+     "nl": "Natuurlijk!",
+     "de": "Natürlich!",
+     "fr": "Bien sûr !",
+     "es": "¡Por supuesto!",
+     "it": "Certo!",
+     "pt": "Claro!",
+     "tr": "Tabii ki!",
+     "pl": "Oczywiście!",
+     "uk": "Звичайно!",
+     "ar": "بالطبع!",
+     "fa": "البته!",
+     "hi": "ज़रूर!",
+     "zh": "当然！",
+     "ja": "かしこまりました！",
+     "ko": "물론이죠!"
+    }
+   }
+  ],
+  "reply_show": "Adam serves the plates with an open hand; Sam holds up the empty water jug; Adam turns, smiling, to the full jug on the counter"
+ },
+ "c_why_dont_we_order_pizza": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "the fridge is empty at dinner time, so the girl suggests ordering pizza and her father happily agrees and picks up his phone",
+  "moment": "In a family kitchen in the evening: the fridge door stands open and the fridge is almost empty, only one lonely carrot and a milk carton; Mia stands by the fridge with a hopeful grin, holding up a pizza box picture in a thought cloud above her head; Sam, at the kitchen table, gives a thumbs-up and already holds his phone, smiling; on the stove an empty pan, plates waiting on the table",
+  "show": [
+   "open fridge, almost empty, one carrot and a milk carton",
+   "Mia with a hopeful grin and a thought cloud with a round pizza",
+   "Sam at the kitchen table giving a thumbs-up with his phone in the other hand",
+   "stove with an empty pan, plates and glasses on the table"
+  ],
+  "hook": "the almost empty open fridge next to Mia's thought cloud of a big round pizza",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the phone screen",
+   "brand names on the milk"
+  ],
+  "cast": [
+   "mia",
+   "sam"
+  ],
+  "reply": "Good idea!",
+  "reply_show": "Sam smiles, gives a thumbs-up and holds his phone ready to order",
+  "reply_tr": {
+   "nl": "Goed idee!",
+   "de": "Gute Idee!",
+   "fr": "Bonne idée !",
+   "es": "¡Buena idea!",
+   "it": "Buona idea!",
+   "pt": "Boa ideia!",
+   "tr": "İyi fikir!",
+   "pl": "Dobry pomysł!",
+   "uk": "Гарна ідея!",
+   "ar": "فكرة جيدة!",
+   "fa": "فکر خوبیه!",
+   "hi": "अच्छा विचार है!",
+   "zh": "好主意！",
+   "ja": "いい考えだね！",
+   "ko": "좋은 생각이야!"
+  }
+ },
+ "c_i_dont_know_what_to_wear": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a girl cannot choose clothes for a party; her mother points at the blue dress and the girl happily hugs it",
+  "moment": "In Mia's bedroom: the wardrobe doors are open and many clothes lie on the bed, a yellow t-shirt, jeans, a striped skirt and a blue dress; Mia stands in the middle holding two hangers, shrugging with a puzzled face; Leila leans in the doorway with a warm smile and points at the blue dress on the bed; a mirror on the wardrobe door and a pair of shoes on the floor",
+  "show": [
+   "open wardrobe and a mirror",
+   "bed covered with clothes: yellow t-shirt, jeans, striped skirt, blue dress",
+   "Mia holding two hangers and shrugging, puzzled",
+   "Leila in the doorway pointing at the blue dress, smiling",
+   "shoes on the floor"
+  ],
+  "hook": "the bed buried in clothes while Mia shrugs with a hanger in each hand",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on clothes",
+   "brand labels"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "mia",
+    "text": "I don't know what to wear",
+    "id": "c_i_dont_know_what_to_wear"
+   },
+   {
+    "by": "leila",
+    "text": "Wear the blue dress!",
+    "tr": {
+     "nl": "Trek de blauwe jurk aan!",
+     "de": "Zieh das blaue Kleid an!",
+     "fr": "Mets la robe bleue !",
+     "es": "¡Ponte el vestido azul!",
+     "it": "Metti il vestito blu!",
+     "pt": "Usa o vestido azul!",
+     "tr": "Mavi elbiseyi giy!",
+     "pl": "Załóż niebieską sukienkę!",
+     "uk": "Одягни синю сукню!",
+     "ar": "البسي الفستان الأزرق!",
+     "fa": "لباس آبی رو بپوش!",
+     "hi": "नीली ड्रेस पहन लो!",
+     "zh": "穿那条蓝裙子吧！",
+     "ja": "青いワンピースを着たら！",
+     "ko": "파란 원피스 입어!"
+    }
+   },
+   {
+    "by": "mia",
+    "text": "Thanks, Mum!",
+    "tr": {
+     "nl": "Dank je, mam!",
+     "de": "Danke, Mama!",
+     "fr": "Merci, maman !",
+     "es": "¡Gracias, mamá!",
+     "it": "Grazie, mamma!",
+     "pt": "Obrigada, mãe!",
+     "tr": "Teşekkürler, anne!",
+     "pl": "Dzięki, mamo!",
+     "uk": "Дякую, мамо!",
+     "ar": "شكرًا يا ماما!",
+     "fa": "مرسی مامان!",
+     "hi": "थैंक यू, मम्मी!",
+     "zh": "谢谢妈妈！",
+     "ja": "ありがとう、ママ！",
+     "ko": "고마워, 엄마!"
+    }
+   }
+  ],
+  "reply_show": "Mia shrugs holding two hangers over a bed full of clothes; Leila points at the blue dress; Mia's face starts to light up as she looks at it"
+ },
+ "c_sorry_i_wasnt_listening": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in class the boy was dreaming about football and did not hear the teacher; he says sorry and the teacher kindly points at the board",
+  "moment": "In a primary school classroom: Timo sits at his desk with an open exercise book, just startled out of a daydream, a fading thought cloud with a football still above his head, one hand on his chest in apology and an embarrassed smile; Zara, the teacher, stands at the whiteboard with a marker and kindly points at a simple drawing of a big tree with apples on the board; other desks with pencil cases, a globe on the cupboard and children's drawings on the wall",
+  "show": [
+   "Timo at a school desk, embarrassed, hand on chest, with a fading thought cloud of a football",
+   "Zara as teacher at the whiteboard, pointing with a marker at a drawing of an apple tree",
+   "open exercise book and pencil case on the desk",
+   "globe on a cupboard, children's drawings on the wall"
+  ],
+  "hook": "the fading football thought cloud above Timo while the teacher points at the board",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the board",
+   "letters in the exercise book",
+   "alphabet posters",
+   "clocks"
+  ],
+  "cast": [
+   "timo",
+   "zara"
+  ],
+  "reply": "Look at the board, please.",
+  "reply_show": "Zara smiles kindly and points with her marker at the apple tree drawing on the whiteboard",
+  "reply_tr": {
+   "nl": "Kijk naar het bord, alsjeblieft.",
+   "de": "Schau bitte an die Tafel.",
+   "fr": "Regarde le tableau, s'il te plaît.",
+   "es": "Mira la pizarra, por favor.",
+   "it": "Guarda la lavagna, per favore.",
+   "pt": "Olhe para o quadro, por favor.",
+   "tr": "Tahtaya bak lütfen.",
+   "pl": "Spójrz na tablicę, proszę.",
+   "uk": "Подивись на дошку, будь ласка.",
+   "ar": "انظر إلى السبورة من فضلك.",
+   "fa": "لطفاً به تخته نگاه کن.",
+   "hi": "कृपया बोर्ड की तरफ़ देखो।",
+   "zh": "请看黑板。",
+   "ja": "黒板を見てね。",
+   "ko": "칠판을 보세요."
+  }
+ },
+ "c_ive_already_seen_that_film": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at the cinema the friend suggests a dragon film but the woman has already seen it, so he happily points at another film with a rocket",
+  "moment": "In a cinema foyer with a popcorn counter: two big film posters hang on the wall, one with a green dragon and one with a space rocket; Adam points at the dragon poster with a hopeful face; Nika holds a popcorn bucket, shakes her head with a smile and remembers, a small thought cloud showing herself already sitting in a cinema seat watching the dragon on a screen; Adam's other hand already turns towards the rocket poster",
+  "show": [
+   "cinema foyer with a popcorn counter and red carpet",
+   "two posters without writing: a green dragon and a space rocket",
+   "Adam pointing at the dragon poster, then turning to the rocket poster",
+   "Nika with a popcorn bucket shaking her head, smiling",
+   "thought cloud: Nika in a cinema seat watching the dragon"
+  ],
+  "hook": "Nika's thought cloud of herself already watching the dragon film, next to the dragon poster",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "film titles",
+   "writing on the posters",
+   "ticket prices"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Then let's watch this one!",
+  "reply_show": "Adam laughs and swings his pointing hand to the rocket poster",
+  "reply_tr": {
+   "nl": "Laten we dan deze kijken!",
+   "de": "Dann schauen wir den hier!",
+   "fr": "Alors regardons celui-ci !",
+   "es": "¡Entonces veamos esta!",
+   "it": "Allora guardiamo questo!",
+   "pt": "Então vamos ver este!",
+   "tr": "O zaman bunu izleyelim!",
+   "pl": "To obejrzyjmy ten!",
+   "uk": "Тоді подивімося цей!",
+   "ar": "إذن لنشاهد هذا!",
+   "fa": "پس بیا این یکی رو ببینیم!",
+   "hi": "तो चलो यह वाली देखते हैं!",
+   "zh": "那我们看这部吧！",
+   "ja": "じゃあ、これを見よう！",
+   "ko": "그럼 이거 보자!"
+  }
+ },
+ "c_although_it_was_raining_we_went_out": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "it was raining, but the family still went out for a walk in the woods and had fun",
+  "moment": "On a forest path among tall trees in steady rain: Sam walks under a big umbrella, smiling; Mia and Timo in bright yellow raincoats and rain boots jump into a big puddle, water splashing, laughing; Biscuit the golden dog runs beside them with wet fur; raindrops everywhere, mushrooms and ferns by the path, the open front door of their house visible far behind them",
+  "show": [
+   "steady rain and raindrops",
+   "forest path with tall trees, ferns and mushrooms",
+   "Sam under a big umbrella, smiling",
+   "Mia and Timo in yellow raincoats and rain boots jumping in a puddle",
+   "Biscuit the golden dog running with wet fur",
+   "their house in the distance behind them"
+  ],
+  "hook": "the children laughing as they jump into a big puddle in the pouring rain",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "lightning",
+   "storm damage",
+   "sad faces"
+  ],
+  "cast": [
+   "sam",
+   "mia",
+   "timo"
+  ]
+ },
+ "c_id_like_a_window_seat": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at the airport check-in desk a woman asks for a seat by the window, imagining herself looking out at the clouds",
+  "moment": "At an airport check-in desk: Nika puts her suitcase on the scale belt and smiles at the check-in agent behind the desk, pointing up at a small thought cloud above her head that shows herself in a plane seat looking through a round airplane window at clouds and the sun; through the big terminal windows behind, a plane waits outside",
+  "show": [
+   "check-in desk with a suitcase on the belt",
+   "Nika smiling and pointing at her thought cloud",
+   "thought cloud: Nika in a plane seat by a round window with clouds outside",
+   "big terminal windows with a plane outside"
+  ],
+  "hook": "the thought cloud of Nika's face at the round airplane window above the clouds",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "writing on the boarding pass",
+   "screens with text",
+   "airline logos",
+   "departure boards",
+   "flags"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_theres_no_rush": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "the grandmother hurries to get ready, but the grandfather calmly tells her there is plenty of time",
+  "moment": "In a home hallway with a coat rack and shoe rack: Rosa hurries, putting on one shoe while hopping on one foot, her coat half on and her handbag slipping from her arm, a stressed face; Yusuf, already dressed in his coat and cap, stands relaxed beside her, smiling, holding a cup of tea, with his other hand making a calm slow-down gesture, palm down; through the window behind them the bus stop is empty and calm, the sun shining",
+  "show": [
+   "hallway with a coat rack, shoe rack and a mirror",
+   "Rosa hopping into one shoe, coat half on, handbag slipping, stressed",
+   "Yusuf relaxed in coat and cap with a cup of tea, calm palm-down gesture",
+   "window with sunny calm street"
+  ],
+  "hook": "Yusuf's calm palm-down gesture and cup of tea next to Rosa hopping into her shoe",
+  "avoid": [
+   "text",
+   "letters",
+   "numbers",
+   "digits",
+   "logos",
+   "speech bubbles",
+   "question marks",
+   "sound marks",
+   "the same person twice",
+   "comic panels or a before/after split",
+   "clocks",
+   "watches",
+   "numbers on doors"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ]
  }
 }
