@@ -25477,7 +25477,7 @@
   "kind": "scene",
   "cat": "CAT_SPORTS",
   "idea": "a boy packs a basketball into his bag in case the outdoor court is free; his sister, getting ready to go with him, answers that she will bring water",
-  "moment": "In a hallway at home with a coat rack and trainers: Timo puts an orange basketball into his open sports bag, with a thought cloud above him showing an empty outdoor basketball court with a hoop in the sun; Mia, already in trainers, turns to him smiling and holds up two water bottles",
+  "moment": "In a hallway at home with a coat rack and trainers: Timo puts an orange basketball into his open sports bag, with a thought cloud above him showing an empty outdoor basketball court with a hoop in the sun; Mia, already in trainers, turns to him with a grin and holds up two water bottles",
   "show": [
    "hallway with coat rack and trainers",
    "Timo putting an orange basketball into an open sports bag",
@@ -25513,5 +25513,405 @@
    "ja": "いいね！私は水を持っていくね。",
    "ko": "좋은 생각이야! 나는 물을 가져갈게."
   }
+ },
+ "c_im_allergic_to_gluten": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a family dinner a guest is offered bread but cannot eat gluten; the host gives her a bowl of rice instead",
+  "moment": "At a kitchen dining table with plates, glasses, a salad bowl and a pot on the stove behind: Leila holds out a basket of bread rolls; Zara lifts one hand in a polite no, with a small thought cloud showing a wheat ear crossed out; Leila's other hand already slides a bowl of white rice towards Zara",
+  "show": [
+   "home kitchen table with plates, glasses and a salad bowl",
+   "Leila holding out a basket of bread rolls",
+   "Zara lifting one hand in a polite no",
+   "thought cloud with a wheat ear crossed out",
+   "Leila sliding a bowl of rice towards Zara"
+  ],
+  "hook": "the crossed-out wheat ear in Zara's thought cloud next to the bread basket",
+  "avoid": [
+   "text",
+   "labels on food",
+   "sad faces"
+  ],
+  "cast": [
+   "zara",
+   "leila"
+  ],
+  "reply": "No problem! Have some rice.",
+  "reply_show": "Leila smiles and slides a bowl of rice towards Zara",
+  "reply_tr": {
+   "nl": "Geen probleem! Neem wat rijst.",
+   "de": "Kein Problem! Nimm etwas Reis.",
+   "fr": "Pas de problème ! Prends du riz.",
+   "es": "¡No pasa nada! Toma un poco de arroz.",
+   "it": "Nessun problema! Prendi un po' di riso.",
+   "pt": "Sem problema! Come um pouco de arroz.",
+   "tr": "Sorun değil! Biraz pilav al.",
+   "pl": "Nie ma problemu! Weź trochę ryżu.",
+   "uk": "Нічого страшного! Візьми рису.",
+   "ar": "لا مشكلة! خذي بعض الأرز.",
+   "fa": "اشکالی نداره! یه کم برنج بخور.",
+   "hi": "कोई बात नहीं! थोड़े चावल लो।",
+   "zh": "没关系！吃点米饭吧。",
+   "ja": "大丈夫！ご飯をどうぞ。",
+   "ko": "괜찮아요! 밥 좀 드세요."
+  }
+ },
+ "c_were_having_the_inlaws_over_on_sunday": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "in the living room a woman tells her husband that his parents are coming for Sunday lunch; he answers that he will bake a cake",
+  "moment": "In a family living room with a sofa, a dining table and family photos on the wall: Leila stands by a wall calendar with one square circled in red, with a thought cloud showing the grandparents Yusuf and Rosa ringing the doorbell with a bunch of flowers; Sam in an apron turns to her with a big grin and lifts a mixing bowl and a whisk",
+  "show": [
+   "living room with sofa and family photos",
+   "Leila pointing at a circled square on a wall calendar",
+   "thought cloud with Yusuf and Rosa at the front door with flowers",
+   "Sam in an apron holding a mixing bowl and a whisk"
+  ],
+  "hook": "the grandparents at the door in the thought cloud next to the circled calendar day",
+  "avoid": [
+   "text",
+   "numbers or day names on the calendar"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Great! I'll bake a cake.",
+  "reply_show": "Sam lifts a mixing bowl and a whisk and smiles",
+  "reply_tr": {
+   "nl": "Leuk! Ik bak een taart.",
+   "de": "Toll! Ich backe einen Kuchen.",
+   "fr": "Super ! Je vais faire un gâteau.",
+   "es": "¡Genial! Haré un pastel.",
+   "it": "Che bello! Faccio una torta.",
+   "pt": "Ótimo! Vou fazer um bolo.",
+   "tr": "Harika! Bir kek yaparım.",
+   "pl": "Super! Upiekę ciasto.",
+   "uk": "Чудово! Я спечу торт.",
+   "ar": "رائع! سأخبز كعكة.",
+   "fa": "چه خوب! من کیک می‌پزم.",
+   "hi": "बढ़िया! मैं केक बनाऊँगा।",
+   "zh": "太好了！我来烤个蛋糕。",
+   "ja": "いいね！ケーキを焼くよ。",
+   "ko": "좋아! 내가 케이크 구울게."
+  }
+ },
+ "c_ill_miss_next_weeks_session_can_i_catch_up_online": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "after class a student says she will miss next week's lesson because she travels and asks to follow it online; the teacher shows the lesson video on his laptop and a classmate offers his notes",
+  "moment": "In a classroom with desks, chairs, a blank whiteboard and a bookshelf: Nika stands at the teacher's desk with her bag, a thought cloud above her showing a suitcase and a plane; Omid the teacher turns his laptop towards her, the screen showing a big play-button video symbol; Adam at the next desk holds up his open notebook to her",
+  "show": [
+   "classroom with desks, a blank whiteboard and a bookshelf",
+   "Nika with a thought cloud of a suitcase and a plane",
+   "Omid turning his laptop with a play-button symbol towards her",
+   "Adam holding up an open notebook"
+  ],
+  "hook": "the play-button video on Omid's laptop answering Nika's suitcase thought cloud",
+  "avoid": [
+   "text",
+   "writing on the whiteboard or in the notebook",
+   "numbers"
+  ],
+  "cast": [
+   "nika",
+   "omid",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "I'll miss next week's session; can I catch up online?",
+    "id": "c_ill_miss_next_weeks_session_can_i_catch_up_online"
+   },
+   {
+    "by": "omid",
+    "text": "Sure. The video will be online.",
+    "tr": {
+     "nl": "Natuurlijk. De video komt online.",
+     "de": "Klar. Das Video kommt online.",
+     "fr": "Bien sûr. La vidéo sera en ligne.",
+     "es": "Claro. El vídeo estará en línea.",
+     "it": "Certo. Il video sarà online.",
+     "pt": "Claro. O vídeo vai estar online.",
+     "tr": "Tabii. Video internette olacak.",
+     "pl": "Jasne. Nagranie będzie online.",
+     "uk": "Звісно. Відео буде онлайн.",
+     "ar": "بالتأكيد. سيكون الفيديو على الإنترنت.",
+     "fa": "حتماً. ویدیوش آنلاین می‌ذارم.",
+     "hi": "ज़रूर। वीडियो ऑनलाइन होगा।",
+     "zh": "当然。视频会放到网上。",
+     "ja": "もちろん。動画をオンラインに載せます。",
+     "ko": "물론이죠. 영상이 온라인에 올라갈 거예요."
+    }
+   },
+   {
+    "by": "adam",
+    "text": "You can have my notes too.",
+    "tr": {
+     "nl": "Je mag mijn aantekeningen ook hebben.",
+     "de": "Du kannst auch meine Notizen haben.",
+     "fr": "Tu peux aussi avoir mes notes.",
+     "es": "También puedes tener mis apuntes.",
+     "it": "Puoi avere anche i miei appunti.",
+     "pt": "Também podes ficar com as minhas notas.",
+     "tr": "Notlarımı da alabilirsin.",
+     "pl": "Możesz też wziąć moje notatki.",
+     "uk": "Можеш узяти й мої конспекти.",
+     "ar": "يمكنك أخذ ملاحظاتي أيضاً.",
+     "fa": "جزوهٔ منم می‌تونی بگیری.",
+     "hi": "तुम मेरे नोट्स भी ले सकती हो।",
+     "zh": "你也可以用我的笔记。",
+     "ja": "僕のノートも貸すよ。",
+     "ko": "내 노트도 빌려줄게."
+    }
+   }
+  ],
+  "reply_show": "Nika's thought cloud shows the trip; Omid turns the laptop with the play-button video to her; Adam holds out his notebook"
+ },
+ "c_the_last_train_leaves_at_eleven": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "late in the evening at a big station a man warns his friend that the last train leaves at eleven; the friend asks which platform; the man points at the waiting train and they hurry",
+  "moment": "In a station hall at night with a big round station clock whose hands show almost eleven, stairs to the platforms and one train waiting with its doors open: Sam points up at the clock; Adam with a backpack looks around and lifts his hands in a question; Sam's other arm points at the waiting train as both start to hurry",
+  "show": [
+   "station hall at night with a big round clock, hands at almost eleven",
+   "one train waiting at a platform with open doors",
+   "Sam pointing at the clock",
+   "Adam with a backpack, hands lifted in a question",
+   "Sam's other arm pointing at the waiting train"
+  ],
+  "hook": "the clock hands at almost eleven above the one waiting train with open doors",
+  "avoid": [
+   "text",
+   "numbers on the clock or signs",
+   "departure boards with writing"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "The last train leaves at eleven",
+    "id": "c_the_last_train_leaves_at_eleven"
+   },
+   {
+    "by": "adam",
+    "text": "Which platform is the last train from?",
+    "id": "c_which_platform_is_the_last_train_from"
+   },
+   {
+    "by": "sam",
+    "text": "Over there. Let's run!",
+    "tr": {
+     "nl": "Daar. Rennen!",
+     "de": "Da drüben. Lass uns rennen!",
+     "fr": "Là-bas. On court !",
+     "es": "Allí. ¡Corramos!",
+     "it": "Laggiù. Corriamo!",
+     "pt": "Ali. Vamos correr!",
+     "tr": "Şurada. Koşalım!",
+     "pl": "Tam. Biegnijmy!",
+     "uk": "Он там. Біжімо!",
+     "ar": "هناك. لنركض!",
+     "fa": "اونجاست. بدوییم!",
+     "hi": "वहाँ। चलो दौड़ते हैं!",
+     "zh": "在那边。快跑！",
+     "ja": "あそこだ。走ろう！",
+     "ko": "저기야. 뛰자!"
+    }
+   }
+  ],
+  "reply_show": "Sam points at the clock, Adam lifts his hands in a question, Sam points at the waiting train and they start to run"
+ },
+ "c_whos_on_call_this_weekend": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in the office the manager asks who is on call this weekend; one colleague is off and shows his day off, and the other takes the work phone",
+  "moment": "In an open office with desks, computers, a plant and a wall planner of coloured blocks: Sam stands by the planner holding a small black work phone out in front of him; Adam at his desk shakes his head, with a thought cloud showing him lying in a hammock; Nika raises her hand and reaches for the work phone",
+  "show": [
+   "office with desks, computers and a plant",
+   "wall planner made only of coloured blocks",
+   "Sam holding out a small black work phone",
+   "Adam shaking his head with a hammock thought cloud",
+   "Nika raising her hand and reaching for the phone"
+  ],
+  "hook": "the work phone passing from Sam's hand towards Nika's raised hand",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on the planner or screens"
+  ],
+  "cast": [
+   "sam",
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "Who's on call this weekend?",
+    "id": "c_whos_on_call_this_weekend"
+   },
+   {
+    "by": "adam",
+    "text": "I'm off on Monday",
+    "id": "c_im_off_on_monday"
+   },
+   {
+    "by": "nika",
+    "text": "I'll do it.",
+    "tr": {
+     "nl": "Ik doe het wel.",
+     "de": "Ich mache das.",
+     "fr": "Je m'en occupe.",
+     "es": "Lo hago yo.",
+     "it": "Lo faccio io.",
+     "pt": "Eu faço.",
+     "tr": "Ben yaparım.",
+     "pl": "Ja to zrobię.",
+     "uk": "Я візьму.",
+     "ar": "سأقوم بذلك.",
+     "fa": "من انجامش می‌دم.",
+     "hi": "मैं कर लूँगी।",
+     "zh": "我来吧。",
+     "ja": "私がやります。",
+     "ko": "제가 할게요."
+    }
+   }
+  ],
+  "reply_show": "Sam holds out the work phone, Adam shakes his head with his hammock thought cloud, Nika raises her hand and takes the phone"
+ },
+ "c_call_me_anytime": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a friend comforts a sad friend at home and tells her she can call anytime; the sad friend thanks her with a small smile",
+  "moment": "In a cosy living room with a sofa, a blanket, a box of tissues and two cups of tea: Nika sits with a tissue and a sad face; Leila sits next to her, one hand on Nika's shoulder and the other hand making a phone gesture by her ear with a warm smile; Nika looks up and smiles a little",
+  "show": [
+   "sofa with a blanket",
+   "box of tissues and two cups of tea",
+   "Nika holding a tissue",
+   "Leila's hand on Nika's shoulder",
+   "Leila making a phone gesture by her ear"
+  ],
+  "hook": "Leila's phone gesture by her ear while her other hand is on Nika's shoulder",
+  "avoid": [
+   "text",
+   "a real phone screen",
+   "crying with big tears"
+  ],
+  "cast": [
+   "leila",
+   "nika"
+  ],
+  "reply": "Thank you. You're a good friend.",
+  "reply_show": "Nika looks up at Leila with a small grateful smile",
+  "reply_tr": {
+   "nl": "Dank je. Je bent een goede vriendin.",
+   "de": "Danke. Du bist eine gute Freundin.",
+   "fr": "Merci. Tu es une vraie amie.",
+   "es": "Gracias. Eres una buena amiga.",
+   "it": "Grazie. Sei una buona amica.",
+   "pt": "Obrigada. És uma boa amiga.",
+   "tr": "Teşekkürler. Sen iyi bir arkadaşsın.",
+   "pl": "Dziękuję. Jesteś dobrą przyjaciółką.",
+   "uk": "Дякую. Ти добра подруга.",
+   "ar": "شكراً. أنتِ صديقة جيدة.",
+   "fa": "مرسی. تو دوست خوبی هستی.",
+   "hi": "धन्यवाद। तुम अच्छी दोस्त हो।",
+   "zh": "谢谢你。你真是个好朋友。",
+   "ja": "ありがとう。あなたはいい友だちだね。",
+   "ko": "고마워. 넌 좋은 친구야."
+  }
+ },
+ "c_the_rivers_been_unsafe_to_swim_in_for_years": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "by a river a boy in swimming trunks wants to jump in, but his grandfather stops him because the water has been dirty for years; the boy decides to feed the ducks instead",
+  "moment": "On a grassy river bank with reeds, trees and a few ducks: the river water is murky brown-green with an old tyre and a plastic bottle floating in it; Timo in swimming trunks stands at the edge with his arms ready to jump; Yusuf holds his shoulder and points at a sign with only a swimmer pictogram crossed out; Timo turns and lifts a bag of bread crumbs towards the ducks",
+  "show": [
+   "grassy river bank with reeds and trees",
+   "murky river water with an old tyre and a plastic bottle",
+   "sign with a crossed-out swimmer pictogram",
+   "Yusuf holding Timo's shoulder and pointing at the sign",
+   "Timo in swimming trunks lifting a bag of bread crumbs",
+   "ducks on the bank"
+  ],
+  "hook": "the crossed-out swimmer sign above the murky water with the floating tyre",
+  "avoid": [
+   "text",
+   "letters on the sign",
+   "people swimming"
+  ],
+  "cast": [
+   "yusuf",
+   "timo"
+  ],
+  "reply": "Okay. Can we feed the ducks?",
+  "reply_show": "Timo turns away from the water and lifts a bag of bread crumbs towards the ducks",
+  "reply_tr": {
+   "nl": "Oké. Mogen we de eendjes voeren?",
+   "de": "Okay. Können wir die Enten füttern?",
+   "fr": "D'accord. On peut nourrir les canards ?",
+   "es": "Vale. ¿Podemos dar de comer a los patos?",
+   "it": "Va bene. Possiamo dare da mangiare alle anatre?",
+   "pt": "Está bem. Podemos dar de comer aos patos?",
+   "tr": "Tamam. Ördekleri besleyebilir miyiz?",
+   "pl": "Dobrze. Możemy nakarmić kaczki?",
+   "uk": "Добре. Можна погодувати качок?",
+   "ar": "حسناً. هل يمكننا إطعام البط؟",
+   "fa": "باشه. می‌تونیم به اردک‌ها غذا بدیم؟",
+   "hi": "ठीक है। क्या हम बत्तखों को खाना खिला सकते हैं?",
+   "zh": "好吧。我们可以喂鸭子吗？",
+   "ja": "わかった。アヒルにえさをあげてもいい？",
+   "ko": "알았어요. 오리한테 먹이 줘도 돼요?"
+  }
+ },
+ "c_ill_set_an_alarm_for_seven": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "at bedtime a man sets his alarm clock for seven because he has to be up early for a trip",
+  "moment": "In a bedroom at night with a bed, a bedside lamp and a window with the moon: Sam sits on the edge of the bed in pyjamas turning the knob of a round alarm clock whose hands point to seven; a packed suitcase stands by the door; a small thought cloud shows a sunrise",
+  "show": [
+   "bedroom at night with a bed, a lamp and the moon in the window",
+   "Sam in pyjamas turning the knob of a round alarm clock",
+   "alarm clock hands pointing to seven",
+   "packed suitcase by the door",
+   "thought cloud with a sunrise"
+  ],
+  "hook": "the alarm clock hands at seven in Sam's hands with the sunrise thought cloud",
+  "avoid": [
+   "text",
+   "numbers on the clock",
+   "phone"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_i_usually_cycle_to_work_when_its_dry": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a dry sunny morning a man cycles to work, and his umbrella and bus card stay at home on the hook",
+  "moment": "On a dry sunny street with a cycle lane, trees and houses: Sam rides his bicycle with a work bag in the front basket; behind him through the open front door of his house, an umbrella and a raincoat hang unused on the hook; a small thought cloud shows him on a rainy day waiting at a bus stop",
+  "show": [
+   "sunny street with a cycle lane and dry pavement",
+   "Sam riding a bicycle with a work bag in the basket",
+   "open front door with an umbrella and a raincoat on the hook",
+   "small thought cloud of Sam at a rainy bus stop"
+  ],
+  "hook": "the dry sunny cycle lane against the rainy bus stop in the thought cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "other cyclists in front"
+  ],
+  "cast": [
+   "sam"
+  ]
  }
 }
