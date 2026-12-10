@@ -23513,15 +23513,16 @@
  "c_id_like_a_window_seat": {
   "kind": "scene",
   "cat": "CAT_TRAVEL",
-  "idea": "at the airport check-in desk a woman asks for a seat by the window, imagining herself looking out at the clouds",
-  "moment": "At an airport check-in desk: Nika puts her suitcase on the scale belt and smiles at the check-in agent behind the desk, pointing up at a small thought cloud above her head that shows herself in a plane seat looking through a round airplane window at clouds and the sun; through the big terminal windows behind, a plane waits outside",
+  "idea": "at the airport check-in desk a young woman asks for a seat by the window, and the friendly check-in agent agrees and hands her the boarding pass",
+  "moment": "At an airport check-in desk: Nika has put her suitcase on the scale belt and smiles at Omid, the check-in agent in a lapis-blue uniform behind the desk; she points up at a small thought cloud above her head that shows a round airplane window with clouds and the sun outside; Omid nods happily and holds out a plain boarding pass to her; through the big terminal windows behind them, a plane waits outside",
   "show": [
    "check-in desk with a suitcase on the belt",
    "Nika smiling and pointing at her thought cloud",
-   "thought cloud: Nika in a plane seat by a round window with clouds outside",
+   "thought cloud: a round airplane window with white clouds and the sun outside (no person inside the cloud)",
+   "Omid behind the desk in a lapis-blue uniform, nodding and handing over a plain boarding pass",
    "big terminal windows with a plane outside"
   ],
-  "hook": "the thought cloud of Nika's face at the round airplane window above the clouds",
+  "hook": "the thought cloud with a round airplane window full of clouds, right above the check-in desk",
   "avoid": [
    "text",
    "letters",
@@ -23540,8 +23541,28 @@
    "flags"
   ],
   "cast": [
-   "nika"
-  ]
+   "nika",
+   "omid"
+  ],
+  "reply": "Sure, here you are.",
+  "reply_show": "Omid nods with a big smile and holds out the boarding pass to Nika",
+  "reply_tr": {
+   "nl": "Natuurlijk, alstublieft.",
+   "de": "Gern, bitte schön.",
+   "fr": "Bien sûr, voilà.",
+   "es": "Claro, aquí tiene.",
+   "it": "Certo, ecco a lei.",
+   "pt": "Claro, aqui está.",
+   "tr": "Tabii, buyurun.",
+   "pl": "Oczywiście, proszę.",
+   "uk": "Звісно, ось, будь ласка.",
+   "ar": "بالتأكيد، تفضلي.",
+   "fa": "حتماً، بفرمایید.",
+   "hi": "ज़रूर, यह लीजिए।",
+   "zh": "好的，给您。",
+   "ja": "かしこまりました、どうぞ。",
+   "ko": "네, 여기 있습니다."
+  }
  },
  "c_theres_no_rush": {
   "kind": "scene",
