@@ -45297,15 +45297,17 @@
   "en": "I left my card at home",
   "character": "sam",
   "file": "c_i_left_my_card_at_home.webp",
-  "prompt": "Card illustration for the phrase \"I left my card at home\". Setting: at a bank counter. Luca is holding a card. Nora is listening. Luca is the one saying \"I left my card at home\" to Nora. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (I left my card at home. / Can I pay in cash? / Of course!). What a learner must understand from the picture alone: at the bakery a customer finds he has no bank card with him and asks to pay with cash instead; the baker agrees. The moment: At a bakery counter with loaves of bread and croissants on wooden shelves behind and a paper bag of bread on the counter: Zara the baker, a grown-up woman in her saffron apron, holds out a card machine; Adam pats his empty jacket pocket with an embarrassed face and with his other hand holds out a few coins on his open palm; Zara smiles and nods kindly. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bakery counter with bread and croissants on shelves, paper bag of bread on the counter, Zara holding out a card machine, Adam patting his empty pocket and holding out coins, Zara nodding with a kind smile. The detail that makes it stick: the card machine held out on one side and Adam's coins on his open palm on the other. A short conversation in 3 lines, in this order: Adam says \"I left my card at home.\"; Adam says \"Can I pay in cash?\"; Zara says \"Of course!\". Show what every line means through action and objects, never as words: Adam pats his empty pocket (no card), holds out coins on his palm (cash), and Zara nods with a kind smile (of course). All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, price tags, numbers on the card machine, Zara looking like a child. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a bank counter. Luca is holding a card. Nora is listening. Luca is the one saying \"I left my card at home\" to Nora.",
   "cast": [
-   "luca",
-   "nora"
+   "adam",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1819,
@@ -48058,15 +48060,17 @@
   "type": "question",
   "en": "Can I pay in cash?",
   "character": "rosa",
-  "file": "c_can_i_pay_in_cash.webp",
+  "file": "c_i_left_my_card_at_home.webp",
   "prompt": "Card illustration for the phrase \"Can I pay in cash?\". Setting: in a small grocery shop. Rosa is holding some money. A cashier looks thoughtful and unsure. Rosa is the one saying \"Can I pay in cash?\" to a cashier. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Rosa is holding some money. A cashier looks thoughtful and unsure. Rosa is the one saying \"Can I pay in cash?\" to a cashier.",
   "cast": [
    "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_i_left_my_card_at_home",
+  "skipReason": "in conversation card c_i_left_my_card_at_home"
  },
  {
   "order": 1936,
@@ -50449,15 +50453,17 @@
   "en": "Shall we grab a bite?",
   "character": "tony",
   "file": "c_shall_we_grab_a_bite.webp",
-  "prompt": "Card illustration for the phrase \"Shall we grab a bite?\". Setting: in a cozy family living room. Leila is eating. Sofia looks thoughtful and unsure. Leila is the one saying \"Shall we grab a bite?\" to Sofia. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Shall we grab a bite?\". What a learner must understand from the picture alone: two colleagues walking at lunchtime pass a food stand and one suggests getting something quick to eat; the other is very hungry. The moment: On a busy market square at lunchtime in front of a small food stand with a striped awning, a grill, warm bread rolls and paper food boats: Sam in his work shirt with a laptop bag points at the stand with a hopeful smile; Adam beside him rubs his belly with one hand and nods eagerly, eyes on the food. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: market food stand with a striped awning, grill, bread rolls and paper food boats, Sam with a laptop bag pointing at the stand, Adam rubbing his belly and nodding. The detail that makes it stick: Adam's hand on his hungry belly next to Sam's finger pointing at the food stand. Two people talk: the first person says \"Shall we grab a bite?\" and the second person answers \"Yes, I'm starving!\". Show the answer through action and objects, never as words: Adam rubs his belly and nods eagerly, eyes on the food. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, menu boards with writing, prices, brand names. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Leila is eating. Sofia looks thoughtful and unsure. Leila is the one saying \"Shall we grab a bite?\" to Sofia.",
   "cast": [
-   "leila",
-   "sofia"
+   "sam",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2036,
@@ -52413,15 +52419,18 @@
   "en": "Is breakfast included?",
   "character": "omid",
   "file": "c_is_breakfast_included.webp",
-  "prompt": "Card illustration for the phrase \"Is breakfast included?\". Setting: on a train station platform. Eva is talking. Sofia looks thoughtful and unsure. Eva is the one saying \"Is breakfast included?\" to Sofia. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (Is breakfast included? / Yes, in the garden room. / Is breakfast until 10?). What a learner must understand from the picture alone: an older couple checking in at a small guesthouse ask about breakfast; the host shows them the breakfast room. The moment: At the cosy front desk of a small guesthouse with a bell and a vase of flowers: Grandpa Yusuf, with a travel bag, asks with a curious face; Omid the host smiles and points through open glass doors to a sunny breakfast room where a table is laid with croissants, a jug of orange juice, a teapot and fruit; Grandma Rosa beside Yusuf taps her wristwatch with a questioning look. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: guesthouse front desk with a bell and flowers, Yusuf with a travel bag, asking, Omid pointing through glass doors, breakfast table with croissants, orange juice, teapot and fruit, Rosa tapping her wristwatch. The detail that makes it stick: the laid breakfast table seen through the glass doors Omid points to. A short conversation in 3 lines, in this order: Yusuf says \"Is breakfast included?\"; Omid says \"Yes, in the garden room.\"; Rosa says \"Is breakfast until 10?\". Show what every line means through action and objects, never as words: Omid points through the glass doors to the laid breakfast table; Rosa taps her wristwatch with a questioning look for her question about the time. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, clock or watch with numbers, signs with writing, menu cards. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Eva is talking. Sofia looks thoughtful and unsure. Eva is the one saying \"Is breakfast included?\" to Sofia.",
   "cast": [
-   "eva",
-   "sofia"
+   "yusuf",
+   "omid",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2109,
@@ -52434,16 +52443,18 @@
   "type": "question",
   "en": "Is breakfast until 10?",
   "character": "eva",
-  "file": "c_is_breakfast_until_10.webp",
+  "file": "c_is_breakfast_included.webp",
   "prompt": "Card illustration for the phrase \"Is breakfast until 10?\". Setting: on a train station platform. Omid is talking. Sofia looks thoughtful and unsure. Omid is the one saying \"Is breakfast until 10?\" to Sofia. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Omid is talking. Sofia looks thoughtful and unsure. Omid is the one saying \"Is breakfast until 10?\" to Sofia.",
   "cast": [
    "omid",
    "sofia"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_is_breakfast_included",
+  "skipReason": "in conversation card c_is_breakfast_included"
  },
  {
   "order": 2110,

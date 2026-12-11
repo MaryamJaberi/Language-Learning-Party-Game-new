@@ -26824,5 +26824,163 @@
    "yusuf",
    "zara"
   ]
+ },
+ "c_i_left_my_card_at_home": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at the bakery a customer finds he has no bank card with him and asks to pay with cash instead; the baker agrees",
+  "moment": "At a bakery counter with loaves of bread and croissants on wooden shelves behind and a paper bag of bread on the counter: Zara the baker, a grown-up woman in her saffron apron, holds out a card machine; Adam pats his empty jacket pocket with an embarrassed face and with his other hand holds out a few coins on his open palm; Zara smiles and nods kindly",
+  "show": [
+   "bakery counter with bread and croissants on shelves",
+   "paper bag of bread on the counter",
+   "Zara holding out a card machine",
+   "Adam patting his empty pocket and holding out coins",
+   "Zara nodding with a kind smile"
+  ],
+  "hook": "the card machine held out on one side and Adam's coins on his open palm on the other",
+  "avoid": [
+   "text",
+   "price tags",
+   "numbers on the card machine",
+   "Zara looking like a child"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "I left my card at home.",
+    "id": "c_i_left_my_card_at_home"
+   },
+   {
+    "by": "adam",
+    "text": "Can I pay in cash?",
+    "id": "c_can_i_pay_in_cash"
+   },
+   {
+    "by": "zara",
+    "text": "Of course!",
+    "tr": {
+     "nl": "Natuurlijk!",
+     "de": "Natürlich!",
+     "fr": "Bien sûr !",
+     "es": "¡Claro!",
+     "it": "Certo!",
+     "pt": "Claro!",
+     "tr": "Tabii ki!",
+     "pl": "Oczywiście!",
+     "uk": "Звісно!",
+     "ar": "بالطبع!",
+     "fa": "البته!",
+     "hi": "ज़रूर!",
+     "zh": "当然可以！",
+     "ja": "もちろん！",
+     "ko": "물론이죠!"
+    }
+   }
+  ],
+  "reply_show": "Adam pats his empty pocket (no card), holds out coins on his palm (cash), and Zara nods with a kind smile (of course)"
+ },
+ "c_is_breakfast_included": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "an older couple checking in at a small guesthouse ask about breakfast; the host shows them the breakfast room",
+  "moment": "At the cosy front desk of a small guesthouse with a bell and a vase of flowers: Grandpa Yusuf, with a travel bag, asks with a curious face; Omid the host smiles and points through open glass doors to a sunny breakfast room where a table is laid with croissants, a jug of orange juice, a teapot and fruit; Grandma Rosa beside Yusuf taps her wristwatch with a questioning look",
+  "show": [
+   "guesthouse front desk with a bell and flowers",
+   "Yusuf with a travel bag, asking",
+   "Omid pointing through glass doors",
+   "breakfast table with croissants, orange juice, teapot and fruit",
+   "Rosa tapping her wristwatch"
+  ],
+  "hook": "the laid breakfast table seen through the glass doors Omid points to",
+  "avoid": [
+   "text",
+   "clock or watch with numbers",
+   "signs with writing",
+   "menu cards"
+  ],
+  "cast": [
+   "yusuf",
+   "omid",
+   "rosa"
+  ],
+  "lines": [
+   {
+    "by": "yusuf",
+    "text": "Is breakfast included?",
+    "id": "c_is_breakfast_included"
+   },
+   {
+    "by": "omid",
+    "text": "Yes, in the garden room.",
+    "tr": {
+     "nl": "Ja, in de tuinkamer.",
+     "de": "Ja, im Gartenzimmer.",
+     "fr": "Oui, dans la salle côté jardin.",
+     "es": "Sí, en la sala del jardín.",
+     "it": "Sì, nella sala sul giardino.",
+     "pt": "Sim, na sala do jardim.",
+     "tr": "Evet, bahçe salonunda.",
+     "pl": "Tak, w sali od strony ogrodu.",
+     "uk": "Так, у кімнаті з видом на сад.",
+     "ar": "نعم، في غرفة الحديقة.",
+     "fa": "بله، توی اتاقِ رو به باغ.",
+     "hi": "हाँ, बगीचे वाले कमरे में।",
+     "zh": "包含，在花园餐厅。",
+     "ja": "はい、ガーデンルームでどうぞ。",
+     "ko": "네, 정원 쪽 방에서요."
+    }
+   },
+   {
+    "by": "rosa",
+    "text": "Is breakfast until 10?",
+    "id": "c_is_breakfast_until_10"
+   }
+  ],
+  "reply_show": "Omid points through the glass doors to the laid breakfast table; Rosa taps her wristwatch with a questioning look for her question about the time"
+ },
+ "c_shall_we_grab_a_bite": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "two colleagues walking at lunchtime pass a food stand and one suggests getting something quick to eat; the other is very hungry",
+  "moment": "On a busy market square at lunchtime in front of a small food stand with a striped awning, a grill, warm bread rolls and paper food boats: Sam in his work shirt with a laptop bag points at the stand with a hopeful smile; Adam beside him rubs his belly with one hand and nods eagerly, eyes on the food",
+  "show": [
+   "market food stand with a striped awning, grill, bread rolls and paper food boats",
+   "Sam with a laptop bag pointing at the stand",
+   "Adam rubbing his belly and nodding"
+  ],
+  "hook": "Adam's hand on his hungry belly next to Sam's finger pointing at the food stand",
+  "avoid": [
+   "text",
+   "menu boards with writing",
+   "prices",
+   "brand names"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Yes, I'm starving!",
+  "reply_show": "Adam rubs his belly and nods eagerly, eyes on the food",
+  "reply_tr": {
+   "nl": "Ja, ik rammel van de honger!",
+   "de": "Ja, ich hab einen Bärenhunger!",
+   "fr": "Oui, je meurs de faim !",
+   "es": "¡Sí, me muero de hambre!",
+   "it": "Sì, muoio di fame!",
+   "pt": "Sim, estou morrendo de fome!",
+   "tr": "Evet, açlıktan ölüyorum!",
+   "pl": "Tak, umieram z głodu!",
+   "uk": "Так, я страшенно голодний!",
+   "ar": "نعم، أنا جائع جدًا!",
+   "fa": "آره، دارم از گشنگی می‌میرم!",
+   "hi": "हाँ, मुझे बहुत भूख लगी है!",
+   "zh": "好啊，我饿坏了！",
+   "ja": "うん、もうお腹ぺこぺこ！",
+   "ko": "응, 배고파 죽겠어!"
+  }
  }
 }
