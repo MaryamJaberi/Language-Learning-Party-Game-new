@@ -25979,20 +25979,22 @@
   "kind": "scene",
   "cat": "CAT_CITY",
   "idea": "in a shared flat the tap gives only cold water; one flatmate wonders who to call for repairs, and the other says she will report it to the building manager",
-  "moment": "In a small shared-flat kitchen with a sink, a kettle, a fridge and a radiator: Nika holds her hand under the running tap and pulls back shivering, blue cold lines around the water and a little ice cube in a thought cloud; Adam stands next to her with his phone in his hand and a puzzled face, a thought cloud showing a wrench and a toolbox with a question mark shape; Nika lifts her own phone to her ear, with a thought cloud of a friendly building manager with a ring of keys and a toolbox",
+  "moment": "In a small shared-flat kitchen with a sink, a kettle, a fridge and a radiator, with exactly two people: Nika stands at the sink and pulls one wet hand back from the running tap, shivering, with blue cold lines around the water and a little ice cube in a thought cloud; with her other hand she already holds her phone to her ear, and a second thought cloud shows a friendly building manager with a ring of keys and a toolbox; Adam stands next to her holding his phone with a puzzled face, his thought cloud showing a wrench and a toolbox with a question mark shape",
   "show": [
    "shared-flat kitchen with sink, kettle, fridge and radiator",
-   "Nika pulling her hand back from the cold tap, shivering",
+   "Nika, shown only once, pulling one hand back from the cold tap and holding her phone to her ear with the other",
    "thought cloud with an ice cube",
    "Adam with his phone and a wrench-and-toolbox thought cloud",
-   "Nika phoning with a thought cloud of a building manager with keys and a toolbox"
+   "thought cloud of a building manager with keys and a toolbox above Nika"
   ],
   "hook": "Nika's hand jerking back from the icy tap water",
   "avoid": [
    "text",
    "numbers",
    "shower",
-   "bare skin"
+   "bare skin",
+   "the same person shown twice",
+   "comic panels"
   ],
   "cast": [
    "nika",
