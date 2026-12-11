@@ -25831,21 +25831,23 @@
  "c_the_rivers_been_unsafe_to_swim_in_for_years": {
   "kind": "scene",
   "cat": "CAT_NATURE",
-  "idea": "by a river a boy in swimming trunks wants to jump in, but his grandfather stops him because the water has been dirty for years; the boy decides to feed the ducks instead",
-  "moment": "On a grassy river bank with reeds, trees and a few ducks: the river water is murky brown-green with an old tyre and a plastic bottle floating in it; Timo in swimming trunks stands at the edge with his arms ready to jump; Yusuf holds his shoulder and points at a sign with only a swimmer pictogram crossed out; Timo turns and lifts a bag of bread crumbs towards the ducks",
+  "idea": "by a river a boy with a towel and swimming goggles wants to go into the water, but his grandfather stops him because the water has been dirty for years; the boy decides to feed the ducks instead",
+  "moment": "On a grassy river bank with reeds, trees and a few ducks: the river water is murky brown-green with an old tyre and a plastic bottle floating in it; Timo, fully dressed in his t-shirt and shorts with swimming goggles on his forehead and a towel over his shoulder, stands at the edge pointing eagerly at the water; Yusuf holds his shoulder and points at a sign with only a swimmer pictogram crossed out; Timo turns and lifts a bag of bread crumbs towards the ducks",
   "show": [
    "grassy river bank with reeds and trees",
    "murky river water with an old tyre and a plastic bottle",
    "sign with a crossed-out swimmer pictogram",
    "Yusuf holding Timo's shoulder and pointing at the sign",
-   "Timo in swimming trunks lifting a bag of bread crumbs",
+   "Timo with goggles on his forehead lifting a bag of bread crumbs",
    "ducks on the bank"
   ],
   "hook": "the crossed-out swimmer sign above the murky water with the floating tyre",
   "avoid": [
    "text",
    "letters on the sign",
-   "people swimming"
+   "people swimming",
+   "swimwear",
+   "bare skin"
   ],
   "cast": [
    "yusuf",
