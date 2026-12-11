@@ -26806,18 +26806,20 @@
   "kind": "scene",
   "cat": "CAT_FAMILY",
   "idea": "on a rainy day grandpa prefers to stay in, warm with his tea, instead of going to the market",
-  "moment": "At the front door of the grandparents' house on a rainy day: Aunt Zara stands in the doorway in a wet raincoat with an umbrella and an empty shopping basket, inviting with a nod; Grandpa Yusuf in slippers and a cardigan holds a steaming cup of tea, gives a cosy smile and points back to his armchair with a blanket by the window where rain runs down the glass",
+  "moment": "At the front door of the grandparents' house on a rainy day: Aunt Zara, a grown-up woman as tall as Yusuf, stands in the doorway in a wet raincoat with an umbrella and an empty shopping basket, inviting with a nod; Grandpa Yusuf in slippers and a cardigan holds a steaming cup of tea, gives a cosy smile and points back to his armchair with a blanket by the window where rain runs down the glass",
   "show": [
    "front door with rain outside",
    "Zara in a wet raincoat with umbrella and shopping basket",
    "Yusuf in slippers with a cup of tea",
-   "armchair with a blanket by a rainy window"
+   "armchair with a blanket by a window with raindrops on the glass"
   ],
   "hook": "Yusuf's tea and slippers and his armchair, against Zara's dripping umbrella",
   "avoid": [
    "text",
    "signs",
-   "shop names"
+   "shop names",
+   "Zara looking like a child",
+   "small child figure"
   ],
   "cast": [
    "yusuf",
