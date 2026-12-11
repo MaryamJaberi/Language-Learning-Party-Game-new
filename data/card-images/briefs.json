@@ -25915,5 +25915,269 @@
   "cast": [
    "sam"
   ]
+ },
+ "c_i_think_im_coming_down_with_something": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at the doctor's a woman with a runny nose says she thinks she is getting ill; the doctor says it is a cold and she should rest at home; she asks for a sick note for work",
+  "moment": "In a doctor's room with a desk, an examination bed, a blood-pressure cuff and an eye chart made only of shapes: Leila sits on the chair holding a tissue to her red nose; Omid the doctor in a white coat with a stethoscope holds up a thermometer, with a thought cloud showing a bed and a cup of tea; Leila points at a blank sheet of paper with a round stamp on the desk, with a small thought cloud of her office desk",
+  "show": [
+   "doctor's room with desk, examination bed and an eye chart of shapes",
+   "Leila with a tissue at her red nose",
+   "Omid in a white coat with a stethoscope holding a thermometer",
+   "thought cloud with a bed and a cup of tea",
+   "blank paper with a round stamp on the desk",
+   "small thought cloud of an office desk"
+  ],
+  "hook": "Omid's thermometer and bed-and-tea thought cloud next to Leila's tissue",
+  "avoid": [
+   "text",
+   "letters on the eye chart",
+   "writing on the paper",
+   "needles"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "I think I'm coming down with something",
+    "id": "c_i_think_im_coming_down_with_something"
+   },
+   {
+    "by": "omid",
+    "text": "It's a cold. Rest at home.",
+    "tr": {
+     "nl": "Het is een verkoudheid. Rust thuis uit.",
+     "de": "Es ist eine Erkältung. Ruhen Sie sich zu Hause aus.",
+     "fr": "C'est un rhume. Reposez-vous à la maison.",
+     "es": "Es un resfriado. Descanse en casa.",
+     "it": "È un raffreddore. Si riposi a casa.",
+     "pt": "É uma constipação. Descanse em casa.",
+     "tr": "Soğuk algınlığı. Evde dinlenin.",
+     "pl": "To przeziębienie. Proszę odpocząć w domu.",
+     "uk": "Це застуда. Відпочивайте вдома.",
+     "ar": "إنها نزلة برد. استريحي في البيت.",
+     "fa": "سرماخوردگیه. تو خونه استراحت کنید.",
+     "hi": "ज़ुकाम है। घर पर आराम कीजिए।",
+     "zh": "是感冒。在家休息吧。",
+     "ja": "風邪ですね。家で休んでください。",
+     "ko": "감기예요. 집에서 쉬세요."
+    }
+   },
+   {
+    "by": "leila",
+    "text": "I need a sick note",
+    "id": "c_i_need_a_sick_note"
+   }
+  ],
+  "reply_show": "Leila holds a tissue to her nose; Omid holds up the thermometer with the bed-and-tea thought cloud; Leila points at the stamped paper with her office thought cloud"
+ },
+ "c_theres_no_hot_water": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in a shared flat the tap gives only cold water; one flatmate wonders who to call for repairs, and the other says she will report it to the building manager",
+  "moment": "In a small shared-flat kitchen with a sink, a kettle, a fridge and a radiator: Nika holds her hand under the running tap and pulls back shivering, blue cold lines around the water and a little ice cube in a thought cloud; Adam stands next to her with his phone in his hand and a puzzled face, a thought cloud showing a wrench and a toolbox with a question mark shape; Nika lifts her own phone to her ear, with a thought cloud of a friendly building manager with a ring of keys and a toolbox",
+  "show": [
+   "shared-flat kitchen with sink, kettle, fridge and radiator",
+   "Nika pulling her hand back from the cold tap, shivering",
+   "thought cloud with an ice cube",
+   "Adam with his phone and a wrench-and-toolbox thought cloud",
+   "Nika phoning with a thought cloud of a building manager with keys and a toolbox"
+  ],
+  "hook": "Nika's hand jerking back from the icy tap water",
+  "avoid": [
+   "text",
+   "numbers",
+   "shower",
+   "bare skin"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "There's no hot water",
+    "id": "c_theres_no_hot_water"
+   },
+   {
+    "by": "adam",
+    "text": "Who do I call for repairs?",
+    "id": "c_who_do_i_call_for_repairs"
+   },
+   {
+    "by": "nika",
+    "text": "I'll report it to the building manager",
+    "id": "c_ill_report_it_to_the_building_manager"
+   }
+  ],
+  "reply_show": "Nika shivers at the cold tap; Adam holds his phone with the wrench thought cloud; Nika phones with the building manager thought cloud"
+ },
+ "c_i_want_to_return_this": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a clothes shop counter a grandmother wants to give back a jumper that is far too small; the shop assistant asks for the receipt and she hands it over",
+  "moment": "At the till of a clothes shop with racks of shirts, folded jumpers on shelves and a mirror: Rosa holds a tiny knitted jumper up against herself so it clearly does not fit, its paper shop bag on the counter; Zara behind the counter holds out her open hand; Rosa's other hand gives her a small blank paper receipt",
+  "show": [
+   "clothes shop with racks, shelves of folded jumpers and a mirror",
+   "Rosa holding a much too small jumper against herself",
+   "paper shop bag on the counter",
+   "Zara behind the till holding out her hand",
+   "Rosa handing over a small blank receipt"
+  ],
+  "hook": "the tiny jumper held against Rosa, clearly far too small",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers on the receipt",
+   "writing on the bag"
+  ],
+  "cast": [
+   "rosa",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "I want to return this",
+    "id": "c_i_want_to_return_this"
+   },
+   {
+    "by": "zara",
+    "text": "Do you have the receipt?",
+    "id": "c_do_you_have_the_receipt"
+   },
+   {
+    "by": "rosa",
+    "text": "Yes, here it is.",
+    "tr": {
+     "nl": "Ja, hier is hij.",
+     "de": "Ja, hier ist er.",
+     "fr": "Oui, le voici.",
+     "es": "Sí, aquí está.",
+     "it": "Sì, eccolo.",
+     "pt": "Sim, aqui está.",
+     "tr": "Evet, buyurun.",
+     "pl": "Tak, proszę.",
+     "uk": "Так, ось він.",
+     "ar": "نعم، ها هو.",
+     "fa": "بله، بفرمایید.",
+     "hi": "हाँ, यह रही।",
+     "zh": "有，在这儿。",
+     "ja": "はい、これです。",
+     "ko": "네, 여기 있어요."
+    }
+   }
+  ],
+  "reply_show": "Rosa holds up the tiny jumper; Zara holds out her hand; Rosa hands her the receipt"
+ },
+ "c_shall_we_split_a_taxi": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "late at night after a party two friends see one taxi; one suggests sharing it and the other happily opens the door",
+  "moment": "On a city street at night outside a house with party lights in the window: a taxi with a glowing roof light waits at the kerb; Nika points at the taxi and then at herself and Adam with a questioning smile; Adam already opens the back door of the taxi with a big nod",
+  "show": [
+   "night street with party lights in a house window",
+   "one taxi with a glowing roof light at the kerb",
+   "Nika pointing at the taxi and at both of them",
+   "Adam opening the taxi's back door and nodding"
+  ],
+  "hook": "one taxi with its roof light on and two friends pointing to share it",
+  "avoid": [
+   "text",
+   "writing on the taxi sign",
+   "numbers",
+   "money"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Good idea! Get in.",
+  "reply_show": "Adam opens the taxi's back door for both of them and nods",
+  "reply_tr": {
+   "nl": "Goed idee! Stap in.",
+   "de": "Gute Idee! Steig ein.",
+   "fr": "Bonne idée ! Monte.",
+   "es": "¡Buena idea! Sube.",
+   "it": "Buona idea! Sali.",
+   "pt": "Boa ideia! Entra.",
+   "tr": "İyi fikir! Bin.",
+   "pl": "Dobry pomysł! Wsiadaj.",
+   "uk": "Гарна ідея! Сідай.",
+   "ar": "فكرة جيدة! اركبي.",
+   "fa": "فکر خوبیه! سوار شو.",
+   "hi": "अच्छा विचार! बैठो।",
+   "zh": "好主意！上车吧。",
+   "ja": "いいね！乗って。",
+   "ko": "좋은 생각이야! 타."
+  }
+ },
+ "c_i_needed_a_laugh": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "after a hard day at work a woman bursts out laughing at her cat stuck in a cardboard box, and the stress falls away",
+  "moment": "In a living room in the evening: Leila, still in her work clothes, her heavy work bag dropped by the sofa, laughs out loud with her hand on her chest; in front of her Pepper the orange cat is stuck head-first in a small cardboard box with only his back legs and tail sticking out; a small fading thought cloud above Leila shows a messy office desk piled with paper",
+  "show": [
+   "living room sofa in the evening",
+   "Leila in work clothes laughing out loud",
+   "heavy work bag dropped by the sofa",
+   "Pepper the orange cat stuck head-first in a cardboard box, legs and tail sticking out",
+   "small fading thought cloud of a messy office desk"
+  ],
+  "hook": "Pepper's legs and tail sticking out of the box while Leila laughs",
+  "avoid": [
+   "text",
+   "phone screen",
+   "tears"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_ill_send_a_screenshot": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "at the office a young man's laptop shows an error; he tells his colleague he will send a screenshot, and the colleague says thanks, he will take a look",
+  "moment": "In an office with two desks, laptops, a plant and a mug: Adam points at his laptop screen showing a big red warning triangle; a small copy of that screen flies along a dotted line from his laptop to Sam's laptop on the next desk; Sam gives a thumbs-up and leans towards his screen with his glasses on",
+  "show": [
+   "office with two desks, laptops, a plant and a mug",
+   "Adam pointing at a laptop with a red warning triangle",
+   "small copy of the screen flying along a dotted line to Sam's laptop",
+   "Sam giving a thumbs-up and leaning towards his screen"
+  ],
+  "hook": "the little copy of the warning screen flying from Adam's laptop to Sam's",
+  "avoid": [
+   "text",
+   "letters or numbers on screens",
+   "phones"
+  ],
+  "cast": [
+   "adam",
+   "sam"
+  ],
+  "reply": "Thanks, I'll take a look.",
+  "reply_show": "Sam gives a thumbs-up and leans towards his laptop where the copy of the screen arrives",
+  "reply_tr": {
+   "nl": "Bedankt, ik kijk ernaar.",
+   "de": "Danke, ich schaue es mir an.",
+   "fr": "Merci, je vais regarder.",
+   "es": "Gracias, le echo un vistazo.",
+   "it": "Grazie, ci do un'occhiata.",
+   "pt": "Obrigado, vou dar uma olhada.",
+   "tr": "Teşekkürler, bir bakarım.",
+   "pl": "Dzięki, zerknę na to.",
+   "uk": "Дякую, я подивлюся.",
+   "ar": "شكراً، سألقي نظرة.",
+   "fa": "ممنون، یه نگاهی می‌ندازم.",
+   "hi": "धन्यवाद, मैं देख लूँगा।",
+   "zh": "谢谢，我看一下。",
+   "ja": "ありがとう、見てみるよ。",
+   "ko": "고마워, 한번 볼게."
+  }
  }
 }
