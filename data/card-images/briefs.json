@@ -26387,5 +26387,150 @@
    "sam",
    "timo"
   ]
+ },
+ "c_tomorrow_is_another_day": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "after his team loses a children's football match, a grandfather comforts his disappointed grandson",
+  "moment": "On the edge of a grass football pitch after a match, with a goal and other children walking away in the background: Timo in a muddy football kit sits on a bench with his head down and a football under his foot; Grandpa Yusuf crouches beside him, one hand on his shoulder, giving a warm encouraging smile",
+  "show": [
+   "grass pitch with a goal behind",
+   "Timo in a muddy football kit on a bench, head down",
+   "football under Timo's foot",
+   "Yusuf crouching beside him, hand on his shoulder, warm smile"
+  ],
+  "hook": "Yusuf's hand on the shoulder of the disappointed boy right after the lost match",
+  "avoid": [
+   "text",
+   "scoreboard",
+   "numbers on shirts",
+   "crying"
+  ],
+  "cast": [
+   "yusuf",
+   "timo"
+  ]
+ },
+ "c_ill_bring_dessert": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "planning a Sunday family lunch, the aunt offers to bring a cake while the mother cooks",
+  "moment": "In a family kitchen with a pot on the stove and a table half-set for a big lunch: Leila stirs the pot with a wooden spoon and turns her head; Aunt Zara in her saffron apron holds up an empty round cake tin in one hand and a bowl of fresh strawberries in the other, offering; Leila answers with a big grin and a thumbs-up",
+  "show": [
+   "family kitchen with a pot on the stove",
+   "table half-set with plates",
+   "Zara holding up a round cake tin and a bowl of strawberries",
+   "Leila stirring and giving a thumbs-up"
+  ],
+  "hook": "the empty cake tin and strawberries Zara holds up next to the half-set lunch table",
+  "avoid": [
+   "text",
+   "finished cake already on the table"
+  ],
+  "cast": [
+   "zara",
+   "leila"
+  ],
+  "reply": "Perfect! The kids will love it.",
+  "reply_show": "Leila turns from the pot with a big grin and gives a thumbs-up",
+  "reply_tr": {
+   "nl": "Perfect! De kinderen zullen het geweldig vinden.",
+   "de": "Perfekt! Die Kinder werden es lieben.",
+   "fr": "Parfait ! Les enfants vont adorer.",
+   "es": "¡Perfecto! A los niños les va a encantar.",
+   "it": "Perfetto! Ai bambini piacerà tantissimo.",
+   "pt": "Perfeito! As crianças vão adorar.",
+   "tr": "Harika! Çocuklar bayılacak.",
+   "pl": "Świetnie! Dzieci będą zachwycone.",
+   "uk": "Чудово! Дітям дуже сподобається.",
+   "ar": "رائع! سيحبه الأطفال.",
+   "fa": "عالیه! بچه‌ها عاشقش می‌شن.",
+   "hi": "बढ़िया! बच्चों को बहुत पसंद आएगा।",
+   "zh": "太好了！孩子们一定会喜欢。",
+   "ja": "いいね！子どもたち、きっと喜ぶよ。",
+   "ko": "좋아! 애들이 엄청 좋아하겠다."
+  }
+ },
+ "c_ill_walk_you_home": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "leaving a café on a dark evening street, a man offers to walk an older woman home and offers his arm",
+  "moment": "On a city pavement at dusk outside a lit café, with street lamps glowing and a row of houses down the street: Grandma Rosa in a warm coat steps out of the café door holding her handbag; Omid, already in his coat, offers her his bent arm and points down the lamp-lit street towards the houses; Rosa takes his arm with a grateful smile",
+  "show": [
+   "lit café door on a city street at dusk",
+   "street lamps and a row of houses down the street",
+   "Omid offering his arm and pointing down the street",
+   "Rosa taking his arm with a grateful smile"
+  ],
+  "hook": "Omid's offered arm and his pointing hand leading down the dark lamp-lit street",
+  "avoid": [
+   "text",
+   "shop signs with letters",
+   "house numbers"
+  ],
+  "cast": [
+   "omid",
+   "rosa"
+  ],
+  "reply": "That's very kind of you.",
+  "reply_show": "Rosa takes Omid's arm with a grateful smile",
+  "reply_tr": {
+   "nl": "Dat is heel aardig van je.",
+   "de": "Das ist sehr nett von dir.",
+   "fr": "C'est très gentil de ta part.",
+   "es": "Qué amable eres.",
+   "it": "Sei molto gentile.",
+   "pt": "É muito gentil da sua parte.",
+   "tr": "Çok naziksin.",
+   "pl": "To bardzo miłe z twojej strony.",
+   "uk": "Це дуже мило з твого боку.",
+   "ar": "هذا لطف كبير منك.",
+   "fa": "خیلی لطف داری.",
+   "hi": "आप बहुत दयालु हैं।",
+   "zh": "你真好。",
+   "ja": "ご親切にありがとう。",
+   "ko": "정말 친절하네요."
+  }
+ },
+ "c_could_you_wait_five_minutes": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in a university library a student asks her friend, who is ready to leave, to wait a little while she finishes",
+  "moment": "In a quiet university library with tall bookshelves and long wooden tables: Nika sits at a table with an open laptop and a pile of books, still writing notes, and holds up one open hand with five fingers spread towards Adam; Adam stands beside the table already in his coat with his backpack on, and nods with a relaxed smile, pointing his thumb towards the exit",
+  "show": [
+   "library with tall bookshelves and a long wooden table",
+   "Nika at the table with a laptop, books and notes, holding up five fingers",
+   "Adam in coat and backpack nodding, thumb towards the exit"
+  ],
+  "hook": "Nika's five spread fingers raised towards Adam, who is already dressed to leave",
+  "avoid": [
+   "text",
+   "clock with numbers",
+   "laptop screen content",
+   "writing on papers"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Sure, I'll wait outside.",
+  "reply_show": "Adam nods with a relaxed smile and points his thumb towards the exit",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik wacht buiten.",
+   "de": "Klar, ich warte draußen.",
+   "fr": "Bien sûr, je t'attends dehors.",
+   "es": "Claro, te espero fuera.",
+   "it": "Certo, ti aspetto fuori.",
+   "pt": "Claro, eu espero lá fora.",
+   "tr": "Tabii, dışarıda beklerim.",
+   "pl": "Jasne, poczekam na zewnątrz.",
+   "uk": "Звісно, я почекаю надворі.",
+   "ar": "بالتأكيد، سأنتظر في الخارج.",
+   "fa": "حتماً، بیرون منتظرت می‌مونم.",
+   "hi": "ज़रूर, मैं बाहर इंतज़ार करूँगा।",
+   "zh": "好的，我在外面等你。",
+   "ja": "いいよ、外で待ってるね。",
+   "ko": "그래, 밖에서 기다릴게."
+  }
  }
 }

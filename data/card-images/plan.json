@@ -40828,15 +40828,26 @@
   "en": "Tomorrow is another day",
   "character": "pepper",
   "file": "c_tomorrow_is_another_day.webp",
-  "prompt": "Card illustration for the phrase \"Tomorrow is another day\": a grumpy orange tabby cat with half-closed judging eyes, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Leave empty space above its head for a thought bubble that the game adds. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"Tomorrow is another day\". What a learner must understand from the picture alone: after his team loses a children's football match, a grandfather comforts his disappointed grandson. The moment: On the edge of a grass football pitch after a match, with a goal and other children walking away in the background: Timo in a muddy football kit sits on a bench with his head down and a football under his foot; Grandpa Yusuf crouches beside him, one hand on his shoulder, giving a warm encouraging smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: grass pitch with a goal behind, Timo in a muddy football kit on a bench, head down, football under Timo's foot, Yusuf crouching beside him, hand on his shoulder, warm smile. The detail that makes it stick: Yusuf's hand on the shoulder of the disappointed boy right after the lost match. Do not show: text, scoreboard, numbers on shirts, crying. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHdZ3P_t7c",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "kit not visibly muddy"
+  },
   "situation": "Setting: in a cozy family living room. Nika is talking. Omid is listening. Nika is the one saying \"Tomorrow is another day\" to Omid.",
   "cast": [
-   "nika",
-   "omid"
+   "yusuf",
+   "timo"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1643,
@@ -49306,15 +49317,17 @@
   "en": "I'll bring dessert",
   "character": "coco",
   "file": "c_ill_bring_dessert.webp",
-  "prompt": "Card illustration for the phrase \"I'll bring dessert\": a cheeky green parrot with a red tail, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Leave empty space above its head for a thought bubble that the game adds. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll bring dessert\". What a learner must understand from the picture alone: planning a Sunday family lunch, the aunt offers to bring a cake while the mother cooks. The moment: In a family kitchen with a pot on the stove and a table half-set for a big lunch: Leila stirs the pot with a wooden spoon and turns her head; Aunt Zara in her saffron apron holds up an empty round cake tin in one hand and a bowl of fresh strawberries in the other, offering; Leila answers with a big grin and a thumbs-up. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: family kitchen with a pot on the stove, table half-set with plates, Zara holding up a round cake tin and a bowl of strawberries, Leila stirring and giving a thumbs-up. The detail that makes it stick: the empty cake tin and strawberries Zara holds up next to the half-set lunch table. Two people talk: the first person says \"I'll bring dessert\" and the second person answers \"Perfect! The kids will love it.\". Show the answer through action and objects, never as words: Leila turns from the pot with a big grin and gives a thumbs-up. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, finished cake already on the table. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Omid is talking. Adam is listening. Omid is the one saying \"I'll bring dessert\" to Adam.",
   "cast": [
-   "omid",
-   "adam"
+   "zara",
+   "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1991,
@@ -49396,15 +49409,17 @@
   "en": "I'll walk you home",
   "character": "omid",
   "file": "c_ill_walk_you_home.webp",
-  "prompt": "Card illustration for the phrase \"I'll walk you home\". Setting: in a green park. Marta is talking. Rona is listening. Marta is the one saying \"I'll walk you home\" to Rona. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll walk you home\". What a learner must understand from the picture alone: leaving a café on a dark evening street, a man offers to walk an older woman home and offers his arm. The moment: On a city pavement at dusk outside a lit café, with street lamps glowing and a row of houses down the street: Grandma Rosa in a warm coat steps out of the café door holding her handbag; Omid, already in his coat, offers her his bent arm and points down the lamp-lit street towards the houses; Rosa takes his arm with a grateful smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: lit café door on a city street at dusk, street lamps and a row of houses down the street, Omid offering his arm and pointing down the street, Rosa taking his arm with a grateful smile. The detail that makes it stick: Omid's offered arm and his pointing hand leading down the dark lamp-lit street. Two people talk: the first person says \"I'll walk you home\" and the second person answers \"That's very kind of you.\". Show the answer through action and objects, never as words: Rosa takes Omid's arm with a grateful smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, shop signs with letters, house numbers. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Marta is talking. Rona is listening. Marta is the one saying \"I'll walk you home\" to Rona.",
   "cast": [
-   "marta",
-   "rona"
+   "omid",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1995,
@@ -51590,15 +51605,17 @@
   "en": "Could you wait five minutes?",
   "character": "omid",
   "file": "c_could_you_wait_five_minutes.webp",
-  "prompt": "Card illustration for the phrase \"Could you wait five minutes?\". Setting: on a train station platform. Marta is smiling. Eva looks thoughtful and unsure. Marta is the one saying \"Could you wait five minutes?\" to Eva. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could you wait five minutes?\". What a learner must understand from the picture alone: in a university library a student asks her friend, who is ready to leave, to wait a little while she finishes. The moment: In a quiet university library with tall bookshelves and long wooden tables: Nika sits at a table with an open laptop and a pile of books, still writing notes, and holds up one open hand with five fingers spread towards Adam; Adam stands beside the table already in his coat with his backpack on, and nods with a relaxed smile, pointing his thumb towards the exit. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: library with tall bookshelves and a long wooden table, Nika at the table with a laptop, books and notes, holding up five fingers, Adam in coat and backpack nodding, thumb towards the exit. The detail that makes it stick: Nika's five spread fingers raised towards Adam, who is already dressed to leave. Two people talk: the first person says \"Could you wait five minutes?\" and the second person answers \"Sure, I'll wait outside.\". Show the answer through action and objects, never as words: Adam nods with a relaxed smile and points his thumb towards the exit. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, clock with numbers, laptop screen content, writing on papers. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Marta is smiling. Eva looks thoughtful and unsure. Marta is the one saying \"Could you wait five minutes?\" to Eva.",
   "cast": [
-   "marta",
-   "eva"
+   "nika",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2080,
