@@ -26182,5 +26182,210 @@
    "ja": "ありがとう、見てみるよ。",
    "ko": "고마워, 한번 볼게."
   }
+ },
+ "c_could_you_take_a_photo_of_us_please": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "on holiday at a viewpoint over the sea a couple asks a passer-by to take their photo; he happily takes the phone and holds it up",
+  "moment": "At a sunny seaside viewpoint with a railing, a lighthouse and boats on the blue sea: Sam and Leila stand arm in arm with a small backpack and a map; Sam holds out his phone towards Adam, a passing tourist with a camera strap; Adam takes the phone with a big smile and lifts his other hand with a thumbs-up, ready to take the picture",
+  "show": [
+   "seaside viewpoint with a railing, a lighthouse and boats",
+   "Sam and Leila arm in arm with a backpack and a folded map",
+   "Sam holding out his phone to Adam",
+   "Adam taking the phone with a thumbs-up"
+  ],
+  "hook": "the phone passing from Sam's hand to Adam with the lighthouse view behind the couple",
+  "avoid": [
+   "text",
+   "phone screen content",
+   "selfie stick"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "adam"
+  ],
+  "reply": "Sure! Smile!",
+  "reply_show": "Adam takes the phone with a big smile and gives a thumbs-up, ready to take the photo",
+  "reply_tr": {
+   "nl": "Natuurlijk! Lachen!",
+   "de": "Klar! Lächeln!",
+   "fr": "Bien sûr ! Souriez !",
+   "es": "¡Claro! ¡Sonrían!",
+   "it": "Certo! Sorridete!",
+   "pt": "Claro! Sorriam!",
+   "tr": "Tabii! Gülümseyin!",
+   "pl": "Jasne! Uśmiech!",
+   "uk": "Звісно! Посміхніться!",
+   "ar": "بالتأكيد! ابتسما!",
+   "fa": "حتماً! لبخند بزنید!",
+   "hi": "ज़रूर! मुस्कुराइए!",
+   "zh": "没问题！笑一个！",
+   "ja": "いいですよ！はい、笑って！",
+   "ko": "그럼요! 웃으세요!"
+  }
+ },
+ "c_could_i_have_an_extra_towel": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at a hotel reception a grandmother in a bathrobe-free travel outfit asks for one more towel; the receptionist hands her a fresh folded towel",
+  "moment": "At a small hotel reception desk with a bell, a key rack and a potted plant: Rosa stands with one damp small towel over her arm and holds up one finger; Zara behind the desk smiles and hands her a big fresh folded white towel from a stack on the shelf behind",
+  "show": [
+   "hotel reception desk with a bell, a key rack and a plant",
+   "Rosa with a small used towel over her arm holding up one finger",
+   "Zara handing over a big folded white towel",
+   "stack of fresh towels on a shelf"
+  ],
+  "hook": "the big fresh towel passing over the desk while Rosa holds up one finger",
+  "avoid": [
+   "text",
+   "room numbers",
+   "signs with writing",
+   "bathrobe"
+  ],
+  "cast": [
+   "rosa",
+   "zara"
+  ],
+  "reply": "Of course! Here you are.",
+  "reply_show": "Zara smiles and hands Rosa a big folded white towel",
+  "reply_tr": {
+   "nl": "Natuurlijk! Alstublieft.",
+   "de": "Natürlich! Bitte schön.",
+   "fr": "Bien sûr ! Voilà.",
+   "es": "¡Claro! Aquí tiene.",
+   "it": "Certo! Ecco a lei.",
+   "pt": "Claro! Aqui tem.",
+   "tr": "Tabii! Buyurun.",
+   "pl": "Oczywiście! Proszę bardzo.",
+   "uk": "Звісно! Ось, будь ласка.",
+   "ar": "بالطبع! تفضلي.",
+   "fa": "البته! بفرمایید.",
+   "hi": "ज़रूर! यह लीजिए।",
+   "zh": "当然！给您。",
+   "ja": "もちろんです！どうぞ。",
+   "ko": "물론이죠! 여기 있습니다."
+  }
+ },
+ "c_i_need_an_early_night": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "in the evening at home the tired parents both say they need sleep — the mother wants an early night and the father had a late night — and the little girl in pyjamas yawns too",
+  "moment": "In a family living room in the evening with a sofa, a lamp, a clock on the wall with hands at nine and the dark window: Leila stands up from the sofa stretching and yawning, pointing towards the stairs; Sam slumps on the sofa with heavy eyelids, a thought cloud showing him working at his laptop under the moon; Mia in pyjamas holding a teddy bear yawns widely",
+  "show": [
+   "family living room in the evening with sofa, lamp and dark window",
+   "wall clock with hands at nine",
+   "Leila stretching and pointing to the stairs",
+   "Sam slumped on the sofa with a laptop-under-the-moon thought cloud",
+   "Mia in pyjamas with a teddy bear yawning"
+  ],
+  "hook": "all three yawning, with Leila pointing to the stairs",
+  "avoid": [
+   "text",
+   "numbers on the clock",
+   "bed"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "mia"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "I need an early night",
+    "id": "c_i_need_an_early_night"
+   },
+   {
+    "by": "sam",
+    "text": "I had a late night",
+    "id": "c_i_had_a_late_night"
+   },
+   {
+    "by": "mia",
+    "text": "Me too!",
+    "tr": {
+     "nl": "Ik ook!",
+     "de": "Ich auch!",
+     "fr": "Moi aussi !",
+     "es": "¡Yo también!",
+     "it": "Anch'io!",
+     "pt": "Eu também!",
+     "tr": "Ben de!",
+     "pl": "Ja też!",
+     "uk": "Я теж!",
+     "ar": "وأنا أيضاً!",
+     "fa": "منم همین‌طور!",
+     "hi": "मैं भी!",
+     "zh": "我也是！",
+     "ja": "私も！",
+     "ko": "나도!"
+    }
+   }
+  ],
+  "reply_show": "Leila stretches and points to the stairs; Sam slumps with his late-night laptop thought cloud; Mia yawns with her teddy bear"
+ },
+ "c_could_we_have_a_high_chair": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a mother arrives at a restaurant table with her little girl on her hip and asks for a high chair; the waitress is already wheeling one over",
+  "moment": "In a restaurant with tables, tablecloths, menus and a plant: Leila stands by a table holding Mia on her hip and points at the empty space next to her chair; Zara the waitress walks over pushing a wooden high chair with a little tray",
+  "show": [
+   "restaurant table with tablecloth, menus and glasses",
+   "Leila holding Mia on her hip",
+   "Leila pointing at the empty space by the table",
+   "Zara pushing a wooden high chair with a tray"
+  ],
+  "hook": "the wooden high chair arriving for the empty space by the table",
+  "avoid": [
+   "text",
+   "writing on menus",
+   "prices"
+  ],
+  "cast": [
+   "leila",
+   "zara",
+   "mia"
+  ],
+  "reply": "Yes, here you are.",
+  "reply_show": "Zara pushes the wooden high chair to the table and smiles",
+  "reply_tr": {
+   "nl": "Ja, alstublieft.",
+   "de": "Ja, bitte schön.",
+   "fr": "Oui, voilà.",
+   "es": "Sí, aquí tiene.",
+   "it": "Sì, ecco a lei.",
+   "pt": "Sim, aqui tem.",
+   "tr": "Evet, buyurun.",
+   "pl": "Tak, proszę.",
+   "uk": "Так, ось, будь ласка.",
+   "ar": "نعم، تفضلي.",
+   "fa": "بله، بفرمایید.",
+   "hi": "हाँ, यह लीजिए।",
+   "zh": "有，给您。",
+   "ja": "はい、どうぞ。",
+   "ko": "네, 여기 있어요."
+  }
+ },
+ "c_i_almost_forgot": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "leaving home in the morning, a father rushes back inside to grab his son's lunchbox that was left on the hall table",
+  "moment": "At the open front door of a house in the morning, with a coat rack, shoes and a small hall table: Sam, in his coat with a work bag, has turned back and grabs a green lunchbox from the hall table with a relieved face, one hand on his forehead; Timo with his school backpack waits on the doorstep outside and points at the lunchbox",
+  "show": [
+   "front hall with coat rack, shoes and a small table",
+   "green lunchbox on the hall table",
+   "Sam in his coat turning back, hand on forehead, grabbing the lunchbox",
+   "Timo with a school backpack on the doorstep pointing at it"
+  ],
+  "hook": "the lunchbox left behind on the hall table, grabbed at the last second",
+  "avoid": [
+   "text",
+   "clock with numbers"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ]
  }
 }
