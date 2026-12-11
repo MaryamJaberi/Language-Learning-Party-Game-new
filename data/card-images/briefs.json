@@ -26679,5 +26679,149 @@
    "leila",
    "timo"
   ]
+ },
+ "c_ill_send_a_voice_note": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a boy records a spoken message on his mum's phone for his grandfather instead of typing",
+  "moment": "In the family living room: Timo sits on the sofa holding his mum's phone close to his mouth with both hands, speaking excitedly into the bottom of the phone, eyes bright; Leila sits beside him and holds her finger on the phone as if pressing and holding the record button; a thought cloud above them shows Grandpa Yusuf in his armchair holding his phone to his ear and smiling",
+  "show": [
+   "living room with a sofa",
+   "Timo speaking into the bottom of the phone held near his mouth",
+   "Leila's finger holding the record button",
+   "thought cloud: Yusuf listening to his phone and smiling"
+  ],
+  "hook": "the phone held at Timo's mouth with a finger pressed on it, and Grandpa hearing it in the thought cloud",
+  "avoid": [
+   "text",
+   "phone screen content",
+   "sound wave graphics",
+   "speech bubbles"
+  ],
+  "cast": [
+   "timo",
+   "leila",
+   "yusuf"
+  ]
+ },
+ "c_what_time_should_we_meet": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two friends in a café plan a cinema evening: they agree on the time and the meeting place",
+  "moment": "At a small café table with two cups of coffee: Adam leans forward with a curious questioning face, one palm up; Nika smiles and holds up seven fingers (one open hand and two fingers of the other hand); a thought cloud between them shows the entrance of a cinema at night with lit lamps and a red carpet, and Adam pointing at it",
+  "show": [
+   "café table with two coffee cups",
+   "Adam asking with palm up",
+   "Nika holding up seven fingers",
+   "thought cloud: a cinema entrance at night with lit lamps"
+  ],
+  "hook": "Nika's seven raised fingers next to the thought cloud of the cinema entrance",
+  "avoid": [
+   "text",
+   "clock with numbers",
+   "posters with letters",
+   "film titles"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "What time should we meet?",
+    "id": "c_what_time_should_we_meet"
+   },
+   {
+    "by": "nika",
+    "text": "At seven, at the cinema.",
+    "tr": {
+     "nl": "Om zeven uur, bij de bioscoop.",
+     "de": "Um sieben, am Kino.",
+     "fr": "À sept heures, au cinéma.",
+     "es": "A las siete, en el cine.",
+     "it": "Alle sette, al cinema.",
+     "pt": "Às sete, no cinema.",
+     "tr": "Saat yedide, sinemada.",
+     "pl": "O siódmej, pod kinem.",
+     "uk": "О сьомій, біля кінотеатру.",
+     "ar": "في السابعة، عند السينما.",
+     "fa": "ساعت هفت، دمِ سینما.",
+     "hi": "सात बजे, सिनेमा पर।",
+     "zh": "七点，在电影院。",
+     "ja": "七時に、映画館でね。",
+     "ko": "일곱 시에 영화관에서."
+    }
+   },
+   {
+    "by": "adam",
+    "text": "I'll meet you at the entrance.",
+    "id": "c_ill_meet_you_at_the_entrance"
+   }
+  ],
+  "reply_show": "Nika's seven raised fingers give the time; the thought cloud of the cinema entrance with Adam pointing at it shows the place and his last line"
+ },
+ "c_surprise_me": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "grandma asks her grandson which cake she should bake; he lets her choose and wants a surprise",
+  "moment": "In Grandma Rosa's warm kitchen with an oven, a mixing bowl, eggs and flour on the counter: Rosa in an apron holds up a mixing bowl and a whisk, looking at Timo with raised eyebrows; Timo, sitting on a kitchen stool, spreads his arms wide with a big excited grin; then he covers his eyes with both hands while Rosa hides a small tray behind her back",
+  "show": [
+   "kitchen with an oven, mixing bowl, eggs and flour",
+   "Rosa in an apron with a bowl and whisk",
+   "Timo on a stool, arms wide, grinning",
+   "Timo covering his eyes, Rosa hiding a tray behind her back"
+  ],
+  "hook": "Timo's hands over his eyes while Grandma hides the tray behind her back",
+  "avoid": [
+   "text",
+   "recipe book with writing",
+   "the same person shown twice"
+  ],
+  "cast": [
+   "timo",
+   "rosa"
+  ],
+  "reply": "Okay, close your eyes!",
+  "reply_show": "Rosa hides a small tray behind her back with a playful smile while Timo covers his eyes with both hands",
+  "reply_tr": {
+   "nl": "Goed, doe je ogen dicht!",
+   "de": "Okay, mach die Augen zu!",
+   "fr": "D'accord, ferme les yeux !",
+   "es": "Vale, ¡cierra los ojos!",
+   "it": "Va bene, chiudi gli occhi!",
+   "pt": "Está bem, fecha os olhos!",
+   "tr": "Tamam, gözlerini kapat!",
+   "pl": "Dobrze, zamknij oczy!",
+   "uk": "Гаразд, заплющ очі!",
+   "ar": "حسنًا، أغمض عينيك!",
+   "fa": "باشه، چشماتو ببند!",
+   "hi": "ठीक है, आँखें बंद करो!",
+   "zh": "好，闭上眼睛！",
+   "ja": "じゃあ、目をつぶって！",
+   "ko": "좋아, 눈 감아!"
+  }
+ },
+ "c_ill_probably_stay_home": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "on a rainy day grandpa prefers to stay in, warm with his tea, instead of going to the market",
+  "moment": "At the front door of the grandparents' house on a rainy day: Aunt Zara stands in the doorway in a wet raincoat with an umbrella and an empty shopping basket, inviting with a nod; Grandpa Yusuf in slippers and a cardigan holds a steaming cup of tea, gives a cosy smile and points back to his armchair with a blanket by the window where rain runs down the glass",
+  "show": [
+   "front door with rain outside",
+   "Zara in a wet raincoat with umbrella and shopping basket",
+   "Yusuf in slippers with a cup of tea",
+   "armchair with a blanket by a rainy window"
+  ],
+  "hook": "Yusuf's tea and slippers and his armchair, against Zara's dripping umbrella",
+  "avoid": [
+   "text",
+   "signs",
+   "shop names"
+  ],
+  "cast": [
+   "yusuf",
+   "zara"
+  ]
  }
 }
