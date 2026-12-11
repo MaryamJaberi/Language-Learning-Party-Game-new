@@ -26532,5 +26532,152 @@
    "ja": "いいよ、外で待ってるね。",
    "ko": "그래, 밖에서 기다릴게."
   }
+ },
+ "c_youve_made_my_evening": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a tired mother comes home from work and finds her children have cooked dinner for her; she is delighted",
+  "moment": "In the family dining room in the evening: Leila has just come in with her work bag still on her shoulder, tired eyes but a huge delighted smile, both hands pressed to her heart; the table is set with a pot of pasta, a slightly messy salad bowl and a jug of flowers; Timo in a too-big apron and Mia with a wooden spoon stand proudly beside the table, Timo presenting the food with open arms",
+  "show": [
+   "dining table set with a pot of pasta, a salad bowl and flowers",
+   "Leila with her work bag, hands on her heart, delighted",
+   "Timo in a too-big apron presenting the table with open arms",
+   "Mia holding a wooden spoon, proud"
+  ],
+  "hook": "the children's home-cooked dinner on the table and the tired mother's hands on her heart",
+  "avoid": [
+   "text",
+   "clock with numbers",
+   "burnt or messy kitchen disaster"
+  ],
+  "cast": [
+   "leila",
+   "timo",
+   "mia"
+  ],
+  "reply": "We made it ourselves!",
+  "reply_show": "Timo, in a too-big apron, presents the set table with open arms and a proud grin while Mia lifts her wooden spoon",
+  "reply_tr": {
+   "nl": "We hebben het zelf gemaakt!",
+   "de": "Wir haben es selbst gemacht!",
+   "fr": "On l'a fait nous-mêmes !",
+   "es": "¡Lo hemos hecho nosotros!",
+   "it": "L'abbiamo fatto noi!",
+   "pt": "Nós mesmos fizemos!",
+   "tr": "Kendimiz yaptık!",
+   "pl": "Sami to zrobiliśmy!",
+   "uk": "Ми самі це приготували!",
+   "ar": "صنعناه بأنفسنا!",
+   "fa": "خودمون درستش کردیم!",
+   "hi": "हमने खुद बनाया है!",
+   "zh": "是我们自己做的！",
+   "ja": "自分たちで作ったんだよ！",
+   "ko": "우리가 직접 만들었어요!"
+  }
+ },
+ "c_where_do_i_put_my_suitcase": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a guest arriving at a hotel reception asks where to leave his suitcase, then asks about check-out time",
+  "moment": "At a small hotel reception desk with a bell, a plant and a row of room keys on hooks behind: Sam stands at the desk with a big blue suitcase, one hand on its handle and the other hand open in a questioning gesture; Nika, the receptionist in a neat blazer, smiles and points to a brass luggage trolley beside the desk; a thought cloud above Sam shows a morning sun over a packed suitcase by a door, for his question about check-out",
+  "show": [
+   "hotel reception desk with a bell and room keys on hooks",
+   "Sam with a big blue suitcase, questioning hand",
+   "Nika the receptionist pointing to a brass luggage trolley",
+   "thought cloud above Sam: morning sun over a packed suitcase by a door"
+  ],
+  "hook": "Nika's pointing hand towards the luggage trolley next to Sam's big suitcase",
+  "avoid": [
+   "text",
+   "numbers on keys",
+   "clock with numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "sam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "Where do I put my suitcase?",
+    "id": "c_where_do_i_put_my_suitcase"
+   },
+   {
+    "by": "nika",
+    "text": "Here, on the trolley.",
+    "tr": {
+     "nl": "Hier, op de bagagekar.",
+     "de": "Hier, auf den Gepäckwagen.",
+     "fr": "Ici, sur le chariot.",
+     "es": "Aquí, en el carrito.",
+     "it": "Qui, sul carrello.",
+     "pt": "Aqui, no carrinho.",
+     "tr": "Buraya, bagaj arabasına.",
+     "pl": "Tutaj, na wózek.",
+     "uk": "Сюди, на візок.",
+     "ar": "هنا، على العربة.",
+     "fa": "اینجا، روی چرخ‌دستی.",
+     "hi": "यहाँ, ट्रॉली पर।",
+     "zh": "放这儿，行李车上。",
+     "ja": "こちらのカートにどうぞ。",
+     "ko": "여기, 카트 위에요."
+    }
+   },
+   {
+    "by": "sam",
+    "text": "What time is check-out?",
+    "id": "c_what_time_is_checkout"
+   }
+  ],
+  "reply_show": "Nika points to the brass luggage trolley for the suitcase; Sam's thought cloud of a morning sun over a packed suitcase by a door shows his check-out question"
+ },
+ "c_dont_wait_for_me": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "after a lecture a student stays behind to ask the teacher a question and waves her friend to go on without her",
+  "moment": "In a university lecture room after class, with rows of desks, a whiteboard with simple drawn shapes and students leaving: Nika stands at the teacher's desk holding her open notebook towards Omid, the teacher, who leans in to look; Nika turns her head and waves Adam on with her free hand; Adam, at the door with his backpack, waves back with a smile and leaves",
+  "show": [
+   "lecture room with rows of desks and a whiteboard with simple shapes",
+   "Omid the teacher at his desk looking at Nika's notebook",
+   "Nika waving Adam on with her free hand",
+   "Adam at the door with his backpack, waving back"
+  ],
+  "hook": "Nika's waving hand sending Adam out of the door while she stays at the teacher's desk",
+  "avoid": [
+   "text",
+   "writing on the whiteboard",
+   "numbers",
+   "writing in the notebook"
+  ],
+  "cast": [
+   "nika",
+   "omid",
+   "adam"
+  ]
+ },
+ "c_home_sweet_home": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a family comes back home after a long trip and is happy to be in their own house again",
+  "moment": "At the open front door of the family house in the evening: Sam drops a big suitcase in the hall and stretches his arms wide with a relieved happy face; Leila behind him holds a travel bag and smiles; Timo has already flopped onto the sofa in the living room; Pepper the orange cat rubs against Sam's leg to welcome them",
+  "show": [
+   "front hall and living room with a sofa",
+   "Sam with a suitcase, arms stretched wide, relieved",
+   "Leila with a travel bag, smiling",
+   "Timo flopped on the sofa",
+   "Pepper the orange cat rubbing against Sam's leg"
+  ],
+  "hook": "Sam's wide-open arms and the cat welcoming the travellers back through the front door",
+  "avoid": [
+   "text",
+   "sign or doormat with words",
+   "house numbers"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo"
+  ]
  }
 }
