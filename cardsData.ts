@@ -1,6 +1,6 @@
 import { Language, CEFRLevel, LanguageCard, ContentType, LearningMode, CardGameMode } from './types';
 import { WORD_BANK } from './words';
-import { cardsFromPhraseBank } from './phraseBank';
+import { cardsFromPhraseBank, isCardLevelAllowed } from './phraseBank';
 import { getC1CardsForSession } from './c1SentencesData';
 import { buildCardsFromConcepts, getPromptForCard, UNIVERSAL_CONCEPTS } from './multiLangDictionary';
 import { SUPPORTED_LANGUAGES } from './constants';
@@ -1615,6 +1615,11 @@ export function buildSessionCardPool(
         }
       });
     });
+  }
+
+  // Strict final CEFR level lock across all 13 levels
+  if (cefrLevel !== 'all') {
+    sanitizedPool = sanitizedPool.filter(c => isCardLevelAllowed(c.cefrLevel, cefrLevel));
   }
 
   // 7. Round-Robin Interleaving for Multiple Target Languages (1 to 4 target languages)

@@ -1,6 +1,6 @@
 import { LanguageCard, Language, CEFRLevel, LeaderboardEntry, WeakCardItem, PersonalRecords } from './types';
 import { CURATED_LANGUAGE_CARDS, CURATED_EN_TRANSLATIONS, tagPedagogicalRatio } from './cardsData';
-import { cardsFromPhraseBank } from './phraseBank';
+import { cardsFromPhraseBank, isCardLevelAllowed } from './phraseBank';
 import { getC1CardsForSession } from './c1SentencesData';
 import { buildCardsFromConcepts, UNIVERSAL_CONCEPTS, getPromptForCard } from './multiLangDictionary';
 import { SUPPORTED_LANGUAGES } from './constants';
@@ -230,14 +230,9 @@ const TIME_SUBS = [
   { time: "this Friday", time_fa: "این جمعه" }
 ];
 
-const LEVEL_ORDER = ['Pre-A1', 'A0+', 'A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C1+', 'C2'];
-/** true when cardLevel is at or below the chosen level (unknown levels pass). */
+/** Strict CEFR level check — never leaks unrelated or higher levels. */
 function isWithinLevel(cardLevel: string | undefined, chosen: CEFRLevel): boolean {
-  if (chosen === 'all' || !cardLevel) return true;
-  const normalizedLevel = cardLevel === 'easy' ? 'A1' : cardLevel === 'medium' ? 'A2' : (cardLevel === 'hard' || cardLevel === 'Collocation') ? 'B2' : cardLevel;
-  const c = LEVEL_ORDER.indexOf(normalizedLevel), m = LEVEL_ORDER.indexOf(chosen);
-  if (c < 0 || m < 0) return true;
-  return c <= m;
+  return isCardLevelAllowed(cardLevel, chosen);
 }
 
 function generateDynamicCards(targetLang: Language, nativeLang: Language, count: number, cefrLevel: CEFRLevel = 'all'): LanguageCard[] {
@@ -451,6 +446,24 @@ export function getUniqueCardsForSession(
     }
   }
 
+  // 6.5 If a narrow category filter left fewer cards than requested, relax ONLY the category filter
+  //     while keeping the CEFR level strictly locked (never pull off-level cards).
+  if (finalSelection.length < requestedCount && selectedCategories.length > 0) {
+    const sameLevelAllTopics = cardsFromPhraseBank(
+      [targetLanguage],
+      [],
+      cefrLevel,
+      nativeLanguage,
+      'standard'
+    ).sort(() => Math.random() - 0.5);
+    for (const card of sameLevelAllTopics) {
+      if (finalSelection.length >= requestedCount) break;
+      if (!finalSelection.some(c => c.id === card.id)) {
+        finalSelection.push(card);
+      }
+    }
+  }
+
   // 7. Only if this level has too few cards at all, add generated cards — never above the chosen level
   if (finalSelection.length < requestedCount) {
     const needed = requestedCount - finalSelection.length;
@@ -461,8 +474,12 @@ export function getUniqueCardsForSession(
     }
   }
 
-  // Final Safety Sanitize: Ensure NO Persian text leaks into non-Persian sessions for any language
-  let safeSelection = finalSelection;
+  // Final Safety Sanitize:
+  // 1. Strict CEFR level lock (guarantee zero off-level leaks across all 13 levels)
+  let safeSelection = cefrLevel === 'all'
+    ? finalSelection
+    : finalSelection.filter(c => isCardLevelAllowed(c.cefrLevel, cefrLevel));
+  // 2. Ensure NO Persian text leaks into non-Persian sessions for any language
   const isArabicScriptSession = ['fa', 'ar', 'ku', 'ur'].includes(nativeLanguage) || ['fa', 'ar', 'ku', 'ur'].includes(targetLanguage);
   if (!isArabicScriptSession) {
     safeSelection = finalSelection.filter(c => {

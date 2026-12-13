@@ -5,7 +5,8 @@
  *  - گروهی (حضوری و اتاق آنلاین): «جمله را برسان» — هم‌تیمی باید همان جمله را بگوید
  * چون خروجی فقط «کارت» است، هر جا کارت‌ها می‌روند (از جمله اتاق و دوئل آنلاین) این بازی‌ها هم می‌روند.
  */
-import type { LanguageCard, Language } from '../types';
+import type { CEFRLevel, LanguageCard, Language } from '../types';
+import { isCardLevelAllowed } from '../phraseBank';
 import type { NativePack, PatternCategory, PatternDeck, PatternMode } from './types';
 import { NATIVE_EN } from './natives/en';
 import { NATIVE_NL } from './natives/nl';
@@ -145,6 +146,79 @@ function shuffle<T>(a: T[]): T[] {
     [x[i], x[j]] = [x[j], x[i]];
   }
   return x;
+}
+
+/**
+ * کارت‌های بازی الگو که دقیقاً با سطح CEFR انتخاب‌شدهٔ کاربر هم‌خوان هستند.
+ * هیچ الگویی از سطح بالاتر یا نامرتبط هرگز وارد جلسه نمی‌شود.
+ */
+export function getPatternCardsForLevel(
+  target: Language | string,
+  native: Language | string,
+  cefrLevel: CEFRLevel,
+): LanguageCard[] {
+  if (!hasPatternDeck(target, native)) return [];
+  const matchingIds = getPatternCategories(target)
+    .filter((cat) => isCardLevelAllowed(cat.level, cefrLevel))
+    .map((cat) => cat.id);
+  if (matchingIds.length === 0) return [];
+  return getPatternCards(target, native, matchingIds);
+}
+
+/**
+ * ادغام خودکار و تصادفی (حدود ۳۰٪) بازی‌های الگو با کارت‌های معمولِ همان سطح CEFR.
+ * نیازی به انتخاب دستی بازیکن نیست؛ هم کارت معمول و هم بازی الگو هم‌سطح کاربر در یک جلسه می‌آیند.
+ */
+export function mixPatternCardsIntoSession(
+  targets: Array<Language | string>,
+  native: Language | string,
+  cefrLevel: CEFRLevel,
+  regularCards: LanguageCard[],
+  limit?: number,
+): LanguageCard[] {
+  const base = limit ? regularCards.slice(0, Math.max(1, limit)) : [...regularCards];
+  const patternPool: LanguageCard[] = [];
+  for (const t of targets) {
+    if (hasPatternDeck(t, native)) {
+      patternPool.push(...getPatternCardsForLevel(t, native, cefrLevel));
+    }
+  }
+  if (patternPool.length === 0) return base;
+
+  const targetTotal = limit ? Math.max(1, limit) : base.length;
+  if (targetTotal <= 0) return shuffle(patternPool);
+
+  // Choose ~30% pattern cards (at least 1 when targetTotal >= 3), avoiding duplicate texts
+  const desiredPatterns = targetTotal < 3
+    ? 0
+    : Math.min(patternPool.length, Math.max(1, Math.round(targetTotal * 0.3)));
+  if (desiredPatterns === 0) return base;
+
+  const regularKeepCount = Math.max(1, targetTotal - desiredPatterns);
+  const keptRegular = base.slice(0, regularKeepCount);
+  const seenTexts = new Set(keptRegular.map((c) => (c.targetText || '').trim().toLowerCase()));
+
+  const chosenPatterns: LanguageCard[] = [];
+  for (const p of shuffle(patternPool)) {
+    if (chosenPatterns.length >= desiredPatterns) break;
+    const key = (p.targetText || '').trim().toLowerCase();
+    if (!key || seenTexts.has(key)) continue;
+    seenTexts.add(key);
+    chosenPatterns.push(p);
+  }
+  if (chosenPatterns.length === 0) return base;
+
+  // Interleave pattern cards randomly among regular cards (never clustering all at the start/end)
+  const merged = [...keptRegular];
+  const step = Math.max(1, Math.floor(merged.length / chosenPatterns.length));
+  chosenPatterns.forEach((patCard, i) => {
+    const basePos = Math.min(merged.length, (i + 1) * step + i);
+    const jitter = Math.floor(Math.random() * 2);
+    const insertAt = Math.min(merged.length, Math.max(1, basePos - jitter));
+    merged.splice(insertAt, 0, patCard);
+  });
+
+  return limit ? merged.slice(0, limit) : merged;
 }
 
 /**

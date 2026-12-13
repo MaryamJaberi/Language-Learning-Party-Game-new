@@ -53,7 +53,7 @@ import { isRtlLang } from './ui';
 import { setUiLanguage } from './i18n/runtime';
 import { PLAYER_AVATARS, DEFAULT_SETTINGS } from './constants';
 import { tx, txt } from './i18n/runtime';
-import { applyPatternDeck } from './patterns';
+import { mixPatternCardsIntoSession } from './patterns';
 
 type ScreenType = 'INTRO' | 'LANGUAGE_SELECT' | 'CATEGORIES' | 'SETUP' | 'PLAYERS' | 'SEATING_CONFIRM' | 'GAME' | 'HISTORY' | 'HELP' | 'ONLINE_LOBBY' | 'ONLINE_GAME' | 'SINGLE_PLAYER' | 'SINGLE_REPORT' | 'DUEL_GAME' | 'ONLINE_DUEL' | 'LEITNER' | 'DICTIONARY';
 
@@ -416,14 +416,21 @@ const App: React.FC = () => {
       activeTargets = isEnNative ? ['es', 'fr'] : ['en', 'es'];
     }
 
-    // اگر برای بازی گروهی «بازی الگو» انتخاب شده باشد، کارت‌های الگو جای کارت‌های معمول می‌نشینند
-    const pool = applyPatternDeck('group', settings.targetLanguages || activeTargets, effectiveNative, () => buildSessionCardPool(
+    // بازی‌های الگو به صورت خودکار و رندوم بر اساس دقیقاً همان سطح CEFR با کارت‌های معمول ترکیب می‌شوند
+    const effectiveGroupLevel = (settings.cefrLevel && settings.cefrLevel !== 'all') ? settings.cefrLevel : 'A1';
+    const regularGroupPool = buildSessionCardPool(
       activeTargets,
       settings.selectedCategories,
-      (settings.cefrLevel && settings.cefrLevel !== 'all') ? settings.cefrLevel : 'A1',
+      effectiveGroupLevel,
       effectiveNative,
       settings.cardGameMode || 'mixed'
-    ));
+    );
+    const pool = mixPatternCardsIntoSession(
+      activeTargets,
+      effectiveNative,
+      effectiveGroupLevel,
+      regularGroupPool
+    );
     setSessionCardPool(pool);
     setPoolPointer(0);
     setIsPoolExhausted(false);
@@ -694,14 +701,20 @@ const App: React.FC = () => {
     };
     const cards = customCards && customCards.length > 0
       ? customCards
-      : applyPatternDeck('solo', [effectiveConfig.targetLanguage], effectiveNative, () => getUniqueCardsForSession(
-          effectiveConfig.targetLanguage,
+      : mixPatternCardsIntoSession(
+          [effectiveConfig.targetLanguage],
           effectiveNative,
           effectiveConfig.cefrLevel,
-          effectiveConfig.selectedCategories,
-          effectiveConfig.questionCount,
-          true
-        ), effectiveConfig.questionCount);
+          getUniqueCardsForSession(
+            effectiveConfig.targetLanguage,
+            effectiveNative,
+            effectiveConfig.cefrLevel,
+            effectiveConfig.selectedCategories,
+            effectiveConfig.questionCount,
+            true
+          ),
+          effectiveConfig.questionCount
+        );
     setSinglePlayerCards(cards);
     setSinglePlayerSettings(effectiveConfig);
     setCurrentScreen('SINGLE_PLAYER');
@@ -746,14 +759,20 @@ const App: React.FC = () => {
     const effectiveNative = duelSet.nativeLanguage || settings.nativeLanguage || settings.language || 'fa';
     const decksPending = loadDecksIfNeeded([duelSet.targetLanguage, effectiveNative, 'en']);
     if (decksPending) await decksPending;
-    const cards = applyPatternDeck('duel', [duelSet.targetLanguage], effectiveNative, () => getUniqueCardsForSession(
+    const duelRegularCards = getUniqueCardsForSession(
       duelSet.targetLanguage,
       effectiveNative,
       duelSet.cefrLevel,
       settings.selectedCategories,
       Math.max(duelSet.winningScore * 4, 30),
       false
-    ));
+    );
+    const cards = mixPatternCardsIntoSession(
+      [duelSet.targetLanguage],
+      effectiveNative,
+      duelSet.cefrLevel,
+      duelRegularCards
+    );
     setDuelCards(cards.length > 0 ? cards : buildSessionCardPool({
       ...settings,
       nativeLanguage: effectiveNative,
@@ -773,12 +792,13 @@ const App: React.FC = () => {
         const effectiveNative = settings.nativeLanguage || settings.language || (isRtlLang(settings.language) ? 'fa' : 'en');
         const decksPending = loadDecksIfNeeded([targetLang, effectiveNative, 'en']);
         if (decksPending) await decksPending;
+        const onlineDuelLevel = (settings.cefrLevel && settings.cefrLevel !== 'all') ? settings.cefrLevel : 'A1';
         const match = await findOnlineDuelMatch(
           settings.playerName || (tx(isRtlLang(settings.language), 'بازیکن ۱', 'Player 1')),
           '🕹️',
           targetLang,
           effectiveNative,
-          'A1',
+          onlineDuelLevel,
           5
         );
         setOnlineDuelRoom(match.room);
@@ -802,20 +822,27 @@ const App: React.FC = () => {
         const effectiveNative = settings.nativeLanguage || settings.language || (isRtlLang(settings.language) ? 'fa' : 'en');
         const decksPending = loadDecksIfNeeded([targetLang, effectiveNative, 'en']);
         if (decksPending) await decksPending;
-        // دوئل آنلاین: میزبان کارت‌ها را می‌سازد و در اتاق می‌گذارد، پس بازی الگو برای هر دو گوشی یکی است
-        const cards = applyPatternDeck('duel', [targetLang], effectiveNative, () => getUniqueCardsForSession(
+        // دوئل آنلاین: میزبان کارت‌ها را بر اساس سطح انتخابی می‌سازد و بازی‌های الگو هم‌سطح را رندوم مخلوط می‌کند
+        const hostDuelLevel = (settings.cefrLevel && settings.cefrLevel !== 'all') ? settings.cefrLevel : 'A1';
+        const hostRegularCards = getUniqueCardsForSession(
           targetLang,
           effectiveNative,
-          'A1',
+          hostDuelLevel,
           settings.selectedCategories,
           30,
           false
-        ));
+        );
+        const cards = mixPatternCardsIntoSession(
+          [targetLang],
+          effectiveNative,
+          hostDuelLevel,
+          hostRegularCards
+        );
         const pool = cards.length > 0 ? cards : buildSessionCardPool({
           ...settings,
           targetLanguages: [targetLang],
           nativeLanguage: effectiveNative,
-          cefrLevel: 'A1',
+          cefrLevel: hostDuelLevel,
           difficulty: 'all',
           roundsCount: 3,
           roundDuration: 60

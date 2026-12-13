@@ -225,6 +225,39 @@ const LANG_EN: Record<string, string> = {
   pt: 'Portuguese 🇵🇹',
 };
 
+export const PLUS_LEVEL_NEIGHBORS: Record<string, { lower: string; upper: string }> = {
+  'A1+': { lower: 'A1', upper: 'A2' },
+  'A2+': { lower: 'A2', upper: 'B1' },
+  'B1+': { lower: 'B1', upper: 'B2' },
+  'B2+': { lower: 'B2', upper: 'C1' },
+  'C1+': { lower: 'C1', upper: 'C2' },
+};
+
+/**
+ * Strict CEFR level lock shared across phraseBank, contentEngine, cardsData, and pattern games.
+ * Ensures a card from an unrelated or higher level can NEVER leak into a chosen CEFR level.
+ */
+export function isCardLevelAllowed(rawCardLevel: string | undefined, chosenLevel: CEFRLevel): boolean {
+  if (chosenLevel === 'all') return true;
+  if (!rawCardLevel) return false;
+  const lvl = rawCardLevel.trim();
+
+  if (chosenLevel === 'Pre-A1' || chosenLevel === 'A0') {
+    return lvl === 'A0' || lvl === 'Pre-A1' || lvl === 'easy';
+  }
+  if (chosenLevel === 'A0+') {
+    return lvl === 'A0+';
+  }
+  if (['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(chosenLevel)) {
+    return lvl === chosenLevel;
+  }
+  const plus = PLUS_LEVEL_NEIGHBORS[chosenLevel];
+  if (plus) {
+    return lvl === chosenLevel || lvl === plus.lower || lvl === plus.upper;
+  }
+  return lvl === chosenLevel;
+}
+
 /**
  * Filter matching cards for a requested level according to the CEFR and '+' deck rules
  */
@@ -237,36 +270,27 @@ function getMatchingCuratedMeta(selectedLevel: CEFRLevel): CardMetaItem[] {
   if (selectedLevel === 'Pre-A1' || selectedLevel === 'A0') {
     return meta.filter((c) => {
       const lvl = c.rawLevel || c.level;
-      return lvl === 'A0' || lvl === 'A0+' || lvl === 'easy';
+      return lvl === 'A0' || lvl === 'Pre-A1' || lvl === 'easy';
+    });
+  }
+
+  if (selectedLevel === 'A0+') {
+    return meta.filter((c) => {
+      const lvl = c.rawLevel || c.level;
+      return lvl === 'A0+';
     });
   }
 
   // Exact standard levels
-  if (['A1', 'A2', 'B1', 'B2', 'C2'].includes(selectedLevel)) {
+  if (['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(selectedLevel)) {
     return meta.filter((c) => {
       const lvl = c.rawLevel || c.level;
       return lvl === selectedLevel;
     });
   }
 
-  // C1: strictly C1, MUST NOT include C2!
-  if (selectedLevel === 'C1') {
-    return meta.filter((c) => {
-      const lvl = c.rawLevel || c.level;
-      return lvl === 'C1';
-    });
-  }
-
   // '+' levels rule: Own cards first, then 70/30 mix of adjacent levels without duplicates
-  const plusMap: Record<string, { lower: string; upper: string }> = {
-    'A1+': { lower: 'A1', upper: 'A2' },
-    'A2+': { lower: 'A2', upper: 'B1' },
-    'B1+': { lower: 'B1', upper: 'B2' },
-    'B2+': { lower: 'B2', upper: 'C1' },
-    'C1+': { lower: 'C1', upper: 'C2' },
-  };
-
-  const config = plusMap[selectedLevel];
+  const config = PLUS_LEVEL_NEIGHBORS[selectedLevel];
   if (!config) {
     return meta.filter((c) => (c.rawLevel || c.level) === selectedLevel);
   }
