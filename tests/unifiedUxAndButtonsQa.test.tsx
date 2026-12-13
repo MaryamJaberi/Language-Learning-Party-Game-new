@@ -7,6 +7,7 @@ import { ExitConfirmModal } from '../components/ExitConfirmModal';
 import { UserProfileModal } from '../components/UserProfileModal';
 import HelpScreen from '../screens/HelpScreen';
 import DuelScreen from '../screens/DuelScreen';
+import PictureDictionaryScreen from '../screens/PictureDictionaryScreen';
 
 describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
   beforeEach(() => {
@@ -114,5 +115,23 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     const backBtn = screen.getByRole('button', { name: /بازگشت به منو|Back to Menu/i });
     fireEvent.click(backBtn);
     expect(onExit).toHaveBeenCalledTimes(1);
+  });
+
+  it('PictureDictionaryScreen opens an enlarged card preview modal on tap and closes on Escape', () => {
+    render(
+      <PictureDictionaryScreen
+        language="fa"
+        isRTL
+        targetLanguage="en"
+        nativeLanguage="fa"
+        onExit={vi.fn()}
+      />
+    );
+    const firstCard = screen.getAllByRole('listitem')[0];
+    fireEvent.click(firstCard);
+    expect(screen.getByTestId('dict-card-modal')).toBeInTheDocument();
+
+    fireEvent.keyDown(window, { key: 'Escape' });
+    expect(screen.queryByTestId('dict-card-modal')).toBeNull();
   });
 });

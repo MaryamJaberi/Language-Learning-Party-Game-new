@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { loadManifest } from '../components/CardImage';
 import { getContentBaseUrl } from '../contentStore';
-import { ArrowLeft, ArrowRight, Volume2, BookOpenText } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Volume2, Volume1, BookOpenText, X } from 'lucide-react';
 import LexThumb from '../src/visual/LexThumb';
 import ArtThumb, { artHasVisual } from '../src/visual/ArtThumb';
 import { useArt } from '../src/visual/ArtScene';
@@ -63,6 +63,8 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
   const [mode, setMode] = useState<'words' | 'sentences' | 'dialogues'>('words');
   // تصویرهای Canva دیکشنری (d_<id>)؛ تا ساخته نشده‌اند، طرح موقت با کد نشان داده می‌شود
   const [images, setImages] = useState<Record<string, string>>({});
+  const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
+  const [selectedEntry, setSelectedEntry] = useState<LexEntry | null>(null);
   const art = useArt();
   useEffect(() => {
     let alive = true;
@@ -74,11 +76,24 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
     }).catch(() => {});
     return () => { alive = false; };
   }, []);
+  useEffect(() => {
+    if (!selectedEntry) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setSelectedEntry(null);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [selectedEntry]);
   const cat = useMemo(() => LEXICON.find((c) => c.id === catId) || LEXICON[0], [catId]);
   const titleKey = (['fa', 'en', 'nl', 'de'].includes(language.split('-')[0]) ? language.split('-')[0] : 'en') as 'fa' | 'en' | 'nl' | 'de';
 
   const say = (entry: LexEntry) => {
     sound.speak(entry[target], target, { force: true });
+  };
+
+  const openCard = (entry: LexEntry) => {
+    setSelectedEntry(entry);
+    say(entry);
   };
 
   const LangPick = ({ value, onChange, label }: { value: DictLang; onChange: (l: DictLang) => void; label: string }) => (
@@ -155,32 +170,115 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
         </div>
 
         <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-2" role="list" aria-label={txt(isRTL, '{0} واژه', '{0} words', [cat.entries.length])}>
-          {cat.entries.map((entry) => (
-            <button
-              key={entry.id}
-              type="button"
-              role="listitem"
-              onClick={() => say(entry)}
-              className="group rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-1.5 text-center cursor-pointer active:scale-[0.97] transition-transform"
-              data-testid={`dict-${entry.id}`}
-            >
-              {images[`d_${entry.id}`] ? (
-                <img src={images[`d_${entry.id}`]} alt={entry[target]} loading="lazy" decoding="async" className="block w-full h-auto rounded-xl object-cover" style={{ aspectRatio: '1 / 1', objectPosition: '50% 35%' }} />
-              ) : art && artHasVisual(art, entry.visual) ? (
-                <ArtThumb visual={entry.visual} art={art} title={entry[target]} className="block w-full h-auto rounded-xl" />
-              ) : (
-                <LexThumb visual={entry.visual} title={entry[target]} className="block w-full h-auto" />
-              )}
-              <div className="mt-1 text-sm font-black leading-tight" dir={target === 'fa' ? 'rtl' : 'ltr'} lang={target}>
-                <Word entry={entry} lang={target} uiLanguage={language} />
-              </div>
-              <div className="text-[11px] text-[var(--mute)] font-medium leading-tight" dir={native === 'fa' ? 'rtl' : 'ltr'} lang={native}>{entry[native]}</div>
-              <Volume2 size={12} className="mx-auto mt-0.5 text-[var(--mute)] opacity-60 group-hover:opacity-100" aria-hidden="true" />
-            </button>
-          ))}
+          {cat.entries.map((entry) => {
+            const imgKey = `d_${entry.id}`;
+            const imgSrc = !failedImages[imgKey] ? images[imgKey] : undefined;
+            return (
+              <button
+                key={entry.id}
+                type="button"
+                role="listitem"
+                onClick={() => openCard(entry)}
+                className="group rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-1.5 text-center cursor-pointer active:scale-[0.97] transition-transform"
+                data-testid={`dict-${entry.id}`}
+              >
+                <div className="w-full overflow-hidden rounded-xl bg-[var(--bg)]" style={{ aspectRatio: '1 / 1' }}>
+                  {imgSrc ? (
+                    <img
+                      src={imgSrc}
+                      alt={entry[target]}
+                      loading="eager"
+                      decoding="async"
+                      onError={() => setFailedImages((prev) => ({ ...prev, [imgKey]: true }))}
+                      className="block w-full h-full object-cover"
+                      style={{ objectPosition: '50% 35%' }}
+                    />
+                  ) : art && artHasVisual(art, entry.visual) ? (
+                    <ArtThumb visual={entry.visual} art={art} title={entry[target]} className="block w-full h-full" />
+                  ) : (
+                    <LexThumb visual={entry.visual} title={entry[target]} className="block w-full h-full" />
+                  )}
+                </div>
+                <div className="mt-1 text-sm font-black leading-tight" dir={target === 'fa' ? 'rtl' : 'ltr'} lang={target}>
+                  <Word entry={entry} lang={target} uiLanguage={language} />
+                </div>
+                <div className="text-[11px] text-[var(--mute)] font-medium leading-tight" dir={native === 'fa' ? 'rtl' : 'ltr'} lang={native}>{entry[native]}</div>
+                <Volume2 size={12} className="mx-auto mt-0.5 text-[var(--mute)] opacity-60 group-hover:opacity-100" aria-hidden="true" />
+              </button>
+            );
+          })}
         </div>
         </>)}
       </div>
+
+      {/* Enlarged Picture Dictionary Card Preview Modal (Tap any word card to open & listen) */}
+      {selectedEntry && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          data-testid="dict-card-modal"
+          className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-[#0E1530]/65 backdrop-blur-sm animate-fade-in"
+          onClick={() => setSelectedEntry(null)}
+        >
+          <div
+            className="w-full max-w-xs sm:max-w-sm bg-[var(--panel)] border border-[var(--line)] rounded-[24px] p-4 shadow-2xl text-center space-y-3 relative"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setSelectedEntry(null)}
+              aria-label={tx(isRTL, 'بستن', 'Close')}
+              className="absolute top-3 rtl:left-3 ltr:right-3 w-10 h-10 rounded-full bg-[var(--bg)] hover:bg-[var(--line)] border border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center cursor-pointer z-10"
+            >
+              <X size={18} />
+            </button>
+
+            <div className="w-full max-w-[240px] mx-auto overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--bg)]" style={{ aspectRatio: '1 / 1' }}>
+              {images[`d_${selectedEntry.id}`] && !failedImages[`d_${selectedEntry.id}`] ? (
+                <img
+                  src={images[`d_${selectedEntry.id}`]}
+                  alt={selectedEntry[target]}
+                  onError={() => setFailedImages((prev) => ({ ...prev, [`d_${selectedEntry.id}`]: true }))}
+                  className="block w-full h-full object-cover"
+                  style={{ objectPosition: '50% 35%' }}
+                />
+              ) : art && artHasVisual(art, selectedEntry.visual) ? (
+                <ArtThumb visual={selectedEntry.visual} art={art} title={selectedEntry[target]} className="block w-full h-full" />
+              ) : (
+                <LexThumb visual={selectedEntry.visual} title={selectedEntry[target]} className="block w-full h-full" />
+              )}
+            </div>
+
+            <div className="space-y-1">
+              <div className="text-2xl font-black text-[var(--ink)]" dir={target === 'fa' ? 'rtl' : 'ltr'} lang={target}>
+                <Word entry={selectedEntry} lang={target} uiLanguage={language} />
+              </div>
+              <div className="text-sm font-bold text-[var(--mute)]" dir={native === 'fa' ? 'rtl' : 'ltr'} lang={native}>
+                {selectedEntry[native]}
+              </div>
+            </div>
+
+            <div className="flex items-center justify-center gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => say(selectedEntry)}
+                className="flex-1 min-h-[44px] px-4 py-2 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition-all"
+              >
+                <Volume2 size={16} />
+                <span>{tx(isRTL, 'پخش تلفظ', 'Listen')}</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => sound.speakSlow(selectedEntry[target], target)}
+                className="min-h-[44px] px-3.5 py-2 rounded-xl bg-[var(--bg)] border border-[var(--line)] text-[var(--ink)] font-extrabold text-xs flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all"
+              >
+                <Volume1 size={16} className="text-[var(--turq)]" />
+                <span>0.7x</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

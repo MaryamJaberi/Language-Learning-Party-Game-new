@@ -17,7 +17,7 @@ const CACHE_NAME = 'dour-content-v1';
 const LEGACY_CACHES = ['language-decks-cache'];
 
 /** نشانی عمومی سایت؛ نسخهٔ اندروید (که از file:// اجرا می‌شود) محتوا را از اینجا می‌گیرد */
-export const PUBLIC_SITE_URL = 'https://maryamjaberi.github.io/Language-Learning-Party-Game/';
+export const PUBLIC_SITE_URL = 'https://maryamjaberi.github.io/Language-Learning-Party-Game-new/';
 
 const hasWindow = () => typeof window !== 'undefined';
 const hasCaches = () => hasWindow() && 'caches' in window;
@@ -73,22 +73,54 @@ export async function fetchContentJSON<T = unknown>(relPath: string): Promise<T>
     return res.json() as Promise<T>;
   }
 
-  const cache = await caches.open(CACHE_NAME);
-  const hit = await cache.match(url);
-  if (hit) {
-    if (typeof navigator === 'undefined' || navigator.onLine !== false) {
-      // به‌روزرسانی بی‌صدا در پس‌زمینه
-      fetch(url, { cache: 'no-cache' })
-        .then((r) => (r.ok ? cache.put(url, r) : undefined))
-        .catch(() => {});
-    }
-    return hit.json() as Promise<T>;
+  // Safely use Cache Storage with graceful network fallback (iPadOS/Safari Private Mode or quota errors can throw on caches.open)
+  let cache: Cache | null = null;
+  try {
+    cache = await caches.open(CACHE_NAME);
+  } catch {
+    cache = null;
   }
 
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${relPath}`);
-  await cache.put(url, res.clone()).catch(() => {});
-  return res.json() as Promise<T>;
+  // For small index manifests (card-images/manifest.json, art/art.json), prefer fresh network when online
+  // so iPad/PWA clients immediately see newly added images instead of stale empty caches.
+  const isIndexManifest = relPath.endsWith('manifest.json') || relPath.endsWith('art.json');
+  const isOnline = typeof navigator === 'undefined' || navigator.onLine !== false;
+
+  if (cache && (!isIndexManifest || !isOnline)) {
+    try {
+      const hit = await cache.match(url);
+      if (hit) {
+        const data = await hit.clone().json() as T;
+        if (isOnline) {
+          fetch(url, { cache: 'no-cache' })
+            .then((r) => (r.ok && cache ? cache.put(url, r) : undefined))
+            .catch(() => {});
+        }
+        return data;
+      }
+    } catch {
+      // Corrupted cache entry or Safari cache error — fall through to fresh network fetch
+    }
+  }
+
+  try {
+    const res = await fetch(url, isIndexManifest ? { cache: 'no-cache' } : undefined);
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${relPath}`);
+    const data = await res.clone().json() as T;
+    if (cache) {
+      await cache.put(url, res).catch(() => {});
+    }
+    return data;
+  } catch (netErr) {
+    // If online network-first failed for a manifest, try stale cache before giving up
+    if (cache) {
+      try {
+        const hit = await cache.match(url);
+        if (hit) return await hit.json() as T;
+      } catch {}
+    }
+    throw netErr;
+  }
 }
 
 /** دانلود کامل زبان‌ها برای بازی آفلاین. onProgress(انجام‌شده، کل) */

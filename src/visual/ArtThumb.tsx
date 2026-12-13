@@ -6,7 +6,15 @@ import { FAMILY_PETS } from './animals';
 import { W, H } from './places';
 import { getContentBaseUrl } from '../../contentStore';
 
-const url = (p: string) => getContentBaseUrl() + 'data/art/' + p + '.webp';
+const url = (p: string) => {
+  const rel = getContentBaseUrl() + 'data/art/' + p + '.webp';
+  try {
+    if (typeof window !== 'undefined' && window.location?.href && !rel.startsWith('http')) {
+      return new URL(rel, window.location.href).href;
+    }
+  } catch {}
+  return rel;
+};
 const S = 120;
 
 function fit(w: number, h: number, box: number) {
@@ -103,7 +111,16 @@ export default function ArtThumb({ visual, art, className = '', title }: { visua
   }
   if (!body) return null;
   return (
-    <svg viewBox={viewBox} className={className} role="img" aria-label={title || ''} xmlns="http://www.w3.org/2000/svg">
+    <svg
+      viewBox={viewBox}
+      width={S}
+      height={S}
+      style={{ aspectRatio: '1 / 1' }}
+      className={className}
+      role="img"
+      aria-label={title || ''}
+      xmlns="http://www.w3.org/2000/svg"
+    >
       {visual.kind !== 'scene' && <rect width={S} height={S} rx={14} fill="#FBF0DC" />}
       {body}
     </svg>

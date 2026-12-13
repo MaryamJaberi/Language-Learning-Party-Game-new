@@ -133,14 +133,15 @@ export default function SentencePictures({ target, native, isRTL, language, kind
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" role="list" aria-label={txt(isRTL, '{0} تصویر', '{0} pictures', [counts[active!] || 0])}>
         {visible.filter((p) => p.cat === active).map((p) => (
           <div key={p.file} role="listitem" className="rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-1.5" data-testid={`sentence-pic-${p.cards[0]}`}>
-            <img
-              src={getContentBaseUrl() + 'data/card-images/' + p.file}
-              alt=""
-              loading="lazy"
-              decoding="async"
-              className="block w-full h-auto rounded-xl object-cover"
-              style={{ aspectRatio: p.ratio }}
-            />
+            <div className="w-full overflow-hidden rounded-xl bg-[var(--bg)]" style={{ aspectRatio: p.ratio }}>
+              <img
+                src={getContentBaseUrl() + 'data/card-images/' + p.file}
+                alt=""
+                loading="eager"
+                decoding="async"
+                className="block w-full h-full object-cover"
+              />
+            </div>
             {kind === 'dialogues' && p.dialogue ? (
               <div className="mt-1 space-y-0.5">
                 {p.dialogue.map((l, i) => {
