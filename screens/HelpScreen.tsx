@@ -5,6 +5,7 @@ import { TeamMascot } from '../components/Mascots';
 import { sound } from '../soundManager';
 import { 
   BookOpen, 
+  ArrowRight,
   Sparkles, 
   Zap, 
   ChevronUp, 
@@ -253,6 +254,10 @@ export const HelpScreen: React.FC<Props> = ({
       setActiveTab('adaptive');
     } else if (initialSection === 'training_wheels') {
       setActiveTab('training_wheels');
+    } else if (initialSection === 'rules') {
+      setActiveTab('rules');
+    } else if (initialSection === 'privacy') {
+      setActiveTab('privacy');
     }
     if (initialSection && scrollContainerRef.current) {
       const element = document.getElementById(`help-${initialSection}`);
@@ -281,21 +286,26 @@ export const HelpScreen: React.FC<Props> = ({
         }`}
       >
         <div className="p-3 bg-[var(--panel)] border-b border-[var(--line)] flex items-center justify-between text-[var(--ink)] shadow-xs">
-          <div className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-full bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shadow-xs">
-              <BookOpen size={18} />
-            </div>
-            <div>
-              <h2 className="text-base sm:text-lg font-black font-display leading-tight">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <button
+              type="button"
+              onClick={handleClose}
+              className="w-10 h-10 flex items-center justify-center bg-[var(--bg)] hover:bg-[var(--line)] text-[var(--ink)] border border-[var(--line)] rounded-full active:scale-95 transition-all cursor-pointer shrink-0"
+              aria-label={tx(isRTL, 'بازگشت', 'Back')}
+            >
+              <ArrowRight size={18} className={isRTL ? '' : 'rotate-180'} />
+            </button>
+            <div className="min-w-0">
+              <h2 className="text-base sm:text-lg font-black font-display leading-tight truncate">
                 {tx(isRTL, 'راهنمای بازی «دور»', 'Game Guide & Rules')}
               </h2>
-              <p className="text-[11px] text-[var(--mute)] font-medium">
+              <p className="text-[11px] text-[var(--mute)] font-medium truncate">
                 {tx(isRTL, 'معرفی بازی و ۴ سبک جذاب، قوانین و امتیازدهی', 'Game Introduction, 4 Modes & Rules')}
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-1.5 shrink-0">
             {/* Quick Language Switch Button */}
             {onLanguageChange && (
               <button
@@ -304,27 +314,18 @@ export const HelpScreen: React.FC<Props> = ({
                   sound.playClick();
                   setIsLangPickerOpen(true);
                 }}
-                className="h-9 px-2.5 flex items-center gap-1.5 rounded-full bg-[var(--bg)] hover:bg-[var(--line)]/40 border border-[var(--line)] text-xs font-bold text-[var(--ink)] active:scale-95 transition-all cursor-pointer"
+                className="h-10 px-3 flex items-center gap-1.5 rounded-full bg-[var(--bg)] hover:bg-[var(--line)]/40 border border-[var(--line)] text-xs font-bold text-[var(--ink)] active:scale-95 transition-all cursor-pointer"
                 title={tx(isRTL, 'تغییر زبان برنامه', 'Change App Language')}
               >
                 <FlagIcon language={language} size={16} />
                 <span className="text-[10px] font-extrabold hidden sm:inline">{currentLangInfo.nativeName.split(' ')[0]}</span>
               </button>
             )}
-
-            <button 
-              type="button"
-              onClick={handleClose} 
-              className="w-9 h-9 flex items-center justify-center bg-[var(--panel)] hover:bg-slate-100 dark:hover:bg-slate-800 text-[var(--ink)] border border-[var(--line)] font-bold rounded-full active:scale-95 shadow-xs transition-all cursor-pointer"
-              aria-label="Close"
-            >
-              ✕
-            </button>
           </div>
         </div>
 
-        {/* Tab Switcher */}
-        <div className="px-3 py-1.5 bg-[var(--bg)] border-b border-[var(--line)] flex items-center justify-center gap-1.5">
+        {/* Tab Switcher (mobile horizontal scroll safe) */}
+        <div className="px-3 py-1.5 bg-[var(--bg)] border-b border-[var(--line)] flex items-center gap-1.5 overflow-x-auto no-scrollbar">
           <button
             type="button"
             onClick={() => {

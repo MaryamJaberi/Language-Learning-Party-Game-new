@@ -74,7 +74,9 @@ export const ExitConfirmModal: React.FC<Props> = ({
 
   return (
     <div 
-      className="fixed inset-0 z-[110] flex items-center justify-center p-4 bg-black/70 backdrop-blur-xs animate-fade-in font-ui"
+      role="dialog"
+      aria-modal="true"
+      className="fixed inset-0 z-[110] flex items-center justify-center p-4 bg-[#0E1530]/65 backdrop-blur-sm animate-fade-in font-ui"
       dir={((isRTL ? 'rtl' : 'ltr'))}
       onClick={() => {
         sound.playClick();
@@ -92,11 +94,11 @@ export const ExitConfirmModal: React.FC<Props> = ({
             sound.playClick();
             onCancel();
           }}
-          className="absolute top-3.5 rtl:left-3.5 ltr:right-3.5 w-8 h-8 rounded-full bg-[var(--bg)] hover:bg-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center transition-colors cursor-pointer z-10"
+          className="absolute top-3 rtl:left-3 ltr:right-3 w-10 h-10 rounded-full bg-[var(--bg)] hover:bg-[var(--line)] border border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center transition-colors cursor-pointer z-10"
           title={tx(isRTL, 'ادامه بازی', 'Continue playing')}
           aria-label={tx(isRTL, 'بستن پنجره خروج', 'Close exit dialog')}
         >
-          <X size={16} />
+          <X size={18} />
         </button>
 
         <div className="w-12 h-12 rounded-2xl bg-[var(--lapis-soft)] border border-[var(--lapis)]/30 text-[var(--lapis)] flex items-center justify-center mx-auto shadow-xs">
@@ -140,16 +142,18 @@ export const ExitConfirmModal: React.FC<Props> = ({
             </button>
           )}
 
-          {/* Button 3: Return to Settings / Setup */}
-          <button
-            type="button"
-            onClick={handleGoSetup}
-            className="w-full py-2.5 px-3 rounded-xl bg-[var(--bg)] hover:bg-[var(--line)]/50 border border-[var(--line)] text-[var(--ink)] text-xs font-black shadow-2xs cursor-pointer active:scale-98 transition-all flex items-center justify-center gap-2"
-          >
-            <Sliders size={15} className="text-[var(--lapis)]" />
-            <span>{setupLabel || (tx(isRTL, 'برگشت به صفحه تنظیمات', 'Return to Game Settings'))}</span>
-            {setupLabel && isRTL && <span className="sr-only">برگشت به صفحه تنظیمات</span>}
-          </button>
+          {/* Button 3: Return to Settings / Setup (only shown when onExitSetup is provided) */}
+          {onExitSetup && (
+            <button
+              type="button"
+              onClick={handleGoSetup}
+              className="w-full py-2.5 px-3 rounded-xl bg-[var(--bg)] hover:bg-[var(--line)]/50 border border-[var(--line)] text-[var(--ink)] text-xs font-black shadow-2xs cursor-pointer active:scale-98 transition-all flex items-center justify-center gap-2"
+            >
+              <Sliders size={15} className="text-[var(--lapis)]" />
+              <span>{setupLabel || (tx(isRTL, 'برگشت به صفحه تنظیمات', 'Return to Game Settings'))}</span>
+              {setupLabel && isRTL && <span className="sr-only">برگشت به صفحه تنظیمات</span>}
+            </button>
+          )}
 
           {/* Button 4: Return to Home / Exit Game */}
           <button

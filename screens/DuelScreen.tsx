@@ -229,10 +229,20 @@ export const DuelScreen: React.FC<Props> = ({
 
   if (!currentCard) {
     return (
-      <div className="w-full h-full flex items-center justify-center p-4 text-center">
+      <div className="w-full h-full flex flex-col items-center justify-center gap-4 p-6 text-center font-ui" dir={isRTL ? 'rtl' : 'ltr'}>
         <p className="font-bold text-sm text-[var(--mute)]">
           {tx(isRTL, 'کارت‌های کافی برای این زبان یافت نشد.', 'No cards found.')}
         </p>
+        <button
+          type="button"
+          onClick={() => {
+            sound.playClick();
+            onExit();
+          }}
+          className="px-5 py-2.5 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] text-xs font-extrabold cursor-pointer shadow-xs active:scale-95 transition-all"
+        >
+          {t.backToMenu || (tx(isRTL, 'بازگشت به منو', 'Back to Menu'))}
+        </button>
       </div>
     );
   }
@@ -502,7 +512,7 @@ export const DuelScreen: React.FC<Props> = ({
                 type="button"
                 onClick={() => {
                   sound.playClick();
-                  setShowExitModal(true);
+                  onExit();
                 }}
                 className="w-full min-h-[44px] py-2.5 rounded-xl border border-[var(--line)] text-xs font-bold text-[var(--mute)] hover:text-[var(--ink)] cursor-pointer"
               >

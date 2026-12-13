@@ -174,7 +174,7 @@ export const LeitnerScreen: React.FC<Props> = ({
   // Keyboard navigation & audio hotkeys for Leitner flow state
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (reviewResult !== null || !currentDueItem) return;
+      if (showExitModal || showNotificationModal || reviewResult !== null || !currentDueItem) return;
       if (e.key === ' ' || e.code === 'Space') {
         e.preventDefault();
         sound.playClick();

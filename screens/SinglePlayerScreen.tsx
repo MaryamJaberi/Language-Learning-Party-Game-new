@@ -417,9 +417,9 @@ const SinglePlayerScreen: React.FC<Props> = ({
 
   }, [currentIndex, currentCard?.id, settings.displayMode, settings.hideOptionsByDefault]);
 
-  // Global Timed Match Session Countdown Timer
+  // Global Timed Match Session Countdown Timer (pauses cleanly when Pause or Tour modal is open)
   useEffect(() => {
-    if (!isTimedMatch) return;
+    if (!isTimedMatch || showExitConfirm || showTourModal) return;
     isFinishedRef.current = false;
 
     matchTimerRef.current = window.setInterval(() => {
@@ -440,7 +440,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
     return () => {
       if (matchTimerRef.current) clearInterval(matchTimerRef.current);
     };
-  }, [isTimedMatch]);
+  }, [isTimedMatch, showExitConfirm, showTourModal]);
 
   // Stopwatch timer for Fixed Card Count mode
   useEffect(() => {
@@ -673,13 +673,14 @@ const SinglePlayerScreen: React.FC<Props> = ({
   // Keyboard ergonomics for desktop / tablet flow state (1-4 choices, Space audio, S slow, H hint, Z zen)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
+      // Do not trigger game shortcuts while a modal is open
+      if (showExitConfirm || showTourModal || showMicPermissionModal) return;
+
       const activeEl = document.activeElement as HTMLElement | null;
       const isInput = activeEl?.tagName === 'INPUT' || activeEl?.tagName === 'TEXTAREA';
 
       if (isInput) {
-        if (e.key === 'Enter') {
-          handleCheckAnswer();
-        }
+        // Input's own onKeyDown handles Enter to prevent double-submit
         return;
       }
 

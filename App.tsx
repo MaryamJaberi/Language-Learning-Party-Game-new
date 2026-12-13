@@ -773,15 +773,13 @@ const App: React.FC = () => {
       duelSet.cefrLevel,
       duelRegularCards
     );
-    setDuelCards(cards.length > 0 ? cards : buildSessionCardPool({
-      ...settings,
-      nativeLanguage: effectiveNative,
-      targetLanguages: [duelSet.targetLanguage],
-      cefrLevel: duelSet.cefrLevel,
-      difficulty: 'all',
-      roundsCount: 3,
-      roundDuration: 60
-    }));
+    setDuelCards(cards.length > 0 ? cards : buildSessionCardPool(
+      [duelSet.targetLanguage],
+      settings.selectedCategories,
+      duelSet.cefrLevel,
+      effectiveNative,
+      'standard'
+    ));
     setCurrentScreen('DUEL_GAME');
   };
 
@@ -838,22 +836,20 @@ const App: React.FC = () => {
           hostDuelLevel,
           hostRegularCards
         );
-        const pool = cards.length > 0 ? cards : buildSessionCardPool({
-          ...settings,
-          targetLanguages: [targetLang],
-          nativeLanguage: effectiveNative,
-          cefrLevel: hostDuelLevel,
-          difficulty: 'all',
-          roundsCount: 3,
-          roundDuration: 60
-        });
+        const pool = cards.length > 0 ? cards : buildSessionCardPool(
+          [targetLang],
+          settings.selectedCategories,
+          hostDuelLevel,
+          effectiveNative,
+          'standard'
+        );
 
         const room = await createOnlineDuelRoom(
           settings.playerName || (tx(isRtlLang(settings.language), 'میزبان', 'Host')),
           '🕹️',
           targetLang,
           effectiveNative,
-          'A1',
+          hostDuelLevel,
           5,
           pool,
           true
@@ -889,13 +885,19 @@ const App: React.FC = () => {
     const handlePopState = () => {
       if (isSingleSetupOpen) { setIsSingleSetupOpen(false); return; }
       if (isDuelSetupOpen) { setIsDuelSetupOpen(false); return; }
+      if (isLeaderboardOpen) { setIsLeaderboardOpen(false); return; }
+      if (currentScreen === 'HELP') { closeHelp(); return; }
+      if (['GAME', 'SINGLE_PLAYER', 'DUEL_GAME', 'ONLINE_GAME', 'ONLINE_DUEL'].includes(currentScreen)) {
+        handleExitToHome();
+        return;
+      }
       if (currentScreen !== 'INTRO') {
         setCurrentScreen('INTRO');
       }
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
-  }, [currentScreen, isSingleSetupOpen, isDuelSetupOpen]);
+  }, [currentScreen, isSingleSetupOpen, isDuelSetupOpen, isLeaderboardOpen]);
 
   return (
     <main 
@@ -1088,6 +1090,7 @@ const App: React.FC = () => {
           roundTimer={roundTimer}
           setRoundTimer={setRoundTimer}
           currentCard={currentCard}
+          setCurrentCard={setCurrentCard}
           swapCooldown={swapCooldown}
           onGetNextWord={getNextWord}
           onResume={handleResume}
@@ -1217,6 +1220,10 @@ const App: React.FC = () => {
         onClose={() => setIsSingleSetupOpen(false)}
         onStart={handleStartSinglePlayer}
         onPracticeMistakes={handlePracticeMistakes}
+        onOpenLeitner={() => {
+          setIsSingleSetupOpen(false);
+          setCurrentScreen('LEITNER');
+        }}
       />
 
       <DuelSetupModal

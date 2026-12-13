@@ -231,7 +231,7 @@ const IntroScreen: React.FC<Props> = ({
       
       {/* Top Bar: Material 3 Top App Bar (44x44dp Touch Targets, Symmetrical Spacing) */}
       <div className="w-full max-w-sm sm:max-w-md flex items-center justify-between px-1 mb-3 shrink-0 gap-3">
-        {/* Language button: Flag icon (M3 Outlined/Tonal Circular Action) */}
+        {/* Language button: Flag icon (Unified Circular Action) */}
         <button
           id="header-language-btn"
           data-testid="header-language-btn"
@@ -240,32 +240,29 @@ const IntroScreen: React.FC<Props> = ({
             sound.playClick();
             setIsLanguageModalOpen(true);
           }}
-          className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full border border-[var(--line)] shadow-xs text-xs font-bold text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
+          className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] rounded-full border border-[var(--line)] shadow-xs text-xs font-bold text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
           title={`${t.changeLanguage} (${currentLangInfo.nativeName || currentLangInfo.name})`}
           aria-label={t.changeLanguage || (tx(isRTL, 'تغییر زبان', 'Change Language'))}
         >
           <FlagIcon language={language} size={22} />
         </button>
 
-        {/* Top Controls: Sound, Help & Profile (Consistent 44x44dp M3 Action Group) */}
+        {/* Top Controls: Sound, Help, AI Coach, Map & Profile (Unified 44x44dp Circular Chrome) */}
         <div className="flex items-center gap-2">
           {/* Sound Mute / Unmute Button */}
-          <SoundHeaderButton variant="icon-only" language={language} className="w-11 h-11 p-0 justify-center rounded-full border border-[var(--line)] bg-[var(--panel)] hover:bg-slate-100 dark:hover:bg-slate-800 shadow-xs active:scale-95 transition-all" />
+          <SoundHeaderButton variant="icon-only" language={language} className="w-11 h-11 p-0 justify-center rounded-full border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] shadow-xs active:scale-95 transition-all" />
 
           {/* Help / Guide button */}
           <button
             id="header-guide-btn"
             onClick={handleOpenHelpWithNudge}
             aria-label={t.guide || (tx(isRTL, 'راهنما', 'Guide'))}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-slate-100 dark:hover:bg-slate-800 text-[var(--ink)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
+            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--ink)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
             title={t.gameRules || (tx(isRTL, 'راهنمای بازی', 'Game Rules'))}
           >
-            <BookOpen size={20} className={!hasSeenGuideNudge ? 'text-[var(--lapis)] animate-pulse' : ''} />
+            <BookOpen size={20} className={!hasSeenGuideNudge ? 'text-[var(--lapis)]' : ''} />
             {!hasSeenGuideNudge && (
-              <span className="absolute -top-0.5 -right-0.5 w-3 h-3 rounded-full bg-[var(--saffron)] border-2 border-[var(--panel)] shadow-xs animate-ping" />
-            )}
-            {!hasSeenGuideNudge && (
-              <span className="absolute -top-0.5 -right-0.5 w-3 h-3 rounded-full bg-[var(--saffron)] border-2 border-[var(--panel)] shadow-xs" />
+              <span className="absolute -top-0.5 -end-0.5 w-2.5 h-2.5 rounded-full bg-[var(--saffron)] border-2 border-[var(--panel)]" />
             )}
           </button>
 
@@ -277,11 +274,10 @@ const IntroScreen: React.FC<Props> = ({
               setIsAICoachOpen(true);
             }}
             aria-label={tx(isRTL, 'مربی و داور هوشمند دور (Gemini AI)', 'Turn AI Coach & Game Referee (Gemini AI)')}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-slate-100 dark:hover:bg-slate-800 text-amber-500 border border-amber-400/40 rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
+            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--saffron)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
             title={tx(isRTL, 'مربی هوشمند و داور بازی دور (Gemini AI)', 'Turn AI Coach & Game Referee (Gemini AI)')}
           >
-            <Bot size={20} className="text-amber-500" />
-            <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-amber-400" />
+            <Bot size={20} className="text-[var(--saffron)]" />
           </button>
 
           {/* Public Nearby Meetups Map (Open to all users) */}
@@ -292,7 +288,7 @@ const IntroScreen: React.FC<Props> = ({
               setIsAdminMeetupMapOpen(true);
             }}
             aria-label={tx(isRTL, 'نقشه دورهمی‌های اطراف (Google Maps)', 'Nearby Meetups Map (Google Maps)')}
-            className="w-11 h-11 flex items-center justify-center bg-teal-500/15 hover:bg-teal-500/25 text-[var(--turq)] border border-[var(--turq)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
+            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--turq)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
             title={tx(isRTL, 'دورهمی‌های حضوری اطراف روی نقشه', 'Find Nearby In-Person Meetups')}
           >
             <MapPin size={20} className="text-[var(--turq)]" />
@@ -303,7 +299,7 @@ const IntroScreen: React.FC<Props> = ({
             id="header-profile-btn"
             onClick={handleHistoryClick}
             aria-label={t.userProfileTitle || (tx(isRTL, 'پروفایل کاربری', 'User Profile'))}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-slate-100 dark:hover:bg-slate-800 text-[var(--ink)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
+            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--ink)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
             title={t.userProfileTitle || (tx(isRTL, 'پروفایل کاربری', 'User Profile'))}
           >
             {user?.photoURL ? (
@@ -313,20 +309,20 @@ const IntroScreen: React.FC<Props> = ({
             )}
             {/* Small status dot if logged in */}
             {user && (
-              <span className="absolute top-1 right-1 w-2.5 h-2.5 rounded-full bg-emerald-500 border-2 border-[var(--panel)]" />
+              <span className="absolute top-1 end-1 w-2.5 h-2.5 rounded-full bg-emerald-500 border-2 border-[var(--panel)]" />
             )}
           </button>
         </div>
       </div>
 
-      {/* Friendly, Non-intrusive Animated Guide Invitation Nudge */}
+      {/* Friendly, Calm Guide Invitation Nudge */}
       {!hasSeenGuideNudge && (
         <div 
           onClick={handleOpenHelpWithNudge}
-          className="w-full max-w-sm sm:max-w-md mx-auto mb-2.5 p-2.5 rounded-2xl bg-gradient-to-r from-[var(--lapis-soft)] via-[var(--panel)] to-[var(--lapis-soft)] border border-[var(--lapis)]/40 hover:border-[var(--lapis)] shadow-xs flex items-center justify-between gap-2.5 cursor-pointer transition-all active:scale-[0.98] group animate-fade-in"
+          className="w-full max-w-sm sm:max-w-md mx-auto mb-2.5 p-2.5 rounded-2xl bg-[var(--panel)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs flex items-center justify-between gap-2.5 cursor-pointer transition-all active:scale-[0.98] group animate-fade-in"
         >
           <div className="flex items-center gap-2.5 min-w-0 text-start">
-            <div className="w-8 h-8 rounded-xl bg-[var(--lapis)] text-white flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform animate-bounce">
+            <div className="w-8 h-8 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0">
               <BookOpen size={16} />
             </div>
             <div className="min-w-0">
@@ -452,14 +448,15 @@ const IntroScreen: React.FC<Props> = ({
           role="button"
           tabIndex={0}
           aria-label={t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playStartGame(); onNext(); } }}
           onClick={() => {
             sound.playStartGame();
             onNext();
           }}
-          className="group relative w-full min-h-[64px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
+          className="group relative w-full min-h-[66px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-xs">
+            <div className="w-11 h-11 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
               <Users size={22} />
             </div>
             <span className="text-base sm:text-lg font-black text-[var(--ink)] leading-tight truncate">
@@ -478,14 +475,15 @@ const IntroScreen: React.FC<Props> = ({
           role="button"
           tabIndex={0}
           aria-label={t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenDuel?.(); } }}
           onClick={() => {
             sound.playClick();
             onOpenDuel?.();
           }}
-          className="group relative w-full min-h-[64px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-rose-400 dark:hover:border-rose-600 shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
+          className="group relative w-full min-h-[66px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--vermilion)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-xl bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-xs">
+            <div className="w-11 h-11 rounded-xl bg-[var(--vermilion-soft)] text-[var(--vermilion)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
               <Swords size={22} />
             </div>
             <span className="text-base sm:text-lg font-black text-[var(--ink)] leading-tight truncate">
@@ -493,7 +491,7 @@ const IntroScreen: React.FC<Props> = ({
             </span>
           </div>
 
-          <div className="text-[var(--mute)] group-hover:text-rose-500 transition-colors flex items-center justify-center shrink-0">
+          <div className="text-[var(--mute)] group-hover:text-[var(--vermilion)] transition-colors flex items-center justify-center shrink-0">
             {isRTL ? <ChevronLeft size={20} /> : <ChevronRight size={20} />}
           </div>
         </div>
@@ -504,14 +502,15 @@ const IntroScreen: React.FC<Props> = ({
           role="button"
           tabIndex={0}
           aria-label={t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenSinglePlayer(); } }}
           onClick={() => {
             sound.playClick();
             onOpenSinglePlayer();
           }}
-          className="group relative w-full min-h-[64px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--turq)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
+          className="group relative w-full min-h-[66px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--turq)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-xl bg-teal-50 dark:bg-teal-950/40 text-[var(--turq)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-xs">
+            <div className="w-11 h-11 rounded-xl bg-[var(--turq-soft)] text-[var(--turq)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
               <GraduationCap size={22} />
             </div>
             <span className="text-base sm:text-lg font-black text-[var(--ink)] leading-tight truncate">
@@ -533,11 +532,11 @@ const IntroScreen: React.FC<Props> = ({
               sound.playClick();
               onOpenDictionary();
             }}
-            className="group w-full min-h-[52px] px-3.5 py-2.5 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-dashed border-[var(--line)] hover:border-[var(--lapis)] transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
+            className="group w-full min-h-[60px] px-3.5 py-3 rounded-2xl bg-[var(--panel)]/85 hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
           >
             <span className="flex items-center gap-3 min-w-0">
-              <span className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0">
-                <BookOpenText size={18} />
+              <span className="w-10 h-10 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0">
+                <BookOpenText size={19} />
               </span>
               <span className="min-w-0">
                 <span className="block text-sm font-black text-[var(--ink)] leading-tight truncate">{tx(isRTL, 'دیکشنری تصویری', 'Picture dictionary')}</span>

@@ -103,23 +103,25 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
   return (
     <>
     <div 
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 bg-black/60 backdrop-blur-xs animate-fade-in font-ui"
+      role="dialog"
+      aria-modal="true"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#0E1530]/65 backdrop-blur-sm animate-fade-in font-ui"
       dir={((isRTL ? 'rtl' : 'ltr'))}
       onClick={onClose}
     >
       <div 
-        className="w-full max-w-sm max-h-[92dvh] flex flex-col bg-[var(--panel)] border border-[var(--line)] rounded-[24px] shadow-2xl overflow-hidden text-[var(--ink)]"
+        className="w-full max-w-md max-h-[92dvh] flex flex-col bg-[var(--panel)] border border-[var(--line)] rounded-[24px] shadow-2xl overflow-hidden text-[var(--ink)]"
         onClick={e => e.stopPropagation()}
       >
-        {/* Header */}
-        <div className="bg-[var(--bg)] p-3 text-[var(--ink)] flex items-center justify-between border-b border-[var(--line)] shrink-0">
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-[12px] bg-[var(--lapis)] text-white flex items-center justify-center shadow-xs">
-              <Sparkles size={16} />
+        {/* Unified Modal Header */}
+        <div className="bg-[var(--panel)] px-4 py-3 text-[var(--ink)] flex items-center justify-between border-b border-[var(--line)] shrink-0">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0">
+              <Sparkles size={18} />
             </div>
-            <div>
-              <h2 className="text-sm font-extrabold tracking-tight font-display">{t.singlePlayer}</h2>
-              <p className="text-[10px] text-[var(--mute)] font-bold">{tx(isRTL, 'فلش‌کارت انفرادی و چالش گفتار', 'Flashcard & Voice Challenge')}</p>
+            <div className="min-w-0">
+              <h2 className="text-sm sm:text-base font-black tracking-tight font-display truncate">{t.singlePlayer}</h2>
+              <p className="text-[11px] text-[var(--mute)] font-medium truncate">{tx(isRTL, 'فلش‌کارت انفرادی و چالش گفتار', 'Flashcard & Voice Challenge')}</p>
             </div>
           </div>
           <button 
@@ -128,11 +130,11 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
               sound.playClick();
               onClose();
             }}
-            className="w-8 h-8 rounded-full bg-[var(--panel)] hover:bg-[var(--bg)] text-[var(--ink)] border border-[var(--line)] flex items-center justify-center transition-all cursor-pointer"
+            className="w-10 h-10 rounded-full bg-[var(--bg)] hover:bg-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] border border-[var(--line)] flex items-center justify-center transition-all cursor-pointer shrink-0"
             aria-label={t.close || (tx(isRTL, 'بستن', 'Close'))}
             title={t.close || (tx(isRTL, 'بستن', 'Close'))}
           >
-            <X size={16} />
+            <X size={18} />
           </button>
         </div>
 

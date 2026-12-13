@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lalezar&family=Rubik:wght@400;500;700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 
 :root {
   --bg: #EEF3FA;
@@ -10,11 +10,19 @@
   --lapis-soft: #E3EAFB;
   --turq: #12B5A4;
   --teal: #12B5A4;
+  --turq-soft: rgba(18, 181, 164, 0.12);
   --vermilion: #E0533C;
   --danger: #E0533C;
+  --vermilion-soft: rgba(224, 83, 60, 0.12);
   --saffron: #F5B52E;
+  --saffron-soft: rgba(245, 181, 46, 0.16);
+  --success: #10B981;
+  --success-soft: rgba(16, 185, 129, 0.14);
   --on-saffron: #15204A;
   --on-lapis: #ffffff;
+  --font-ui: 'Vazirmatn', 'Rubik', system-ui, -apple-system, sans-serif;
+  --shadow-sm: 0 1px 3px rgba(21, 32, 74, 0.08);
+  --shadow: 0 8px 24px rgba(21, 32, 74, 0.12);
   box-sizing: border-box;
 }
 
@@ -25,14 +33,22 @@
     --ink: #EAF0FF;
     --mute: #93A0C8;
     --line: #27346A;
-    --lapis: #5B7CF0;
+    --lapis: #4B6CEB;
     --lapis-soft: #22306A;
     --turq: #12B5A4;
     --teal: #12B5A4;
+    --turq-soft: rgba(18, 181, 164, 0.18);
     --vermilion: #E0533C;
     --danger: #E0533C;
+    --vermilion-soft: rgba(224, 83, 60, 0.18);
+    --saffron: #F5B52E;
+    --saffron-soft: rgba(245, 181, 46, 0.2);
+    --success: #34D399;
+    --success-soft: rgba(52, 211, 153, 0.18);
     --on-saffron: #15204A;
-    --on-lapis: #0E1530;
+    --on-lapis: #ffffff;
+    --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.3);
+    --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
   }
 }
 
@@ -42,14 +58,62 @@
   --ink: #EAF0FF;
   --mute: #93A0C8;
   --line: #27346A;
-  --lapis: #5B7CF0;
+  --lapis: #4B6CEB;
   --lapis-soft: #22306A;
   --turq: #12B5A4;
   --teal: #12B5A4;
+  --turq-soft: rgba(18, 181, 164, 0.18);
   --vermilion: #E0533C;
   --danger: #E0533C;
+  --vermilion-soft: rgba(224, 83, 60, 0.18);
+  --saffron: #F5B52E;
+  --saffron-soft: rgba(245, 181, 46, 0.2);
+  --success: #34D399;
+  --success-soft: rgba(52, 211, 153, 0.18);
   --on-saffron: #15204A;
-  --on-lapis: #0E1530;
+  --on-lapis: #ffffff;
+  --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.3);
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* Prevent Tailwind tracking-* utilities from breaking connected Persian/Arabic letters in RTL */
+[dir="rtl"] *:not([dir="ltr"]):not(.font-mono) {
+  letter-spacing: 0 !important;
+}
+
+/* Unified gameplay topbar & semantic adaptive badges */
+.game-topbar {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 8px 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.badge-review {
+  background: var(--success-soft);
+  border-color: rgba(16, 185, 129, 0.4);
+  color: #047857;
+}
+:root[data-theme="dark"] .badge-review { color: #6EE7B7; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .badge-review { color: #6EE7B7; }
+}
+
+.badge-challenge {
+  background: var(--saffron-soft);
+  border-color: rgba(245, 181, 46, 0.5);
+  color: #B45309;
+}
+:root[data-theme="dark"] .badge-challenge { color: #FCD34D; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .badge-challenge { color: #FCD34D; }
+}
+
+.badge-balanced {
+  background: var(--lapis-soft);
+  border-color: rgba(35, 71, 197, 0.3);
+  color: var(--lapis);
 }
 
 /* User design system components - Google Material Design 3 (m3.material.io) */

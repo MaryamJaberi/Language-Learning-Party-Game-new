@@ -1120,7 +1120,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
             <span className="text-[9.5px] leading-tight truncate max-w-[95%] opacity-90">{tx(isRTL, 'همه', 'All')}</span>
           </button>
           {CEFR_LEVELS.map(level => {
-            const isSelected = currentCefr === level.id;
+            const isSelected = settings.cefrLevel !== 'all' && currentCefr === level.id;
             const levelName = getCefrText(level.name, settings.language) || level.id;
             return (
               <button
