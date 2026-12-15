@@ -43719,15 +43719,17 @@
   "en": "Is there a flat to rent?",
   "character": "sofia",
   "file": "c_is_there_a_flat_to_rent.webp",
-  "prompt": "Card illustration for the phrase \"Is there a flat to rent?\". Setting: in a cozy family living room. Sofia is pointing towards Leila. Leila looks thoughtful and unsure. Sofia is the one saying \"Is there a flat to rent?\" to Leila. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Is there a flat to rent?\". What a learner must understand from the picture alone: a young man at an estate agent's office asks if there is a flat to rent, and the agent shows him one. The moment: In a small estate agent's office with a window full of pinned photos of houses and flats, a desk and a key cabinet on the wall: Adam stands at the desk with a backpack, leaning forward hopefully; Zara, a grown-up woman as tall as Adam in a smart blazer, sits behind the desk and holds up a single key on a key ring in one hand while turning her laptop screen towards him with the other, showing a photo of a small bright flat with a balcony and plants. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: estate agent's window with pinned photos of houses and flats, key cabinet on the wall, Adam with a backpack leaning forward hopefully, Zara in a blazer holding up one key, laptop screen with a photo of a small bright flat with a balcony. The detail that makes it stick: the single key Zara holds up next to the photo of the small flat on her laptop. Two people talk: the first person says \"Is there a flat to rent?\" and the second person answers \"Yes, a small one near the park.\". Show the answer through action and objects, never as words: Zara holds up one key and turns her laptop to show a small bright flat with a balcony. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, prices, numbers, for rent signs with letters. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Sofia is talking. Leila looks thoughtful and unsure. Sofia is the one saying \"Is there a flat to rent?\" to Leila.",
   "cast": [
-   "sofia",
-   "leila"
+   "adam",
+   "zara"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1749,
@@ -48167,15 +48169,17 @@
   "type": "question",
   "en": "Can I get a refund?",
   "character": "rosa",
-  "file": "c_can_i_get_a_refund.webp",
+  "file": "c_id_like_to_return_this.webp",
   "prompt": "Card illustration for the phrase \"Can I get a refund?\". Setting: in a small grocery shop. Luca is smiling. A cashier looks thoughtful and unsure. Luca is the one saying \"Can I get a refund?\" to a cashier. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Luca is smiling. A cashier looks thoughtful and unsure. Luca is the one saying \"Can I get a refund?\" to a cashier.",
   "cast": [
    "luca"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_id_like_to_return_this",
+  "skipReason": "in conversation card c_id_like_to_return_this"
  },
  {
   "order": 1935,
@@ -48838,14 +48842,17 @@
   "en": "I'd like to return this",
   "character": "eva",
   "file": "c_id_like_to_return_this.webp",
-  "prompt": "Card illustration for the phrase \"I'd like to return this\". Setting: in a small grocery shop. Sam is talking. A cashier is listening. Sam is the one saying \"I'd like to return this\" to a cashier. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (I'd like to return this. / Oh! It's too small. / Can I get a refund?). What a learner must understand from the picture alone: a customer returns a shirt that is far too small and asks for her money back. The moment: At the counter of a clothes shop with racks of clothes, folded jumpers on shelves and a till: Leila holds up a bright shirt against herself that is clearly far too small, with the receipt and the shop bag in her other hand, making a funny disappointed face; Omid the shop assistant behind the counter looks at the tiny shirt with raised eyebrows and a sympathetic smile, reaching out to take the receipt. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: clothes shop with racks and shelves of folded jumpers, counter with a till, Leila holding up a shirt that is far too small, receipt and shop bag in Leila's hand, Omid the assistant with raised eyebrows reaching for the receipt. The detail that makes it stick: the tiny shirt held up against Leila that is clearly far too small. A short conversation in 3 lines, in this order: Leila says \"I'd like to return this.\"; Omid says \"Oh! It's too small.\"; Leila says \"Can I get a refund?\". Show what every line means through action and objects, never as words: Leila holds the tiny shirt against herself and offers the receipt; Omid raises his eyebrows at the shirt and reaches for the receipt. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, prices, numbers on the receipt, brand logos. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Sam is talking. A cashier is listening. Sam is the one saying \"I'd like to return this\" to a cashier.",
   "cast": [
-   "sam"
+   "leila",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1964,
@@ -49962,15 +49969,17 @@
   "en": "Sorry, I just saw this",
   "character": "omid",
   "file": "c_sorry_i_just_saw_this.webp",
-  "prompt": "Card illustration for the phrase \"Sorry, I just saw this\". Setting: in a cozy family living room. Leila looks sad. Sam is listening. Leila is the one saying \"Sorry, I just saw this\" to Sam. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Sorry, I just saw this\". What a learner must understand from the picture alone: a student only now sees her friend's many messages, and the friend is already at the door with cinema tickets. The moment: In a messy student room with a bed, headphones and a desk with a laptop: Nika, still in her pyjamas with headphones round her neck, holds up her phone with a guilty face, the screen full of many unread message bubbles and a little red dot; at the open door, Rona, a teenage girl in a jacket, stands with her hand on her hip holding two cinema tickets and pointing at her wristwatch, half annoyed and half laughing. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: messy student room with bed, desk and laptop, Nika in pyjamas holding up her phone with many unread message bubbles, red notification dot on the phone, Rona at the door holding two cinema tickets, Rona pointing at her wristwatch. The detail that makes it stick: the phone screen full of unread message bubbles Nika holds up guiltily. Two people talk: the first person says \"Sorry, I just saw this\" and the second person answers \"Hurry! The film starts soon.\". Show the answer through action and objects, never as words: Rona at the door holds up two cinema tickets and taps her wristwatch. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, readable messages, numbers, film title. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Leila looks sad. Sam is listening. Leila is the one saying \"Sorry, I just saw this\" to Sam.",
   "cast": [
-   "leila",
-   "sam"
+   "nika",
+   "rona"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2009,

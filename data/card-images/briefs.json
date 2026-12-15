@@ -27842,5 +27842,149 @@
    "ja": "電話に出て。会議には私が行くよ。",
    "ko": "전화 받아. 회의는 내가 갈게."
   }
+ },
+ "c_is_there_a_flat_to_rent": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a young man at an estate agent's office asks if there is a flat to rent, and the agent shows him one",
+  "moment": "In a small estate agent's office with a window full of pinned photos of houses and flats, a desk and a key cabinet on the wall: Adam stands at the desk with a backpack, leaning forward hopefully; Zara, a grown-up woman as tall as Adam in a smart blazer, sits behind the desk and holds up a single key on a key ring in one hand while turning her laptop screen towards him with the other, showing a photo of a small bright flat with a balcony and plants",
+  "show": [
+   "estate agent's window with pinned photos of houses and flats",
+   "key cabinet on the wall",
+   "Adam with a backpack leaning forward hopefully",
+   "Zara in a blazer holding up one key",
+   "laptop screen with a photo of a small bright flat with a balcony"
+  ],
+  "hook": "the single key Zara holds up next to the photo of the small flat on her laptop",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers",
+   "for rent signs with letters"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Yes, a small one near the park.",
+  "reply_show": "Zara holds up one key and turns her laptop to show a small bright flat with a balcony",
+  "reply_tr": {
+   "nl": "Ja, een klein appartement bij het park.",
+   "de": "Ja, eine kleine Wohnung am Park.",
+   "fr": "Oui, un petit près du parc.",
+   "es": "Sí, uno pequeño cerca del parque.",
+   "it": "Sì, uno piccolo vicino al parco.",
+   "pt": "Sim, um pequeno perto do parque.",
+   "tr": "Evet, parkın yakınında küçük bir tane var.",
+   "pl": "Tak, małe mieszkanie przy parku.",
+   "uk": "Так, невелика біля парку.",
+   "ar": "نعم، شقة صغيرة قرب الحديقة.",
+   "fa": "بله، یه آپارتمان کوچیک نزدیک پارک.",
+   "hi": "हाँ, पार्क के पास एक छोटा फ़्लैट है।",
+   "zh": "有，公园附近有一套小的。",
+   "ja": "はい、公園の近くに小さい部屋があります。",
+   "ko": "네, 공원 근처에 작은 집이 하나 있어요."
+  }
+ },
+ "c_sorry_i_just_saw_this": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a student only now sees her friend's many messages, and the friend is already at the door with cinema tickets",
+  "moment": "In a messy student room with a bed, headphones and a desk with a laptop: Nika, still in her pyjamas with headphones round her neck, holds up her phone with a guilty face, the screen full of many unread message bubbles and a little red dot; at the open door, Rona, a teenage girl in a jacket, stands with her hand on her hip holding two cinema tickets and pointing at her wristwatch, half annoyed and half laughing",
+  "show": [
+   "messy student room with bed, desk and laptop",
+   "Nika in pyjamas holding up her phone with many unread message bubbles",
+   "red notification dot on the phone",
+   "Rona at the door holding two cinema tickets",
+   "Rona pointing at her wristwatch"
+  ],
+  "hook": "the phone screen full of unread message bubbles Nika holds up guiltily",
+  "avoid": [
+   "text",
+   "readable messages",
+   "numbers",
+   "film title"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ],
+  "reply": "Hurry! The film starts soon.",
+  "reply_show": "Rona at the door holds up two cinema tickets and taps her wristwatch",
+  "reply_tr": {
+   "nl": "Schiet op! De film begint zo.",
+   "de": "Beeil dich! Der Film fängt gleich an.",
+   "fr": "Dépêche-toi ! Le film commence bientôt.",
+   "es": "¡Date prisa! La película empieza pronto.",
+   "it": "Sbrigati! Il film inizia tra poco.",
+   "pt": "Despacha-te! O filme começa daqui a pouco.",
+   "tr": "Acele et! Film birazdan başlıyor.",
+   "pl": "Pospiesz się! Film zaraz się zaczyna.",
+   "uk": "Швидше! Фільм скоро почнеться.",
+   "ar": "أسرعي! الفيلم سيبدأ قريبًا.",
+   "fa": "عجله کن! فیلم الان شروع می‌شه.",
+   "hi": "जल्दी करो! फ़िल्म जल्दी शुरू होने वाली है।",
+   "zh": "快点！电影马上开始了。",
+   "ja": "急いで！映画もうすぐ始まるよ。",
+   "ko": "서둘러! 영화 곧 시작해."
+  }
+ },
+ "c_id_like_to_return_this": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a customer returns a shirt that is far too small and asks for her money back",
+  "moment": "At the counter of a clothes shop with racks of clothes, folded jumpers on shelves and a till: Leila holds up a bright shirt against herself that is clearly far too small, with the receipt and the shop bag in her other hand, making a funny disappointed face; Omid the shop assistant behind the counter looks at the tiny shirt with raised eyebrows and a sympathetic smile, reaching out to take the receipt",
+  "show": [
+   "clothes shop with racks and shelves of folded jumpers",
+   "counter with a till",
+   "Leila holding up a shirt that is far too small",
+   "receipt and shop bag in Leila's hand",
+   "Omid the assistant with raised eyebrows reaching for the receipt"
+  ],
+  "hook": "the tiny shirt held up against Leila that is clearly far too small",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers on the receipt",
+   "brand logos"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "I'd like to return this.",
+    "id": "c_id_like_to_return_this"
+   },
+   {
+    "by": "omid",
+    "text": "Oh! It's too small.",
+    "tr": {
+     "nl": "O! Hij is te klein.",
+     "de": "Oh! Es ist zu klein.",
+     "fr": "Oh ! Elle est trop petite.",
+     "es": "¡Oh! Es demasiado pequeña.",
+     "it": "Oh! È troppo piccola.",
+     "pt": "Oh! É demasiado pequena.",
+     "tr": "Aa! Çok küçük.",
+     "pl": "Och! Jest za mała.",
+     "uk": "О! Вона замала.",
+     "ar": "أوه! إنه صغير جدًا.",
+     "fa": "اوه! خیلی کوچیکه.",
+     "hi": "अरे! यह बहुत छोटी है।",
+     "zh": "哦！太小了。",
+     "ja": "あら！小さすぎますね。",
+     "ko": "아! 너무 작네요."
+    }
+   },
+   {
+    "by": "leila",
+    "text": "Can I get a refund?",
+    "id": "c_can_i_get_a_refund"
+   }
+  ],
+  "reply_show": "Leila holds the tiny shirt against herself and offers the receipt; Omid raises his eyebrows at the shirt and reaches for the receipt"
  }
 }
