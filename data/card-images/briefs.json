@@ -27430,5 +27430,134 @@
    "ja": "いいなあ！写真送ってね。",
    "ko": "좋겠다! 사진 보내 줘."
   }
+ },
+ "c_by_the_time_we_arrived_the_film_had_started": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "two friends arrive late at the cinema and the film is already playing",
+  "moment": "In a dark cinema hall with rows of red seats full of audience silhouettes, the big screen already bright with a film scene of a car chase: Nika and Adam creep in through the side door in their coats, bent low, holding a big tub of popcorn and two drinks; Adam whispers and points at the bright screen with a guilty face; Nika puts a finger to her lips and points at two empty seats in the back row",
+  "show": [
+   "dark cinema hall with rows of red seats and audience silhouettes",
+   "bright big screen already showing a car chase",
+   "Nika and Adam creeping in bent low with coats on",
+   "popcorn tub and two drinks",
+   "Nika with a finger to her lips pointing at two empty back-row seats"
+  ],
+  "hook": "the film already bright on the screen while they are still sneaking in with coats on",
+  "avoid": [
+   "text",
+   "exit sign letters",
+   "subtitles",
+   "numbers on seats"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Shh! Let's sit at the back.",
+  "reply_show": "Nika puts a finger to her lips and points at two empty seats in the back row",
+  "reply_tr": {
+   "nl": "Sst! Laten we achteraan gaan zitten.",
+   "de": "Psst! Setzen wir uns nach hinten.",
+   "fr": "Chut ! Asseyons-nous au fond.",
+   "es": "¡Shh! Sentémonos atrás.",
+   "it": "Ssh! Sediamoci in fondo.",
+   "pt": "Chiu! Vamos sentar-nos lá atrás.",
+   "tr": "Şşt! Arkaya oturalım.",
+   "pl": "Ciii! Usiądźmy z tyłu.",
+   "uk": "Тсс! Сядьмо ззаду.",
+   "ar": "صه! لنجلس في الخلف.",
+   "fa": "هیس! بیا عقب بشینیم.",
+   "hi": "श्श! चलो पीछे बैठते हैं।",
+   "zh": "嘘！我们坐后面吧。",
+   "ja": "しーっ！後ろに座ろう。",
+   "ko": "쉿! 뒤에 앉자."
+  }
+ },
+ "c_weve_known_each_other_since_secondary_school": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "two old friends at a school reunion find their class photo from when they were teenagers",
+  "moment": "In a school corridor with lockers, a noticeboard and framed class photos on the wall, during a reunion with balloons: Leila and Zara, two grown-up women, stand arm in arm and laugh, and Leila points at one framed class photo that shows two teenage girls in school uniforms standing arm in arm in exactly the same way; Zara wipes a happy tear and puts her hand on her heart",
+  "show": [
+   "school corridor with lockers and a noticeboard",
+   "framed class photos on the wall",
+   "balloons for a reunion",
+   "Leila and Zara arm in arm, laughing",
+   "class photo with two teenage girls arm in arm the same way"
+  ],
+  "hook": "the old class photo of the two teenage girls standing arm in arm exactly like the women now",
+  "avoid": [
+   "text",
+   "year numbers",
+   "name labels",
+   "children running around"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "And we're still best friends!",
+  "reply_show": "Zara hugs Leila's arm, puts her hand on her heart and wipes a happy tear",
+  "reply_tr": {
+   "nl": "En we zijn nog steeds beste vriendinnen!",
+   "de": "Und wir sind immer noch beste Freundinnen!",
+   "fr": "Et on est toujours meilleures amies !",
+   "es": "¡Y seguimos siendo mejores amigas!",
+   "it": "E siamo ancora migliori amiche!",
+   "pt": "E ainda somos melhores amigas!",
+   "tr": "Ve hâlâ en iyi arkadaşız!",
+   "pl": "I wciąż jesteśmy najlepszymi przyjaciółkami!",
+   "uk": "І ми досі найкращі подруги!",
+   "ar": "وما زلنا أعز صديقتين!",
+   "fa": "و هنوز بهترین دوستای همیم!",
+   "hi": "और हम आज भी सबसे अच्छी सहेलियाँ हैं!",
+   "zh": "我们现在还是最好的朋友！",
+   "ja": "今でも親友だよね！",
+   "ko": "우리 아직도 제일 친한 친구야!"
+  }
+ },
+ "c_the_kitchen_closes_in_half_an_hour": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a waiter warns late guests that the kitchen will close soon, so they order quickly",
+  "moment": "In a cosy restaurant late in the evening, with most tables already cleared and chairs turned up on some tables, and an open kitchen behind where a cook is wiping the counter: Sam and Leila sit down at a table with their coats still on; Omid the waiter in a black apron stands by them and points back at the kitchen with a friendly but hurried face; Sam quickly points at a dish on the open menu",
+  "show": [
+   "restaurant with cleared tables and chairs turned up",
+   "open kitchen with a cook wiping the counter",
+   "Sam and Leila sitting with coats on",
+   "Omid the waiter in a black apron pointing at the kitchen",
+   "Sam pointing quickly at a dish on the menu"
+  ],
+  "hook": "chairs turned up on the empty tables and the cook already wiping the kitchen counter",
+  "avoid": [
+   "text",
+   "clock numbers",
+   "writing on the menu",
+   "prices"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ],
+  "reply": "Then we'll order now, please.",
+  "reply_show": "Sam quickly points at a dish on the open menu while Omid waits with his notepad",
+  "reply_tr": {
+   "nl": "Dan bestellen we nu, graag.",
+   "de": "Dann bestellen wir jetzt, bitte.",
+   "fr": "Alors on commande tout de suite, s'il vous plaît.",
+   "es": "Entonces pedimos ya, por favor.",
+   "it": "Allora ordiniamo subito, per favore.",
+   "pt": "Então pedimos já, por favor.",
+   "tr": "O zaman şimdi sipariş verelim, lütfen.",
+   "pl": "To zamówimy od razu, poproszę.",
+   "uk": "Тоді замовимо зараз, будь ласка.",
+   "ar": "إذن سنطلب الآن من فضلك.",
+   "fa": "پس همین الان سفارش می‌دیم، لطفاً.",
+   "hi": "तो हम अभी ऑर्डर करते हैं, प्लीज़।",
+   "zh": "那我们现在就点菜吧。",
+   "ja": "じゃあ、今すぐ注文します。",
+   "ko": "그럼 지금 바로 주문할게요."
+  }
  }
 }
