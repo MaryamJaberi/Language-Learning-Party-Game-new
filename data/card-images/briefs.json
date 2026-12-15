@@ -28129,5 +28129,134 @@
    "ja": "とても居心地がよさそうね！",
    "ko": "정말 아늑해 보이네!"
   }
+ },
+ "c_im_trying_to_eat_less_processed_food": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a mother unpacks fresh food from the market while her son is sad about his crisps",
+  "moment": "In the family kitchen with a counter, a fruit bowl and an open cupboard: Leila unpacks a wicker market basket full of fresh carrots, tomatoes, apples and a loaf of bread onto the counter, smiling proudly; next to the counter a small bin holds a crumpled empty crisp packet and a fizzy-drink can; Timo stands beside her hugging a big bag of crisps to his chest with a sad, pleading face",
+  "show": [
+   "family kitchen with counter and fruit bowl",
+   "wicker basket of fresh carrots, tomatoes, apples and bread",
+   "Leila unpacking the vegetables proudly",
+   "bin with an empty crisp packet and a can",
+   "Timo hugging a big bag of crisps with a pleading face"
+  ],
+  "hook": "Timo hugging his bag of crisps next to the basket of fresh vegetables",
+  "avoid": [
+   "text",
+   "brand names",
+   "labels",
+   "numbers"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "But I love crisps!",
+  "reply_show": "Timo hugs the big bag of crisps to his chest with a sad, pleading face",
+  "reply_tr": {
+   "nl": "Maar ik ben gek op chips!",
+   "de": "Aber ich liebe Chips!",
+   "fr": "Mais j'adore les chips !",
+   "es": "¡Pero me encantan las patatas fritas!",
+   "it": "Ma io adoro le patatine!",
+   "pt": "Mas eu adoro batatas fritas de pacote!",
+   "tr": "Ama ben cipsi çok seviyorum!",
+   "pl": "Ale ja kocham chipsy!",
+   "uk": "Але я обожнюю чипси!",
+   "ar": "لكنني أحب رقائق البطاطس!",
+   "fa": "ولی من عاشق چیپسم!",
+   "hi": "लेकिन मुझे चिप्स बहुत पसंद हैं!",
+   "zh": "可是我最爱薯片了！",
+   "ja": "でもポテチ大好きなのに！",
+   "ko": "그래도 나 감자칩 좋단 말이야!"
+  }
+ },
+ "c_i_have_a_bit_of_a_cold": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man with a cold sits on the sofa with tissues, and his wife brings him hot tea with honey",
+  "moment": "In the living room on a grey day: Sam sits on the sofa wrapped in a blanket with a red nose, holding a tissue to his nose, a box of tissues and a pile of used tissues beside him and a thermometer on the side table; Leila walks in holding a steaming mug of tea with a lemon slice and a small jar of honey with a dipper, offering it to him with a caring smile",
+  "show": [
+   "living room sofa",
+   "Sam in a blanket with a red nose and a tissue",
+   "tissue box and used tissues",
+   "thermometer on the side table",
+   "Leila offering a steaming mug of tea with lemon and a honey jar"
+  ],
+  "hook": "Sam's red nose and the pile of tissues next to the steaming tea Leila brings",
+  "avoid": [
+   "text",
+   "numbers on the thermometer",
+   "medicine labels",
+   "germs drawn"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Drink this tea with honey.",
+  "reply_show": "Leila offers a steaming mug of tea with lemon and holds up a small honey jar with a caring smile",
+  "reply_tr": {
+   "nl": "Drink deze thee met honing.",
+   "de": "Trink diesen Tee mit Honig.",
+   "fr": "Bois ce thé au miel.",
+   "es": "Tómate este té con miel.",
+   "it": "Bevi questo tè con il miele.",
+   "pt": "Bebe este chá com mel.",
+   "tr": "Bu ballı çayı iç.",
+   "pl": "Wypij tę herbatę z miodem.",
+   "uk": "Випий цей чай з медом.",
+   "ar": "اشرب هذا الشاي بالعسل.",
+   "fa": "این چای با عسل رو بخور.",
+   "hi": "यह शहद वाली चाय पी लो।",
+   "zh": "喝点这杯蜂蜜茶吧。",
+   "ja": "このはちみつ入りのお茶を飲んで。",
+   "ko": "이 꿀차 마셔."
+  }
+ },
+ "c_can_i_leave_my_bag_here": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "at a lakeside café a man going for a swim asks if he can leave his bag, and the owner agrees",
+  "moment": "At a small wooden kiosk café on the sunny shore of a lake, with trees, reeds, ducks and a wooden jetty: Adam, in swim shorts and a T-shirt with a towel over his shoulder, holds out his backpack over the counter and points at the lake with his other thumb; Zara, a grown-up woman as tall as Adam and the café owner in her saffron apron, takes the backpack and places it on a shelf behind the counter, making an OK sign with her fingers",
+  "show": [
+   "sunny lake shore with trees, reeds, ducks and a jetty",
+   "small wooden kiosk café with a counter",
+   "Adam with a towel holding out his backpack and pointing at the lake",
+   "Zara in her apron placing the backpack on a shelf",
+   "Zara making an OK sign"
+  ],
+  "hook": "the backpack passing over the counter while Adam's thumb points at the inviting lake",
+  "avoid": [
+   "text",
+   "menu boards with writing",
+   "prices",
+   "numbers"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Sure, I'll keep an eye on it.",
+  "reply_show": "Zara puts the backpack on the shelf behind her and makes an OK sign with a friendly smile",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik let er wel op.",
+   "de": "Klar, ich passe darauf auf.",
+   "fr": "Bien sûr, je le surveille.",
+   "es": "Claro, yo te la vigilo.",
+   "it": "Certo, te lo controllo io.",
+   "pt": "Claro, eu fico de olho nela.",
+   "tr": "Tabii, ben göz kulak olurum.",
+   "pl": "Jasne, przypilnuję go.",
+   "uk": "Звісно, я пригляну.",
+   "ar": "بالتأكيد، سأنتبه لها.",
+   "fa": "حتماً، حواسم بهش هست.",
+   "hi": "ज़रूर, मैं इसका ध्यान रखूँगी।",
+   "zh": "当然，我帮你看着。",
+   "ja": "いいよ、見ておくね。",
+   "ko": "그럼요, 제가 봐 둘게요."
+  }
  }
 }
