@@ -27068,5 +27068,133 @@
    "ja": "明日なら僕が連れて行けるよ。",
    "ko": "내일은 내가 데려갈 수 있어."
   }
+ },
+ "c_i_took_the_wrong_bus": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a passenger realises he is on the wrong bus and the driver tells him where to get off",
+  "moment": "Inside a city bus with seats, yellow hand poles and a route map with coloured lines above the windows: Adam stands at the front holding a pole, looking worried and showing his phone map, where his blue route goes one way and the bus's red route goes the other way; the bus driver Omid, in a driver uniform shirt, turns her head from the big steering wheel and points through the front window at a bus stop shelter coming up ahead",
+  "show": [
+   "city bus interior with seats and yellow poles",
+   "route map with coloured lines above the windows",
+   "Adam worried, showing his phone map with two diverging routes",
+   "Omid the driver at the big steering wheel pointing at the bus stop ahead",
+   "bus stop shelter visible through the front window"
+  ],
+  "hook": "the phone map where Adam's route and the bus route split in two directions",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters on the bus stop",
+   "route numbers"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ],
+  "reply": "Get off at the next stop.",
+  "reply_show": "Omid points through the front window at the bus stop shelter just ahead",
+  "reply_tr": {
+   "nl": "Stap uit bij de volgende halte.",
+   "de": "Steigen Sie an der nächsten Haltestelle aus.",
+   "fr": "Descendez au prochain arrêt.",
+   "es": "Bájese en la próxima parada.",
+   "it": "Scenda alla prossima fermata.",
+   "pt": "Desça na próxima paragem.",
+   "tr": "Bir sonraki durakta inin.",
+   "pl": "Proszę wysiąść na następnym przystanku.",
+   "uk": "Вийдіть на наступній зупинці.",
+   "ar": "انزل في المحطة القادمة.",
+   "fa": "ایستگاه بعدی پیاده شو.",
+   "hi": "अगले स्टॉप पर उतर जाइए।",
+   "zh": "下一站下车吧。",
+   "ja": "次のバス停で降りてください。",
+   "ko": "다음 정류장에서 내리세요."
+  }
+ },
+ "c_the_office_is_closed_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a colleague tells another that the office is closed tomorrow, and he is happy about a free day",
+  "moment": "In an open office with desks, computers, a printer and a potted plant, late afternoon: Leila stands by a big wall calendar and taps tomorrow's square, which has a big red cross over it, while holding the office keys in her other hand; Adam at his desk throws both arms up with a big happy smile, and a thought cloud above him shows Adam fishing by a lake",
+  "show": [
+   "open office with desks, computers, printer and plant",
+   "Leila tapping a wall calendar square with a big red cross",
+   "office keys in Leila's hand",
+   "Adam at his desk with both arms up, happy",
+   "thought cloud with Adam fishing by a lake"
+  ],
+  "hook": "the big red cross on tomorrow's calendar square that Leila taps",
+  "avoid": [
+   "text",
+   "numbers on the calendar",
+   "month names",
+   "clock numbers"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Great! I'll go fishing.",
+  "reply_show": "Adam throws his arms up happily, and a thought cloud shows him fishing by a lake",
+  "reply_tr": {
+   "nl": "Super! Dan ga ik vissen.",
+   "de": "Super! Dann gehe ich angeln.",
+   "fr": "Génial ! Je vais aller pêcher.",
+   "es": "¡Genial! Me voy a pescar.",
+   "it": "Fantastico! Vado a pescare.",
+   "pt": "Ótimo! Vou pescar.",
+   "tr": "Harika! Balığa gideceğim.",
+   "pl": "Super! Pójdę na ryby.",
+   "uk": "Чудово! Піду на риболовлю.",
+   "ar": "رائع! سأذهب لصيد السمك.",
+   "fa": "عالیه! می‌رم ماهیگیری.",
+   "hi": "बढ़िया! मैं मछली पकड़ने जाऊँगा।",
+   "zh": "太好了！我去钓鱼。",
+   "ja": "やった！釣りに行こう。",
+   "ko": "잘됐다! 낚시하러 가야지."
+  }
+ },
+ "c_i_need_to_get_my_bike_fixed": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a boy shows his dad his bike with a flat tyre and needs it repaired",
+  "moment": "In front of the family house on the pavement, morning: Timo, with his school backpack on, holds his bike and points sadly at the completely flat, squashed front tyre; Sam, his dad, crouches beside the wheel looking at it and holds up a bicycle pump in one hand with a reassuring smile; Biscuit the golden dog sniffs the flat tyre",
+  "show": [
+   "family house front door and pavement",
+   "Timo with backpack pointing at the flat front tyre",
+   "flat, squashed front tyre",
+   "Sam crouching with a bicycle pump and a reassuring smile",
+   "Biscuit sniffing the tyre"
+  ],
+  "hook": "the completely flat front tyre Timo points at",
+  "avoid": [
+   "text",
+   "bike shop sign",
+   "tools scattered everywhere"
+  ],
+  "cast": [
+   "timo",
+   "sam"
+  ],
+  "reply": "I can help you after breakfast.",
+  "reply_show": "Sam crouches by the wheel and holds up a bicycle pump with a reassuring smile",
+  "reply_tr": {
+   "nl": "Ik help je na het ontbijt.",
+   "de": "Ich helfe dir nach dem Frühstück.",
+   "fr": "Je t'aide après le petit-déjeuner.",
+   "es": "Te ayudo después del desayuno.",
+   "it": "Ti aiuto dopo colazione.",
+   "pt": "Eu ajudo-te depois do pequeno-almoço.",
+   "tr": "Kahvaltıdan sonra sana yardım ederim.",
+   "pl": "Pomogę ci po śniadaniu.",
+   "uk": "Я допоможу тобі після сніданку.",
+   "ar": "سأساعدك بعد الفطور.",
+   "fa": "بعد از صبحونه کمکت می‌کنم.",
+   "hi": "नाश्ते के बाद मैं तुम्हारी मदद करूँगा।",
+   "zh": "吃完早饭我帮你修。",
+   "ja": "朝ごはんの後で手伝うよ。",
+   "ko": "아침 먹고 도와줄게."
+  }
  }
 }
