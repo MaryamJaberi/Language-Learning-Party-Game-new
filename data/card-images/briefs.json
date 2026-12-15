@@ -27986,5 +27986,148 @@
    }
   ],
   "reply_show": "Leila holds the tiny shirt against herself and offers the receipt; Omid raises his eyebrows at the shirt and reaches for the receipt"
+ },
+ "c_i_need_to_get_my_passport_renewed": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "an old man at the town hall counter wants a new passport, but his passport photo is far too old",
+  "moment": "At a counter in a town hall service office, with a queue ticket machine, waiting chairs and a small potted plant: Yusuf stands at the counter holding out his old, worn passport; Zara, a grown-up woman as tall as Yusuf, the clerk behind the counter, holds the open passport and taps its photo, which shows a young man with thick black hair and no beard, while she looks at the white-bearded Yusuf in front of her with a friendly, amused smile; Yusuf laughs and touches his white beard",
+  "show": [
+   "town hall service counter with waiting chairs",
+   "Yusuf holding out an old worn passport",
+   "Zara the clerk tapping the passport photo",
+   "passport photo of a young man with thick black hair",
+   "Yusuf laughing and touching his white beard"
+  ],
+  "hook": "the passport photo of young black-haired Yusuf next to the real white-bearded Yusuf",
+  "avoid": [
+   "text",
+   "numbers",
+   "country names",
+   "barcodes with digits"
+  ],
+  "cast": [
+   "yusuf",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "yusuf",
+    "text": "I need to get my passport renewed.",
+    "id": "c_i_need_to_get_my_passport_renewed"
+   },
+   {
+    "by": "zara",
+    "text": "The photo has to be recent.",
+    "id": "c_the_photo_has_to_be_recent"
+   },
+   {
+    "by": "yusuf",
+    "text": "Ha! This one is very old.",
+    "tr": {
+     "nl": "Ha! Deze is heel oud.",
+     "de": "Ha! Das hier ist sehr alt.",
+     "fr": "Ha ! Celle-ci est très vieille.",
+     "es": "¡Ja! Esta es muy vieja.",
+     "it": "Ah! Questa è molto vecchia.",
+     "pt": "Ha! Esta é muito antiga.",
+     "tr": "Ha! Bu çok eski.",
+     "pl": "Ha! To jest bardzo stare.",
+     "uk": "Ха! Це дуже старе.",
+     "ar": "ها! هذه قديمة جدًا.",
+     "fa": "ها! این یکی خیلی قدیمیه.",
+     "hi": "हा! यह तो बहुत पुरानी है।",
+     "zh": "哈！这张太老了。",
+     "ja": "はは！これはずいぶん古いね。",
+     "ko": "하! 이건 너무 오래됐네요."
+    }
+   }
+  ],
+  "reply_show": "Zara taps the young black-haired photo in the passport; Yusuf laughs and touches his white beard"
+ },
+ "c_im_considering_a_year_abroad_after_graduation": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "on graduation day a student tells her grandpa she is thinking of spending a year abroad",
+  "moment": "On a sunny university campus lawn on graduation day, with an old university building, flags and other graduates throwing caps in the background: Nika in a dark graduation gown and square cap holds her rolled diploma in one hand, and a thought cloud above her shows a small plane flying over a globe with mountains and a sea; Yusuf beside her, in his best jacket, gives her a big proud thumbs-up and points towards the sky",
+  "show": [
+   "university campus lawn with an old building and flags",
+   "Nika in graduation gown and cap holding a rolled diploma",
+   "thought cloud with a small plane over a globe",
+   "Yusuf in his best jacket giving a proud thumbs-up and pointing at the sky"
+  ],
+  "hook": "the thought cloud of a plane flying over a globe above Nika in her graduation cap",
+  "avoid": [
+   "text",
+   "university name",
+   "numbers",
+   "flags of real countries"
+  ],
+  "cast": [
+   "nika",
+   "yusuf"
+  ],
+  "reply": "Go! See the world.",
+  "reply_show": "Yusuf gives a big proud thumbs-up and points towards the sky",
+  "reply_tr": {
+   "nl": "Ga! Ontdek de wereld.",
+   "de": "Geh! Sieh dir die Welt an.",
+   "fr": "Vas-y ! Va voir le monde.",
+   "es": "¡Ve! Conoce el mundo.",
+   "it": "Vai! Scopri il mondo.",
+   "pt": "Vai! Conhece o mundo.",
+   "tr": "Git! Dünyayı gör.",
+   "pl": "Jedź! Zobacz świat.",
+   "uk": "Їдь! Побач світ.",
+   "ar": "اذهبي! شاهدي العالم.",
+   "fa": "برو! دنیا رو ببین.",
+   "hi": "जाओ! दुनिया देखो।",
+   "zh": "去吧！去看看世界。",
+   "ja": "行っておいで！世界を見てきなさい。",
+   "ko": "가 봐! 세상을 보고 와."
+  }
+ },
+ "c_im_sharing_a_flat_with_two_classmates": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a student shows her grandmother the small flat she shares with two classmates",
+  "moment": "At the open door of a small student flat: Nika welcomes Rosa in and gestures proudly into the tiny shared kitchen behind her, where two other students, a young man and a young woman, are cooking pasta together at a small stove; on the kitchen wall hang three different coloured mugs on three hooks and three toothbrushes stand in a cup on the shelf; Rosa, with her handbag and a homemade cake in a tin, looks in with delighted, curious eyes",
+  "show": [
+   "small student flat with a tiny shared kitchen",
+   "two other students cooking pasta at a small stove",
+   "three different coloured mugs on three hooks",
+   "Nika gesturing proudly into the flat",
+   "Rosa with a handbag and a cake tin looking in, delighted"
+  ],
+  "hook": "the three different coloured mugs on three hooks and the two classmates cooking behind Nika",
+  "avoid": [
+   "text",
+   "names on the mugs",
+   "numbers",
+   "posters with writing"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ],
+  "reply": "It looks so cosy!",
+  "reply_show": "Rosa looks into the little kitchen with delighted eyes, holding up her cake tin",
+  "reply_tr": {
+   "nl": "Wat ziet het er gezellig uit!",
+   "de": "Es sieht so gemütlich aus!",
+   "fr": "C'est tellement douillet !",
+   "es": "¡Qué acogedor se ve!",
+   "it": "Sembra così accogliente!",
+   "pt": "Parece tão acolhedor!",
+   "tr": "Çok sıcak görünüyor!",
+   "pl": "Jak tu przytulnie!",
+   "uk": "Тут так затишно!",
+   "ar": "يبدو مريحًا جدًا!",
+   "fa": "چه دنج و قشنگه!",
+   "hi": "यह कितना आरामदायक लग रहा है!",
+   "zh": "看起来好温馨啊！",
+   "ja": "とても居心地がよさそうね！",
+   "ko": "정말 아늑해 보이네!"
+  }
  }
 }
