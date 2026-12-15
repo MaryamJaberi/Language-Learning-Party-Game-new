@@ -27559,5 +27559,131 @@
    "ja": "じゃあ、今すぐ注文します。",
    "ko": "그럼 지금 바로 주문할게요."
   }
+ },
+ "c_theyve_put_up_the_energy_prices_again": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a couple opens an expensive energy bill and decides to turn the heating down",
+  "moment": "In the family living room on a cold evening, with a radiator under the window, a sofa and frost on the window: Sam sits on the sofa holding an opened energy bill letter, staring at it with a shocked face and raised eyebrows, a small arrow on the letter pointing steeply up; Leila, wrapped in a thick knitted jumper and scarf, turns the radiator knob down with one hand and holds out a second warm jumper to Sam with the other",
+  "show": [
+   "living room with radiator under a frosty window",
+   "Sam shocked, holding an opened bill with a steep upward arrow",
+   "Leila in a thick jumper turning the radiator knob down",
+   "Leila holding out a second warm jumper to Sam"
+  ],
+  "hook": "the steep upward arrow on the bill and Leila turning the radiator knob down",
+  "avoid": [
+   "text",
+   "numbers",
+   "currency signs",
+   "company logo"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Then let's wear warm jumpers.",
+  "reply_show": "Leila turns the radiator down and holds out a thick warm jumper to Sam",
+  "reply_tr": {
+   "nl": "Dan trekken we warme truien aan.",
+   "de": "Dann ziehen wir warme Pullover an.",
+   "fr": "Alors mettons des pulls chauds.",
+   "es": "Entonces pongámonos jerséis calentitos.",
+   "it": "Allora mettiamoci maglioni caldi.",
+   "pt": "Então vamos vestir camisolas quentes.",
+   "tr": "O zaman kalın kazaklar giyelim.",
+   "pl": "To załóżmy ciepłe swetry.",
+   "uk": "Тоді вдягнімо теплі светри.",
+   "ar": "إذن لنلبس كنزات دافئة.",
+   "fa": "پس بیا لباس گرم بپوشیم.",
+   "hi": "तो चलो गरम स्वेटर पहन लेते हैं।",
+   "zh": "那我们穿厚毛衣吧。",
+   "ja": "じゃあ、暖かいセーターを着よう。",
+   "ko": "그럼 따뜻한 스웨터 입자."
+  }
+ },
+ "c_i_need_to_update_my_cv": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a young man sees that his CV on the laptop is old and needs updating, and a friend offers help",
+  "moment": "At a desk by the window with a laptop, a desk lamp and a mug: Adam sits in front of the laptop, whose screen shows a one-page document with an old photo of himself as a teenager with braces and messy hair; he scratches his head with an embarrassed face; Nika leans over his shoulder laughing, points at the old photo and holds up her phone, ready to take a new photo of him",
+  "show": [
+   "desk with laptop, lamp and mug",
+   "laptop screen with a one-page document and an old teenage photo of Adam",
+   "Adam scratching his head, embarrassed",
+   "Nika laughing, pointing at the old photo and holding up her phone"
+  ],
+  "hook": "the old teenage photo with braces on the CV page on the laptop screen",
+  "avoid": [
+   "text",
+   "readable words on the screen",
+   "numbers",
+   "logos"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "I can help you. Smile!",
+  "reply_show": "Nika points at the old photo, laughs and holds up her phone to take a new photo of Adam",
+  "reply_tr": {
+   "nl": "Ik help je wel. Lachen!",
+   "de": "Ich helfe dir. Lächeln!",
+   "fr": "Je peux t'aider. Souris !",
+   "es": "Te ayudo. ¡Sonríe!",
+   "it": "Ti aiuto io. Sorridi!",
+   "pt": "Eu ajudo-te. Sorri!",
+   "tr": "Sana yardım ederim. Gülümse!",
+   "pl": "Pomogę ci. Uśmiech!",
+   "uk": "Я допоможу. Усміхнись!",
+   "ar": "سأساعدك. ابتسم!",
+   "fa": "کمکت می‌کنم. لبخند بزن!",
+   "hi": "मैं मदद कर सकती हूँ। मुस्कुराओ!",
+   "zh": "我来帮你。笑一个！",
+   "ja": "手伝うよ。はい、笑って！",
+   "ko": "내가 도와줄게. 웃어 봐!"
+  }
+ },
+ "c_i_need_a_hobby_that_doesnt_cost_much": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a bored student wants a cheap hobby and her grandpa offers to teach her chess",
+  "moment": "In a cosy living room on a rainy afternoon: Nika lies bored on the sofa holding a nearly empty wallet open upside down, and a thought cloud above her shows expensive hobbies — skis, a golf bag and a horse — each crossed out; Yusuf sits at a small table beside her with an old wooden chessboard set up, smiling and holding up a chess piece invitingly towards her",
+  "show": [
+   "cosy living room, rain on the window",
+   "Nika lying on the sofa with an empty wallet held upside down",
+   "thought cloud with skis, golf bag and horse crossed out",
+   "Yusuf at a small table with a wooden chessboard holding up a chess piece"
+  ],
+  "hook": "the empty wallet held upside down next to the crossed-out expensive hobbies",
+  "avoid": [
+   "text",
+   "numbers",
+   "price tags",
+   "coins falling"
+  ],
+  "cast": [
+   "nika",
+   "yusuf"
+  ],
+  "reply": "Play chess with me. It's free!",
+  "reply_show": "Yusuf smiles and holds up a chess piece towards Nika beside the set-up chessboard",
+  "reply_tr": {
+   "nl": "Speel schaak met mij. Het is gratis!",
+   "de": "Spiel Schach mit mir. Das ist kostenlos!",
+   "fr": "Joue aux échecs avec moi. C'est gratuit !",
+   "es": "Juega al ajedrez conmigo. ¡Es gratis!",
+   "it": "Gioca a scacchi con me. È gratis!",
+   "pt": "Joga xadrez comigo. É de graça!",
+   "tr": "Benimle satranç oyna. Bedava!",
+   "pl": "Zagraj ze mną w szachy. To nic nie kosztuje!",
+   "uk": "Грай зі мною в шахи. Це безкоштовно!",
+   "ar": "العبي الشطرنج معي. إنه مجاني!",
+   "fa": "با من شطرنج بازی کن. مجانیه!",
+   "hi": "मेरे साथ शतरंज खेलो। यह मुफ़्त है!",
+   "zh": "跟我下棋吧。不花钱！",
+   "ja": "わしとチェスをしよう。タダだよ！",
+   "ko": "나랑 체스 두자. 공짜야!"
+  }
  }
 }
