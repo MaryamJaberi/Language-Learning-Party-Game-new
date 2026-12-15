@@ -27685,5 +27685,162 @@
    "ja": "わしとチェスをしよう。タダだよ！",
    "ko": "나랑 체스 두자. 공짜야!"
   }
+ },
+ "c_how_long_will_the_ride_take": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a hurried passenger in a taxi asks the driver how long the trip will take because he must catch a train",
+  "moment": "Inside a taxi in city traffic, seen from the back seat: Sam sits in the back in a suit with a small suitcase beside him, leaning forward anxiously and tapping his wristwatch; Omid the taxi driver turns his head slightly, smiles, and holds up one open hand calmly while the other hand stays on the steering wheel; through the windscreen the road ahead is clear and a big railway station building with a big round clock tower is visible in the distance",
+  "show": [
+   "taxi interior with steering wheel and windscreen",
+   "Sam in the back seat with a small suitcase, tapping his wristwatch",
+   "Omid the driver holding up a calm open hand",
+   "clear road ahead",
+   "railway station with a clock tower in the distance"
+  ],
+  "hook": "Sam tapping his wristwatch while the station tower appears ahead",
+  "avoid": [
+   "text",
+   "clock numbers",
+   "taxi sign letters",
+   "meter numbers"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "How long will the ride take?",
+    "id": "c_how_long_will_the_ride_take"
+   },
+   {
+    "by": "omid",
+    "text": "About twenty minutes.",
+    "tr": {
+     "nl": "Ongeveer twintig minuten.",
+     "de": "Ungefähr zwanzig Minuten.",
+     "fr": "Environ vingt minutes.",
+     "es": "Unos veinte minutos.",
+     "it": "Circa venti minuti.",
+     "pt": "Cerca de vinte minutos.",
+     "tr": "Yaklaşık yirmi dakika.",
+     "pl": "Około dwudziestu minut.",
+     "uk": "Хвилин двадцять.",
+     "ar": "حوالي عشرين دقيقة.",
+     "fa": "حدود بیست دقیقه.",
+     "hi": "लगभग बीस मिनट।",
+     "zh": "大概二十分钟。",
+     "ja": "二十分くらいです。",
+     "ko": "20분쯤 걸려요."
+    }
+   },
+   {
+    "by": "sam",
+    "text": "I need to catch an earlier train.",
+    "id": "c_i_need_to_catch_an_earlier_train"
+   }
+  ],
+  "reply_show": "Omid holds up a calm open hand while driving; Sam taps his wristwatch and looks ahead at the station tower"
+ },
+ "c_whats_the_plan_for_tonight": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "on a clear summer evening a couple plans to watch the stars in the garden",
+  "moment": "In the family back garden at dusk, with grass, a hedge, fireflies and the first stars appearing in a deep blue sky: Sam comes out of the back door holding two mugs of tea and looks at Leila with a curious face; Leila sits on a blanket on the grass next to a small telescope on a tripod, pointing up at the starry sky with a big smile, and Sam nods happily",
+  "show": [
+   "back garden at dusk with grass and hedge",
+   "first stars in a deep blue sky",
+   "Sam at the back door with two mugs of tea",
+   "Leila on a blanket next to a small telescope, pointing at the stars"
+  ],
+  "hook": "the small telescope on the blanket pointed at the starry sky",
+  "avoid": [
+   "text",
+   "moon with a face",
+   "planets labelled"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "sam",
+    "text": "What's the plan for tonight?",
+    "id": "c_whats_the_plan_for_tonight"
+   },
+   {
+    "by": "leila",
+    "text": "Let's watch the stars.",
+    "tr": {
+     "nl": "Laten we naar de sterren kijken.",
+     "de": "Lass uns die Sterne anschauen.",
+     "fr": "Regardons les étoiles.",
+     "es": "Vamos a mirar las estrellas.",
+     "it": "Guardiamo le stelle.",
+     "pt": "Vamos ver as estrelas.",
+     "tr": "Yıldızları izleyelim.",
+     "pl": "Popatrzmy na gwiazdy.",
+     "uk": "Дивімося на зорі.",
+     "ar": "لنشاهد النجوم.",
+     "fa": "بیا ستاره‌ها رو تماشا کنیم.",
+     "hi": "चलो तारे देखते हैं।",
+     "zh": "我们看星星吧。",
+     "ja": "星を見ようよ。",
+     "ko": "별 보자."
+    }
+   },
+   {
+    "by": "sam",
+    "text": "Sounds like a plan.",
+    "id": "c_sounds_like_a_plan"
+   }
+  ],
+  "reply_show": "Leila points up at the stars beside the telescope; Sam, holding two mugs of tea, nods happily"
+ },
+ "c_i_doublebooked_myself": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a young man realises two of his meetings are at the same time, and a colleague offers to cover one",
+  "moment": "In a small office with a desk, a laptop, a pot plant and a whiteboard: Adam sits at the desk with a ringing video call on his laptop screen showing a waving person, while his paper desk calendar shows two coloured blocks stacked on top of each other in the same slot; he holds his head with both hands in a panic; Leila stands at the office door holding a folder and notebook, pointing at herself with a calm, helpful smile",
+  "show": [
+   "office with desk, laptop, plant and whiteboard",
+   "laptop with an incoming video call showing a waving person",
+   "desk calendar with two coloured blocks overlapping",
+   "Adam holding his head in panic",
+   "Leila at the door with a folder, pointing at herself helpfully"
+  ],
+  "hook": "two coloured meeting blocks stacked in the same slot on the desk calendar",
+  "avoid": [
+   "text",
+   "numbers",
+   "clock numbers",
+   "names on the calendar"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "Take the call. I'll go to the meeting.",
+  "reply_show": "Leila at the door holds up her folder and notebook and points at herself with a calm smile",
+  "reply_tr": {
+   "nl": "Neem jij het gesprek. Ik ga naar de vergadering.",
+   "de": "Nimm du den Anruf. Ich gehe zum Meeting.",
+   "fr": "Prends l'appel. J'irai à la réunion.",
+   "es": "Atiende la llamada. Yo voy a la reunión.",
+   "it": "Rispondi alla chiamata. Vado io alla riunione.",
+   "pt": "Atende a chamada. Eu vou à reunião.",
+   "tr": "Sen aramayı al. Toplantıya ben giderim.",
+   "pl": "Odbierz połączenie. Ja pójdę na spotkanie.",
+   "uk": "Відповідай на дзвінок. Я піду на нараду.",
+   "ar": "خذ المكالمة. سأذهب أنا إلى الاجتماع.",
+   "fa": "تو تماس رو جواب بده. من می‌رم جلسه.",
+   "hi": "तुम कॉल ले लो। मीटिंग में मैं चली जाऊँगी।",
+   "zh": "你接电话吧。我去开会。",
+   "ja": "電話に出て。会議には私が行くよ。",
+   "ko": "전화 받아. 회의는 내가 갈게."
+  }
  }
 }

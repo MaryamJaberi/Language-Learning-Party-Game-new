@@ -41963,6 +41963,10 @@
    "total": 9,
    "note": "two bank cards held up over the bill dish, card machine at the table edge; small motion marks by Nika"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Adam is talking. Sofia is listening. Adam is the one saying \"We should split the bill\" to Sofia. A table and a receipt clearly visible.",
   "cast": [
    "adam",
@@ -41970,11 +41974,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1685,
@@ -49983,16 +49983,18 @@
   "type": "phrase",
   "en": "Sounds like a plan",
   "character": "nika",
-  "file": "c_sounds_like_a_plan.webp",
+  "file": "c_whats_the_plan_for_tonight.webp",
   "prompt": "Card illustration for the phrase \"Sounds like a plan\". Setting: in a cozy family living room. Timo is smiling. Rosa is listening. Timo is the one saying \"Sounds like a plan\" to Rosa. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Timo is smiling. Rosa is listening. Timo is the one saying \"Sounds like a plan\" to Rosa.",
   "cast": [
    "timo",
    "rosa"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "groupOf": "c_whats_the_plan_for_tonight",
+  "skipReason": "in conversation card c_whats_the_plan_for_tonight"
  },
  {
   "order": 2010,
@@ -50176,15 +50178,17 @@
   "en": "What's the plan for tonight?",
   "character": "coco",
   "file": "c_whats_the_plan_for_tonight.webp",
-  "prompt": "Card illustration for the phrase \"What's the plan for tonight?\". Setting: in a cozy family living room, at night. Leila is talking. Sam looks thoughtful and unsure. Leila is the one saying \"What's the plan for tonight?\" to Sam. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (What's the plan for tonight? / Let's watch the stars. / Sounds like a plan.). What a learner must understand from the picture alone: on a clear summer evening a couple plans to watch the stars in the garden. The moment: In the family back garden at dusk, with grass, a hedge, fireflies and the first stars appearing in a deep blue sky: Sam comes out of the back door holding two mugs of tea and looks at Leila with a curious face; Leila sits on a blanket on the grass next to a small telescope on a tripod, pointing up at the starry sky with a big smile, and Sam nods happily. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: back garden at dusk with grass and hedge, first stars in a deep blue sky, Sam at the back door with two mugs of tea, Leila on a blanket next to a small telescope, pointing at the stars. The detail that makes it stick: the small telescope on the blanket pointed at the starry sky. A short conversation in 3 lines, in this order: Sam says \"What's the plan for tonight?\"; Leila says \"Let's watch the stars.\"; Sam says \"Sounds like a plan.\". Show what every line means through action and objects, never as words: Leila points up at the stars beside the telescope; Sam, holding two mugs of tea, nods happily. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, moon with a face, planets labelled. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room, at night. Leila is talking. Sam looks thoughtful and unsure. Leila is the one saying \"What's the plan for tonight?\" to Sam.",
   "cast": [
-   "leila",
-   "sam"
+   "sam",
+   "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2017,
@@ -50569,15 +50573,17 @@
   "en": "I double-booked myself",
   "character": "coco",
   "file": "c_i_doublebooked_myself.webp",
-  "prompt": "Card illustration for the sentence \"I double-booked myself\": a cheeky green parrot with a red tail, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Leave empty space above its head for a thought bubble that the game adds. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I double-booked myself\". What a learner must understand from the picture alone: a young man realises two of his meetings are at the same time, and a colleague offers to cover one. The moment: In a small office with a desk, a laptop, a pot plant and a whiteboard: Adam sits at the desk with a ringing video call on his laptop screen showing a waving person, while his paper desk calendar shows two coloured blocks stacked on top of each other in the same slot; he holds his head with both hands in a panic; Leila stands at the office door holding a folder and notebook, pointing at herself with a calm, helpful smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: office with desk, laptop, plant and whiteboard, laptop with an incoming video call showing a waving person, desk calendar with two coloured blocks overlapping, Adam holding his head in panic, Leila at the door with a folder, pointing at herself helpfully. The detail that makes it stick: two coloured meeting blocks stacked in the same slot on the desk calendar. Two people talk: the first person says \"I double-booked myself\" and the second person answers \"Take the call. I'll go to the meeting.\". Show the answer through action and objects, never as words: Leila at the door holds up her folder and notebook and points at herself with a calm smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, clock numbers, names on the calendar. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Sam is smiling. Nika is listening. Sam is the one saying \"I double-booked myself\" to Nika.",
   "cast": [
-   "sam",
-   "nika"
+   "adam",
+   "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2034,
@@ -52083,15 +52089,17 @@
   "en": "How long will the ride take?",
   "character": "sofia",
   "file": "c_how_long_will_the_ride_take.webp",
-  "prompt": "Card illustration for the phrase \"How long will the ride take?\". Setting: on a train station platform. Sofia is talking. Tony looks thoughtful and unsure. Sofia is the one saying \"How long will the ride take?\" to Tony. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (How long will the ride take? / About twenty minutes. / I need to catch an earlier train.). What a learner must understand from the picture alone: a hurried passenger in a taxi asks the driver how long the trip will take because he must catch a train. The moment: Inside a taxi in city traffic, seen from the back seat: Sam sits in the back in a suit with a small suitcase beside him, leaning forward anxiously and tapping his wristwatch; Omid the taxi driver turns his head slightly, smiles, and holds up one open hand calmly while the other hand stays on the steering wheel; through the windscreen the road ahead is clear and a big railway station building with a big round clock tower is visible in the distance. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: taxi interior with steering wheel and windscreen, Sam in the back seat with a small suitcase, tapping his wristwatch, Omid the driver holding up a calm open hand, clear road ahead, railway station with a clock tower in the distance. The detail that makes it stick: Sam tapping his wristwatch while the station tower appears ahead. A short conversation in 3 lines, in this order: Sam says \"How long will the ride take?\"; Omid says \"About twenty minutes.\"; Sam says \"I need to catch an earlier train.\". Show what every line means through action and objects, never as words: Omid holds up a calm open hand while driving; Sam taps his wristwatch and looks ahead at the station tower. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, clock numbers, taxi sign letters, meter numbers. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Sofia is talking. Tony looks thoughtful and unsure. Sofia is the one saying \"How long will the ride take?\" to Tony.",
   "cast": [
-   "sofia",
-   "tony"
+   "sam",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2087,
@@ -52260,16 +52268,18 @@
   "type": "sentence",
   "en": "I need to catch an earlier train",
   "character": "marta",
-  "file": "c_i_need_to_catch_an_earlier_train.webp",
+  "file": "c_how_long_will_the_ride_take.webp",
   "prompt": "Card illustration for the phrase \"I need to catch an earlier train\". Setting: on a train station platform. Tony is smiling. Omid is listening. Tony is the one saying \"I need to catch an earlier train\" to Omid. A train clearly visible. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Tony is smiling. Omid is listening. Tony is the one saying \"I need to catch an earlier train\" to Omid. A train clearly visible.",
   "cast": [
    "tony",
    "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_how_long_will_the_ride_take",
+  "skipReason": "in conversation card c_how_long_will_the_ride_take"
  },
  {
   "order": 2094,
@@ -63260,6 +63270,10 @@
    "total": 9,
    "note": "shocked Sam with a bill showing a steep red arrow, Leila in a scarf holds out a jumper and turns the radiator down; small curved arrow by the knob"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Sara is smiling. Eva is listening. Sara is the one saying \"They've put up the energy prices again\" to Eva.",
   "cast": [
    "sam",
@@ -63267,11 +63281,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2539,
@@ -65223,6 +65233,10 @@
    "total": 9,
    "note": "chairs up on tables, cook wiping the counter, Omid points at the kitchen, Sam at the menu; Sam has no coat"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a home kitchen. Rosa is talking. Leila is listening. Rosa is the one saying \"The kitchen closes in half an hour\" to Leila.",
   "cast": [
    "omid",
@@ -65230,11 +65244,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2617,
@@ -65472,6 +65482,10 @@
    "total": 9,
    "note": "rainy bus stop, Zara dreams of a sunny beach in a thought cloud, Omid laughs under his umbrella; he looks happy rather than shivering"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a beach. Tony is smiling. Sara is listening. Tony is the one saying \"This time next week I'll be sitting on a beach\" to Sara.",
   "cast": [
    "zara",
@@ -65479,11 +65493,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2627,
@@ -66283,6 +66293,10 @@
    "total": 9,
    "note": "bored Nika on the sofa under crossed-out skis, golf bag and horse; Yusuf holds up a chess piece at the board; empty wallet not visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Mia is holding some money. Timo is listening. Mia is the one saying \"I need a hobby that doesn't cost much\" to Timo.",
   "cast": [
    "nika",
@@ -66290,11 +66304,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2660,
@@ -69530,6 +69540,10 @@
    "total": 9,
    "note": "car chase already on screen while Adam and Nika sneak in with popcorn, Nika points at seats; small marks by the screen"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is talking. Leila is listening. Rosa is the one saying \"By the time we arrived, the film had started\" to Leila.",
   "cast": [
    "adam",
@@ -69537,11 +69551,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2801,
@@ -70964,6 +70974,10 @@
    "total": 8,
    "note": "Leila and Zara arm in arm in a school corridor with balloons, Leila points at a class photo of two uniformed girls; the women look rather young"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a classroom. Eva is talking. A teacher is listening. Eva is the one saying \"We've known each other since secondary school\" to a teacher.",
   "cast": [
    "leila",
@@ -70971,11 +70985,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2862,
@@ -77711,6 +77721,10 @@
    "total": 9,
    "note": "embarrassed Adam scratches his head at a CV with an old teenage photo, Nika points at it and holds up her phone; braces hard to see"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Luca is talking. Nora is listening. Luca is the one saying \"I need to update my CV\" to Nora.",
   "cast": [
    "adam",
@@ -77718,11 +77732,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3141,
@@ -77978,6 +77988,10 @@
    "total": 9,
    "note": "Sam shows a phone calendar with a big bell, Leila with folded arms beside a fridge full of sticky notes; phone faces the viewer more than Leila"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Adam is smiling. Zara is listening. Adam is the one saying \"I'll put a reminder in my calendar\" to Zara. A table and a calendar clearly visible.",
   "cast": [
    "sam",
@@ -77985,11 +77999,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3152,
