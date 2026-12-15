@@ -27302,5 +27302,133 @@
   "cast": [
    "rosa"
   ]
+ },
+ "c_we_should_split_the_bill": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "two friends finish dinner at a restaurant and agree to pay half each",
+  "moment": "At a restaurant table after dinner, with two empty plates, two glasses, a candle and a small dish holding the folded bill: Adam slides the bill dish to the middle of the table with one hand and holds up his bank card with the other; Nika, sitting opposite, smiles, nods and holds up her own bank card too, so two cards are held up over the bill; a waiter's tray with a card machine waits at the edge of the table",
+  "show": [
+   "restaurant table with empty plates, glasses and a candle",
+   "small dish with the folded bill in the middle",
+   "Adam holding up his bank card",
+   "Nika holding up her bank card and nodding",
+   "card machine on a tray at the table edge"
+  ],
+  "hook": "two bank cards held up side by side over the one bill in the middle",
+  "avoid": [
+   "text",
+   "numbers on the bill",
+   "prices",
+   "cash notes"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Good idea. Half each.",
+  "reply_show": "Nika nods with a smile and holds up her own bank card next to Adam's",
+  "reply_tr": {
+   "nl": "Goed idee. Ieder de helft.",
+   "de": "Gute Idee. Jeder die Hälfte.",
+   "fr": "Bonne idée. Moitié-moitié.",
+   "es": "Buena idea. Mitad y mitad.",
+   "it": "Buona idea. Metà a testa.",
+   "pt": "Boa ideia. Metade cada um.",
+   "tr": "İyi fikir. Yarı yarıya.",
+   "pl": "Dobry pomysł. Po połowie.",
+   "uk": "Гарна ідея. Навпіл.",
+   "ar": "فكرة جيدة. النصف لكل واحد.",
+   "fa": "فکر خوبیه. نصف نصف.",
+   "hi": "अच्छा विचार। आधा-आधा।",
+   "zh": "好主意。一人一半。",
+   "ja": "いいね。半分ずつね。",
+   "ko": "좋아. 반반 하자."
+  }
+ },
+ "c_ill_put_a_reminder_in_my_calendar": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a husband sets a phone reminder so he will not forget an appointment",
+  "moment": "In the family kitchen in the morning, with a fridge covered in old forgotten sticky notes, a coffee machine and a table with two mugs: Sam taps his phone, whose screen shows a calendar grid with a big bell icon on one day; Leila stands beside him with folded arms and a teasing smile, pointing with her chin at the fridge full of sticky notes he forgot",
+  "show": [
+   "kitchen with coffee machine and two mugs",
+   "fridge covered in many sticky notes",
+   "Sam tapping his phone with a calendar grid and a big bell icon",
+   "Leila with folded arms and a teasing smile"
+  ],
+  "hook": "the big bell icon on Sam's phone calendar next to the fridge full of forgotten sticky notes",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on the sticky notes",
+   "clock numbers"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Good. You always forget!",
+  "reply_show": "Leila folds her arms with a teasing smile and nods towards the fridge full of old sticky notes",
+  "reply_tr": {
+   "nl": "Goed. Je vergeet het altijd!",
+   "de": "Gut. Du vergisst es sonst immer!",
+   "fr": "Bien. Tu oublies toujours !",
+   "es": "Bien. ¡Siempre se te olvida!",
+   "it": "Bene. Te lo dimentichi sempre!",
+   "pt": "Ótimo. Esqueces-te sempre!",
+   "tr": "İyi. Hep unutuyorsun!",
+   "pl": "Dobrze. Zawsze zapominasz!",
+   "uk": "Добре. Ти завжди забуваєш!",
+   "ar": "جيد. أنت تنسى دائمًا!",
+   "fa": "خوبه. تو همیشه یادت می‌ره!",
+   "hi": "अच्छा। तुम हमेशा भूल जाते हो!",
+   "zh": "好。你总是忘！",
+   "ja": "よかった。いつも忘れるもんね！",
+   "ko": "좋아. 당신은 맨날 잊어버리잖아!"
+  }
+ },
+ "c_this_time_next_week_ill_be_sitting_on_a_beach": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "on a cold rainy day a woman dreams of the beach holiday she will be on next week",
+  "moment": "At a bus stop shelter on a grey, rainy street with puddles and bare trees: Zara, a grown-up woman as tall as Omid, stands under a dripping umbrella in a raincoat, smiling dreamily, and a big thought cloud above her shows herself relaxing in a beach chair under a sunny sky with palm trees and blue sea; Omid beside her, wet and shivering under his own small umbrella, looks up at her thought cloud with an envious, laughing face",
+  "show": [
+   "bus stop shelter on a grey rainy street",
+   "puddles and bare trees",
+   "Zara under an umbrella smiling dreamily",
+   "thought cloud with Zara in a beach chair, sun, palm trees and sea",
+   "Omid shivering under a small umbrella, envious and laughing"
+  ],
+  "hook": "the sunny beach thought cloud above the grey rain",
+  "avoid": [
+   "text",
+   "numbers",
+   "bus route numbers",
+   "calendar"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Lucky you! Send me a photo.",
+  "reply_show": "Omid, wet and shivering, looks up at her beach thought cloud with an envious laugh",
+  "reply_tr": {
+   "nl": "Bofkont! Stuur me een foto.",
+   "de": "Du Glückliche! Schick mir ein Foto.",
+   "fr": "Quelle chance ! Envoie-moi une photo.",
+   "es": "¡Qué suerte! Mándame una foto.",
+   "it": "Beata te! Mandami una foto.",
+   "pt": "Que sorte! Manda-me uma foto.",
+   "tr": "Ne şanslısın! Bana bir fotoğraf gönder.",
+   "pl": "Szczęściara! Wyślij mi zdjęcie.",
+   "uk": "Щасливиця! Надішли мені фото.",
+   "ar": "يا لحظك! أرسلي لي صورة.",
+   "fa": "خوش به حالت! برام عکس بفرست.",
+   "hi": "किस्मत वाली हो! मुझे एक फ़ोटो भेजना।",
+   "zh": "真羡慕你！给我发张照片。",
+   "ja": "いいなあ！写真送ってね。",
+   "ko": "좋겠다! 사진 보내 줘."
+  }
  }
 }
