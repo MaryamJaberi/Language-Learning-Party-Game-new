@@ -27196,5 +27196,111 @@
    "ja": "朝ごはんの後で手伝うよ。",
    "ko": "아침 먹고 도와줄게."
   }
+ },
+ "c_i_need_to_pick_up_a_prescription": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a woman at the pharmacy counter hands over her doctor's prescription to collect her medicine",
+  "moment": "In a bright pharmacy with shelves of medicine boxes, a counter and a small basket of plasters: Leila stands at the counter and hands a small paper prescription with a doctor's stamp shape across to the pharmacist; Zara, a grown-up woman as tall as Leila, in a white pharmacist coat behind the counter, takes the paper with one hand and holds up a small white medicine box in the other, showing two fingers for twice a day",
+  "show": [
+   "pharmacy shelves with medicine boxes",
+   "counter with a basket of plasters",
+   "Leila handing over a small paper prescription",
+   "Zara in a white coat holding up a medicine box",
+   "Zara showing two fingers"
+  ],
+  "hook": "the small paper prescription passing from Leila's hand to the pharmacist's",
+  "avoid": [
+   "text",
+   "writing on the prescription",
+   "pill bottles with labels",
+   "green cross with letters"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Here you are. Twice a day.",
+  "reply_show": "Zara holds up a small white medicine box and shows two fingers",
+  "reply_tr": {
+   "nl": "Alstublieft. Twee keer per dag.",
+   "de": "Bitte schön. Zweimal am Tag.",
+   "fr": "Voilà. Deux fois par jour.",
+   "es": "Aquí tiene. Dos veces al día.",
+   "it": "Ecco a lei. Due volte al giorno.",
+   "pt": "Aqui está. Duas vezes por dia.",
+   "tr": "Buyurun. Günde iki kez.",
+   "pl": "Proszę. Dwa razy dziennie.",
+   "uk": "Ось, будь ласка. Двічі на день.",
+   "ar": "تفضلي. مرتين في اليوم.",
+   "fa": "بفرمایید. روزی دو بار.",
+   "hi": "यह लीजिए। दिन में दो बार।",
+   "zh": "给您。一天两次。",
+   "ja": "どうぞ。一日二回です。",
+   "ko": "여기 있어요. 하루에 두 번이요."
+  }
+ },
+ "c_i_used_to_play_the_guitar_when_i_was_younger": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "grandpa shows his grandson the old guitar he played when he was young",
+  "moment": "In a cosy living room with a sofa, a rug and a bookshelf: Yusuf sits on the sofa holding an old wooden guitar on his lap, smiling and pointing at an open photo album beside him that shows a photo of himself as a young man with dark hair playing the same guitar; Timo sits next to him, eyes wide, and points excitedly at the guitar strings",
+  "show": [
+   "cosy living room with sofa, rug and bookshelf",
+   "Yusuf holding an old wooden guitar",
+   "open photo album with young Yusuf playing the same guitar",
+   "Timo pointing excitedly at the guitar"
+  ],
+  "hook": "the photo of young dark-haired Yusuf with the same guitar he now holds",
+  "avoid": [
+   "text",
+   "music notes",
+   "sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "timo"
+  ],
+  "reply": "Can you play a song for me?",
+  "reply_show": "Timo points excitedly at the guitar strings with wide, hopeful eyes",
+  "reply_tr": {
+   "nl": "Kun je een liedje voor me spelen?",
+   "de": "Kannst du mir ein Lied vorspielen?",
+   "fr": "Tu peux me jouer une chanson ?",
+   "es": "¿Me tocas una canción?",
+   "it": "Mi suoni una canzone?",
+   "pt": "Podes tocar uma música para mim?",
+   "tr": "Bana bir şarkı çalar mısın?",
+   "pl": "Zagrasz mi piosenkę?",
+   "uk": "Зіграєш мені пісню?",
+   "ar": "هل تعزف لي أغنية؟",
+   "fa": "می‌تونی برام یه آهنگ بزنی؟",
+   "hi": "क्या आप मेरे लिए एक गाना बजा सकते हैं?",
+   "zh": "你能给我弹一首歌吗？",
+   "ja": "一曲弾いてくれる？",
+   "ko": "나한테 노래 한 곡 쳐 줄 수 있어요?"
+  }
+ },
+ "c_i_try_to_walk_instead_of_taking_the_car": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a grandmother chooses to walk to the shops through the park and leaves the car at home",
+  "moment": "On a sunny morning path through a green park with trees, ducks on a pond and a bench: Rosa walks briskly in comfortable shoes, carrying a cloth shopping bag with bread and apples, smiling; behind her, at the park gate, her small car stands parked and unused with a few autumn leaves lying on its roof",
+  "show": [
+   "green park path with trees, pond and ducks",
+   "Rosa walking briskly with a cloth shopping bag",
+   "bread and apples in the bag",
+   "her parked car with leaves on its roof behind her"
+  ],
+  "hook": "the unused car with leaves on its roof left behind while Rosa walks",
+  "avoid": [
+   "text",
+   "number plate",
+   "traffic signs",
+   "other people"
+  ],
+  "cast": [
+   "rosa"
+  ]
  }
 }
