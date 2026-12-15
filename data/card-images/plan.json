@@ -40368,6 +40368,10 @@
    "clarity": 2,
    "correctness": 2
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Mia is holding a phone, talking on a phone. Sam is listening. Mia is the one saying \"Call me anytime\" to Sam.",
   "cast": [
    "leila",
@@ -40375,11 +40379,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1624,
@@ -40522,17 +40522,17 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Omid is laughing. Adam is laughing. Omid is the one saying \"I needed a laugh\" to Adam.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1630,
@@ -40848,6 +40848,10 @@
    "total": 9,
    "note": "kit not visibly muddy"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Nika is talking. Omid is listening. Nika is the one saying \"Tomorrow is another day\" to Omid.",
   "cast": [
    "yusuf",
@@ -40855,11 +40859,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1643,
@@ -41023,6 +41023,10 @@
    "total": 9,
    "note": "Leila looks happy rather than tired"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room, at night. Timo is smiling. Nika is listening. Timo is the one saying \"You've made my evening\" to Nika.",
   "cast": [
    "leila",
@@ -41031,11 +41035,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1650,
@@ -41233,6 +41233,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Omid is smiling. A waiter looks thoughtful and unsure. Omid is the one saying \"Could we have a high chair?\" to a waiter. A chair clearly visible.",
   "cast": [
    "leila",
@@ -41241,11 +41245,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1658,
@@ -41854,6 +41854,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Yusuf looks unwell and pale and is coughing into a fist. A doctor looks worried and concerned. Yusuf is the one saying \"I'm allergic to gluten\" to a doctor.",
   "cast": [
    "leila",
@@ -41861,11 +41865,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1681,
@@ -42030,6 +42030,10 @@
    "total": 9,
    "note": "remade once: first try drew Zara like a child; umbrella closed"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Mia is talking. Timo is listening. Mia is the one saying \"I'll probably stay home\" to Timo.",
   "cast": [
    "yusuf",
@@ -42037,11 +42041,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1688,
@@ -42428,14 +42428,17 @@
   "en": "I need to book a doctor's appointment",
   "character": "yusuf",
   "file": "c_i_need_to_book_a_doctors_appointment.webp",
-  "prompt": "Card illustration for the phrase \"I need to book a doctor's appointment\". Setting: in a doctor's examination room. Yusuf is holding a book. A doctor is listening. Yusuf is the one saying \"I need to book a doctor's appointment\" to a doctor. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I need to book a doctor's appointment\". What a learner must understand from the picture alone: a mother sees her son is ill at home and decides to call the doctor's surgery for an appointment. The moment: In the family living room in the morning: Timo lies on the sofa under a blanket with a red nose, a tissue box and a glass of water beside him; Leila sits on the edge of the sofa with one hand on his forehead and holds her phone in the other hand, looking at Sam; Sam, in his coat by the door with his work bag, stops and nods. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: living room sofa with Timo under a blanket, red nose, tissue box and glass of water, Leila's hand on Timo's forehead, phone in her other hand, Sam in his coat by the door, nodding. The detail that makes it stick: Leila's hand on the sick boy's forehead and the phone ready in her other hand. Two people talk: the first person says \"I need to book a doctor's appointment\" and the second person answers \"I can take him tomorrow.\". Show the answer through action and objects, never as words: Sam stops at the door in his coat and nods, pointing to himself. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, phone screen content, thermometer with numbers, doctor in the room. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Yusuf is holding a book. A doctor is listening. Yusuf is the one saying \"I need to book a doctor's appointment\" to a doctor.",
   "cast": [
-   "yusuf"
+   "leila",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1704,
@@ -42931,16 +42934,16 @@
   "prompt": "Card illustration for the phrase \"I need a sick note\". Setting: in a doctor's examination room. Leila looks unwell and pale and is coughing into a fist. A doctor looks worried and concerned. Leila is the one saying \"I need a sick note\" to a doctor. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Leila looks unwell and pale and is coughing into a fist. A doctor looks worried and concerned. Leila is the one saying \"I need a sick note\" to a doctor.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
-  "groupOf": "c_i_think_im_coming_down_with_something",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_i_think_im_coming_down_with_something"
  },
  {
   "order": 1722,
@@ -42964,6 +42967,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room, at night. Rosa is talking. A doctor is listening. Rosa is the one saying \"I need an early night\" to a doctor.",
   "cast": [
    "leila",
@@ -42972,11 +42979,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1723,
@@ -43135,6 +43138,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Ryan is smiling and is with a hand on the chin. A doctor is listening. Ryan is the one saying \"I think I'm coming down with something\" to a doctor.",
   "cast": [
    "leila",
@@ -43142,11 +43149,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1730,
@@ -43647,6 +43650,10 @@
    "total": 9,
    "note": "Sam points rather than both arms wide"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "A wide view of home, with no people, so the place itself is the subject.",
   "cast": [
    "sam",
@@ -43655,11 +43662,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1748,
@@ -43718,15 +43721,17 @@
   "en": "The neighbours are too loud",
   "character": "sam",
   "file": "c_the_neighbours_are_too_loud.webp",
-  "prompt": "Card illustration for the sentence \"The neighbours are too loud\": a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The neighbours are too loud\". What a learner must understand from the picture alone: late at night a couple can't sleep because the upstairs neighbours are having a noisy party. The moment: In a dark bedroom at night with the moon in the window: Leila sits up in bed in pyjamas, pressing a pillow over one ear with a tired, annoyed face and pointing up at the ceiling, where the lamp is swinging and a picture frame on the wall hangs crooked; Sam, in pyjamas beside her, nods and holds up a calming hand; Pepper the orange cat hides under the blanket. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: dark bedroom with moon in the window, Leila sitting up, pillow over one ear, pointing at the ceiling, ceiling lamp swinging, crooked picture frame, Sam nodding with a calming hand, Pepper hiding under the blanket. The detail that makes it stick: the swinging ceiling lamp Leila points at while pressing a pillow to her ear. Two people talk: the first person says \"The neighbours are too loud\" and the second person answers \"I'll talk to them tomorrow.\". Show the answer through action and objects, never as words: Sam nods and holds up a calming hand towards Leila. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, music notes, sound marks, clock with numbers, people upstairs. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Omid is talking. Yusuf is listening. Omid is the one saying \"The neighbours are too loud\" to Yusuf.",
   "cast": [
-   "omid",
-   "yusuf"
+   "leila",
+   "sam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1751,
@@ -43750,6 +43755,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Mia is holding some water. Timo is listening. Mia is the one saying \"There's no hot water\" to Timo.",
   "cast": [
    "nika",
@@ -43757,11 +43766,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1752,
@@ -43823,17 +43828,17 @@
   "prompt": "Card illustration for the phrase \"Who do I call for repairs?\". Setting: in a cozy family living room. Yusuf is smiling and is holding a phone, talking on a phone. Tony looks thoughtful and unsure. Yusuf is the one saying \"Who do I call for repairs?\" to Tony. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Yusuf is smiling and is holding a phone, talking on a phone. Tony looks thoughtful and unsure. Yusuf is the one saying \"Who do I call for repairs?\" to Tony.",
   "cast": [
    "yusuf",
    "tony"
   ],
   "genericSituation": false,
-  "groupOf": "c_theres_no_hot_water",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_theres_no_hot_water"
  },
  {
   "order": 1755,
@@ -44202,6 +44207,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Yusuf is smiling and is with a hand on the forehead. Sofia is listening. Yusuf is the one saying \"I almost forgot\" to Sofia.",
   "cast": [
    "sam",
@@ -44209,11 +44218,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1771,
@@ -45363,6 +45368,10 @@
    "total": 9,
    "note": "coins small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Luca is holding a card. Nora is listening. Luca is the one saying \"I left my card at home\" to Nora.",
   "cast": [
    "adam",
@@ -45370,11 +45379,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1819,
@@ -48131,16 +48136,16 @@
   "prompt": "Card illustration for the phrase \"Can I pay in cash?\". Setting: in a small grocery shop. Rosa is holding some money. A cashier looks thoughtful and unsure. Rosa is the one saying \"Can I pay in cash?\" to a cashier. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Rosa is holding some money. A cashier looks thoughtful and unsure. Rosa is the one saying \"Can I pay in cash?\" to a cashier.",
   "cast": [
    "rosa"
   ],
   "genericSituation": false,
-  "groupOf": "c_i_left_my_card_at_home",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_i_left_my_card_at_home"
  },
  {
   "order": 1936,
@@ -48225,16 +48230,16 @@
   "prompt": "Card illustration for the phrase \"Do you have the receipt?\". Setting: in a small grocery shop. Rosa is talking. A cashier looks thoughtful and unsure. Rosa is the one saying \"Do you have the receipt?\" to a cashier. A table and a receipt clearly visible. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Rosa is talking. A cashier looks thoughtful and unsure. Rosa is the one saying \"Do you have the receipt?\" to a cashier. A table and a receipt clearly visible.",
   "cast": [
    "rosa"
   ],
   "genericSituation": false,
-  "groupOf": "c_i_want_to_return_this",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_i_want_to_return_this"
  },
  {
   "order": 1940,
@@ -48359,6 +48364,10 @@
    "clarity": 1,
    "correctness": 2
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Marta is smiling. Rosa is listening. Marta is the one saying \"I want to return this\" to Rosa.",
   "cast": [
    "rosa",
@@ -48366,11 +48375,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1945,
@@ -49448,6 +49453,10 @@
    "total": 9,
    "note": "small sparkle marks by the thumb"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Omid is talking. Adam is listening. Omid is the one saying \"I'll bring dessert\" to Adam.",
   "cast": [
    "zara",
@@ -49455,11 +49464,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1991,
@@ -49553,6 +49558,10 @@
    "total": 9,
    "note": "Rosa already arm in arm rather than stepping out of the door"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Marta is talking. Rona is listening. Marta is the one saying \"I'll walk you home\" to Rona.",
   "cast": [
    "omid",
@@ -49560,11 +49569,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1995,
@@ -49849,6 +49854,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is talking. Yusuf looks thoughtful and unsure. Rosa is the one saying \"Shall we split a taxi?\" to Yusuf.",
   "cast": [
    "nika",
@@ -49856,11 +49865,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2007,
@@ -49980,6 +49985,10 @@
    "total": 9,
    "note": "tray behind back only partly visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony looks surprised. Sofia is smiling. Tony is the one saying \"Surprise me\" to Sofia.",
   "cast": [
    "timo",
@@ -49987,11 +49996,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2012,
@@ -50090,6 +50095,10 @@
    "total": 9,
    "note": "Adam points at Nika rather than at the cinema cloud"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila is talking. Timo looks thoughtful and unsure. Leila is the one saying \"What time should we meet?\" to Timo. A table and a clock clearly visible.",
   "cast": [
    "adam",
@@ -50097,11 +50106,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2016,
@@ -50301,17 +50306,17 @@
   "prompt": "Card illustration for the phrase \"I had a late night\". Setting: in a cozy family living room, at night. Rosa is running. Sofia is listening. Rosa is the one saying \"I had a late night\" to Sofia. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room, at night. Rosa is running. Sofia is listening. Rosa is the one saying \"I had a late night\" to Sofia.",
   "cast": [
    "rosa",
    "sofia"
   ],
   "genericSituation": false,
-  "groupOf": "c_i_need_an_early_night",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_i_need_an_early_night"
  },
  {
   "order": 2025,
@@ -50565,6 +50570,10 @@
    "total": 9,
    "note": "laptop bag looks like a shoulder bag"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila is eating. Sofia looks thoughtful and unsure. Leila is the one saying \"Shall we grab a bite?\" to Sofia.",
   "cast": [
    "sam",
@@ -50572,11 +50581,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2036,
@@ -51255,6 +51260,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sofia is talking. Tony is listening. Sofia is the one saying \"I'll send a screenshot\" to Tony.",
   "cast": [
    "adam",
@@ -51262,11 +51271,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2061,
@@ -51292,6 +51297,10 @@
    "total": 9,
    "note": "phone held at chest height rather than at the mouth"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Sofia is listening. Zara is the one saying \"I'll send a voice note\" to Sofia.",
   "cast": [
    "timo",
@@ -51300,11 +51309,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2062,
@@ -51731,6 +51736,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is talking. Sofia looks thoughtful and unsure. Eva is the one saying \"Could I have an extra towel?\" to Sofia. A table and a towel clearly visible.",
   "cast": [
    "rosa",
@@ -51738,11 +51747,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2077,
@@ -51804,6 +51809,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is smiling. Eva looks thoughtful and unsure. Omid is the one saying \"Could you take a photo of us, please?\" to Eva. A table and a camera clearly visible.",
   "cast": [
    "sam",
@@ -51812,11 +51821,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2079,
@@ -51842,6 +51847,10 @@
    "total": 8,
    "note": "five spread fingers small, not a strong focal point"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Marta is smiling. Eva looks thoughtful and unsure. Marta is the one saying \"Could you wait five minutes?\" to Eva.",
   "cast": [
    "nika",
@@ -51849,11 +51858,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2080,
@@ -51929,6 +51934,10 @@
    "total": 9,
    "note": "Omid stands beside Nika rather than at his desk"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Marta is smiling. Omid is listening. Marta is the one saying \"Don't wait for me\" to Omid.",
   "cast": [
    "nika",
@@ -51937,11 +51946,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2083,
@@ -52445,17 +52450,17 @@
   "prompt": "Card illustration for the phrase \"I'll meet you at the entrance\". Setting: on a train station platform. Omid is smiling. Eva is listening. Omid is the one saying \"I'll meet you at the entrance\" to Eva. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is smiling. Eva is listening. Omid is the one saying \"I'll meet you at the entrance\" to Eva.",
   "cast": [
    "omid",
    "eva"
   ],
   "genericSituation": false,
-  "groupOf": "c_what_time_should_we_meet",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_what_time_should_we_meet"
  },
  {
   "order": 2104,
@@ -52571,6 +52576,10 @@
    "total": 9,
    "note": "Rosa watch tap not clearly visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is talking. Sofia looks thoughtful and unsure. Eva is the one saying \"Is breakfast included?\" to Sofia.",
   "cast": [
    "yusuf",
@@ -52579,11 +52588,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2109,
@@ -52600,17 +52605,17 @@
   "prompt": "Card illustration for the phrase \"Is breakfast until 10?\". Setting: on a train station platform. Omid is talking. Sofia looks thoughtful and unsure. Omid is the one saying \"Is breakfast until 10?\" to Sofia. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is talking. Sofia looks thoughtful and unsure. Omid is the one saying \"Is breakfast until 10?\" to Sofia.",
   "cast": [
    "omid",
    "sofia"
   ],
   "genericSituation": false,
-  "groupOf": "c_is_breakfast_included",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_is_breakfast_included"
  },
  {
   "order": 2110,
@@ -52977,17 +52982,17 @@
   "prompt": "Card illustration for the phrase \"What time is check-out?\". Setting: on a train station platform. Omid is smiling. Sofia looks thoughtful and unsure. Omid is the one saying \"What time is check-out?\" to Sofia. A table and a clock clearly visible. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is smiling. Sofia looks thoughtful and unsure. Omid is the one saying \"What time is check-out?\" to Sofia. A table and a clock clearly visible.",
   "cast": [
    "omid",
    "sofia"
   ],
   "genericSituation": false,
-  "groupOf": "c_where_do_i_put_my_suitcase",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_where_do_i_put_my_suitcase"
  },
  {
   "order": 2124,
@@ -53058,6 +53063,10 @@
    "total": 9,
    "note": "thought cloud small; trolley far from Sam"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Sofia looks thoughtful and unsure and is with a hand on the chin. Tony is smiling and is pointing. Sofia is the one saying \"Where do I put my suitcase?\" to Tony. A suitcase clearly visible.",
   "cast": [
    "sam",
@@ -53065,11 +53074,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2127,
@@ -54509,17 +54514,17 @@
   "prompt": "Card illustration for the phrase \"I'm off on Monday\". Setting: in an office. Sam is talking. Luca is listening. Sam is the one saying \"I'm off on Monday\" to Luca. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Sam is talking. Luca is listening. Sam is the one saying \"I'm off on Monday\" to Luca.",
   "cast": [
    "sam",
    "luca"
   ],
   "genericSituation": false,
-  "groupOf": "c_whos_on_call_this_weekend",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_whos_on_call_this_weekend"
  },
  {
   "order": 2182,
@@ -55222,6 +55227,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Zara is holding a phone, talking on a phone. Luca looks thoughtful and unsure. Zara is the one saying \"Who's on call this weekend?\" to Luca.",
   "cast": [
    "sam",
@@ -55230,11 +55239,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2211,
@@ -60875,17 +60880,17 @@
    "clarity": 2,
    "correctness": 2
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a bedroom. Adam is smiling. Nika is listening. Adam is the one saying \"I'll set an alarm for seven\" to Nika.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2451,
@@ -63862,6 +63867,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling. Omid is listening. Adam is the one saying \"We're having the in-laws over on Sunday\" to Omid.",
   "cast": [
    "leila",
@@ -63871,11 +63880,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2567,
@@ -66283,17 +66288,17 @@
   "prompt": "Card illustration for the phrase \"I'll report it to the building manager\". Setting: in an office. Zara is talking. Sofia is listening. Zara is the one saying \"I'll report it to the building manager\" to Sofia. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Zara is talking. Sofia is listening. Zara is the one saying \"I'll report it to the building manager\" to Sofia.",
   "cast": [
    "zara",
    "sofia"
   ],
   "genericSituation": false,
-  "groupOf": "c_theres_no_hot_water",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_theres_no_hot_water"
  },
  {
   "order": 2667,
@@ -75396,17 +75401,17 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a city street. Luca is smiling. Tony is listening. Luca is the one saying \"I usually cycle to work when it's dry\" to Tony.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3056,
@@ -75744,6 +75749,10 @@
    "clarity": 1,
    "correctness": 2
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is smiling. Eva is listening. Omid is the one saying \"The last train leaves at eleven\" to Eva. A train clearly visible.",
   "cast": [
    "sam",
@@ -75751,11 +75760,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3069,
@@ -86072,6 +86077,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a classroom. Rona is smiling. A teacher looks thoughtful and unsure. Rona is the one saying \"I'll miss next week's session; can I catch up online?\" to a teacher.",
   "cast": [
    "nika",
@@ -86080,11 +86089,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3517,
@@ -87573,6 +87578,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a beach. Sara is talking. Tony is listening. Sara is the one saying \"The river's been unsafe to swim in for years\" to Tony.",
   "cast": [
    "yusuf",
@@ -87580,11 +87589,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3584,
@@ -88306,6 +88311,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Eva is holding some water. A waiter looks thoughtful and unsure. Eva is the one saying \"Could we have some water while we look at the menu?\" to a waiter.",
   "cast": [
    "rosa",
@@ -88314,11 +88323,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3616,
@@ -107048,6 +107053,10 @@
    "clarity": 2,
    "correctness": 2
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Sara is smiling. Timo is listening. Sara is the one saying \"I'll bring a ball in case the courts are free\" to Timo. A table and a ball clearly visible.",
   "cast": [
    "timo",
@@ -107055,11 +107064,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4448,
@@ -107931,6 +107936,10 @@
    "clarity": 2,
    "correctness": 1
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Timo is listening. Zara is the one saying \"Could you send the wifi password again? It dropped\" to Timo.",
   "cast": [
    "mia",
@@ -107938,11 +107947,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4486,
@@ -110704,17 +110709,17 @@
   "prompt": "Card illustration for the phrase \"Which platform is the last train from?\". Setting: on a train station platform. Omid is talking. Tony looks thoughtful and unsure. Omid is the one saying \"Which platform is the last train from?\" to Tony. A train clearly visible. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is talking. Tony looks thoughtful and unsure. Omid is the one saying \"Which platform is the last train from?\" to Tony. A train clearly visible.",
   "cast": [
    "omid",
    "tony"
   ],
   "genericSituation": false,
-  "groupOf": "c_the_last_train_leaves_at_eleven",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_the_last_train_leaves_at_eleven"
  },
  {
   "order": 4609,

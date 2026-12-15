@@ -26982,5 +26982,91 @@
    "ja": "うん、もうお腹ぺこぺこ！",
    "ko": "응, 배고파 죽겠어!"
   }
+ },
+ "c_the_neighbours_are_too_loud": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "late at night a couple can't sleep because the upstairs neighbours are having a noisy party",
+  "moment": "In a dark bedroom at night with the moon in the window: Leila sits up in bed in pyjamas, pressing a pillow over one ear with a tired, annoyed face and pointing up at the ceiling, where the lamp is swinging and a picture frame on the wall hangs crooked; Sam, in pyjamas beside her, nods and holds up a calming hand; Pepper the orange cat hides under the blanket",
+  "show": [
+   "dark bedroom with moon in the window",
+   "Leila sitting up, pillow over one ear, pointing at the ceiling",
+   "ceiling lamp swinging, crooked picture frame",
+   "Sam nodding with a calming hand",
+   "Pepper hiding under the blanket"
+  ],
+  "hook": "the swinging ceiling lamp Leila points at while pressing a pillow to her ear",
+  "avoid": [
+   "text",
+   "music notes",
+   "sound marks",
+   "clock with numbers",
+   "people upstairs"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "I'll talk to them tomorrow.",
+  "reply_show": "Sam nods and holds up a calming hand towards Leila",
+  "reply_tr": {
+   "nl": "Ik praat morgen met ze.",
+   "de": "Ich rede morgen mit ihnen.",
+   "fr": "Je leur parlerai demain.",
+   "es": "Mañana hablo con ellos.",
+   "it": "Domani ci parlo io.",
+   "pt": "Amanhã eu falo com eles.",
+   "tr": "Yarın onlarla konuşurum.",
+   "pl": "Jutro z nimi porozmawiam.",
+   "uk": "Я завтра з ними поговорю.",
+   "ar": "سأتحدث معهم غدًا.",
+   "fa": "فردا باهاشون حرف می‌زنم.",
+   "hi": "मैं कल उनसे बात करूँगा।",
+   "zh": "我明天去跟他们说。",
+   "ja": "明日、話してくるよ。",
+   "ko": "내일 내가 얘기해 볼게."
+  }
+ },
+ "c_i_need_to_book_a_doctors_appointment": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a mother sees her son is ill at home and decides to call the doctor's surgery for an appointment",
+  "moment": "In the family living room in the morning: Timo lies on the sofa under a blanket with a red nose, a tissue box and a glass of water beside him; Leila sits on the edge of the sofa with one hand on his forehead and holds her phone in the other hand, looking at Sam; Sam, in his coat by the door with his work bag, stops and nods",
+  "show": [
+   "living room sofa with Timo under a blanket, red nose",
+   "tissue box and glass of water",
+   "Leila's hand on Timo's forehead, phone in her other hand",
+   "Sam in his coat by the door, nodding"
+  ],
+  "hook": "Leila's hand on the sick boy's forehead and the phone ready in her other hand",
+  "avoid": [
+   "text",
+   "phone screen content",
+   "thermometer with numbers",
+   "doctor in the room"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "I can take him tomorrow.",
+  "reply_show": "Sam stops at the door in his coat and nods, pointing to himself",
+  "reply_tr": {
+   "nl": "Ik kan hem morgen brengen.",
+   "de": "Ich kann ihn morgen hinbringen.",
+   "fr": "Je peux l'emmener demain.",
+   "es": "Yo puedo llevarlo mañana.",
+   "it": "Posso portarlo io domani.",
+   "pt": "Eu posso levá-lo amanhã.",
+   "tr": "Yarın ben götürebilirim.",
+   "pl": "Mogę go jutro zawieźć.",
+   "uk": "Я можу відвезти його завтра.",
+   "ar": "يمكنني أن آخذه غدًا.",
+   "fa": "من فردا می‌تونم ببرمش.",
+   "hi": "मैं कल उसे ले जा सकता हूँ।",
+   "zh": "我明天可以带他去。",
+   "ja": "明日なら僕が連れて行けるよ。",
+   "ko": "내일은 내가 데려갈 수 있어."
+  }
  }
 }
