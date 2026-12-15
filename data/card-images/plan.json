@@ -42011,15 +42011,16 @@
   "en": "I'll call you later",
   "character": "sam",
   "file": "c_ill_call_you_later.webp",
-  "prompt": "Card illustration for the phrase \"I'll call you later\". Setting: in a cozy family living room. Sofia is holding a phone, talking on a phone. Adam is listening. Sofia is the one saying \"I'll call you later\" to Adam. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll call you later\". What a learner must understand from the picture alone: a student's phone rings in the quiet university library, so she whispers that she will call back later. The moment: In a quiet university library with tall bookshelves and long wooden tables: Nika sits at a table with open books and a laptop, holding her phone to her ear and cupping her other hand around her mouth as she whispers, eyebrows raised apologetically; behind her a librarian at the desk looks over with a finger on his lips; two other students read at the next table. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: quiet library with tall bookshelves and a long table, Nika whispering into her phone with a hand cupped around her mouth, open books and a laptop in front of her, librarian in the background with a finger on his lips. The detail that makes it stick: Nika's hand cupped around her mouth on the phone while the librarian puts a finger to his lips. Do not show: text, book titles, phone screen content, sound marks, signs with writing. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Sofia is holding a phone, talking on a phone. Adam is listening. Sofia is the one saying \"I'll call you later\" to Adam.",
   "cast": [
-   "sofia",
-   "adam"
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1687,
@@ -42070,15 +42071,18 @@
   "en": "We're going to be late",
   "character": "zara",
   "file": "c_were_going_to_be_late.webp",
-  "prompt": "Card illustration for the phrase \"We're going to be late\". Setting: in a cozy family living room. Rosa is running. Adam is listening. Rosa is the one saying \"We're going to be late\" to Adam. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"We're going to be late\". What a learner must understand from the picture alone: a father waits at the open front door with the car keys while his son still searches for a shoe. The moment: In the family hallway in the morning with the front door open and the car visible outside: Sam stands at the door in his coat, holding car keys and tapping his wristwatch with a hurried face; Mia, in her coat and backpack, waits beside him; Timo kneels on the hallway floor with only one shoe on, looking under the coat rack and the shoe rack for the other shoe with a panicked face. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: hallway with open front door and the car outside, Sam in a coat with car keys tapping his wristwatch, Mia ready in coat and backpack, Timo kneeling with one shoe on, searching under the shoe rack. The detail that makes it stick: Sam tapping his watch while Timo, with one shoe on, searches under the shoe rack. Two people talk: the first person says \"We're going to be late\" and the second person answers \"I can't find my other shoe!\". Show the answer through action and objects, never as words: Timo kneels with one shoe on and looks up at Sam with a panicked face, holding up his bare-socked foot. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, clock with numbers, school sign. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Rosa is running. Adam is listening. Rosa is the one saying \"We're going to be late\" to Adam.",
   "cast": [
-   "rosa",
-   "adam"
+   "sam",
+   "timo",
+   "mia"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1689,
@@ -42092,15 +42096,17 @@
   "en": "We're meeting at 7",
   "character": "eva",
   "file": "c_were_meeting_at_7.webp",
-  "prompt": "Card illustration for the phrase \"We're meeting at 7\". Setting: in an office. Luca is talking. Adam is listening. Luca is the one saying \"We're meeting at 7\" to Adam. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"We're meeting at 7\". What a learner must understand from the picture alone: two teenage cousins on a video call agree when to meet for football this evening. The moment: Ryan sits at his desk in his bedroom in the afternoon on a video call on a tablet propped on the desk; on the tablet screen Rona is visible holding up a football and pointing at a round wall clock behind her whose hands point to seven; Ryan holds up his football boots and gives a thumbs up to the screen. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: teen bedroom desk with a tablet on a stand, Rona on the tablet screen holding a football, pointing at a wall clock with hands at seven, Ryan holding up football boots with a thumbs up. The detail that makes it stick: Rona pointing at the clock hands at seven while Ryan holds up his football boots. Two people talk: the first person says \"We're meeting at 7\" and the second person answers \"See you there!\". Show the answer through action and objects, never as words: Ryan holds up his football boots and gives a thumbs up to the tablet. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers on the clock, app icons, phone screen text. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Luca is talking. Adam is listening. Luca is the one saying \"We're meeting at 7\" to Adam.",
   "cast": [
-   "luca",
-   "adam"
+   "ryan",
+   "rona"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1690,

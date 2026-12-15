@@ -28258,5 +28258,112 @@
    "ja": "いいよ、見ておくね。",
    "ko": "그럼요, 제가 봐 둘게요."
   }
+ },
+ "c_ill_call_you_later": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a student's phone rings in the quiet university library, so she whispers that she will call back later",
+  "moment": "In a quiet university library with tall bookshelves and long wooden tables: Nika sits at a table with open books and a laptop, holding her phone to her ear and cupping her other hand around her mouth as she whispers, eyebrows raised apologetically; behind her a librarian at the desk looks over with a finger on his lips; two other students read at the next table",
+  "show": [
+   "quiet library with tall bookshelves and a long table",
+   "Nika whispering into her phone with a hand cupped around her mouth",
+   "open books and a laptop in front of her",
+   "librarian in the background with a finger on his lips"
+  ],
+  "hook": "Nika's hand cupped around her mouth on the phone while the librarian puts a finger to his lips",
+  "avoid": [
+   "text",
+   "book titles",
+   "phone screen content",
+   "sound marks",
+   "signs with writing"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_were_going_to_be_late": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a father waits at the open front door with the car keys while his son still searches for a shoe",
+  "moment": "In the family hallway in the morning with the front door open and the car visible outside: Sam stands at the door in his coat, holding car keys and tapping his wristwatch with a hurried face; Mia, in her coat and backpack, waits beside him; Timo kneels on the hallway floor with only one shoe on, looking under the coat rack and the shoe rack for the other shoe with a panicked face",
+  "show": [
+   "hallway with open front door and the car outside",
+   "Sam in a coat with car keys tapping his wristwatch",
+   "Mia ready in coat and backpack",
+   "Timo kneeling with one shoe on, searching under the shoe rack"
+  ],
+  "hook": "Sam tapping his watch while Timo, with one shoe on, searches under the shoe rack",
+  "avoid": [
+   "text",
+   "numbers",
+   "clock with numbers",
+   "school sign"
+  ],
+  "cast": [
+   "sam",
+   "timo",
+   "mia"
+  ],
+  "reply": "I can't find my other shoe!",
+  "reply_show": "Timo kneels with one shoe on and looks up at Sam with a panicked face, holding up his bare-socked foot",
+  "reply_tr": {
+   "nl": "Ik kan mijn andere schoen niet vinden!",
+   "de": "Ich finde meinen anderen Schuh nicht!",
+   "fr": "Je ne trouve pas mon autre chaussure !",
+   "es": "¡No encuentro mi otro zapato!",
+   "it": "Non trovo l'altra scarpa!",
+   "pt": "Não encontro o meu outro sapato!",
+   "tr": "Öbür ayakkabımı bulamıyorum!",
+   "pl": "Nie mogę znaleźć drugiego buta!",
+   "uk": "Я не можу знайти другий черевик!",
+   "ar": "لا أجد حذائي الآخر!",
+   "fa": "لنگهٔ دیگهٔ کفشم رو پیدا نمی‌کنم!",
+   "hi": "मुझे अपना दूसरा जूता नहीं मिल रहा!",
+   "zh": "我找不到另一只鞋了！",
+   "ja": "もう片方の靴が見つからない！",
+   "ko": "신발 한 짝을 못 찾겠어요!"
+  }
+ },
+ "c_were_meeting_at_7": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "two teenage cousins on a video call agree when to meet for football this evening",
+  "moment": "Ryan sits at his desk in his bedroom in the afternoon on a video call on a tablet propped on the desk; on the tablet screen Rona is visible holding up a football and pointing at a round wall clock behind her whose hands point to seven; Ryan holds up his football boots and gives a thumbs up to the screen",
+  "show": [
+   "teen bedroom desk with a tablet on a stand",
+   "Rona on the tablet screen holding a football, pointing at a wall clock with hands at seven",
+   "Ryan holding up football boots with a thumbs up"
+  ],
+  "hook": "Rona pointing at the clock hands at seven while Ryan holds up his football boots",
+  "avoid": [
+   "text",
+   "numbers on the clock",
+   "app icons",
+   "phone screen text"
+  ],
+  "cast": [
+   "ryan",
+   "rona"
+  ],
+  "reply": "See you there!",
+  "reply_show": "Ryan holds up his football boots and gives a thumbs up to the tablet",
+  "reply_tr": {
+   "nl": "Tot dan!",
+   "de": "Bis dann!",
+   "fr": "À tout à l'heure !",
+   "es": "¡Nos vemos allí!",
+   "it": "Ci vediamo lì!",
+   "pt": "Vemo-nos lá!",
+   "tr": "Orada görüşürüz!",
+   "pl": "Do zobaczenia na miejscu!",
+   "uk": "Побачимося там!",
+   "ar": "أراك هناك!",
+   "fa": "اونجا می‌بینمت!",
+   "hi": "वहीं मिलते हैं!",
+   "zh": "到时候见！",
+   "ja": "じゃあ、そこでね！",
+   "ko": "거기서 봐!"
+  }
  }
 }
