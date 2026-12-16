@@ -31342,5 +31342,154 @@
    "ja": "ちょっとだけでも来てよ！",
    "ko": "잠깐이라도 와 봐!"
   }
+ },
+ "c_i_am_running_a_bit_late": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a man on his bike is stopped at a railway crossing and calls to say he will arrive a little late",
+  "moment": "At a railway crossing on a country road: the red-and-white barrier is down with its red lights flashing, and a long freight train rolls past; Omid stands astride his bicycle at the barrier, phone to his ear, rubbing the back of his neck with an apologetic grin",
+  "show": [
+   "railway crossing barrier down with flashing red lights",
+   "long freight train passing",
+   "Omid on his bicycle with his phone to his ear, apologetic"
+  ],
+  "hook": "the lowered barrier and passing freight train that hold Omid up on his bike",
+  "avoid": [
+   "text",
+   "clocks",
+   "numbers",
+   "signs with writing",
+   "train logos"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_it_was_amazing_i_really_enjoyed_it": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a boy coming out of the circus with his grandfather says how much he loved the show",
+  "moment": "In the evening outside a big striped circus tent with lights: Timo jumps in the air with both arms up and a huge grin, a glowing light stick in one hand; Yusuf, holding Timo's jacket, laughs warmly and claps",
+  "show": [
+   "big striped circus tent with lights in the evening",
+   "Timo jumping with arms up holding a light stick",
+   "Yusuf holding a small jacket and clapping"
+  ],
+  "hook": "Timo jumping for joy with his light stick in front of the circus tent",
+  "avoid": [
+   "text",
+   "signs with writing",
+   "posters with writing",
+   "numbers",
+   "clowns"
+  ],
+  "cast": [
+   "timo",
+   "yusuf"
+  ],
+  "reply": "I'm glad! Let's come again.",
+  "reply_show": "Yusuf laughs and claps, holding Timo's jacket",
+  "reply_tr": {
+   "nl": "Wat fijn! Laten we nog eens gaan.",
+   "de": "Das freut mich! Lass uns wiederkommen.",
+   "fr": "Je suis content ! On reviendra.",
+   "es": "¡Me alegro! Volvamos otra vez.",
+   "it": "Che bello! Torniamoci ancora.",
+   "pt": "Que bom! Vamos voltar outra vez.",
+   "tr": "Sevindim! Yine gelelim.",
+   "pl": "Cieszę się! Przyjdźmy jeszcze raz.",
+   "uk": "Я радий! Прийдемо ще.",
+   "ar": "يسعدني ذلك! لنأتِ مرة أخرى.",
+   "fa": "خوشحالم! بازم میایم.",
+   "hi": "मुझे खुशी है! फिर आएँगे।",
+   "zh": "我很高兴！我们再来吧。",
+   "ja": "よかった！また来ようね。",
+   "ko": "다행이다! 또 오자."
+  }
+ },
+ "c_i_am_trying_to_save_money_for_a_holiday": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a clothes shop a student puts back an expensive jacket because she is saving for a trip",
+  "moment": "In a clothes shop: Nika hangs a shiny expensive jacket back on the rail with a determined little smile and with her other hand shows Adam her phone, whose screen shows a sunny beach with palm trees; Adam, holding a shopping bag, raises his eyebrows, impressed",
+  "show": [
+   "clothes rail with a shiny jacket",
+   "Nika putting the jacket back",
+   "phone screen with a sunny beach and palm trees",
+   "Adam with a shopping bag, impressed"
+  ],
+  "hook": "the jacket going back on the rail while the beach photo is held up",
+  "avoid": [
+   "text",
+   "price tags with numbers",
+   "brand logos",
+   "signs with writing",
+   "numbers"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Good plan! Where are you going?",
+  "reply_show": "Adam raises his eyebrows and leans in to look at the beach photo",
+  "reply_tr": {
+   "nl": "Goed plan! Waar ga je heen?",
+   "de": "Guter Plan! Wohin fährst du?",
+   "fr": "Bonne idée ! Tu vas où ?",
+   "es": "¡Buen plan! ¿Adónde vas?",
+   "it": "Bel piano! Dove vai?",
+   "pt": "Bom plano! Para onde vais?",
+   "tr": "İyi plan! Nereye gidiyorsun?",
+   "pl": "Dobry plan! Dokąd jedziesz?",
+   "uk": "Гарний план! Куди їдеш?",
+   "ar": "خطة جيدة! إلى أين ستذهبين؟",
+   "fa": "نقشهٔ خوبیه! کجا می‌ری؟",
+   "hi": "अच्छी योजना! कहाँ जा रही हो?",
+   "zh": "好计划！你要去哪儿？",
+   "ja": "いい計画だね！どこに行くの？",
+   "ko": "좋은 계획이네! 어디 가?"
+  }
+ },
+ "c_have_you_booked_your_flight_yet": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a man asks his wife whether she has booked her plane ticket, and she has just done it",
+  "moment": "In a living room: Zara (a grown-up woman as tall as Omid) sits at a laptop whose screen shows a big plane icon and a large green check mark; she turns with a happy grin and points at the screen; Omid leans over the back of the sofa holding a small packed suitcase and looks at the screen",
+  "show": [
+   "laptop screen with a plane icon and a big green check mark",
+   "Zara pointing at the screen, grinning",
+   "Omid holding a small suitcase, leaning in to look"
+  ],
+  "hook": "the big green check mark next to the plane icon on the laptop",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers",
+   "dates",
+   "airline logos"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Yes, just now!",
+  "reply_show": "Zara grins and points at the big green check mark on the screen",
+  "reply_tr": {
+   "nl": "Ja, net!",
+   "de": "Ja, gerade eben!",
+   "fr": "Oui, à l'instant !",
+   "es": "¡Sí, ahora mismo!",
+   "it": "Sì, proprio adesso!",
+   "pt": "Sim, agora mesmo!",
+   "tr": "Evet, az önce!",
+   "pl": "Tak, przed chwilą!",
+   "uk": "Так, щойно!",
+   "ar": "نعم، للتو!",
+   "fa": "آره، همین الان!",
+   "hi": "हाँ, अभी-अभी!",
+   "zh": "订了，刚刚订好！",
+   "ja": "うん、たった今！",
+   "ko": "응, 방금!"
+  }
  }
 }
