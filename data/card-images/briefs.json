@@ -29985,5 +29985,129 @@
    }
   ],
   "reply_show": "Sam points at the small plain bag on the shelf"
+ },
+ "c_remind_me_again_later": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a mother with her hands deep in dough cannot deal with her son's paper right now and asks him to remind her later",
+  "moment": "In a home kitchen: Leila kneads bread dough on the counter, both hands covered in flour, and lifts her floury hands up helplessly with an apologetic smile; Timo stands beside her holding up a school form and a pen towards her",
+  "show": [
+   "kitchen counter with bread dough",
+   "Leila lifting both floury hands",
+   "Timo holding up a school form and a pen"
+  ],
+  "hook": "Leila's flour-covered hands held up while Timo offers her a pen",
+  "avoid": [
+   "text",
+   "readable writing on the form",
+   "numbers",
+   "clocks"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "OK, after dinner!",
+  "reply_show": "Timo nods and sticks the form on the fridge door with a magnet",
+  "reply_tr": {
+   "nl": "Oké, na het eten!",
+   "de": "Okay, nach dem Essen!",
+   "fr": "D'accord, après le dîner !",
+   "es": "¡Vale, después de cenar!",
+   "it": "Ok, dopo cena!",
+   "pt": "Está bem, depois do jantar!",
+   "tr": "Tamam, yemekten sonra!",
+   "pl": "Dobra, po kolacji!",
+   "uk": "Добре, після вечері!",
+   "ar": "حسنًا، بعد العشاء!",
+   "fa": "باشه، بعد از شام!",
+   "hi": "ठीक है, खाने के बाद!",
+   "zh": "好，吃完饭再说！",
+   "ja": "わかった、夕ごはんのあとね！",
+   "ko": "알았어요, 저녁 먹고 나서요!"
+  }
+ },
+ "c_see_you_when_i_see_you": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "two friends finish a walk in the woods and part casually, with no plan for when they will meet again",
+  "moment": "In a forest where the path forks in two: Adam with a small backpack walks off along the left path, half turned back with a relaxed shrug and a lazy wave; Nika starts down the right path, smiling and giving a thumbs up over her shoulder",
+  "show": [
+   "forest path splitting into two",
+   "Adam on the left path shrugging and waving",
+   "Nika on the right path giving a thumbs up"
+  ],
+  "hook": "the fork in the path with the two friends already walking apart",
+  "avoid": [
+   "text",
+   "signposts with writing",
+   "numbers",
+   "calendars"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Yeah, take care!",
+  "reply_show": "Nika smiles and gives a thumbs up over her shoulder as she walks on",
+  "reply_tr": {
+   "nl": "Ja, het beste!",
+   "de": "Ja, mach's gut!",
+   "fr": "Ouais, prends soin de toi !",
+   "es": "¡Sí, cuídate!",
+   "it": "Sì, stammi bene!",
+   "pt": "Sim, cuida-te!",
+   "tr": "Evet, kendine iyi bak!",
+   "pl": "Jasne, trzymaj się!",
+   "uk": "Так, бережи себе!",
+   "ar": "نعم، اعتنِ بنفسك!",
+   "fa": "آره، مراقب خودت باش!",
+   "hi": "हाँ, अपना ख़याल रखना!",
+   "zh": "好，保重！",
+   "ja": "うん、元気でね！",
+   "ko": "응, 잘 지내!"
+  }
+ },
+ "c_ill_wait_outside": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a man with a dog stays on the street while his wife goes into a small shop where dogs cannot come in",
+  "moment": "On a city street outside a tiny bakery whose door is open: Zara steps in through the door; Omid stays on the pavement holding the leash of a happy dog, points down at the dog and then at a bench next to the shop window with a calm smile",
+  "show": [
+   "tiny bakery with an open door",
+   "Zara (a grown-up woman as tall as Omid) stepping inside",
+   "Omid on the pavement holding a dog on a leash",
+   "a bench next to the shop window"
+  ],
+  "hook": "Omid holding the dog's leash and pointing at the bench outside the door",
+  "avoid": [
+   "text",
+   "shop signs with writing",
+   "prices",
+   "numbers"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "OK, I'll be quick!",
+  "reply_show": "Zara turns in the doorway and holds up one finger with a smile, meaning just a minute",
+  "reply_tr": {
+   "nl": "Oké, ik ben zo terug!",
+   "de": "Okay, ich beeile mich!",
+   "fr": "D'accord, je fais vite !",
+   "es": "¡Vale, enseguida vuelvo!",
+   "it": "Ok, faccio presto!",
+   "pt": "Está bem, sou rápida!",
+   "tr": "Tamam, hemen gelirim!",
+   "pl": "Dobra, będę szybko!",
+   "uk": "Добре, я швиденько!",
+   "ar": "حسنًا، لن أتأخر!",
+   "fa": "باشه، زود میام!",
+   "hi": "ठीक है, मैं जल्दी आती हूँ!",
+   "zh": "好，我很快！",
+   "ja": "わかった、すぐ戻るね！",
+   "ko": "알았어, 금방 올게!"
+  }
  }
 }
