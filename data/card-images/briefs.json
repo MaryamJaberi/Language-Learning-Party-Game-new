@@ -29030,5 +29030,128 @@
    "ja": "具合が悪いのかもね。",
    "ko": "아마 아픈가 봐."
   }
+ },
+ "c_what_did_you_do_last_weekend": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "on Monday morning in the university corridor a friend asks a student about her weekend, and she shows the shells she brought back from the beach",
+  "moment": "In a university corridor on Monday morning with lockers and a noticeboard without writing: Adam, carrying a coffee, leans towards Nika with a curious face; Nika, with a slightly sunburnt nose and her backpack on, holds out a small open jar of seashells and sand with a happy face",
+  "show": [
+   "university corridor with lockers",
+   "Adam with a coffee, leaning in curiously",
+   "Nika with a sunburnt nose holding out a small jar of seashells and sand"
+  ],
+  "hook": "the jar of seashells and sand Nika holds out, with her sunburnt nose",
+  "avoid": [
+   "text",
+   "writing on the noticeboard",
+   "phone screens",
+   "numbers"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "I went to the beach.",
+  "reply_show": "Nika holds out the jar of seashells and sand with a happy face",
+  "reply_tr": {
+   "nl": "Ik ben naar het strand geweest.",
+   "de": "Ich war am Strand.",
+   "fr": "Je suis allée à la plage.",
+   "es": "Fui a la playa.",
+   "it": "Sono andata al mare.",
+   "pt": "Fui à praia.",
+   "tr": "Sahile gittim.",
+   "pl": "Byłam na plaży.",
+   "uk": "Я їздила на пляж.",
+   "ar": "ذهبت إلى الشاطئ.",
+   "fa": "رفتم ساحل.",
+   "hi": "मैं समुद्र तट पर गई थी।",
+   "zh": "我去海边了。",
+   "ja": "海に行ったの。",
+   "ko": "바닷가에 갔었어."
+  }
+ },
+ "c_how_long_have_you_known_her": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a boy looking at an old photo album asks his grandfather how long he has known grandma",
+  "moment": "On the grandparents' sofa in the afternoon: Timo sits next to Yusuf with a big open photo album on their laps and points at an old faded photo of a young couple, a young Yusuf and a young Rosa, with a curious face; Yusuf smiles warmly and looks across the room at Rosa, who is knitting in her armchair",
+  "show": [
+   "grandparents' sofa with a big open photo album",
+   "an old faded photo of a young couple in the album",
+   "Timo pointing at the photo with a curious face",
+   "Yusuf smiling and looking at Rosa knitting in her armchair"
+  ],
+  "hook": "the faded photo of the young couple next to the grey-haired grandparents in the same room",
+  "avoid": [
+   "text",
+   "numbers",
+   "dates written on the photos"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "For more than fifty years.",
+  "reply_show": "Yusuf smiles warmly and looks across the room at Rosa knitting in her armchair",
+  "reply_tr": {
+   "nl": "Al meer dan vijftig jaar.",
+   "de": "Seit über fünfzig Jahren.",
+   "fr": "Depuis plus de cinquante ans.",
+   "es": "Desde hace más de cincuenta años.",
+   "it": "Da più di cinquant'anni.",
+   "pt": "Há mais de cinquenta anos.",
+   "tr": "Elli yıldan fazla oldu.",
+   "pl": "Od ponad pięćdziesięciu lat.",
+   "uk": "Понад п'ятдесят років.",
+   "ar": "منذ أكثر من خمسين عامًا.",
+   "fa": "بیشتر از پنجاه ساله.",
+   "hi": "पचास साल से भी ज़्यादा से।",
+   "zh": "五十多年了。",
+   "ja": "もう五十年以上になるよ。",
+   "ko": "오십 년도 넘었지."
+  }
+ },
+ "c_i_havent_seen_him_since_monday": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in a primary-school classroom a boy tells the teacher that his friend has been absent for days",
+  "moment": "In a bright primary-school classroom during the morning: the teacher, a woman with short grey hair and a cardigan, stands beside an empty pupil's desk where a small pile of untouched worksheets has collected and the chair is pushed in; Timo, at the next desk, looks up at her and points at the empty seat with a worried face; the teacher holds her phone in her hand",
+  "show": [
+   "primary-school classroom",
+   "empty desk with a small pile of untouched worksheets and the chair pushed in",
+   "Timo pointing at the empty seat with a worried face",
+   "teacher beside the desk holding her phone"
+  ],
+  "hook": "the pile of untouched worksheets on the empty desk",
+  "avoid": [
+   "text",
+   "writing on the board",
+   "calendar",
+   "numbers"
+  ],
+  "cast": [
+   "timo"
+  ],
+  "reply": "I'll call his parents.",
+  "reply_show": "the teacher lifts her phone with a concerned, determined face",
+  "reply_tr": {
+   "nl": "Ik bel zijn ouders.",
+   "de": "Ich rufe seine Eltern an.",
+   "fr": "Je vais appeler ses parents.",
+   "es": "Voy a llamar a sus padres.",
+   "it": "Chiamo i suoi genitori.",
+   "pt": "Vou ligar aos pais dele.",
+   "tr": "Ailesini arayacağım.",
+   "pl": "Zadzwonię do jego rodziców.",
+   "uk": "Я подзвоню його батькам.",
+   "ar": "سأتصل بوالديه.",
+   "fa": "به پدر و مادرش زنگ می‌زنم.",
+   "hi": "मैं उसके माता-पिता को फ़ोन करूँगी।",
+   "zh": "我会给他父母打电话。",
+   "ja": "ご両親に電話してみるね。",
+   "ko": "부모님께 전화해 볼게."
+  }
  }
 }
