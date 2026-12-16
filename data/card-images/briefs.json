@@ -29360,5 +29360,131 @@
    "ja": "はい、このラックのものは全部お安くなっています。",
    "ko": "네, 이 행거에 있는 건 전부 할인이에요."
   }
+ },
+ "c_ill_think_about_it_and_come_back": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "in a phone shop a man is unsure about an expensive new phone and says he will think about it",
+  "moment": "In a phone shop with a wall of phone cases: the shop assistant, a young woman in a store polo, holds out a shiny new phone in an open box towards Omid; Omid scratches the back of his head with one hand and raises the other hand slightly, palm out, with an unsure, thoughtful face, half turned towards the shop door; his own old phone with a cracked screen sticks out of his shirt pocket",
+  "show": [
+   "phone shop with a wall of phone cases",
+   "assistant holding out a new phone in an open box",
+   "Omid scratching his head, unsure, half turned towards the door",
+   "old phone with a cracked screen in his shirt pocket"
+  ],
+  "hook": "Omid scratching his head and half turning to the door while the new phone is held out",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers",
+   "brand logos",
+   "screen content"
+  ],
+  "cast": [
+   "omid"
+  ],
+  "reply": "Of course, take your time.",
+  "reply_show": "the assistant smiles and closes the box with a relaxed, friendly face",
+  "reply_tr": {
+   "nl": "Natuurlijk, neem de tijd.",
+   "de": "Natürlich, lassen Sie sich Zeit.",
+   "fr": "Bien sûr, prenez votre temps.",
+   "es": "Claro, tómese su tiempo.",
+   "it": "Certo, si prenda il suo tempo.",
+   "pt": "Claro, não tenha pressa.",
+   "tr": "Tabii, acele etmeyin.",
+   "pl": "Oczywiście, proszę się nie spieszyć.",
+   "uk": "Звісно, не поспішайте.",
+   "ar": "بالطبع، خذ وقتك.",
+   "fa": "حتماً، عجله نکنید.",
+   "hi": "ज़रूर, आराम से सोचिए।",
+   "zh": "当然，您慢慢考虑。",
+   "ja": "もちろんです、ごゆっくりどうぞ。",
+   "ko": "물론이죠, 천천히 생각해 보세요."
+  }
+ },
+ "c_is_there_a_discount": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at a train station ticket desk a student asks if there is a cheaper fare and holds up her student card",
+  "moment": "At a train station ticket desk with a train visible through the big window behind: Nika, with her backpack and a small suitcase, holds up her student card (a plain card with only a photo of her face) towards the ticket clerk with hopeful raised eyebrows; the clerk, an older man in a railway uniform cap, leans forward and nods, pointing at the card",
+  "show": [
+   "station ticket desk with a train in the window behind",
+   "Nika with backpack and small suitcase",
+   "Nika holding up a plain student card with her photo",
+   "clerk in a railway cap nodding and pointing at the card"
+  ],
+  "hook": "Nika's student card held up at the ticket window",
+  "avoid": [
+   "text",
+   "writing on the card",
+   "prices",
+   "numbers",
+   "timetable boards with writing"
+  ],
+  "cast": [
+   "nika"
+  ],
+  "reply": "Yes, with a student card.",
+  "reply_show": "the clerk nods and points at the student card",
+  "reply_tr": {
+   "nl": "Ja, met een studentenkaart.",
+   "de": "Ja, mit Studentenausweis.",
+   "fr": "Oui, avec une carte d'étudiant.",
+   "es": "Sí, con carné de estudiante.",
+   "it": "Sì, con la tessera studenti.",
+   "pt": "Sim, com cartão de estudante.",
+   "tr": "Evet, öğrenci kartıyla.",
+   "pl": "Tak, z legitymacją studencką.",
+   "uk": "Так, зі студентським квитком.",
+   "ar": "نعم، مع بطاقة الطالب.",
+   "fa": "بله، با کارت دانشجویی.",
+   "hi": "हाँ, स्टूडेंट कार्ड के साथ।",
+   "zh": "有，凭学生证。",
+   "ja": "はい、学生証があれば。",
+   "ko": "네, 학생증이 있으면요."
+  }
+ },
+ "c_whats_included_in_the_price": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a food truck a young man points at a meal deal picture and asks what it comes with",
+  "moment": "At a colourful food truck in a park: Adam points up at a big picture board on the side of the truck that shows only drawings of a burger, a cone of chips and a cup with a straw side by side; the vendor, a cheerful man in a cap and apron leaning out of the window, holds up a tray with a burger, chips and a drink on it",
+  "show": [
+   "colourful food truck in a park",
+   "picture board with drawings of a burger, chips and a drink cup, no writing",
+   "Adam pointing up at the picture board",
+   "vendor holding out a tray with burger, chips and drink"
+  ],
+  "hook": "the tray with burger, chips and drink matching the three pictures on the board",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers",
+   "brand logos",
+   "writing on the board"
+  ],
+  "cast": [
+   "adam"
+  ],
+  "reply": "A burger, chips and a drink.",
+  "reply_show": "the vendor holds out a tray with a burger, chips and a drink",
+  "reply_tr": {
+   "nl": "Een burger, friet en een drankje.",
+   "de": "Ein Burger, Pommes und ein Getränk.",
+   "fr": "Un burger, des frites et une boisson.",
+   "es": "Una hamburguesa, patatas y una bebida.",
+   "it": "Un hamburger, patatine e una bibita.",
+   "pt": "Um hambúrguer, batatas fritas e uma bebida.",
+   "tr": "Bir burger, patates kızartması ve bir içecek.",
+   "pl": "Burger, frytki i napój.",
+   "uk": "Бургер, картопля фрі і напій.",
+   "ar": "برغر وبطاطس مقلية ومشروب.",
+   "fa": "یه همبرگر، سیب‌زمینی سرخ‌کرده و یه نوشیدنی.",
+   "hi": "एक बर्गर, फ़्राइज़ और एक ड्रिंक।",
+   "zh": "一个汉堡、薯条和一杯饮料。",
+   "ja": "バーガーとポテトとドリンクです。",
+   "ko": "버거, 감자튀김, 음료 하나요."
+  }
  }
 }
