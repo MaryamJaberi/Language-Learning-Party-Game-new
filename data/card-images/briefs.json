@@ -29710,5 +29710,140 @@
    "ja": "ゆっくりでいいよ。",
    "ko": "천천히 해."
   }
+ },
+ "c_ill_take_it_up_with_customer_service": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a man whose new kettle broke at once is told the cashier cannot help, so he decides to go to the customer service desk",
+  "moment": "In a household shop: Sam stands at the till holding up a new kettle in one hand and its broken-off handle in the other, with a frustrated face; the cashier, a young man, spreads his hands with an apologetic shrug; Sam turns his head and points with the handle towards a separate desk in the corner where a smiling woman with a headset sits",
+  "show": [
+   "household shop till",
+   "Sam holding up a kettle and its broken-off handle",
+   "cashier with an apologetic shrug",
+   "separate desk in the corner with a smiling woman wearing a headset"
+  ],
+  "hook": "the broken-off kettle handle Sam points towards the help desk with",
+  "avoid": [
+   "text",
+   "signs with writing",
+   "prices",
+   "numbers",
+   "brand logos"
+  ],
+  "cast": [
+   "sam"
+  ],
+  "reply": "Good idea, it's just over there.",
+  "reply_show": "the cashier nods and points to the desk in the corner",
+  "reply_tr": {
+   "nl": "Goed idee, het is daar.",
+   "de": "Gute Idee, das ist gleich da drüben.",
+   "fr": "Bonne idée, c'est juste là-bas.",
+   "es": "Buena idea, está justo allí.",
+   "it": "Buona idea, è proprio lì.",
+   "pt": "Boa ideia, é logo ali.",
+   "tr": "İyi fikir, hemen şurada.",
+   "pl": "Dobry pomysł, to tuż obok.",
+   "uk": "Гарна ідея, це он там.",
+   "ar": "فكرة جيدة، إنه هناك تمامًا.",
+   "fa": "فکر خوبیه، همون‌جاست.",
+   "hi": "अच्छा विचार है, वो वहीं है।",
+   "zh": "好主意，就在那边。",
+   "ja": "いいですね、すぐそこです。",
+   "ko": "좋은 생각이에요, 바로 저쪽이에요."
+  }
+ },
+ "c_ill_put_it_in_my_calendar": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a tutor tells a student when the study group meets, and she writes it straight into her paper planner",
+  "moment": "In a university library study area: Adam, the young tutor, leans on the table holding a stack of handouts and taps one finger on the table; Nika, sitting with her open paper planner, already writes in one of the day squares with a coloured pen and draws a little star next to it, nodding",
+  "show": [
+   "university library study table",
+   "Adam with a stack of handouts tapping the table",
+   "Nika writing in an open paper planner with a coloured pen",
+   "a little star drawn in a day square"
+  ],
+  "hook": "Nika's pen drawing a star in a square of her open planner",
+  "avoid": [
+   "text",
+   "readable writing in the planner",
+   "numbers",
+   "dates"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Our study group meets on Thursday.",
+    "tr": {
+     "nl": "Onze studiegroep komt donderdag bij elkaar.",
+     "de": "Unsere Lerngruppe trifft sich am Donnerstag.",
+     "fr": "Notre groupe d'étude se réunit jeudi.",
+     "es": "Nuestro grupo de estudio se reúne el jueves.",
+     "it": "Il nostro gruppo di studio si vede giovedì.",
+     "pt": "O nosso grupo de estudo reúne-se na quinta.",
+     "tr": "Çalışma grubumuz perşembe toplanıyor.",
+     "pl": "Nasza grupa nauki spotyka się w czwartek.",
+     "uk": "Наша навчальна група збирається в четвер.",
+     "ar": "تجتمع مجموعتنا الدراسية يوم الخميس.",
+     "fa": "گروه درسی‌مون پنجشنبه جلسه داره.",
+     "hi": "हमारा स्टडी ग्रुप गुरुवार को मिलता है।",
+     "zh": "我们的学习小组星期四见面。",
+     "ja": "勉強会は木曜日だよ。",
+     "ko": "우리 스터디 모임은 목요일에 해."
+    }
+   },
+   {
+    "by": "nika",
+    "text": "I'll put it in my calendar.",
+    "id": "c_ill_put_it_in_my_calendar"
+   }
+  ],
+  "reply_show": "Nika writes in her open planner and draws a little star in a day square, nodding"
+ },
+ "c_it_was_lovely_to_see_you": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a grandmother says goodbye to her daughter-in-law on the train platform after a visit",
+  "moment": "On a train station platform with the train doors open: Rosa, with her small suitcase beside her, holds both of Leila's hands warmly with a happy, slightly teary smile before getting on; Leila smiles back and lifts one hand to wave",
+  "show": [
+   "train platform with open train doors",
+   "Rosa with a small suitcase holding Leila's hands",
+   "Leila smiling and starting to wave"
+  ],
+  "hook": "Rosa holding both of Leila's hands next to the open train door",
+  "avoid": [
+   "text",
+   "timetable boards with writing",
+   "numbers",
+   "platform signs"
+  ],
+  "cast": [
+   "rosa",
+   "leila"
+  ],
+  "reply": "Have a safe trip!",
+  "reply_show": "Leila smiles and lifts one hand to wave goodbye",
+  "reply_tr": {
+   "nl": "Goede reis!",
+   "de": "Gute Reise!",
+   "fr": "Bon voyage !",
+   "es": "¡Buen viaje!",
+   "it": "Buon viaggio!",
+   "pt": "Boa viagem!",
+   "tr": "İyi yolculuklar!",
+   "pl": "Szczęśliwej podróży!",
+   "uk": "Щасливої дороги!",
+   "ar": "رحلة سعيدة!",
+   "fa": "سفر بخیر!",
+   "hi": "सफ़र अच्छा हो!",
+   "zh": "一路平安！",
+   "ja": "気をつけてね！",
+   "ko": "조심히 가세요!"
+  }
  }
 }
