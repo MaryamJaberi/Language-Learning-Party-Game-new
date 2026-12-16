@@ -28491,5 +28491,111 @@
    "ja": "じゃあ、果物をどうぞ。",
    "ko": "그럼 과일 좀 먹어."
   }
+ },
+ "c_im_allergic_to_penicillin": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "on holiday a grandmother at a clinic stops the doctor from giving her penicillin because she is allergic",
+  "moment": "In a small seaside walk-in clinic on holiday, a sun hat and a small travel bag on the chair beside her: Rosa sits at the doctor's desk and raises one hand to stop him, with the other hand showing the red medical-alert bracelet on her wrist; the doctor, a man in a white coat with a stethoscope, holds out a blister pack of capsules and pauses with raised eyebrows",
+  "show": [
+   "small clinic room with a window to the sea",
+   "sun hat and travel bag on the chair",
+   "Rosa raising a stop hand and showing a red medical-alert bracelet",
+   "doctor in a white coat holding a blister pack of capsules"
+  ],
+  "hook": "Rosa's red medical-alert bracelet held up in front of the doctor's blister pack",
+  "avoid": [
+   "text",
+   "medicine labels",
+   "numbers",
+   "rash or swollen skin",
+   "syringe"
+  ],
+  "cast": [
+   "rosa"
+  ],
+  "reply": "Then I'll give you something else.",
+  "reply_show": "the doctor pulls the blister pack back and reaches for a different medicine box on the shelf",
+  "reply_tr": {
+   "nl": "Dan geef ik u iets anders.",
+   "de": "Dann gebe ich Ihnen etwas anderes.",
+   "fr": "Alors je vais vous donner autre chose.",
+   "es": "Entonces le daré otra cosa.",
+   "it": "Allora le do qualcos'altro.",
+   "pt": "Então dou-lhe outra coisa.",
+   "tr": "O zaman size başka bir şey vereyim.",
+   "pl": "W takim razie dam pani coś innego.",
+   "uk": "Тоді я дам вам щось інше.",
+   "ar": "إذن سأعطيكِ شيئًا آخر.",
+   "fa": "پس یه داروی دیگه بهتون می‌دم.",
+   "hi": "तो मैं आपको कुछ और देता हूँ।",
+   "zh": "那我给您开别的药。",
+   "ja": "では、別の薬にしましょう。",
+   "ko": "그럼 다른 약을 드릴게요."
+  }
+ },
+ "c_the_rent_is_due_on_the_first": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "at the end of the month a couple at the kitchen table sees that the rent must be paid tomorrow",
+  "moment": "In the evening at the family kitchen table: Leila points at the wall calendar where the last day of the month is crossed off and the first square of the next page has a red circle and a little house drawing; an open envelope and a stack of bills lie on the table; Sam sits beside her with his laptop open, nodding and lifting a finger as if to say he will do it now",
+  "show": [
+   "kitchen table in the evening",
+   "wall calendar with the next day's first square circled in red with a little house drawing",
+   "open envelope and stack of bills",
+   "Sam with his laptop, nodding"
+  ],
+  "hook": "the red circle around the first square of the calendar with the little house drawn in it",
+  "avoid": [
+   "text",
+   "numbers on the calendar",
+   "money amounts",
+   "screen content"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "I'll pay it tonight.",
+  "reply_show": "Sam nods and turns his laptop towards himself, lifting one finger",
+  "reply_tr": {
+   "nl": "Ik betaal het vanavond.",
+   "de": "Ich bezahle sie heute Abend.",
+   "fr": "Je le paie ce soir.",
+   "es": "Lo pago esta noche.",
+   "it": "Lo pago stasera.",
+   "pt": "Pago-a hoje à noite.",
+   "tr": "Bu akşam öderim.",
+   "pl": "Zapłacę dziś wieczorem.",
+   "uk": "Я заплачу сьогодні ввечері.",
+   "ar": "سأدفعه الليلة.",
+   "fa": "امشب پرداختش می‌کنم.",
+   "hi": "मैं आज रात भर दूँगा।",
+   "zh": "我今晚就付。",
+   "ja": "今夜払っておくよ。",
+   "ko": "오늘 밤에 낼게."
+  }
+ },
+ "c_whatever": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a teenager glued to his video game shrugs off his mother's reminder without even looking up",
+  "moment": "In Ryan's messy bedroom in the evening: Ryan sits in a gaming chair with his headset on, eyes fixed on the glowing monitor and both hands on the controller, giving a lazy one-shoulder shrug with a bored face; Zara, a grown-up woman much taller than Ryan, stands in the doorway with her hands on her hips, pointing at a pile of dirty plates and clothes on the floor",
+  "show": [
+   "messy teen bedroom with a glowing monitor",
+   "Ryan in a gaming chair with headset and controller, one-shoulder shrug, eyes on the screen",
+   "Zara in the doorway, hands on hips, pointing at dirty plates and clothes"
+  ],
+  "hook": "Ryan's lazy one-shoulder shrug while his eyes never leave the screen",
+  "avoid": [
+   "text",
+   "screen content",
+   "game logos",
+   "numbers"
+  ],
+  "cast": [
+   "ryan",
+   "zara"
+  ]
  }
 }
