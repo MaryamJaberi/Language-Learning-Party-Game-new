@@ -30712,5 +30712,135 @@
   "cast": [
    "nika"
   ]
+ },
+ "c_id_like_a_late_checkout": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a sleepy hotel guest asks at the desk if he can leave his room later than usual",
+  "moment": "At a small hotel reception in the bright morning: Adam, with messy bed hair, slippers and a coffee cup, yawns and leans on the desk, putting his room key card down; the receptionist, a friendly young woman, smiles and slides the key card back to him",
+  "show": [
+   "small hotel reception desk",
+   "Adam with messy hair, slippers and a coffee cup, yawning",
+   "room key card on the desk",
+   "receptionist sliding the key card back"
+  ],
+  "hook": "Adam's big yawn and slippers as the key card is slid back to him",
+  "avoid": [
+   "text",
+   "clocks",
+   "numbers",
+   "signs with writing",
+   "room numbers"
+  ],
+  "cast": [
+   "adam"
+  ],
+  "reply": "No problem, you can stay until noon.",
+  "reply_show": "the receptionist smiles and slides the key card back towards Adam",
+  "reply_tr": {
+   "nl": "Geen probleem, u kunt tot twaalf uur blijven.",
+   "de": "Kein Problem, Sie können bis Mittag bleiben.",
+   "fr": "Pas de problème, vous pouvez rester jusqu'à midi.",
+   "es": "No hay problema, puede quedarse hasta el mediodía.",
+   "it": "Nessun problema, può restare fino a mezzogiorno.",
+   "pt": "Sem problema, pode ficar até ao meio-dia.",
+   "tr": "Sorun değil, öğlene kadar kalabilirsiniz.",
+   "pl": "Nie ma problemu, może pan zostać do południa.",
+   "uk": "Без проблем, можете залишитися до полудня.",
+   "ar": "لا مشكلة، يمكنك البقاء حتى الظهر.",
+   "fa": "مشکلی نیست، می‌تونید تا ظهر بمونید.",
+   "hi": "कोई बात नहीं, आप दोपहर तक रुक सकते हैं।",
+   "zh": "没问题，您可以待到中午。",
+   "ja": "大丈夫です、お昼までいられますよ。",
+   "ko": "문제없어요, 정오까지 계셔도 돼요."
+  }
+ },
+ "c_im_looking_for_a_job": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a young man walks into a café and offers his CV because he wants work",
+  "moment": "In a busy small café: Adam, in a neat shirt, stands at the counter holding out a single sheet in a clear folder, his CV, with a hopeful smile; Zara (a grown-up woman as tall as Adam), the owner in her saffron apron, takes the sheet with one hand and with the other already lifts a spare apron from a hook behind the counter",
+  "show": [
+   "café counter",
+   "Adam in a neat shirt holding out a CV sheet in a clear folder",
+   "Zara taking the sheet",
+   "a spare apron hanging on a hook that Zara lifts"
+  ],
+  "hook": "the CV Adam holds out and the spare apron Zara lifts off the hook",
+  "avoid": [
+   "text",
+   "readable writing on the CV",
+   "menus with writing",
+   "numbers",
+   "prices"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Great timing! We need help in the kitchen.",
+  "reply_show": "Zara smiles and lifts the spare apron off the hook for Adam",
+  "reply_tr": {
+   "nl": "Precies op tijd! We hebben hulp nodig in de keuken.",
+   "de": "Perfektes Timing! Wir brauchen Hilfe in der Küche.",
+   "fr": "Pile au bon moment ! On a besoin d'aide en cuisine.",
+   "es": "¡Justo a tiempo! Necesitamos ayuda en la cocina.",
+   "it": "Arrivi al momento giusto! Ci serve aiuto in cucina.",
+   "pt": "Chegaste na hora certa! Precisamos de ajuda na cozinha.",
+   "tr": "Tam zamanında! Mutfakta yardıma ihtiyacımız var.",
+   "pl": "W samą porę! Potrzebujemy pomocy w kuchni.",
+   "uk": "Саме вчасно! Нам потрібна допомога на кухні.",
+   "ar": "في الوقت المناسب! نحتاج مساعدة في المطبخ.",
+   "fa": "به‌موقع اومدی! تو آشپزخونه کمک لازم داریم.",
+   "hi": "बिल्कुल सही समय! हमें रसोई में मदद चाहिए।",
+   "zh": "来得正好！我们厨房正缺人手。",
+   "ja": "ちょうどよかった！厨房の手が足りないの。",
+   "ko": "딱 좋은 때 왔네요! 주방에 일손이 필요해요."
+  }
+ },
+ "c_ill_pass_on_the_message": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a boy answers the home phone for his father, who is busy in the shower, and promises to give him the message",
+  "moment": "In a family hallway: Timo holds the home phone receiver to his ear with one shoulder and draws a quick picture note on a sticky pad with a crayon, nodding seriously; next to him the bathroom door is closed with steam curling out from under it and Sam's towel hanging on the handle",
+  "show": [
+   "home phone on a hallway table",
+   "Timo with the receiver on his shoulder drawing on a sticky pad",
+   "closed bathroom door with steam curling out",
+   "towel on the door handle"
+  ],
+  "hook": "Timo drawing the note while steam curls out from under the bathroom door",
+  "avoid": [
+   "text",
+   "readable writing on the note",
+   "numbers",
+   "clocks"
+  ],
+  "cast": [
+   "timo"
+  ]
+ },
+ "c_ill_need_to_check_with_my_boss": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a customer asks for a discount on a dented washing machine and the young shop assistant cannot decide alone",
+  "moment": "In an appliance shop: Sam points at a small dent on the side of a white washing machine and raises his eyebrows hopefully; the young shop assistant, a young man in a shop polo shirt, scratches his head and glances over his shoulder at a glass-walled office where a manager in a tie sits at a desk",
+  "show": [
+   "white washing machine with a small dent",
+   "Sam pointing at the dent",
+   "young shop assistant scratching his head",
+   "glass-walled office with a manager in a tie behind"
+  ],
+  "hook": "the assistant glancing back at the manager in the glass office while Sam points at the dent",
+  "avoid": [
+   "text",
+   "price tags with numbers",
+   "signs with writing",
+   "brand logos",
+   "numbers"
+  ],
+  "cast": [
+   "sam"
+  ]
  }
 }
