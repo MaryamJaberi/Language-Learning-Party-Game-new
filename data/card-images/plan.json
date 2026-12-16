@@ -54327,17 +54327,17 @@
    "total": 9,
    "note": "Yusuf holds up one finger at ticket window, Big Ben and double-decker poster behind clerk who slides a ticket; one-way arrow small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Marta is smiling. Omid is listening. Marta is the one saying \"I'd like a single ticket to London\" to Omid. A table and a ticket clearly visible.",
   "cast": [
    "yusuf"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2136,
@@ -55918,6 +55918,10 @@
    "total": 8,
    "note": "interview at café table with CV, Adam makes small money gesture, Zara slides envelope; gesture subtle"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Sofia is smiling. Nora looks thoughtful and unsure. Sofia is the one saying \"What's the salary?\" to Nora.",
   "cast": [
    "adam",
@@ -55925,11 +55929,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2192,
@@ -56215,17 +56215,17 @@
    "total": 9,
    "note": "Sam holds up rough crossed-out sketch page on video call, colleague gives thumbs up, send arrow on screen"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Luca is talking. Adam is listening. Luca is the one saying \"I'll send a draft first\" to Adam.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2203,
@@ -56251,6 +56251,10 @@
    "total": 8,
    "note": "surprised Rosa at bakery counter, Adam with tray of rolls; apron not clearly too big, colleague apron hangs on hook"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Nora is smiling. Sofia is listening. Nora is the one saying \"I'm covering for a colleague\" to Sofia.",
   "cast": [
    "rosa",
@@ -56258,11 +56262,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2204,
@@ -56288,6 +56288,10 @@
    "total": 9,
    "note": "Leila in blanket with thermometer and tissues on video call, Sam brings soup; Leila looks a bit too cheerful"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Luca looks unwell and pale and is coughing into a fist. Zara looks worried and concerned. Luca is the one saying \"I'm on sick leave\" to Zara.",
   "cast": [
    "leila",
@@ -56295,11 +56299,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2205,
@@ -56371,6 +56371,10 @@
    "total": 9,
    "note": "whiteboard track, grey plan marker mid-way, Nika puts green star near finish flag, Adam high five; third try after brief rewrite"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Zara is talking. Sam is listening. Zara is the one saying \"We're ahead of schedule\" to Sam.",
   "cast": [
    "nika",
@@ -56378,11 +56382,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2208,
@@ -56504,6 +56504,10 @@
    "total": 9,
    "note": "Adam with stack of boxes and badge at back door, Zara taps a card on green-lit wall reader; badge still on Adam lanyard"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Sam is talking. Sofia looks thoughtful and unsure. Sam is the one saying \"Could you clock me in?\" to Sofia. A table and a clock clearly visible.",
   "cast": [
    "adam",
@@ -56511,11 +56515,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2212,
@@ -56701,6 +56701,10 @@
    "total": 8,
    "note": "Leila taps forehead holding phone, Zara holds phone and points to café at market; all week not visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is holding a phone, talking on a phone. Omid is listening. Rosa is the one saying \"I've been meaning to call you all week\" to Omid.",
   "cast": [
    "leila",
@@ -56708,11 +56712,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2220,
@@ -56804,15 +56804,17 @@
   "en": "Tomorrow I am working from home.",
   "character": "zara",
   "file": "c_morgen_werk_ik_vanuit_huis.webp",
-  "prompt": "Card illustration for the phrase \"Tomorrow I am working from home.\". Setting: in an office. Luca is talking. Sam is listening. Luca is the one saying \"Tomorrow I am working from home.\" to Sam. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Tomorrow I am working from home.\". What a learner must understand from the picture alone: in the evening a man gets his home workspace ready because he will work from home the next day. The moment: In a kitchen in the evening, with a moon in the dark window: Sam sets his laptop and a headset neatly on the kitchen table next to a mug, with his slippers waiting under the chair; Leila, at the door with her work bag and coat on a hook for tomorrow, looks at the set-up and smiles. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: kitchen table with a closed laptop, a headset and a mug, slippers under the chair, dark window with a moon, Leila by the door with her work bag on a hook. The detail that makes it stick: the laptop and headset ready on the kitchen table with slippers under the chair. Two people talk: the first person says \"Tomorrow I am working from home.\" and the second person answers \"Lucky you, no train for you!\". Show the answer through action and objects, never as words: Leila smiles and points at the slippers under the chair. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, clocks, calendars, numbers, brand logos. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Luca is talking. Sam is listening. Luca is the one saying \"Tomorrow I am working from home.\" to Sam.",
   "cast": [
-   "luca",
-   "sam"
+   "sam",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2224,
@@ -56892,14 +56894,16 @@
   "en": "Can I pay by card?",
   "character": "rosa",
   "file": "c_estce_que_je_peux_payer_par_carte.webp",
-  "prompt": "Card illustration for the phrase \"Can I pay by card?\". Setting: in a small grocery shop. Marta is holding some money. A cashier looks thoughtful and unsure. Marta is the one saying \"Can I pay by card?\" to a cashier. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Can I pay by card?\". What a learner must understand from the picture alone: at a market stall a woman with no cash asks if she can pay with her bank card. The moment: At a cheese stall at an outdoor market: Rosa holds a wrapped wedge of cheese in one hand and shows her bank card with the other, with an open empty coin purse hanging from her wrist; the stall holder, a cheerful young woman in a striped apron, holds out a small card terminal towards her. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: cheese stall with big round cheeses, Rosa holding cheese and showing her bank card, empty open coin purse on her wrist, stall holder holding out a card terminal. The detail that makes it stick: Rosa's bank card next to her empty coin purse while the terminal is held out. Two people talk: the first person says \"Can I pay by card?\" and the second person answers \"Of course, just tap here.\". Show the answer through action and objects, never as words: the stall holder smiles and holds the card terminal out to Rosa. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, prices, numbers on the terminal, brand logos, signs with writing. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Marta is holding some money. A cashier looks thoughtful and unsure. Marta is the one saying \"Can I pay by card?\" to a cashier.",
   "cast": [
-   "marta"
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2228,
@@ -57200,15 +57204,16 @@
   "en": "I am completely worn out after that meeting.",
   "character": "zara",
   "file": "c_i_am_completely_worn_out_after_that_meeting.webp",
-  "prompt": "Card illustration for the phrase \"I am completely worn out after that meeting.\". Setting: in an office. Sofia is smiling. Sam is listening. Sofia is the one saying \"I am completely worn out after that meeting.\" to Sam. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I am completely worn out after that meeting.\". What a learner must understand from the picture alone: a man on the train home is exhausted after a very long meeting. The moment: In a train carriage in the evening: Sam slumps deep in his seat with his tie pulled loose, his glasses pushed up on his forehead and one hand rubbing his eyes; on the seat beside him lies a thick stack of meeting papers covered in sticky notes and a laptop bag; outside the window the city lights go by. Feeling picture: a head-and-shoulders close-up with the face filling most of the frame, plus the CAUSE of the feeling clearly visible beside the person, so this feeling cannot be confused with a similar one. Must be visible: train seat in the evening, Sam slumped with a loose tie, rubbing his eyes, thick stack of meeting papers with sticky notes beside him, city lights passing outside the window. The detail that makes it stick: the thick stack of meeting papers beside the slumped, tie-loosened Sam. Do not show: text, readable writing on papers, clocks, numbers, charts with writing. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Sofia is smiling. Sam is listening. Sofia is the one saying \"I am completely worn out after that meeting.\" to Sam.",
   "cast": [
-   "sofia",
    "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "square"
  },
  {
   "order": 2242,
@@ -57495,15 +57500,17 @@
   "en": "I am not sure if I can make it.",
   "character": "luca",
   "file": "c_i_am_not_sure_if_i_can_make_it.webp",
-  "prompt": "Card illustration for the sentence \"I am not sure if I can make it.\": a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I am not sure if I can make it.\". What a learner must understand from the picture alone: a student invited to a picnic in the park is unsure she can come because she has a lot of studying. The moment: At her desk by a window: Nika sits behind a tall wobbly pile of books with her phone on a video call, where Adam and friends sit on a picnic blanket in a sunny green park, holding up a basket of strawberries and waving her over; Nika tilts her head, bites her lip and points at the pile of books with an unsure face. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: desk with a tall wobbly pile of books, phone video call showing friends on a picnic blanket in a sunny park, Adam holding up a basket of strawberries, Nika pointing at her books with an unsure face. The detail that makes it stick: the sunny picnic on the phone screen next to Nika's tall pile of books. Two people talk: the first person says \"I am not sure if I can make it.\" and the second person answers \"Try to come, even for an hour!\". Show the answer through action and objects, never as words: Adam on the screen waves her over and holds up the strawberries. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, book titles, numbers, clocks, calendars. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Zara looks thoughtful and unsure and is with a hand on the chin. Omid is listening. Zara is the one saying \"I am not sure if I can make it.\" to Omid.",
   "cast": [
-   "zara",
-   "omid"
+   "nika",
+   "adam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2255,

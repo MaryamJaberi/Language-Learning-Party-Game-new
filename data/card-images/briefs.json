@@ -31191,5 +31191,156 @@
    "ja": "片道ですね、どうぞ。",
    "ko": "편도요, 여기 있습니다."
   }
+ },
+ "c_morgen_werk_ik_vanuit_huis": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "in the evening a man gets his home workspace ready because he will work from home the next day",
+  "moment": "In a kitchen in the evening, with a moon in the dark window: Sam sets his laptop and a headset neatly on the kitchen table next to a mug, with his slippers waiting under the chair; Leila, at the door with her work bag and coat on a hook for tomorrow, looks at the set-up and smiles",
+  "show": [
+   "kitchen table with a closed laptop, a headset and a mug",
+   "slippers under the chair",
+   "dark window with a moon",
+   "Leila by the door with her work bag on a hook"
+  ],
+  "hook": "the laptop and headset ready on the kitchen table with slippers under the chair",
+  "avoid": [
+   "text",
+   "clocks",
+   "calendars",
+   "numbers",
+   "brand logos"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Lucky you, no train for you!",
+  "reply_show": "Leila smiles and points at the slippers under the chair",
+  "reply_tr": {
+   "nl": "Jij boft, geen trein voor jou!",
+   "de": "Du Glücklicher, kein Zug für dich!",
+   "fr": "Quelle chance, pas de train pour toi !",
+   "es": "¡Qué suerte, nada de tren para ti!",
+   "it": "Beato te, niente treno!",
+   "pt": "Que sorte, nada de comboio para ti!",
+   "tr": "Ne şanslısın, sana tren yok!",
+   "pl": "Szczęściarz, żadnego pociągu!",
+   "uk": "Щасливчик, жодного потяга!",
+   "ar": "محظوظ، لا قطار لك!",
+   "fa": "خوش به حالت، دیگه قطار نداری!",
+   "hi": "किस्मत वाले, तुम्हें ट्रेन नहीं पकड़नी!",
+   "zh": "真幸运，不用挤火车！",
+   "ja": "いいなあ、電車に乗らなくていいね！",
+   "ko": "좋겠다, 기차 안 타도 되네!"
+  }
+ },
+ "c_estce_que_je_peux_payer_par_carte": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a market stall a woman with no cash asks if she can pay with her bank card",
+  "moment": "At a cheese stall at an outdoor market: Rosa holds a wrapped wedge of cheese in one hand and shows her bank card with the other, with an open empty coin purse hanging from her wrist; the stall holder, a cheerful young woman in a striped apron, holds out a small card terminal towards her",
+  "show": [
+   "cheese stall with big round cheeses",
+   "Rosa holding cheese and showing her bank card",
+   "empty open coin purse on her wrist",
+   "stall holder holding out a card terminal"
+  ],
+  "hook": "Rosa's bank card next to her empty coin purse while the terminal is held out",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers on the terminal",
+   "brand logos",
+   "signs with writing"
+  ],
+  "cast": [
+   "rosa"
+  ],
+  "reply": "Of course, just tap here.",
+  "reply_show": "the stall holder smiles and holds the card terminal out to Rosa",
+  "reply_tr": {
+   "nl": "Natuurlijk, houd hem hier maar tegen.",
+   "de": "Natürlich, einfach hier hinhalten.",
+   "fr": "Bien sûr, approchez-la ici.",
+   "es": "Claro, acérquela aquí.",
+   "it": "Certo, appoggi qui.",
+   "pt": "Claro, encoste aqui.",
+   "tr": "Tabii, buraya okutun.",
+   "pl": "Oczywiście, proszę tu przyłożyć.",
+   "uk": "Звісно, прикладіть сюди.",
+   "ar": "بالطبع، المسيها هنا.",
+   "fa": "حتماً، فقط اینجا بزنید.",
+   "hi": "ज़रूर, यहाँ टैप कीजिए।",
+   "zh": "当然，在这里刷一下就行。",
+   "ja": "もちろん、ここにタッチしてください。",
+   "ko": "물론이죠, 여기 대세요."
+  }
+ },
+ "c_i_am_completely_worn_out_after_that_meeting": {
+  "kind": "feeling",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a man on the train home is exhausted after a very long meeting",
+  "moment": "In a train carriage in the evening: Sam slumps deep in his seat with his tie pulled loose, his glasses pushed up on his forehead and one hand rubbing his eyes; on the seat beside him lies a thick stack of meeting papers covered in sticky notes and a laptop bag; outside the window the city lights go by",
+  "show": [
+   "train seat in the evening",
+   "Sam slumped with a loose tie, rubbing his eyes",
+   "thick stack of meeting papers with sticky notes beside him",
+   "city lights passing outside the window"
+  ],
+  "hook": "the thick stack of meeting papers beside the slumped, tie-loosened Sam",
+  "avoid": [
+   "text",
+   "readable writing on papers",
+   "clocks",
+   "numbers",
+   "charts with writing"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_i_am_not_sure_if_i_can_make_it": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a student invited to a picnic in the park is unsure she can come because she has a lot of studying",
+  "moment": "At her desk by a window: Nika sits behind a tall wobbly pile of books with her phone on a video call, where Adam and friends sit on a picnic blanket in a sunny green park, holding up a basket of strawberries and waving her over; Nika tilts her head, bites her lip and points at the pile of books with an unsure face",
+  "show": [
+   "desk with a tall wobbly pile of books",
+   "phone video call showing friends on a picnic blanket in a sunny park",
+   "Adam holding up a basket of strawberries",
+   "Nika pointing at her books with an unsure face"
+  ],
+  "hook": "the sunny picnic on the phone screen next to Nika's tall pile of books",
+  "avoid": [
+   "text",
+   "book titles",
+   "numbers",
+   "clocks",
+   "calendars"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Try to come, even for an hour!",
+  "reply_show": "Adam on the screen waves her over and holds up the strawberries",
+  "reply_tr": {
+   "nl": "Probeer te komen, al is het maar even!",
+   "de": "Versuch zu kommen, und sei es nur kurz!",
+   "fr": "Essaie de venir, même une heure !",
+   "es": "¡Intenta venir, aunque sea un rato!",
+   "it": "Prova a venire, anche solo per un'oretta!",
+   "pt": "Tenta vir, nem que seja um bocadinho!",
+   "tr": "Gelmeye çalış, bir saatliğine bile olsa!",
+   "pl": "Spróbuj wpaść, choćby na chwilę!",
+   "uk": "Спробуй прийти, хоч ненадовго!",
+   "ar": "حاولي أن تأتي، ولو لساعة!",
+   "fa": "سعی کن بیای، حتی یه ساعت!",
+   "hi": "आने की कोशिश करो, एक घंटे के लिए ही सही!",
+   "zh": "尽量来吧，哪怕一会儿也行！",
+   "ja": "ちょっとだけでも来てよ！",
+   "ko": "잠깐이라도 와 봐!"
+  }
  }
 }
