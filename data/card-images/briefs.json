@@ -30109,5 +30109,132 @@
    "ja": "わかった、すぐ戻るね！",
    "ko": "알았어, 금방 올게!"
   }
+ },
+ "c_i_need_to_catch_the_last_train": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "late at night a guest has to leave a dinner in a hurry so he does not miss the last train home",
+  "moment": "In a cosy dining room late at night, with a dark window showing a moon and a lit train crossing a bridge in the distance: Adam jumps up from the dinner table, pushing one arm into his coat sleeve while glancing at the train in the window; Zara (a grown-up woman as tall as Adam), the host, stands up holding a wrapped piece of cake out to him",
+  "show": [
+   "dinner table with plates",
+   "dark window with a moon and a small lit train on a distant bridge",
+   "Adam pulling on his coat in a hurry",
+   "Zara holding out a wrapped piece of cake"
+  ],
+  "hook": "Adam pulling on his coat while looking at the lit train in the dark window",
+  "avoid": [
+   "text",
+   "clocks",
+   "numbers",
+   "timetables",
+   "signs with writing"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Go, go! Take some cake with you.",
+  "reply_show": "Zara waves him towards the door and pushes a wrapped piece of cake into his hand",
+  "reply_tr": {
+   "nl": "Ga, ga! Neem wat taart mee.",
+   "de": "Geh, geh! Nimm etwas Kuchen mit.",
+   "fr": "Vas-y, vas-y ! Prends un peu de gâteau.",
+   "es": "¡Ve, ve! Llévate un poco de pastel.",
+   "it": "Vai, vai! Prendi un po' di torta.",
+   "pt": "Vai, vai! Leva um pouco de bolo.",
+   "tr": "Git, git! Biraz kek al yanına.",
+   "pl": "Leć, leć! Weź trochę ciasta.",
+   "uk": "Іди, іди! Візьми трохи торта.",
+   "ar": "اذهب، اذهب! خذ معك بعض الكعك.",
+   "fa": "برو، برو! یه کم کیک هم با خودت ببر.",
+   "hi": "जाओ, जाओ! थोड़ा केक साथ ले जाओ।",
+   "zh": "快走快走！带点蛋糕走。",
+   "ja": "行って行って！ケーキ持っていって。",
+   "ko": "어서 가! 케이크 좀 가져가."
+  }
+ },
+ "c_im_looking_for_a_hotel": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a traveller who has just arrived in a city in the evening asks a local where he can find a hotel",
+  "moment": "On an old city street at dusk: Sam pulls a suitcase and carries a travel bag, looking tired and a little lost, and turns to ask Rosa, a local grandmother carrying a shopping bag of bread; Rosa smiles and points to the corner, where the lit entrance of a small hotel with a canopy and a potted plant shows",
+  "show": [
+   "evening city street",
+   "Sam with a suitcase and travel bag, tired and lost",
+   "Rosa pointing to the corner",
+   "lit entrance of a small hotel with a canopy just around the corner"
+  ],
+  "hook": "Sam's suitcase and tired face next to Rosa's finger pointing at the lit hotel entrance",
+  "avoid": [
+   "text",
+   "hotel signs with writing",
+   "star signs",
+   "numbers",
+   "maps with writing"
+  ],
+  "cast": [
+   "sam",
+   "rosa"
+  ],
+  "reply": "There's one just around the corner.",
+  "reply_show": "Rosa smiles and points to the lit hotel entrance at the corner",
+  "reply_tr": {
+   "nl": "Er is er een net om de hoek.",
+   "de": "Gleich um die Ecke gibt es eins.",
+   "fr": "Il y en a un juste au coin de la rue.",
+   "es": "Hay uno justo a la vuelta de la esquina.",
+   "it": "Ce n'è uno proprio dietro l'angolo.",
+   "pt": "Há um mesmo ali na esquina.",
+   "tr": "Hemen köşede bir tane var.",
+   "pl": "Jest jeden tuż za rogiem.",
+   "uk": "Є один просто за рогом.",
+   "ar": "يوجد واحد عند الزاوية تمامًا.",
+   "fa": "یکی همین سر کوچه هست.",
+   "hi": "एक ठीक मोड़ पर है।",
+   "zh": "拐角处就有一家。",
+   "ja": "すぐそこの角にありますよ。",
+   "ko": "바로 모퉁이에 하나 있어요."
+  }
+ },
+ "c_shall_we_go_out_tonight": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "on a quiet evening a husband suggests to his wife that they go out together",
+  "moment": "In a living room in the evening: Leila sits curled on the sofa with a cup of tea and a blanket; Sam, already in a smart jacket, leans in from behind the sofa holding up her coat in one hand and a small bunch of flowers in the other with a hopeful grin; through the window the evening street lights glow",
+  "show": [
+   "sofa with Leila, a tea cup and a blanket",
+   "Sam in a smart jacket holding up her coat and a small bunch of flowers",
+   "window with evening street lights"
+  ],
+  "hook": "Sam holding up Leila's coat behind the sofa, ready to go",
+  "avoid": [
+   "text",
+   "clocks",
+   "numbers",
+   "tickets with writing"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Good idea! Let me get my shoes.",
+  "reply_show": "Leila puts down her tea, throws off the blanket and reaches for her coat with a big smile",
+  "reply_tr": {
+   "nl": "Goed idee! Ik pak even mijn schoenen.",
+   "de": "Gute Idee! Ich hole meine Schuhe.",
+   "fr": "Bonne idée ! Je vais chercher mes chaussures.",
+   "es": "¡Buena idea! Voy por mis zapatos.",
+   "it": "Buona idea! Prendo le scarpe.",
+   "pt": "Boa ideia! Vou buscar os sapatos.",
+   "tr": "İyi fikir! Ayakkabılarımı alayım.",
+   "pl": "Dobry pomysł! Wezmę buty.",
+   "uk": "Гарна ідея! Візьму взуття.",
+   "ar": "فكرة جيدة! سأحضر حذائي.",
+   "fa": "فکر خوبیه! برم کفشامو بیارم.",
+   "hi": "अच्छा विचार है! मैं अपने जूते ले आती हूँ।",
+   "zh": "好主意！我去拿鞋。",
+   "ja": "いいね！靴を取ってくる。",
+   "ko": "좋아! 신발 가져올게."
+  }
  }
 }
