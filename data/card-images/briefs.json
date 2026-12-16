@@ -28365,5 +28365,131 @@
    "ja": "じゃあ、そこでね！",
    "ko": "거기서 봐!"
   }
+ },
+ "c_call_me_if_it_gets_worse": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a daughter-in-law leaving for work tells the grandfather with a hurt ankle to phone her if the pain grows",
+  "moment": "In the grandparents' living room in the morning: Yusuf sits in his armchair with his bandaged ankle resting on a footstool with an ice pack on it, a walking stick leaning on the chair; Leila, in her coat with her handbag on her shoulder at the doorway, turns back and holds up her phone, pointing at it with her other hand and looking at him with concern; Yusuf waves her off with a relaxed hand",
+  "show": [
+   "grandparents' living room with armchair",
+   "Yusuf with a bandaged ankle on a footstool, ice pack, walking stick",
+   "Leila in her coat at the doorway holding up her phone and pointing at it",
+   "Yusuf waving her off calmly"
+  ],
+  "hook": "Leila holding up her phone at the door while Yusuf's bandaged ankle rests on the footstool",
+  "avoid": [
+   "text",
+   "phone screen content",
+   "blood",
+   "hospital"
+  ],
+  "cast": [
+   "leila",
+   "yusuf"
+  ],
+  "reply": "Don't worry, I'll be fine.",
+  "reply_show": "Yusuf waves her off with a relaxed hand and a calm face",
+  "reply_tr": {
+   "nl": "Maak je geen zorgen, het komt goed.",
+   "de": "Keine Sorge, mir geht's bald besser.",
+   "fr": "Ne t'inquiète pas, ça ira.",
+   "es": "No te preocupes, estaré bien.",
+   "it": "Non preoccuparti, starò bene.",
+   "pt": "Não te preocupes, vou ficar bem.",
+   "tr": "Merak etme, iyi olacağım.",
+   "pl": "Nie martw się, nic mi nie będzie.",
+   "uk": "Не хвилюйся, зі мною все буде добре.",
+   "ar": "لا تقلقي، سأكون بخير.",
+   "fa": "نگران نباش، چیزیم نمی‌شه.",
+   "hi": "चिंता मत करो, मैं ठीक हो जाऊँगा।",
+   "zh": "别担心，我会没事的。",
+   "ja": "心配しないで、大丈夫だよ。",
+   "ko": "걱정 마, 난 괜찮을 거야."
+  }
+ },
+ "c_i_need_to_make_an_appointment": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man with a toothache holds his swollen cheek and needs to see the dentist",
+  "moment": "In the kitchen at breakfast: Omid sits at the table holding his swollen cheek with one hand, wincing, a bitten apple put down on his plate; Zara, a grown-up woman as tall as Omid, in her saffron apron, stands beside him and hands him his phone with a sympathetic look",
+  "show": [
+   "breakfast table in the kitchen",
+   "Omid holding a swollen cheek, wincing",
+   "bitten apple put down on his plate",
+   "Zara handing him his phone"
+  ],
+  "hook": "Omid's swollen cheek next to the bitten apple he had to put down",
+  "avoid": [
+   "text",
+   "phone screen content",
+   "tooth drawn outside the mouth",
+   "blood"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Call the dentist right now.",
+  "reply_show": "Zara hands Omid his phone with a sympathetic look",
+  "reply_tr": {
+   "nl": "Bel nu meteen de tandarts.",
+   "de": "Ruf sofort den Zahnarzt an.",
+   "fr": "Appelle le dentiste tout de suite.",
+   "es": "Llama al dentista ahora mismo.",
+   "it": "Chiama subito il dentista.",
+   "pt": "Liga já para o dentista.",
+   "tr": "Hemen dişçiyi ara.",
+   "pl": "Zadzwoń od razu do dentysty.",
+   "uk": "Негайно подзвони стоматологу.",
+   "ar": "اتصل بطبيب الأسنان الآن.",
+   "fa": "همین الان به دندون‌پزشک زنگ بزن.",
+   "hi": "अभी डेंटिस्ट को फ़ोन करो।",
+   "zh": "马上给牙医打电话。",
+   "ja": "今すぐ歯医者に電話して。",
+   "ko": "지금 당장 치과에 전화해."
+  }
+ },
+ "c_im_allergic_to_nuts": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a friend's birthday party a student politely refuses a slice of nut cake because of her allergy",
+  "moment": "At a small birthday party in a flat with paper garlands: Adam holds out a plate with a slice of cake covered in walnuts and hazelnuts; Nika raises one hand in a polite stop gesture and with the other hand points at the nuts on the cake, shaking her head with an apologetic face; on the table behind them stand a bowl of fresh strawberries and grapes",
+  "show": [
+   "birthday party in a flat with paper garlands",
+   "Adam offering a slice of cake with visible walnuts and hazelnuts",
+   "Nika with a polite stop hand pointing at the nuts",
+   "bowl of strawberries and grapes on the table"
+  ],
+  "hook": "Nika's stop hand in front of the slice of cake covered in nuts",
+  "avoid": [
+   "text",
+   "numbers",
+   "candles with numbers",
+   "sick or swollen face"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Have some fruit instead.",
+  "reply_show": "Adam turns and points to the bowl of strawberries and grapes on the table",
+  "reply_tr": {
+   "nl": "Neem dan wat fruit.",
+   "de": "Nimm doch etwas Obst.",
+   "fr": "Prends des fruits à la place.",
+   "es": "Toma un poco de fruta, entonces.",
+   "it": "Prendi un po' di frutta, allora.",
+   "pt": "Come antes um pouco de fruta.",
+   "tr": "Onun yerine biraz meyve al.",
+   "pl": "To weź trochę owoców.",
+   "uk": "Тоді візьми фруктів.",
+   "ar": "خذي بعض الفاكهة بدلًا منها.",
+   "fa": "پس یه کم میوه بخور.",
+   "hi": "तो थोड़े फल ले लो।",
+   "zh": "那吃点水果吧。",
+   "ja": "じゃあ、果物をどうぞ。",
+   "ko": "그럼 과일 좀 먹어."
+  }
  }
 }
