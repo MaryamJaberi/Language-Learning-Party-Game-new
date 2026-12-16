@@ -31640,5 +31640,172 @@
    "ja": "ああ、急がなきゃ！",
    "ko": "이런, 서둘러야겠어요!"
   }
+ },
+ "c_its_getting_more_and_more_difficult_to_park": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a man driving down a street full of parked cars cannot find any free space and complains that parking gets harder and harder",
+  "moment": "On a city street lined with parked cars bumper to bumper: Sam leans out of his car window, frowning at the one tiny gap between two cars that is far too small; Leila in the passenger seat points with a grin at people cycling past on a bike lane",
+  "show": [
+   "street lined with cars bumper to bumper",
+   "one tiny gap far too small for a car",
+   "Sam frowning out of the driver window",
+   "Leila pointing at cyclists on the bike lane"
+  ],
+  "hook": "the row of parked cars with only a tiny useless gap",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "licence plates with numbers",
+   "parking signs"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Let's take the bike next time.",
+  "reply_show": "Leila grins and points at the cyclists passing on the bike lane",
+  "reply_tr": {
+   "nl": "Laten we de volgende keer de fiets nemen.",
+   "de": "Lass uns nächstes Mal das Fahrrad nehmen.",
+   "fr": "La prochaine fois, prenons le vélo.",
+   "es": "La próxima vez vamos en bici.",
+   "it": "La prossima volta prendiamo la bici.",
+   "pt": "Da próxima vez vamos de bicicleta.",
+   "tr": "Bir dahaki sefere bisikletle gidelim.",
+   "pl": "Następnym razem jedźmy rowerem.",
+   "uk": "Наступного разу поїдемо велосипедом.",
+   "ar": "لنأخذ الدراجة في المرة القادمة.",
+   "fa": "دفعهٔ بعد با دوچرخه بریم.",
+   "hi": "अगली बार साइकिल से चलते हैं।",
+   "zh": "下次我们骑自行车吧。",
+   "ja": "次は自転車で行こう。",
+   "ko": "다음엔 자전거 타고 가자."
+  }
+ },
+ "c_safe_journey": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a station platform a grandmother says goodbye to a young woman who is about to get on the train",
+  "moment": "On a train station platform: a yellow-and-blue train waits with its doors open; Rosa holds Nika's hands warmly in goodbye; Nika, with a suitcase beside her and a backpack on, holds up her phone with a promising smile",
+  "show": [
+   "yellow-and-blue train with open doors at the platform",
+   "Rosa holding Nika's hands in goodbye",
+   "Nika with suitcase and backpack holding up her phone"
+  ],
+  "hook": "the warm goodbye in front of the open train doors",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "departure boards",
+   "signs with writing"
+  ],
+  "cast": [
+   "rosa",
+   "nika"
+  ],
+  "reply": "Thanks! I'll text you when I arrive.",
+  "reply_show": "Nika holds up her phone with a promising smile",
+  "reply_tr": {
+   "nl": "Dank je! Ik app je als ik er ben.",
+   "de": "Danke! Ich schreib dir, wenn ich da bin.",
+   "fr": "Merci ! Je t'envoie un message en arrivant.",
+   "es": "¡Gracias! Te escribo cuando llegue.",
+   "it": "Grazie! Ti scrivo quando arrivo.",
+   "pt": "Obrigada! Te mando mensagem quando chegar.",
+   "tr": "Teşekkürler! Varınca mesaj atarım.",
+   "pl": "Dzięki! Napiszę, jak dojadę.",
+   "uk": "Дякую! Напишу, коли приїду.",
+   "ar": "شكرًا! سأراسلك عندما أصل.",
+   "fa": "مرسی! رسیدم بهت پیام می‌دم.",
+   "hi": "धन्यवाद! पहुँचकर मैसेज करूँगी।",
+   "zh": "谢谢！到了给你发消息。",
+   "ja": "ありがとう！着いたらメッセージするね。",
+   "ko": "고마워요! 도착하면 문자할게요."
+  }
+ },
+ "c_you_might_want_to_take_a_jacket": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a mother at the front door advises her son to take a jacket because dark rain clouds are coming",
+  "moment": "At an open front door: outside, dark grey rain clouds roll in and the trees bend in the wind; Timo in a t-shirt is about to run out with a football; Leila holds out his rain jacket toward him and nods at the sky",
+  "show": [
+   "open front door with dark rain clouds and windy trees outside",
+   "Timo in a t-shirt with a football",
+   "Leila holding out a rain jacket"
+  ],
+  "hook": "the rain jacket held out against the dark clouds outside",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "OK, thanks Mum.",
+  "reply_show": "Timo takes the jacket and slips one arm into the sleeve",
+  "reply_tr": {
+   "nl": "Oké, dank je mam.",
+   "de": "Okay, danke Mama.",
+   "fr": "D'accord, merci maman.",
+   "es": "Vale, gracias mamá.",
+   "it": "Ok, grazie mamma.",
+   "pt": "Tá bom, obrigado mãe.",
+   "tr": "Tamam, sağ ol anne.",
+   "pl": "Dobrze, dzięki mamo.",
+   "uk": "Добре, дякую, мамо.",
+   "ar": "حسنًا، شكرًا يا أمي.",
+   "fa": "باشه، مرسی مامان.",
+   "hi": "ठीक है, थैंक्स मम्मी।",
+   "zh": "好的，谢谢妈妈。",
+   "ja": "わかった、ありがとうママ。",
+   "ko": "알았어요, 고마워요 엄마."
+  }
+ },
+ "c_the_hotel_was_clean_but_the_breakfast_was_disappointing": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "in a neat, spotless hotel breakfast room a couple are let down by a sad, poor breakfast",
+  "moment": "In a sparkling clean hotel breakfast room with white tablecloths: on Leila's plate lie one pale dry slice of toast and a tiny pat of butter next to a cup of thin watery coffee; she lifts the limp toast with a disappointed face; Sam across the table shrugs and points out of the window at a cosy bakery across the street",
+  "show": [
+   "spotless breakfast room with white tablecloths",
+   "plate with one pale dry toast and a cup of watery coffee",
+   "Leila lifting the limp toast, disappointed",
+   "Sam shrugging and pointing at a bakery outside the window"
+  ],
+  "hook": "the sad dry toast in an otherwise spotless room",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Let's have breakfast at the bakery tomorrow.",
+  "reply_show": "Sam shrugs and points at the bakery across the street",
+  "reply_tr": {
+   "nl": "Laten we morgen bij de bakker ontbijten.",
+   "de": "Lass uns morgen beim Bäcker frühstücken.",
+   "fr": "Demain, on prend le petit-déjeuner à la boulangerie.",
+   "es": "Mañana desayunamos en la panadería.",
+   "it": "Domani facciamo colazione al forno.",
+   "pt": "Amanhã tomamos café na padaria.",
+   "tr": "Yarın fırında kahvaltı yapalım.",
+   "pl": "Jutro zjedzmy śniadanie w piekarni.",
+   "uk": "Завтра поснідаємо в пекарні.",
+   "ar": "لنفطر في المخبز غدًا.",
+   "fa": "فردا بریم نونوایی صبحونه بخوریم.",
+   "hi": "कल बेकरी में नाश्ता करते हैं।",
+   "zh": "明天去面包店吃早餐吧。",
+   "ja": "明日はパン屋で朝ごはんにしよう。",
+   "ko": "내일은 빵집에서 아침 먹자."
+  }
  }
 }
