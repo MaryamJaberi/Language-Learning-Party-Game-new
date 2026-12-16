@@ -49227,17 +49227,17 @@
    "total": 9,
    "note": "Leila with a coat over her arm by an open box of red tags on the counter, the assistant holds up one red tag and points to the door; the coming sale is implied rather than obvious"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Rosa is talking. Luca looks thoughtful and unsure. Rosa is the one saying \"When does the sale start?\" to Luca.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1959,
@@ -49263,17 +49263,17 @@
    "total": 10,
    "note": "Nika with an armful of clothes on hangers looks to the assistant, who holds folded sweaters and points at a row of blue-curtained booths, one half open with a mirror"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca looks thoughtful and unsure and is with a hand on the chin. Eva is smiling and is pointing. Luca is the one saying \"Where is the fitting room?\" to Eva.",
   "cast": [
    "nika"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1960,
@@ -49299,17 +49299,17 @@
    "total": 8,
    "note": "Adam holds a boxed camera and an open wallet in a camera shop, the assistant ties a red ribbon around a box with another one already on the shelf; the wallet does not clearly read as empty and the ribbon can look like gift wrap"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Rosa is talking. A cashier looks thoughtful and unsure. Rosa is the one saying \"Can I reserve this until tomorrow?\" to a cashier.",
   "cast": [
    "adam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1961,
@@ -49326,16 +49326,16 @@
   "prompt": "Card illustration for the phrase \"I saw this cheaper online\". Setting: in a small grocery shop. Rosa is talking. A cashier is listening. Rosa is the one saying \"I saw this cheaper online\" to a cashier. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "done",
   "canvaMediaId": null,
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Rosa is talking. A cashier is listening. Rosa is the one saying \"I saw this cheaper online\" to a cashier.",
   "cast": [
    "rosa"
   ],
   "genericSituation": false,
-  "groupOf": "c_do_you_price_match",
-  "size": [
-   720,
-   480
-  ]
+  "groupOf": "c_do_you_price_match"
  },
  {
   "order": 1962,
@@ -49361,6 +49361,10 @@
    "total": 9,
    "note": "Rosa in a jam aisle holds two jars side by side, looking thoughtful, Yusuf leans on the trolley with a patient smile; the jars are close in size"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Eva is talking. A cashier is listening. Eva is the one saying \"I'd like to compare prices first\" to a cashier.",
   "cast": [
    "rosa",
@@ -49368,11 +49372,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1963,
@@ -49435,17 +49435,17 @@
    "total": 9,
    "note": "Sam holds a kettle and its broken-off handle, pointing to a corner desk where a woman with a headset sits, the cashier shrugs at the till; Sam looks more puzzled than frustrated"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Rosa is talking. Luca is listening. Rosa is the one saying \"I'll take it up with customer service\" to Luca.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1965,
@@ -49583,17 +49583,17 @@
    "total": 10,
    "note": "Leila holds a boxed pair of headphones and shows her phone with a picture of the same headphones, the assistant leans in with interest among shelves of headphones"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca is holding some money. A cashier looks thoughtful and unsure. Luca is the one saying \"Do you price match?\" to a cashier.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1971,
@@ -50177,6 +50177,10 @@
    "total": 9,
    "note": "wall calendar grid with yellow sticky note pressed by Nika, Adam points; third try after brief rewrite"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Nika is talking. Omid is listening. Nika is the one saying \"I'll put it in my calendar\" to Omid. A table and a calendar clearly visible.",
   "cast": [
    "adam",
@@ -50184,11 +50188,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1993,
@@ -50320,6 +50320,10 @@
    "total": 9,
    "note": "Rosa with suitcase holds Leila hand at open train door, Leila waves"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Mia is waving. Timo is listening. Mia is the one saying \"It was lovely to see you\" to Timo.",
   "cast": [
    "rosa",
@@ -50327,11 +50331,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1998,
@@ -50404,15 +50404,17 @@
   "en": "Let's go for a drink",
   "character": "nika",
   "file": "c_lets_go_for_a_drink.webp",
-  "prompt": "Card illustration for the phrase \"Let's go for a drink\". Setting: in a cozy family living room. Zara is smiling and is holding some water. Sofia is listening. Zara is the one saying \"Let's go for a drink\" to Sofia. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Let's go for a drink\". What a learner must understand from the picture alone: after a hot bike ride a man suggests to his friend that they get something cold to drink at a café. The moment: On a sunny street beside a café terrace: Sam and Omid stand next to their bicycles, red-faced and sweaty after a ride; Sam wipes his forehead with one hand and with the other points at a terrace table where tall glasses of lemonade with ice and lemon slices stand; Omid grins and fans himself with his hand. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: two bicycles, Sam wiping his forehead and pointing at the café terrace, tall glasses of lemonade with ice on a terrace table, Omid grinning and fanning himself. The detail that makes it stick: the tall icy lemonade glasses Sam points at while wiping his sweaty forehead. Two people talk: the first person says \"Let's go for a drink\" and the second person answers \"Good idea, I'm so thirsty!\". Show the answer through action and objects, never as words: Omid grins, fans himself and already steps towards the terrace. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, alcohol, beer, wine, signs with writing, numbers. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Zara is smiling and is holding some water. Sofia is listening. Zara is the one saying \"Let's go for a drink\" to Sofia.",
   "cast": [
-   "zara",
-   "sofia"
+   "sam",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2001,
@@ -50471,14 +50473,17 @@
   "en": "Safe travels",
   "character": "nika",
   "file": "c_safe_travels.webp",
-  "prompt": "Picture-dictionary illustration for the word \"Safe travels\". Setting: in an airport terminal. Marta is laughing and is waving. A suitcase clearly visible. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The meaning of the word must be obvious at a glance, even to a child. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Safe travels\". What a learner must understand from the picture alone: a grandfather sees his granddaughter off as she gets on a long-distance coach. The moment: At a coach station: Nika with a big backpack stands on the first step of a long-distance coach with its door open, turning back; Yusuf on the pavement hands her a small lunch bag with one hand and raises the other in a warm blessing wave. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: long-distance coach with open door, Nika with a big backpack on the coach step, Yusuf handing her a small lunch bag and waving. The detail that makes it stick: Yusuf handing up a lunch bag to Nika on the step of the coach. Two people talk: the first person says \"Safe travels\" and the second person answers \"Thanks! I'll call you when I arrive.\". Show the answer through action and objects, never as words: Nika takes the lunch bag and holds her phone up to her ear with a smile, as a promise to call. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, destination boards, numbers, signs with writing, train. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an airport terminal. Marta is laughing and is waving. A suitcase clearly visible.",
   "cast": [
-   "marta"
+   "yusuf",
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2004,
@@ -51756,14 +51761,17 @@
   "en": "This is the most expensive one",
   "character": "yusuf",
   "file": "c_this_is_the_most_expensive_one.webp",
-  "prompt": "Card illustration for the phrase \"This is the most expensive one\". Setting: in a small grocery shop. Rosa is smiling. A cashier is listening. Rosa is the one saying \"This is the most expensive one\" to a cashier. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (This is the most expensive one. / Then let's look at the small one.). What a learner must understand from the picture alone: of three similar handbags, the one a woman picks up turns out to cost the most, so her husband suggests a cheaper one. The moment: In a bag shop: three handbags in a row on a low shelf, a small plain one, a medium one and a large shiny one with a big golden buckle sitting on a velvet cushion; Leila holds the large shiny one up by its long price tag and looks at the tag with wide eyes and raised eyebrows; Sam beside her points down at the small plain bag. Two panels side by side with a thin divider, same people and setting in both, changed in one way only, so the difference is the meaning. Must be visible: three handbags in a row from small and plain to large and shiny, the large bag with a golden buckle on a velvet cushion, Leila holding its long price tag, wide-eyed, Sam pointing at the small plain bag. The detail that makes it stick: Leila's shocked face at the tag of the biggest, shiniest bag of the three. A short conversation in 2 lines, in this order: Leila says \"This is the most expensive one.\"; Sam says \"Then let's look at the small one.\". Show what every line means through action and objects, never as words: Sam points at the small plain bag on the shelf. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, numbers on price tags, currency symbols, brand logos, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Rosa is smiling. A cashier is listening. Rosa is the one saying \"This is the most expensive one\" to a cashier.",
   "cast": [
-   "rosa"
+   "leila",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2052,

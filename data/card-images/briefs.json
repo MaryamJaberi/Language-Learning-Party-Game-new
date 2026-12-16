@@ -29846,5 +29846,144 @@
    "ja": "気をつけてね！",
    "ko": "조심히 가세요!"
   }
+ },
+ "c_lets_go_for_a_drink": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "after a hot bike ride a man suggests to his friend that they get something cold to drink at a café",
+  "moment": "On a sunny street beside a café terrace: Sam and Omid stand next to their bicycles, red-faced and sweaty after a ride; Sam wipes his forehead with one hand and with the other points at a terrace table where tall glasses of lemonade with ice and lemon slices stand; Omid grins and fans himself with his hand",
+  "show": [
+   "two bicycles",
+   "Sam wiping his forehead and pointing at the café terrace",
+   "tall glasses of lemonade with ice on a terrace table",
+   "Omid grinning and fanning himself"
+  ],
+  "hook": "the tall icy lemonade glasses Sam points at while wiping his sweaty forehead",
+  "avoid": [
+   "text",
+   "alcohol",
+   "beer",
+   "wine",
+   "signs with writing",
+   "numbers"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Good idea, I'm so thirsty!",
+  "reply_show": "Omid grins, fans himself and already steps towards the terrace",
+  "reply_tr": {
+   "nl": "Goed idee, ik heb zo'n dorst!",
+   "de": "Gute Idee, ich habe so einen Durst!",
+   "fr": "Bonne idée, j'ai tellement soif !",
+   "es": "¡Buena idea, tengo mucha sed!",
+   "it": "Buona idea, ho tanta sete!",
+   "pt": "Boa ideia, estou com tanta sede!",
+   "tr": "İyi fikir, çok susadım!",
+   "pl": "Dobry pomysł, strasznie chce mi się pić!",
+   "uk": "Гарна ідея, я так хочу пити!",
+   "ar": "فكرة جيدة، أنا عطشان جدًا!",
+   "fa": "فکر خوبیه، خیلی تشنمه!",
+   "hi": "अच्छा विचार है, मुझे बहुत प्यास लगी है!",
+   "zh": "好主意，我渴死了！",
+   "ja": "いいね、すごく喉が渇いた！",
+   "ko": "좋아, 너무 목말라!"
+  }
+ },
+ "c_safe_travels": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a grandfather sees his granddaughter off as she gets on a long-distance coach",
+  "moment": "At a coach station: Nika with a big backpack stands on the first step of a long-distance coach with its door open, turning back; Yusuf on the pavement hands her a small lunch bag with one hand and raises the other in a warm blessing wave",
+  "show": [
+   "long-distance coach with open door",
+   "Nika with a big backpack on the coach step",
+   "Yusuf handing her a small lunch bag and waving"
+  ],
+  "hook": "Yusuf handing up a lunch bag to Nika on the step of the coach",
+  "avoid": [
+   "text",
+   "destination boards",
+   "numbers",
+   "signs with writing",
+   "train"
+  ],
+  "cast": [
+   "yusuf",
+   "nika"
+  ],
+  "reply": "Thanks! I'll call you when I arrive.",
+  "reply_show": "Nika takes the lunch bag and holds her phone up to her ear with a smile, as a promise to call",
+  "reply_tr": {
+   "nl": "Dank je! Ik bel je als ik er ben.",
+   "de": "Danke! Ich rufe dich an, wenn ich ankomme.",
+   "fr": "Merci ! Je t'appelle quand j'arrive.",
+   "es": "¡Gracias! Te llamo cuando llegue.",
+   "it": "Grazie! Ti chiamo quando arrivo.",
+   "pt": "Obrigada! Ligo-te quando chegar.",
+   "tr": "Teşekkürler! Varınca seni ararım.",
+   "pl": "Dzięki! Zadzwonię, jak dojadę.",
+   "uk": "Дякую! Подзвоню, коли приїду.",
+   "ar": "شكرًا! سأتصل بك عندما أصل.",
+   "fa": "مرسی! رسیدم بهت زنگ می‌زنم.",
+   "hi": "धन्यवाद! पहुँचकर फ़ोन करूँगी।",
+   "zh": "谢谢！到了给你打电话。",
+   "ja": "ありがとう！着いたら電話するね。",
+   "ko": "고마워요! 도착하면 전화할게요."
+  }
+ },
+ "c_this_is_the_most_expensive_one": {
+  "kind": "contrast",
+  "cat": "CAT_SHOPPING",
+  "idea": "of three similar handbags, the one a woman picks up turns out to cost the most, so her husband suggests a cheaper one",
+  "moment": "In a bag shop: three handbags in a row on a low shelf, a small plain one, a medium one and a large shiny one with a big golden buckle sitting on a velvet cushion; Leila holds the large shiny one up by its long price tag and looks at the tag with wide eyes and raised eyebrows; Sam beside her points down at the small plain bag",
+  "show": [
+   "three handbags in a row from small and plain to large and shiny",
+   "the large bag with a golden buckle on a velvet cushion",
+   "Leila holding its long price tag, wide-eyed",
+   "Sam pointing at the small plain bag"
+  ],
+  "hook": "Leila's shocked face at the tag of the biggest, shiniest bag of the three",
+  "avoid": [
+   "text",
+   "numbers on price tags",
+   "currency symbols",
+   "brand logos",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "This is the most expensive one.",
+    "id": "c_this_is_the_most_expensive_one"
+   },
+   {
+    "by": "sam",
+    "text": "Then let's look at the small one.",
+    "tr": {
+     "nl": "Laten we dan naar de kleine kijken.",
+     "de": "Dann schauen wir uns die kleine an.",
+     "fr": "Alors regardons le petit.",
+     "es": "Entonces miremos el pequeño.",
+     "it": "Allora guardiamo quella piccola.",
+     "pt": "Então vamos ver a pequena.",
+     "tr": "O zaman küçüğüne bakalım.",
+     "pl": "To popatrzmy na tę małą.",
+     "uk": "Тоді подивімося на маленьку.",
+     "ar": "إذن لننظر إلى الصغيرة.",
+     "fa": "پس بیا اون کوچیکه رو ببینیم.",
+     "hi": "तो चलो छोटा वाला देखते हैं।",
+     "zh": "那我们看看小的吧。",
+     "ja": "じゃあ小さいのを見よう。",
+     "ko": "그럼 작은 걸 보자."
+    }
+   }
+  ],
+  "reply_show": "Sam points at the small plain bag on the shelf"
  }
 }
