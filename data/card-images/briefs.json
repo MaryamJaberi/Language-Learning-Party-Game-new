@@ -31022,5 +31022,174 @@
    }
   ],
   "reply_show": "Adam smiles awkwardly and lifts the tray of rolls in his too-big apron"
+ },
+ "c_ive_been_meaning_to_call_you_all_week": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a woman bumps into a friend she kept forgetting to call and says she wanted to call her all week",
+  "moment": "At an outdoor market: Leila, with a shopping bag, suddenly meets Zara (a grown-up woman as tall as Leila) at a fruit stall; Leila taps her own forehead with one hand and holds up her phone with the other, laughing and a little guilty; Zara laughs too and holds up her own phone",
+  "show": [
+   "outdoor market fruit stall",
+   "Leila tapping her forehead and holding up her phone",
+   "Zara laughing and holding up her own phone"
+  ],
+  "hook": "Leila tapping her forehead while holding up her phone in front of Zara",
+  "avoid": [
+   "text",
+   "price signs",
+   "numbers",
+   "calendars",
+   "clocks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Me too! Let's get a coffee.",
+  "reply_show": "Zara laughs, holds up her own phone and points to a café across the market",
+  "reply_tr": {
+   "nl": "Ik ook! Laten we koffie drinken.",
+   "de": "Ich auch! Lass uns einen Kaffee trinken.",
+   "fr": "Moi aussi ! Allons prendre un café.",
+   "es": "¡Yo también! Vamos a tomar un café.",
+   "it": "Anch'io! Prendiamoci un caffè.",
+   "pt": "Eu também! Vamos tomar um café.",
+   "tr": "Ben de! Hadi bir kahve içelim.",
+   "pl": "Ja też! Chodźmy na kawę.",
+   "uk": "Я теж! Ходімо на каву.",
+   "ar": "وأنا أيضًا! لنشرب قهوة.",
+   "fa": "منم همین‌طور! بیا بریم یه قهوه بخوریم.",
+   "hi": "मैं भी! चलो कॉफ़ी पीते हैं।",
+   "zh": "我也是！我们去喝杯咖啡吧。",
+   "ja": "私も！コーヒーでも飲もう。",
+   "ko": "나도! 커피 한잔하자."
+  }
+ },
+ "c_could_you_clock_me_in": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a worker arriving with his hands full asks his boss to register his arrival on the work time clock",
+  "moment": "At the back door of a café in the morning: Adam comes in carrying a tall stack of boxes in both arms, his work badge hanging on a lanyard at his chest; he nods towards a small time-clock card reader on the wall; Zara (a grown-up woman as tall as Adam) in her saffron apron takes the badge from his lanyard and holds it to the reader, which lights up green",
+  "show": [
+   "café back door",
+   "Adam carrying a tall stack of boxes with a badge on a lanyard",
+   "small card reader on the wall",
+   "Zara holding the badge to the reader with a green light"
+  ],
+  "hook": "the green light on the wall reader as Zara taps Adam's badge while his hands are full",
+  "avoid": [
+   "text",
+   "clocks",
+   "numbers",
+   "screens with writing",
+   "brand logos"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Sure, give me your badge.",
+  "reply_show": "Zara holds Adam's badge to the reader and it lights up green",
+  "reply_tr": {
+   "nl": "Tuurlijk, geef je pasje maar.",
+   "de": "Klar, gib mir deinen Ausweis.",
+   "fr": "Bien sûr, donne-moi ton badge.",
+   "es": "Claro, dame tu tarjeta.",
+   "it": "Certo, dammi il badge.",
+   "pt": "Claro, dá-me o teu cartão.",
+   "tr": "Tabii, kartını ver.",
+   "pl": "Jasne, daj mi swoją kartę.",
+   "uk": "Звісно, дай свій пропуск.",
+   "ar": "بالتأكيد، أعطني بطاقتك.",
+   "fa": "حتماً، کارتتو بده.",
+   "hi": "ज़रूर, अपना बैज दो।",
+   "zh": "当然，把你的工牌给我。",
+   "ja": "いいよ、社員証貸して。",
+   "ko": "그럼, 출입증 줘."
+  }
+ },
+ "c_whats_the_salary": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "in a job interview the applicant asks how much the job pays",
+  "moment": "At a small café table after closing, set up as a job interview: Adam sits up straight with his CV in front of him and rubs his thumb and fingers together in the money gesture with a curious, slightly shy face; Zara (a grown-up woman as tall as Adam), the owner, smiles and slides a small envelope across the table towards him",
+  "show": [
+   "café table with a CV sheet",
+   "Adam making the money gesture with thumb and fingers",
+   "Zara sliding a small envelope across the table"
+  ],
+  "hook": "Adam's thumb-and-fingers money gesture across the interview table",
+  "avoid": [
+   "text",
+   "numbers",
+   "currency symbols",
+   "banknotes with numbers",
+   "readable writing"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "It depends on the hours you work.",
+  "reply_show": "Zara smiles and slides a small envelope across the table",
+  "reply_tr": {
+   "nl": "Dat hangt af van hoeveel uur je werkt.",
+   "de": "Das hängt von deinen Arbeitsstunden ab.",
+   "fr": "Ça dépend de tes heures de travail.",
+   "es": "Depende de las horas que trabajes.",
+   "it": "Dipende dalle ore che lavori.",
+   "pt": "Depende das horas que trabalhares.",
+   "tr": "Çalıştığın saatlere bağlı.",
+   "pl": "To zależy od liczby godzin.",
+   "uk": "Залежить від того, скільки годин працюватимеш.",
+   "ar": "يعتمد على عدد ساعات عملك.",
+   "fa": "بستگی داره چند ساعت کار کنی.",
+   "hi": "यह इस पर निर्भर है कि तुम कितने घंटे काम करोगे।",
+   "zh": "要看你工作多少小时。",
+   "ja": "働く時間によるわね。",
+   "ko": "일하는 시간에 따라 달라요."
+  }
+ },
+ "c_id_like_a_single_ticket_to_london": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a grandfather at a station ticket window asks for a one-way ticket to London",
+  "moment": "At a train station ticket window: Yusuf leans towards the glass holding up one finger; behind the clerk, a young man in a uniform, hangs a travel poster with Big Ben and a red double-decker bus; the clerk holds up a single ticket with a one-way arrow pointing in only one direction",
+  "show": [
+   "station ticket window with glass",
+   "Yusuf holding up one finger",
+   "travel poster of Big Ben and a red double-decker bus behind the clerk",
+   "clerk holding up a ticket with a one-way arrow"
+  ],
+  "hook": "the Big Ben poster behind the glass and the ticket with a one-way arrow",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers",
+   "timetables",
+   "writing on the ticket"
+  ],
+  "cast": [
+   "yusuf"
+  ],
+  "reply": "One way, here you are.",
+  "reply_show": "the clerk slides the ticket with a one-way arrow under the glass",
+  "reply_tr": {
+   "nl": "Enkele reis, alstublieft.",
+   "de": "Einfache Fahrt, bitte schön.",
+   "fr": "Un aller simple, voilà.",
+   "es": "Solo ida, aquí tiene.",
+   "it": "Solo andata, ecco a lei.",
+   "pt": "Só ida, aqui tem.",
+   "tr": "Tek yön, buyurun.",
+   "pl": "W jedną stronę, proszę bardzo.",
+   "uk": "В один бік, прошу.",
+   "ar": "ذهاب فقط، تفضل.",
+   "fa": "یک‌طرفه، بفرمایید.",
+   "hi": "एक तरफ़ा, यह लीजिए।",
+   "zh": "单程票，给您。",
+   "ja": "片道ですね、どうぞ。",
+   "ko": "편도요, 여기 있습니다."
+  }
  }
 }
