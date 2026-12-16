@@ -50416,6 +50416,10 @@
    "total": 9,
    "note": "Sam wipes forehead and points at icy lemonades on terrace table, Omid fans himself; only one bicycle visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling and is holding some water. Sofia is listening. Zara is the one saying \"Let's go for a drink\" to Sofia.",
   "cast": [
    "sam",
@@ -50423,11 +50427,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2001,
@@ -50476,6 +50476,10 @@
    "total": 8,
    "note": "Leila lifts floury hands as Timo offers form and pen; came out as two stacked panels, second shows the form on the fridge (the reply)"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Timo is smiling. Mia is listening. Timo is the one saying \"Remind me again later\" to Mia.",
   "cast": [
    "leila",
@@ -50483,11 +50487,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2003,
@@ -50513,6 +50513,10 @@
    "total": 9,
    "note": "Yusuf hands lunch bag up to Nika on coach step and waves, Nika phone to ear"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an airport terminal. Marta is laughing and is waving. A suitcase clearly visible.",
   "cast": [
    "yusuf",
@@ -50520,11 +50524,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2004,
@@ -51209,6 +51209,10 @@
    "total": 8,
    "note": "forked forest path, Adam and Nika wave as they take different paths; small wave marks; close to a plain goodbye"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Timo is smiling and is waving. Omid is listening. Timo is the one saying \"See you when I see you\" to Omid.",
   "cast": [
    "adam",
@@ -51216,11 +51220,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2030,
@@ -51726,6 +51726,10 @@
    "total": 9,
    "note": "Sam behind sofa holds up coat and flowers, Leila with tea and blanket, evening lights in window"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room, at night. Sofia is talking. Sam looks thoughtful and unsure. Sofia is the one saying \"Shall we go out tonight?\" to Sam.",
   "cast": [
    "sam",
@@ -51733,11 +51737,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2048,
@@ -51844,6 +51844,10 @@
    "total": 9,
    "note": "three bags small to large, Leila shocked at tag of the big one, Sam points at the small one; no velvet cushion"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Rosa is smiling. A cashier is listening. Rosa is the one saying \"This is the most expensive one\" to a cashier.",
   "cast": [
    "leila",
@@ -51851,11 +51855,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2052,
@@ -53095,6 +53095,10 @@
    "total": 9,
    "note": "Adam pulls on coat in a hurry, Zara holds out wrapped cake, night window with moon and lit train"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Tony is smiling. Marta is listening. Tony is the one saying \"I need to catch the last train\" to Marta. A train clearly visible.",
   "cast": [
    "adam",
@@ -53102,11 +53106,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2095,
@@ -53147,15 +53147,17 @@
   "en": "I need to make a reservation",
   "character": "tony",
   "file": "c_i_need_to_make_a_reservation.webp",
-  "prompt": "Card illustration for the phrase \"I need to make a reservation\". Setting: on a train station platform. Sofia is smiling. Omid is listening. Sofia is the one saying \"I need to make a reservation\" to Omid. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (I need to make a reservation. / Of course. For how many people? / For four, tomorrow evening.). What a learner must understand from the picture alone: a woman at a busy restaurant asks to book a table for later, and the host is ready to write it down. The moment: At the front desk of a busy restaurant where every table behind is full of diners: Leila leans on the desk and holds up four fingers; Zara (a grown-up woman as tall as Leila), the host in her saffron apron, has a big open reservation book in front of her and holds a pen ready over it, looking up at Leila. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: restaurant front desk, full tables with diners behind, Leila holding up four fingers, Zara with an open reservation book and a pen ready. The detail that makes it stick: Zara's pen ready over the open reservation book while Leila holds up four fingers. A short conversation in 3 lines, in this order: Leila says \"I need to make a reservation.\"; Zara says \"Of course. For how many people?\"; Leila says \"For four, tomorrow evening.\". Show what every line means through action and objects, never as words: Zara holds the pen ready over the open book; Leila holds up four fingers. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, readable writing in the book, menus with writing, numbers, clocks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Sofia is smiling. Omid is listening. Sofia is the one saying \"I need to make a reservation\" to Omid.",
   "cast": [
-   "sofia",
-   "omid"
+   "leila",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2097,
@@ -53395,6 +53397,10 @@
    "total": 9,
    "note": "Omid with dog on leash points at bench outside bakery, Zara in doorway holds up one finger"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Marta is talking. Rona is listening. Marta is the one saying \"I'll wait outside\" to Rona.",
   "cast": [
    "omid",
@@ -53402,11 +53408,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2106,
@@ -53455,6 +53457,10 @@
    "total": 9,
    "note": "tired Sam with suitcase, Rosa points at lit canopy entrance at dusk; hotel reads only from canopy and suitcase"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Sofia is talking. Omid is listening. Sofia is the one saying \"I'm looking for a hotel\" to Omid.",
   "cast": [
    "sam",
@@ -53462,11 +53468,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2108,
@@ -53545,15 +53547,17 @@
   "en": "Is it safe to walk at night?",
   "character": "sofia",
   "file": "c_is_it_safe_to_walk_at_night.webp",
-  "prompt": "Card illustration for the phrase \"Is it safe to walk at night?\". Setting: in a green park, at night. Marta is talking. Sara looks thoughtful and unsure. Marta is the one saying \"Is it safe to walk at night?\" to Sara. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Is it safe to walk at night?\". What a learner must understand from the picture alone: a new student staying late at the university asks her tutor whether it is safe to walk home in the dark. The moment: At the glass door of a university building at night: Nika, with her bag on her shoulder, looks out at the dark campus with a slightly worried face and turns to Adam, her tutor, who is locking up; Adam smiles reassuringly and points out through the glass at a path lined with bright lamps leading to the dorm buildings. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: university building glass door at night, dark campus outside, Nika with her bag, slightly worried, Adam pointing at a path lined with bright lamps. The detail that makes it stick: the row of bright lamps along the dark path that Adam points at. Two people talk: the first person says \"Is it safe to walk at night?\" and the second person answers \"Yes, the path is well lit.\". Show the answer through action and objects, never as words: Adam smiles and points at the bright lamps along the path. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, signs with writing, numbers, clocks, police. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park, at night. Marta is talking. Sara looks thoughtful and unsure. Marta is the one saying \"Is it safe to walk at night?\" to Sara.",
   "cast": [
-   "marta",
-   "sara"
+   "nika",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2111,
@@ -53590,15 +53594,16 @@
   "en": "Is there Wi-Fi on the train?",
   "character": "sofia",
   "file": "c_is_there_wifi_on_the_train.webp",
-  "prompt": "Card illustration for the phrase \"Is there Wi-Fi on the train?\". Setting: on a train station platform. Tony is smiling. Omid looks thoughtful and unsure. Tony is the one saying \"Is there Wi-Fi on the train?\" to Omid. A train clearly visible. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Is there Wi-Fi on the train?\". What a learner must understand from the picture alone: a student on a train with an open laptop asks the conductor whether the train has internet. The moment: Inside a train carriage: Nika sits at a window seat with her laptop open on the little table, the screen showing a spinning loading circle, and looks up at the conductor with a hopeful questioning face; the conductor, a friendly middle-aged man in a dark blue uniform and cap, leans in and points at a small wifi symbol sticker on the window. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: train carriage seat with a small table, Nika with an open laptop showing a loading circle, conductor in uniform and cap, small wifi symbol sticker on the window. The detail that makes it stick: the loading circle on Nika's laptop and the conductor pointing at the wifi symbol. Two people talk: the first person says \"Is there Wi-Fi on the train?\" and the second person answers \"Yes, and it's free.\". Show the answer through action and objects, never as words: the conductor smiles and points at the small wifi symbol on the window. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, passwords, numbers, tickets with writing, brand logos. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Tony is smiling. Omid looks thoughtful and unsure. Tony is the one saying \"Is there Wi-Fi on the train?\" to Omid. A train clearly visible.",
   "cast": [
-   "tony",
-   "omid"
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2113,

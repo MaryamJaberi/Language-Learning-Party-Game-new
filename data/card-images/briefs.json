@@ -30236,5 +30236,164 @@
    "ja": "いいね！靴を取ってくる。",
    "ko": "좋아! 신발 가져올게."
   }
+ },
+ "c_is_there_wifi_on_the_train": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a student on a train with an open laptop asks the conductor whether the train has internet",
+  "moment": "Inside a train carriage: Nika sits at a window seat with her laptop open on the little table, the screen showing a spinning loading circle, and looks up at the conductor with a hopeful questioning face; the conductor, a friendly middle-aged man in a dark blue uniform and cap, leans in and points at a small wifi symbol sticker on the window",
+  "show": [
+   "train carriage seat with a small table",
+   "Nika with an open laptop showing a loading circle",
+   "conductor in uniform and cap",
+   "small wifi symbol sticker on the window"
+  ],
+  "hook": "the loading circle on Nika's laptop and the conductor pointing at the wifi symbol",
+  "avoid": [
+   "text",
+   "passwords",
+   "numbers",
+   "tickets with writing",
+   "brand logos"
+  ],
+  "cast": [
+   "nika"
+  ],
+  "reply": "Yes, and it's free.",
+  "reply_show": "the conductor smiles and points at the small wifi symbol on the window",
+  "reply_tr": {
+   "nl": "Ja, en het is gratis.",
+   "de": "Ja, und es ist kostenlos.",
+   "fr": "Oui, et c'est gratuit.",
+   "es": "Sí, y es gratis.",
+   "it": "Sì, ed è gratis.",
+   "pt": "Sim, e é grátis.",
+   "tr": "Evet, üstelik ücretsiz.",
+   "pl": "Tak, i jest za darmo.",
+   "uk": "Так, і він безкоштовний.",
+   "ar": "نعم، وهو مجاني.",
+   "fa": "آره، مجانی هم هست.",
+   "hi": "हाँ, और यह मुफ़्त है।",
+   "zh": "有，而且是免费的。",
+   "ja": "はい、しかも無料ですよ。",
+   "ko": "네, 무료예요."
+  }
+ },
+ "c_i_need_to_make_a_reservation": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a woman at a busy restaurant asks to book a table for later, and the host is ready to write it down",
+  "moment": "At the front desk of a busy restaurant where every table behind is full of diners: Leila leans on the desk and holds up four fingers; Zara (a grown-up woman as tall as Leila), the host in her saffron apron, has a big open reservation book in front of her and holds a pen ready over it, looking up at Leila",
+  "show": [
+   "restaurant front desk",
+   "full tables with diners behind",
+   "Leila holding up four fingers",
+   "Zara with an open reservation book and a pen ready"
+  ],
+  "hook": "Zara's pen ready over the open reservation book while Leila holds up four fingers",
+  "avoid": [
+   "text",
+   "readable writing in the book",
+   "menus with writing",
+   "numbers",
+   "clocks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "I need to make a reservation.",
+    "id": "c_i_need_to_make_a_reservation"
+   },
+   {
+    "by": "zara",
+    "text": "Of course. For how many people?",
+    "tr": {
+     "nl": "Natuurlijk. Voor hoeveel personen?",
+     "de": "Natürlich. Für wie viele Personen?",
+     "fr": "Bien sûr. Pour combien de personnes ?",
+     "es": "Claro. ¿Para cuántas personas?",
+     "it": "Certo. Per quante persone?",
+     "pt": "Claro. Para quantas pessoas?",
+     "tr": "Tabii. Kaç kişilik?",
+     "pl": "Oczywiście. Dla ilu osób?",
+     "uk": "Звісно. На скільки осіб?",
+     "ar": "بالطبع. لكم شخصًا؟",
+     "fa": "حتماً. برای چند نفر؟",
+     "hi": "ज़रूर। कितने लोगों के लिए?",
+     "zh": "当然。几位？",
+     "ja": "かしこまりました。何名様ですか？",
+     "ko": "물론이죠. 몇 분이세요?"
+    }
+   },
+   {
+    "by": "leila",
+    "text": "For four, tomorrow evening.",
+    "tr": {
+     "nl": "Voor vier, morgenavond.",
+     "de": "Für vier, morgen Abend.",
+     "fr": "Pour quatre, demain soir.",
+     "es": "Para cuatro, mañana por la noche.",
+     "it": "Per quattro, domani sera.",
+     "pt": "Para quatro, amanhã à noite.",
+     "tr": "Dört kişi, yarın akşam.",
+     "pl": "Dla czterech, jutro wieczorem.",
+     "uk": "На чотирьох, завтра ввечері.",
+     "ar": "لأربعة، مساء الغد.",
+     "fa": "برای چهار نفر، فردا شب.",
+     "hi": "चार लोगों के लिए, कल शाम।",
+     "zh": "四位，明天晚上。",
+     "ja": "4人で、明日の夜です。",
+     "ko": "네 명이요, 내일 저녁에요."
+    }
+   }
+  ],
+  "reply_show": "Zara holds the pen ready over the open book; Leila holds up four fingers"
+ },
+ "c_is_it_safe_to_walk_at_night": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a new student staying late at the university asks her tutor whether it is safe to walk home in the dark",
+  "moment": "At the glass door of a university building at night: Nika, with her bag on her shoulder, looks out at the dark campus with a slightly worried face and turns to Adam, her tutor, who is locking up; Adam smiles reassuringly and points out through the glass at a path lined with bright lamps leading to the dorm buildings",
+  "show": [
+   "university building glass door at night",
+   "dark campus outside",
+   "Nika with her bag, slightly worried",
+   "Adam pointing at a path lined with bright lamps"
+  ],
+  "hook": "the row of bright lamps along the dark path that Adam points at",
+  "avoid": [
+   "text",
+   "signs with writing",
+   "numbers",
+   "clocks",
+   "police"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Yes, the path is well lit.",
+  "reply_show": "Adam smiles and points at the bright lamps along the path",
+  "reply_tr": {
+   "nl": "Ja, het pad is goed verlicht.",
+   "de": "Ja, der Weg ist gut beleuchtet.",
+   "fr": "Oui, le chemin est bien éclairé.",
+   "es": "Sí, el camino está bien iluminado.",
+   "it": "Sì, il sentiero è ben illuminato.",
+   "pt": "Sim, o caminho é bem iluminado.",
+   "tr": "Evet, yol iyi aydınlatılmış.",
+   "pl": "Tak, ścieżka jest dobrze oświetlona.",
+   "uk": "Так, доріжка добре освітлена.",
+   "ar": "نعم، الطريق مضاء جيدًا.",
+   "fa": "آره، مسیرش خوب روشنه.",
+   "hi": "हाँ, रास्ते पर अच्छी रोशनी है।",
+   "zh": "安全，那条路灯很亮。",
+   "ja": "うん、道はちゃんと明るいよ。",
+   "ko": "응, 길이 밝게 잘 돼 있어."
+  }
  }
 }
