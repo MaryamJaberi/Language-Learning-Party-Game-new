@@ -30527,14 +30527,15 @@
   "kind": "scene",
   "cat": "CAT_NATURE",
   "idea": "a woman walking in the countryside asks a local man how to get to the closest train station",
-  "moment": "On a quiet country lane between green fields: Leila with a small backpack and walking shoes stops and asks Yusuf, who leans on his garden fence by a farmhouse; Yusuf points across the fields to a small station with a tiny train next to a windmill in the distance",
+  "moment": "On a quiet country lane between green fields: Leila with a small backpack and walking shoes stops and asks Yusuf, who leans on his garden fence; Yusuf points across one field to a small country train station in the middle distance, where a bright yellow and blue train stands at the platform under a little roof, clearly visible and about half as tall as the people; a windmill stands just behind the station",
   "show": [
    "country lane between green fields",
    "Leila with a small backpack",
    "Yusuf leaning on a garden fence, pointing",
-   "small station with a tiny train next to a windmill in the distance"
+   "small station platform with a bright yellow and blue train standing at it, clearly visible in the middle distance",
+   "windmill just behind the station"
   ],
-  "hook": "the tiny station and train far across the fields that Yusuf points to",
+  "hook": "the bright yellow and blue train standing at the small station that Yusuf points to",
   "avoid": [
    "text",
    "signposts with writing",
@@ -30546,7 +30547,7 @@
    "yusuf"
   ],
   "reply": "Just past the windmill.",
-  "reply_show": "Yusuf points across the fields at the windmill and the small station next to it",
+  "reply_show": "Yusuf points across the field at the train standing at the small station by the windmill",
   "reply_tr": {
    "nl": "Net voorbij de molen.",
    "de": "Gleich hinter der Windmühle.",
