@@ -29486,5 +29486,229 @@
    "ja": "バーガーとポテトとドリンクです。",
    "ko": "버거, 감자튀김, 음료 하나요."
   }
+ },
+ "c_when_does_the_sale_start": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a woman in a clothing shop sees a box of sale tags not yet put out and asks when the sale begins",
+  "moment": "In a clothing shop: Leila holds a winter coat over her arm and points at an open cardboard box on the counter full of big red tags that have not been put on anything yet; the shop assistant, a young man, lifts one red tag from the box with a knowing smile and points towards the shop door",
+  "show": [
+   "clothing shop counter",
+   "Leila with a winter coat over her arm pointing at a box of red tags",
+   "open box full of unused red tags",
+   "assistant holding up one red tag and pointing to the door"
+  ],
+  "hook": "the open box full of red sale tags not yet put on any clothes",
+  "avoid": [
+   "text",
+   "percent signs",
+   "numbers",
+   "prices",
+   "calendar"
+  ],
+  "cast": [
+   "leila"
+  ],
+  "reply": "Tomorrow morning.",
+  "reply_show": "the assistant lifts one red tag from the box with a knowing smile",
+  "reply_tr": {
+   "nl": "Morgenochtend.",
+   "de": "Morgen früh.",
+   "fr": "Demain matin.",
+   "es": "Mañana por la mañana.",
+   "it": "Domani mattina.",
+   "pt": "Amanhã de manhã.",
+   "tr": "Yarın sabah.",
+   "pl": "Jutro rano.",
+   "uk": "Завтра зранку.",
+   "ar": "صباح الغد.",
+   "fa": "فردا صبح.",
+   "hi": "कल सुबह।",
+   "zh": "明天早上。",
+   "ja": "明日の朝です。",
+   "ko": "내일 아침이요."
+  }
+ },
+ "c_where_is_the_fitting_room": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a student with an armful of clothes looks around a shop for the place to try them on",
+  "moment": "In a clothing shop: Nika stands with a big armful of jeans, tops and a dress on hangers, looking around with a lost, searching face; a shop assistant folding sweaters turns and points to the back of the shop, where a row of booths with curtains stands, one curtain half open showing a mirror inside",
+  "show": [
+   "clothing shop",
+   "Nika with an armful of clothes on hangers, looking around",
+   "assistant pointing to the back",
+   "row of curtained booths with a mirror visible through a half-open curtain"
+  ],
+  "hook": "the half-open curtain with the mirror the assistant points to",
+  "avoid": [
+   "text",
+   "signs with writing",
+   "prices",
+   "numbers"
+  ],
+  "cast": [
+   "nika"
+  ],
+  "reply": "At the back, on the left.",
+  "reply_show": "the assistant points to the row of curtained booths at the back",
+  "reply_tr": {
+   "nl": "Achterin, aan de linkerkant.",
+   "de": "Hinten links.",
+   "fr": "Au fond, à gauche.",
+   "es": "Al fondo, a la izquierda.",
+   "it": "In fondo, a sinistra.",
+   "pt": "Ao fundo, à esquerda.",
+   "tr": "Arkada, solda.",
+   "pl": "Z tyłu, po lewej.",
+   "uk": "У глибині, ліворуч.",
+   "ar": "في الخلف، على اليسار.",
+   "fa": "ته مغازه، سمت چپ.",
+   "hi": "पीछे, बाईं तरफ़।",
+   "zh": "在后面，左边。",
+   "ja": "奥の左側です。",
+   "ko": "안쪽 왼편이에요."
+  }
+ },
+ "c_can_i_reserve_this_until_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a young man finds the camera he wants but has no money with him, so he asks the shop to keep it for him",
+  "moment": "In a small camera shop with cameras on glass shelves: Adam holds a boxed camera in one hand and with the other turns his empty wallet inside out with an apologetic face; the shop assistant, a woman with glasses, smiles and ties a bright red ribbon around another box of the same camera and puts it on the shelf behind the counter",
+  "show": [
+   "camera shop with cameras on glass shelves",
+   "Adam holding a boxed camera and an empty wallet turned inside out",
+   "assistant tying a red ribbon around the camera box",
+   "shelf behind the counter"
+  ],
+  "hook": "the empty wallet turned inside out next to the camera box",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers",
+   "brand logos",
+   "labels"
+  ],
+  "cast": [
+   "adam"
+  ],
+  "reply": "Sure, I'll keep it for you.",
+  "reply_show": "the assistant ties a red ribbon around the camera box and puts it on the shelf behind the counter",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik leg hem voor je apart.",
+   "de": "Klar, ich lege sie für dich zurück.",
+   "fr": "Bien sûr, je vous le mets de côté.",
+   "es": "Claro, se la guardo.",
+   "it": "Certo, gliela tengo da parte.",
+   "pt": "Claro, guardo-lha.",
+   "tr": "Tabii, sizin için ayırırım.",
+   "pl": "Jasne, odłożę go dla pana.",
+   "uk": "Звісно, я відкладу його для вас.",
+   "ar": "بالطبع، سأحتفظ بها لك.",
+   "fa": "حتماً، براتون نگهش می‌دارم.",
+   "hi": "ज़रूर, मैं इसे आपके लिए रख दूँगी।",
+   "zh": "当然，我给您留着。",
+   "ja": "はい、お取り置きしておきますね。",
+   "ko": "물론이죠, 따로 챙겨 둘게요."
+  }
+ },
+ "c_do_you_price_match": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a woman buying headphones shows that a website sells them for less and asks the shop to match the price",
+  "moment": "At the counter of an electronics shop with shelves of headphones: Leila holds a boxed pair of headphones in one hand and with the other holds up her phone towards the assistant, its screen showing only a picture of the same headphones; the shop assistant, a young man in a store polo, leans in to look at the phone and nods",
+  "show": [
+   "electronics shop counter with shelves of headphones",
+   "Leila holding a boxed pair of headphones",
+   "Leila's phone screen showing only a picture of the same headphones",
+   "assistant leaning in and nodding"
+  ],
+  "hook": "the same headphones on Leila's phone screen and in her hand",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers",
+   "brand logos",
+   "website writing"
+  ],
+  "cast": [
+   "leila"
+  ],
+  "lines": [
+   {
+    "by": "leila",
+    "text": "Do you price match?",
+    "id": "c_do_you_price_match"
+   },
+   {
+    "by": "assistant",
+    "text": "Yes, if you can show me.",
+    "tr": {
+     "nl": "Ja, als u het kunt laten zien.",
+     "de": "Ja, wenn Sie es mir zeigen können.",
+     "fr": "Oui, si vous pouvez me le montrer.",
+     "es": "Sí, si me lo puede enseñar.",
+     "it": "Sì, se me lo può mostrare.",
+     "pt": "Sim, se me puder mostrar.",
+     "tr": "Evet, gösterebilirseniz.",
+     "pl": "Tak, jeśli może pani pokazać.",
+     "uk": "Так, якщо можете показати.",
+     "ar": "نعم، إذا استطعتِ أن تريني.",
+     "fa": "بله، اگه بتونید نشونم بدید.",
+     "hi": "हाँ, अगर आप दिखा सकें।",
+     "zh": "可以，如果您能给我看一下。",
+     "ja": "はい、見せていただければ。",
+     "ko": "네, 보여 주시면요."
+    }
+   },
+   {
+    "by": "leila",
+    "text": "I saw this cheaper online.",
+    "id": "c_i_saw_this_cheaper_online"
+   }
+  ],
+  "reply_show": "Leila holds up her phone showing a picture of the same headphones; the assistant leans in and nods"
+ },
+ "c_id_like_to_compare_prices_first": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in the supermarket a grandmother compares two jars before choosing, while her husband waits patiently",
+  "moment": "In a supermarket aisle with shelves of jars: Rosa holds a big jar of jam in one hand and a small jar of the same jam in the other, looking from one to the other through her glasses with a thoughtful face; Yusuf leans on the shopping trolley beside her with a patient smile",
+  "show": [
+   "supermarket aisle with shelves of jars",
+   "Rosa holding a big jar and a small jar of the same jam, comparing",
+   "Yusuf leaning on the shopping trolley, patient"
+  ],
+  "hook": "the big jar and the small jar of the same jam held side by side",
+  "avoid": [
+   "text",
+   "prices",
+   "numbers",
+   "labels with writing",
+   "price tags with numbers"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Take your time.",
+  "reply_show": "Yusuf leans on the trolley with a patient smile",
+  "reply_tr": {
+   "nl": "Neem je tijd.",
+   "de": "Lass dir Zeit.",
+   "fr": "Prends ton temps.",
+   "es": "Tómate tu tiempo.",
+   "it": "Fai con calma.",
+   "pt": "Não tenhas pressa.",
+   "tr": "Acele etme.",
+   "pl": "Nie spiesz się.",
+   "uk": "Не поспішай.",
+   "ar": "خذي وقتك.",
+   "fa": "عجله نکن.",
+   "hi": "आराम से देख लो।",
+   "zh": "慢慢来。",
+   "ja": "ゆっくりでいいよ。",
+   "ko": "천천히 해."
+  }
  }
 }

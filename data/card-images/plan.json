@@ -48114,6 +48114,10 @@
    "total": 10,
    "note": "Omid with a red face and watering eyes fans his mouth over a pot of red chili stew and a dish of chili slices, Leila pours water from a jug into a tall glass with an amused smile"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is holding some water. Yusuf looks thoughtful and unsure. Rosa is the one saying \"Could I have a glass of water?\" to Yusuf. A table and a glass clearly visible.",
   "cast": [
    "omid",
@@ -48121,11 +48125,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1917,
@@ -48311,6 +48311,10 @@
    "total": 9,
    "note": "The receptionist on the desk phone raises one finger beside a bell and key rack, Yusuf and Rosa wait with their suitcases and smile; small marks by Rosa head"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila is talking. Sofia looks thoughtful and unsure. Leila is the one saying \"Would you mind waiting a minute?\" to Sofia.",
   "cast": [
    "yusuf",
@@ -48318,11 +48322,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1925,
@@ -48775,17 +48775,17 @@
    "total": 9,
    "note": "Leila at the checkout with arms full of bread, eggs and vegetables, an apple falling, the cashier holds out a paper bag; the cashier looks rather like Leila"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca is smiling. A cashier is listening. Luca is the one saying \"I need a bag, please\" to a cashier. A bag clearly visible.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1943,
@@ -48811,17 +48811,17 @@
    "total": 9,
    "note": "Sam with a lanyard badge at an electronics counter with a keyboard and mouse, headphones on the shelves, the assistant holds out a long receipt from the till printer; Sam is not clearly tapping his badge"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Marta is talking. A cashier is listening. Marta is the one saying \"I need a receipt for work\" to a cashier. A table and a receipt clearly visible.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1944,
@@ -48972,17 +48972,17 @@
    "total": 9,
    "note": "In a phone shop with a wall of cases the assistant holds out a boxed phone, Omid scratches his head with a palm-out hand near the door; cracked phone in pocket not visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca is with a hand on the chin. A cashier is listening. Luca is the one saying \"I'll think about it and come back\" to a cashier.",
   "cast": [
    "omid"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1950,
@@ -49008,17 +49008,17 @@
    "total": 9,
    "note": "Nika with backpack and suitcase holds up a photo card at the ticket window, a yellow train behind, the clerk in a railway cap points at the card; small marks by his head"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Rosa is talking. Sam looks thoughtful and unsure. Rosa is the one saying \"Is there a discount?\" to Sam.",
   "cast": [
    "nika"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1951,
@@ -49044,17 +49044,17 @@
    "total": 10,
    "note": "Nika holds up a yellow jacket with a red tag, the assistant with a measuring tape gestures at a rail where every item has the same red tag"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Eva is talking. A cashier looks thoughtful and unsure. Eva is the one saying \"Is there a sale on?\" to a cashier.",
   "cast": [
    "nika"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1952,
@@ -49191,17 +49191,17 @@
    "total": 10,
    "note": "Adam points at the food truck board showing a burger, chips and a drink, the vendor in a cap leans out with a tray holding the same three items"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Marta is smiling and is holding some money. A cashier looks thoughtful and unsure. Marta is the one saying \"What's included in the price?\" to a cashier.",
   "cast": [
    "adam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 1958,
@@ -49215,15 +49215,16 @@
   "en": "When does the sale start?",
   "character": "rosa",
   "file": "c_when_does_the_sale_start.webp",
-  "prompt": "Card illustration for the phrase \"When does the sale start?\". Setting: in a small grocery shop. Rosa is talking. Luca looks thoughtful and unsure. Rosa is the one saying \"When does the sale start?\" to Luca. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"When does the sale start?\". What a learner must understand from the picture alone: a woman in a clothing shop sees a box of sale tags not yet put out and asks when the sale begins. The moment: In a clothing shop: Leila holds a winter coat over her arm and points at an open cardboard box on the counter full of big red tags that have not been put on anything yet; the shop assistant, a young man, lifts one red tag from the box with a knowing smile and points towards the shop door. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: clothing shop counter, Leila with a winter coat over her arm pointing at a box of red tags, open box full of unused red tags, assistant holding up one red tag and pointing to the door. The detail that makes it stick: the open box full of red sale tags not yet put on any clothes. Two people talk: the first person says \"When does the sale start?\" and the second person answers \"Tomorrow morning.\". Show the answer through action and objects, never as words: the assistant lifts one red tag from the box with a knowing smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, percent signs, numbers, prices, calendar. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Rosa is talking. Luca looks thoughtful and unsure. Rosa is the one saying \"When does the sale start?\" to Luca.",
   "cast": [
-   "rosa",
-   "luca"
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1959,
@@ -49237,15 +49238,16 @@
   "en": "Where is the fitting room?",
   "character": "luca",
   "file": "c_where_is_the_fitting_room.webp",
-  "prompt": "Card illustration for the phrase \"Where is the fitting room?\". Setting: in a small grocery shop. Luca looks thoughtful and unsure and is with a hand on the chin. Eva is smiling and is pointing. Luca is the one saying \"Where is the fitting room?\" to Eva. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Where is the fitting room?\". What a learner must understand from the picture alone: a student with an armful of clothes looks around a shop for the place to try them on. The moment: In a clothing shop: Nika stands with a big armful of jeans, tops and a dress on hangers, looking around with a lost, searching face; a shop assistant folding sweaters turns and points to the back of the shop, where a row of booths with curtains stands, one curtain half open showing a mirror inside. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: clothing shop, Nika with an armful of clothes on hangers, looking around, assistant pointing to the back, row of curtained booths with a mirror visible through a half-open curtain. The detail that makes it stick: the half-open curtain with the mirror the assistant points to. Two people talk: the first person says \"Where is the fitting room?\" and the second person answers \"At the back, on the left.\". Show the answer through action and objects, never as words: the assistant points to the row of curtained booths at the back. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, signs with writing, prices, numbers. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Luca looks thoughtful and unsure and is with a hand on the chin. Eva is smiling and is pointing. Luca is the one saying \"Where is the fitting room?\" to Eva.",
   "cast": [
-   "luca",
-   "eva"
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1960,
@@ -49259,14 +49261,16 @@
   "en": "Can I reserve this until tomorrow?",
   "character": "sam",
   "file": "c_can_i_reserve_this_until_tomorrow.webp",
-  "prompt": "Card illustration for the phrase \"Can I reserve this until tomorrow?\". Setting: in a small grocery shop. Rosa is talking. A cashier looks thoughtful and unsure. Rosa is the one saying \"Can I reserve this until tomorrow?\" to a cashier. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Can I reserve this until tomorrow?\". What a learner must understand from the picture alone: a young man finds the camera he wants but has no money with him, so he asks the shop to keep it for him. The moment: In a small camera shop with cameras on glass shelves: Adam holds a boxed camera in one hand and with the other turns his empty wallet inside out with an apologetic face; the shop assistant, a woman with glasses, smiles and ties a bright red ribbon around another box of the same camera and puts it on the shelf behind the counter. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: camera shop with cameras on glass shelves, Adam holding a boxed camera and an empty wallet turned inside out, assistant tying a red ribbon around the camera box, shelf behind the counter. The detail that makes it stick: the empty wallet turned inside out next to the camera box. Two people talk: the first person says \"Can I reserve this until tomorrow?\" and the second person answers \"Sure, I'll keep it for you.\". Show the answer through action and objects, never as words: the assistant ties a red ribbon around the camera box and puts it on the shelf behind the counter. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, prices, numbers, brand logos, labels. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Rosa is talking. A cashier looks thoughtful and unsure. Rosa is the one saying \"Can I reserve this until tomorrow?\" to a cashier.",
   "cast": [
-   "rosa"
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1961,
@@ -49279,15 +49283,17 @@
   "type": "sentence",
   "en": "I saw this cheaper online",
   "character": "luca",
-  "file": "c_i_saw_this_cheaper_online.webp",
+  "file": "c_do_you_price_match.webp",
   "prompt": "Card illustration for the phrase \"I saw this cheaper online\". Setting: in a small grocery shop. Rosa is talking. A cashier is listening. Rosa is the one saying \"I saw this cheaper online\" to a cashier. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
+  "status": "skip",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Rosa is talking. A cashier is listening. Rosa is the one saying \"I saw this cheaper online\" to a cashier.",
   "cast": [
    "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "groupOf": "c_do_you_price_match",
+  "skipReason": "in conversation card c_do_you_price_match"
  },
  {
   "order": 1962,
@@ -49301,14 +49307,17 @@
   "en": "I'd like to compare prices first",
   "character": "rosa",
   "file": "c_id_like_to_compare_prices_first.webp",
-  "prompt": "Card illustration for the phrase \"I'd like to compare prices first\". Setting: in a small grocery shop. Eva is talking. A cashier is listening. Eva is the one saying \"I'd like to compare prices first\" to a cashier. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'd like to compare prices first\". What a learner must understand from the picture alone: in the supermarket a grandmother compares two jars before choosing, while her husband waits patiently. The moment: In a supermarket aisle with shelves of jars: Rosa holds a big jar of jam in one hand and a small jar of the same jam in the other, looking from one to the other through her glasses with a thoughtful face; Yusuf leans on the shopping trolley beside her with a patient smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: supermarket aisle with shelves of jars, Rosa holding a big jar and a small jar of the same jam, comparing, Yusuf leaning on the shopping trolley, patient. The detail that makes it stick: the big jar and the small jar of the same jam held side by side. Two people talk: the first person says \"I'd like to compare prices first\" and the second person answers \"Take your time.\". Show the answer through action and objects, never as words: Yusuf leans on the trolley with a patient smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, prices, numbers, labels with writing, price tags with numbers. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Eva is talking. A cashier is listening. Eva is the one saying \"I'd like to compare prices first\" to a cashier.",
   "cast": [
-   "eva"
+   "rosa",
+   "yusuf"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1963,
@@ -49493,14 +49502,16 @@
   "en": "Do you price match?",
   "character": "eva",
   "file": "c_do_you_price_match.webp",
-  "prompt": "Card illustration for the phrase \"Do you price match?\". Setting: in a small grocery shop. Luca is holding some money. A cashier looks thoughtful and unsure. Luca is the one saying \"Do you price match?\" to a cashier. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for a short conversation (Do you price match? / Yes, if you can show me. / I saw this cheaper online.). What a learner must understand from the picture alone: a woman buying headphones shows that a website sells them for less and asks the shop to match the price. The moment: At the counter of an electronics shop with shelves of headphones: Leila holds a boxed pair of headphones in one hand and with the other holds up her phone towards the assistant, its screen showing only a picture of the same headphones; the shop assistant, a young man in a store polo, leans in to look at the phone and nods. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: electronics shop counter with shelves of headphones, Leila holding a boxed pair of headphones, Leila's phone screen showing only a picture of the same headphones, assistant leaning in and nodding. The detail that makes it stick: the same headphones on Leila's phone screen and in her hand. A short conversation in 3 lines, in this order: Leila says \"Do you price match?\"; Assistant says \"Yes, if you can show me.\"; Leila says \"I saw this cheaper online.\". Show what every line means through action and objects, never as words: Leila holds up her phone showing a picture of the same headphones; the assistant leans in and nods. All speakers are clearly visible and turned to each other, so the picture reads as one small conversation. Do not show: text, prices, numbers, brand logos, website writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Luca is holding some money. A cashier looks thoughtful and unsure. Luca is the one saying \"Do you price match?\" to a cashier.",
   "cast": [
-   "luca"
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 1971,
