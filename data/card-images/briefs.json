@@ -29757,19 +29757,20 @@
   "kind": "scene",
   "cat": "CAT_EDUCATION",
   "idea": "a tutor tells a student when the study group meets, and she writes it straight into her paper planner",
-  "moment": "In a university library study area: Adam, the young tutor, leans on the table holding a stack of handouts and taps one finger on the table; Nika, sitting with her open paper planner, already writes in one of the day squares with a coloured pen and draws a little star next to it, nodding",
+  "moment": "In a university study room with a big wall calendar (a plain grid of empty squares, no writing): Adam, the young tutor, holding a stack of handouts, points at the big wall calendar; Nika stands on tiptoe and presses a bright yellow sticky note with a little drawn star onto one square of the grid, looking back at Adam and nodding",
   "show": [
-   "university library study table",
-   "Adam with a stack of handouts tapping the table",
-   "Nika writing in an open paper planner with a coloured pen",
-   "a little star drawn in a day square"
+   "university study room",
+   "big wall calendar with a plain grid of empty squares",
+   "Adam with handouts pointing at the calendar",
+   "Nika pressing a bright yellow sticky note with a star onto one square"
   ],
-  "hook": "Nika's pen drawing a star in a square of her open planner",
+  "hook": "the bright yellow sticky note with a star on one square of the empty calendar grid",
   "avoid": [
    "text",
-   "readable writing in the planner",
+   "writing in the calendar",
    "numbers",
-   "dates"
+   "dates",
+   "month names"
   ],
   "cast": [
    "adam",
@@ -29803,7 +29804,7 @@
     "id": "c_ill_put_it_in_my_calendar"
    }
   ],
-  "reply_show": "Nika writes in her open planner and draws a little star in a day square, nodding"
+  "reply_show": "Nika presses a yellow sticky note with a star onto one square of the wall calendar and nods"
  },
  "c_it_was_lovely_to_see_you": {
   "kind": "scene",
