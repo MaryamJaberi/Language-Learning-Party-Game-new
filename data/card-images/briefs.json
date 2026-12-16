@@ -30842,5 +30842,186 @@
   "cast": [
    "sam"
   ]
+ },
+ "c_ill_send_a_draft_first": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "on a video call an engineer says he will send a rough first version before the final one",
+  "moment": "At a home desk: Sam on a video call with a colleague whose smiling face fills the laptop screen; Sam holds up a page full of rough pencil sketches and crossed-out lines next to the screen and with his other hand clicks a big send arrow button on the screen corner",
+  "show": [
+   "home desk with a laptop",
+   "colleague's smiling face on the video call",
+   "Sam holding up a rough page of pencil sketches with crossed-out lines",
+   "a big send arrow on the laptop screen"
+  ],
+  "hook": "the messy crossed-out pencil sketch page Sam holds up next to the send arrow",
+  "avoid": [
+   "text",
+   "readable writing",
+   "numbers",
+   "brand logos",
+   "app names"
+  ],
+  "cast": [
+   "sam"
+  ],
+  "reply": "Perfect, I'll add my comments.",
+  "reply_show": "the colleague on the screen gives a thumbs up and holds up a pen",
+  "reply_tr": {
+   "nl": "Perfect, ik zet mijn opmerkingen erbij.",
+   "de": "Perfekt, ich füge meine Kommentare hinzu.",
+   "fr": "Parfait, j'ajouterai mes commentaires.",
+   "es": "Perfecto, añadiré mis comentarios.",
+   "it": "Perfetto, aggiungerò i miei commenti.",
+   "pt": "Perfeito, eu acrescento os meus comentários.",
+   "tr": "Harika, yorumlarımı eklerim.",
+   "pl": "Świetnie, dodam swoje uwagi.",
+   "uk": "Чудово, я додам свої коментарі.",
+   "ar": "ممتاز، سأضيف ملاحظاتي.",
+   "fa": "عالیه، نظراتم رو اضافه می‌کنم.",
+   "hi": "बढ़िया, मैं अपनी टिप्पणियाँ जोड़ दूँगी।",
+   "zh": "太好了，我来加上我的意见。",
+   "ja": "いいですね、コメントを入れます。",
+   "ko": "좋아요, 제 의견 달아 드릴게요."
+  }
+ },
+ "c_im_on_sick_leave": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a woman with a bad cold stays home from work and tells a colleague on a call that she is off sick",
+  "moment": "In a living room: Leila in pyjamas and thick socks sits wrapped in a blanket on the sofa with a red nose, a box of tissues and a cup of tea beside her; she holds up a thermometer towards her phone on a video call, where a colleague in an office looks concerned; Sam in the background brings a bowl of soup",
+  "show": [
+   "sofa with a blanket",
+   "Leila in pyjamas with a red nose holding up a thermometer",
+   "phone on a video call showing a concerned colleague in an office",
+   "tissues and tea",
+   "Sam bringing a bowl of soup"
+  ],
+  "hook": "Leila holding up the thermometer to the phone, wrapped in her blanket",
+  "avoid": [
+   "text",
+   "numbers on the thermometer",
+   "clocks",
+   "medicine labels"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Oh no, get well soon!",
+  "reply_show": "the colleague on the phone screen puts a hand on her heart and waves",
+  "reply_tr": {
+   "nl": "O nee, beterschap!",
+   "de": "Oh nein, gute Besserung!",
+   "fr": "Oh non, bon rétablissement !",
+   "es": "¡Oh, no, que te mejores!",
+   "it": "Oh no, guarisci presto!",
+   "pt": "Oh não, as melhoras!",
+   "tr": "Eyvah, geçmiş olsun!",
+   "pl": "O nie, zdrowiej szybko!",
+   "uk": "Ой ні, одужуй швидше!",
+   "ar": "يا للأسف، شفاكِ الله!",
+   "fa": "ای وای، زود خوب شو!",
+   "hi": "अरे नहीं, जल्दी ठीक हो जाओ!",
+   "zh": "哎呀，早日康复！",
+   "ja": "あら、お大事に！",
+   "ko": "저런, 빨리 나아요!"
+  }
+ },
+ "c_were_ahead_of_schedule": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a student group sees on their project chart that they have done more work than planned so far",
+  "moment": "In a university study room: a big wall chart shows a row of squares, most of them filled with green ticks, and a little red line marking today far behind the last ticked square; Nika points at the gap between the red line and the ticks with a delighted face; Adam, the tutor, raises his hand for a high five",
+  "show": [
+   "big wall chart with a row of squares",
+   "most squares filled with green ticks",
+   "small red line marking today behind the last tick",
+   "Nika pointing at the chart",
+   "Adam raising his hand for a high five"
+  ],
+  "hook": "the green ticks running past the little red today line on the chart",
+  "avoid": [
+   "text",
+   "numbers",
+   "dates",
+   "calendar writing",
+   "clocks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Great, let's take a break!",
+  "reply_show": "Adam grins and raises his hand for a high five",
+  "reply_tr": {
+   "nl": "Mooi, laten we pauze nemen!",
+   "de": "Super, machen wir eine Pause!",
+   "fr": "Super, faisons une pause !",
+   "es": "¡Genial, tomemos un descanso!",
+   "it": "Ottimo, facciamo una pausa!",
+   "pt": "Ótimo, vamos fazer uma pausa!",
+   "tr": "Harika, biraz mola verelim!",
+   "pl": "Świetnie, zróbmy przerwę!",
+   "uk": "Чудово, давайте перепочинемо!",
+   "ar": "رائع، لنأخذ استراحة!",
+   "fa": "عالیه، بیاید یه استراحت کنیم!",
+   "hi": "बढ़िया, चलो थोड़ा ब्रेक लेते हैं!",
+   "zh": "太好了，休息一下吧！",
+   "ja": "いいね、ひと休みしよう！",
+   "ko": "좋아, 좀 쉬자!"
+  }
+ },
+ "c_im_covering_for_a_colleague": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a regular customer is surprised to see a new face at the bakery counter, and he explains he is filling in for someone",
+  "moment": "In a small bakery: Rosa, a regular customer with her shopping basket, stops at the counter with raised eyebrows, surprised; behind the counter Adam wears a baker's apron that is clearly too big for him, with the sleeves rolled up, and holds a tray of fresh bread rolls with an awkward friendly smile; on the wall hook next to him hangs an empty spot where an apron usually hangs",
+  "show": [
+   "small bakery counter with bread",
+   "Rosa with a shopping basket, surprised",
+   "Adam in a too-big baker's apron holding a tray of rolls"
+  ],
+  "hook": "the too-big apron on Adam behind the counter and Rosa's surprised face",
+  "avoid": [
+   "text",
+   "name tags",
+   "price tags",
+   "numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "rosa",
+    "text": "Oh, you're new here!",
+    "tr": {
+     "nl": "O, jij bent nieuw hier!",
+     "de": "Oh, Sie sind neu hier!",
+     "fr": "Oh, vous êtes nouveau ici !",
+     "es": "¡Oh, eres nuevo aquí!",
+     "it": "Oh, sei nuovo qui!",
+     "pt": "Oh, és novo aqui!",
+     "tr": "Aa, burada yenisin!",
+     "pl": "O, jesteś tu nowy!",
+     "uk": "О, ти тут новенький!",
+     "ar": "أوه، أنت جديد هنا!",
+     "fa": "اِ، شما اینجا تازه‌اید!",
+     "hi": "अरे, आप यहाँ नए हैं!",
+     "zh": "哦，你是新来的！",
+     "ja": "あら、新しい人ね！",
+     "ko": "어머, 여기 새로 왔네요!"
+    }
+   },
+   {
+    "by": "adam",
+    "text": "I'm covering for a colleague.",
+    "id": "c_im_covering_for_a_colleague"
+   }
+  ],
+  "reply_show": "Adam smiles awkwardly and lifts the tray of rolls in his too-big apron"
  }
 }
