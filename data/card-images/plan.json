@@ -56816,6 +56816,10 @@
    "total": 8,
    "note": "Sam sets laptop and headset on kitchen table at night with moon, slippers under chair, Leila with bag points at slippers"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Luca is talking. Sam is listening. Luca is the one saying \"Tomorrow I am working from home.\" to Sam.",
   "cast": [
    "sam",
@@ -56823,11 +56827,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2224,
@@ -56919,17 +56919,17 @@
    "total": 10,
    "note": "Rosa at cheese stall shows bank card with coin purse, stall holder holds out card terminal"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Marta is holding some money. A cashier looks thoughtful and unsure. Marta is the one saying \"Can I pay by card?\" to a cashier.",
   "cast": [
    "rosa"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2228,
@@ -57242,17 +57242,17 @@
    "total": 10,
    "note": "Sam slumped in evening train rubbing eyes, loose tie, glasses up, thick stack of papers with sticky notes beside him"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Sofia is smiling. Sam is listening. Sofia is the one saying \"I am completely worn out after that meeting.\" to Sam.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "square",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "square"
  },
  {
   "order": 2242,
@@ -57529,17 +57529,17 @@
    "total": 9,
    "note": "barrier down, freight train, Omid on bike with phone; mustache faint"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila is running. Tony is listening. Leila is the one saying \"I am running a bit late.\" to Tony.",
   "cast": [
    "omid"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2254,
@@ -57565,6 +57565,10 @@
    "total": 9,
    "note": "unsure Nika points at tall book pile, phone screen shows friends picnicking in park with strawberries"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara looks thoughtful and unsure and is with a hand on the chin. Omid is listening. Zara is the one saying \"I am not sure if I can make it.\" to Omid.",
   "cast": [
    "nika",
@@ -57572,11 +57576,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2255,
@@ -57706,6 +57706,10 @@
    "total": 9,
    "note": "Timo jumps with light stick at circus tent, Yusuf claps; jacket not visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is smiling. Sofia is smiling. Eva is the one saying \"It was amazing, I really enjoyed it.\" to Sofia.",
   "cast": [
    "timo",
@@ -57713,11 +57717,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2260,
@@ -57790,14 +57790,17 @@
   "en": "What time does the shop close?",
   "character": "eva",
   "file": "c_what_time_does_the_shop_close.webp",
-  "prompt": "Card illustration for the phrase \"What time does the shop close?\". Setting: in a small grocery shop. Luca is smiling. A cashier looks thoughtful and unsure. Luca is the one saying \"What time does the shop close?\" to a cashier. A table and a clock clearly visible. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"What time does the shop close?\". What a learner must understand from the picture alone: a man rushes up to a little shop as the owner starts to close it and asks when it closes. The moment: On a city street at dusk: Zara (a grown-up woman as tall as Sam) has pulled the shop's metal shutter half way down; Sam hurries up out of breath with an empty shopping bag, pointing at the shutter with a hopeful look; Zara holds up one open hand with five fingers spread and nods toward the door. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small shop front with its shutter half pulled down at dusk, Sam arriving out of breath with an empty bag, Zara holding up five spread fingers. The detail that makes it stick: the half-closed shutter with Sam arriving just in time. Two people talk: the first person says \"What time does the shop close?\" and the second person answers \"In five minutes, hurry!\". Show the answer through action and objects, never as words: Zara holds up five spread fingers and nods toward the door. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, clocks, numbers, signs with writing, opening-hours signs. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Luca is smiling. A cashier looks thoughtful and unsure. Luca is the one saying \"What time does the shop close?\" to a cashier. A table and a clock clearly visible.",
   "cast": [
-   "luca"
+   "sam",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2263,
@@ -57861,15 +57864,17 @@
   "en": "The project deadline has been moved forward.",
   "character": "sam",
   "file": "c_the_project_deadline_has_been_moved_forward.webp",
-  "prompt": "Card illustration for the phrase \"The project deadline has been moved forward.\". Setting: in an office. Nora is smiling. Adam is listening. Nora is the one saying \"The project deadline has been moved forward.\" to Adam. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The project deadline has been moved forward.\". What a learner must understand from the picture alone: at work a colleague moves the deadline flag much earlier on the wall planner and the other is shocked. The moment: In an office: on a big wall calendar grid with plain empty squares, Leila moves a red flag magnet from the far right end to a square near the left, a dotted arrow showing the jump backwards; Adam, holding a pile of papers, stares at it with wide eyes and his free hand on his forehead. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: big wall calendar grid with plain empty squares, red flag magnet being moved from the right end to near the left, dotted arrow showing the jump, Adam with papers, hand on forehead. The detail that makes it stick: the red deadline flag jumping much earlier on the calendar. Two people talk: the first person says \"The project deadline has been moved forward.\" and the second person answers \"Oh no, we'd better hurry!\". Show the answer through action and objects, never as words: Adam stares at the flag with his hand on his forehead. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, dates, clocks, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Nora is smiling. Adam is listening. Nora is the one saying \"The project deadline has been moved forward.\" to Adam.",
   "cast": [
-   "nora",
+   "leila",
    "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2266,
@@ -57895,6 +57900,10 @@
    "total": 10,
    "note": "laptop plane icon plus green check, Zara points, Omid with suitcase"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an airport terminal. Kim is talking. Eva looks thoughtful and unsure. Kim is the one saying \"Have you booked your flight yet?\" to Eva. A plane clearly visible.",
   "cast": [
    "zara",
@@ -57902,11 +57911,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2267,
@@ -57932,6 +57937,10 @@
    "total": 8,
    "note": "Nika hangs jacket back and shows beach on phone, Adam with bag; beach small, small surprise marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a beach. Tony is smiling and is holding some money. Marta is listening. Tony is the one saying \"I am trying to save money for a holiday.\" to Marta.",
   "cast": [
    "nika",
@@ -57939,11 +57948,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2268,
@@ -58112,15 +58117,17 @@
   "en": "I'm looking forward to the weekend.",
   "character": "nika",
   "file": "c_im_looking_forward_to_the_weekend.webp",
-  "prompt": "Card illustration for the sentence \"I'm looking forward to the weekend.\": a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'm looking forward to the weekend.\". What a learner must understand from the picture alone: on a Friday afternoon a student packs for a weekend camping trip and says she can't wait. The moment: In a student room on a sunny afternoon: Nika kneels beside a big backpack, stuffing a rolled tent and a sleeping bag into it, hiking boots beside her and a big grin on her face; Adam leans in the doorway holding a mug and smiles. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: big backpack with a rolled tent and sleeping bag, hiking boots on the floor, Nika packing with a big grin, Adam in the doorway with a mug, smiling. The detail that makes it stick: the half-packed camping backpack that shows the weekend plan. Two people talk: the first person says \"I'm looking forward to the weekend.\" and the second person answers \"Me too! Any plans?\". Show the answer through action and objects, never as words: Adam smiles in the doorway and nods at the backpack. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, calendars with numbers, numbers, signs with writing. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Adam is smiling. Zara is listening. Adam is the one saying \"I'm looking forward to the weekend.\" to Zara.",
   "cast": [
-   "adam",
-   "zara"
+   "nika",
+   "adam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2276,
@@ -58156,15 +58163,16 @@
   "en": "I need to book an appointment.",
   "character": "leila",
   "file": "c_i_need_to_book_an_appointment.webp",
-  "prompt": "Card illustration for the phrase \"I need to book an appointment.\". Setting: in a doctor's examination room. Yusuf is smiling and is holding a book. Ryan is listening. Yusuf is the one saying \"I need to book an appointment.\" to Ryan. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I need to book an appointment.\". What a learner must understand from the picture alone: an old man with a sore knee phones the doctor's office to make an appointment. The moment: At home in an armchair: Yusuf rests one hand on his swollen, bandaged knee with a pained face and holds a phone to his ear with the other; on the side table lie his walking stick and a small card with a red medical cross. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Yusuf in an armchair holding his bandaged knee, phone at his ear, small card with a red medical cross on the side table, walking stick. The detail that makes it stick: the sore bandaged knee plus the doctor's card next to the phone call. Do not show: text, numbers, clocks, signs with writing. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Yusuf is smiling and is holding a book. Ryan is listening. Yusuf is the one saying \"I need to book an appointment.\" to Ryan.",
   "cast": [
-   "yusuf",
-   "ryan"
+   "yusuf"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2278,

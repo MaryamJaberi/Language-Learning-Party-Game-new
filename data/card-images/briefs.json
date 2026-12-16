@@ -31491,5 +31491,154 @@
    "ja": "うん、たった今！",
    "ko": "응, 방금!"
   }
+ },
+ "c_what_time_does_the_shop_close": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a man rushes up to a little shop as the owner starts to close it and asks when it closes",
+  "moment": "On a city street at dusk: Zara (a grown-up woman as tall as Sam) has pulled the shop's metal shutter half way down; Sam hurries up out of breath with an empty shopping bag, pointing at the shutter with a hopeful look; Zara holds up one open hand with five fingers spread and nods toward the door",
+  "show": [
+   "small shop front with its shutter half pulled down at dusk",
+   "Sam arriving out of breath with an empty bag",
+   "Zara holding up five spread fingers"
+  ],
+  "hook": "the half-closed shutter with Sam arriving just in time",
+  "avoid": [
+   "text",
+   "clocks",
+   "numbers",
+   "signs with writing",
+   "opening-hours signs"
+  ],
+  "cast": [
+   "sam",
+   "zara"
+  ],
+  "reply": "In five minutes, hurry!",
+  "reply_show": "Zara holds up five spread fingers and nods toward the door",
+  "reply_tr": {
+   "nl": "Over vijf minuten, schiet op!",
+   "de": "In fünf Minuten, beeil dich!",
+   "fr": "Dans cinq minutes, dépêche-toi !",
+   "es": "En cinco minutos, ¡date prisa!",
+   "it": "Tra cinque minuti, sbrigati!",
+   "pt": "Em cinco minutos, depressa!",
+   "tr": "Beş dakika sonra, acele et!",
+   "pl": "Za pięć minut, pospiesz się!",
+   "uk": "За п'ять хвилин, поспіши!",
+   "ar": "بعد خمس دقائق، أسرع!",
+   "fa": "پنج دقیقهٔ دیگه، عجله کن!",
+   "hi": "पाँच मिनट में, जल्दी करो!",
+   "zh": "五分钟后，快点！",
+   "ja": "あと五分よ、急いで！",
+   "ko": "5분 뒤에요, 서둘러요!"
+  }
+ },
+ "c_im_looking_forward_to_the_weekend": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "on a Friday afternoon a student packs for a weekend camping trip and says she can't wait",
+  "moment": "In a student room on a sunny afternoon: Nika kneels beside a big backpack, stuffing a rolled tent and a sleeping bag into it, hiking boots beside her and a big grin on her face; Adam leans in the doorway holding a mug and smiles",
+  "show": [
+   "big backpack with a rolled tent and sleeping bag",
+   "hiking boots on the floor",
+   "Nika packing with a big grin",
+   "Adam in the doorway with a mug, smiling"
+  ],
+  "hook": "the half-packed camping backpack that shows the weekend plan",
+  "avoid": [
+   "text",
+   "calendars with numbers",
+   "numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Me too! Any plans?",
+  "reply_show": "Adam smiles in the doorway and nods at the backpack",
+  "reply_tr": {
+   "nl": "Ik ook! Plannen?",
+   "de": "Ich auch! Schon Pläne?",
+   "fr": "Moi aussi ! Des projets ?",
+   "es": "¡Yo también! ¿Algún plan?",
+   "it": "Anch'io! Programmi?",
+   "pt": "Eu também! Algum plano?",
+   "tr": "Ben de! Planın var mı?",
+   "pl": "Ja też! Jakieś plany?",
+   "uk": "Я теж! Є плани?",
+   "ar": "وأنا أيضًا! هل لديك خطط؟",
+   "fa": "منم! برنامه‌ای داری؟",
+   "hi": "मैं भी! कोई प्लान?",
+   "zh": "我也是！有什么计划吗？",
+   "ja": "私も！何か予定ある？",
+   "ko": "나도! 무슨 계획 있어?"
+  }
+ },
+ "c_i_need_to_book_an_appointment": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "an old man with a sore knee phones the doctor's office to make an appointment",
+  "moment": "At home in an armchair: Yusuf rests one hand on his swollen, bandaged knee with a pained face and holds a phone to his ear with the other; on the side table lie his walking stick and a small card with a red medical cross",
+  "show": [
+   "Yusuf in an armchair holding his bandaged knee",
+   "phone at his ear",
+   "small card with a red medical cross on the side table",
+   "walking stick"
+  ],
+  "hook": "the sore bandaged knee plus the doctor's card next to the phone call",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "signs with writing"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "c_the_project_deadline_has_been_moved_forward": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "at work a colleague moves the deadline flag much earlier on the wall planner and the other is shocked",
+  "moment": "In an office: on a big wall calendar grid with plain empty squares, Leila moves a red flag magnet from the far right end to a square near the left, a dotted arrow showing the jump backwards; Adam, holding a pile of papers, stares at it with wide eyes and his free hand on his forehead",
+  "show": [
+   "big wall calendar grid with plain empty squares",
+   "red flag magnet being moved from the right end to near the left",
+   "dotted arrow showing the jump",
+   "Adam with papers, hand on forehead"
+  ],
+  "hook": "the red deadline flag jumping much earlier on the calendar",
+  "avoid": [
+   "text",
+   "numbers",
+   "dates",
+   "clocks",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Oh no, we'd better hurry!",
+  "reply_show": "Adam stares at the flag with his hand on his forehead",
+  "reply_tr": {
+   "nl": "O nee, we moeten opschieten!",
+   "de": "Oh nein, wir müssen uns beeilen!",
+   "fr": "Oh non, il faut se dépêcher !",
+   "es": "¡Oh no, más vale darnos prisa!",
+   "it": "Oh no, dobbiamo sbrigarci!",
+   "pt": "Ah não, é melhor nos apressarmos!",
+   "tr": "Eyvah, acele etsek iyi olur!",
+   "pl": "O nie, musimy się pospieszyć!",
+   "uk": "Ой ні, треба поспішати!",
+   "ar": "أوه لا، من الأفضل أن نسرع!",
+   "fa": "ای وای، باید عجله کنیم!",
+   "hi": "अरे नहीं, हमें जल्दी करनी होगी!",
+   "zh": "哦不，我们得抓紧了！",
+   "ja": "ああ、急がなきゃ！",
+   "ko": "이런, 서둘러야겠어요!"
+  }
  }
 }
