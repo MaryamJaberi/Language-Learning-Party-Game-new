@@ -29153,5 +29153,212 @@
    "ja": "ご両親に電話してみるね。",
    "ko": "부모님께 전화해 볼게."
   }
+ },
+ "c_could_i_have_a_glass_of_water": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a family dinner a man takes a bite of a very spicy dish and urgently asks for water",
+  "moment": "At the family dinner table with a big pot of red chili stew and a small dish of sliced red chili peppers: Omid holds his fork with a half-eaten bite, his face red, eyes watering and fanning his open mouth with his other hand; Leila, across the table, is already pouring water from a glass jug into a tall glass for him with an amused face",
+  "show": [
+   "family dinner table with a pot of red chili stew",
+   "small dish of sliced red chili peppers",
+   "Omid with a red face fanning his mouth",
+   "Leila pouring water from a jug into a tall glass"
+  ],
+  "hook": "Omid fanning his red face next to the dish of red chili peppers",
+  "avoid": [
+   "text",
+   "fire or flames from the mouth",
+   "steam shaped like smoke",
+   "numbers"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "Here you are. It's very spicy, isn't it?",
+  "reply_show": "Leila pours water from a jug into a tall glass with an amused face",
+  "reply_tr": {
+   "nl": "Alsjeblieft. Het is heel pittig, hè?",
+   "de": "Bitte schön. Ganz schön scharf, oder?",
+   "fr": "Tiens. C'est très épicé, hein ?",
+   "es": "Aquí tienes. Pica mucho, ¿verdad?",
+   "it": "Ecco qua. È molto piccante, vero?",
+   "pt": "Aqui tens. É muito picante, não é?",
+   "tr": "Buyur. Çok acı, değil mi?",
+   "pl": "Proszę. Bardzo ostre, prawda?",
+   "uk": "Тримай. Дуже гостре, правда?",
+   "ar": "تفضل. إنه حار جدًا، أليس كذلك؟",
+   "fa": "بفرما. خیلی تنده، نه؟",
+   "hi": "ये लो। बहुत तीखा है न?",
+   "zh": "给你。很辣吧？",
+   "ja": "はいどうぞ。すごく辛いでしょ？",
+   "ko": "여기 있어. 엄청 맵지?"
+  }
+ },
+ "c_would_you_mind_waiting_a_minute": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at a hotel reception the receptionist on the phone asks arriving guests to wait a moment",
+  "moment": "At a small seaside hotel reception desk with a bell and a key rack: the receptionist, a young man in a white shirt, holds the desk phone to his ear and raises one finger towards Yusuf and Rosa with an apologetic smile; Yusuf and Rosa stand at the desk with their suitcases and Rosa nods kindly, resting her hand on her suitcase handle",
+  "show": [
+   "hotel reception desk with a bell and a key rack",
+   "receptionist on the desk phone raising one finger",
+   "Yusuf and Rosa with suitcases",
+   "Rosa nodding kindly"
+  ],
+  "hook": "the receptionist's raised finger while he holds the phone",
+  "avoid": [
+   "text",
+   "room numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "No problem, we're not in a hurry.",
+  "reply_show": "Rosa nods kindly and rests her hand on her suitcase handle",
+  "reply_tr": {
+   "nl": "Geen probleem, we hebben geen haast.",
+   "de": "Kein Problem, wir haben es nicht eilig.",
+   "fr": "Pas de problème, nous ne sommes pas pressés.",
+   "es": "No pasa nada, no tenemos prisa.",
+   "it": "Nessun problema, non abbiamo fretta.",
+   "pt": "Não faz mal, não temos pressa.",
+   "tr": "Sorun değil, acelemiz yok.",
+   "pl": "Nie ma problemu, nie spieszymy się.",
+   "uk": "Без проблем, ми не поспішаємо.",
+   "ar": "لا مشكلة، لسنا مستعجلين.",
+   "fa": "اشکالی نداره، عجله‌ای نداریم.",
+   "hi": "कोई बात नहीं, हमें जल्दी नहीं है।",
+   "zh": "没关系，我们不着急。",
+   "ja": "大丈夫ですよ、急いでいませんから。",
+   "ko": "괜찮아요, 급하지 않아요."
+  }
+ },
+ "c_i_need_a_bag_please": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at the supermarket checkout a woman with too many groceries in her arms asks for a bag",
+  "moment": "At a supermarket checkout: Leila stands at the end of the belt with her arms overflowing with groceries, an apple rolling off the pile, a baguette under her arm and a carton of eggs balanced on top, looking at the cashier with a helpless face; the cashier, a friendly young woman with braids, holds out a big folded paper shopping bag towards her",
+  "show": [
+   "supermarket checkout belt",
+   "Leila with her arms overflowing with groceries, an apple rolling off",
+   "cashier holding out a folded paper shopping bag"
+  ],
+  "hook": "the apple rolling off the pile of groceries in Leila's arms",
+  "avoid": [
+   "text",
+   "prices",
+   "brand names",
+   "numbers on the till"
+  ],
+  "cast": [
+   "leila"
+  ],
+  "reply": "Here you go.",
+  "reply_show": "the cashier holds out a big paper shopping bag with a friendly smile",
+  "reply_tr": {
+   "nl": "Alstublieft.",
+   "de": "Bitte schön.",
+   "fr": "Voilà.",
+   "es": "Aquí tiene.",
+   "it": "Ecco a lei.",
+   "pt": "Aqui tem.",
+   "tr": "Buyurun.",
+   "pl": "Proszę bardzo.",
+   "uk": "Ось, будь ласка.",
+   "ar": "تفضلي.",
+   "fa": "بفرمایید.",
+   "hi": "ये लीजिए।",
+   "zh": "给您。",
+   "ja": "どうぞ。",
+   "ko": "여기 있습니다."
+  }
+ },
+ "c_i_need_a_receipt_for_work": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "an engineer buying a new computer mouse and keyboard at an electronics shop asks for a receipt so his company can pay him back",
+  "moment": "At the counter of an electronics shop with shelves of headphones and cables: Sam, in his work shirt with a lanyard badge around his neck, has a boxed keyboard and a boxed mouse on the counter and taps his badge with one finger; the shop assistant, a young man in a store polo, tears a long paper receipt off the till printer and holds it out",
+  "show": [
+   "electronics shop counter with shelves of headphones and cables",
+   "Sam with a lanyard badge tapping it",
+   "boxed keyboard and mouse",
+   "shop assistant tearing off a long paper receipt"
+  ],
+  "hook": "Sam tapping his work badge while the assistant tears off the receipt",
+  "avoid": [
+   "text",
+   "writing on the badge",
+   "prices",
+   "numbers",
+   "brand logos"
+  ],
+  "cast": [
+   "sam"
+  ],
+  "reply": "Sure, here's your receipt.",
+  "reply_show": "the shop assistant tears off the long paper receipt and holds it out",
+  "reply_tr": {
+   "nl": "Natuurlijk, hier is uw bon.",
+   "de": "Klar, hier ist Ihr Beleg.",
+   "fr": "Bien sûr, voici votre ticket.",
+   "es": "Claro, aquí tiene el recibo.",
+   "it": "Certo, ecco lo scontrino.",
+   "pt": "Claro, aqui está o recibo.",
+   "tr": "Tabii, fişiniz burada.",
+   "pl": "Oczywiście, oto paragon.",
+   "uk": "Звісно, ось ваш чек.",
+   "ar": "بالطبع، هذا إيصالك.",
+   "fa": "حتماً، این رسیدتون.",
+   "hi": "ज़रूर, ये रही आपकी रसीद।",
+   "zh": "好的，这是您的收据。",
+   "ja": "はい、こちらがレシートです。",
+   "ko": "네, 영수증 여기 있습니다."
+  }
+ },
+ "c_is_there_a_sale_on": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a student in a clothing shop sees red tags everywhere and asks if there is a sale",
+  "moment": "In a bright clothing shop: Nika holds up a cosy yellow jacket with a big red tag dangling from its sleeve, looking at the shop assistant with hopeful raised eyebrows; behind her a whole rail of clothes all carry the same big red tags; the shop assistant, a woman with a measuring tape around her neck, smiles and sweeps her hand towards the rail",
+  "show": [
+   "bright clothing shop",
+   "Nika holding up a yellow jacket with a big red tag",
+   "a rail of clothes all with big red tags",
+   "shop assistant with a measuring tape sweeping her hand towards the rail"
+  ],
+  "hook": "the big red tags on every item of the rail",
+  "avoid": [
+   "text",
+   "percent signs",
+   "numbers",
+   "prices",
+   "writing on tags or signs"
+  ],
+  "cast": [
+   "nika"
+  ],
+  "reply": "Yes, everything on this rail is cheaper.",
+  "reply_show": "the shop assistant smiles and sweeps her hand towards the rail with red tags",
+  "reply_tr": {
+   "nl": "Ja, alles aan dit rek is goedkoper.",
+   "de": "Ja, alles an dieser Stange ist günstiger.",
+   "fr": "Oui, tout ce portant est moins cher.",
+   "es": "Sí, todo lo de este perchero está más barato.",
+   "it": "Sì, tutto su questo stendino costa meno.",
+   "pt": "Sim, tudo neste cabide está mais barato.",
+   "tr": "Evet, bu askıdaki her şey daha ucuz.",
+   "pl": "Tak, wszystko na tym wieszaku jest tańsze.",
+   "uk": "Так, усе на цій вішалці дешевше.",
+   "ar": "نعم، كل ما على هذه العلاقة أرخص.",
+   "fa": "بله، همهٔ لباس‌های این رگال ارزون‌ترن.",
+   "hi": "हाँ, इस रैक पर सब कुछ सस्ता है।",
+   "zh": "是的，这一排都打折。",
+   "ja": "はい、このラックのものは全部お安くなっています。",
+   "ko": "네, 이 행거에 있는 건 전부 할인이에요."
+  }
  }
 }
