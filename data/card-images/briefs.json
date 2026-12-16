@@ -28597,5 +28597,229 @@
    "ryan",
    "zara"
   ]
+ },
+ "c_sorry_i_cant_make_it": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a friend invites a student to the cinema tonight, but she has to study for an exam, so they agree on another time",
+  "moment": "In the evening outside the cinema entrance with a big film poster of a rocket (no writing): Adam holds up two cinema tickets with a hopeful face; Nika, standing opposite with a heavy stack of textbooks hugged to her chest and a backpack, tilts her head with an apologetic face and holds one hand to her chest; Adam lowers the tickets slightly and gives a small understanding shrug",
+  "show": [
+   "cinema entrance in the evening with a rocket film poster without writing",
+   "Adam holding up two cinema tickets",
+   "Nika hugging a stack of textbooks, apologetic face, hand on chest",
+   "Adam's understanding shrug"
+  ],
+  "hook": "the two cinema tickets in Adam's hand facing the stack of textbooks in Nika's arms",
+  "avoid": [
+   "text",
+   "writing on tickets or posters",
+   "numbers",
+   "clock"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "lines": [
+   {
+    "by": "adam",
+    "text": "Do you want to come to the cinema tonight?",
+    "tr": {
+     "nl": "Ga je vanavond mee naar de bioscoop?",
+     "de": "Kommst du heute Abend mit ins Kino?",
+     "fr": "Tu veux venir au cinéma ce soir ?",
+     "es": "¿Quieres venir al cine esta noche?",
+     "it": "Vuoi venire al cinema stasera?",
+     "pt": "Queres vir ao cinema hoje à noite?",
+     "tr": "Bu akşam sinemaya gelmek ister misin?",
+     "pl": "Chcesz iść dziś wieczorem do kina?",
+     "uk": "Хочеш піти сьогодні ввечері в кіно?",
+     "ar": "هل تريدين القدوم إلى السينما الليلة؟",
+     "fa": "امشب می‌خوای بیای سینما؟",
+     "hi": "आज रात सिनेमा चलोगी?",
+     "zh": "今晚想去看电影吗？",
+     "ja": "今夜、映画に行かない？",
+     "ko": "오늘 밤에 영화 보러 갈래?"
+    }
+   },
+   {
+    "by": "nika",
+    "text": "Sorry, I can't make it.",
+    "id": "c_sorry_i_cant_make_it"
+   },
+   {
+    "by": "adam",
+    "text": "Maybe another time.",
+    "id": "c_maybe_another_time"
+   }
+  ],
+  "reply_show": "Nika hugs her textbooks with an apologetic face; Adam lowers the two tickets and gives a small understanding shrug"
+ },
+ "c_i_deleted_some_apps": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a teenage girl has cleared space on her full phone so she can take photos again",
+  "moment": "In the school courtyard at break: Rona holds out her phone to Ryan and shows him the home screen, which has only a few big plain coloured squares left and a lot of empty space; beside her on the bench a small paper bin holds a few crumpled paper squares in the same colours as app icons; Ryan leans in, raising his phone to take a photo of the two of them",
+  "show": [
+   "school courtyard bench at break",
+   "Rona showing a phone screen with only a few plain coloured squares and lots of empty space",
+   "small bin with crumpled coloured paper squares",
+   "Ryan raising his phone for a photo"
+  ],
+  "hook": "the nearly empty phone screen next to the bin of crumpled app-coloured squares",
+  "avoid": [
+   "text",
+   "app logos",
+   "brand names",
+   "numbers",
+   "writing on the screen"
+  ],
+  "cast": [
+   "rona",
+   "ryan"
+  ],
+  "reply": "Great, now we can take photos!",
+  "reply_show": "Ryan raises his phone with a grin to take a selfie of the two of them",
+  "reply_tr": {
+   "nl": "Top, nu kunnen we foto's maken!",
+   "de": "Super, jetzt können wir Fotos machen!",
+   "fr": "Super, maintenant on peut prendre des photos !",
+   "es": "¡Genial, ahora podemos hacer fotos!",
+   "it": "Ottimo, adesso possiamo fare le foto!",
+   "pt": "Boa, agora já podemos tirar fotos!",
+   "tr": "Harika, artık fotoğraf çekebiliriz!",
+   "pl": "Super, teraz możemy robić zdjęcia!",
+   "uk": "Клас, тепер можемо фотографуватися!",
+   "ar": "رائع، الآن يمكننا التقاط الصور!",
+   "fa": "عالیه، حالا می‌تونیم عکس بگیریم!",
+   "hi": "बढ़िया, अब हम फ़ोटो ले सकते हैं!",
+   "zh": "太好了，现在可以拍照了！",
+   "ja": "よし、これで写真が撮れるね！",
+   "ko": "좋아, 이제 사진 찍을 수 있겠다!"
+  }
+ },
+ "c_i_dont_drink_alcohol": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "at the end-of-term party at university a student politely refuses a beer and keeps her juice",
+  "moment": "At an end-of-term party in the university canteen with paper garlands and a long table of snacks: a classmate (a young man in a hoodie) offers Nika a bottle of beer; Nika smiles politely and holds up her glass of orange juice in one hand, the other hand raised palm-out towards the beer",
+  "show": [
+   "university canteen party with paper garlands and a snack table",
+   "a classmate offering a bottle of beer",
+   "Nika holding up her glass of orange juice",
+   "Nika's polite palm-out hand towards the beer"
+  ],
+  "hook": "Nika's glass of orange juice held up next to the offered beer bottle",
+  "avoid": [
+   "text",
+   "brand labels",
+   "drunk people",
+   "numbers"
+  ],
+  "cast": [
+   "nika"
+  ],
+  "reply": "No problem, there's juice and cola.",
+  "reply_show": "the classmate nods and points to the juice and cola bottles on the snack table",
+  "reply_tr": {
+   "nl": "Geen probleem, er is sap en cola.",
+   "de": "Kein Problem, es gibt Saft und Cola.",
+   "fr": "Pas de problème, il y a du jus et du coca.",
+   "es": "No pasa nada, hay zumo y cola.",
+   "it": "Nessun problema, c'è succo e cola.",
+   "pt": "Não faz mal, há sumo e cola.",
+   "tr": "Sorun değil, meyve suyu ve kola var.",
+   "pl": "Nie ma sprawy, jest sok i cola.",
+   "uk": "Без проблем, є сік і кола.",
+   "ar": "لا مشكلة، يوجد عصير وكولا.",
+   "fa": "اشکالی نداره، آبمیوه و نوشابه هم هست.",
+   "hi": "कोई बात नहीं, जूस और कोला है।",
+   "zh": "没关系，有果汁和可乐。",
+   "ja": "大丈夫、ジュースとコーラもあるよ。",
+   "ko": "괜찮아, 주스랑 콜라도 있어."
+  }
+ },
+ "c_i_need_more_sleep": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a tired mother yawns over her coffee at breakfast after another short night",
+  "moment": "In the family kitchen early in the morning with a dark-blue window: Leila sits at the breakfast table with dark circles under her eyes, yawning widely behind her hand, a big mug of coffee in front of her and her head propped on her other hand; Sam stands beside her in his work shirt, putting a hand on her shoulder and pointing with the other hand towards the bedroom door",
+  "show": [
+   "family kitchen early morning, dark-blue window",
+   "Leila yawning with dark circles under her eyes, head propped on her hand",
+   "big mug of coffee",
+   "Sam with a hand on her shoulder pointing to the bedroom door"
+  ],
+  "hook": "Leila's huge yawn and dark circles over the big coffee mug",
+  "avoid": [
+   "text",
+   "clock with numbers",
+   "sound marks",
+   "zzz letters"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Go to bed early tonight.",
+  "reply_show": "Sam puts a hand on her shoulder and points towards the bedroom door",
+  "reply_tr": {
+   "nl": "Ga vanavond vroeg naar bed.",
+   "de": "Geh heute Abend früh ins Bett.",
+   "fr": "Couche-toi tôt ce soir.",
+   "es": "Acuéstate temprano esta noche.",
+   "it": "Stasera vai a letto presto.",
+   "pt": "Deita-te cedo hoje.",
+   "tr": "Bu akşam erken yat.",
+   "pl": "Połóż się dziś wcześnie spać.",
+   "uk": "Лягай сьогодні раніше спати.",
+   "ar": "نامي مبكرًا الليلة.",
+   "fa": "امشب زود بخواب.",
+   "hi": "आज रात जल्दी सो जाना।",
+   "zh": "今晚早点睡吧。",
+   "ja": "今夜は早く寝なよ。",
+   "ko": "오늘 밤엔 일찍 자."
+  }
+ },
+ "c_i_got_paid_today": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a young man who just got his salary wants to book the trip he has been saving for",
+  "moment": "In front of a travel agency window with a big poster of a sunny beach and palm trees (no writing): Adam holds up a payslip envelope with a big happy grin and a little fist pump; Nika, beside him, points at the beach poster with excited eyes",
+  "show": [
+   "travel agency window with a sunny beach poster without writing",
+   "Adam with a payslip envelope and a fist pump",
+   "Nika pointing excitedly at the beach poster"
+  ],
+  "hook": "Adam's payslip envelope and fist pump in front of the beach poster",
+  "avoid": [
+   "text",
+   "numbers",
+   "money amounts",
+   "banknotes with numbers"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Let's book that trip!",
+  "reply_show": "Nika points excitedly at the beach poster in the travel agency window",
+  "reply_tr": {
+   "nl": "Laten we die reis boeken!",
+   "de": "Lass uns die Reise buchen!",
+   "fr": "Réservons ce voyage !",
+   "es": "¡Reservemos ese viaje!",
+   "it": "Prenotiamo quel viaggio!",
+   "pt": "Vamos marcar essa viagem!",
+   "tr": "Hadi o geziyi ayarlayalım!",
+   "pl": "Zarezerwujmy tę wycieczkę!",
+   "uk": "Давай забронюємо ту подорож!",
+   "ar": "لنحجز تلك الرحلة!",
+   "fa": "بیا اون سفر رو رزرو کنیم!",
+   "hi": "चलो वो ट्रिप बुक करते हैं!",
+   "zh": "我们去订那趟旅行吧！",
+   "ja": "あの旅行、予約しよう！",
+   "ko": "그 여행 예약하자!"
+  }
  }
 }
