@@ -52819,14 +52819,17 @@
   "en": "Have a good trip",
   "character": "tony",
   "file": "c_have_a_good_trip.webp",
-  "prompt": "Picture-dictionary illustration for the word \"Have a good trip\". Setting: in an airport terminal. Marta is laughing and is waving. A suitcase clearly visible. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The meaning of the word must be obvious at a glance, even to a child. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Have a good trip\". What a learner must understand from the picture alone: a neighbour wishes a man a good trip as he leaves home for a holiday, and he asks her to look after his plants. The moment: In front of a row of Dutch terraced houses in the morning: Omid in a sun hat locks his front door, two suitcases beside him; his neighbour Rosa on her doorstep next door, holding a watering can, waves to him warmly; Omid turns and holds out his house key to her. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: two terraced house doors side by side, Omid in a sun hat with two suitcases, Rosa on her doorstep with a watering can, waving, Omid holding out a key to Rosa. The detail that makes it stick: Omid's sun hat and suitcases while Rosa waves with her watering can. Two people talk: the first person says \"Have a good trip\" and the second person answers \"Thanks! Could you water my plants?\". Show the answer through action and objects, never as words: Omid holds out his house key to Rosa and nods at the plant pots by his window. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, house numbers, signs with writing, numbers. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an airport terminal. Marta is laughing and is waving. A suitcase clearly visible.",
   "cast": [
-   "marta"
+   "omid",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2085,
@@ -53977,15 +53980,17 @@
   "en": "Where can I find a taxi?",
   "character": "tony",
   "file": "c_where_can_i_find_a_taxi.webp",
-  "prompt": "Card illustration for the phrase \"Where can I find a taxi?\". Setting: on a train station platform. Marta looks thoughtful and unsure and is with a hand on the chin. Sofia is smiling and is pointing. Marta is the one saying \"Where can I find a taxi?\" to Sofia. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Where can I find a taxi?\". What a learner must understand from the picture alone: a grandmother with heavy shopping bags in the rain asks a man where she can get a taxi. The moment: On a rainy city street corner: Rosa, holding two heavy shopping bags and an umbrella tucked under her arm, looks around with a tired face and asks Omid, who walks by under his umbrella; Omid stops and points down the street to a short row of taxis with lit roof lights waiting at the kerb. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: rainy street corner, Rosa with two heavy shopping bags, tired, Omid with an umbrella pointing down the street, row of taxis with lit roof lights at the kerb. The detail that makes it stick: the waiting taxis with lit roof lights that Omid points at, and Rosa's heavy bags. Two people talk: the first person says \"Where can I find a taxi?\" and the second person answers \"There's a taxi stand just over there.\". Show the answer through action and objects, never as words: Omid points down the street at the row of waiting taxis. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, taxi signs with writing, numbers, license plates, brand logos. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Marta looks thoughtful and unsure and is with a hand on the chin. Sofia is smiling and is pointing. Marta is the one saying \"Where can I find a taxi?\" to Sofia.",
   "cast": [
-   "marta",
-   "sofia"
+   "rosa",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2126,
@@ -54036,15 +54041,17 @@
   "en": "Where is the nearest station?",
   "character": "eva",
   "file": "c_where_is_the_nearest_station.webp",
-  "prompt": "Card illustration for the phrase \"Where is the nearest station?\". Setting: on a train station platform. Eva looks thoughtful and unsure and is with a hand on the chin. Marta is smiling and is pointing. Eva is the one saying \"Where is the nearest station?\" to Marta. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Where is the nearest station?\". What a learner must understand from the picture alone: a woman walking in the countryside asks a local man how to get to the closest train station. The moment: On a quiet country lane between green fields: Leila with a small backpack and walking shoes stops and asks Yusuf, who leans on his garden fence by a farmhouse; Yusuf points across the fields to a small station with a tiny train next to a windmill in the distance. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: country lane between green fields, Leila with a small backpack, Yusuf leaning on a garden fence, pointing, small station with a tiny train next to a windmill in the distance. The detail that makes it stick: the tiny station and train far across the fields that Yusuf points to. Two people talk: the first person says \"Where is the nearest station?\" and the second person answers \"Just past the windmill.\". Show the answer through action and objects, never as words: Yusuf points across the fields at the windmill and the small station next to it. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, signposts with writing, numbers, maps. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Eva looks thoughtful and unsure and is with a hand on the chin. Marta is smiling and is pointing. Eva is the one saying \"Where is the nearest station?\" to Marta.",
   "cast": [
-   "eva",
-   "marta"
+   "leila",
+   "yusuf"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2128,
@@ -54184,15 +54191,17 @@
   "en": "I need to top up my travel card",
   "character": "marta",
   "file": "c_i_need_to_top_up_my_travel_card.webp",
-  "prompt": "Card illustration for the phrase \"I need to top up my travel card\". Setting: on a train station platform. Sofia is holding a card. Marta is listening. Sofia is the one saying \"I need to top up my travel card\" to Marta. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I need to top up my travel card\". What a learner must understand from the picture alone: a teenager's travel card is refused at the metro gate because it has no money left, so he must top it up. The moment: At a metro station: Ryan taps his travel card on the ticket gate, the gate stays closed and its little light glows red with a cross; Ryan looks at the card with a frustrated face and turns to his father Sam behind him; Sam points to a ticket machine on the wall nearby. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: metro ticket gate that stays closed with a red cross light, Ryan holding his travel card, frustrated, Sam pointing to a ticket machine on the wall. The detail that makes it stick: the red cross light on the closed gate next to Ryan's card. Two people talk: the first person says \"I need to top up my travel card\" and the second person answers \"The machine is right over there.\". Show the answer through action and objects, never as words: Sam points to the ticket machine on the wall nearby. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, screens with writing, brand logos, prices. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Sofia is holding a card. Marta is listening. Sofia is the one saying \"I need to top up my travel card\" to Marta.",
   "cast": [
-   "sofia",
-   "marta"
+   "ryan",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2134,

@@ -30395,5 +30395,174 @@
    "ja": "うん、道はちゃんと明るいよ。",
    "ko": "응, 길이 밝게 잘 돼 있어."
   }
+ },
+ "c_have_a_good_trip": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a neighbour wishes a man a good trip as he leaves home for a holiday, and he asks her to look after his plants",
+  "moment": "In front of a row of Dutch terraced houses in the morning: Omid in a sun hat locks his front door, two suitcases beside him; his neighbour Rosa on her doorstep next door, holding a watering can, waves to him warmly; Omid turns and holds out his house key to her",
+  "show": [
+   "two terraced house doors side by side",
+   "Omid in a sun hat with two suitcases",
+   "Rosa on her doorstep with a watering can, waving",
+   "Omid holding out a key to Rosa"
+  ],
+  "hook": "Omid's sun hat and suitcases while Rosa waves with her watering can",
+  "avoid": [
+   "text",
+   "house numbers",
+   "signs with writing",
+   "numbers"
+  ],
+  "cast": [
+   "omid",
+   "rosa"
+  ],
+  "reply": "Thanks! Could you water my plants?",
+  "reply_show": "Omid holds out his house key to Rosa and nods at the plant pots by his window",
+  "reply_tr": {
+   "nl": "Dank je! Wil je mijn planten water geven?",
+   "de": "Danke! Könntest du meine Pflanzen gießen?",
+   "fr": "Merci ! Tu pourrais arroser mes plantes ?",
+   "es": "¡Gracias! ¿Podrías regar mis plantas?",
+   "it": "Grazie! Potresti annaffiare le mie piante?",
+   "pt": "Obrigado! Podes regar as minhas plantas?",
+   "tr": "Teşekkürler! Çiçeklerimi sulayabilir misin?",
+   "pl": "Dzięki! Podlejesz moje rośliny?",
+   "uk": "Дякую! Можеш полити мої рослини?",
+   "ar": "شكرًا! هل يمكنك أن تسقي نباتاتي؟",
+   "fa": "مرسی! می‌شه به گلدونام آب بدی؟",
+   "hi": "धन्यवाद! क्या आप मेरे पौधों को पानी दे देंगी?",
+   "zh": "谢谢！能帮我浇浇花吗？",
+   "ja": "ありがとう！植物に水をあげてもらえる？",
+   "ko": "고마워요! 제 화분에 물 좀 줄 수 있어요?"
+  }
+ },
+ "c_where_can_i_find_a_taxi": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a grandmother with heavy shopping bags in the rain asks a man where she can get a taxi",
+  "moment": "On a rainy city street corner: Rosa, holding two heavy shopping bags and an umbrella tucked under her arm, looks around with a tired face and asks Omid, who walks by under his umbrella; Omid stops and points down the street to a short row of taxis with lit roof lights waiting at the kerb",
+  "show": [
+   "rainy street corner",
+   "Rosa with two heavy shopping bags, tired",
+   "Omid with an umbrella pointing down the street",
+   "row of taxis with lit roof lights at the kerb"
+  ],
+  "hook": "the waiting taxis with lit roof lights that Omid points at, and Rosa's heavy bags",
+  "avoid": [
+   "text",
+   "taxi signs with writing",
+   "numbers",
+   "license plates",
+   "brand logos"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "reply": "There's a taxi stand just over there.",
+  "reply_show": "Omid points down the street at the row of waiting taxis",
+  "reply_tr": {
+   "nl": "Daar is een taxistandplaats.",
+   "de": "Gleich da drüben ist ein Taxistand.",
+   "fr": "Il y a une station de taxis juste là-bas.",
+   "es": "Hay una parada de taxis justo allí.",
+   "it": "C'è un posteggio dei taxi proprio lì.",
+   "pt": "Há uma praça de táxis logo ali.",
+   "tr": "Hemen şurada bir taksi durağı var.",
+   "pl": "Tam dalej jest postój taksówek.",
+   "uk": "Он там є стоянка таксі.",
+   "ar": "يوجد موقف سيارات أجرة هناك تمامًا.",
+   "fa": "همون‌جا یه ایستگاه تاکسی هست.",
+   "hi": "वहीं पास में टैक्सी स्टैंड है।",
+   "zh": "那边就有出租车站。",
+   "ja": "すぐそこにタクシー乗り場がありますよ。",
+   "ko": "바로 저기 택시 승강장이 있어요."
+  }
+ },
+ "c_i_need_to_top_up_my_travel_card": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a teenager's travel card is refused at the metro gate because it has no money left, so he must top it up",
+  "moment": "At a metro station: Ryan taps his travel card on the ticket gate, the gate stays closed and its little light glows red with a cross; Ryan looks at the card with a frustrated face and turns to his father Sam behind him; Sam points to a ticket machine on the wall nearby",
+  "show": [
+   "metro ticket gate that stays closed with a red cross light",
+   "Ryan holding his travel card, frustrated",
+   "Sam pointing to a ticket machine on the wall"
+  ],
+  "hook": "the red cross light on the closed gate next to Ryan's card",
+  "avoid": [
+   "text",
+   "numbers",
+   "screens with writing",
+   "brand logos",
+   "prices"
+  ],
+  "cast": [
+   "ryan",
+   "sam"
+  ],
+  "reply": "The machine is right over there.",
+  "reply_show": "Sam points to the ticket machine on the wall nearby",
+  "reply_tr": {
+   "nl": "De automaat staat daar.",
+   "de": "Der Automat ist gleich da drüben.",
+   "fr": "La machine est juste là-bas.",
+   "es": "La máquina está justo allí.",
+   "it": "La macchinetta è proprio lì.",
+   "pt": "A máquina está logo ali.",
+   "tr": "Makine hemen şurada.",
+   "pl": "Automat jest tuż obok.",
+   "uk": "Автомат он там.",
+   "ar": "الآلة هناك تمامًا.",
+   "fa": "دستگاهش همون‌جاست.",
+   "hi": "मशीन बस वहीं है।",
+   "zh": "机器就在那边。",
+   "ja": "機械はすぐそこだよ。",
+   "ko": "기계는 바로 저기 있어."
+  }
+ },
+ "c_where_is_the_nearest_station": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a woman walking in the countryside asks a local man how to get to the closest train station",
+  "moment": "On a quiet country lane between green fields: Leila with a small backpack and walking shoes stops and asks Yusuf, who leans on his garden fence by a farmhouse; Yusuf points across the fields to a small station with a tiny train next to a windmill in the distance",
+  "show": [
+   "country lane between green fields",
+   "Leila with a small backpack",
+   "Yusuf leaning on a garden fence, pointing",
+   "small station with a tiny train next to a windmill in the distance"
+  ],
+  "hook": "the tiny station and train far across the fields that Yusuf points to",
+  "avoid": [
+   "text",
+   "signposts with writing",
+   "numbers",
+   "maps"
+  ],
+  "cast": [
+   "leila",
+   "yusuf"
+  ],
+  "reply": "Just past the windmill.",
+  "reply_show": "Yusuf points across the fields at the windmill and the small station next to it",
+  "reply_tr": {
+   "nl": "Net voorbij de molen.",
+   "de": "Gleich hinter der Windmühle.",
+   "fr": "Juste après le moulin.",
+   "es": "Justo después del molino.",
+   "it": "Subito dopo il mulino.",
+   "pt": "Logo depois do moinho.",
+   "tr": "Yel değirmeninin hemen ilerisinde.",
+   "pl": "Zaraz za wiatrakiem.",
+   "uk": "Одразу за млином.",
+   "ar": "بعد طاحونة الهواء مباشرة.",
+   "fa": "درست بعد از آسیاب بادی.",
+   "hi": "पवनचक्की के ठीक आगे।",
+   "zh": "过了风车就是。",
+   "ja": "風車のすぐ先ですよ。",
+   "ko": "풍차 바로 지나서요."
+  }
  }
 }
