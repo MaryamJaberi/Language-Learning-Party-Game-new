@@ -30565,5 +30565,152 @@
    "ja": "風車のすぐ先ですよ。",
    "ko": "풍차 바로 지나서요."
   }
+ },
+ "c_ill_follow_up_by_email": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "at the end of a work meeting an engineer promises to send the details to his client by email",
+  "moment": "In a small bright meeting room at the end of a meeting: Sam stands up, shaking hands with a smiling client, a woman in a blazer; with his other hand he taps his open laptop, whose screen shows a big envelope icon with a small arrow, ready to send",
+  "show": [
+   "small meeting room table",
+   "Sam shaking hands with a client in a blazer",
+   "open laptop with a big envelope icon and arrow on the screen"
+  ],
+  "hook": "the big envelope icon on the laptop Sam taps while shaking hands",
+  "avoid": [
+   "text",
+   "readable email text",
+   "numbers",
+   "brand logos",
+   "charts with writing"
+  ],
+  "cast": [
+   "sam"
+  ],
+  "reply": "Great, I'll look out for it.",
+  "reply_show": "the client nods and holds up her phone with a smile",
+  "reply_tr": {
+   "nl": "Prima, ik let erop.",
+   "de": "Super, ich halte Ausschau danach.",
+   "fr": "Parfait, je le guetterai.",
+   "es": "Genial, estaré atenta.",
+   "it": "Perfetto, la aspetto.",
+   "pt": "Ótimo, fico à espera.",
+   "tr": "Harika, gözüm üstünde olacak.",
+   "pl": "Świetnie, będę wypatrywać.",
+   "uk": "Чудово, чекатиму.",
+   "ar": "رائع، سأنتظره.",
+   "fa": "عالیه، منتظرش می‌مونم.",
+   "hi": "बढ़िया, मैं देखती रहूँगी।",
+   "zh": "好的，我会留意的。",
+   "ja": "わかりました、待っていますね。",
+   "ko": "좋아요, 확인해 볼게요."
+  }
+ },
+ "c_the_flight_has_been_delayed": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a couple at the airport gate learn that their flight will leave late",
+  "moment": "At an airport gate by a big window, with thick fog outside and a parked plane barely visible: Zara (a grown-up woman as tall as Omid) sits with her suitcase and looks at her phone, whose screen shows a plane icon next to a red clock symbol, and turns it towards Omid; Omid sighs and leans back in his seat with his hand on his forehead",
+  "show": [
+   "airport gate seats by a big window",
+   "thick fog outside with a parked plane",
+   "Zara showing her phone with a plane icon and a red clock symbol",
+   "Omid sighing with a hand on his forehead"
+  ],
+  "hook": "the plane icon with a red clock on Zara's phone and the fog outside the window",
+  "avoid": [
+   "text",
+   "departure boards with writing",
+   "numbers",
+   "times",
+   "airline logos"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Oh no. Let's get a coffee, then.",
+  "reply_show": "Omid sighs, then points at a small coffee stand nearby",
+  "reply_tr": {
+   "nl": "O nee. Laten we dan koffie halen.",
+   "de": "Oh nein. Dann holen wir uns einen Kaffee.",
+   "fr": "Oh non. Allons prendre un café, alors.",
+   "es": "Oh, no. Pues vamos a por un café.",
+   "it": "Oh no. Allora prendiamoci un caffè.",
+   "pt": "Oh não. Então vamos tomar um café.",
+   "tr": "Olamaz. O zaman bir kahve alalım.",
+   "pl": "O nie. To chodźmy na kawę.",
+   "uk": "Ой ні. Тоді ходімо по каву.",
+   "ar": "يا للأسف. لنشرب قهوة إذن.",
+   "fa": "ای وای. پس بریم یه قهوه بخوریم.",
+   "hi": "अरे नहीं। तो चलो कॉफ़ी पीते हैं।",
+   "zh": "哎呀。那我们去喝杯咖啡吧。",
+   "ja": "ええっ。じゃあコーヒーでも飲もう。",
+   "ko": "이런. 그럼 커피나 마시자."
+  }
+ },
+ "c_there_used_to_be_a_shop_here": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a grandfather shows his grandson that a small shop once stood where a new building is now",
+  "moment": "On a city street in front of a modern glass building: Yusuf holds up an old faded photo that shows the same street corner with a small toy shop with a striped awning; he points from the photo to the glass building with a nostalgic smile; Timo looks from the photo to the building with wide curious eyes",
+  "show": [
+   "modern glass building on a street corner",
+   "Yusuf holding an old faded photo of a small toy shop with a striped awning",
+   "Timo looking from the photo to the building"
+  ],
+  "hook": "the old photo of the little striped-awning shop held up in front of the new glass building",
+  "avoid": [
+   "text",
+   "shop signs with writing",
+   "numbers",
+   "dates"
+  ],
+  "cast": [
+   "yusuf",
+   "timo"
+  ],
+  "reply": "Really? What kind of shop?",
+  "reply_show": "Timo leans in to look closely at the old photo with wide eyes",
+  "reply_tr": {
+   "nl": "Echt? Wat voor winkel?",
+   "de": "Wirklich? Was für ein Laden?",
+   "fr": "C'est vrai ? Quel genre de magasin ?",
+   "es": "¿De verdad? ¿Qué tipo de tienda?",
+   "it": "Davvero? Che tipo di negozio?",
+   "pt": "A sério? Que tipo de loja?",
+   "tr": "Gerçekten mi? Ne dükkanıydı?",
+   "pl": "Naprawdę? Jaki to był sklep?",
+   "uk": "Справді? А який магазин?",
+   "ar": "حقًا؟ أي نوع من المتاجر؟",
+   "fa": "واقعاً؟ چه مغازه‌ای؟",
+   "hi": "सच में? कैसी दुकान थी?",
+   "zh": "真的吗？什么店？",
+   "ja": "本当？どんなお店？",
+   "ko": "정말요? 무슨 가게요?"
+  }
+ },
+ "c_please_stand_clear_of_the_doors": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a metro platform a guard warns a rushing passenger to keep back because the train doors are closing",
+  "moment": "On a metro platform: the train doors are sliding shut with a flashing orange light above them; a platform guard in a high-visibility vest holds out a flat hand; Nika, who was rushing towards the train with her bag, stops on the safe side of the yellow line and steps back",
+  "show": [
+   "metro train doors sliding shut",
+   "flashing orange light above the doors",
+   "platform guard in a high-visibility vest holding out a flat hand",
+   "Nika stopping behind the yellow line"
+  ],
+  "hook": "the closing doors with the flashing orange light and the guard's flat hand",
+  "avoid": [
+   "text",
+   "platform signs with writing",
+   "numbers",
+   "line maps"
+  ],
+  "cast": [
+   "nika"
+  ]
  }
 }
