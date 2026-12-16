@@ -28821,5 +28821,214 @@
    "ja": "あの旅行、予約しよう！",
    "ko": "그 여행 예약하자!"
   }
+ },
+ "c_can_you_send_me_a_payment_request": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "after a student pays for two coffees with her phone, her friend asks her to send him a payment request so he can pay her back",
+  "moment": "At the café counter: Nika has just paid by holding her phone to the card reader, two takeaway coffees on the counter; Adam, beside her, holds up his own phone in one hand and points at it with the other, eyebrows raised in a question; Nika nods and starts tapping on her phone",
+  "show": [
+   "café counter with two takeaway coffees",
+   "card reader with Nika's phone just used",
+   "Adam holding up his phone and pointing at it",
+   "Nika nodding and tapping her phone"
+  ],
+  "hook": "Adam pointing at his own phone right after Nika paid for both coffees with hers",
+  "avoid": [
+   "text",
+   "phone screen content",
+   "numbers",
+   "prices",
+   "bank logos"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Sure, I'll send it now.",
+  "reply_show": "Nika nods and taps on her phone with her thumb",
+  "reply_tr": {
+   "nl": "Tuurlijk, ik stuur het nu.",
+   "de": "Klar, ich schick sie dir gleich.",
+   "fr": "Bien sûr, je te l'envoie tout de suite.",
+   "es": "Claro, te la envío ahora.",
+   "it": "Certo, te la mando subito.",
+   "pt": "Claro, envio já.",
+   "tr": "Tabii, hemen gönderiyorum.",
+   "pl": "Jasne, zaraz wyślę.",
+   "uk": "Звісно, зараз надішлю.",
+   "ar": "طبعًا، سأرسله الآن.",
+   "fa": "حتماً، همین الان می‌فرستم.",
+   "hi": "ज़रूर, अभी भेजती हूँ।",
+   "zh": "好的，我现在就发。",
+   "ja": "いいよ、今送るね。",
+   "ko": "물론이지, 지금 보낼게."
+  }
+ },
+ "c_lets_look_at_both_sides": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in a university seminar a student asks the group to weigh both sides of a question, and the others agree",
+  "moment": "In a small university seminar room: Nika stands at a whiteboard divided by a line into two halves, a bicycle drawn on the left half and a car drawn on the right half, and she spreads both arms, one hand towards each half; Adam, the young tutor sitting at the table, nods with a thoughtful hand on his chin; a classmate beside him (a young woman with short hair) raises her hand with an eager, agreeing face",
+  "show": [
+   "seminar room with a whiteboard split in two halves",
+   "a bicycle drawn on the left half and a car on the right half",
+   "Nika spreading her arms towards both halves",
+   "Adam nodding thoughtfully",
+   "a classmate raising her hand eagerly"
+  ],
+  "hook": "Nika's two arms spread towards the bicycle half and the car half of the whiteboard",
+  "avoid": [
+   "text",
+   "words on the whiteboard",
+   "plus and minus signs",
+   "numbers"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "lines": [
+   {
+    "by": "nika",
+    "text": "Let's look at both sides.",
+    "id": "c_lets_look_at_both_sides"
+   },
+   {
+    "by": "adam",
+    "text": "I think you're right.",
+    "id": "c_i_think_youre_right"
+   },
+   {
+    "by": "classmate",
+    "text": "I couldn't agree more.",
+    "id": "c_i_couldnt_agree_more"
+   }
+  ],
+  "reply_show": "Adam nods with his hand on his chin; the classmate raises her hand with an eager, agreeing face"
+ },
+ "c_i_was_just_about_to_call_you": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a mother is holding her phone to call the grandmother when the grandmother rings the doorbell",
+  "moment": "At the family's front door: Leila has just opened the door with her phone still raised in her other hand, thumb over it, her face surprised and happy; on the doorstep stands Rosa holding a round cake tin with both hands and smiling",
+  "show": [
+   "family front door opened",
+   "Leila with her phone raised in one hand, surprised and happy",
+   "Rosa on the doorstep holding a round cake tin"
+  ],
+  "hook": "Leila's phone still raised in her hand as she opens the door to Rosa",
+  "avoid": [
+   "text",
+   "phone screen content",
+   "sound marks"
+  ],
+  "cast": [
+   "leila",
+   "rosa"
+  ],
+  "reply": "I brought you some cake!",
+  "reply_show": "Rosa holds up the round cake tin with a warm smile",
+  "reply_tr": {
+   "nl": "Ik heb taart voor je meegenomen!",
+   "de": "Ich hab dir Kuchen mitgebracht!",
+   "fr": "Je t'ai apporté du gâteau !",
+   "es": "¡Te he traído tarta!",
+   "it": "Ti ho portato un po' di torta!",
+   "pt": "Trouxe-te bolo!",
+   "tr": "Sana kek getirdim!",
+   "pl": "Przyniosłam ci ciasto!",
+   "uk": "Я принесла тобі торт!",
+   "ar": "أحضرت لكِ بعض الكعك!",
+   "fa": "برات کیک آوردم!",
+   "hi": "मैं तुम्हारे लिए केक लाई हूँ!",
+   "zh": "我给你带了蛋糕！",
+   "ja": "ケーキを持ってきたよ！",
+   "ko": "케이크 좀 가져왔어!"
+  }
+ },
+ "c_what_were_you_doing_at_8_last_night": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a father asks his teenage son why he did not answer the phone last night, and the son explains he was at football practice",
+  "moment": "In the family hallway in the morning: Omid holds up his phone towards Ryan with a puzzled, questioning face; Ryan, with his school bag on his shoulder, holds up a pair of muddy football boots and a rolled-up muddy training shirt as his answer; outside the window it is morning",
+  "show": [
+   "family hallway in the morning",
+   "Omid holding up his phone with a puzzled, questioning face",
+   "Ryan holding up muddy football boots and a muddy training shirt"
+  ],
+  "hook": "Ryan's muddy football boots held up as the answer to Omid's phone",
+  "avoid": [
+   "text",
+   "phone screen content",
+   "clock",
+   "numbers"
+  ],
+  "cast": [
+   "omid",
+   "ryan"
+  ],
+  "reply": "I was at football practice.",
+  "reply_show": "Ryan holds up his muddy football boots and training shirt",
+  "reply_tr": {
+   "nl": "Ik was op voetbaltraining.",
+   "de": "Ich war beim Fußballtraining.",
+   "fr": "J'étais à l'entraînement de foot.",
+   "es": "Estaba en el entrenamiento de fútbol.",
+   "it": "Ero all'allenamento di calcio.",
+   "pt": "Estava no treino de futebol.",
+   "tr": "Futbol antrenmanındaydım.",
+   "pl": "Byłem na treningu piłki nożnej.",
+   "uk": "Я був на футбольному тренуванні.",
+   "ar": "كنت في تدريب كرة القدم.",
+   "fa": "تمرین فوتبال بودم.",
+   "hi": "मैं फ़ुटबॉल प्रैक्टिस पर था।",
+   "zh": "我在踢足球训练。",
+   "ja": "サッカーの練習に行ってたんだ。",
+   "ko": "축구 연습하고 있었어요."
+  }
+ },
+ "c_she_didnt_come_to_the_party": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a birthday party two friends notice that one invited friend never arrived",
+  "moment": "Late in the evening at a small birthday party in a flat with paper garlands: most guests have left, one unopened wrapped present still sits next to an empty chair with an unused party hat on it; Nika points at the empty chair with a disappointed face; Adam, beside her, holds up his phone with a worried look",
+  "show": [
+   "flat with paper garlands late in the evening",
+   "empty chair with an unused party hat",
+   "unopened wrapped present beside it",
+   "Nika pointing at the empty chair, disappointed",
+   "Adam holding up his phone, worried"
+  ],
+  "hook": "the empty chair with the unused party hat on it",
+  "avoid": [
+   "text",
+   "numbers",
+   "phone screen content",
+   "balloons with writing"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Maybe she's ill.",
+  "reply_show": "Adam looks at his phone with a worried face and shrugs gently",
+  "reply_tr": {
+   "nl": "Misschien is ze ziek.",
+   "de": "Vielleicht ist sie krank.",
+   "fr": "Elle est peut-être malade.",
+   "es": "A lo mejor está enferma.",
+   "it": "Forse è malata.",
+   "pt": "Se calhar está doente.",
+   "tr": "Belki hastadır.",
+   "pl": "Może jest chora.",
+   "uk": "Може, вона захворіла.",
+   "ar": "ربما هي مريضة.",
+   "fa": "شاید مریضه.",
+   "hi": "शायद वह बीमार है।",
+   "zh": "也许她病了。",
+   "ja": "具合が悪いのかもね。",
+   "ko": "아마 아픈가 봐."
+  }
  }
 }
