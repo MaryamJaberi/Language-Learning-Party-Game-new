@@ -30932,15 +30932,14 @@
   "kind": "scene",
   "cat": "CAT_EDUCATION",
   "idea": "a student group sees on their project chart that they have done more work than planned so far",
-  "moment": "In a university study room: a big wall chart shows a row of squares, most of them filled with green ticks, and a little red line marking today far behind the last ticked square; Nika points at the gap between the red line and the ticks with a delighted face; Adam, the tutor, raises his hand for a high five",
+  "moment": "In a university study room: on a whiteboard a long horizontal track is drawn from a start dot to a chequered finish flag; a grey arrow magnet that marks where the plan says they should be today sits in the middle of the track, and Nika is sliding the group's big green star magnet to a spot much further along, close to the finish flag, with a delighted face; Adam, the tutor, raises his hand for a high five",
   "show": [
-   "big wall chart with a row of squares",
-   "most squares filled with green ticks",
-   "small red line marking today behind the last tick",
-   "Nika pointing at the chart",
+   "whiteboard with a long track from a start dot to a chequered finish flag",
+   "grey arrow magnet in the middle of the track",
+   "Nika sliding a big green star magnet far ahead, near the flag",
    "Adam raising his hand for a high five"
   ],
-  "hook": "the green ticks running past the little red today line on the chart",
+  "hook": "the green star magnet far ahead of the grey plan arrow on the track",
   "avoid": [
    "text",
    "numbers",
