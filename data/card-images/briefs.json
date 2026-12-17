@@ -32092,5 +32092,156 @@
    "timo",
    "mia"
   ]
+ },
+ "c_i_feel_a_bit_better_than_yesterday": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a sick little girl in bed sits up and says she feels a little better today, and her mother is relieved",
+  "moment": "In a child's bedroom in the morning: Mia sits up in bed with a blanket over her legs, a thermometer and a box of tissues on the bedside table, giving a small tired smile; Leila sits on the edge of the bed, one hand on Mia's forehead, smiling with relief, holding a bowl of soup",
+  "show": [
+   "Mia sitting up in bed with a small tired smile",
+   "thermometer and tissues on the bedside table",
+   "Leila with a hand on Mia's forehead, relieved",
+   "bowl of soup"
+  ],
+  "hook": "the sick-bed things next to Mia's first small smile",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "signs with writing"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ],
+  "reply": "Good! Have some more soup.",
+  "reply_show": "Leila smiles with relief and holds out the bowl of soup",
+  "reply_tr": {
+   "nl": "Fijn! Neem nog wat soep.",
+   "de": "Schön! Iss noch etwas Suppe.",
+   "fr": "Tant mieux ! Reprends un peu de soupe.",
+   "es": "¡Qué bien! Toma más sopa.",
+   "it": "Bene! Prendi ancora un po' di zuppa.",
+   "pt": "Que bom! Toma mais um pouco de sopa.",
+   "tr": "Güzel! Biraz daha çorba iç.",
+   "pl": "Dobrze! Zjedz jeszcze trochę zupy.",
+   "uk": "Добре! З'їж ще трохи супу.",
+   "ar": "جيد! تناولي المزيد من الحساء.",
+   "fa": "خوبه! یه کم دیگه سوپ بخور.",
+   "hi": "अच्छा! थोड़ा और सूप लो।",
+   "zh": "太好了！再喝点汤吧。",
+   "ja": "よかった！もう少しスープ飲んで。",
+   "ko": "다행이다! 수프 좀 더 먹어."
+  }
+ },
+ "c_i_need_to_get_my_eyes_tested": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "an old man holds a letter far away and squints because he can no longer read small print",
+  "moment": "At a kitchen table: Yusuf holds a letter at full arm's length, squinting hard with his head tilted back, his old glasses pushed up on his forehead; Rosa beside him shakes her head with a fond smile and is already picking up the phone",
+  "show": [
+   "Yusuf holding a letter at arm's length, squinting",
+   "old glasses pushed up on his forehead",
+   "Rosa picking up the phone with a fond smile"
+  ],
+  "hook": "the letter held far away and the hard squint",
+  "avoid": [
+   "text",
+   "letters on the paper",
+   "eye charts",
+   "numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "I'll make you an appointment.",
+  "reply_show": "Rosa smiles fondly and picks up the phone",
+  "reply_tr": {
+   "nl": "Ik maak een afspraak voor je.",
+   "de": "Ich mache dir einen Termin.",
+   "fr": "Je te prends un rendez-vous.",
+   "es": "Te pido una cita.",
+   "it": "Ti prendo un appuntamento.",
+   "pt": "Vou marcar uma consulta para você.",
+   "tr": "Sana randevu alayım.",
+   "pl": "Umówię cię na wizytę.",
+   "uk": "Я запишу тебе на прийом.",
+   "ar": "سأحجز لك موعدًا.",
+   "fa": "برات وقت می‌گیرم.",
+   "hi": "मैं तुम्हारा अपॉइंटमेंट बना देती हूँ।",
+   "zh": "我给你预约。",
+   "ja": "予約を取ってあげるね。",
+   "ko": "내가 예약해 줄게요."
+  }
+ },
+ "c_could_you_split_the_bill_three_ways": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "three friends at a café ask to pay the bill in three equal parts",
+  "moment": "At a café table with three empty plates and three cups: Nika holds up three fingers toward Zara (a grown-up woman as tall as Adam), the café owner, who stands at the table with a card machine; Adam and Omid already hold their bank cards ready",
+  "show": [
+   "café table with three plates and three cups",
+   "Nika holding up three fingers",
+   "Zara holding a card machine",
+   "Adam and Omid holding bank cards"
+  ],
+  "hook": "three fingers and three cards ready at once",
+  "avoid": [
+   "text",
+   "numbers",
+   "prices",
+   "receipts with writing",
+   "signs with writing"
+  ],
+  "cast": [
+   "nika",
+   "zara",
+   "adam",
+   "omid"
+  ],
+  "reply": "No problem, one card at a time.",
+  "reply_show": "Zara nods and holds out the card machine",
+  "reply_tr": {
+   "nl": "Geen probleem, één kaart tegelijk.",
+   "de": "Kein Problem, eine Karte nach der anderen.",
+   "fr": "Pas de problème, une carte à la fois.",
+   "es": "Sin problema, una tarjeta cada vez.",
+   "it": "Nessun problema, una carta alla volta.",
+   "pt": "Sem problema, um cartão de cada vez.",
+   "tr": "Sorun değil, sırayla kartlarınızı alayım.",
+   "pl": "Nie ma sprawy, po kolei.",
+   "uk": "Без проблем, по одній картці.",
+   "ar": "لا مشكلة، بطاقة تلو الأخرى.",
+   "fa": "مشکلی نیست، یکی‌یکی کارت بکشید.",
+   "hi": "कोई बात नहीं, एक-एक करके कार्ड दीजिए।",
+   "zh": "没问题，一张一张来。",
+   "ja": "大丈夫ですよ、一枚ずつどうぞ。",
+   "ko": "문제없어요, 한 분씩 해 드릴게요."
+  }
+ },
+ "c_the_machine_swallowed_my_card": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a man at a street cash machine stares in dismay because the machine kept his bank card",
+  "moment": "At a cash machine in a brick wall on a city street: Sam stands with his empty wallet open in one hand and the other hand pressed flat against the machine, staring at the empty card slot in disbelief, mouth open",
+  "show": [
+   "cash machine set in a brick wall",
+   "empty card slot",
+   "Sam with an open empty wallet, staring in disbelief"
+  ],
+  "hook": "the empty card slot Sam stares at with his empty wallet",
+  "avoid": [
+   "text",
+   "numbers",
+   "screens with writing",
+   "bank logos",
+   "signs with writing"
+  ],
+  "cast": [
+   "sam"
+  ]
  }
 }
