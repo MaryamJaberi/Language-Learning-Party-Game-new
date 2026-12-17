@@ -65039,15 +65039,25 @@
   "en": "I wish there were more cycle lanes",
   "character": "marta",
   "file": "c_i_wish_there_were_more_cycle_lanes.webp",
-  "prompt": "Card illustration for the phrase \"I wish there were more cycle lanes\". Setting: on a city street. Kim is talking. Omid is listening. Kim is the one saying \"I wish there were more cycle lanes\" to Omid. Kim is a 60-year-old polite Korean man with neat grey hair and a beige cardigan. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"I wish there were more cycle lanes\". What a learner must understand from the picture alone: a cyclist squeezed between a big bus and parked cars on a busy road wishes there were proper bike lanes. The moment: On a busy city road with no bike lane: Sam on his bicycle with a helmet is squeezed in a narrow gap between a huge bus right beside him and a row of parked cars, wobbling with a frightened face and his elbows pulled in; far ahead on the next street a wide, calm bright-green bike lane full of relaxed cyclists. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Sam on a bicycle squeezed between a huge bus and parked cars, frightened, no bike lane on his road, a wide calm green bike lane with relaxed cyclists further ahead. The detail that makes it stick: Sam squeezed by the bus while the safe green bike lane is just out of reach. Do not show: text, numbers, road signs with writing, logos on the bus. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHd-Vd5hMc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Sam frightened on bike squeezed between yellow bus and car queue, green bike lane with cyclists in the distance"
+  },
   "situation": "Setting: on a city street. Kim is talking. Omid is listening. Kim is the one saying \"I wish there were more cycle lanes\" to Omid.",
   "cast": [
-   "kim",
-   "omid"
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2543,
@@ -65231,15 +65241,17 @@
   "en": "I'll try to wrap this up before lunch",
   "character": "eva",
   "file": "c_ill_try_to_wrap_this_up_before_lunch.webp",
-  "prompt": "Card illustration for the phrase \"I'll try to wrap this up before lunch\": a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll try to wrap this up before lunch\". What a learner must understand from the picture alone: in a long morning meeting the presenter promises to finish before lunch while a hungry colleague looks at the lunch waiting outside. The moment: In an office meeting room with a glass wall: Sam stands at a screen showing a simple bar chart with no writing and gestures with a reassuring open hand; Adam at the table holds his rumbling stomach and glances through the glass wall at a colleague in the corridor carrying a tray of fresh sandwiches. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Sam at a screen with a simple chart, reassuring hand, Adam at the table holding his stomach, tray of fresh sandwiches passing in the corridor behind the glass wall. The detail that makes it stick: the tray of sandwiches outside the glass wall that hungry Adam keeps looking at. Two people talk: the first person says \"I'll try to wrap this up before lunch\" and the second person answers \"Great, I'm starving!\". Show the answer through action and objects, never as words: Adam holds his stomach and looks at the sandwiches. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, clocks, writing on the screen, labels. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Tony is smiling. Adam is listening. Tony is the one saying \"I'll try to wrap this up before lunch\" to Adam.",
   "cast": [
-   "tony",
+   "sam",
    "adam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2551,
@@ -65957,15 +65969,17 @@
   "en": "I've never been so tired in my life",
   "character": "pepper",
   "file": "c_ive_never_been_so_tired_in_my_life.webp",
-  "prompt": "Card illustration for the phrase \"I've never been so tired in my life\". Setting: in a cozy family living room. Sam looks exhausted. Zara is listening. Sam is the one saying \"I've never been so tired in my life\" to Zara. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I've never been so tired in my life\". What a learner must understand from the picture alone: right after finishing a marathon a young man lies exhausted on the ground and his friend brings him water. The moment: Just past a marathon finish line with a ribbon of bunting and other runners coming in: Adam in running clothes with a runner's bib with no number and a finisher medal lies flat on his back on the grass, arms and legs spread out, red-faced and sweaty, eyes half closed; Nika kneels beside him laughing and holds out a bottle of water. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: marathon finish area with bunting and runners, Adam flat on his back, exhausted, medal on his chest, Nika kneeling, holding out a water bottle. The detail that makes it stick: Adam sprawled flat on the grass with his medal, completely spent. Two people talk: the first person says \"I've never been so tired in my life\" and the second person answers \"But you did it! Here, drink this.\". Show the answer through action and objects, never as words: Nika kneels and holds out a bottle of water. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers on bibs, clocks, banners with writing, logos. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Sam looks exhausted. Zara is listening. Sam is the one saying \"I've never been so tired in my life\" to Zara.",
   "cast": [
-   "sam",
-   "zara"
+   "adam",
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2579,

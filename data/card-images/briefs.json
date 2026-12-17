@@ -33226,5 +33226,110 @@
    "sam",
    "adam"
   ]
+ },
+ "c_i_wish_there_were_more_cycle_lanes": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a cyclist squeezed between a big bus and parked cars on a busy road wishes there were proper bike lanes",
+  "moment": "On a busy city road with no bike lane: Sam on his bicycle with a helmet is squeezed in a narrow gap between a huge bus right beside him and a row of parked cars, wobbling with a frightened face and his elbows pulled in; far ahead on the next street a wide, calm bright-green bike lane full of relaxed cyclists",
+  "show": [
+   "Sam on a bicycle squeezed between a huge bus and parked cars, frightened",
+   "no bike lane on his road",
+   "a wide calm green bike lane with relaxed cyclists further ahead"
+  ],
+  "hook": "Sam squeezed by the bus while the safe green bike lane is just out of reach",
+  "avoid": [
+   "text",
+   "numbers",
+   "road signs with writing",
+   "logos on the bus"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_ive_never_been_so_tired_in_my_life": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "right after finishing a marathon a young man lies exhausted on the ground and his friend brings him water",
+  "moment": "Just past a marathon finish line with a ribbon of bunting and other runners coming in: Adam in running clothes with a runner's bib with no number and a finisher medal lies flat on his back on the grass, arms and legs spread out, red-faced and sweaty, eyes half closed; Nika kneels beside him laughing and holds out a bottle of water",
+  "show": [
+   "marathon finish area with bunting and runners",
+   "Adam flat on his back, exhausted, medal on his chest",
+   "Nika kneeling, holding out a water bottle"
+  ],
+  "hook": "Adam sprawled flat on the grass with his medal, completely spent",
+  "avoid": [
+   "text",
+   "numbers on bibs",
+   "clocks",
+   "banners with writing",
+   "logos"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "But you did it! Here, drink this.",
+  "reply_show": "Nika kneels and holds out a bottle of water",
+  "reply_tr": {
+   "nl": "Maar het is je gelukt! Hier, drink dit.",
+   "de": "Aber du hast es geschafft! Hier, trink das.",
+   "fr": "Mais tu l'as fait ! Tiens, bois ça.",
+   "es": "¡Pero lo lograste! Toma, bebe esto.",
+   "it": "Ma ce l'hai fatta! Tieni, bevi questo.",
+   "pt": "Mas você conseguiu! Toma, bebe isto.",
+   "tr": "Ama başardın! Al, şunu iç.",
+   "pl": "Ale dałeś radę! Masz, napij się.",
+   "uk": "Але ти зміг! Ось, випий.",
+   "ar": "لكنك فعلتها! تفضل، اشرب هذا.",
+   "fa": "ولی تونستی! بیا، اینو بخور.",
+   "hi": "पर तुमने कर दिखाया! लो, यह पी लो।",
+   "zh": "可你做到了！来，喝点水。",
+   "ja": "でもやりきったじゃん！はい、これ飲んで。",
+   "ko": "그래도 해냈잖아! 자, 이거 마셔."
+  }
+ },
+ "c_ill_try_to_wrap_this_up_before_lunch": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in a long morning meeting the presenter promises to finish before lunch while a hungry colleague looks at the lunch waiting outside",
+  "moment": "In an office meeting room with a glass wall: Sam stands at a screen showing a simple bar chart with no writing and gestures with a reassuring open hand; Adam at the table holds his rumbling stomach and glances through the glass wall at a colleague in the corridor carrying a tray of fresh sandwiches",
+  "show": [
+   "Sam at a screen with a simple chart, reassuring hand",
+   "Adam at the table holding his stomach",
+   "tray of fresh sandwiches passing in the corridor behind the glass wall"
+  ],
+  "hook": "the tray of sandwiches outside the glass wall that hungry Adam keeps looking at",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "writing on the screen",
+   "labels"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Great, I'm starving!",
+  "reply_show": "Adam holds his stomach and looks at the sandwiches",
+  "reply_tr": {
+   "nl": "Top, ik heb enorme honger!",
+   "de": "Super, ich verhungere!",
+   "fr": "Super, je meurs de faim !",
+   "es": "¡Genial, me muero de hambre!",
+   "it": "Ottimo, sto morendo di fame!",
+   "pt": "Ótimo, estou morrendo de fome!",
+   "tr": "Harika, açlıktan ölüyorum!",
+   "pl": "Super, umieram z głodu!",
+   "uk": "Чудово, я вмираю з голоду!",
+   "ar": "رائع، أنا أتضور جوعًا!",
+   "fa": "عالیه، دارم از گشنگی می‌میرم!",
+   "hi": "बढ़िया, मुझे बहुत भूख लगी है!",
+   "zh": "太好了，我快饿死了！",
+   "ja": "よかった、お腹ぺこぺこだよ！",
+   "ko": "좋아요, 배고파 죽겠어요!"
+  }
  }
 }
