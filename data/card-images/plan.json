@@ -65270,6 +65270,10 @@
    "total": 9,
    "note": "Sam hammers hurriedly at flat-pack cupboard with screws scattered, Leila calm on floor with tea and picture sheet; cupboard not clearly crooked"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling and is pointing towards Tony. Tony is listening. Sam is the one saying \"There's no point rushing this\" to Tony.",
   "cast": [
    "leila",
@@ -65277,11 +65281,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2550,
@@ -67734,6 +67734,10 @@
    "total": 10,
    "note": "Rosa holds forehead with dizzy swirls, doctor Leila in white coat puts blood pressure cuff on her arm"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Ryan looks unwell and pale and is coughing into a fist. A doctor looks worried and concerned. Ryan is the one saying \"I've been feeling dizzy lately\" to a doctor.",
   "cast": [
    "rosa",
@@ -67741,11 +67745,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2642,
@@ -70064,6 +70064,10 @@
    "total": 10,
    "note": "Laptop shows basket and card crossed out in red, Nika frustrated with card, Adam points to refresh button"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Luca is talking. Nora is listening. Luca is the one saying \"The payment hasn't gone through\" to Nora.",
   "cast": [
    "nika",
@@ -70071,11 +70075,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2736,
@@ -75196,15 +75196,26 @@
   "en": "How long have you been here?",
   "character": "tony",
   "file": "c_how_long_have_you_been_here.webp",
-  "prompt": "Card illustration for the phrase \"How long have you been here?\". Setting: in a cozy family living room. Tony is smiling. Zara looks thoughtful and unsure. Tony is the one saying \"How long have you been here?\" to Zara. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"How long have you been here?\". What a learner must understand from the picture alone: at a street party a woman chats with a new neighbour and asks how long he has lived there. The moment: At a neighbourhood street party with bunting and a long table of snacks: Leila, holding a plate, chats with Adam, who holds a small potted plant; behind Adam a house with a few unpacked moving boxes still stacked at the open door. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: street party with bunting and a snack table, Leila with a plate, chatting, Adam holding a small potted plant, moving boxes stacked at the open door of a house behind him. The detail that makes it stick: the moving boxes still stacked at the new neighbour's door. Two people talk: the first person says \"How long have you been here?\" and the second person answers \"Only a few weeks, I'm still unpacking!\". Show the answer through action and objects, never as words: Adam laughs and nods back at the moving boxes. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, signs with writing, writing on the boxes, banners with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHeAHdvA8E",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Street party with bunting, Leila with plate chats with Adam holding a plant who points back to moving boxes at his door"
+  },
   "situation": "Setting: in a cozy family living room. Tony is smiling. Zara looks thoughtful and unsure. Tony is the one saying \"How long have you been here?\" to Zara.",
   "cast": [
-   "tony",
-   "zara"
+   "leila",
+   "adam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2951,
@@ -75381,6 +75392,10 @@
    "total": 9,
    "note": "Sam kneels tying shoelace and waves, Leila and Nika jog ahead toward a bridge; Leila thumbs up but not clearly looking back"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is talking. Adam is listening. Rosa is the one saying \"Don't wait; I'll catch up\" to Adam.",
   "cast": [
    "sam",
@@ -75389,11 +75404,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2958,
@@ -75588,15 +75599,17 @@
   "en": "I'll meet you by the entrance",
   "character": "nika",
   "file": "c_ill_meet_you_by_the_entrance.webp",
-  "prompt": "Card illustration for the phrase \"I'll meet you by the entrance\": a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll meet you by the entrance\". What a learner must understand from the picture alone: two friends on the phone agree to meet at the big entrance of a museum, and one is already crossing the square toward it. The moment: On a city square in front of a grand museum with tall columns and a wide entrance with big doors: Nika stands by the entrance with her phone at her ear, pointing down at the spot where she stands; across the square Adam, also on the phone, hurries toward her and waves. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: grand museum with columns and a wide entrance, Nika on the phone by the entrance, pointing at her spot, Adam on the phone hurrying across the square, waving. The detail that makes it stick: the big museum entrance where Nika waits. Two people talk: the first person says \"I'll meet you by the entrance\" and the second person answers \"Great, I'm almost there!\". Show the answer through action and objects, never as words: Adam hurries across the square, waving. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, signs with writing, banners with writing, clocks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Timo is smiling. Leila is listening. Timo is the one saying \"I'll meet you by the entrance\" to Leila.",
   "cast": [
-   "timo",
-   "leila"
+   "nika",
+   "adam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2967,
@@ -75962,15 +75975,18 @@
   "en": "We're celebrating her birthday on Saturday",
   "character": "tony",
   "file": "c_were_celebrating_her_birthday_on_saturday.webp",
-  "prompt": "Card illustration for the phrase \"We're celebrating her birthday on Saturday\". Setting: in a cozy family living room. Sam is smiling and is with both arms raised. Omid is listening. Sam is the one saying \"We're celebrating her birthday on Saturday\" to Omid. A table and a cake clearly visible. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"We're celebrating her birthday on Saturday\". What a learner must understand from the picture alone: a mother secretly invites the grandmother by phone to her little daughter's birthday party, and the grandmother happily accepts. The moment: Split into two halves of one picture: on the left, in the family kitchen, Leila on the phone hides a wrapped present and a bunch of balloons behind her back while little Mia plays with blocks nearby, not noticing; on the right Grandma Rosa in her armchair at home, phone at her ear, claps her free hand to her cheek in delight. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Leila on the phone hiding a wrapped present and balloons behind her back, little Mia playing with blocks, not noticing, Rosa in her armchair on the phone, delighted. The detail that makes it stick: the present and balloons hidden behind Leila's back. Two people talk: the first person says \"We're celebrating her birthday on Saturday\" and the second person answers \"Wonderful, we'll be there!\". Show the answer through action and objects, never as words: Rosa on the phone puts her hand to her cheek in delight. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, candles with numbers, calendars, banners with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Sam is smiling and is with both arms raised. Omid is listening. Sam is the one saying \"We're celebrating her birthday on Saturday\" to Omid. A table and a cake clearly visible.",
   "cast": [
-   "sam",
-   "omid"
+   "leila",
+   "mia",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2983,
@@ -78892,6 +78908,10 @@
    "total": 10,
    "note": "Sam with suitcase and key card at reception, Adam points through glass door to breakfast buffet"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Marta is smiling. Tony looks thoughtful and unsure. Marta is the one saying \"Is breakfast included in the rate?\" to Tony.",
   "cast": [
    "sam",
@@ -78899,11 +78919,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3092,
@@ -79277,6 +79293,10 @@
    "total": 9,
    "note": "Omid with shoulder bag asks, airport staff in yellow vest points to baggage carousel; staff hair does not match Leila"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an airport terminal. Kim looks thoughtful and unsure and is with a hand on the chin. Sofia is smiling and is pointing. Kim is the one saying \"Where do I collect my luggage?\" to Sofia. A suitcase clearly visible.",
   "cast": [
    "omid",
@@ -79284,11 +79304,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3105,
@@ -90058,6 +90074,10 @@
    "total": 10,
    "note": "Yusuf with rake by overflowing green bin of autumn leaves, Omid over hedge points to green bins at the kerb"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Marta is talking. Eva looks thoughtful and unsure. Marta is the one saying \"Is garden waste collected this week or next?\" to Eva.",
   "cast": [
    "yusuf",
@@ -90065,11 +90085,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3575,
@@ -90105,15 +90121,17 @@
   "en": "The air quality alert went out again this morning",
   "character": "sara",
   "file": "c_the_air_quality_alert_went_out_again_this_morning.webp",
-  "prompt": "Card illustration for the phrase \"The air quality alert went out again this morning\". Setting: in a green park. Rona is smiling. Timo is listening. Rona is the one saying \"The air quality alert went out again this morning\" to Timo. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The air quality alert went out again this morning\". What a learner must understand from the picture alone: a mother sees a smog warning on her phone and tells her son, who is ready to play football outside, that they must stay in. The moment: At a living-room window: outside, a thick grey-brown smog hangs over the city roofs and the sun is only a pale disc; Leila holds up her phone showing a big orange warning triangle with a cloud symbol; Timo, in his football kit with a ball under his arm, looks from the phone to the grey window with a disappointed face. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: window with thick grey-brown smog over the city, pale sun disc, Leila holding a phone with an orange warning triangle and cloud symbol, Timo in football kit with a ball, disappointed. The detail that makes it stick: the city roofs disappearing in grey smog. Two people talk: the first person says \"The air quality alert went out again this morning\" and the second person answers \"So no football outside today?\". Show the answer through action and objects, never as words: Timo holds his ball and looks sadly at the grey window. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters on the phone, signs with writing, logos. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Rona is smiling. Timo is listening. Rona is the one saying \"The air quality alert went out again this morning\" to Timo.",
   "cast": [
-   "rona",
+   "leila",
    "timo"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3577,
@@ -90977,6 +90995,10 @@
    "total": 9,
    "note": "Adam brings takeaway boxes to table with half-eaten pasta, Leila with bag standing, Sam points at plate; hurry not strongly shown"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Omid is smiling and is running. A waiter is listening. Omid is the one saying \"Can we get this boxed to go? We're running late\" to a waiter.",
   "cast": [
    "leila",
@@ -90985,11 +91007,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3614,
@@ -91099,14 +91117,17 @@
   "en": "Could you hold it until Saturday afternoon?",
   "character": "nika",
   "file": "c_could_you_hold_it_until_saturday_afternoon.webp",
-  "prompt": "Card illustration for the phrase \"Could you hold it until Saturday afternoon?\". Setting: at a restaurant table. Eva is talking. A waiter looks thoughtful and unsure. Eva is the one saying \"Could you hold it until Saturday afternoon?\" to a waiter. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could you hold it until Saturday afternoon?\". What a learner must understand from the picture alone: at a bakery a woman asks the baker to keep a big cake aside for her until Saturday, and he puts it on the back shelf. The moment: In a bakery with bread and pastries in the glass counter: Leila points to a big strawberry cream cake in the window; Omid the baker in a white apron and baker's hat smiles, nods and lifts the cake to put it on a back shelf beside a small paper tag with no writing. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bakery counter with bread and pastries, Leila pointing at a big strawberry cream cake, Omid the baker lifting the cake onto a back shelf, small blank paper tag on the shelf. The detail that makes it stick: the cake set aside on the back shelf with a blank tag. Two people talk: the first person says \"Could you hold it until Saturday afternoon?\" and the second person answers \"Of course, I'll keep it in the back.\". Show the answer through action and objects, never as words: Omid lifts the cake onto the back shelf. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, writing on the tag, price tags, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Eva is talking. A waiter looks thoughtful and unsure. Eva is the one saying \"Could you hold it until Saturday afternoon?\" to a waiter.",
   "cast": [
-   "eva"
+   "leila",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3618,

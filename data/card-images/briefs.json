@@ -34261,5 +34261,219 @@
    "ja": "すぐそこのベルトですよ。",
    "ko": "바로 저기 벨트에서요."
   }
+ },
+ "c_the_air_quality_alert_went_out_again_this_morning": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a mother sees a smog warning on her phone and tells her son, who is ready to play football outside, that they must stay in",
+  "moment": "At a living-room window: outside, a thick grey-brown smog hangs over the city roofs and the sun is only a pale disc; Leila holds up her phone showing a big orange warning triangle with a cloud symbol; Timo, in his football kit with a ball under his arm, looks from the phone to the grey window with a disappointed face",
+  "show": [
+   "window with thick grey-brown smog over the city",
+   "pale sun disc",
+   "Leila holding a phone with an orange warning triangle and cloud symbol",
+   "Timo in football kit with a ball, disappointed"
+  ],
+  "hook": "the city roofs disappearing in grey smog",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters on the phone",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "So no football outside today?",
+  "reply_show": "Timo holds his ball and looks sadly at the grey window",
+  "reply_tr": {
+   "nl": "Dus vandaag geen voetbal buiten?",
+   "de": "Also heute kein Fußball draußen?",
+   "fr": "Alors pas de foot dehors aujourd'hui ?",
+   "es": "¿Entonces hoy no hay fútbol fuera?",
+   "it": "Quindi niente calcio fuori oggi?",
+   "pt": "Então nada de futebol lá fora hoje?",
+   "tr": "Yani bugün dışarıda futbol yok mu?",
+   "pl": "Czyli dziś bez piłki na dworze?",
+   "uk": "Тож сьогодні без футболу надворі?",
+   "ar": "إذن لا كرة قدم في الخارج اليوم؟",
+   "fa": "یعنی امروز فوتبال بیرون نداریم؟",
+   "hi": "तो आज बाहर फ़ुटबॉल नहीं?",
+   "zh": "那今天不能出去踢球了？",
+   "ja": "じゃあ今日は外でサッカーできないの？",
+   "ko": "그럼 오늘은 밖에서 축구 못 해?"
+  }
+ },
+ "c_ill_meet_you_by_the_entrance": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "two friends on the phone agree to meet at the big entrance of a museum, and one is already crossing the square toward it",
+  "moment": "On a city square in front of a grand museum with tall columns and a wide entrance with big doors: Nika stands by the entrance with her phone at her ear, pointing down at the spot where she stands; across the square Adam, also on the phone, hurries toward her and waves",
+  "show": [
+   "grand museum with columns and a wide entrance",
+   "Nika on the phone by the entrance, pointing at her spot",
+   "Adam on the phone hurrying across the square, waving"
+  ],
+  "hook": "the big museum entrance where Nika waits",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "banners with writing",
+   "clocks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Great, I'm almost there!",
+  "reply_show": "Adam hurries across the square, waving",
+  "reply_tr": {
+   "nl": "Top, ik ben er bijna!",
+   "de": "Super, ich bin fast da!",
+   "fr": "Super, j'arrive presque !",
+   "es": "¡Genial, ya casi llego!",
+   "it": "Ottimo, sono quasi arrivato!",
+   "pt": "Ótimo, estou quase chegando!",
+   "tr": "Harika, neredeyse geldim!",
+   "pl": "Super, już prawie jestem!",
+   "uk": "Чудово, я майже на місці!",
+   "ar": "رائع، أوشكت على الوصول!",
+   "fa": "عالیه، تقریباً رسیدم!",
+   "hi": "बढ़िया, मैं बस पहुँचने ही वाला हूँ!",
+   "zh": "太好了，我快到了！",
+   "ja": "了解、もうすぐ着くよ！",
+   "ko": "좋아, 거의 다 왔어!"
+  }
+ },
+ "c_how_long_have_you_been_here": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at a street party a woman chats with a new neighbour and asks how long he has lived there",
+  "moment": "At a neighbourhood street party with bunting and a long table of snacks: Leila, holding a plate, chats with Adam, who holds a small potted plant; behind Adam a house with a few unpacked moving boxes still stacked at the open door",
+  "show": [
+   "street party with bunting and a snack table",
+   "Leila with a plate, chatting",
+   "Adam holding a small potted plant",
+   "moving boxes stacked at the open door of a house behind him"
+  ],
+  "hook": "the moving boxes still stacked at the new neighbour's door",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "writing on the boxes",
+   "banners with writing"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Only a few weeks, I'm still unpacking!",
+  "reply_show": "Adam laughs and nods back at the moving boxes",
+  "reply_tr": {
+   "nl": "Pas een paar weken, ik ben nog aan het uitpakken!",
+   "de": "Erst ein paar Wochen, ich packe noch aus!",
+   "fr": "Seulement quelques semaines, je suis encore en train de déballer !",
+   "es": "Solo unas semanas, ¡todavía estoy desempacando!",
+   "it": "Solo qualche settimana, sto ancora disfacendo gli scatoloni!",
+   "pt": "Só algumas semanas, ainda estou desempacotando!",
+   "tr": "Sadece birkaç hafta, hâlâ eşyaları açıyorum!",
+   "pl": "Dopiero kilka tygodni, wciąż się rozpakowuję!",
+   "uk": "Лише кілька тижнів, я ще розпаковуюся!",
+   "ar": "بضعة أسابيع فقط، ما زلت أفرغ الصناديق!",
+   "fa": "فقط چند هفته، هنوز دارم وسایل رو باز می‌کنم!",
+   "hi": "बस कुछ हफ़्ते, अभी सामान खोल रहा हूँ!",
+   "zh": "才几个星期，我还在拆箱子呢！",
+   "ja": "まだ数週間です、荷ほどき中なんですよ！",
+   "ko": "몇 주밖에 안 됐어요, 아직 짐 푸는 중이에요!"
+  }
+ },
+ "c_were_celebrating_her_birthday_on_saturday": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a mother secretly invites the grandmother by phone to her little daughter's birthday party, and the grandmother happily accepts",
+  "moment": "Split into two halves of one picture: on the left, in the family kitchen, Leila on the phone hides a wrapped present and a bunch of balloons behind her back while little Mia plays with blocks nearby, not noticing; on the right Grandma Rosa in her armchair at home, phone at her ear, claps her free hand to her cheek in delight",
+  "show": [
+   "Leila on the phone hiding a wrapped present and balloons behind her back",
+   "little Mia playing with blocks, not noticing",
+   "Rosa in her armchair on the phone, delighted"
+  ],
+  "hook": "the present and balloons hidden behind Leila's back",
+  "avoid": [
+   "text",
+   "numbers",
+   "candles with numbers",
+   "calendars",
+   "banners with writing"
+  ],
+  "cast": [
+   "leila",
+   "mia",
+   "rosa"
+  ],
+  "reply": "Wonderful, we'll be there!",
+  "reply_show": "Rosa on the phone puts her hand to her cheek in delight",
+  "reply_tr": {
+   "nl": "Heerlijk, we komen!",
+   "de": "Wunderbar, wir kommen!",
+   "fr": "Merveilleux, nous serons là !",
+   "es": "¡Qué bien, allí estaremos!",
+   "it": "Meraviglioso, ci saremo!",
+   "pt": "Que maravilha, estaremos lá!",
+   "tr": "Harika, geleceğiz!",
+   "pl": "Cudownie, będziemy!",
+   "uk": "Чудово, ми будемо!",
+   "ar": "رائع، سنكون هناك!",
+   "fa": "چه عالی، حتماً میایم!",
+   "hi": "बहुत बढ़िया, हम ज़रूर आएँगे!",
+   "zh": "太好了，我们一定到！",
+   "ja": "すてき、必ず行くわ！",
+   "ko": "좋아라, 우리 꼭 갈게!"
+  }
+ },
+ "c_could_you_hold_it_until_saturday_afternoon": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a bakery a woman asks the baker to keep a big cake aside for her until Saturday, and he puts it on the back shelf",
+  "moment": "In a bakery with bread and pastries in the glass counter: Leila points to a big strawberry cream cake in the window; Omid the baker in a white apron and baker's hat smiles, nods and lifts the cake to put it on a back shelf beside a small paper tag with no writing",
+  "show": [
+   "bakery counter with bread and pastries",
+   "Leila pointing at a big strawberry cream cake",
+   "Omid the baker lifting the cake onto a back shelf",
+   "small blank paper tag on the shelf"
+  ],
+  "hook": "the cake set aside on the back shelf with a blank tag",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on the tag",
+   "price tags",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "reply": "Of course, I'll keep it in the back.",
+  "reply_show": "Omid lifts the cake onto the back shelf",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik zet hem achter.",
+   "de": "Natürlich, ich stelle sie nach hinten.",
+   "fr": "Bien sûr, je le mets de côté à l'arrière.",
+   "es": "Claro, se la guardo atrás.",
+   "it": "Certo, la tengo sul retro.",
+   "pt": "Claro, vou guardar lá atrás.",
+   "tr": "Tabii, arkada saklarım.",
+   "pl": "Oczywiście, odłożę go na zaplecze.",
+   "uk": "Звісно, відкладу його в підсобку.",
+   "ar": "بالطبع، سأحتفظ بها في الخلف.",
+   "fa": "حتماً، پشت نگهش می‌دارم.",
+   "hi": "ज़रूर, मैं इसे पीछे रख देता हूँ।",
+   "zh": "当然，我放到后面给您留着。",
+   "ja": "もちろん、奥に取っておきますね。",
+   "ko": "물론이죠, 뒤에 보관해 둘게요."
+  }
  }
 }
