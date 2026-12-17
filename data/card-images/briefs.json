@@ -32731,5 +32731,156 @@
    "ja": "月三十ユーロです。",
    "ko": "한 달에 30유로예요."
   }
+ },
+ "c_is_there_a_night_bus_after_midnight": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "two friends at a bus stop late at night wonder if any bus still runs after midnight, and one is coming",
+  "moment": "At a lonely bus stop on a dark street under a full moon and stars, with the shops closed: Nika hugs herself against the cold and looks worriedly down the empty road; Adam beside her points with relief at a bus with glowing windows just coming round the corner",
+  "show": [
+   "bus stop shelter on a dark empty street",
+   "full moon and stars",
+   "Nika hugging herself, worried",
+   "Adam pointing at a bus with glowing windows coming round the corner"
+  ],
+  "hook": "the lit night bus appearing on the dark empty street",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "timetables",
+   "signs with writing"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Yes, here it comes!",
+  "reply_show": "Adam points with relief at the bus coming round the corner",
+  "reply_tr": {
+   "nl": "Ja, daar komt hij!",
+   "de": "Ja, da kommt er!",
+   "fr": "Oui, le voilà !",
+   "es": "¡Sí, ahí viene!",
+   "it": "Sì, eccolo che arriva!",
+   "pt": "Sim, lá vem ele!",
+   "tr": "Evet, işte geliyor!",
+   "pl": "Tak, o, jedzie!",
+   "uk": "Так, ось він їде!",
+   "ar": "نعم، ها هو قادم!",
+   "fa": "آره، داره میاد!",
+   "hi": "हाँ, वह आ रही है!",
+   "zh": "有，来了！",
+   "ja": "うん、来たよ！",
+   "ko": "응, 저기 온다!"
+  }
+ },
+ "c_could_you_recommend_somewhere_local_to_eat": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a tourist asks a café owner where to find a good local place to eat, and she points him to one",
+  "moment": "In a narrow old street: Sam, as a tourist with a backpack and an open folded map, asks with a hungry hand on his stomach; Zara (a grown-up woman as tall as Sam) stands in her café doorway and points down the street to a small family restaurant with checked tablecloths on outdoor tables and a big steaming pot in the window",
+  "show": [
+   "Sam with a backpack and open map, hand on his stomach",
+   "Zara in a café doorway pointing",
+   "small restaurant with checked tablecloths and a steaming pot down the street"
+  ],
+  "hook": "the cosy little restaurant with the steaming pot that Zara points to",
+  "avoid": [
+   "text",
+   "numbers",
+   "menus with writing",
+   "signs with writing",
+   "writing on the map"
+  ],
+  "cast": [
+   "sam",
+   "zara"
+  ],
+  "reply": "Try the little place on the corner!",
+  "reply_show": "Zara points down the street to the small restaurant",
+  "reply_tr": {
+   "nl": "Probeer dat tentje op de hoek!",
+   "de": "Probier das kleine Lokal an der Ecke!",
+   "fr": "Essayez le petit resto du coin !",
+   "es": "¡Pruebe el sitio pequeño de la esquina!",
+   "it": "Provi il localino all'angolo!",
+   "pt": "Experimente o lugarzinho da esquina!",
+   "tr": "Köşedeki küçük yeri deneyin!",
+   "pl": "Proszę spróbować tej małej knajpki na rogu!",
+   "uk": "Спробуйте маленький заклад на розі!",
+   "ar": "جرّب المطعم الصغير عند الزاوية!",
+   "fa": "اون جای کوچیک سر نبش رو امتحان کن!",
+   "hi": "नुक्कड़ वाली छोटी जगह आज़माइए!",
+   "zh": "试试拐角那家小店吧！",
+   "ja": "角の小さなお店がおすすめよ！",
+   "ko": "모퉁이에 있는 작은 식당 가 보세요!"
+  }
+ },
+ "c_the_views_were_even_better_than_in_the_photos": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "at a mountain viewpoint a woman compares a small brochure photo with the real view, which is far more beautiful",
+  "moment": "At a mountain viewpoint with a wooden railing: Leila holds up a small faded brochure photo of the mountains next to the real view behind it, an enormous sunny valley with snowy peaks, a lake and a waterfall; her eyes and mouth are wide with wonder; Sam beside her spreads his arms wide toward the view",
+  "show": [
+   "small faded brochure photo of mountains held up",
+   "huge real view with snowy peaks, a lake and a waterfall",
+   "Leila amazed",
+   "Sam spreading his arms toward the view"
+  ],
+  "hook": "the small dull photo held up against the huge bright real view",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on the brochure",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "It's absolutely stunning!",
+  "reply_show": "Sam spreads his arms wide toward the view",
+  "reply_tr": {
+   "nl": "Het is echt prachtig!",
+   "de": "Es ist absolut atemberaubend!",
+   "fr": "C'est absolument magnifique !",
+   "es": "¡Es absolutamente impresionante!",
+   "it": "È assolutamente spettacolare!",
+   "pt": "É absolutamente deslumbrante!",
+   "tr": "Kesinlikle büyüleyici!",
+   "pl": "To jest absolutnie zachwycające!",
+   "uk": "Це просто приголомшливо!",
+   "ar": "إنه مذهل حقًا!",
+   "fa": "واقعاً محشره!",
+   "hi": "यह सचमुच बेहद शानदार है!",
+   "zh": "真是太美了！",
+   "ja": "本当に息をのむほどだね！",
+   "ko": "정말 끝내준다!"
+  }
+ },
+ "c_the_flight_was_delayed_due_to_fog": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at the airport passengers wait because thick fog has delayed their flight",
+  "moment": "At a big airport window: outside, thick white fog hides almost everything and the plane at the gate is only a faint grey shape; Omid and Zara (a grown-up woman as tall as Omid) sit on their suitcases in front of the window, chins in hands, looking out at the fog with tired, bored faces",
+  "show": [
+   "big airport window",
+   "thick white fog outside",
+   "plane at the gate barely visible in the fog",
+   "Omid and Zara sitting on suitcases, bored and tired"
+  ],
+  "hook": "the plane almost swallowed by the white fog",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "departure boards",
+   "signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ]
  }
 }

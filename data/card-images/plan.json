@@ -69848,6 +69848,10 @@
    "total": 10,
    "note": "Sam with towel and wallet at gym desk, Adam slides card, treadmills and dumbbells behind"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Sam is smiling. Luca looks thoughtful and unsure. Sam is the one saying \"What's the monthly fee?\" to Luca.",
   "cast": [
    "sam",
@@ -69855,11 +69859,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2738,
@@ -71167,17 +71167,17 @@
    "total": 10,
    "note": "Nika shocked under empty rack, hooded figure leaves with yellow bag through train door"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Tony is smiling. Eva is listening. Tony is the one saying \"My bag was stolen on the train\" to Eva. A bag clearly visible.",
   "cast": [
    "nika"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2795,
@@ -72373,6 +72373,10 @@
    "total": 10,
    "note": "Nika in gown throws cap with diploma, Rosa claps before columned university"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Leila is listening. Tony is the one saying \"She's just finished her degree\" to Leila.",
   "cast": [
    "nika",
@@ -72380,11 +72384,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2846,
@@ -73211,6 +73211,10 @@
    "total": 9,
    "note": "blue car in front of garage with Omids car inside, Omid gestures, Sam runs out with keys; blocking implied"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a city street. Kim is talking. Luca looks thoughtful and unsure. Kim is the one saying \"Could you possibly move your car a little?\" to Luca. A car clearly visible.",
   "cast": [
    "omid",
@@ -73218,11 +73222,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2881,
@@ -73544,6 +73544,10 @@
    "total": 10,
    "note": "anxious Ryan hands cracked phone, Adam with magnifier holds up one finger, tools on counter"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Yusuf looks thoughtful and unsure. Zara is the one saying \"How long will the repair take?\" to Yusuf.",
   "cast": [
    "ryan",
@@ -73551,11 +73555,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2895,
@@ -73843,6 +73843,10 @@
    "total": 9,
    "note": "Omid holds head on dark street, Nika points at glowing green cross; small headache bolt"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Yusuf is smiling. A doctor looks thoughtful and unsure. Yusuf is the one saying \"Is there a pharmacy nearby that's still open?\" to a doctor.",
   "cast": [
    "omid",
@@ -73850,11 +73854,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2907,
@@ -74094,6 +74094,10 @@
    "total": 10,
    "note": "Leila points at teddy on toy shop counter, Adam holds two paper rolls and red ribbon"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Sam is smiling and is holding a gift. Rosa looks thoughtful and unsure. Sam is the one saying \"Do you gift-wrap?\" to Rosa.",
   "cast": [
    "leila",
@@ -74101,11 +74105,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2917,
@@ -74219,6 +74219,10 @@
    "total": 8,
    "note": "Leila with shoes and parcel at counter, Adam pats scale; shoes not clearly too big, small sparkle marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca is smiling. Sam is listening. Luca is the one saying \"I need to return this parcel\" to Sam.",
   "cast": [
    "leila",
@@ -74226,11 +74230,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2922,
@@ -78057,15 +78057,17 @@
   "en": "Could you recommend somewhere local to eat?",
   "character": "tony",
   "file": "c_could_you_recommend_somewhere_local_to_eat.webp",
-  "prompt": "Card illustration for the phrase \"Could you recommend somewhere local to eat?\". Setting: on a train station platform. Tony is eating. Sofia looks thoughtful and unsure. Tony is the one saying \"Could you recommend somewhere local to eat?\" to Sofia. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could you recommend somewhere local to eat?\". What a learner must understand from the picture alone: a tourist asks a café owner where to find a good local place to eat, and she points him to one. The moment: In a narrow old street: Sam, as a tourist with a backpack and an open folded map, asks with a hungry hand on his stomach; Zara (a grown-up woman as tall as Sam) stands in her café doorway and points down the street to a small family restaurant with checked tablecloths on outdoor tables and a big steaming pot in the window. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Sam with a backpack and open map, hand on his stomach, Zara in a café doorway pointing, small restaurant with checked tablecloths and a steaming pot down the street. The detail that makes it stick: the cosy little restaurant with the steaming pot that Zara points to. Two people talk: the first person says \"Could you recommend somewhere local to eat?\" and the second person answers \"Try the little place on the corner!\". Show the answer through action and objects, never as words: Zara points down the street to the small restaurant. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, menus with writing, signs with writing, writing on the map. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Tony is eating. Sofia looks thoughtful and unsure. Tony is the one saying \"Could you recommend somewhere local to eat?\" to Sofia.",
   "cast": [
-   "tony",
-   "sofia"
+   "sam",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3077,
@@ -78443,15 +78445,17 @@
   "en": "Is there a night bus after midnight?",
   "character": "omid",
   "file": "c_is_there_a_night_bus_after_midnight.webp",
-  "prompt": "Card illustration for the phrase \"Is there a night bus after midnight?\". Setting: on a city street, at night. Sara is talking. Eva looks thoughtful and unsure. Sara is the one saying \"Is there a night bus after midnight?\" to Eva. A bus clearly visible. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Is there a night bus after midnight?\". What a learner must understand from the picture alone: two friends at a bus stop late at night wonder if any bus still runs after midnight, and one is coming. The moment: At a lonely bus stop on a dark street under a full moon and stars, with the shops closed: Nika hugs herself against the cold and looks worriedly down the empty road; Adam beside her points with relief at a bus with glowing windows just coming round the corner. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bus stop shelter on a dark empty street, full moon and stars, Nika hugging herself, worried, Adam pointing at a bus with glowing windows coming round the corner. The detail that makes it stick: the lit night bus appearing on the dark empty street. Two people talk: the first person says \"Is there a night bus after midnight?\" and the second person answers \"Yes, here it comes!\". Show the answer through action and objects, never as words: Adam points with relief at the bus coming round the corner. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, clocks, timetables, signs with writing. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a city street, at night. Sara is talking. Eva looks thoughtful and unsure. Sara is the one saying \"Is there a night bus after midnight?\" to Eva. A bus clearly visible.",
   "cast": [
-   "sara",
-   "eva"
+   "nika",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3093,
@@ -78618,15 +78622,17 @@
   "en": "The flight was delayed due to fog",
   "character": "omid",
   "file": "c_the_flight_was_delayed_due_to_fog.webp",
-  "prompt": "Card illustration for the phrase \"The flight was delayed due to fog\". Setting: in an airport terminal. Marta is talking. Tony is listening. Marta is the one saying \"The flight was delayed due to fog\" to Tony. A plane clearly visible. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The flight was delayed due to fog\". What a learner must understand from the picture alone: at the airport passengers wait because thick fog has delayed their flight. The moment: At a big airport window: outside, thick white fog hides almost everything and the plane at the gate is only a faint grey shape; Omid and Zara (a grown-up woman as tall as Omid) sit on their suitcases in front of the window, chins in hands, looking out at the fog with tired, bored faces. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: big airport window, thick white fog outside, plane at the gate barely visible in the fog, Omid and Zara sitting on suitcases, bored and tired. The detail that makes it stick: the plane almost swallowed by the white fog. Do not show: text, numbers, clocks, departure boards, signs with writing. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an airport terminal. Marta is talking. Tony is listening. Marta is the one saying \"The flight was delayed due to fog\" to Tony. A plane clearly visible.",
   "cast": [
-   "marta",
-   "tony"
+   "omid",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3100,
@@ -78663,15 +78669,17 @@
   "en": "The views were even better than in the photos",
   "character": "sofia",
   "file": "c_the_views_were_even_better_than_in_the_photos.webp",
-  "prompt": "Card illustration for the phrase \"The views were even better than in the photos\". Setting: on a train station platform. Tony is smiling. Omid is listening. Tony is the one saying \"The views were even better than in the photos\" to Omid. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The views were even better than in the photos\". What a learner must understand from the picture alone: at a mountain viewpoint a woman compares a small brochure photo with the real view, which is far more beautiful. The moment: At a mountain viewpoint with a wooden railing: Leila holds up a small faded brochure photo of the mountains next to the real view behind it, an enormous sunny valley with snowy peaks, a lake and a waterfall; her eyes and mouth are wide with wonder; Sam beside her spreads his arms wide toward the view. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small faded brochure photo of mountains held up, huge real view with snowy peaks, a lake and a waterfall, Leila amazed, Sam spreading his arms toward the view. The detail that makes it stick: the small dull photo held up against the huge bright real view. Two people talk: the first person says \"The views were even better than in the photos\" and the second person answers \"It's absolutely stunning!\". Show the answer through action and objects, never as words: Sam spreads his arms wide toward the view. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, writing on the brochure, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Tony is smiling. Omid is listening. Tony is the one saying \"The views were even better than in the photos\" to Omid.",
   "cast": [
-   "tony",
-   "omid"
+   "leila",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3102,
