@@ -58436,17 +58436,17 @@
    "total": 10,
    "note": "Adam head in hands over textbook at night, thought cloud of young Adam playing guitar on campus while students carry books"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a classroom. Eva is smiling. A teacher is listening. Eva is the one saying \"I wish I had studied harder at university.\" to a teacher.",
   "cast": [
    "adam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2286,
@@ -58531,6 +58531,10 @@
    "total": 9,
    "note": "Leila fans two tickets, Sam thumbs up, suitcase by door, Rosa claps; tickets a bit small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is talking. Marta is listening. Eva is the one saying \"We've already booked the tickets.\" to Marta. A table and a ticket clearly visible.",
   "cast": [
    "leila",
@@ -58539,11 +58543,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2289,
@@ -58659,6 +58659,10 @@
    "total": 9,
    "note": "Omid in long traffic jam on phone with doubtful hand; Zara at cinema with popcorn on phone; only one popcorn box"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara looks thoughtful and unsure and is with a hand on the chin. Timo is listening. Zara is the one saying \"I am not sure if I can make it on time.\" to Timo.",
   "cast": [
    "omid",
@@ -58666,11 +58670,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2294,
@@ -59110,6 +59110,10 @@
    "total": 9,
    "note": "Leila points to grand town hall with clock tower and flags, Sam holds folder thinking; Sam not looking at tower"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Zara is talking. Sofia is listening. Zara is the one saying \"The appointment is at the town hall\" to Sofia.",
   "cast": [
    "sam",
@@ -59117,11 +59121,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2313,
@@ -59455,15 +59455,29 @@
   "en": "It's worth making a reservation",
   "character": "nika",
   "file": "c_its_worth_making_a_reservation.webp",
-  "prompt": "Card illustration for the phrase \"It's worth making a reservation\": a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"It's worth making a reservation\". What a learner must understand from the picture alone: at a full restaurant a couple without a reservation is turned away, while the couple who booked walks straight to their table. The moment: At the entrance of a busy, completely full restaurant with every table taken: Adam the waiter shakes his head and spreads his hands apologetically at Grandpa Yusuf and Grandma Rosa, who look disappointed; right beside them Sam and Leila are being led happily to the only empty table, which has a small reserved card with no writing and two candles. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: full restaurant, every table taken, Adam the waiter apologising to disappointed Yusuf and Rosa, Sam and Leila led to the one empty table with a reserved card and candles. The detail that makes it stick: the one empty table waiting for the couple who booked, while the others are turned away. Two people talk: the first person says \"It's worth making a reservation\" and the second person answers \"Next time we'll book ahead!\". Show the answer through action and objects, never as words: Grandpa Yusuf and Grandma Rosa look at the empty reserved table with regret. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, writing on the reserved card, menus with writing, signs with writing. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHd-Ez2CTs",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 9,
+   "note": "Brief rewritten after two tries drew Zara as a child; now Adam turns away disappointed Yusuf and Rosa while Sam and Leila go to the empty candle table"
+  },
   "situation": "Setting: in a cozy family living room. Zara is smiling. Timo is listening. Zara is the one saying \"It's worth making a reservation\" to Timo.",
   "cast": [
-   "zara",
-   "timo"
+   "adam",
+   "yusuf",
+   "rosa",
+   "sam",
+   "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2328,
@@ -59984,15 +59998,17 @@
   "en": "Take care on the way home",
   "character": "coco",
   "file": "c_take_care_on_the_way_home.webp",
-  "prompt": "Card illustration for the phrase \"Take care on the way home\": a cheeky green parrot with a red tail, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Leave empty space above its head for a thought bubble that the game adds. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Take care on the way home\". What a learner must understand from the picture alone: a grandmother at her door at night tells her son to be careful on the way home in the rain, and he waves back. The moment: At night at the lit front door of the grandparents' house, rain falling: Grandma Rosa in the doorway holds out an umbrella to Sam with a caring, slightly worried face; Sam on the wet path, car keys in his hand, takes the umbrella and raises his other hand to reassure her; the dark wet street with a street lamp behind him. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: lit doorway at night with rain, Rosa holding out an umbrella, caring, Sam with car keys taking the umbrella, hand raised, dark wet street with a street lamp. The detail that makes it stick: the umbrella Rosa hands out into the rainy dark night. Two people talk: the first person says \"Take care on the way home\" and the second person answers \"Don't worry, Mum, I'll text you when I'm home.\". Show the answer through action and objects, never as words: Sam raises his hand to reassure her. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, signs with writing. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Mia is talking. Yusuf is listening. Mia is the one saying \"Take care on the way home\" to Yusuf.",
   "cast": [
-   "mia",
-   "yusuf"
+   "rosa",
+   "sam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2350,
@@ -60936,15 +60952,17 @@
   "en": "This one is far more reliable than the old model",
   "character": "nika",
   "file": "c_this_one_is_far_more_reliable_than_the_old_model.webp",
-  "prompt": "Card illustration for the phrase \"This one is far more reliable than the old model\". Setting: in a cozy family living room. Leila is pointing towards Adam. Adam is listening. Leila is the one saying \"This one is far more reliable than the old model\" to Adam. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"This one is far more reliable than the old model\". What a learner must understand from the picture alone: in a shop a man with an old broken laptop is shown a new laptop that works much more reliably. The moment: In an electronics shop: Sam holds his old thick laptop with a cracked screen, a wisp of smoke rising from it and a cable taped together; Adam the shop clerk proudly presents a slim new laptop on the counter, open and glowing, with a big green check mark shape on its screen. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Sam holding an old thick cracked laptop with a wisp of smoke and taped cable, Adam presenting a slim new glowing laptop with a green check mark on screen, shop counter. The detail that makes it stick: the smoking old laptop next to the glowing new one. Do not show: text, numbers, logos, price tags, writing on screens. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Leila is pointing towards Adam. Adam is listening. Leila is the one saying \"This one is far more reliable than the old model\" to Adam.",
   "cast": [
-   "leila",
+   "sam",
    "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2390,
@@ -61513,15 +61531,17 @@
   "en": "Have you seen the latest episode?",
   "character": "yusuf",
   "file": "c_have_you_seen_the_latest_episode.webp",
-  "prompt": "Card illustration for the question \"Have you seen the latest episode?\": a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Have you seen the latest episode?\". What a learner must understand from the picture alone: a young man excitedly asks his friend about the newest episode of a series, and she covers her ears so he does not spoil it. The moment: In a student café: Adam leans forward, eyes wide with excitement, holding up his tablet showing a dramatic paused scene of a dragon over a castle; Nika across the table squeezes her eyes shut and presses her hands over her ears, shaking her head. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Adam excited, holding up a tablet with a dramatic dragon scene, Nika with eyes shut and hands over her ears, café table with two coffees. The detail that makes it stick: Nika covering her ears against spoilers. Two people talk: the first person says \"Have you seen the latest episode?\" and the second person answers \"Not yet, no spoilers please!\". Show the answer through action and objects, never as words: Nika covers her ears and shuts her eyes. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, logos, writing on the screen, signs with writing. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Tony is smiling. Leila looks thoughtful and unsure. Tony is the one saying \"Have you seen the latest episode?\" to Leila.",
   "cast": [
-   "tony",
-   "leila"
+   "adam",
+   "nika"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2415,
@@ -62975,15 +62995,17 @@
   "en": "Don't wait up for me",
   "character": "nika",
   "file": "c_dont_wait_up_for_me.webp",
-  "prompt": "Card illustration for the phrase \"Don't wait up for me\". Setting: in a cozy family living room. Timo is smiling. Rosa is listening. Timo is the one saying \"Don't wait up for me\" to Rosa. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Don't wait up for me\". What a learner must understand from the picture alone: a woman leaving for a late evening out tells her husband not to stay awake for her, and he yawns and agrees. The moment: In the evening hallway of the family home, dark night outside the window: Leila in a nice coat and earrings, with a small party bag, waves goodbye at the open front door; Sam in pyjamas and slippers, with a mug of tea, yawns widely and nods, the dark staircase up to the bedroom behind him. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Leila dressed up to go out, at the open door at night, Sam in pyjamas and slippers with a tea mug, yawning, staircase to the bedroom behind Sam, dark night outside. The detail that makes it stick: Sam already yawning in pyjamas while Leila heads out dressed up. Two people talk: the first person says \"Don't wait up for me\" and the second person answers \"OK, have fun, I'm off to bed.\". Show the answer through action and objects, never as words: Sam in pyjamas yawns and nods. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, clocks, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Timo is smiling. Rosa is listening. Timo is the one saying \"Don't wait up for me\" to Rosa.",
   "cast": [
-   "timo",
-   "rosa"
+   "leila",
+   "sam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2467,
@@ -78130,6 +78152,10 @@
    "total": 10,
    "note": "Sam with backpack and map, Zara points down old street to restaurant with checked tablecloths"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Tony is eating. Sofia looks thoughtful and unsure. Tony is the one saying \"Could you recommend somewhere local to eat?\" to Sofia.",
   "cast": [
    "sam",
@@ -78137,11 +78163,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3077,
@@ -78531,6 +78553,10 @@
    "total": 10,
    "note": "cold Nika at night bus stop with moon, Adam points at lit bus arriving"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a city street, at night. Sara is talking. Eva looks thoughtful and unsure. Sara is the one saying \"Is there a night bus after midnight?\" to Eva. A bus clearly visible.",
   "cast": [
    "nika",
@@ -78538,11 +78564,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3093,
@@ -78721,6 +78743,10 @@
    "total": 9,
    "note": "Omid and Zara bored on suitcases, faint plane in white fog; Zara looks a bit young"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an airport terminal. Marta is talking. Tony is listening. Marta is the one saying \"The flight was delayed due to fog\" to Tony. A plane clearly visible.",
   "cast": [
    "omid",
@@ -78728,11 +78754,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3100,
@@ -78781,6 +78803,10 @@
    "total": 10,
    "note": "Leila holds small photo against huge mountain view with lake and waterfall, Sam spreads arms"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Tony is smiling. Omid is listening. Tony is the one saying \"The views were even better than in the photos\" to Omid.",
   "cast": [
    "leila",
@@ -78788,11 +78814,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3102,

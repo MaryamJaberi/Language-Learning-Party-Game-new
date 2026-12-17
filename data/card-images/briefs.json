@@ -33033,5 +33033,198 @@
    "ja": "あ、塔のある大きな建物？",
    "ko": "아, 탑 있는 저 큰 건물?"
   }
+ },
+ "c_take_care_on_the_way_home": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a grandmother at her door at night tells her son to be careful on the way home in the rain, and he waves back",
+  "moment": "At night at the lit front door of the grandparents' house, rain falling: Grandma Rosa in the doorway holds out an umbrella to Sam with a caring, slightly worried face; Sam on the wet path, car keys in his hand, takes the umbrella and raises his other hand to reassure her; the dark wet street with a street lamp behind him",
+  "show": [
+   "lit doorway at night with rain",
+   "Rosa holding out an umbrella, caring",
+   "Sam with car keys taking the umbrella, hand raised",
+   "dark wet street with a street lamp"
+  ],
+  "hook": "the umbrella Rosa hands out into the rainy dark night",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "rosa",
+   "sam"
+  ],
+  "reply": "Don't worry, Mum, I'll text you when I'm home.",
+  "reply_show": "Sam raises his hand to reassure her",
+  "reply_tr": {
+   "nl": "Maak je geen zorgen, mam, ik app je als ik thuis ben.",
+   "de": "Keine Sorge, Mama, ich schreib dir, wenn ich zu Hause bin.",
+   "fr": "Ne t'inquiète pas, maman, je t'envoie un message quand je suis rentré.",
+   "es": "No te preocupes, mamá, te escribo cuando llegue a casa.",
+   "it": "Non preoccuparti, mamma, ti scrivo quando sono a casa.",
+   "pt": "Não se preocupe, mãe, eu te mando mensagem quando chegar em casa.",
+   "tr": "Merak etme anne, eve varınca sana mesaj atarım.",
+   "pl": "Nie martw się, mamo, napiszę, jak będę w domu.",
+   "uk": "Не хвилюйся, мамо, напишу, коли буду вдома.",
+   "ar": "لا تقلقي يا أمي، سأراسلك عندما أصل إلى البيت.",
+   "fa": "نگران نباش مامان، رسیدم خونه پیام می‌دم.",
+   "hi": "चिंता मत करो माँ, घर पहुँचकर मैसेज कर दूँगा।",
+   "zh": "别担心，妈，到家了我给你发消息。",
+   "ja": "心配しないで、母さん。家に着いたらメッセージするよ。",
+   "ko": "걱정 마세요, 엄마. 집에 도착하면 문자할게요."
+  }
+ },
+ "c_dont_wait_up_for_me": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a woman leaving for a late evening out tells her husband not to stay awake for her, and he yawns and agrees",
+  "moment": "In the evening hallway of the family home, dark night outside the window: Leila in a nice coat and earrings, with a small party bag, waves goodbye at the open front door; Sam in pyjamas and slippers, with a mug of tea, yawns widely and nods, the dark staircase up to the bedroom behind him",
+  "show": [
+   "Leila dressed up to go out, at the open door at night",
+   "Sam in pyjamas and slippers with a tea mug, yawning",
+   "staircase to the bedroom behind Sam",
+   "dark night outside"
+  ],
+  "hook": "Sam already yawning in pyjamas while Leila heads out dressed up",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "OK, have fun, I'm off to bed.",
+  "reply_show": "Sam in pyjamas yawns and nods",
+  "reply_tr": {
+   "nl": "Oké, veel plezier, ik ga naar bed.",
+   "de": "Okay, viel Spaß, ich geh ins Bett.",
+   "fr": "D'accord, amuse-toi bien, je vais me coucher.",
+   "es": "Vale, pásalo bien, yo me voy a la cama.",
+   "it": "Ok, divertiti, io vado a letto.",
+   "pt": "Tá bom, divirta-se, eu vou dormir.",
+   "tr": "Tamam, iyi eğlenceler, ben yatıyorum.",
+   "pl": "Dobra, baw się dobrze, idę spać.",
+   "uk": "Добре, гарно відпочинь, я йду спати.",
+   "ar": "حسنًا، استمتعي، سأذهب إلى النوم.",
+   "fa": "باشه، خوش بگذره، من می‌رم بخوابم.",
+   "hi": "ठीक है, मज़े करो, मैं सोने जा रहा हूँ।",
+   "zh": "好，玩得开心，我去睡了。",
+   "ja": "うん、楽しんでね。もう寝るよ。",
+   "ko": "알았어, 재밌게 놀아. 난 자러 갈게."
+  }
+ },
+ "c_its_worth_making_a_reservation": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at a full restaurant a couple without a reservation is turned away, while the couple who booked walks straight to their table",
+  "moment": "At the entrance of a busy, completely full restaurant with every table taken: Adam the waiter shakes his head and spreads his hands apologetically at Grandpa Yusuf and Grandma Rosa, who look disappointed; right beside them Sam and Leila are being led happily to the only empty table, which has a small reserved card with no writing and two candles",
+  "show": [
+   "full restaurant, every table taken",
+   "Adam the waiter apologising to disappointed Yusuf and Rosa",
+   "Sam and Leila led to the one empty table with a reserved card and candles"
+  ],
+  "hook": "the one empty table waiting for the couple who booked, while the others are turned away",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on the reserved card",
+   "menus with writing",
+   "signs with writing"
+  ],
+  "cast": [
+   "adam",
+   "yusuf",
+   "rosa",
+   "sam",
+   "leila"
+  ],
+  "reply": "Next time we'll book ahead!",
+  "reply_show": "Grandpa Yusuf and Grandma Rosa look at the empty reserved table with regret",
+  "reply_tr": {
+   "nl": "Volgende keer reserveren we!",
+   "de": "Nächstes Mal reservieren wir vorher!",
+   "fr": "La prochaine fois, on réservera !",
+   "es": "¡La próxima vez reservamos antes!",
+   "it": "La prossima volta prenotiamo prima!",
+   "pt": "Da próxima vez a gente reserva antes!",
+   "tr": "Bir dahakine önceden rezervasyon yaparız!",
+   "pl": "Następnym razem zarezerwujemy wcześniej!",
+   "uk": "Наступного разу забронюємо заздалегідь!",
+   "ar": "في المرة القادمة سنحجز مسبقًا!",
+   "fa": "دفعهٔ بعد از قبل رزرو می‌کنیم!",
+   "hi": "अगली बार हम पहले से बुक करेंगे!",
+   "zh": "下次我们提前订位！",
+   "ja": "次は予約しておこう！",
+   "ko": "다음엔 미리 예약하자!"
+  }
+ },
+ "c_have_you_seen_the_latest_episode": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a young man excitedly asks his friend about the newest episode of a series, and she covers her ears so he does not spoil it",
+  "moment": "In a student café: Adam leans forward, eyes wide with excitement, holding up his tablet showing a dramatic paused scene of a dragon over a castle; Nika across the table squeezes her eyes shut and presses her hands over her ears, shaking her head",
+  "show": [
+   "Adam excited, holding up a tablet with a dramatic dragon scene",
+   "Nika with eyes shut and hands over her ears",
+   "café table with two coffees"
+  ],
+  "hook": "Nika covering her ears against spoilers",
+  "avoid": [
+   "text",
+   "numbers",
+   "logos",
+   "writing on the screen",
+   "signs with writing"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Not yet, no spoilers please!",
+  "reply_show": "Nika covers her ears and shuts her eyes",
+  "reply_tr": {
+   "nl": "Nog niet, geen spoilers alsjeblieft!",
+   "de": "Noch nicht, bitte keine Spoiler!",
+   "fr": "Pas encore, pas de spoilers s'il te plaît !",
+   "es": "Todavía no, ¡nada de spoilers, por favor!",
+   "it": "Non ancora, niente spoiler per favore!",
+   "pt": "Ainda não, sem spoilers, por favor!",
+   "tr": "Henüz değil, lütfen spoiler verme!",
+   "pl": "Jeszcze nie, tylko bez spoilerów!",
+   "uk": "Ще ні, тільки без спойлерів!",
+   "ar": "ليس بعد، لا تحرق الأحداث من فضلك!",
+   "fa": "هنوز نه، تو رو خدا اسپویل نکن!",
+   "hi": "अभी नहीं, प्लीज़ स्पॉइलर मत देना!",
+   "zh": "还没，千万别剧透！",
+   "ja": "まだ見てない、ネタバレしないで！",
+   "ko": "아직 안 봤어, 스포 하지 마!"
+  }
+ },
+ "c_this_one_is_far_more_reliable_than_the_old_model": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "in a shop a man with an old broken laptop is shown a new laptop that works much more reliably",
+  "moment": "In an electronics shop: Sam holds his old thick laptop with a cracked screen, a wisp of smoke rising from it and a cable taped together; Adam the shop clerk proudly presents a slim new laptop on the counter, open and glowing, with a big green check mark shape on its screen",
+  "show": [
+   "Sam holding an old thick cracked laptop with a wisp of smoke and taped cable",
+   "Adam presenting a slim new glowing laptop with a green check mark on screen",
+   "shop counter"
+  ],
+  "hook": "the smoking old laptop next to the glowing new one",
+  "avoid": [
+   "text",
+   "numbers",
+   "logos",
+   "price tags",
+   "writing on screens"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ]
  }
 }
