@@ -35247,5 +35247,99 @@
    "ja": "では炭酸水はいかがですか？",
    "ko": "그럼 탄산수 드릴까요?"
   }
+ },
+ "c_id_rather_play_badly_than_sit_on_the_bench_all_season": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a teenage girl on the substitutes' bench begs her coach to let her play, pointing at the pitch where a match is going on",
+  "moment": "At the side of a green football pitch where a girls' match is going on: Rona, in a football jersey and shin pads, sits on the substitutes' bench with her ball under her arm, leaning forward and pointing eagerly at the pitch; Adam, the coach, in a tracksuit with a whistle around his neck and a clipboard under his arm, looks at her and starts to smile",
+  "show": [
+   "green football pitch with a match going on",
+   "substitutes' bench",
+   "Rona in a jersey and shin pads with a ball, pointing eagerly at the pitch",
+   "Adam the coach in a tracksuit with a whistle and a blank clipboard"
+  ],
+  "hook": "Rona on the bench pointing eagerly at the pitch",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "scoreboards",
+   "numbers on jerseys"
+  ],
+  "cast": [
+   "rona",
+   "adam"
+  ],
+  "reply": "OK, you're in for the second half!",
+  "reply_show": "Adam smiles and waves her toward the pitch",
+  "reply_tr": {
+   "nl": "Oké, jij speelt de tweede helft!",
+   "de": "Okay, in der zweiten Halbzeit spielst du!",
+   "fr": "D'accord, tu joues la deuxième mi-temps !",
+   "es": "Vale, ¡juegas la segunda parte!",
+   "it": "Va bene, giochi il secondo tempo!",
+   "pt": "Tá bom, você entra no segundo tempo!",
+   "tr": "Tamam, ikinci yarıda oyundasın!",
+   "pl": "Dobra, grasz w drugiej połowie!",
+   "uk": "Гаразд, граєш у другому таймі!",
+   "ar": "حسنًا، ستلعبين في الشوط الثاني!",
+   "fa": "باشه، نیمهٔ دوم بازی می‌کنی!",
+   "hi": "ठीक है, दूसरे हाफ़ में तुम खेलोगी!",
+   "zh": "好吧，下半场你上！",
+   "ja": "よし、後半は出ていいよ！",
+   "ko": "좋아, 후반전에 뛰어!"
+  }
+ },
+ "c_the_project_is_running_behind_schedule": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "at a planning board a man shows his boss that the project is behind: the progress marker is far behind the line for today",
+  "moment": "In an office in front of a big wall planning board with a long horizontal bar: a small green progress marker sits far to the left, while a red vertical line for today stands far to the right; a little drawn snail sticker sits on the green marker; Sam points from the snail to the red line with a worried face; Omid, the boss, scratches his head and then raises a finger with an idea",
+  "show": [
+   "big wall planning board with a long horizontal bar",
+   "small green progress marker far to the left with a snail sticker",
+   "red vertical line far to the right",
+   "Sam pointing between them, worried",
+   "Omid scratching his head, then raising a finger"
+  ],
+  "hook": "the snail on the progress marker far behind the red line",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "scoreboards"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Then let's ask the team for help.",
+  "reply_show": "Omid raises a finger with an idea",
+  "reply_tr": {
+   "nl": "Laten we het team dan om hulp vragen.",
+   "de": "Dann bitten wir das Team um Hilfe.",
+   "fr": "Alors demandons de l'aide à l'équipe.",
+   "es": "Entonces pidamos ayuda al equipo.",
+   "it": "Allora chiediamo aiuto al team.",
+   "pt": "Então vamos pedir ajuda à equipe.",
+   "tr": "O zaman ekipten yardım isteyelim.",
+   "pl": "To poprośmy zespół o pomoc.",
+   "uk": "Тоді попросімо команду про допомогу.",
+   "ar": "إذن لنطلب المساعدة من الفريق.",
+   "fa": "پس از تیم کمک بخواهیم.",
+   "hi": "तो चलो टीम से मदद माँगते हैं।",
+   "zh": "那我们请团队帮忙吧。",
+   "ja": "じゃあチームに手伝ってもらおう。",
+   "ko": "그럼 팀에 도움을 요청하자."
+  }
  }
 }
