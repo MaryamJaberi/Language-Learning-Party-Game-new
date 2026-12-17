@@ -34475,5 +34475,228 @@
    "ja": "もちろん、奥に取っておきますね。",
    "ko": "물론이죠, 뒤에 보관해 둘게요."
   }
+ },
+ "c_would_you_mind_if_i_took_the_day_off_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "an employee asks his boss in the office if he can take tomorrow off, pointing at a blank wall calendar, and the boss agrees",
+  "moment": "In a small office with desks, computers and a large blank wall calendar grid with no writing: Sam stands at his boss Omid's desk and points to one empty square of the calendar where he has stuck a small yellow sun sticker; Omid, sitting behind his desk with a coffee mug, smiles and gives a thumbs-up",
+  "show": [
+   "office with desks and computers",
+   "large blank wall calendar grid",
+   "one square with a small yellow sun sticker",
+   "Sam pointing at it",
+   "Omid at his desk giving a thumbs-up"
+  ],
+  "hook": "the sun sticker on tomorrow's empty calendar square",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Sure, enjoy your day off!",
+  "reply_show": "Omid smiles and gives a thumbs-up",
+  "reply_tr": {
+   "nl": "Natuurlijk, geniet van je vrije dag!",
+   "de": "Klar, genieß deinen freien Tag!",
+   "fr": "Bien sûr, profite de ton jour de congé !",
+   "es": "¡Claro, disfruta tu día libre!",
+   "it": "Certo, goditi il giorno libero!",
+   "pt": "Claro, aproveite seu dia de folga!",
+   "tr": "Tabii, izin gününün tadını çıkar!",
+   "pl": "Jasne, miłego wolnego dnia!",
+   "uk": "Звісно, гарного вихідного!",
+   "ar": "بالتأكيد، استمتع بيوم إجازتك!",
+   "fa": "حتماً، از روز مرخصیت لذت ببر!",
+   "hi": "ज़रूर, अपनी छुट्टी का मज़ा लो!",
+   "zh": "当然，好好享受你的假期！",
+   "ja": "もちろん、休みを楽しんで！",
+   "ko": "물론이죠, 쉬는 날 잘 보내세요!"
+  }
+ },
+ "c_the_presentation_went_better_than_i_expected": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "right after her presentation a young woman walks out of the meeting room relieved and happy, while colleagues still clap behind her",
+  "moment": "At the glass door of a meeting room: behind the glass, colleagues around a table are clapping in front of a screen showing a simple rising bar chart with no numbers; Nika steps out holding her laptop to her chest, letting out a big relieved breath with a surprised happy face; Adam in the corridor holds out a cup of coffee to her and raises his eyebrows, asking",
+  "show": [
+   "meeting room behind glass with clapping colleagues",
+   "screen with a simple rising bar chart, no numbers",
+   "Nika stepping out, laptop to her chest, relieved and surprised",
+   "Adam in the corridor offering her a coffee"
+  ],
+  "hook": "the colleagues clapping behind the glass while Nika breathes out in relief",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "I knew it! Well done!",
+  "reply_show": "Adam hands her a coffee with a proud smile",
+  "reply_tr": {
+   "nl": "Ik wist het! Goed gedaan!",
+   "de": "Ich wusste es! Gut gemacht!",
+   "fr": "Je le savais ! Bravo !",
+   "es": "¡Lo sabía! ¡Bien hecho!",
+   "it": "Lo sapevo! Brava!",
+   "pt": "Eu sabia! Muito bem!",
+   "tr": "Biliyordum! Aferin!",
+   "pl": "Wiedziałem! Brawo!",
+   "uk": "Я знав! Молодець!",
+   "ar": "كنت أعرف! أحسنتِ!",
+   "fa": "می‌دونستم! آفرین!",
+   "hi": "मुझे पता था! शाबाश!",
+   "zh": "我就知道！干得好！",
+   "ja": "やっぱり！よくやったね！",
+   "ko": "그럴 줄 알았어! 잘했어!"
+  }
+ },
+ "c_have_you_had_a_chance_to_look_at_the_report": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a colleague leans over a partition and asks about a thick report, which is still lying untouched under a pile on the other man's desk",
+  "moment": "In an open-plan office: Leila leans over a low desk partition holding a coffee mug, pointing at a thick blue folder; the folder lies at the bottom of a tall pile of papers on Sam's busy desk; Sam, with a phone at his ear and a sandwich in his hand, looks at the pile with an awkward guilty face",
+  "show": [
+   "open-plan office with desk partitions",
+   "thick blue report folder at the bottom of a tall paper pile",
+   "Leila leaning over the partition pointing at it",
+   "Sam on the phone with a sandwich, guilty face"
+  ],
+  "hook": "the thick blue report buried at the bottom of the pile",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Not yet, sorry! I'll read it this afternoon.",
+  "reply_show": "Sam looks guiltily at the untouched folder under the pile",
+  "reply_tr": {
+   "nl": "Nog niet, sorry! Ik lees het vanmiddag.",
+   "de": "Noch nicht, sorry! Ich lese ihn heute Nachmittag.",
+   "fr": "Pas encore, désolé ! Je le lis cet après-midi.",
+   "es": "Todavía no, ¡perdón! Lo leo esta tarde.",
+   "it": "Non ancora, scusa! Lo leggo oggi pomeriggio.",
+   "pt": "Ainda não, desculpe! Vou ler hoje à tarde.",
+   "tr": "Henüz değil, kusura bakma! Öğleden sonra okuyacağım.",
+   "pl": "Jeszcze nie, przepraszam! Przeczytam po południu.",
+   "uk": "Ще ні, вибач! Прочитаю сьогодні після обіду.",
+   "ar": "ليس بعد، آسف! سأقرؤه بعد الظهر.",
+   "fa": "هنوز نه، ببخشید! امروز بعدازظهر می‌خونمش.",
+   "hi": "अभी नहीं, माफ़ करना! दोपहर में पढ़ लूँगा।",
+   "zh": "还没有，抱歉！我下午看。",
+   "ja": "まだです、すみません！午後に読みます。",
+   "ko": "아직이요, 미안해요! 오후에 읽을게요."
+  }
+ },
+ "c_the_doctor_prescribed_some_medicine": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a grandfather home from the doctor shows his wife the new medicine box, and she sets out a glass of water and a pill organiser",
+  "moment": "In a cosy kitchen: Grandpa Yusuf, still in his coat, holds up a small white pharmacy bag and a medicine box; Grandma Rosa places a glass of water on the table next to a weekly pill organiser with small coloured lids and pats his arm",
+  "show": [
+   "cosy kitchen table",
+   "Yusuf in his coat holding a white pharmacy bag and a medicine box",
+   "Rosa with a glass of water",
+   "weekly pill organiser with coloured lids"
+  ],
+  "hook": "the medicine box from the pharmacy bag next to the pill organiser",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Good. Take the first one now, with water.",
+  "reply_show": "Rosa puts a glass of water next to the pill organiser",
+  "reply_tr": {
+   "nl": "Goed. Neem de eerste nu, met water.",
+   "de": "Gut. Nimm die erste jetzt, mit Wasser.",
+   "fr": "Bien. Prends le premier maintenant, avec de l'eau.",
+   "es": "Bien. Tómate la primera ahora, con agua.",
+   "it": "Bene. Prendi la prima adesso, con l'acqua.",
+   "pt": "Bom. Tome o primeiro agora, com água.",
+   "tr": "Güzel. İlkini şimdi su ile iç.",
+   "pl": "Dobrze. Weź pierwszą teraz, z wodą.",
+   "uk": "Добре. Прийми першу зараз, з водою.",
+   "ar": "جيد. خذ الأولى الآن مع الماء.",
+   "fa": "خوبه. اولی رو الان با آب بخور.",
+   "hi": "अच्छा। पहली अभी पानी के साथ ले लो।",
+   "zh": "好。现在先吃第一片，用水送服。",
+   "ja": "よかった。最初の一錠を今、水で飲んでね。",
+   "ko": "좋아요. 첫 번째는 지금 물이랑 먹어요."
+  }
+ },
+ "c_could_you_stamp_this_for_me": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a town-hall counter a woman hands over a form and the clerk presses a big rubber stamp on it",
+  "moment": "At a town-hall service counter with a glass screen and a row of waiting chairs behind: Leila slides a blank form across the counter; Adam the clerk, behind the counter, brings down a big wooden rubber stamp onto the paper, with a red ink pad beside it",
+  "show": [
+   "town-hall counter with a glass screen",
+   "waiting chairs behind",
+   "Leila sliding a blank form across",
+   "Adam pressing a big rubber stamp onto the form",
+   "red ink pad"
+  ],
+  "hook": "the big rubber stamp coming down on the form",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "writing inside the stamp mark"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Of course. Here you go.",
+  "reply_show": "Adam presses the stamp down on the form",
+  "reply_tr": {
+   "nl": "Natuurlijk. Alstublieft.",
+   "de": "Natürlich. Bitte schön.",
+   "fr": "Bien sûr. Voilà.",
+   "es": "Por supuesto. Aquí tiene.",
+   "it": "Certo. Ecco a lei.",
+   "pt": "Claro. Aqui está.",
+   "tr": "Tabii. Buyurun.",
+   "pl": "Oczywiście. Proszę bardzo.",
+   "uk": "Звичайно. Прошу.",
+   "ar": "بالطبع. تفضلي.",
+   "fa": "حتماً. بفرمایید.",
+   "hi": "ज़रूर। यह लीजिए।",
+   "zh": "当然。给您。",
+   "ja": "もちろんです。どうぞ。",
+   "ko": "물론이죠. 여기 있습니다."
+  }
  }
 }
