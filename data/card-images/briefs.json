@@ -34134,5 +34134,132 @@
    "ja": "かしこまりました、すぐにお包みします。",
    "ko": "물론이죠, 바로 포장해 드릴게요."
   }
+ },
+ "c_the_payment_hasnt_gone_through": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a student trying to pay online sees the payment fail, and her friend suggests trying again",
+  "moment": "At a desk with a laptop: on the screen a shopping basket icon and a bank card icon with a big red cross over the card; Nika holds her bank card in one hand and stares at the screen, frustrated, her other hand on her head; Adam leans in beside her and points to a round refresh-arrow button on the screen",
+  "show": [
+   "laptop screen with a basket icon and a bank card icon crossed out in red",
+   "Nika holding her bank card, frustrated",
+   "Adam pointing to a round refresh-arrow button"
+  ],
+  "hook": "the bank card on the screen crossed out in red",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters on the screen",
+   "logos",
+   "card numbers"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Try refreshing the page.",
+  "reply_show": "Adam points to the refresh-arrow button on the screen",
+  "reply_tr": {
+   "nl": "Probeer de pagina te vernieuwen.",
+   "de": "Lad die Seite mal neu.",
+   "fr": "Essaie de rafraîchir la page.",
+   "es": "Prueba a recargar la página.",
+   "it": "Prova ad aggiornare la pagina.",
+   "pt": "Tenta atualizar a página.",
+   "tr": "Sayfayı yenilemeyi dene.",
+   "pl": "Spróbuj odświeżyć stronę.",
+   "uk": "Спробуй оновити сторінку.",
+   "ar": "جرّبي تحديث الصفحة.",
+   "fa": "صفحه رو رفرش کن.",
+   "hi": "पेज रिफ़्रेश करके देखो।",
+   "zh": "刷新一下页面试试。",
+   "ja": "ページを更新してみて。",
+   "ko": "페이지 새로고침 해 봐."
+  }
+ },
+ "c_theres_no_point_rushing_this": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a man assembling a cupboard in a hurry gets it wrong, and his wife calmly says to slow down",
+  "moment": "In a living room among flat-pack boards, screws and a toolbox: Sam hurriedly hammers a door onto a crooked half-built cupboard, the door upside down and wobbling, a few screws scattered on the floor; Leila sits calmly on the floor with a mug of tea and holds up an assembly sheet with only simple pictures, patting the floor beside her for him to sit down",
+  "show": [
+   "flat-pack boards, screws and a toolbox",
+   "Sam hammering hurriedly at a crooked cupboard with an upside-down door",
+   "Leila calmly on the floor with tea, holding up a picture-only assembly sheet"
+  ],
+  "hook": "the crooked cupboard with its upside-down door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters on the assembly sheet",
+   "logos",
+   "writing on boxes"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "You're right, let's do it step by step.",
+  "reply_show": "Sam puts down the hammer and sits next to Leila",
+  "reply_tr": {
+   "nl": "Je hebt gelijk, laten we het stap voor stap doen.",
+   "de": "Du hast recht, machen wir es Schritt für Schritt.",
+   "fr": "Tu as raison, faisons-le étape par étape.",
+   "es": "Tienes razón, hagámoslo paso a paso.",
+   "it": "Hai ragione, facciamolo passo dopo passo.",
+   "pt": "Você tem razão, vamos fazer passo a passo.",
+   "tr": "Haklısın, adım adım yapalım.",
+   "pl": "Masz rację, zróbmy to krok po kroku.",
+   "uk": "Твоя правда, зробімо це крок за кроком.",
+   "ar": "معك حق، لنفعلها خطوة بخطوة.",
+   "fa": "راست می‌گی، بیا قدم به قدم پیش بریم.",
+   "hi": "तुम ठीक कहती हो, चलो कदम-दर-कदम करते हैं।",
+   "zh": "你说得对，我们一步一步来。",
+   "ja": "そうだね、一つずつやろう。",
+   "ko": "맞아, 하나씩 차근차근 하자."
+  }
+ },
+ "c_where_do_i_collect_my_luggage": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a traveller just off the plane asks an airport worker where to pick up his suitcase, and she points to the baggage belt",
+  "moment": "In an airport arrivals hall: Omid with only a small shoulder bag looks around, lost, with open palms; Leila as an airport staff member in a uniform vest points to a nearby baggage carousel where suitcases are coming round, including a big blue suitcase like Omid's",
+  "show": [
+   "airport arrivals hall",
+   "Omid with only a shoulder bag, lost, palms open",
+   "Leila in an airport staff vest pointing",
+   "baggage carousel with suitcases coming round"
+  ],
+  "hook": "the baggage carousel with the suitcases coming round",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "departure boards",
+   "logos"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "At the belt right over there.",
+  "reply_show": "Leila points to the baggage carousel",
+  "reply_tr": {
+   "nl": "Bij die band daar.",
+   "de": "Am Band gleich dort drüben.",
+   "fr": "Au tapis juste là-bas.",
+   "es": "En la cinta de allí.",
+   "it": "Al nastro proprio lì.",
+   "pt": "Na esteira logo ali.",
+   "tr": "Hemen şuradaki bantta.",
+   "pl": "Na taśmie tuż obok.",
+   "uk": "На стрічці он там.",
+   "ar": "عند السير هناك.",
+   "fa": "سر همون نوار نقاله‌ای که اونجاست.",
+   "hi": "ठीक वहाँ वाली बेल्ट पर।",
+   "zh": "就在那边的传送带。",
+   "ja": "すぐそこのベルトですよ。",
+   "ko": "바로 저기 벨트에서요."
+  }
  }
 }
