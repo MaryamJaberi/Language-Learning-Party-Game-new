@@ -35341,5 +35341,193 @@
    "ja": "じゃあチームに手伝ってもらおう。",
    "ko": "그럼 팀에 도움을 요청하자."
   }
+ },
+ "c_ill_wait_if_it_means_seeing_the_same_doctor": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at a clinic reception an old man is offered a different doctor now, but he points at his own doctor's door and chooses to wait",
+  "moment": "At a doctor's practice reception desk with a waiting room behind: Adam the receptionist points to an open door on the left where a young unknown doctor waves; Grandpa Yusuf, holding his cap, shakes his head kindly and points to a closed door on the right with a small heart sticker on it, then gestures toward the waiting-room chairs and magazines",
+  "show": [
+   "reception desk",
+   "waiting room with chairs and magazines",
+   "open door on the left with an unknown young doctor waving",
+   "closed door on the right with a small heart sticker",
+   "Yusuf holding his cap, pointing at the closed door",
+   "Adam the receptionist"
+  ],
+  "hook": "Yusuf pointing past the free doctor to his own doctor's closed door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks"
+  ],
+  "cast": [
+   "yusuf",
+   "adam"
+  ],
+  "reply": "Of course. Please take a seat.",
+  "reply_show": "Adam smiles and gestures to the waiting-room chairs",
+  "reply_tr": {
+   "nl": "Natuurlijk. Neemt u plaats.",
+   "de": "Natürlich. Bitte nehmen Sie Platz.",
+   "fr": "Bien sûr. Asseyez-vous, je vous prie.",
+   "es": "Por supuesto. Tome asiento, por favor.",
+   "it": "Certo. Si accomodi, prego.",
+   "pt": "Claro. Sente-se, por favor.",
+   "tr": "Tabii. Lütfen oturun.",
+   "pl": "Oczywiście. Proszę usiąść.",
+   "uk": "Звісно. Сідайте, будь ласка.",
+   "ar": "بالطبع. تفضل بالجلوس.",
+   "fa": "حتماً. لطفاً بفرمایید بنشینید.",
+   "hi": "ज़रूर। कृपया बैठिए।",
+   "zh": "当然。请坐。",
+   "ja": "かしこまりました。どうぞお掛けください。",
+   "ko": "물론이죠. 앉아서 기다리세요."
+  }
+ },
+ "c_id_cycle_in_if_the_lanes_were_actually_safe": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a man looks at a busy road with a tiny, broken bike lane squeezed between trucks and parked cars, and decides to take the tram again",
+  "moment": "At a busy city street corner: a very narrow painted bike lane is broken by parked cars and big trucks passing close; Omid stands with his bicycle on the pavement, wearing a helmet, and points worriedly at the dangerous lane; Leila, next to him at a tram stop, holds up her tram pass and nods toward an arriving tram",
+  "show": [
+   "busy street with big trucks",
+   "very narrow bike lane blocked by parked cars",
+   "Omid with his bicycle and helmet, pointing worriedly",
+   "Leila at a tram stop holding up a blank tram pass",
+   "arriving tram"
+  ],
+  "hook": "the tiny bike lane squeezed between trucks and parked cars",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "route numbers"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "Me too. Let's take the tram today.",
+  "reply_show": "Leila holds up her tram pass and nods toward the tram",
+  "reply_tr": {
+   "nl": "Ik ook. Laten we vandaag de tram nemen.",
+   "de": "Ich auch. Nehmen wir heute die Straßenbahn.",
+   "fr": "Moi aussi. Prenons le tram aujourd'hui.",
+   "es": "Yo también. Hoy cojamos el tranvía.",
+   "it": "Anch'io. Oggi prendiamo il tram.",
+   "pt": "Eu também. Vamos de bonde hoje.",
+   "tr": "Ben de. Bugün tramvaya binelim.",
+   "pl": "Ja też. Dziś jedźmy tramwajem.",
+   "uk": "Я теж. Сьогодні поїдьмо трамваєм.",
+   "ar": "وأنا أيضًا. لنركب الترام اليوم.",
+   "fa": "منم همین‌طور. امروز با تراموا بریم.",
+   "hi": "मैं भी। आज ट्राम से चलते हैं।",
+   "zh": "我也是。今天坐电车吧。",
+   "ja": "私も。今日は路面電車で行こう。",
+   "ko": "나도. 오늘은 트램 타자."
+  }
+ },
+ "c_dont_wait_if_im_more_than_ten_minutes_late_start_without_me": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a man stuck in a traffic jam calls his friend, who is already at the tennis court ready to play",
+  "moment": "Split into two halves of one picture: on the left, Sam sits in his car in a long traffic jam with red brake lights ahead, phone at his ear, tennis racket on the passenger seat, frustrated face; on the right, Adam stands on a sunny tennis court in sports clothes with a racket and a ball, phone at his ear, nodding and bouncing the ball",
+  "show": [
+   "Sam in a car in a long traffic jam with red brake lights",
+   "tennis racket on the passenger seat",
+   "Adam on a tennis court with a racket and ball, on the phone"
+  ],
+  "hook": "the tennis racket stuck in the traffic jam",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "number plates"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "No problem, I'll start warming up.",
+  "reply_show": "Adam nods and bounces the tennis ball",
+  "reply_tr": {
+   "nl": "Geen probleem, ik begin vast met de warming-up.",
+   "de": "Kein Problem, ich wärme mich schon mal auf.",
+   "fr": "Pas de souci, je commence à m'échauffer.",
+   "es": "No pasa nada, empiezo a calentar.",
+   "it": "Nessun problema, inizio a scaldarmi.",
+   "pt": "Sem problema, vou começar o aquecimento.",
+   "tr": "Sorun değil, ısınmaya başlarım.",
+   "pl": "Nie ma sprawy, zacznę rozgrzewkę.",
+   "uk": "Без проблем, почну розминку.",
+   "ar": "لا مشكلة، سأبدأ الإحماء.",
+   "fa": "اشکالی نداره، من گرم‌کردن رو شروع می‌کنم.",
+   "hi": "कोई बात नहीं, मैं वॉर्म-अप शुरू करता हूँ।",
+   "zh": "没问题，我先热身。",
+   "ja": "大丈夫、先にウォームアップしてるよ。",
+   "ko": "괜찮아, 먼저 몸 풀고 있을게."
+  }
+ },
+ "c_ill_split_the_bill_by_what_each_person_ordered": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "after a restaurant meal a woman works out who pays what by pointing at each friend's empty plate",
+  "moment": "At a restaurant table after a meal with three different empty plates: a big pizza board in front of Adam, a small salad bowl in front of Nika, a pasta plate in front of Leila; Leila holds the blank bill and points at Nika's small salad bowl, then at Adam's big pizza board; Adam laughs and pulls out his wallet",
+  "show": [
+   "restaurant table after a meal",
+   "big empty pizza board in front of Adam",
+   "small salad bowl in front of Nika",
+   "pasta plate in front of Leila",
+   "Leila holding a blank bill, pointing at plates",
+   "Adam pulling out his wallet"
+  ],
+  "hook": "the big pizza board next to the small salad bowl",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "prices"
+  ],
+  "cast": [
+   "leila",
+   "nika",
+   "adam"
+  ],
+  "reply": "Fair enough, my pizza was the biggest!",
+  "reply_show": "Adam laughs and pulls out his wallet",
+  "reply_tr": {
+   "nl": "Eerlijk is eerlijk, mijn pizza was het grootst!",
+   "de": "Fair, meine Pizza war die größte!",
+   "fr": "C'est juste, ma pizza était la plus grande !",
+   "es": "Justo, ¡mi pizza era la más grande!",
+   "it": "Giusto, la mia pizza era la più grande!",
+   "pt": "Justo, minha pizza era a maior!",
+   "tr": "Adil, en büyük pizza benimdi!",
+   "pl": "Uczciwie, moja pizza była największa!",
+   "uk": "Справедливо, моя піца була найбільша!",
+   "ar": "هذا عادل، بيتزاي كانت الأكبر!",
+   "fa": "منصفانه‌ست، پیتزای من از همه بزرگ‌تر بود!",
+   "hi": "ठीक है, मेरा पिज़्ज़ा सबसे बड़ा था!",
+   "zh": "公平，我的披萨最大！",
+   "ja": "確かに、僕のピザが一番大きかったし！",
+   "ko": "공평하네, 내 피자가 제일 컸으니까!"
+  }
  }
 }
