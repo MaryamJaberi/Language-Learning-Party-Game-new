@@ -33917,5 +33917,222 @@
    "ja": "もちろん、ゆっくり休んでお大事に！",
    "ko": "물론이죠, 푹 쉬고 얼른 나아요!"
   }
+ },
+ "c_is_garden_waste_collected_this_week_or_next": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "an old man with a garden full of autumn leaves asks his neighbour when the green garden-waste bin is emptied, and the neighbour tells him",
+  "moment": "In autumn gardens with orange trees dropping leaves: Grandpa Yusuf, rake in one hand, stands beside a green garden-waste bin so full of leaves and branches that the lid will not close, and looks over the low hedge questioningly; his neighbour Omid, sweeping his own path, points with his broom to the empty green bins already standing out at the kerb of the street further along",
+  "show": [
+   "autumn gardens with falling orange leaves",
+   "Yusuf with a rake beside an overflowing green garden bin",
+   "Omid over the hedge with a broom pointing",
+   "empty green bins standing at the kerb down the street"
+  ],
+  "hook": "the overflowing green bin of leaves next to the bins already out at the kerb",
+  "avoid": [
+   "text",
+   "numbers",
+   "calendars",
+   "signs with writing",
+   "writing on the bins"
+  ],
+  "cast": [
+   "yusuf",
+   "omid"
+  ],
+  "reply": "This week, put it out tonight!",
+  "reply_show": "Omid points with his broom to the bins already at the kerb",
+  "reply_tr": {
+   "nl": "Deze week, zet hem vanavond buiten!",
+   "de": "Diese Woche, stell sie heute Abend raus!",
+   "fr": "Cette semaine, sortez-la ce soir !",
+   "es": "Esta semana, ¡sáquelo esta noche!",
+   "it": "Questa settimana, lo metta fuori stasera!",
+   "pt": "Esta semana, coloque para fora hoje à noite!",
+   "tr": "Bu hafta, bu akşam dışarı çıkarın!",
+   "pl": "W tym tygodniu, niech pan wystawi dziś wieczorem!",
+   "uk": "Цього тижня, виставте сьогодні ввечері!",
+   "ar": "هذا الأسبوع، أخرِجها الليلة!",
+   "fa": "همین هفته، امشب بذارش بیرون!",
+   "hi": "इसी हफ़्ते, आज रात बाहर रख दीजिए!",
+   "zh": "这周收，今晚就放出去吧！",
+   "ja": "今週ですよ、今夜出しておいて！",
+   "ko": "이번 주예요, 오늘 밤에 내놓으세요!"
+  }
+ },
+ "c_ive_been_feeling_dizzy_lately": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a grandmother tells the doctor she has been feeling dizzy, and the doctor gets ready to check her blood pressure",
+  "moment": "In a doctor's room: Grandma Rosa sits on the examination chair holding one hand to her forehead, eyes half closed, with soft swirl lines around her head to show the dizziness; Leila as the doctor in a white coat with a stethoscope leans in kindly and wraps a blood-pressure cuff around Rosa's arm",
+  "show": [
+   "doctor's room",
+   "Rosa holding her forehead, dizzy, with soft swirl lines around her head",
+   "Leila in a white coat with stethoscope putting a blood-pressure cuff on Rosa's arm"
+  ],
+  "hook": "the swirl of dizziness around Rosa's head",
+  "avoid": [
+   "text",
+   "numbers",
+   "charts with writing",
+   "posters with writing",
+   "dials with numbers"
+  ],
+  "cast": [
+   "rosa",
+   "leila"
+  ],
+  "reply": "Let's check your blood pressure first.",
+  "reply_show": "Leila wraps the blood-pressure cuff around Rosa's arm",
+  "reply_tr": {
+   "nl": "Laten we eerst uw bloeddruk meten.",
+   "de": "Messen wir zuerst Ihren Blutdruck.",
+   "fr": "Prenons d'abord votre tension.",
+   "es": "Primero vamos a tomarle la tensión.",
+   "it": "Prima misuriamo la pressione.",
+   "pt": "Vamos primeiro medir sua pressão.",
+   "tr": "Önce tansiyonunuzu ölçelim.",
+   "pl": "Najpierw zmierzmy ciśnienie.",
+   "uk": "Спершу виміряймо ваш тиск.",
+   "ar": "لنقِس ضغط دمك أولًا.",
+   "fa": "اول فشار خونتون رو بگیریم.",
+   "hi": "पहले आपका ब्लड प्रेशर जाँच लेते हैं।",
+   "zh": "我们先量一下血压吧。",
+   "ja": "まず血圧を測りましょう。",
+   "ko": "먼저 혈압부터 재 볼게요."
+  }
+ },
+ "c_is_breakfast_included_in_the_rate": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a hotel guest checking in asks if breakfast is part of the price, and the receptionist shows him the breakfast room",
+  "moment": "At a hotel reception desk with a suitcase beside him: Sam holds a room key card and looks hopefully toward the side; Adam the receptionist smiles and points through an open glass door to a bright breakfast room with a big buffet of croissants, fruit, juice and coffee",
+  "show": [
+   "hotel reception desk",
+   "Sam with a suitcase and key card, hopeful",
+   "Adam the receptionist pointing",
+   "bright breakfast room with a big buffet through a glass door"
+  ],
+  "hook": "the big breakfast buffet the receptionist points to",
+  "avoid": [
+   "text",
+   "numbers",
+   "price lists",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Yes, the buffet is right over there.",
+  "reply_show": "Adam points to the breakfast buffet through the glass door",
+  "reply_tr": {
+   "nl": "Ja, het buffet is daar.",
+   "de": "Ja, das Buffet ist gleich dort drüben.",
+   "fr": "Oui, le buffet est juste là-bas.",
+   "es": "Sí, el bufé está justo allí.",
+   "it": "Sì, il buffet è proprio lì.",
+   "pt": "Sim, o bufê fica logo ali.",
+   "tr": "Evet, açık büfe hemen orada.",
+   "pl": "Tak, bufet jest tuż obok.",
+   "uk": "Так, шведський стіл он там.",
+   "ar": "نعم، البوفيه هناك تمامًا.",
+   "fa": "بله، بوفه همون‌جاست.",
+   "hi": "जी हाँ, बुफ़े ठीक वहीं है।",
+   "zh": "包含的，自助餐就在那边。",
+   "ja": "はい、ビュッフェはすぐあちらです。",
+   "ko": "네, 뷔페는 바로 저쪽이에요."
+  }
+ },
+ "c_dont_wait_ill_catch_up": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "on a group run one runner stops to tie his shoe and tells the others to keep going",
+  "moment": "On a park running path on a sunny morning: Sam kneels at the side tying his untied shoelace and waves the others on with his free hand; Leila and Nika in running clothes jog on ahead, Leila looking back over her shoulder with a thumbs up",
+  "show": [
+   "park running path",
+   "Sam kneeling, tying his shoelace, waving the others on",
+   "Leila and Nika jogging ahead in running clothes",
+   "Leila looking back with a thumbs up"
+  ],
+  "hook": "the untied shoelace that makes Sam stop while the others run on",
+  "avoid": [
+   "text",
+   "numbers",
+   "watches",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "nika"
+  ],
+  "reply": "OK, see you at the bridge!",
+  "reply_show": "Leila looks back over her shoulder with a thumbs up",
+  "reply_tr": {
+   "nl": "Oké, tot bij de brug!",
+   "de": "Okay, wir sehen uns an der Brücke!",
+   "fr": "D'accord, on se retrouve au pont !",
+   "es": "¡Vale, nos vemos en el puente!",
+   "it": "Ok, ci vediamo al ponte!",
+   "pt": "Tá bom, te vejo na ponte!",
+   "tr": "Tamam, köprüde görüşürüz!",
+   "pl": "Dobra, widzimy się przy moście!",
+   "uk": "Добре, побачимося біля мосту!",
+   "ar": "حسنًا، نراك عند الجسر!",
+   "fa": "باشه، سر پل می‌بینیمت!",
+   "hi": "ठीक है, पुल पर मिलते हैं!",
+   "zh": "好，桥那儿见！",
+   "ja": "オッケー、橋で会おう！",
+   "ko": "알았어, 다리에서 봐!"
+  }
+ },
+ "c_can_we_get_this_boxed_to_go_were_running_late": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a couple in a hurry asks the waiter to pack their half-eaten meal to take away",
+  "moment": "At a restaurant table with half-eaten plates of pasta: Leila is already standing, pulling on her coat in a hurry, with her bag on her shoulder; Sam half-rises and points at his unfinished plate; Adam the waiter arrives holding two open takeaway boxes, ready to pack the food",
+  "show": [
+   "half-eaten plates of pasta",
+   "Leila standing, pulling on her coat in a hurry",
+   "Sam half-rising, pointing at his plate",
+   "Adam the waiter holding two open takeaway boxes"
+  ],
+  "hook": "the open takeaway boxes beside the half-eaten plates",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "watches",
+   "menus with writing",
+   "logos on the boxes"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "adam"
+  ],
+  "reply": "Of course, I'll pack it up right away.",
+  "reply_show": "Adam holds out the two open takeaway boxes",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik pak het meteen voor u in.",
+   "de": "Natürlich, ich packe es Ihnen sofort ein.",
+   "fr": "Bien sûr, je vous l'emballe tout de suite.",
+   "es": "Claro, se lo envuelvo enseguida.",
+   "it": "Certo, ve lo incarto subito.",
+   "pt": "Claro, já embalo para vocês.",
+   "tr": "Tabii, hemen paketliyorum.",
+   "pl": "Oczywiście, zaraz zapakuję.",
+   "uk": "Звісно, зараз запакую.",
+   "ar": "بالطبع، سأغلّفه لكم حالًا.",
+   "fa": "حتماً، الان براتون بسته‌بندی می‌کنم.",
+   "hi": "ज़रूर, मैं अभी पैक कर देता हूँ।",
+   "zh": "当然，我马上给您打包。",
+   "ja": "かしこまりました、すぐにお包みします。",
+   "ko": "물론이죠, 바로 포장해 드릴게요."
+  }
  }
 }

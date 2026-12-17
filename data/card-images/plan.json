@@ -67441,6 +67441,10 @@
    "total": 9,
    "note": "Sam sick in bed with thermometer, hot-water bottle and pile of tissues on phone; Adam at office desk on phone, concerned rather than calming"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Leila looks unwell and pale and is coughing into a fist. A doctor looks worried and concerned. Leila is the one saying \"I need a sick day tomorrow\" to a doctor.",
   "cast": [
    "sam",
@@ -67448,11 +67452,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2632,
@@ -67707,14 +67707,26 @@
   "en": "I've been feeling dizzy lately",
   "character": "leila",
   "file": "c_ive_been_feeling_dizzy_lately.webp",
-  "prompt": "Card illustration for the phrase \"I've been feeling dizzy lately\". Setting: in a doctor's examination room. Ryan looks unwell and pale and is coughing into a fist. A doctor looks worried and concerned. Ryan is the one saying \"I've been feeling dizzy lately\" to a doctor. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"I've been feeling dizzy lately\". What a learner must understand from the picture alone: a grandmother tells the doctor she has been feeling dizzy, and the doctor gets ready to check her blood pressure. The moment: In a doctor's room: Grandma Rosa sits on the examination chair holding one hand to her forehead, eyes half closed, with soft swirl lines around her head to show the dizziness; Leila as the doctor in a white coat with a stethoscope leans in kindly and wraps a blood-pressure cuff around Rosa's arm. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: doctor's room, Rosa holding her forehead, dizzy, with soft swirl lines around her head, Leila in a white coat with stethoscope putting a blood-pressure cuff on Rosa's arm. The detail that makes it stick: the swirl of dizziness around Rosa's head. Two people talk: the first person says \"I've been feeling dizzy lately\" and the second person answers \"Let's check your blood pressure first.\". Show the answer through action and objects, never as words: Leila wraps the blood-pressure cuff around Rosa's arm. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, charts with writing, posters with writing, dials with numbers. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHd_s_Qsxk",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Rosa holds forehead with dizzy swirls, doctor Leila in white coat puts blood pressure cuff on her arm"
+  },
   "situation": "Setting: in a doctor's examination room. Ryan looks unwell and pale and is coughing into a fist. A doctor looks worried and concerned. Ryan is the one saying \"I've been feeling dizzy lately\" to a doctor.",
   "cast": [
-   "ryan"
+   "rosa",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2642,
@@ -67886,6 +67898,10 @@
    "total": 9,
    "note": "Packed waiting room of sick patients, Yusuf with cane at door, Adam with sling; Adam not clearly rising"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Ryan is smiling. A doctor is listening. Ryan is the one saying \"The waiting room was packed\" to a doctor.",
   "cast": [
    "yusuf",
@@ -67893,11 +67909,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2648,
@@ -70828,6 +70840,10 @@
    "total": 9,
    "note": "Adam turns cube model on turntable revealing staircase, Nika lights up and points; flat vs staircase sides not strongly contrasted"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila is pointing towards Omid. Omid is listening. Leila is the one saying \"Let's look at it from another angle\" to Omid.",
   "cast": [
    "nika",
@@ -70835,11 +70851,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2770,
@@ -74796,6 +74808,10 @@
    "total": 9,
    "note": "Second try: Adam holds out receipt at till, Leila holds big striped jumper against Timo; first try had no receipt"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Sam is smiling. A cashier is listening. Sam is the one saying \"Keep the receipt just in case\" to a cashier. A table and a receipt clearly visible.",
   "cast": [
    "leila",
@@ -74804,11 +74820,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2935,
@@ -75323,15 +75335,18 @@
   "en": "Don't wait; I'll catch up",
   "character": "omid",
   "file": "c_dont_wait_ill_catch_up.webp",
-  "prompt": "Card illustration for the phrase \"Don't wait; I'll catch up\". Setting: in a cozy family living room. Rosa is talking. Adam is listening. Rosa is the one saying \"Don't wait; I'll catch up\" to Adam. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Don't wait; I'll catch up\". What a learner must understand from the picture alone: on a group run one runner stops to tie his shoe and tells the others to keep going. The moment: On a park running path on a sunny morning: Sam kneels at the side tying his untied shoelace and waves the others on with his free hand; Leila and Nika in running clothes jog on ahead, Leila looking back over her shoulder with a thumbs up. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: park running path, Sam kneeling, tying his shoelace, waving the others on, Leila and Nika jogging ahead in running clothes, Leila looking back with a thumbs up. The detail that makes it stick: the untied shoelace that makes Sam stop while the others run on. Two people talk: the first person says \"Don't wait; I'll catch up\" and the second person answers \"OK, see you at the bridge!\". Show the answer through action and objects, never as words: Leila looks back over her shoulder with a thumbs up. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, watches, signs with writing, logos. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Rosa is talking. Adam is listening. Rosa is the one saying \"Don't wait; I'll catch up\" to Adam.",
   "cast": [
-   "rosa",
-   "adam"
+   "sam",
+   "leila",
+   "nika"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2958,
@@ -76084,6 +76099,10 @@
    "total": 10,
    "note": "Guests jump on dance floor under fairy lights, Rosa leads Yusuf by the hand toward two armchairs with lemonade"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Timo is smiling and is pointing towards Yusuf. Yusuf is listening. Timo is the one saying \"Let's sit this one out\" to Yusuf.",
   "cast": [
    "rosa",
@@ -76091,11 +76110,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2990,
@@ -78770,6 +78785,10 @@
    "total": 10,
    "note": "Leila lifts small backpack with one finger, Sam sits on overstuffed suitcase with clothes sticking out"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is smiling. Omid is listening. Eva is the one saying \"I'll travel light this time\" to Omid.",
   "cast": [
    "leila",
@@ -78777,11 +78796,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3090,
@@ -78818,15 +78833,17 @@
   "en": "Is breakfast included in the rate?",
   "character": "eva",
   "file": "c_is_breakfast_included_in_the_rate.webp",
-  "prompt": "Card illustration for the phrase \"Is breakfast included in the rate?\". Setting: on a train station platform. Marta is smiling. Tony looks thoughtful and unsure. Marta is the one saying \"Is breakfast included in the rate?\" to Tony. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Is breakfast included in the rate?\". What a learner must understand from the picture alone: a hotel guest checking in asks if breakfast is part of the price, and the receptionist shows him the breakfast room. The moment: At a hotel reception desk with a suitcase beside him: Sam holds a room key card and looks hopefully toward the side; Adam the receptionist smiles and points through an open glass door to a bright breakfast room with a big buffet of croissants, fruit, juice and coffee. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: hotel reception desk, Sam with a suitcase and key card, hopeful, Adam the receptionist pointing, bright breakfast room with a big buffet through a glass door. The detail that makes it stick: the big breakfast buffet the receptionist points to. Two people talk: the first person says \"Is breakfast included in the rate?\" and the second person answers \"Yes, the buffet is right over there.\". Show the answer through action and objects, never as words: Adam points to the breakfast buffet through the glass door. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, price lists, signs with writing, logos. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Marta is smiling. Tony looks thoughtful and unsure. Marta is the one saying \"Is breakfast included in the rate?\" to Tony.",
   "cast": [
-   "marta",
-   "tony"
+   "sam",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3092,
@@ -89954,15 +89971,17 @@
   "en": "Is garden waste collected this week or next?",
   "character": "sara",
   "file": "c_is_garden_waste_collected_this_week_or_next.webp",
-  "prompt": "Card illustration for the phrase \"Is garden waste collected this week or next?\". Setting: in a green park. Marta is talking. Eva looks thoughtful and unsure. Marta is the one saying \"Is garden waste collected this week or next?\" to Eva. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Is garden waste collected this week or next?\". What a learner must understand from the picture alone: an old man with a garden full of autumn leaves asks his neighbour when the green garden-waste bin is emptied, and the neighbour tells him. The moment: In autumn gardens with orange trees dropping leaves: Grandpa Yusuf, rake in one hand, stands beside a green garden-waste bin so full of leaves and branches that the lid will not close, and looks over the low hedge questioningly; his neighbour Omid, sweeping his own path, points with his broom to the empty green bins already standing out at the kerb of the street further along. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: autumn gardens with falling orange leaves, Yusuf with a rake beside an overflowing green garden bin, Omid over the hedge with a broom pointing, empty green bins standing at the kerb down the street. The detail that makes it stick: the overflowing green bin of leaves next to the bins already out at the kerb. Two people talk: the first person says \"Is garden waste collected this week or next?\" and the second person answers \"This week, put it out tonight!\". Show the answer through action and objects, never as words: Omid points with his broom to the bins already at the kerb. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, calendars, signs with writing, writing on the bins. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Marta is talking. Eva looks thoughtful and unsure. Marta is the one saying \"Is garden waste collected this week or next?\" to Eva.",
   "cast": [
-   "marta",
-   "eva"
+   "yusuf",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3575,
@@ -90077,6 +90096,10 @@
    "total": 9,
    "note": "Blazing sun over Dutch square, heat shimmer, drooping trees, panting dog in shade, Sam fans himself, Leila with melting ice cream; ice cream small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Marta is talking. Eva is listening. Marta is the one saying \"The heatwave made the city feel unliveable by noon\" to Eva.",
   "cast": [
    "sam",
@@ -90084,11 +90107,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3580,
@@ -90858,14 +90877,18 @@
   "en": "Can we get this boxed to go? We're running late",
   "character": "mia",
   "file": "c_can_we_get_this_boxed_to_go_were_running_late.webp",
-  "prompt": "Card illustration for the phrase \"Can we get this boxed to go? We're running late\". Setting: at a restaurant table. Omid is smiling and is running. A waiter is listening. Omid is the one saying \"Can we get this boxed to go? We're running late\" to a waiter. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Can we get this boxed to go? We're running late\". What a learner must understand from the picture alone: a couple in a hurry asks the waiter to pack their half-eaten meal to take away. The moment: At a restaurant table with half-eaten plates of pasta: Leila is already standing, pulling on her coat in a hurry, with her bag on her shoulder; Sam half-rises and points at his unfinished plate; Adam the waiter arrives holding two open takeaway boxes, ready to pack the food. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: half-eaten plates of pasta, Leila standing, pulling on her coat in a hurry, Sam half-rising, pointing at his plate, Adam the waiter holding two open takeaway boxes. The detail that makes it stick: the open takeaway boxes beside the half-eaten plates. Two people talk: the first person says \"Can we get this boxed to go? We're running late\" and the second person answers \"Of course, I'll pack it up right away.\". Show the answer through action and objects, never as words: Adam holds out the two open takeaway boxes. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, clocks, watches, menus with writing, logos on the boxes. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Omid is smiling and is running. A waiter is listening. Omid is the one saying \"Can we get this boxed to go? We're running late\" to a waiter.",
   "cast": [
-   "omid"
+   "leila",
+   "sam",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3614,
@@ -90949,6 +90972,10 @@
    "total": 9,
    "note": "Adam serves one chocolate cake slice with two spoons, Leila holds up one finger, empty plates; small marks by Leila"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Nika is smiling. A waiter looks thoughtful and unsure. Nika is the one saying \"Could we split a dessert?\" to a waiter.",
   "cast": [
    "leila",
@@ -90957,11 +90984,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3617,
