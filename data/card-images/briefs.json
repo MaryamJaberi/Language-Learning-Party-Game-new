@@ -33790,5 +33790,132 @@
    "leila",
    "sam"
   ]
+ },
+ "c_lets_sit_this_one_out": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a lively party the grandparents decide to skip a wild fast dance and rest on the chairs instead",
+  "moment": "At a family party with fairy lights: on the dance floor young guests jump wildly to a fast song; at the edge Grandma Rosa, slightly out of breath, gently pulls Grandpa Yusuf by the hand toward two comfy chairs with two glasses of lemonade on a little table; Yusuf, about to join the wild dancers, smiles and lets himself be led to the chairs",
+  "show": [
+   "dance floor with young guests jumping wildly",
+   "Rosa out of breath pulling Yusuf by the hand",
+   "two comfy chairs with lemonade glasses at the edge",
+   "Yusuf letting himself be led"
+  ],
+  "hook": "the two empty comfy chairs waiting beside the wild dance floor",
+  "avoid": [
+   "text",
+   "numbers",
+   "banners with writing",
+   "signs with writing",
+   "music notes"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Good idea, my knees agree!",
+  "reply_show": "Yusuf smiles and follows Rosa to the chairs",
+  "reply_tr": {
+   "nl": "Goed idee, mijn knieën zijn het met je eens!",
+   "de": "Gute Idee, meine Knie sind einverstanden!",
+   "fr": "Bonne idée, mes genoux sont d'accord !",
+   "es": "¡Buena idea, mis rodillas están de acuerdo!",
+   "it": "Buona idea, le mie ginocchia sono d'accordo!",
+   "pt": "Boa ideia, meus joelhos concordam!",
+   "tr": "İyi fikir, dizlerim de katılıyor!",
+   "pl": "Dobry pomysł, moje kolana się zgadzają!",
+   "uk": "Гарна ідея, мої коліна згодні!",
+   "ar": "فكرة جيدة، ركبتاي توافقان!",
+   "fa": "فکر خوبیه، زانوهام هم موافقن!",
+   "hi": "अच्छा विचार है, मेरे घुटने भी सहमत हैं!",
+   "zh": "好主意，我的膝盖也同意！",
+   "ja": "いい考えだ、膝も賛成してるよ！",
+   "ko": "좋은 생각이야, 내 무릎도 찬성이래!"
+  }
+ },
+ "c_lets_look_at_it_from_another_angle": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a student stuck on a puzzle sees the answer when her study partner turns the model around",
+  "moment": "At a study table in a classroom: Nika frowns, stuck, at a model made of coloured cubes that from her side looks like a flat square; Adam turns the model round on a little turntable so that from the new side it clearly becomes a staircase shape, and Nika's face lights up as she points at it",
+  "show": [
+   "model of coloured cubes on a small turntable",
+   "Adam turning it round",
+   "from the new side the cubes form a clear staircase",
+   "Nika pointing, her face lighting up"
+  ],
+  "hook": "the cube model turned round to reveal a staircase",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "formulas",
+   "writing on the board"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Oh, now I see it!",
+  "reply_show": "Nika's face lights up and she points at the staircase shape",
+  "reply_tr": {
+   "nl": "O, nu zie ik het!",
+   "de": "Ach, jetzt sehe ich es!",
+   "fr": "Ah, maintenant je vois !",
+   "es": "¡Ah, ahora lo veo!",
+   "it": "Ah, ora lo vedo!",
+   "pt": "Ah, agora eu vejo!",
+   "tr": "Ha, şimdi görüyorum!",
+   "pl": "Aha, teraz widzę!",
+   "uk": "О, тепер я бачу!",
+   "ar": "آه، الآن أراها!",
+   "fa": "آهان، حالا می‌بینمش!",
+   "hi": "अरे, अब समझ आया!",
+   "zh": "哦，现在我看出来了！",
+   "ja": "あっ、やっと見えた！",
+   "ko": "아, 이제 보인다!"
+  }
+ },
+ "c_i_need_a_sick_day_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a man with a bad cold phones his colleague to say he cannot come to work tomorrow, and the colleague tells him to rest",
+  "moment": "Split into two halves of one picture: on the left Sam lies in bed at home in pyjamas with a red nose, a hot-water bottle and a mountain of used tissues, a thermometer with no numbers in his mouth, holding the phone weakly to his ear; on the right Adam sits at his office desk with a coffee mug, phone at his ear, nodding kindly and making a 'lie down' gesture with his flat hand",
+  "show": [
+   "Sam in bed with red nose, tissues and thermometer, on the phone",
+   "Adam at an office desk on the phone, nodding kindly with a calming hand"
+  ],
+  "hook": "the mountain of used tissues around Sam's bed",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "calendars",
+   "writing on screens"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Of course, get some rest and feel better!",
+  "reply_show": "Adam at his desk nods kindly with a calming hand",
+  "reply_tr": {
+   "nl": "Natuurlijk, rust lekker uit en beterschap!",
+   "de": "Natürlich, ruh dich aus und gute Besserung!",
+   "fr": "Bien sûr, repose-toi bien et bon rétablissement !",
+   "es": "¡Claro, descansa y que te mejores!",
+   "it": "Certo, riposati e rimettiti presto!",
+   "pt": "Claro, descanse e melhoras!",
+   "tr": "Tabii, dinlen ve geçmiş olsun!",
+   "pl": "Jasne, odpocznij i wracaj do zdrowia!",
+   "uk": "Звісно, відпочивай і одужуй!",
+   "ar": "بالطبع، ارتح وأتمنى لك الشفاء!",
+   "fa": "حتماً، استراحت کن، زود خوب شی!",
+   "hi": "बिल्कुल, आराम करो और जल्दी ठीक हो जाओ!",
+   "zh": "当然，好好休息，早日康复！",
+   "ja": "もちろん、ゆっくり休んでお大事に！",
+   "ko": "물론이죠, 푹 쉬고 얼른 나아요!"
+  }
  }
 }
