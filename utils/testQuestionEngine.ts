@@ -3,19 +3,21 @@ import { UNIVERSAL_CONCEPTS } from '../multiLangDictionary';
 import { CURATED_LANGUAGE_CARDS } from '../cardsData';
 
 /**
- * Psychometric Test & Distractor Design Engine
- * ----------------------------------------------------
- * Designs pedagogically rigorous, structurally parallel, and genuinely tricky
+ * Psychometric Test & Distractor Design Engine (v2 — Multi-Dimensional Traps)
+ * ---------------------------------------------------------------------------
+ * Designs genuinely tricky, structurally parallel, and pedagogically valuable
  * multiple-choice distractors across all CEFR levels (Pre-A1/A0 through C2).
  *
- * Principles (Cambridge / NT2 / Goethe / ACTFL item-writing standards):
- * 1. Surface & Grammatical Parity: Questions match questions, statements match statements,
- *    neutral phrases never mix with exclamation idioms (e.g. no "Helaas pindakaas!" next to "Centraal Station").
- * 2. Minimal-Pair Psychometric Traps: Generates 1–2 grammatically valid, unambiguously-wrong
- *    near-miss traps via semantic-sibling, antonym, question-word, time/number, or modal swaps.
- * 3. High-Confusion Domain Scoring: Rewards same-topic domain, shared lexical roots,
- *    same opening frame, and orthographic bigram similarity; penalizes unrelated topics.
- * 4. Strict Safety Guards: Never offers synonyms, substrings, or above-horizon CEFR vocabulary.
+ * Key anti-giveaway rules:
+ * 1. Keep-the-Keyword Traps FIRST: Prioritize grammatical/article (`een`/`geen`/`het`),
+ *    container/quantifier (`glas`/`fles`/`bord`), pragmatic/politeness (`alstublieft`/`dank je wel`),
+ *    preposition (`naar`/`van`/`in`/`op`), pronoun/tense, and modal traps that KEEP the
+ *    main topic noun so learners cannot win by spotting a single cognate word (`thee` vs `water`).
+ * 2. Diverse Trap Dimensions: Pick at most ONE trap per token position so all 3 distractors
+ *    test different micro-skills instead of repeating the same easy word swap.
+ * 3. Strict Shape & Word-Count Parity: Never mix a 2-word fragment (`Koffie verkeerd`) with
+ *    4-word sentences, never mix exclamation idioms (`!`) with neutral phrases, and always match `?`.
+ * 4. Strict Safety Guards: Never offer synonyms, substrings, or above-horizon CEFR vocabulary.
  */
 
 export function isQuestionText(text: string): boolean {
@@ -65,13 +67,122 @@ function matchCase(original: string, replacement: string): string {
 }
 
 /**
- * Curated minimal-pair swap groups per language.
- * Every sibling inside a group is grammatically interchangeable in the same slot
- * while clearly changing the meaning (never synonyms!).
+ * TIER A (Highest Difficulty — "Keep-the-Keyword" Traps):
+ * Swapping articles, quantifiers, containers, politeness markers, prepositions,
+ * pronouns, modals, or negation keeps the recognizable keyword intact so the
+ * learner MUST read the full phrase carefully.
+ */
+const STRUCTURAL_TRAP_GROUPS: Record<string, string[][]> = {
+  nl: [
+    // Pragmatic / Politeness
+    ['alstublieft', 'dank je wel', 'graag gedaan', 'excuseer mij'],
+    ['alsjeblieft', 'bedankt', 'sorry', 'tot ziens'],
+    ['bedankt', 'alstublieft', 'sorry', 'tot straks'],
+    // Containers & Quantifiers (keeps "thee" / "koffie" / "water" intact!)
+    ['glas', 'fles', 'bord', 'pak'],
+    ['kop', 'fles', 'bord', 'doos'],
+    ['kopje', 'flesje', 'bordje', 'stukje'],
+    ['stuk', 'fles', 'bord', 'doos'],
+    // Determiners / Articles / Negation
+    ['een', 'geen', 'het', 'twee'],
+    ['geen', 'een', 'alle', 'elk'],
+    ['mijn', 'jouw', 'zijn', 'ons'],
+    ['dit', 'dat', 'deze', 'die'],
+    // Prepositions
+    ['naar', 'van', 'uit', 'bij'],
+    ['in', 'op', 'onder', 'naast'],
+    ['met', 'zonder', 'voor', 'na'],
+    ['voor', 'na', 'achter', 'tijdens'],
+    ['om', 'voor', 'na', 'rond'],
+    // Pronouns & Verbs / Modals
+    ['ik', 'wij', 'hij', 'jij'],
+    ['wij', 'ik', 'zij', 'jullie'],
+    ['wil', 'moet', 'mag', 'kan'],
+    ['wilt', 'moet', 'mag', 'kunt'],
+    ['heb', 'had', 'heeft', 'wil'],
+    ['ben', 'was', 'word', 'blijf'],
+    ['niet', 'nooit', 'altijd', 'wel'],
+    // Question words
+    ['waar', 'wanneer', 'waarom', 'hoe'],
+    ['welke', 'wiens', 'hoeveel'],
+  ],
+  en: [
+    ['please', 'thank you', 'excuse me', 'sorry'],
+    ['thanks', 'please', 'sorry', 'goodbye'],
+    ['glass', 'bottle', 'plate', 'box'],
+    ['cup', 'bottle', 'bowl', 'plate'],
+    ['slice', 'bottle', 'bowl', 'box'],
+    ['a', 'no', 'the', 'two'],
+    ['an', 'no', 'the', 'one'],
+    ['my', 'your', 'his', 'our'],
+    ['this', 'that', 'these', 'those'],
+    ['to', 'from', 'at', 'near'],
+    ['in', 'on', 'under', 'beside'],
+    ['with', 'without', 'before', 'after'],
+    ['before', 'after', 'during', 'until'],
+    ['want', 'need', 'must', 'should'],
+    ['can', 'cannot', 'must', 'should'],
+    ['always', 'never', 'rarely', 'barely'],
+    ['never', 'always', 'often', 'usually'],
+    ['where', 'when', 'why', 'how'],
+  ],
+  de: [
+    ['bitte', 'danke', 'entschuldigung', 'gerne'],
+    ['danke', 'bitte', 'sorry', 'tschüss'],
+    ['glas', 'flasche', 'teller', 'stück'],
+    ['tasse', 'flasche', 'teller', 'schale'],
+    ['ein', 'kein', 'das', 'zwei'],
+    ['eine', 'keine', 'die', 'zwei'],
+    ['einen', 'keinen', 'den', 'zwei'],
+    ['mein', 'dein', 'sein', 'unser'],
+    ['nach', 'aus', 'von', 'bei'],
+    ['in', 'auf', 'unter', 'neben'],
+    ['mit', 'ohne', 'vor', 'nach'],
+    ['möchte', 'muss', 'kann', 'darf'],
+    ['ich', 'wir', 'er', 'du'],
+    ['nicht', 'nie', 'immer', 'kaum'],
+    ['wo', 'wann', 'warum', 'wie'],
+  ],
+  fr: [
+    ['merci', 'pardon', 'bonjour', 'au revoir'],
+    ['verre', 'bouteille', 'assiette', 'boîte'],
+    ['tasse', 'bouteille', 'bol', 'assiette'],
+    ['un', 'aucun', 'le', 'deux'],
+    ['une', 'aucune', 'la', 'deux'],
+    ['mon', 'ton', 'son', 'notre'],
+    ['dans', 'sur', 'sous', 'devant'],
+    ['avec', 'sans', 'avant', 'après'],
+    ['où', 'quand', 'pourquoi', 'comment'],
+  ],
+  es: [
+    ['gracias', 'perdón', 'adiós', 'disculpe'],
+    ['vaso', 'botella', 'plato', 'caja'],
+    ['taza', 'botella', 'plato', 'cuenco'],
+    ['un', 'ningún', 'el', 'dos'],
+    ['una', 'ninguna', 'la', 'dos'],
+    ['mi', 'tu', 'su', 'nuestro'],
+    ['en', 'sobre', 'bajo', 'junto a'],
+    ['con', 'sin', 'antes', 'después'],
+    ['dónde', 'cuándo', 'por qué', 'cómo'],
+  ],
+  fa: [
+    ['لطفاً', 'ممنون', 'ببخشید', 'خواهش می‌کنم'],
+    ['استکان', 'بطری', 'بشقاب', 'تکه'],
+    ['لیوان', 'بطری', 'بشقاب', 'کاسه'],
+    ['فنجان', 'بطری', 'بشقاب', 'قوری'],
+    ['یک', 'دو', 'هیچ', 'سه'],
+    ['در', 'روی', 'زیر', 'کنار'],
+    ['با', 'بدون', 'قبل از', 'بعد از'],
+    ['همیشه', 'هرگز', 'گاهی', 'به‌ندرت'],
+    ['کجا', 'کی', 'چرا', 'چطور'],
+  ],
+};
+
+/**
+ * TIER B (Semantic-Sibling Traps — used for short 1–2 word phrases or to fill remaining slots):
  */
 const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
   nl: [
-    // Places & Transport (fixes "Centraal Station" -> "Regionaal Station", "Centraal Plein", "Busstation"!)
     ['centraal', 'regionaal', 'lokaal', 'noordelijk', 'zuidelijk'],
     ['station', 'plein', 'vliegveld', 'busstation', 'haven'],
     ['trein', 'bus', 'tram', 'metro', 'vliegtuig'],
@@ -82,7 +193,6 @@ const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
     ['links', 'rechts', 'rechtdoor'],
     ['binnen', 'buiten', 'boven', 'beneden'],
     ['hier', 'daar', 'ergens', 'overal'],
-    // Time & Frequency
     ['vandaag', 'morgen', 'gisteren', 'vanavond'],
     ['ochtend', 'middag', 'avond', 'nacht'],
     ['vroeg', 'laat', 'op tijd'],
@@ -91,33 +201,23 @@ const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
     ['uur', 'minuten', 'seconden'],
     ['zes', 'zeven', 'acht', 'negen', 'tien'],
     ['5', '6', '7', '8', '9', '10'],
-    // Modals & Verbs
-    ['wil', 'moet', 'mag', 'kan'],
-    ['wilt', 'moet', 'mag', 'kunt'],
     ['beginnen', 'eindigen', 'sluiten', 'openen'],
     ['begint', 'eindigt', 'sluit', 'opent'],
     ['kopen', 'verkopen', 'huren', 'betalen'],
     ['eten', 'drinken', 'koken', 'bestellen'],
-    // Food & Drink
-    ['koffie', 'thee', 'water', 'melk', 'sap'],
     ['ontbijt', 'lunch', 'diner', 'tussendoortje'],
     ['brood', 'kaas', 'soep', 'salade', 'rijst'],
     ['warm', 'koud', 'heet', 'fris'],
-    // Adjectives & States
     ['groot', 'klein', 'lang', 'kort'],
     ['duur', 'goedkoop', 'gratis'],
     ['open', 'gesloten', 'dicht'],
     ['snel', 'langzaam', 'rustig'],
     ['blij', 'boos', 'verdrietig', 'moe', 'bang'],
     ['nieuw', 'oud', 'modern', 'klassiek'],
-    // Family & People
     ['broer', 'zus', 'neef', 'oom'],
     ['vader', 'moeder', 'opa', 'oma'],
     ['zoon', 'dochter', 'kleinzoon', 'kleindochter'],
     ['collega', 'buurman', 'klant', 'docent'],
-    // Question words
-    ['waar', 'wanneer', 'waarom', 'hoe'],
-    ['welke', 'wiens', 'hoeveel'],
   ],
   en: [
     ['central', 'regional', 'local', 'northern', 'southern'],
@@ -130,14 +230,10 @@ const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
     ['today', 'tomorrow', 'yesterday', 'tonight'],
     ['morning', 'afternoon', 'evening', 'night'],
     ['early', 'late', 'delayed'],
-    ['always', 'never', 'rarely', 'sometimes'],
     ['six', 'seven', 'eight', 'nine', 'ten'],
     ['5', '6', '7', '8', '9', '10'],
-    ['want', 'need', 'must', 'should'],
-    ['can', 'must', 'should', 'might'],
     ['open', 'closed', 'packed', 'empty'],
     ['buy', 'sell', 'rent', 'return'],
-    ['coffee', 'tea', 'water', 'juice', 'milk'],
     ['breakfast', 'lunch', 'dinner', 'dessert'],
     ['warm', 'cold', 'hot', 'chilly'],
     ['big', 'small', 'wide', 'narrow'],
@@ -146,7 +242,6 @@ const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
     ['happy', 'angry', 'worried', 'tired', 'scared'],
     ['brother', 'sister', 'cousin', 'uncle'],
     ['father', 'mother', 'grandfather', 'grandmother'],
-    ['where', 'when', 'why', 'how'],
   ],
   de: [
     ['hauptbahnhof', 'busbahnhof', 'flughafen', 'stadtplatz'],
@@ -158,8 +253,6 @@ const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
     ['heute', 'morgen', 'gestern', 'heute abend'],
     ['früh', 'spät', 'pünktlich'],
     ['immer', 'nie', 'selten', 'manchmal'],
-    ['möchte', 'muss', 'kann', 'darf'],
-    ['kaffee', 'tee', 'wasser', 'milch', 'saft'],
     ['frühstück', 'mittagessen', 'abendessen'],
     ['warm', 'kalt', 'heiß', 'kühl'],
     ['groß', 'klein', 'lang', 'kurz'],
@@ -167,7 +260,6 @@ const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
     ['offen', 'geschlossen', 'voll', 'leer'],
     ['bruder', 'schwester', 'onkel', 'cousin'],
     ['vater', 'mutter', 'opa', 'oma'],
-    ['wo', 'wann', 'warum', 'wie'],
   ],
   fr: [
     ['gare', 'aéroport', 'station', 'place'],
@@ -175,13 +267,11 @@ const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
     ['gauche', 'droite', 'tout droit'],
     ["aujourd'hui", 'demain', 'hier', 'ce soir'],
     ['toujours', 'jamais', 'rarement', 'parfois'],
-    ['café', 'thé', 'eau', 'lait', 'jus'],
     ['chaud', 'froid', 'tiède'],
     ['grand', 'petit', 'long', 'court'],
     ['cher', 'bon marché', 'gratuit'],
     ['ouvert', 'fermé', 'complet'],
     ['frère', 'sœur', 'oncle', 'cousin'],
-    ['où', 'quand', 'pourquoi', 'comment'],
   ],
   es: [
     ['estación', 'aeropuerto', 'plaza', 'parada'],
@@ -189,13 +279,11 @@ const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
     ['izquierda', 'derecha', 'todo recto'],
     ['hoy', 'mañana', 'ayer', 'esta noche'],
     ['siempre', 'nunca', 'rara vez', 'a veces'],
-    ['café', 'té', 'agua', 'leche', 'jugo'],
     ['caliente', 'frío', 'tibio'],
     ['grande', 'pequeño', 'largo', 'corto'],
     ['caro', 'barato', 'gratis'],
     ['abierto', 'cerrado', 'lleno'],
     ['hermano', 'hermana', 'tío', 'primo'],
-    ['dónde', 'cuándo', 'por qué', 'cómo'],
   ],
   fa: [
     ['قطار', 'اتوبوس', 'مترو', 'هواپیما'],
@@ -203,66 +291,74 @@ const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
     ['مرکزی', 'شمالی', 'جنوبی', 'محلی'],
     ['چپ', 'راست', 'مستقیم'],
     ['امروز', 'فردا', 'دیروز', 'امشب'],
-    ['همیشه', 'هرگز', 'گاهی', 'به‌ندرت'],
     ['زود', 'دیر', 'به‌موقع'],
-    ['قهوه', 'چای', 'آب', 'شیر', 'آب‌میوه'],
     ['صبحانه', 'ناهار', 'شام'],
     ['گرم', 'سرد', 'داغ', 'خنک'],
     ['بزرگ', 'کوچک', 'بلند', 'کوتاه'],
     ['گران', 'ارزان', 'رایگان'],
     ['باز', 'بسته', 'شلوغ', 'خلوت'],
     ['برادر', 'خواهر', 'عمو', 'پسرعمو'],
-    ['کجا', 'کی', 'چرا', 'چطور'],
   ],
 };
 
 /**
- * Generates high-confusion, grammatically valid minimal-pair distractors directly
- * by swapping a single semantic token in the correct answer for a non-synonym sibling.
- * E.g. "Centraal Station" -> ["Regionaal Station", "Centraal Plein", "Centraal Vliegveld"]
+ * Generates diverse, high-confusion minimal-pair distractors directly from the correct answer.
+ * - Pass 1 (Structural/Pragmatic): keeps main topic nouns intact and mutates article, container,
+ *   politeness, preposition, modal, or pronoun — at most 1 trap per token position!
+ * - Pass 2 (Semantic Sibling): mutates semantic tokens (e.g. Centraal -> Regionaal, Station -> Plein)
+ *   — at most 1 trap per token position first, then additional siblings if still < 3.
  */
 export function generatePsychometricTraps(correct: string, lang: Language | string): string[] {
   const baseLang = String(lang || 'en').split('-')[0];
-  const groups = SEMANTIC_SWAP_GROUPS[baseLang];
-  if (!groups || !correct) return [];
+  if (!correct) return [];
 
   const trimmed = correct.trim();
   const cleanCorrect = cleanText(trimmed);
   const traps: string[] = [];
   const seen = new Set<string>([cleanCorrect]);
-
-  // Split preserving punctuation/spaces so replacements keep natural formatting
   const tokens = trimmed.split(/(\s+)/);
 
-  for (let tIdx = 0; tIdx < tokens.length; tIdx++) {
-    const rawTok = tokens[tIdx];
-    if (!rawTok || /^\s+$/.test(rawTok)) continue;
+  const collectFromGroups = (groups: string[][] | undefined, maxPerToken: number) => {
+    if (!groups) return;
+    for (let tIdx = 0; tIdx < tokens.length; tIdx++) {
+      const rawTok = tokens[tIdx];
+      if (!rawTok || /^\s+$/.test(rawTok)) continue;
+      const match = rawTok.match(/^([.,!?;:؟،«»"'()[\]¡¿…]*)(.*?)([.,!?;:؟،«»"'()[\]¡¿…]*)$/);
+      if (!match) continue;
+      const [, lead, core, trail] = match;
+      if (!core) continue;
+      const coreLower = core.toLowerCase();
 
-    // Separate leading/trailing punctuation
-    const match = rawTok.match(/^([.,!?;:؟،«»"'()[\]¡¿…]*)(.*?)([.,!?;:؟،«»"'()[\]¡¿…]*)$/);
-    if (!match) continue;
-    const [, lead, core, trail] = match;
-    if (!core) continue;
-    const coreLower = core.toLowerCase();
-
-    for (const group of groups) {
-      if (!group.includes(coreLower)) continue;
-      for (const sibling of group) {
-        if (sibling === coreLower) continue;
-        const replaced = matchCase(core, sibling);
-        const nextTokens = [...tokens];
-        nextTokens[tIdx] = `${lead}${replaced}${trail}`;
-        const candidate = nextTokens.join('').replace(/\s+/g, ' ').trim();
-        const cleanCand = cleanText(candidate);
-        if (!cleanCand || seen.has(cleanCand)) continue;
-        // Preserve question parity
-        if (isQuestionText(trimmed) !== isQuestionText(candidate)) continue;
-        seen.add(cleanCand);
-        traps.push(candidate);
-        if (traps.length >= 4) return traps;
+      let addedForThisToken = 0;
+      for (const group of groups) {
+        if (!group.includes(coreLower)) continue;
+        for (const sibling of group) {
+          if (sibling === coreLower) continue;
+          const replaced = matchCase(core, sibling);
+          const nextTokens = [...tokens];
+          nextTokens[tIdx] = `${lead}${replaced}${trail}`;
+          const candidate = nextTokens.join('').replace(/\s+/g, ' ').trim();
+          const cleanCand = cleanText(candidate);
+          if (!cleanCand || seen.has(cleanCand)) continue;
+          if (isQuestionText(trimmed) !== isQuestionText(candidate)) continue;
+          seen.add(cleanCand);
+          traps.push(candidate);
+          addedForThisToken++;
+          if (traps.length >= 4) return;
+          if (addedForThisToken >= maxPerToken) break;
+        }
+        if (addedForThisToken >= maxPerToken) break;
       }
     }
-  }
+  };
+
+  // Pass 1: Structural / Pragmatic / Quantifier / Preposition traps (max 1 per token -> diverse!)
+  collectFromGroups(STRUCTURAL_TRAP_GROUPS[baseLang], 1);
+  // Pass 2: Semantic-sibling traps (max 1 per token -> diverse!)
+  if (traps.length < 3) collectFromGroups(SEMANTIC_SWAP_GROUPS[baseLang], 1);
+  // Pass 3: Allow a 2nd sibling if still < 3
+  if (traps.length < 3) collectFromGroups(STRUCTURAL_TRAP_GROUPS[baseLang], 2);
+  if (traps.length < 3) collectFromGroups(SEMANTIC_SWAP_GROUPS[baseLang], 2);
 
   return traps;
 }
@@ -296,7 +392,7 @@ function synthesizeParallelFoils(correct: string, lang: Language | string, topic
       }
     } else if (words.length >= 4) {
       if (isFood) {
-        synthesized.push('Ik wil graag wat bestellen.', 'Mag ik een glas water?', 'Het eten smaakt erg lekker.');
+        synthesized.push('Ik wil graag wat bestellen.', 'Het eten smaakt erg lekker.', 'We hebben een tafel gereserveerd.');
       } else if (isTravel) {
         synthesized.push('Ik zoek het treinstation.', 'De bus vertrekt over tien minuten.', 'Het vliegveld is vrij ver.');
       } else {
@@ -417,14 +513,13 @@ function fisherYates<T>(arr: T[]): T[] {
 }
 
 /**
- * دو گزینه برای تمرین «انتخاب از دو»: همیشه پاسخ درست و بهترین گزینهٔ غلط.
+ * دو گزینه برای تمرین «انتخاب از دو»: همیشه پاسخ درست و فریبنده‌ترین گزینهٔ غلط.
  * جای پاسخ درست (اول یا دوم) از روی متن کارت ثابت است تا با هر بار رندر عوض نشود.
  */
 export function pickTwoChoiceOptions(options: string[], correctText: string): string[] {
   const clean = cleanText(correctText.trim());
   const correct = options.find((o) => cleanText(o) === clean) ?? correctText.trim();
   const distractors = options.filter((o) => cleanText(o) !== clean);
-  // Pick the most similar (trickiest!) distractor for 2-choice mode
   let distractor = distractors.sort((a, b) => bigramSimilarity(b, correct) - bigramSimilarity(a, correct))[0];
   if (!distractor) {
     distractor = correct === 'بله' ? 'خیر' : correct === 'Yes' ? 'No' : `${correct} (گزینه دوم)`;
@@ -520,9 +615,10 @@ export function generateChallengingReflexOptions(
     if (isQ && !candIsQ) return;
     if (!isQ && candIsQ) return;
 
-    // RULE 2: WORD COUNT PARITY
+    // RULE 2: STRICT WORD COUNT PARITY (prevents 2-word fragments like "Koffie verkeerd" next to 4-word sentences)
     if (correctWordsCount === 1 && candWordsCount > 2) return;
     if (correctWordsCount >= 3 && candWordsCount <= 1) return;
+    if (correctWordsCount >= 4 && candWordsCount <= 2) return;
 
     // RULE 3: STRICT CEFR LEVEL HORIZON
     if (currentCard.cefrLevel && level) {
@@ -537,47 +633,47 @@ export function generateChallengingReflexOptions(
 
     let score = 50 + baseBonus;
 
-    // Strong Topic Affinity: same domain gets big boost; unrelated domain gets penalized
+    // Strong Topic Affinity
     if (topic && currentCard.topic) {
       if (topic === currentCard.topic) score += 60;
       else score -= 30;
     }
 
-    // Surface / Punctuation Parity: avoid exclamation idioms next to neutral phrases
+    // Surface / Punctuation Parity
     const candIsExclaim = t.endsWith('!');
     if (isExclaim !== candIsExclaim) {
       score -= 45;
     }
 
-    // Length Proximity
+    // Tight Length Proximity
     const ratio = candCharLen / Math.max(1, correctCharLen);
-    if (ratio >= 0.75 && ratio <= 1.35) score += 35;
-    else if (ratio >= 0.6 && ratio <= 1.55) score += 15;
-    else score -= 20;
+    if (ratio >= 0.8 && ratio <= 1.25) score += 40;
+    else if (ratio >= 0.65 && ratio <= 1.45) score += 18;
+    else score -= 25;
 
-    // Word Count Proximity
+    // Tight Word Count Proximity
     const wordDiff = Math.abs(candWordsCount - correctWordsCount);
-    if (wordDiff === 0) score += 25;
+    if (wordDiff === 0) score += 30;
     else if (wordDiff === 1) score += 12;
-    else if (wordDiff >= 3) score -= 25;
+    else score -= 30;
 
-    // Opening Frame Parity (e.g. "Ik ...", "Waar ...", "de ...", "het ...")
+    // Opening Frame Parity
     if (correctFirstWord && candWords[0] === correctFirstWord) {
       score += 30;
     }
 
-    // Shared Lexical Root / Key Word Overlap (e.g. "Station" in "Centraal Station" vs "Busstation")
+    // Shared Lexical Root / Key Word Overlap
     let sharedWords = 0;
     for (const w of candWords) {
       if (w.length >= 3 && correctWordSet.has(w)) sharedWords++;
     }
     if (sharedWords > 0) {
-      score += Math.min(55, sharedWords * 40);
+      score += Math.min(70, sharedWords * 35);
     }
 
-    // Orthographic / Phonetic Bigram Similarity (0..35 pts)
+    // Orthographic / Phonetic Bigram Similarity (0..40 pts)
     const sim = bigramSimilarity(t, correct);
-    score += Math.round(sim * 35);
+    score += Math.round(sim * 40);
 
     // CEFR Level Affinity
     if (level && currentCard.cefrLevel) {
@@ -591,22 +687,18 @@ export function generateChallengingReflexOptions(
       }
     }
 
-    // Subtle Initial-Letter Trap
-    if (cleanT[0] && cleanCorrect[0] && cleanT[0] === cleanCorrect[0]) {
-      score += 8;
-    }
-
     const currentScore = candidateMap.get(t) ?? -Infinity;
     if (score > currentScore) {
       candidateMap.set(t, score);
     }
   };
 
-  // 1. Minimal-pair psychometric traps (grammatically valid, high-confusion near-misses!)
-  // Reserve up to 2 trap slots so questions always feel genuinely challenging & educational
+  // 1. Multi-dimensional psychometric traps (keep-the-keyword structural/pragmatic traps first!)
+  // Allow up to 3 diverse traps so ALL 3 distractors can be genuinely tricky minimal pairs
   const psychometricTraps = generatePsychometricTraps(correct, lang);
-  for (const trap of psychometricTraps.slice(0, 2)) {
-    evaluateAndAdd(trap, currentCard.topic, currentCard.cefrLevel, undefined, 55);
+  for (let i = 0; i < Math.min(3, psychometricTraps.length); i++) {
+    // Earlier traps (Tier A structural/pragmatic) get higher priority
+    evaluateAndAdd(psychometricTraps[i], currentCard.topic, currentCard.cefrLevel, undefined, 75 - i * 5);
   }
 
   // 2. Search curated language cards for same language
@@ -620,7 +712,7 @@ export function generateChallengingReflexOptions(
     }
   }
 
-  // 3. Search Universal Multi-Lingual Concepts (Word Bank for 38 languages)
+  // 3. Search Universal Multi-Lingual Concepts
   for (const concept of UNIVERSAL_CONCEPTS) {
     const conceptWord = concept.words?.[lang];
     if (conceptWord) {
@@ -637,7 +729,6 @@ export function generateChallengingReflexOptions(
     }
   }
 
-  // Sort candidates by descending psychometric quality score
   const sortedCandidates = Array.from(candidateMap.entries())
     .map(([text, score]) => ({ text, score }))
     .sort((a, b) => b.score - a.score);
@@ -651,7 +742,6 @@ export function generateChallengingReflexOptions(
     if (chosenDistractors.length === 3) break;
   }
 
-  // Supplement with remaining psychometric traps if needed
   if (chosenDistractors.length < 3) {
     for (const trap of psychometricTraps) {
       const cleanT = cleanText(trap);
@@ -662,7 +752,6 @@ export function generateChallengingReflexOptions(
     }
   }
 
-  // Supplement with domain-aware synthesized foils if still < 3
   if (chosenDistractors.length < 3) {
     const synth = synthesizeParallelFoils(correct, lang, currentCard.topic);
     for (const s of synth) {
@@ -674,7 +763,6 @@ export function generateChallengingReflexOptions(
     }
   }
 
-  // Final fallback from session pool respecting word-count & language parity
   if (chosenDistractors.length < 3) {
     for (const c of sessionPool) {
       const candText = (isReverse ? c.translation : c.targetText)?.trim();
