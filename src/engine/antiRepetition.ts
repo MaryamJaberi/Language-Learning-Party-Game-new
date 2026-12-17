@@ -1,4 +1,5 @@
 import { CEFRLevel, LanguageCard } from '../../types';
+import { getCardMasteryStatus } from '../services/dictionaryMasteryService';
 import { db, auth } from '../../firebase';
 import { doc, getDoc, setDoc } from 'firebase/firestore';
 
@@ -347,23 +348,30 @@ export function selectCardsAntiRepetition(
   if (uniquePool.length === 0) return [];
 
   // 2. Partition into Unseen (Tier 0), Cooled-Down Seen (Tier 1), and Recently Seen (Tier 2)
-  const unseen: LanguageCard[] = [];
+  // Respect dictionary mastery: 'new' (don't know yet) cards get boosted; 'known' cards get deprioritized.
+  const unseenNew: LanguageCard[] = [];
+  const unseenNormal: LanguageCard[] = [];
+  const unseenKnown: LanguageCard[] = [];
   const cooledDown: { item: LanguageCard; weight: number }[] = [];
-  const recentlySeen: { item: LanguageCard; lastSeenAt: number; count: number }[] = [];
+  const recentlySeen: { item: LanguageCard; lastSeenAt: number; count: number; masteryBoost: number }[] = [];
 
   for (const card of uniquePool) {
+    const mastery = getCardMasteryStatus(card);
+    const masteryBoost = mastery === 'new' ? 3.0 : mastery === 'known' ? 0.15 : 1.0;
     const rec = history[card.id];
     if (!rec || rec.count <= 0) {
-      unseen.push(card);
+      if (mastery === 'new') unseenNew.push(card);
+      else if (mastery === 'known') unseenKnown.push(card);
+      else unseenNormal.push(card);
     } else {
       const ageMs = Math.max(0, now - rec.lastSeenAt);
       if (ageMs >= recentCooldownMs) {
         const ageDays = Math.min(ageMs / (24 * 60 * 60 * 1000), 30);
-        // Strongly favor lower seen count and older lastSeenAt
-        const weight = (1 / Math.pow(1 + rec.count, 1.4)) * (1 + ageDays * 0.6);
+        // Strongly favor lower seen count, older lastSeenAt, and 'new' mastery marks
+        const weight = (1 / Math.pow(1 + rec.count, 1.4)) * (1 + ageDays * 0.6) * masteryBoost;
         cooledDown.push({ item: card, weight });
       } else {
-        recentlySeen.push({ item: card, lastSeenAt: rec.lastSeenAt, count: rec.count });
+        recentlySeen.push({ item: card, lastSeenAt: rec.lastSeenAt, count: rec.count, masteryBoost });
       }
     }
   }
@@ -381,15 +389,23 @@ export function selectCardsAntiRepetition(
     }
   };
 
-  // Tier 0: Unseen cards (unbiased Fisher-Yates shuffle)
-  if (unseen.length > 0) {
-    pushUnique(fisherYatesShuffle(unseen, rng));
+  // Tier 0: Unseen cards ('new' marked first, then normal unseen, then 'known' unseen)
+  if (unseenNew.length > 0) {
+    pushUnique(fisherYatesShuffle(unseenNew, rng));
+  }
+  if (selected.length < requestedCount && unseenNormal.length > 0) {
+    pushUnique(fisherYatesShuffle(unseenNormal, rng));
   }
 
-  // Tier 1: Cooled-down cards (weighted random toward least-seen & oldest)
+  // Tier 1: Cooled-down cards (weighted random toward least-seen, oldest & 'new' marked)
   if (selected.length < requestedCount && cooledDown.length > 0) {
     const needed = requestedCount - selected.length;
     pushUnique(weightedSampleWithoutReplacement(cooledDown, needed, rng));
+  }
+
+  // Known unseen cards come after active learning cards
+  if (selected.length < requestedCount && unseenKnown.length > 0) {
+    pushUnique(fisherYatesShuffle(unseenKnown, rng));
   }
 
   // Tier 2: Pool exhausted → start a new cycle from least-recently-seen cards first!
@@ -408,7 +424,7 @@ export function selectCardsAntiRepetition(
       // Exponential decay by rank: rank 0 (oldest) gets highest weight
       const rankWeight = Math.exp((-rank / Math.max(1, total)) * 4.5);
       const countFactor = 1 / (1 + entry.count * 0.5);
-      return { item: entry.item, weight: rankWeight * countFactor };
+      return { item: entry.item, weight: rankWeight * countFactor * entry.masteryBoost };
     });
 
     // Guarantee the very oldest cards lead the new cycle when needed is small,
