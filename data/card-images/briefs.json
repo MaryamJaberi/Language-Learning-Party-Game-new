@@ -34698,5 +34698,140 @@
    "ja": "もちろんです。どうぞ。",
    "ko": "물론이죠. 여기 있습니다."
   }
+ },
+ "c_i_dont_feel_like_going_out_tonight": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a husband is dressed up and ready to go out, but his wife, cosy on the sofa under a blanket, would rather stay home",
+  "moment": "In a living room in the evening, dark blue window: Sam stands by the door in a smart jacket holding his car keys up and jingling them; Leila is curled up on the sofa under a thick blanket with a mug of tea and a book, shaking her head with a sleepy smile; slippers on her feet",
+  "show": [
+   "evening living room with a dark window",
+   "Sam by the door in a smart jacket holding up car keys",
+   "Leila curled on the sofa under a thick blanket with tea and a book",
+   "slippers"
+  ],
+  "hook": "Leila wrapped in the blanket while Sam holds up the car keys",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "OK, then let's order pizza and watch a film.",
+  "reply_show": "Sam lowers the keys and pulls out his phone, smiling",
+  "reply_tr": {
+   "nl": "Oké, dan bestellen we pizza en kijken we een film.",
+   "de": "Okay, dann bestellen wir Pizza und schauen einen Film.",
+   "fr": "D'accord, alors on commande une pizza et on regarde un film.",
+   "es": "Vale, entonces pedimos pizza y vemos una película.",
+   "it": "Va bene, allora ordiniamo una pizza e guardiamo un film.",
+   "pt": "Tá bom, então vamos pedir pizza e ver um filme.",
+   "tr": "Tamam, o zaman pizza söyleyip film izleyelim.",
+   "pl": "Dobrze, to zamówmy pizzę i obejrzyjmy film.",
+   "uk": "Гаразд, тоді замовимо піцу й подивимося фільм.",
+   "ar": "حسنًا، لنطلب بيتزا ونشاهد فيلمًا.",
+   "fa": "باشه، پس پیتزا سفارش بدیم و فیلم ببینیم.",
+   "hi": "ठीक है, तो पिज़्ज़ा मँगाते हैं और फ़िल्म देखते हैं।",
+   "zh": "好吧，那我们点披萨看电影吧。",
+   "ja": "じゃあ、ピザを頼んで映画を見よう。",
+   "ko": "좋아, 그럼 피자 시켜서 영화 보자."
+  }
+ },
+ "c_im_a_bit_torn_between_the_two": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at an ice-cream parlour a young woman cannot choose between two flavours, and the server offers a little taste of each",
+  "moment": "At an ice-cream parlour counter with a glass display of colourful ice-cream tubs: Nika leans toward the glass, one finger pointing at a pink strawberry tub and the other at a brown chocolate tub, with a puzzled face; Adam the server, in an apron and cap behind the counter, holds out two tiny tasting spoons, one pink and one brown",
+  "show": [
+   "ice-cream parlour counter with a glass display of colourful tubs",
+   "Nika pointing at a pink tub and a brown tub at the same time, puzzled",
+   "Adam in an apron and cap holding out two tiny tasting spoons"
+  ],
+  "hook": "Nika's two fingers pointing at two different tubs at once",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "price tags"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Why not try a little of each?",
+  "reply_show": "Adam holds out two tiny tasting spoons",
+  "reply_tr": {
+   "nl": "Waarom proef je niet van allebei een beetje?",
+   "de": "Probier doch von beiden ein bisschen!",
+   "fr": "Pourquoi ne pas goûter un peu des deux ?",
+   "es": "¿Por qué no pruebas un poco de cada uno?",
+   "it": "Perché non ne assaggi un po' di entrambi?",
+   "pt": "Por que não prova um pouquinho de cada?",
+   "tr": "Neden ikisinden de biraz tatmıyorsun?",
+   "pl": "Może spróbujesz trochę obu?",
+   "uk": "Чому б не скуштувати трохи обох?",
+   "ar": "لماذا لا تتذوقين قليلًا من كل واحد؟",
+   "fa": "چرا از هر دو یه کم امتحان نمی‌کنی؟",
+   "hi": "दोनों में से थोड़ा-थोड़ा चखकर क्यों नहीं देखतीं?",
+   "zh": "为什么不每种都尝一点呢？",
+   "ja": "両方少しずつ味見してみたら？",
+   "ko": "둘 다 조금씩 맛보는 건 어때요?"
+  }
+ },
+ "c_i_owe_you_an_apology": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a young man arrives very late at a café where his friend has been waiting, and he apologises with a cake",
+  "moment": "In a café: Nika sits alone at a small table with an empty coffee cup and an empty plate in front of her and her arms crossed; Adam rushes in with his coat half on, out of breath, and holds out a small plate with a slice of cake toward her, with an apologetic face and one hand on his heart",
+  "show": [
+   "café table with an empty coffee cup and empty plate",
+   "Nika sitting with arms crossed",
+   "Adam rushing in with his coat half on, holding out a slice of cake",
+   "Adam's hand on his heart"
+  ],
+  "hook": "the empty cup in front of Nika and the peace-offering cake",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Apology accepted. But you're paying!",
+  "reply_show": "Nika starts to smile and uncrosses her arms toward the cake",
+  "reply_tr": {
+   "nl": "Excuses aanvaard. Maar jij betaalt!",
+   "de": "Entschuldigung angenommen. Aber du zahlst!",
+   "fr": "Excuses acceptées. Mais c'est toi qui paies !",
+   "es": "Disculpa aceptada. ¡Pero pagas tú!",
+   "it": "Scuse accettate. Ma paghi tu!",
+   "pt": "Desculpas aceitas. Mas você paga!",
+   "tr": "Özür kabul edildi. Ama hesap senden!",
+   "pl": "Przeprosiny przyjęte. Ale ty płacisz!",
+   "uk": "Вибачення прийнято. Але платиш ти!",
+   "ar": "اعتذار مقبول. لكنك ستدفع!",
+   "fa": "عذرخواهی قبول. ولی حساب با تو!",
+   "hi": "माफ़ी मंज़ूर। लेकिन पैसे तुम दोगे!",
+   "zh": "道歉接受。但是你请客！",
+   "ja": "許すよ。でもおごりね！",
+   "ko": "사과 받아줄게. 대신 네가 사!"
+  }
  }
 }
