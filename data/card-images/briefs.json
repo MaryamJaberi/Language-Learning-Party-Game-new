@@ -33525,5 +33525,112 @@
    "omid",
    "sam"
   ]
+ },
+ "c_if_everyone_used_less_plastic_it_would_make_a_difference": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a mother and son clean plastic off a beach and see that many small actions together make the beach clean again",
+  "moment": "On a sandy beach split in two: on the left half the sand is littered with plastic bottles and bags and a seagull is stuck in a plastic ring; on the right half the sand is clean and a crab walks freely; in the middle Leila holds a big bag full of collected plastic and Timo, in a jacket and trousers, frees the seagull from the plastic ring as it flaps away",
+  "show": [
+   "beach half littered with plastic bottles and bags",
+   "other half clean with a crab",
+   "Leila with a big bag of collected plastic",
+   "Timo, fully dressed, freeing a seagull from a plastic ring"
+  ],
+  "hook": "the clean half of the beach next to the plastic-covered half",
+  "avoid": [
+   "text",
+   "numbers",
+   "labels on bottles",
+   "logos",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ]
+ },
+ "c_ill_walk_you_to_the_station": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "after a family dinner a man offers to walk his sister-in-law to the station through the dark streets, and she gladly accepts",
+  "moment": "On a dark city street at night after a dinner, with street lamps and a lit train station at the end of the street: Omid pulls on his coat in the doorway and points down the street toward the station; Leila, in her coat with her bag, smiles gratefully and links her arm with his",
+  "show": [
+   "dark street at night with street lamps",
+   "lit train station at the end of the street",
+   "Omid pulling on his coat, pointing to the station",
+   "Leila linking arms with him, grateful"
+  ],
+  "hook": "the lit station at the end of the dark street they are about to walk to",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "That's kind of you, thanks!",
+  "reply_show": "Leila links her arm with Omid's and smiles",
+  "reply_tr": {
+   "nl": "Wat lief van je, bedankt!",
+   "de": "Das ist nett von dir, danke!",
+   "fr": "C'est gentil, merci !",
+   "es": "¡Qué amable, gracias!",
+   "it": "Sei gentile, grazie!",
+   "pt": "Que gentileza, obrigada!",
+   "tr": "Çok naziksin, teşekkürler!",
+   "pl": "To miłe z twojej strony, dzięki!",
+   "uk": "Як мило, дякую!",
+   "ar": "هذا لطف منك، شكرًا!",
+   "fa": "لطف داری، مرسی!",
+   "hi": "आप बहुत अच्छे हैं, धन्यवाद!",
+   "zh": "你真好，谢谢！",
+   "ja": "優しいね、ありがとう！",
+   "ko": "친절하네요, 고마워요!"
+  }
+ },
+ "c_its_a_small_world": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "on holiday in a far-away market two people from the same town unexpectedly bump into each other",
+  "moment": "In a colourful foreign market with palm trees and stalls of spices and fruit: Sam in a sun hat with a camera turns around and freezes in surprise, pointing at Adam; Adam, holding a coconut with a straw, points back at Sam with his mouth open in joyful surprise",
+  "show": [
+   "colourful far-away market with palm trees and spice and fruit stalls",
+   "Sam in a sun hat with a camera, pointing in surprise",
+   "Adam with a coconut pointing back, joyfully surprised"
+  ],
+  "hook": "the two of them pointing at each other in a far-away market",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "price tags"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "What are you doing here?!",
+  "reply_show": "Adam points back at Sam with his mouth open",
+  "reply_tr": {
+   "nl": "Wat doe jij hier?!",
+   "de": "Was machst du denn hier?!",
+   "fr": "Qu'est-ce que tu fais là ?!",
+   "es": "¡¿Qué haces tú aquí?!",
+   "it": "Che ci fai qui?!",
+   "pt": "O que você está fazendo aqui?!",
+   "tr": "Senin burada ne işin var?!",
+   "pl": "Co ty tu robisz?!",
+   "uk": "Що ти тут робиш?!",
+   "ar": "ماذا تفعل هنا؟!",
+   "fa": "تو اینجا چی‌کار می‌کنی؟!",
+   "hi": "तुम यहाँ क्या कर रहे हो?!",
+   "zh": "你怎么在这儿？！",
+   "ja": "ここで何してるの？！",
+   "ko": "여기서 뭐 해요?!"
+  }
  }
 }
