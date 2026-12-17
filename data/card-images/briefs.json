@@ -34524,15 +34524,15 @@
  "c_the_presentation_went_better_than_i_expected": {
   "kind": "scene",
   "cat": "CAT_WORK",
-  "idea": "right after her presentation a young woman walks out of the meeting room relieved and happy, while colleagues still clap behind her",
-  "moment": "At the glass door of a meeting room: behind the glass, colleagues around a table are clapping in front of a screen showing a simple rising bar chart with no numbers; Nika steps out holding her laptop to her chest, letting out a big relieved breath with a surprised happy face; Adam in the corridor holds out a cup of coffee to her and raises his eyebrows, asking",
+  "idea": "right after her presentation a woman walks out of the meeting room relieved and happy, while colleagues still clap behind her",
+  "moment": "At the glass door of a meeting room: behind the glass, colleagues around a table are clapping in front of a screen showing a simple rising bar chart with no numbers; Leila steps out holding her laptop to her chest, letting out a big relieved breath with a surprised happy face; Sam in the corridor holds out a cup of coffee to her and raises his eyebrows, asking",
   "show": [
    "meeting room behind glass with clapping colleagues",
    "screen with a simple rising bar chart, no numbers",
-   "Nika stepping out, laptop to her chest, relieved and surprised",
-   "Adam in the corridor offering her a coffee"
+   "Leila stepping out, laptop to her chest, relieved and surprised",
+   "Sam in the corridor offering her a coffee"
   ],
-  "hook": "the colleagues clapping behind the glass while Nika breathes out in relief",
+  "hook": "the colleagues clapping behind the glass while Leila breathes out in relief",
   "avoid": [
    "text",
    "numbers",
@@ -34542,11 +34542,11 @@
    "logos"
   ],
   "cast": [
-   "nika",
-   "adam"
+   "leila",
+   "sam"
   ],
   "reply": "I knew it! Well done!",
-  "reply_show": "Adam hands her a coffee with a proud smile",
+  "reply_show": "Sam hands her a coffee with a proud smile",
   "reply_tr": {
    "nl": "Ik wist het! Goed gedaan!",
    "de": "Ich wusste es! Gut gemacht!",
