@@ -66576,14 +66576,17 @@
   "en": "I'll have a look at the menu first",
   "character": "nika",
   "file": "c_ill_have_a_look_at_the_menu_first.webp",
-  "prompt": "Card illustration for the phrase \"I'll have a look at the menu first\". Setting: at a restaurant table. Eva is pointing towards a waiter. A waiter is listening. Eva is the one saying \"I'll have a look at the menu first\" to a waiter. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll have a look at the menu first\". What a learner must understand from the picture alone: at a café a man wants to read the menu before ordering, and the waiter gives him time. The moment: At a café table: Omid opens a big folded menu with pictures of dishes, holding up one finger with a polite smile; Adam the waiter stands beside the table with a little notepad and pencil, nodding and taking a step back. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: big open menu with pictures of food, Omid holding up one finger politely, Adam with a notepad, nodding and stepping back. The detail that makes it stick: the big open menu and the one raised finger saying wait. Two people talk: the first person says \"I'll have a look at the menu first\" and the second person answers \"Of course, take your time.\". Show the answer through action and objects, never as words: Adam nods and steps back with his notepad. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, prices, writing on the menu, signs with writing. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Eva is pointing towards a waiter. A waiter is listening. Eva is the one saying \"I'll have a look at the menu first\" to a waiter.",
   "cast": [
-   "eva"
+   "omid",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2608,
@@ -68253,15 +68256,19 @@
   "en": "The landlord still hasn't fixed the heating",
   "character": "leila",
   "file": "c_the_landlord_still_hasnt_fixed_the_heating.webp",
-  "prompt": "Card illustration for the phrase \"The landlord still hasn't fixed the heating\". Setting: in a cozy family living room. Zara is smiling. Tony is listening. Zara is the one saying \"The landlord still hasn't fixed the heating\" to Tony. A lamp clearly visible. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The landlord still hasn't fixed the heating\". What a learner must understand from the picture alone: a family sits in a freezing flat because the broken heating has still not been repaired. The moment: In a chilly living room with frost on the window: Leila, wearing a coat and scarf indoors, touches a cold radiator with a frown; Timo and Mia huddle together under a thick blanket on the sofa, their breath showing as little puffs of mist; Sam stands with his arms wrapped round himself, shaking his head. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: frost on the window, cold radiator with Leila's hand on it, Leila in coat and scarf indoors, Timo and Mia huddled under a blanket with misty breath, Sam hugging himself, shaking his head. The detail that makes it stick: coats and misty breath indoors next to the cold radiator. Two people talk: the first person says \"The landlord still hasn't fixed the heating\" and the second person answers \"I'll call him again today.\". Show the answer through action and objects, never as words: Sam shakes his head and reaches for his phone. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, thermometers with numbers, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Zara is smiling. Tony is listening. Zara is the one saying \"The landlord still hasn't fixed the heating\" to Tony.",
   "cast": [
-   "zara",
-   "tony"
+   "leila",
+   "sam",
+   "timo",
+   "mia"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2673,
@@ -69050,15 +69057,17 @@
   "en": "I was wondering if you'd like to join us",
   "character": "rosa",
   "file": "c_i_was_wondering_if_youd_like_to_join_us.webp",
-  "prompt": "Card illustration for the question \"I was wondering if you'd like to join us\": a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I was wondering if you'd like to join us\". What a learner must understand from the picture alone: at a picnic in the park a young woman invites a passer-by friend to come and sit with her group. The moment: In a sunny park: Nika sits on a big picnic blanket with fruit and sandwiches and pats the empty spot next to her, smiling and waving Adam over; Adam, walking past with a drink in his hand, stops and grins, already stepping onto the blanket. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: picnic blanket with fruit and sandwiches in a park, Nika patting the empty spot next to her, Adam with a drink stepping toward the blanket, grinning. The detail that makes it stick: the empty spot on the blanket being patted for Adam. Two people talk: the first person says \"I was wondering if you'd like to join us\" and the second person answers \"I'd love to!\". Show the answer through action and objects, never as words: Adam grins and steps onto the blanket. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, signs with writing, logos. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Nika looks thoughtful and unsure and is with a hand on the chin. Timo is listening. Nika is the one saying \"I was wondering if you'd like to join us\" to Timo.",
   "cast": [
    "nika",
-   "timo"
+   "adam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2708,
@@ -69450,14 +69459,17 @@
   "en": "I need to change some money",
   "character": "rosa",
   "file": "c_i_need_to_change_some_money.webp",
-  "prompt": "Card illustration for the phrase \"I need to change some money\". Setting: at a bank counter. Nora is holding some money. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I need to change some money\". What a learner must understand from the picture alone: at the airport a traveller goes to the currency exchange counter to swap her money for another currency. The moment: At a currency exchange counter in an airport hall with a suitcase beside her: Leila slides a few blue banknotes under the glass window; behind the glass Adam, in a neat uniform shirt, is counting out a fan of differently coloured green banknotes for her. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: currency exchange counter with a glass window in an airport, Leila sliding blue banknotes under the glass, Adam behind the glass counting out green banknotes, suitcase next to Leila. The detail that makes it stick: blue notes going in and differently coloured green notes coming out. Two people talk: the first person says \"I need to change some money\" and the second person answers \"Of course. Here you are.\". Show the answer through action and objects, never as words: Adam counts out the green banknotes for her. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, currency symbols, exchange-rate boards, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a bank counter. Nora is holding some money.",
   "cast": [
-   "nora"
+   "leila",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2724,

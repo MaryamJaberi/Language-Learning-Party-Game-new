@@ -32243,5 +32243,176 @@
   "cast": [
    "sam"
   ]
+ },
+ "c_i_need_to_change_some_money": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at the airport a traveller goes to the currency exchange counter to swap her money for another currency",
+  "moment": "At a currency exchange counter in an airport hall with a suitcase beside her: Leila slides a few blue banknotes under the glass window; behind the glass Adam, in a neat uniform shirt, is counting out a fan of differently coloured green banknotes for her",
+  "show": [
+   "currency exchange counter with a glass window in an airport",
+   "Leila sliding blue banknotes under the glass",
+   "Adam behind the glass counting out green banknotes",
+   "suitcase next to Leila"
+  ],
+  "hook": "blue notes going in and differently coloured green notes coming out",
+  "avoid": [
+   "text",
+   "numbers",
+   "currency symbols",
+   "exchange-rate boards",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Of course. Here you are.",
+  "reply_show": "Adam counts out the green banknotes for her",
+  "reply_tr": {
+   "nl": "Natuurlijk. Alstublieft.",
+   "de": "Natürlich. Bitte schön.",
+   "fr": "Bien sûr. Voilà.",
+   "es": "Claro. Aquí tiene.",
+   "it": "Certo. Ecco a lei.",
+   "pt": "Claro. Aqui está.",
+   "tr": "Tabii. Buyurun.",
+   "pl": "Oczywiście. Proszę bardzo.",
+   "uk": "Звісно. Ось, будь ласка.",
+   "ar": "بالطبع. تفضلي.",
+   "fa": "حتماً. بفرمایید.",
+   "hi": "ज़रूर। यह लीजिए।",
+   "zh": "当然。给您。",
+   "ja": "かしこまりました。どうぞ。",
+   "ko": "물론이죠. 여기 있습니다."
+  }
+ },
+ "c_i_was_wondering_if_youd_like_to_join_us": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a picnic in the park a young woman invites a passer-by friend to come and sit with her group",
+  "moment": "In a sunny park: Nika sits on a big picnic blanket with fruit and sandwiches and pats the empty spot next to her, smiling and waving Adam over; Adam, walking past with a drink in his hand, stops and grins, already stepping onto the blanket",
+  "show": [
+   "picnic blanket with fruit and sandwiches in a park",
+   "Nika patting the empty spot next to her",
+   "Adam with a drink stepping toward the blanket, grinning"
+  ],
+  "hook": "the empty spot on the blanket being patted for Adam",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "I'd love to!",
+  "reply_show": "Adam grins and steps onto the blanket",
+  "reply_tr": {
+   "nl": "Heel graag!",
+   "de": "Sehr gern!",
+   "fr": "Avec plaisir !",
+   "es": "¡Me encantaría!",
+   "it": "Molto volentieri!",
+   "pt": "Adoraria!",
+   "tr": "Çok isterim!",
+   "pl": "Bardzo chętnie!",
+   "uk": "Із задоволенням!",
+   "ar": "يسعدني ذلك!",
+   "fa": "با کمال میل!",
+   "hi": "ज़रूर, बहुत खुशी से!",
+   "zh": "我很乐意！",
+   "ja": "喜んで！",
+   "ko": "좋아요!"
+  }
+ },
+ "c_the_landlord_still_hasnt_fixed_the_heating": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a family sits in a freezing flat because the broken heating has still not been repaired",
+  "moment": "In a chilly living room with frost on the window: Leila, wearing a coat and scarf indoors, touches a cold radiator with a frown; Timo and Mia huddle together under a thick blanket on the sofa, their breath showing as little puffs of mist; Sam stands with his arms wrapped round himself, shaking his head",
+  "show": [
+   "frost on the window",
+   "cold radiator with Leila's hand on it",
+   "Leila in coat and scarf indoors",
+   "Timo and Mia huddled under a blanket with misty breath",
+   "Sam hugging himself, shaking his head"
+  ],
+  "hook": "coats and misty breath indoors next to the cold radiator",
+  "avoid": [
+   "text",
+   "numbers",
+   "thermometers with numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "timo",
+   "mia"
+  ],
+  "reply": "I'll call him again today.",
+  "reply_show": "Sam shakes his head and reaches for his phone",
+  "reply_tr": {
+   "nl": "Ik bel hem vandaag weer.",
+   "de": "Ich rufe ihn heute nochmal an.",
+   "fr": "Je le rappelle aujourd'hui.",
+   "es": "Le vuelvo a llamar hoy.",
+   "it": "Lo richiamo oggi.",
+   "pt": "Vou ligar para ele de novo hoje.",
+   "tr": "Bugün onu tekrar arayacağım.",
+   "pl": "Zadzwonię do niego dziś jeszcze raz.",
+   "uk": "Я сьогодні знову йому подзвоню.",
+   "ar": "سأتصل به مرة أخرى اليوم.",
+   "fa": "امروز دوباره بهش زنگ می‌زنم.",
+   "hi": "मैं आज फिर उसे फ़ोन करूँगा।",
+   "zh": "我今天再给他打电话。",
+   "ja": "今日また電話するよ。",
+   "ko": "오늘 다시 전화할게."
+  }
+ },
+ "c_ill_have_a_look_at_the_menu_first": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a café a man wants to read the menu before ordering, and the waiter gives him time",
+  "moment": "At a café table: Omid opens a big folded menu with pictures of dishes, holding up one finger with a polite smile; Adam the waiter stands beside the table with a little notepad and pencil, nodding and taking a step back",
+  "show": [
+   "big open menu with pictures of food",
+   "Omid holding up one finger politely",
+   "Adam with a notepad, nodding and stepping back"
+  ],
+  "hook": "the big open menu and the one raised finger saying wait",
+  "avoid": [
+   "text",
+   "numbers",
+   "prices",
+   "writing on the menu",
+   "signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "Of course, take your time.",
+  "reply_show": "Adam nods and steps back with his notepad",
+  "reply_tr": {
+   "nl": "Natuurlijk, neem de tijd.",
+   "de": "Natürlich, lassen Sie sich Zeit.",
+   "fr": "Bien sûr, prenez votre temps.",
+   "es": "Claro, tómese su tiempo.",
+   "it": "Certo, faccia con calma.",
+   "pt": "Claro, fique à vontade.",
+   "tr": "Tabii, acele etmeyin.",
+   "pl": "Oczywiście, proszę się nie spieszyć.",
+   "uk": "Звісно, не поспішайте.",
+   "ar": "بالطبع، خذ وقتك.",
+   "fa": "حتماً، عجله نکنید.",
+   "hi": "ज़रूर, आराम से देखिए।",
+   "zh": "当然，您慢慢看。",
+   "ja": "どうぞ、ごゆっくり。",
+   "ko": "물론이죠, 천천히 보세요."
+  }
  }
 }
