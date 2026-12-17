@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { 
   Language,
+  CEFRLevel,
   GameSettings, 
   GameStatus, 
   GameHistoryEntry, 
@@ -60,6 +61,7 @@ import { tx, txt } from './i18n/runtime';
 import { mixPatternCardsIntoSession } from './patterns';
 import { initThemeSystem } from './themeManager';
 import { recordCompletedRound } from './src/services/retentionService';
+import BlitzDuelModal from './components/BlitzDuelModal';
 
 type ScreenType = 'INTRO' | 'LANGUAGE_SELECT' | 'CATEGORIES' | 'SETUP' | 'PLAYERS' | 'SEATING_CONFIRM' | 'GAME' | 'HISTORY' | 'HELP' | 'ONLINE_LOBBY' | 'ONLINE_GAME' | 'SINGLE_PLAYER' | 'SINGLE_REPORT' | 'DUEL_GAME' | 'ONLINE_DUEL' | 'LEITNER' | 'DICTIONARY';
 
@@ -91,6 +93,8 @@ const App: React.FC = () => {
 
   // Single-Player State
   const [isSingleSetupOpen, setIsSingleSetupOpen] = useState(false);
+  const [isBlitzOpen, setIsBlitzOpen] = useState(false);
+  const [blitzCards, setBlitzCards] = useState<LanguageCard[]>([]);
   const [isLeaderboardOpen, setIsLeaderboardOpen] = useState(false);
   const [singlePlayerSettings, setSinglePlayerSettings] = useState<SinglePlayerSettings>({
     targetLanguage: 'en',
@@ -792,6 +796,25 @@ const App: React.FC = () => {
     });
   };
 
+  /** 60-Second Instant Blitz Duel ("Dead-Time" Quick Match) */
+  const handleOpenBlitz = async () => {
+    const targetLang = settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl';
+    const nativeLang = settings.nativeLanguage || settings.language || (isRtlLang(settings.language) ? 'fa' : 'en');
+    const level =
+      settings.cefrLevel && settings.cefrLevel !== 'all'
+        ? settings.cefrLevel
+        : singlePlayerSettings.cefrLevel || 'A1';
+    const decksPending = loadDecksIfNeeded([targetLang, nativeLang, 'en']);
+    if (decksPending) await decksPending;
+    const pool = getUniqueCardsForSession(targetLang, nativeLang, level, settings.selectedCategories, 14, false);
+    const fallbackPool =
+      pool.length > 0
+        ? pool
+        : buildSessionCardPool([targetLang], settings.selectedCategories, level, nativeLang, 'standard').slice(0, 14);
+    setBlitzCards(fallbackPool);
+    setIsBlitzOpen(true);
+  };
+
   const handlePracticeWeakCards = (weakCards: LanguageCard[]) => {
     setSinglePlayerCards(weakCards);
     setSinglePlayerSettings(prev => ({
@@ -1003,6 +1026,21 @@ const App: React.FC = () => {
       {/* Remote Version Gate (Force Update / Optional Update Banner) */}
       <UpdateGate language={settings.language} />
 
+      {/* 60-Second Instant Blitz Duel Modal */}
+      <BlitzDuelModal
+        isOpen={isBlitzOpen}
+        onClose={() => setIsBlitzOpen(false)}
+        cards={blitzCards}
+        targetLanguage={settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl'}
+        nativeLanguage={settings.nativeLanguage || settings.language || 'fa'}
+        cefrLevel={(settings.cefrLevel && settings.cefrLevel !== 'all' ? settings.cefrLevel : singlePlayerSettings.cefrLevel || 'A1') as CEFRLevel}
+        isRTL={isRtlLang(settings.language)}
+        onPlayAgain={() => {
+          setIsBlitzOpen(false);
+          setTimeout(() => { handleOpenBlitz(); }, 50);
+        }}
+      />
+
       {/* Offline PWA Connectivity Indicator */}
       <OfflineIndicator language={settings.language} />
 
@@ -1015,6 +1053,7 @@ const App: React.FC = () => {
           onLanguageChange={handleGlobalLanguageChange}
           onNext={() => setCurrentScreen('SETUP')}
           onQuickStart={handleQuickStart}
+          onOpenBlitz={handleOpenBlitz}
           onOpenSinglePlayer={handleOpenSinglePlayer}
           onOpenDuel={handleOpenDuel}
           onOpenOnline={() => setCurrentScreen('ONLINE_LOBBY')}

@@ -12,7 +12,15 @@ import { LanguagePickerModal } from '../components/LanguagePickerModal';
 import { UserProfileModal } from '../components/lazyModals';
 import { SoundHeaderButton } from '../components/SoundHeaderButton';
 import ArcadeBackground from '../components/ArcadeBackground';
-import { getRetentionProfile, getLifecyclePrompt } from '../src/services/retentionService';
+import {
+  claimDailyChest,
+  getLeagueMeta,
+  getLifecyclePrompt,
+  getRetentionProfile,
+  updateNotificationPref,
+  type RetentionProfile,
+} from '../src/services/retentionService';
+import { Bell, BellOff, Gift } from 'lucide-react';
 import { BookOpenText, 
   Gamepad2, 
   Trophy, 
@@ -64,6 +72,7 @@ interface Props {
   onLanguageChange: (l: Language) => void;
   onNext: () => void;
   onQuickStart?: () => void;
+  onOpenBlitz?: () => void;
   onOpenSinglePlayer: () => void;
   onOpenDuel?: () => void;
   onOpenOnline: () => void;
@@ -83,6 +92,7 @@ const IntroScreen: React.FC<Props> = ({
   onLanguageChange, 
   onNext, 
   onQuickStart,
+  onOpenBlitz,
   onOpenSinglePlayer,
   onOpenDuel,
   onOpenOnline,
@@ -98,6 +108,8 @@ const IntroScreen: React.FC<Props> = ({
   const [mascotBounce, setMascotBounce] = useState(false);
   const [partyEmote, setPartyEmote] = useState<string | null>(null);
   const [user, setUser] = useState<User | null>(null);
+  const [retProfile, setRetProfile] = useState<RetentionProfile>(() => getRetentionProfile());
+  const [chestToast, setChestToast] = useState<string | null>(null);
   const [avatarFailed, setAvatarFailed] = useState(false);
   useEffect(() => { setAvatarFailed(false); }, [user?.photoURL]);
   const [isAuthLoading, setIsAuthLoading] = useState(false);
@@ -333,20 +345,6 @@ const IntroScreen: React.FC<Props> = ({
             <Bot size={20} className="text-[var(--saffron)]" />
           </button>
 
-          {/* Public Nearby Meetups Map (Open to all users) */}
-          <button
-            id="header-meetup-map-btn"
-            onClick={() => {
-              sound.playClick();
-              setIsAdminMeetupMapOpen(true);
-            }}
-            aria-label={tx(isRTL, 'نقشه دورهمی‌های اطراف (Google Maps)', 'Nearby Meetups Map (Google Maps)')}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--turq)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
-            title={tx(isRTL, 'دورهمی‌های حضوری اطراف روی نقشه', 'Find Nearby In-Person Meetups')}
-          >
-            <MapPin size={20} className="text-[var(--turq)]" />
-          </button>
-
           {/* User Profile button (Hosts History, Records & Leaderboard) */}
           <button
             id="header-profile-btn"
@@ -501,33 +499,85 @@ const IntroScreen: React.FC<Props> = ({
           </div>
         )}
 
-        {/* Quick-Start Activation (<15s) + Client-Side Retention Progress Strip */}
+        {/* SOLO-FIRST HERO: Retention Progress, Daily Quests, Micro-Word Notifications & Dead-Time Instant Play */}
         <div
           data-testid="intro-retention-strip"
-          className="w-full rounded-2xl border border-[var(--lapis)]/25 bg-[var(--panel)] p-3 shadow-xs space-y-2 text-start"
+          className="w-full rounded-2xl border border-[var(--lapis)]/25 bg-[var(--panel)] p-3 shadow-xs space-y-2.5 text-start"
         >
           {(() => {
-            const retProfile = getRetentionProfile();
             const lifecycleMsg = getLifecyclePrompt(retProfile, isRTL);
+            const league = getLeagueMeta(retProfile.trophies || 0);
+            const dq = retProfile.dailyQuests;
+            const allQuestsDone = Boolean(dq && dq.quests.every((q) => q.progress >= q.target));
+            const notifOn = Boolean(retProfile.notificationPref?.enabled);
+
+            const handleToggleNotifications = () => {
+              sound.playClick();
+              const nextEnabled = !notifOn;
+              const sampleMicroWords = [
+                { title: tx(isRTL, '💡 کلمهٔ امروز: Een glas thee', '💡 Word of the Day: Een glas thee'), body: tx(isRTL, 'یک استکان چای — لمس کن تا تلفظش را بشنوی', 'A glass of tea — tap to practice!') },
+                { title: tx(isRTL, '💡 نکتهٔ سریع: Centraal Station', '💡 Quick Tip: Centraal Station'), body: tx(isRTL, 'ایستگاه مرکزی قطار — ۶۰ ثانیه تمرین؟', 'Central Station — 60s practice?') },
+                { title: tx(isRTL, '💡 عبارت روز: Tot morgen!', '💡 Daily Phrase: Tot morgen!'), body: tx(isRTL, 'تا فردا! — استریکت را زنده نگه دار', 'See you tomorrow! Keep your streak alive') },
+              ];
+              const updated = updateNotificationPref({ enabled: nextEnabled }, sampleMicroWords, isRTL);
+              setRetProfile(updated);
+              setChestToast(
+                nextEnabled
+                  ? tx(isRTL, '🔔 نوتیف کلمهٔ روز (۳ بار در روز) و نجات استریک فعال شد!', '🔔 Daily micro-words (3x/day) & streak rescue enabled!')
+                  : tx(isRTL, 'نوتیفیکیشن روزانه خاموش شد.', 'Daily reminders turned off.')
+              );
+              window.setTimeout(() => setChestToast(null), 3200);
+            };
+
+            const handleClaimChest = () => {
+              sound.playWinner();
+              const { claimed, profile: nextP } = claimDailyChest();
+              if (claimed) {
+                setRetProfile(nextP);
+                setChestToast(tx(isRTL, '🎁 صندوقچه باز شد! +۱ فریز استریک ❄️ و +۴۰ کاپ 🏆', '🎁 Chest opened! +1 Streak Freeze ❄️ & +40 Trophies 🏆'));
+                window.setTimeout(() => setChestToast(null), 3500);
+              }
+            };
+
             return (
               <>
-                <div className="flex items-center justify-between gap-2 flex-wrap">
+                <div className="flex items-center justify-between gap-1.5 flex-wrap">
                   <div className="flex items-center gap-1.5 flex-wrap">
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--saffron-soft)] text-[var(--ink)] text-[11px] font-black">
                       <span>🔥</span>
                       <span>{tx(isRTL, `${retProfile.dailyStreak} روز`, `${retProfile.dailyStreak}d`)}</span>
                     </span>
-                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--ink)] text-[11px] font-black">
-                      <span>✨</span>
-                      <span>{tx(isRTL, `${retProfile.masteredWordIds.length} واژه`, `${retProfile.masteredWordIds.length} words`)}</span>
+                    <span
+                      title={tx(isRTL, 'فریز استریک: اگر یک روز یادت رفت، استریکت را نجات می‌دهد', 'Streak Freeze protects a missed day')}
+                      className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300 text-[11px] font-black"
+                    >
+                      <span>❄️</span>
+                      <span>{retProfile.streakFreezes ?? 1}</span>
                     </span>
-                    {retProfile.unlockedBadges.length > 0 && (
-                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--lapis-soft)] text-[var(--lapis)] text-[11px] font-black">
-                        <span>🏅</span>
-                        <span>{retProfile.unlockedBadges.length}</span>
-                      </span>
-                    )}
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--ink)] text-[11px] font-black">
+                      <span>{league.icon}</span>
+                      <span>{retProfile.trophies ?? 0}</span>
+                    </span>
                   </div>
+
+                  <button
+                    type="button"
+                    data-testid="intro-notif-toggle-btn"
+                    onClick={handleToggleNotifications}
+                    title={tx(isRTL, 'ارسال روزانه ۲–۳ کلمه و یادآور استریک در نوتیفیکیشن', 'Daily 2–3 micro-words & streak rescue notifications')}
+                    className={`min-h-[30px] px-2.5 py-1 rounded-full border text-[10.5px] font-black flex items-center gap-1 cursor-pointer active:scale-95 transition-all ${
+                      notifOn
+                        ? 'bg-[var(--lapis)] border-[var(--lapis)] text-white'
+                        : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)]'
+                    }`}
+                  >
+                    {notifOn ? <Bell size={12} /> : <BellOff size={12} />}
+                    <span>{notifOn ? tx(isRTL, 'کلمهٔ روز فعال', 'Daily Tips On') : tx(isRTL, 'نوتیف کلمهٔ روز', 'Daily Tips')}</span>
+                  </button>
+                </div>
+
+                {/* Instant Dead-Time Action Buttons (Solo 15s + 60s Instant Blitz) */}
+                <div className="grid grid-cols-2 gap-2">
                   {onQuickStart && (
                     <button
                       type="button"
@@ -536,76 +586,79 @@ const IntroScreen: React.FC<Props> = ({
                         sound.playStartGame();
                         onQuickStart();
                       }}
-                      className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-xs font-black flex items-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer shrink-0"
+                      className="min-h-[42px] px-3 py-2 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
                     >
                       <Sparkles size={14} />
                       <span>{tx(isRTL, 'شروع فوری (۱۵ ثانیه)', 'Quick Play (15s)')}</span>
                     </button>
                   )}
+                  {onOpenBlitz && (
+                    <button
+                      type="button"
+                      data-testid="intro-blitz-btn"
+                      onClick={() => {
+                        sound.playStartGame();
+                        onOpenBlitz();
+                      }}
+                      className="min-h-[42px] px-3 py-2 rounded-xl bg-[var(--saffron)] hover:brightness-105 text-[var(--on-saffron)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
+                    >
+                      <Zap size={14} />
+                      <span>{tx(isRTL, 'دوئل ۶۰ ثانیه‌ای ⚡', '60s Blitz ⚡')}</span>
+                    </button>
+                  )}
                 </div>
+
+                {/* 3 Daily Quests Mini Progress */}
+                {dq && (
+                  <div className="space-y-1 pt-0.5" data-testid="intro-daily-quests">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[10.5px] font-black text-[var(--mute)]">
+                        {tx(isRTL, 'مأموریت‌های امروز', "Today's Quests")}
+                      </span>
+                      {allQuestsDone && !dq.chestClaimed && (
+                        <button
+                          type="button"
+                          data-testid="claim-daily-chest-btn"
+                          onClick={handleClaimChest}
+                          className="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-black flex items-center gap-1 animate-pulse cursor-pointer"
+                        >
+                          <Gift size={11} />
+                          <span>{tx(isRTL, 'باز کردن صندوقچه 🎁', 'Claim Chest 🎁')}</span>
+                        </button>
+                      )}
+                    </div>
+                    <div className="grid grid-cols-3 gap-1.5">
+                      {dq.quests.map((q) => {
+                        const done = q.progress >= q.target;
+                        return (
+                          <div
+                            key={q.id}
+                            className={`rounded-lg border px-1.5 py-1 text-[10px] font-bold leading-tight ${
+                              done
+                                ? 'bg-emerald-500/12 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
+                                : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)]'
+                            }`}
+                          >
+                            <div className="truncate">{tx(isRTL, q.titleFa, q.titleEn)}</div>
+                            <div className="text-[9.5px] font-black mt-0.5">
+                              {done ? '✓' : `${q.progress}/${q.target}`}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+
                 <p className="text-[11px] text-[var(--mute)] font-bold leading-snug">
-                  {lifecycleMsg}
+                  {chestToast || lifecycleMsg}
                 </p>
               </>
             );
           })()}
         </div>
 
-        {/* MODE 1: بازی دورهمی گروهی (Group Party - Local Pass&Play + Online Multiplayer Room) */}
-        <div 
-          id="intro-party-btn"
-          role="button"
-          tabIndex={0}
-          aria-label={t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
-          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playStartGame(); onNext(); } }}
-          onClick={() => {
-            sound.playStartGame();
-            onNext();
-          }}
-          className="group relative w-full min-h-[66px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-              <Users size={22} />
-            </div>
-            <span className="text-base sm:text-lg font-black text-[var(--ink)] leading-tight truncate">
-              {t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
-            </span>
-          </div>
-
-          <div className="text-[var(--mute)] group-hover:text-[var(--lapis)] transition-colors flex items-center justify-center shrink-0">
-            {isRTL ? <ChevronLeft size={20} /> : <ChevronRight size={20} />}
-          </div>
-        </div>
-
-        {/* MODE 2: دوئل دونفره (1v1 Speed Duel - Local & Online) */}
-        <div
-          id="intro-duel-btn"
-          role="button"
-          tabIndex={0}
-          aria-label={t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
-          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenDuel?.(); } }}
-          onClick={() => {
-            sound.playClick();
-            onOpenDuel?.();
-          }}
-          className="group relative w-full min-h-[66px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--vermilion)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-xl bg-[var(--vermilion-soft)] text-[var(--vermilion)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-              <Swords size={22} />
-            </div>
-            <span className="text-base sm:text-lg font-black text-[var(--ink)] leading-tight truncate">
-              {t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
-            </span>
-          </div>
-
-          <div className="text-[var(--mute)] group-hover:text-[var(--vermilion)] transition-colors flex items-center justify-center shrink-0">
-            {isRTL ? <ChevronLeft size={20} /> : <ChevronRight size={20} />}
-          </div>
-        </div>
-
-        {/* MODE 3: چالش تک‌نفره (Solo Challenge & Leitner) */}
+        {/* SOLO LEARNING SECTION (Priority #1) */}
         <div
           id="intro-single-player-btn"
           role="button"
@@ -649,12 +702,86 @@ const IntroScreen: React.FC<Props> = ({
               </span>
               <span className="min-w-0">
                 <span className="block text-sm font-black text-[var(--ink)] leading-tight truncate">{tx(isRTL, 'دیکشنری تصویری', 'Picture dictionary')}</span>
-                <span className="block text-[11px] text-[var(--mute)] font-medium leading-tight truncate">{tx(isRTL, 'فامیل، حیوان‌ها، مکان‌ها، شغل‌ها و …', 'Family, animals, places, jobs and more')}</span>
+                <span className="block text-[11px] text-[var(--mute)] font-medium leading-tight truncate">{tx(isRTL, 'واژه‌ها، جمله‌ها و گفت‌وگوها با تلفظ آهسته', 'Words, sentences & dialogues with slow audio')}</span>
               </span>
             </span>
             <span className="text-[var(--mute)] group-hover:text-[var(--lapis)] shrink-0">{isRTL ? <ChevronLeft size={18} /> : <ChevronRight size={18} />}</span>
           </button>
         )}
+
+        {/* GROUP & PARTY SECTION (Includes Nearby Meetups Map!) */}
+        <div className="w-full pt-1 space-y-2">
+          <div className="flex items-center justify-between px-1">
+            <span className="text-[11px] font-black text-[var(--mute)]">
+              {tx(isRTL, 'بازی دورهمی و چندنفره', 'Party & Multiplayer')}
+            </span>
+            <button
+              type="button"
+              id="party-meetup-map-btn"
+              data-testid="party-meetup-map-btn"
+              onClick={() => {
+                sound.playClick();
+                setIsAdminMeetupMapOpen(true);
+              }}
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--turq-soft)] text-[var(--turq)] border border-[var(--turq)]/30 text-[10.5px] font-black cursor-pointer active:scale-95 transition-all"
+            >
+              <MapPin size={12} />
+              <span>{tx(isRTL, 'نقشهٔ دورهمی‌های اطراف', 'Nearby Meetups Map')}</span>
+            </button>
+          </div>
+
+          <div
+            id="intro-party-btn"
+            role="button"
+            tabIndex={0}
+            aria-label={t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
+            onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playStartGame(); onNext(); } }}
+            onClick={() => {
+              sound.playStartGame();
+              onNext();
+            }}
+            className="group relative w-full min-h-[60px] p-3.5 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
+          >
+            <div className="flex items-center gap-3 min-w-0">
+              <div className="w-10 h-10 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <Users size={20} />
+              </div>
+              <span className="text-sm sm:text-base font-black text-[var(--ink)] leading-tight truncate">
+                {t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
+              </span>
+            </div>
+
+            <div className="text-[var(--mute)] group-hover:text-[var(--lapis)] transition-colors flex items-center justify-center shrink-0">
+              {isRTL ? <ChevronLeft size={19} /> : <ChevronRight size={19} />}
+            </div>
+          </div>
+
+          <div
+            id="intro-duel-btn"
+            role="button"
+            tabIndex={0}
+            aria-label={t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
+            onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenDuel?.(); } }}
+            onClick={() => {
+              sound.playClick();
+              onOpenDuel?.();
+            }}
+            className="group relative w-full min-h-[60px] p-3.5 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--vermilion)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
+          >
+            <div className="flex items-center gap-3 min-w-0">
+              <div className="w-10 h-10 rounded-xl bg-[var(--vermilion-soft)] text-[var(--vermilion)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                <Swords size={20} />
+              </div>
+              <span className="text-sm sm:text-base font-black text-[var(--ink)] leading-tight truncate">
+                {t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
+              </span>
+            </div>
+
+            <div className="text-[var(--mute)] group-hover:text-[var(--vermilion)] transition-colors flex items-center justify-center shrink-0">
+              {isRTL ? <ChevronLeft size={19} /> : <ChevronRight size={19} />}
+            </div>
+          </div>
+        </div>
 
         {/* Legal, Privacy Policy & Styled Version Badge */}
         <div className="flex items-center justify-center gap-2.5 pt-1.5 text-xs text-[var(--mute)] font-medium">

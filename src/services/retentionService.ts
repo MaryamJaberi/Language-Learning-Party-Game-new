@@ -84,11 +84,35 @@ export interface CategoryMasteryEntry {
   level: number; // 1..5
 }
 
+export interface DailyQuestItem {
+  id: 'play_blitz' | 'review_words' | 'accuracy_streak';
+  titleFa: string;
+  titleEn: string;
+  target: number;
+  progress: number;
+}
+
+export interface DailyQuestState {
+  date: string; // YYYY-MM-DD
+  quests: DailyQuestItem[];
+  chestClaimed: boolean;
+}
+
+export interface NotificationSchedulePref {
+  enabled: boolean;
+  wordsPerDay: 2 | 3;
+  hours: number[]; // e.g. [10, 15, 20]
+  streakRescueHour: number; // e.g. 21
+}
+
 export interface RetentionProfile {
   version: number;
   gamesPlayed: number;
   dailyStreak: number;
   longestStreak: number;
+  streakFreezes: number;
+  lastStreakSavedDate: string | null;
+  trophies: number;
   lastPlayedDate: string | null; // YYYY-MM-DD
   bestScore: number;
   totalWordsReviewed: number;
@@ -96,6 +120,8 @@ export interface RetentionProfile {
   hardWordIds: string[];
   categoryMastery: Record<string, CategoryMasteryEntry>;
   unlockedBadges: RetentionBadgeId[];
+  dailyQuests?: DailyQuestState;
+  notificationPref?: NotificationSchedulePref;
 }
 
 export interface VariableReward {
@@ -135,12 +161,34 @@ function dayDiff(fromIso: string, toIso: string): number {
   return Math.round((b - a) / (24 * 60 * 60 * 1000));
 }
 
+function createDailyQuests(today: string): DailyQuestState {
+  return {
+    date: today,
+    chestClaimed: false,
+    quests: [
+      { id: 'play_blitz', titleFa: '۱ راند فوری یا دوئل بازی کن', titleEn: 'Play 1 quick round or blitz', target: 1, progress: 0 },
+      { id: 'review_words', titleFa: '۵ واژه یا جمله تمرین کن', titleEn: 'Practice 5 words or phrases', target: 5, progress: 0 },
+      { id: 'accuracy_streak', titleFa: 'دقت ۷۰٪+ در یک دست بگیر', titleEn: 'Score 70%+ accuracy in a round', target: 1, progress: 0 },
+    ],
+  };
+}
+
+const DEFAULT_NOTIFICATION_PREF: NotificationSchedulePref = {
+  enabled: false,
+  wordsPerDay: 3,
+  hours: [10, 15, 20],
+  streakRescueHour: 21,
+};
+
 function createEmptyProfile(): RetentionProfile {
   return {
     version: 1,
     gamesPlayed: 0,
     dailyStreak: 0,
     longestStreak: 0,
+    streakFreezes: 1,
+    lastStreakSavedDate: null,
+    trophies: 0,
     lastPlayedDate: null,
     bestScore: 0,
     totalWordsReviewed: 0,
@@ -148,14 +196,24 @@ function createEmptyProfile(): RetentionProfile {
     hardWordIds: [],
     categoryMastery: {},
     unlockedBadges: [],
+    dailyQuests: createDailyQuests(getTodayIsoDate()),
+    notificationPref: { ...DEFAULT_NOTIFICATION_PREF },
   };
+}
+
+export function getLeagueMeta(trophies: number): { icon: string; nameFa: string; nameEn: string; nextAt: number } {
+  if (trophies >= 1000) return { icon: '💎', nameFa: 'لیگ الماس', nameEn: 'Diamond League', nextAt: 1500 };
+  if (trophies >= 500) return { icon: '🔷', nameFa: 'لیگ یاقوت', nameEn: 'Sapphire League', nextAt: 1000 };
+  if (trophies >= 250) return { icon: '🥇', nameFa: 'لیگ طلا', nameEn: 'Gold League', nextAt: 500 };
+  if (trophies >= 100) return { icon: '🥈', nameFa: 'لیگ نقره', nameEn: 'Silver League', nextAt: 250 };
+  return { icon: '🥉', nameFa: 'لیگ برنز', nameEn: 'Bronze League', nextAt: 100 };
 }
 
 /**
  * Safely reads the user's client-side retention profile from localStorage.
  * Recovers cleanly from empty, missing, or corrupted JSON without throwing.
  */
-export function getRetentionProfile(): RetentionProfile {
+export function getRetentionProfile(now: Date = new Date()): RetentionProfile {
   if (!hasStorage()) return createEmptyProfile();
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
@@ -163,11 +221,27 @@ export function getRetentionProfile(): RetentionProfile {
     const parsed = JSON.parse(raw);
     if (!parsed || typeof parsed !== 'object') return createEmptyProfile();
 
+    const today = getTodayIsoDate(now);
+    const rawQuests = parsed.dailyQuests && parsed.dailyQuests.date === today ? parsed.dailyQuests : createDailyQuests(today);
+    const rawNotif = parsed.notificationPref && typeof parsed.notificationPref === 'object'
+      ? {
+          enabled: Boolean(parsed.notificationPref.enabled),
+          wordsPerDay: parsed.notificationPref.wordsPerDay === 2 ? 2 : 3,
+          hours: Array.isArray(parsed.notificationPref.hours) && parsed.notificationPref.hours.length > 0
+            ? parsed.notificationPref.hours.filter((h: unknown) => typeof h === 'number' && h >= 7 && h <= 22)
+            : [10, 15, 20],
+          streakRescueHour: typeof parsed.notificationPref.streakRescueHour === 'number' ? parsed.notificationPref.streakRescueHour : 21,
+        } as NotificationSchedulePref
+      : { ...DEFAULT_NOTIFICATION_PREF };
+
     return {
       version: 1,
       gamesPlayed: typeof parsed.gamesPlayed === 'number' && parsed.gamesPlayed >= 0 ? parsed.gamesPlayed : 0,
       dailyStreak: typeof parsed.dailyStreak === 'number' && parsed.dailyStreak >= 0 ? parsed.dailyStreak : 0,
       longestStreak: typeof parsed.longestStreak === 'number' && parsed.longestStreak >= 0 ? parsed.longestStreak : 0,
+      streakFreezes: typeof parsed.streakFreezes === 'number' && parsed.streakFreezes >= 0 ? parsed.streakFreezes : 1,
+      lastStreakSavedDate: typeof parsed.lastStreakSavedDate === 'string' ? parsed.lastStreakSavedDate : null,
+      trophies: typeof parsed.trophies === 'number' && parsed.trophies >= 0 ? parsed.trophies : 0,
       lastPlayedDate: typeof parsed.lastPlayedDate === 'string' ? parsed.lastPlayedDate : null,
       bestScore: typeof parsed.bestScore === 'number' && parsed.bestScore >= 0 ? parsed.bestScore : 0,
       totalWordsReviewed: typeof parsed.totalWordsReviewed === 'number' && parsed.totalWordsReviewed >= 0 ? parsed.totalWordsReviewed : 0,
@@ -177,6 +251,8 @@ export function getRetentionProfile(): RetentionProfile {
       unlockedBadges: Array.isArray(parsed.unlockedBadges)
         ? parsed.unlockedBadges.filter((x: unknown): x is RetentionBadgeId => typeof x === 'string' && x in RETENTION_BADGES)
         : [],
+      dailyQuests: rawQuests,
+      notificationPref: rawNotif,
     };
   } catch {
     return createEmptyProfile();
@@ -279,13 +355,25 @@ export function recordCompletedRound(opts: {
   const today = getTodayIsoDate(opts.now);
 
   let nextStreak = prev.dailyStreak;
+  let nextFreezes = prev.streakFreezes;
+  let lastStreakSavedDate = prev.lastStreakSavedDate;
+
   if (!prev.lastPlayedDate) {
     nextStreak = 1;
   } else {
     const diff = dayDiff(prev.lastPlayedDate, today);
-    if (diff === 1) nextStreak = prev.dailyStreak + 1;
-    else if (diff > 1) nextStreak = 1;
-    else if (diff === 0 && nextStreak === 0) nextStreak = 1;
+    if (diff === 1) {
+      nextStreak = prev.dailyStreak + 1;
+    } else if (diff === 2 && nextFreezes > 0 && prev.dailyStreak > 0) {
+      // Auto-consume 1 Streak Freeze to rescue a 1-day gap!
+      nextFreezes -= 1;
+      nextStreak = prev.dailyStreak + 1;
+      lastStreakSavedDate = today;
+    } else if (diff > 1) {
+      nextStreak = 1;
+    } else if (diff === 0 && nextStreak === 0) {
+      nextStreak = 1;
+    }
   }
 
   const masteredSet = new Set(prev.masteredWordIds);
@@ -362,11 +450,28 @@ export function recordCompletedRound(opts: {
   if (totalCards >= 3 && accuracy >= 90) grant('accuracy_ace');
   if (opts.mode === 'party') grant('party_champion');
 
+  // Update Daily Quests progress
+  const currentQuests = prev.dailyQuests && prev.dailyQuests.date === today ? prev.dailyQuests : createDailyQuests(today);
+  const updatedQuests: DailyQuestState = {
+    ...currentQuests,
+    quests: currentQuests.quests.map((q) => {
+      if (q.id === 'play_blitz') return { ...q, progress: Math.min(q.target, q.progress + 1) };
+      if (q.id === 'review_words') return { ...q, progress: Math.min(q.target, q.progress + totalCards) };
+      if (q.id === 'accuracy_streak' && accuracy >= 70 && totalCards > 0) return { ...q, progress: q.target };
+      return q;
+    }),
+  };
+
+  const earnedTrophies = opts.mode === 'duel' ? (accuracy >= 60 ? 25 : 10) : Math.max(5, Math.round(accuracy / 10));
+
   const nextProfile: RetentionProfile = {
     version: 1,
     gamesPlayed,
     dailyStreak: nextStreak,
     longestStreak: Math.max(prev.longestStreak, nextStreak),
+    streakFreezes: nextFreezes,
+    lastStreakSavedDate,
+    trophies: prev.trophies + earnedTrophies,
     lastPlayedDate: today,
     bestScore: Math.max(prev.bestScore, opts.score),
     totalWordsReviewed: prev.totalWordsReviewed + totalCards,
@@ -374,6 +479,8 @@ export function recordCompletedRound(opts: {
     hardWordIds: Array.from(hardSet).slice(-300),
     categoryMastery: catMastery,
     unlockedBadges: Array.from(badgeSet),
+    dailyQuests: updatedQuests,
+    notificationPref: prev.notificationPref || { ...DEFAULT_NOTIFICATION_PREF },
   };
 
   saveRetentionProfile(nextProfile);
@@ -504,3 +611,97 @@ export function buildShareableResultText(opts: {
   ].filter(Boolean);
   return lines.join('\n');
 }
+
+/**
+ * Claims the Daily Quest Chest once all 3 daily quests are completed:
+ * grants +1 Streak Freeze and +40 League Trophies!
+ */
+export function claimDailyChest(now: Date = new Date()): { claimed: boolean; profile: RetentionProfile } {
+  const profile = getRetentionProfile(now);
+  const dq = profile.dailyQuests;
+  if (!dq || dq.chestClaimed) return { claimed: false, profile };
+  const allDone = dq.quests.every((q) => q.progress >= q.target);
+  if (!allDone) return { claimed: false, profile };
+
+  const next: RetentionProfile = {
+    ...profile,
+    streakFreezes: profile.streakFreezes + 1,
+    trophies: profile.trophies + 40,
+    dailyQuests: { ...dq, chestClaimed: true },
+  };
+  saveRetentionProfile(next);
+  return { claimed: true, profile: next };
+}
+
+export interface MicroWordNotificationItem {
+  title: string;
+  body: string;
+}
+
+/**
+ * Updates daily micro-word & streak-rescue notification preferences and
+ * syncs them to the native Android offline AlarmManager bridge when running in Android WebView.
+ */
+export function updateNotificationPref(
+  patch: Partial<NotificationSchedulePref>,
+  sampleWords: MicroWordNotificationItem[] = [],
+  isRTL: boolean = true
+): RetentionProfile {
+  const profile = getRetentionProfile();
+  const nextPref: NotificationSchedulePref = {
+    ...(profile.notificationPref || DEFAULT_NOTIFICATION_PREF),
+    ...patch,
+  };
+  const next: RetentionProfile = {
+    ...profile,
+    notificationPref: nextPref,
+  };
+  saveRetentionProfile(next);
+  syncAndroidNotifications(next, sampleWords, isRTL);
+  return next;
+}
+
+/**
+ * Pushes scheduled daily micro-words & evening streak-rescue reminders
+ * to the native Android WebView bridge (`window.AndroidNotificationBridge`) if available.
+ */
+export function syncAndroidNotifications(
+  profile: RetentionProfile,
+  words: MicroWordNotificationItem[],
+  isRTL: boolean = true
+): boolean {
+  if (typeof window === 'undefined') return false;
+  const bridge = (window as unknown as {
+    AndroidNotificationBridge?: {
+      isAvailable?: () => boolean;
+      requestPermission?: () => boolean;
+      scheduleDailyReminders?: (payloadJson: string) => boolean;
+      cancelDailyReminders?: () => void;
+    };
+  }).AndroidNotificationBridge;
+
+  if (!bridge) return false;
+  const pref = profile.notificationPref;
+  if (!pref?.enabled) {
+    try { bridge.cancelDailyReminders?.(); } catch {}
+    return true;
+  }
+
+  try {
+    bridge.requestPermission?.();
+    const payload = {
+      hours: pref.hours.slice(0, pref.wordsPerDay),
+      streakRescueHour: pref.streakRescueHour,
+      streak: profile.dailyStreak,
+      rescueTitle: isRTL ? '🔥 استریکت در خطره!' : '🔥 Keep your streak alive!',
+      rescueBody: isRTL
+        ? `فقط یک راند ۶۰ ثانیه‌ای بزن تا استریک ${Math.max(1, profile.dailyStreak)} روزه‌ات نسوزه!`
+        : `Play one 60-second blitz round to protect your ${Math.max(1, profile.dailyStreak)}-day streak!`,
+      words: words.slice(0, 12),
+    };
+    return Boolean(bridge.scheduleDailyReminders?.(JSON.stringify(payload)));
+  } catch {
+    return false;
+  }
+}
+
