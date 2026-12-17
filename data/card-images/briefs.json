@@ -35107,5 +35107,145 @@
    "ja": "いい考えだね。これで時間に余裕ができる。",
    "ko": "좋은 생각이에요. 그러면 시간이 더 생기네요."
   }
+ },
+ "c_the_doctor_said_i_should_get_more_rest": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man with a cold tries to keep working from the sofa, and his wife takes the laptop away and gives him tea instead",
+  "moment": "In a living room: Sam sits on the sofa in pyjamas under a blanket with a red nose, a box of tissues and a thermometer beside him; Leila lifts the laptop off his knees with one hand and with the other hands him a steaming mug of tea and points firmly at the pillow",
+  "show": [
+   "sofa with pillow and blanket",
+   "Sam in pyjamas with a red nose",
+   "box of tissues and a thermometer",
+   "Leila lifting the laptop away",
+   "Leila handing him a steaming mug of tea"
+  ],
+  "hook": "Leila taking the laptop away from the sick man",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Exactly. So no laptop today!",
+  "reply_show": "Leila lifts the laptop away and points at the pillow",
+  "reply_tr": {
+   "nl": "Precies. Dus vandaag geen laptop!",
+   "de": "Genau. Also heute kein Laptop!",
+   "fr": "Exactement. Donc pas d'ordinateur aujourd'hui !",
+   "es": "Exacto. ¡Así que hoy nada de portátil!",
+   "it": "Esatto. Quindi niente portatile oggi!",
+   "pt": "Exatamente. Então nada de notebook hoje!",
+   "tr": "Aynen. O yüzden bugün dizüstü bilgisayar yok!",
+   "pl": "Właśnie. Więc dziś żadnego laptopa!",
+   "uk": "Саме так. Тож сьогодні без ноутбука!",
+   "ar": "بالضبط. إذن لا حاسوب اليوم!",
+   "fa": "دقیقاً. پس امروز لپ‌تاپ تعطیل!",
+   "hi": "बिल्कुल। तो आज लैपटॉप नहीं!",
+   "zh": "没错。所以今天不准用电脑！",
+   "ja": "その通り。だから今日はパソコン禁止！",
+   "ko": "맞아. 그러니까 오늘은 노트북 금지!"
+  }
+ },
+ "c_she_might_have_missed_the_bus": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "grandparents wait at a bus stop with flowers for a visitor, but the bus drives away and nobody got off",
+  "moment": "At a city bus stop with a shelter: a bus is just driving away to the right; the pavement where passengers would get off is empty; Grandma Rosa holds a bunch of flowers and looks after the bus, puzzled; Grandpa Yusuf, beside her, shrugs gently and points to the bus shelter bench",
+  "show": [
+   "bus stop with a shelter and bench",
+   "bus driving away",
+   "empty pavement where passengers get off",
+   "Rosa holding flowers, puzzled",
+   "Yusuf shrugging, pointing at the bench"
+  ],
+  "hook": "the welcome flowers and the empty pavement as the bus leaves",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "bus route numbers",
+   "timetables"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Let's sit down and wait for the next one.",
+  "reply_show": "Yusuf points at the bus shelter bench",
+  "reply_tr": {
+   "nl": "Laten we gaan zitten en op de volgende wachten.",
+   "de": "Setzen wir uns und warten auf den nächsten.",
+   "fr": "Asseyons-nous et attendons le prochain.",
+   "es": "Sentémonos y esperemos al siguiente.",
+   "it": "Sediamoci e aspettiamo il prossimo.",
+   "pt": "Vamos sentar e esperar o próximo.",
+   "tr": "Oturalım ve bir sonrakini bekleyelim.",
+   "pl": "Usiądźmy i poczekajmy na następny.",
+   "uk": "Сядьмо й зачекаймо на наступний.",
+   "ar": "لنجلس وننتظر الحافلة التالية.",
+   "fa": "بیا بشینیم و منتظر بعدی بمونیم.",
+   "hi": "चलो बैठकर अगली बस का इंतज़ार करते हैं।",
+   "zh": "我们坐下等下一班吧。",
+   "ja": "座って次のを待とう。",
+   "ko": "앉아서 다음 버스를 기다리자."
+  }
+ },
+ "c_ill_skip_the_wine_im_driving": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at a restaurant a man covers his glass when the waiter offers wine, and shows his car keys",
+  "moment": "At a restaurant table set for dinner: Adam the waiter leans in with a bottle of red wine to pour; Sam puts his hand flat over the top of his empty wine glass and, with the other hand, holds up his car keys with a polite smile",
+  "show": [
+   "restaurant table set for dinner",
+   "Adam the waiter with a bottle of red wine",
+   "Sam's hand covering his empty wine glass",
+   "Sam holding up car keys"
+  ],
+  "hook": "the hand over the glass and the car keys held up",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "labels on the bottle"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Some sparkling water, then?",
+  "reply_show": "Adam lifts the wine bottle away and nods",
+  "reply_tr": {
+   "nl": "Dan wat bruisend water?",
+   "de": "Dann ein Sprudelwasser?",
+   "fr": "Une eau pétillante, alors ?",
+   "es": "¿Un agua con gas, entonces?",
+   "it": "Allora un'acqua frizzante?",
+   "pt": "Então uma água com gás?",
+   "tr": "O zaman maden suyu?",
+   "pl": "To może wodę gazowaną?",
+   "uk": "Тоді газованої води?",
+   "ar": "إذن ماء فوار؟",
+   "fa": "پس یه آب گازدار؟",
+   "hi": "तो फिर सोडा वॉटर?",
+   "zh": "那来点气泡水吧？",
+   "ja": "では炭酸水はいかがですか？",
+   "ko": "그럼 탄산수 드릴까요?"
+  }
  }
 }
