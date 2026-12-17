@@ -34833,5 +34833,141 @@
    "ja": "許すよ。でもおごりね！",
    "ko": "사과 받아줄게. 대신 네가 사!"
   }
+ },
+ "c_ive_already_booked_the_tickets": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a father surprises his teenage son with two football match tickets he already bought, and the boy jumps with joy",
+  "moment": "In a living room where a football match plays on the TV: Omid holds up two blank paper stadium tickets fanned out in his hand with a proud grin; his son Ryan, in a football scarf, jumps up from the sofa with both fists in the air",
+  "show": [
+   "living room with a football match on the TV",
+   "Omid holding up two blank paper stadium tickets",
+   "Ryan in a football scarf jumping up from the sofa with fists in the air"
+  ],
+  "hook": "the two stadium tickets fanned out in Omid's hand",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on tickets or screens",
+   "logos",
+   "clocks"
+  ],
+  "cast": [
+   "omid",
+   "ryan"
+  ],
+  "reply": "No way! Thank you, Dad!",
+  "reply_show": "Ryan jumps up from the sofa with both fists in the air",
+  "reply_tr": {
+   "nl": "Echt niet! Dankjewel, pap!",
+   "de": "Echt jetzt? Danke, Papa!",
+   "fr": "C'est pas vrai ! Merci, papa !",
+   "es": "¡No puede ser! ¡Gracias, papá!",
+   "it": "Non ci credo! Grazie, papà!",
+   "pt": "Não acredito! Obrigado, pai!",
+   "tr": "Olamaz! Teşekkürler baba!",
+   "pl": "Nie wierzę! Dzięki, tato!",
+   "uk": "Не може бути! Дякую, тату!",
+   "ar": "لا أصدق! شكرًا يا أبي!",
+   "fa": "واقعاً؟ مرسی بابا!",
+   "hi": "सच में! धन्यवाद, पापा!",
+   "zh": "不会吧！谢谢爸爸！",
+   "ja": "うそ！ありがとう、お父さん！",
+   "ko": "말도 안 돼! 고마워요, 아빠!"
+  }
+ },
+ "c_im_not_really_into_that_kind_of_music": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a teenage boy shares one earbud of loud rock music with his friend, who pulls a face because she does not like it",
+  "moment": "On a bench in a park: Ryan, nodding his head with closed eyes, holds his phone and has passed one earbud to Rona; Rona holds the earbud a little away from her ear with a wrinkled nose and an awkward smile; small jagged lightning-shaped sound lines come out of the earbud; she holds her own phone with a calm wave-shaped sound line",
+  "show": [
+   "park bench",
+   "Ryan nodding to music with closed eyes",
+   "Rona holding the earbud away from her ear, wrinkled nose",
+   "jagged lightning-shaped sound lines from the earbud"
+  ],
+  "hook": "Rona holding the noisy earbud away from her ear",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on tickets or screens",
+   "logos",
+   "clocks",
+   "musical notes with letters"
+  ],
+  "cast": [
+   "ryan",
+   "rona"
+  ],
+  "reply": "Really? It's my favourite band!",
+  "reply_show": "Ryan opens his eyes in surprise and points at his phone",
+  "reply_tr": {
+   "nl": "Echt? Het is mijn favoriete band!",
+   "de": "Echt? Das ist meine Lieblingsband!",
+   "fr": "Vraiment ? C'est mon groupe préféré !",
+   "es": "¿En serio? ¡Es mi grupo favorito!",
+   "it": "Davvero? È la mia band preferita!",
+   "pt": "Sério? É a minha banda favorita!",
+   "tr": "Gerçekten mi? En sevdiğim grup!",
+   "pl": "Serio? To mój ulubiony zespół!",
+   "uk": "Справді? Це мій улюблений гурт!",
+   "ar": "حقًا؟ إنها فرقتي المفضلة!",
+   "fa": "جدی؟ گروه مورد علاقه‌مه!",
+   "hi": "सच में? यह मेरा पसंदीदा बैंड है!",
+   "zh": "真的吗？这是我最喜欢的乐队！",
+   "ja": "本当？大好きなバンドなのに！",
+   "ko": "정말? 내가 제일 좋아하는 밴드인데!"
+  }
+ },
+ "c_ill_queue_for_tickets_if_i_have_to": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a young man joins the end of a very long queue at a concert-hall ticket window, determined to get tickets for his friend and himself",
+  "moment": "Outside a concert hall in the rain: a very long queue of people with umbrellas snakes from a small ticket window; Adam stands at the very end with a big umbrella, a thermos and a folding stool, giving a determined thumbs-up to Nika, who stands beside him with a worried face looking at the long queue",
+  "show": [
+   "concert hall with a small ticket window",
+   "very long queue of people with umbrellas",
+   "Adam at the end of the queue with umbrella, thermos and folding stool, thumbs-up",
+   "Nika beside him, worried, looking at the queue"
+  ],
+  "hook": "Adam's folding stool and thermos at the end of the long queue",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on tickets or screens",
+   "logos",
+   "clocks",
+   "posters with writing"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Then I'll bring you hot chocolate!",
+  "reply_show": "Nika points at a café across the street with a smile",
+  "reply_tr": {
+   "nl": "Dan breng ik je warme chocolademelk!",
+   "de": "Dann bringe ich dir heiße Schokolade!",
+   "fr": "Alors je t'apporte un chocolat chaud !",
+   "es": "¡Entonces te traigo un chocolate caliente!",
+   "it": "Allora ti porto una cioccolata calda!",
+   "pt": "Então eu te trago um chocolate quente!",
+   "tr": "O zaman sana sıcak çikolata getiririm!",
+   "pl": "To przyniosę ci gorącą czekoladę!",
+   "uk": "Тоді я принесу тобі гарячий шоколад!",
+   "ar": "إذن سأحضر لك شوكولاتة ساخنة!",
+   "fa": "پس برات شکلات داغ میارم!",
+   "hi": "तो मैं तुम्हारे लिए हॉट चॉकलेट लाती हूँ!",
+   "zh": "那我给你带杯热巧克力！",
+   "ja": "じゃあホットチョコ持ってくるね！",
+   "ko": "그럼 내가 핫초코 갖다줄게!"
+  }
  }
 }
