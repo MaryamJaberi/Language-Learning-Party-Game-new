@@ -12,6 +12,7 @@ import { LanguagePickerModal } from '../components/LanguagePickerModal';
 import { UserProfileModal } from '../components/lazyModals';
 import { SoundHeaderButton } from '../components/SoundHeaderButton';
 import ArcadeBackground from '../components/ArcadeBackground';
+import { getRetentionProfile, getLifecyclePrompt } from '../src/services/retentionService';
 import { BookOpenText, 
   Gamepad2, 
   Trophy, 
@@ -62,6 +63,7 @@ interface Props {
   onUpdateSettings?: (s: GameSettings) => void;
   onLanguageChange: (l: Language) => void;
   onNext: () => void;
+  onQuickStart?: () => void;
   onOpenSinglePlayer: () => void;
   onOpenDuel?: () => void;
   onOpenOnline: () => void;
@@ -80,6 +82,7 @@ const IntroScreen: React.FC<Props> = ({
   onUpdateSettings,
   onLanguageChange, 
   onNext, 
+  onQuickStart,
   onOpenSinglePlayer,
   onOpenDuel,
   onOpenOnline,
@@ -498,6 +501,56 @@ const IntroScreen: React.FC<Props> = ({
           </div>
         )}
 
+        {/* Quick-Start Activation (<15s) + Client-Side Retention Progress Strip */}
+        <div
+          data-testid="intro-retention-strip"
+          className="w-full rounded-2xl border border-[var(--lapis)]/25 bg-[var(--panel)] p-3 shadow-xs space-y-2 text-start"
+        >
+          {(() => {
+            const retProfile = getRetentionProfile();
+            const lifecycleMsg = getLifecyclePrompt(retProfile, isRTL);
+            return (
+              <>
+                <div className="flex items-center justify-between gap-2 flex-wrap">
+                  <div className="flex items-center gap-1.5 flex-wrap">
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--saffron-soft)] text-[var(--ink)] text-[11px] font-black">
+                      <span>🔥</span>
+                      <span>{tx(isRTL, `${retProfile.dailyStreak} روز`, `${retProfile.dailyStreak}d`)}</span>
+                    </span>
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--ink)] text-[11px] font-black">
+                      <span>✨</span>
+                      <span>{tx(isRTL, `${retProfile.masteredWordIds.length} واژه`, `${retProfile.masteredWordIds.length} words`)}</span>
+                    </span>
+                    {retProfile.unlockedBadges.length > 0 && (
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--lapis-soft)] text-[var(--lapis)] text-[11px] font-black">
+                        <span>🏅</span>
+                        <span>{retProfile.unlockedBadges.length}</span>
+                      </span>
+                    )}
+                  </div>
+                  {onQuickStart && (
+                    <button
+                      type="button"
+                      data-testid="intro-quick-start-btn"
+                      onClick={() => {
+                        sound.playStartGame();
+                        onQuickStart();
+                      }}
+                      className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-xs font-black flex items-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer shrink-0"
+                    >
+                      <Sparkles size={14} />
+                      <span>{tx(isRTL, 'شروع فوری (۱۵ ثانیه)', 'Quick Play (15s)')}</span>
+                    </button>
+                  )}
+                </div>
+                <p className="text-[11px] text-[var(--mute)] font-bold leading-snug">
+                  {lifecycleMsg}
+                </p>
+              </>
+            );
+          })()}
+        </div>
+
         {/* MODE 1: بازی دورهمی گروهی (Group Party - Local Pass&Play + Online Multiplayer Room) */}
         <div 
           id="intro-party-btn"
@@ -632,10 +685,10 @@ const IntroScreen: React.FC<Props> = ({
               setProfileInitialTab('privacy');
               setIsProfileModalOpen(true);
             }}
-            title={tx(isRTL, 'نسخه ۱.۰.۵ — یکپارچه‌سازی کامل فارسی، بهبود دکمه‌های موبایل و انیمیشن امتیازدهی', 'v1.0.5 — Unified UI, mobile ergonomics & score animations')}
+            title={tx(isRTL, 'نسخه ۱.۲.۰ — طراحی رفتار، شروع فوری ۱۵ ثانیه‌ای، مرور پایان دور و گزینه‌های هوشمند', 'v1.2.0 — Behavioral retention, 15s quick-start, post-round review & smart distractors')}
             className="px-2 py-0.5 rounded-full bg-[var(--panel)] border border-[var(--line)] text-[10.5px] font-mono font-bold text-[var(--mute)] hover:text-[var(--lapis)] hover:border-[var(--lapis)] transition-colors cursor-pointer"
           >
-            {tx(isRTL, 'نسخه ۱.۰.۵', 'v1.0.5')}
+            {tx(isRTL, 'نسخه ۱.۲.۰', 'v1.2.0')}
           </button>
         </div>
       </div>
