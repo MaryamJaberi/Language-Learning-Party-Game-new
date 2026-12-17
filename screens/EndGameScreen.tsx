@@ -20,12 +20,20 @@ import {
   ChevronDown,
   ChevronUp,
   Volume2,
-  Share2
+  Share2,
+  Copy,
+  Check
 } from 'lucide-react';
 import ShareScorecardModal from '../components/ShareScorecardModal';
 import { FlagIcon } from '../components/FlagIcon';
 import ConfettiCelebration from '../components/ConfettiCelebration';
 import { tx, txt } from '../i18n/runtime';
+import {
+  buildShareableResultText,
+  markPostRoundWord,
+  recordCompletedRound,
+  type RoundCompletionResult,
+} from '../src/services/retentionService';
 
 interface Props {
   winners: Team[];
@@ -55,9 +63,22 @@ const EndGameScreen: React.FC<Props> = ({
   const [activeTab, setActiveTab] = useState<'podium' | 'learning' | 'cards'>('podium');
   const [expandedCardId, setExpandedCardId] = useState<string | null>(null);
   const [isShareModalOpen, setIsShareModalOpen] = useState(false);
+  const [retentionResult, setRetentionResult] = useState<RoundCompletionResult | null>(null);
+  const [wordMarks, setWordMarks] = useState<Record<string, 'known' | 'hard'>>({});
+  const [copiedResult, setCopiedResult] = useState(false);
+  const slowToggleRef = React.useRef<Record<string, boolean>>({});
 
   useEffect(() => {
     sound.playWinner();
+    const totalPts = playedCards.reduce((sum, c) => sum + (c.pointsEarned || 0), 0);
+    // Persist retention profile (streak, badges, category mastery, variable reward)
+    const res = recordCompletedRound({
+      score: totalPts,
+      playedCards,
+      mode: 'party',
+    });
+    setRetentionResult(res);
+
     // Persist learning progress
     if (playedCards && playedCards.length > 0) {
       const allCardIds = playedCards.map(p => p.card.id);
@@ -77,6 +98,43 @@ const EndGameScreen: React.FC<Props> = ({
       }
     }
   }, [playedCards]);
+
+  const speakWordAlternating = (cardId: string, text: string, lang: Language) => {
+    const playSlow = Boolean(slowToggleRef.current[cardId]);
+    slowToggleRef.current[cardId] = !playSlow;
+    sound.speak(text, lang, { force: true, rate: playSlow ? 0.68 : 1.0 });
+  };
+
+  const handleMarkWord = (record: PlayedCardRecord, status: 'known' | 'hard') => {
+    sound.playClick();
+    markPostRoundWord(record.card, status);
+    if (status === 'hard') {
+      enrollMissedCardsInLeitner([record.card]);
+    }
+    setWordMarks((prev) => ({ ...prev, [record.card.id]: status }));
+  };
+
+  const handleCopyShareableResult = async () => {
+    sound.playClick();
+    const summaryText = buildShareableResultText({
+      winners,
+      players,
+      playedCards,
+      accuracy,
+      streak: retentionResult?.profile.dailyStreak || 1,
+      isRTL,
+      newBadgeCount: retentionResult?.newlyUnlockedBadges.length || 0,
+    });
+    try {
+      if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(summaryText);
+      }
+    } catch {
+      // ignore clipboard errors on restricted contexts
+    }
+    setCopiedResult(true);
+    window.setTimeout(() => setCopiedResult(false), 2400);
+  };
 
   function labelWinnerNames(teamId: number): string {
     return players.filter(p => p.teamId === teamId).map(p => p.name).join(' & ');
@@ -238,6 +296,119 @@ const EndGameScreen: React.FC<Props> = ({
                     </div>
                   );
                 })}
+              </div>
+            )}
+
+            {/* Variable Reward & Newly Unlocked Badges Micro-Celebration */}
+            {retentionResult?.variableReward && (
+              <div
+                data-testid="endgame-variable-reward"
+                className="w-full rounded-2xl border border-[var(--saffron)]/50 bg-[var(--saffron-soft)] px-3 py-2.5 text-start shadow-xs space-y-1"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-xs font-black text-[var(--ink)] flex items-center gap-1.5">
+                    <span>{retentionResult.variableReward.icon}</span>
+                    <span>{tx(isRTL, retentionResult.variableReward.titleFa, retentionResult.variableReward.titleEn)}</span>
+                  </span>
+                  <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-[var(--panel)] text-[var(--lapis)] border border-[var(--line)]">
+                    🔥 {tx(isRTL, `${retentionResult.profile.dailyStreak} روز`, `${retentionResult.profile.dailyStreak}d`)}
+                  </span>
+                </div>
+                <p className="text-[11px] font-medium text-[var(--ink)]/85 leading-snug">
+                  {tx(isRTL, retentionResult.variableReward.subtitleFa, retentionResult.variableReward.subtitleEn)}
+                </p>
+                {retentionResult.newlyUnlockedBadges.length > 0 && (
+                  <div className="flex flex-wrap gap-1 pt-1">
+                    {retentionResult.newlyUnlockedBadges.map((b) => (
+                      <span
+                        key={b.id}
+                        className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--panel)] border border-[var(--line)] text-[10px] font-black text-[var(--ink)]"
+                      >
+                        <span>{b.icon}</span>
+                        <span>{tx(isRTL, b.titleFa, b.titleEn)}</span>
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
+
+            {/* Post-Round Quick Word Review (مرور سریع کلمات این دست) */}
+            {playedCards.length > 0 && (
+              <div
+                data-testid="endgame-quick-review"
+                className="w-full rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-3 text-start shadow-xs space-y-2"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-xs font-black text-[var(--ink)] flex items-center gap-1.5">
+                    <BookOpen size={14} className="text-[var(--lapis)]" />
+                    <span>{tx(isRTL, 'مرور سریع کلمات این دست', 'Quick Word Review')}</span>
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => { sound.playClick(); setActiveTab('cards'); }}
+                    className="text-[10.5px] font-black text-[var(--lapis)] underline cursor-pointer"
+                  >
+                    {tx(isRTL, `همه (${playedCards.length})`, `All (${playedCards.length})`)}
+                  </button>
+                </div>
+
+                <div className="space-y-1.5">
+                  {[...missedCards, ...playedCards.filter((c) => c.guessedCorrectly)]
+                    .slice(0, 4)
+                    .map((rec, idx) => {
+                      const mark = wordMarks[rec.card.id];
+                      return (
+                        <div
+                          key={`${rec.card.id}_${idx}`}
+                          className="flex items-center justify-between gap-2 rounded-xl border border-[var(--line)] bg-[var(--bg)] px-2.5 py-2"
+                        >
+                          <div className="min-w-0 flex-1">
+                            <div className="text-xs font-black text-[var(--ink)] truncate" dir="auto">
+                              {rec.card.targetText}
+                            </div>
+                            <div className="text-[10.5px] text-[var(--mute)] font-medium truncate" dir="auto">
+                              {rec.card.translation}
+                            </div>
+                          </div>
+                          <div className="flex items-center gap-1 shrink-0">
+                            <button
+                              type="button"
+                              aria-label={tx(isRTL, 'پخش تلفظ', 'Play audio')}
+                              onClick={() => speakWordAlternating(rec.card.id, rec.card.targetText, rec.card.targetLanguage)}
+                              className="w-7 h-7 rounded-lg border border-[var(--line)] bg-[var(--panel)] text-[var(--lapis)] flex items-center justify-center cursor-pointer active:scale-95"
+                            >
+                              <Volume2 size={13} />
+                            </button>
+                            <button
+                              type="button"
+                              data-testid={`review-known-${rec.card.id}`}
+                              onClick={() => handleMarkWord(rec, 'known')}
+                              className={`px-2 py-1 rounded-lg border text-[10px] font-black cursor-pointer active:scale-95 ${
+                                mark === 'known'
+                                  ? 'bg-emerald-600 border-emerald-600 text-white'
+                                  : 'bg-[var(--panel)] border-[var(--line)] text-[var(--mute)]'
+                              }`}
+                            >
+                              {tx(isRTL, 'بلدم ✓', 'Known')}
+                            </button>
+                            <button
+                              type="button"
+                              data-testid={`review-hard-${rec.card.id}`}
+                              onClick={() => handleMarkWord(rec, 'hard')}
+                              className={`px-2 py-1 rounded-lg border text-[10px] font-black cursor-pointer active:scale-95 ${
+                                mark === 'hard'
+                                  ? 'bg-amber-500 border-amber-500 text-white'
+                                  : 'bg-[var(--panel)] border-[var(--line)] text-[var(--mute)]'
+                              }`}
+                            >
+                              {tx(isRTL, 'سخت ★', 'Hard')}
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })}
+                </div>
               </div>
             )}
 
@@ -484,19 +655,31 @@ const EndGameScreen: React.FC<Props> = ({
 
       </div>
 
-      {/* Action Buttons Row: Share Scorecard + Play Again */}
+      {/* Action Buttons Row: Quick Copy Result + Share Scorecard + Play Again */}
       <div className="w-full flex flex-col gap-2 shrink-0 font-ui pt-1">
-        <button
-          type="button"
-          onClick={() => {
-            sound.playClick();
-            setIsShareModalOpen(true);
-          }}
-          className="w-full py-3 text-sm font-bold uppercase tracking-wider flex items-center justify-center gap-2 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] text-[var(--ink)] border border-[var(--line)] shadow-xs transition-all active:scale-98 cursor-pointer"
-        >
-          <Share2 size={16} className="text-[var(--lapis)]" />
-          <span>{tx((language === 'fa'), 'اشتراک‌گذاری کارنامه مسابقه', 'Share Match Scorecard')}</span>
-        </button>
+        <div className="grid grid-cols-2 gap-2">
+          <button
+            type="button"
+            data-testid="endgame-copy-result-btn"
+            onClick={handleCopyShareableResult}
+            className="w-full py-3 px-2 text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] text-[var(--ink)] border border-[var(--line)] shadow-xs transition-all active:scale-98 cursor-pointer"
+          >
+            {copiedResult ? <Check size={15} className="text-emerald-600" /> : <Copy size={15} className="text-[var(--turq)]" />}
+            <span>{copiedResult ? tx(isRTL, 'کپی شد ✓', 'Copied ✓') : tx(isRTL, 'کپی نتیجه برای گروه', 'Copy Result')}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => {
+              sound.playClick();
+              setIsShareModalOpen(true);
+            }}
+            className="w-full py-3 px-2 text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] text-[var(--ink)] border border-[var(--line)] shadow-xs transition-all active:scale-98 cursor-pointer"
+          >
+            <Share2 size={15} className="text-[var(--lapis)]" />
+            <span>{tx(isRTL, 'کارنامه تصویری', 'Scorecard')}</span>
+          </button>
+        </div>
 
         {/* Play Again button */}
         <button 

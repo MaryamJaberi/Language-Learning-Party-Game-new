@@ -59,6 +59,7 @@ import { PLAYER_AVATARS, DEFAULT_SETTINGS } from './constants';
 import { tx, txt } from './i18n/runtime';
 import { mixPatternCardsIntoSession } from './patterns';
 import { initThemeSystem } from './themeManager';
+import { recordCompletedRound } from './src/services/retentionService';
 
 type ScreenType = 'INTRO' | 'LANGUAGE_SELECT' | 'CATEGORIES' | 'SETUP' | 'PLAYERS' | 'SEATING_CONFIRM' | 'GAME' | 'HISTORY' | 'HELP' | 'ONLINE_LOBBY' | 'ONLINE_GAME' | 'SINGLE_PLAYER' | 'SINGLE_REPORT' | 'DUEL_GAME' | 'ONLINE_DUEL' | 'LEITNER' | 'DICTIONARY';
 
@@ -755,8 +756,40 @@ const App: React.FC = () => {
   };
 
   const handleSinglePlayerFinish = (report: SinglePlayerSessionReport) => {
+    try {
+      const weakIds = new Set((report.weakCards || []).map((w) => w.id));
+      const correctCards = (report.results || [])
+        .map((r) => r.card)
+        .filter((c) => c && !weakIds.has(c.id));
+      recordCompletedRound({
+        score: report.totalScore || 0,
+        weakCards: report.weakCards || [],
+        correctCards,
+        mode: 'solo',
+      });
+    } catch {
+      // keep report navigation resilient
+    }
     setSinglePlayerReport(report);
     setCurrentScreen('SINGLE_REPORT');
+  };
+
+  /** Quick-Start Activation (<15s): 1-click launch with smart saved defaults */
+  const handleQuickStart = () => {
+    const targetLang = settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl';
+    const nativeLang = settings.nativeLanguage || settings.language || (isRtlLang(settings.language) ? 'fa' : 'en');
+    const level =
+      settings.cefrLevel && settings.cefrLevel !== 'all'
+        ? settings.cefrLevel
+        : singlePlayerSettings.cefrLevel || 'A1';
+    handleStartSinglePlayer({
+      ...singlePlayerSettings,
+      targetLanguage: targetLang,
+      nativeLanguage: nativeLang,
+      cefrLevel: level,
+      questionCount: 10,
+      displayMode: singlePlayerSettings.displayMode || 'translate_to_target',
+    });
   };
 
   const handlePracticeWeakCards = (weakCards: LanguageCard[]) => {
@@ -981,6 +1014,7 @@ const App: React.FC = () => {
           onUpdateSettings={saveSettings}
           onLanguageChange={handleGlobalLanguageChange}
           onNext={() => setCurrentScreen('SETUP')}
+          onQuickStart={handleQuickStart}
           onOpenSinglePlayer={handleOpenSinglePlayer}
           onOpenDuel={handleOpenDuel}
           onOpenOnline={() => setCurrentScreen('ONLINE_LOBBY')}
