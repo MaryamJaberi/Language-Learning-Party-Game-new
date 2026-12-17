@@ -10,8 +10,6 @@ import { LEXICON, type LexEntry } from '../src/visual/lexicon';
 import { tx, txt, uiDigits } from '../i18n/runtime';
 import { isRtlLang } from '../ui';
 import { sound } from '../soundManager';
-import { TrainingWheelText } from '../components/trainingWheels/TrainingWheelText';
-import type { LanguageCard } from '../types';
 import SentencePictures from '../components/SentencePictures';
 import {
   enrollDictionaryItemInLeitner,
@@ -49,12 +47,25 @@ function splitArticle(word: string, lang: DictLang): { article?: string; text: s
   return m ? { article: m[1], text: m[2] } : { text: word };
 }
 
-function Word({ entry, lang, uiLanguage }: { entry: LexEntry; lang: DictLang; uiLanguage: string }) {
+/** رنگ حرف تعریف بدون آیکون لوزی/مربع تا چیدمان کارت تمیز بماند: de/der آبی، het/die قرمز، das سبز */
+const ARTICLE_COLOR: Record<string, string> = {
+  de: 'text-blue-600 dark:text-blue-400',
+  het: 'text-red-600 dark:text-red-400',
+  der: 'text-blue-600 dark:text-blue-400',
+  die: 'text-red-600 dark:text-red-400',
+  das: 'text-emerald-600 dark:text-emerald-400',
+};
+
+function Word({ entry, lang }: { entry: LexEntry; lang: DictLang }) {
   const word = entry[lang];
   const { article, text } = splitArticle(word, lang);
   if (!article) return <span>{word}</span>;
-  const card = { id: `dict_${lang}_${entry.id}`, targetText: `${article} ${text}`, article, targetLanguage: lang, cefrLevel: 'A1' } as unknown as LanguageCard;
-  return <TrainingWheelText card={card} stage={1} uiLanguage={uiLanguage} />;
+  const colorClass = ARTICLE_COLOR[article.toLowerCase()] || '';
+  return (
+    <span className={colorClass}>
+      <span>{article}</span> <span>{text}</span>
+    </span>
+  );
 }
 
 interface Props {
@@ -351,7 +362,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                       <div className="mt-2 flex items-start justify-between gap-1.5">
                         <div className="min-w-0 flex-1 text-start">
                           <div className="text-sm font-black leading-snug break-words" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'} lang={target}>
-                            <Word entry={entry} lang={target} uiLanguage={language} />
+                            <Word entry={entry} lang={target} />
                           </div>
                           <div className="text-[11px] text-[var(--mute)] font-medium leading-snug break-words" dir={isRtlLang(native as any) ? 'rtl' : 'ltr'} lang={native}>
                             {entry[native]}
