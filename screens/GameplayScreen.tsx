@@ -246,6 +246,19 @@ const GameplayScreen: React.FC<Props> = ({
     sound.setMuted(settings.soundEnabled === false);
   }, [settings.soundEnabled]);
 
+  // Pause round countdown automatically whenever helper modals (Almost Vote / AI Referee) are open
+  const modalPausedRef = useRef(false);
+  useEffect(() => {
+    const helperModalOpen = showAlmostModal || isAICoachOpen;
+    if (helperModalOpen && gameStatus === GameStatus.ActiveTurn) {
+      modalPausedRef.current = true;
+      setGameStatus(GameStatus.Paused);
+    } else if (!helperModalOpen && modalPausedRef.current && gameStatus === GameStatus.Paused && !isUserPaused && !showExitConfirm && !revealCard) {
+      modalPausedRef.current = false;
+      setGameStatus(GameStatus.ActiveTurn);
+    }
+  }, [showAlmostModal, isAICoachOpen, gameStatus, isUserPaused, showExitConfirm, revealCard, setGameStatus]);
+
   // Reset hint when card changes
   useEffect(() => {
     setShowHint(false);
@@ -1025,6 +1038,17 @@ const GameplayScreen: React.FC<Props> = ({
             >
               #{activePlayerIndex + 1}
             </div>
+            {activeTeam && (
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[var(--line)] bg-[var(--bg)] text-xs font-extrabold text-[var(--ink)]">
+                <span className="w-2.5 h-2.5 rounded-full shrink-0" style={{ backgroundColor: activeConfig.hex }} />
+                <span>{t.teamNames?.[activeTeam.color] || activeTeam.color}</span>
+                {partnerPlayer?.name && (
+                  <span className="text-[var(--mute)]">
+                    • {tx(isRTL, 'یار:', 'Partner:')} {partnerPlayer.name}
+                  </span>
+                )}
+              </div>
+            )}
             <h3 className="text-base font-black text-[var(--ink)]">
               {getUiLanguage() !== 'fa' && getUiLanguage() !== null && getUiLanguage() !== 'en' ? (
                 <>{tx(isRTL, 'گوشی را بدهید به:', 'Pass the phone to:')} <span className="text-[var(--lapis)]">{activePlayer?.name}</span></>

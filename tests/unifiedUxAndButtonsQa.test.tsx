@@ -8,6 +8,7 @@ import { UserProfileModal } from '../components/UserProfileModal';
 import HelpScreen from '../screens/HelpScreen';
 import DuelScreen from '../screens/DuelScreen';
 import PictureDictionaryScreen from '../screens/PictureDictionaryScreen';
+import SinglePlayerReportScreen from '../screens/SinglePlayerReportScreen';
 
 describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
   beforeEach(() => {
@@ -131,5 +132,117 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     fireEvent.click(firstCard);
     expect(screen.queryByTestId('dict-card-modal')).toBeNull();
     expect(screen.getByTestId('dict-shuffle-btn')).toBeInTheDocument();
+  });
+
+  it('PictureDictionaryScreen warns when targetLanguage is unsupported instead of silently flipping to Persian', () => {
+    render(
+      <PictureDictionaryScreen
+        language="en"
+        isRTL={false}
+        targetLanguage="ja"
+        nativeLanguage="en"
+        onExit={vi.fn()}
+      />
+    );
+    expect(screen.getByTestId('dict-unsupported-lang-banner')).toBeInTheDocument();
+  });
+
+  it('SinglePlayerReportScreen maps B1+ onto CEFR roadmap and offers Send to Leitner for weak cards', () => {
+    render(
+      <SinglePlayerReportScreen
+        language="en"
+        report={{
+          id: 'rep_1',
+          timestamp: new Date().toISOString(),
+          settings: {
+            targetLanguage: 'fr',
+            nativeLanguage: 'es',
+            cefrLevel: 'B1+',
+            displayMode: 'translate_to_target',
+            questionCount: 5,
+            selectedCategories: [],
+          } as any,
+          results: [],
+          totalScore: 80,
+          totalCards: 5,
+          correctFirstTry: 4,
+          correctedCount: 0,
+          failedCount: 1,
+          accuracy: 80,
+          bestStreak: 3,
+          weakCards: [
+            {
+              id: 'c_fr_1',
+              targetText: 'Bonjour',
+              targetLanguage: 'fr',
+              translation: 'Hola',
+              cefrLevel: 'B1+',
+            } as any,
+          ],
+          totalDurationSeconds: 45,
+        }}
+        onPlayAgain={vi.fn()}
+        onPracticeWeakCards={vi.fn()}
+        onBackHome={vi.fn()}
+      />
+    );
+    expect(screen.getByTestId('report-cefr-step-B1')).toHaveAttribute('data-current', 'true');
+    const sendBtn = screen.getByTestId('report-send-to-leitner');
+    fireEvent.click(sendBtn);
+    expect(sendBtn).toBeDisabled();
+  });
+
+  it('DuelScreen mirrors central prompt in face-to-face mode and toggles cleanly', () => {
+    render(
+      <DuelScreen
+        cards={[
+          {
+            id: 'd1',
+            targetText: 'Water',
+            targetLanguage: 'en',
+            translation: 'آب',
+            cefrLevel: 'A1',
+          } as any,
+        ]}
+        settings={{
+          targetLanguage: 'en',
+          nativeLanguage: 'fa',
+          cefrLevel: 'A1',
+          winningScore: 5,
+          player1Name: 'P1',
+          player2Name: 'P2',
+          faceToFaceRotation: true,
+        } as any}
+        uiLanguage="fa"
+        onExit={vi.fn()}
+      />
+    );
+    expect(screen.getByTestId('duel-mirrored-prompt')).toBeInTheDocument();
+    fireEvent.click(screen.getByTestId('duel-face-to-face-toggle'));
+    expect(screen.queryByTestId('duel-mirrored-prompt')).toBeNull();
+  });
+
+  it('SinglePlayerSetupModal persists Silent/No-Mic Mode toggle in localStorage', () => {
+    render(
+      <SinglePlayerSetupModal
+        isOpen
+        language="fa"
+        initialSettings={{
+          targetLanguage: 'de',
+          nativeLanguage: 'ar',
+          cefrLevel: 'A1',
+          displayMode: 'translate_to_target',
+          questionCount: 10,
+          selectedCategories: [],
+        } as any}
+        onClose={vi.fn()}
+        onStart={vi.fn()}
+      />
+    );
+    const toggle = screen.getByTestId('setup-no-mic-toggle');
+    expect(toggle).toHaveAttribute('aria-checked', 'false');
+    fireEvent.click(toggle);
+    expect(toggle).toHaveAttribute('aria-checked', 'true');
+    expect(localStorage.getItem('dor_no_mic_mode')).toBe('true');
   });
 });

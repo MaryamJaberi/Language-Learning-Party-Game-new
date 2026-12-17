@@ -243,15 +243,16 @@ export const DuelSetupModal: React.FC<Props> = ({
             </div>
           )}
 
-          {/* Players Card Configuration (Clean Name Inputs without Avatars) */}
-          <div className="grid grid-cols-2 gap-3">
+          {/* Players Card Configuration (Only for local same-phone 1v1 mode) */}
+          {deviceMode === 'same_phone' && (
+          <div className="grid grid-cols-2 gap-3" data-testid="duel-local-players">
             {/* Player 1 (Blue) */}
-            <div className="p-3 bg-blue-50/60 dark:bg-blue-950/20 border-2 border-[#2347C5]/40 rounded-2xl space-y-2">
+            <div className="p-3 bg-[var(--lapis-soft)]/50 border-2 border-[var(--lapis)]/40 rounded-2xl space-y-2">
               <div className="flex items-center justify-between">
-                <span className="text-[11px] font-black text-[#2347C5]">
+                <span className="text-[11px] font-black text-[var(--lapis-on-soft)]">
                   {tx(isRTL, 'بازیکن ۱ (پایین / آبی)', 'Player 1 (Bottom / Blue)')}
                 </span>
-                <span className="w-5 h-5 rounded-md bg-[#2347C5] text-white text-[10px] font-black flex items-center justify-center">
+                <span className="w-5 h-5 rounded-md bg-[var(--lapis)] text-[var(--on-lapis)] text-[10px] font-black flex items-center justify-center">
                   #{uiDigits(isRTL, 1)}
                 </span>
               </div>
@@ -260,18 +261,18 @@ export const DuelSetupModal: React.FC<Props> = ({
                 value={player1Name}
                 onChange={e => setPlayer1Name(e.target.value)}
                 maxLength={16}
-                className="w-full text-xs font-bold px-2.5 py-2 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[var(--ink)] outline-none focus:border-[#2347C5]"
+                className="w-full text-xs font-bold px-2.5 py-2 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[var(--ink)] outline-none focus:border-[var(--lapis)]"
                 placeholder={tx(isRTL, 'نام بازیکن ۱', 'Player 1')}
               />
             </div>
 
             {/* Player 2 (Red) */}
-            <div className="p-3 bg-red-50/60 dark:bg-red-950/20 border-2 border-[#E0533C]/40 rounded-2xl space-y-2">
+            <div className="p-3 bg-[var(--vermilion-soft)]/60 border-2 border-[var(--vermilion)]/40 rounded-2xl space-y-2">
               <div className="flex items-center justify-between">
-                <span className="text-[11px] font-black text-[#E0533C]">
+                <span className="text-[11px] font-black text-[var(--vermilion)]">
                   {tx(isRTL, 'بازیکن ۲ (بالا / قرمز)', 'Player 2 (Top / Red)')}
                 </span>
-                <span className="w-5 h-5 rounded-md bg-[#E0533C] text-white text-[10px] font-black flex items-center justify-center">
+                <span className="w-5 h-5 rounded-md bg-[var(--vermilion)] text-white text-[10px] font-black flex items-center justify-center">
                   #{uiDigits(isRTL, 2)}
                 </span>
               </div>
@@ -280,11 +281,12 @@ export const DuelSetupModal: React.FC<Props> = ({
                 value={player2Name}
                 onChange={e => setPlayer2Name(e.target.value)}
                 maxLength={16}
-                className="w-full text-xs font-bold px-2.5 py-2 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[var(--ink)] outline-none focus:border-[#E0533C]"
+                className="w-full text-xs font-bold px-2.5 py-2 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[var(--ink)] outline-none focus:border-[var(--vermilion)]"
                 placeholder={tx(isRTL, 'نام بازیکن ۲', 'Player 2')}
               />
             </div>
           </div>
+          )}
 
           {/* Match Score Target */}
           <div className="bg-[var(--bg)] p-3 rounded-2xl border border-[var(--line)] space-y-2">
