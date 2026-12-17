@@ -76,4 +76,30 @@ describe('Psychometric Distractor Engine (Tricky, Parallel, Domain-Matched Optio
     expect(two).toContain('Centraal Station');
     expect(two).toContain('Regionaal Station');
   });
+
+  test('5. "Een glas thee, alstublieft" keeps the keyword "thee" in tricky structural/pragmatic traps instead of trivial water/koffie swaps or 2-word fragments', () => {
+    const card = {
+      id: 'nl_glas_thee',
+      targetText: 'Een glas thee, alstublieft',
+      translation: 'یک استکان چای لطفاً',
+      targetLanguage: 'nl',
+      nativeLanguage: 'fa',
+      cefrLevel: 'A1',
+      topic: 'CAT_FOOD',
+    } as unknown as LanguageCard;
+
+    const pool: LanguageCard[] = [
+      card,
+      { id: 'f1', targetText: 'Koffie verkeerd', translation: 'قهوه با شیر', targetLanguage: 'nl', cefrLevel: 'A1', topic: 'CAT_FOOD' } as unknown as LanguageCard,
+    ];
+
+    const options = generateChallengingReflexOptions(card, pool, 'nl');
+    expect(options).toHaveLength(4);
+    expect(options).toContain('Een glas thee, alstublieft');
+    // Must NEVER leak 2-word fragment "Koffie verkeerd" next to 4-word sentence
+    expect(options).not.toContain('Koffie verkeerd');
+    // All 3 distractors should keep "thee" and test article/container/politeness!
+    const withThee = options.filter((o) => /\bthee\b/i.test(o));
+    expect(withThee.length).toBeGreaterThanOrEqual(3);
+  });
 });
