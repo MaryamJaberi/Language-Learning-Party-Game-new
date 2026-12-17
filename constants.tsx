@@ -248,24 +248,24 @@ export function getCefrText(map: Record<string, string>, lang?: string): string 
 export const CEFR_LEVELS: CEFRLevelInfo[] = [
   {
     id: 'Pre-A1',
-    code: 'Pre-A1',
+    code: 'A0',
     name: {
-      fa: 'پایه مقدماتی (Pre-A1)',
-      en: 'Pre-A1',
-      'en-US': 'Pre-A1',
-      nl: 'Basis 0',
-      de: 'Grundstufe 0',
-      fr: 'Pré-A1',
-      es: 'Inicial 0',
-      it: 'Base 0',
-      tr: 'Giriş 0',
-      ar: 'مبتدئ تمهيدي',
-      ru: 'Вводный 0'
+      fa: 'شروع از صفر (A0)',
+      en: 'A0 (Absolute Beginner)',
+      'en-US': 'A0 (Absolute Beginner)',
+      nl: 'Basis (A0)',
+      de: 'Grundstufe (A0)',
+      fr: 'Débutant absolu (A0)',
+      es: 'Inicial (A0)',
+      it: 'Base (A0)',
+      tr: 'Giriş (A0)',
+      ar: 'مبتدئ من الصفر (A0)',
+      ru: 'Вводный (A0)'
     },
     desc: {
-      fa: 'الفبا، اعداد، رنگ‌ها و پایه‌ای‌ترین کلمات ابتدایی',
-      en: 'Alphabet, basic numbers, colors, and core foundational words',
-      'en-US': 'Alphabet, basic numbers, colors, and core foundational words',
+      fa: 'الفبا، اعداد، رنگ‌ها و پایه‌ای‌ترین کلمات ابتدایی برای شروع از صفر',
+      en: 'Alphabet, basic numbers, colors, and core foundational words from scratch',
+      'en-US': 'Alphabet, basic numbers, colors, and core foundational words from scratch',
       nl: 'Alfabet, cijfers, kleuren en fundamentele basiswoorden',
       de: 'Alphabet, Zahlen, Farben und grundlegendste Wörter',
       fr: 'Alphabet, chiffres, couleurs et premiers mots de base',
@@ -289,23 +289,23 @@ export const CEFR_LEVELS: CEFRLevelInfo[] = [
       ru: 'напр. Привет, Да, Нет, Один, Два'
     },
     color: '#06B6D4',
-    badge: 'Pre-A1'
+    badge: 'A0'
   },
   {
     id: 'A0+',
     code: 'A0+',
     name: {
-      fa: 'پایه پلاس',
-      en: 'Pre-A1+',
-      'en-US': 'Pre-A1+',
-      nl: 'Basis 0+',
-      de: 'Grundstufe 0+',
-      fr: 'Pré-A1+',
-      es: 'Inicial 0+',
-      it: 'Base 0+',
-      tr: 'Giriş 0+',
-      ar: 'تمهيدي متقدم',
-      ru: 'Вводный +'
+      fa: 'پایه پلاس (A0+)',
+      en: 'A0+ (Pre-A1+)',
+      'en-US': 'A0+ (Pre-A1+)',
+      nl: 'Basis (A0+)',
+      de: 'Grundstufe (A0+)',
+      fr: 'Pré-A1+ (A0+)',
+      es: 'Inicial+ (A0+)',
+      it: 'Base+ (A0+)',
+      tr: 'Giriş+ (A0+)',
+      ar: 'تمهيدي متقدم (A0+)',
+      ru: 'Вводный+ (A0+)'
     },
     desc: {
       fa: 'عبارات احوالپرسی کوتاه و اشیاء روزمره اولیه',

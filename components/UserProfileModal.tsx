@@ -18,6 +18,7 @@ import {
 } from '../firebase';
 import { AvatarPickerModal } from './AvatarPickerModal';
 import { ContentStorageSettings } from './ContentStorageSettings';
+import { AppearanceSettingsPanel } from './AppearanceSettingsPanel';
 import { EmailAuthForm } from './EmailAuthForm';
 import { PixelAvatar, AvatarId } from './PixelAvatars';
 import { User } from 'firebase/auth';
@@ -60,11 +61,12 @@ import {
   ChevronDown,
   ChevronUp,
   Edit2,
-  HardDrive
+  HardDrive,
+  Palette
 } from 'lucide-react';
 import { tx, txt, langName } from '../i18n/runtime';
 
-export type ProfileTab = 'history' | 'records' | 'leitner' | 'leaderboard' | 'storage' | 'install' | 'downloads' | 'privacy';
+export type ProfileTab = 'history' | 'appearance' | 'records' | 'leitner' | 'leaderboard' | 'storage' | 'install' | 'downloads' | 'privacy';
 
 interface Props {
   language: Language;
@@ -154,16 +156,34 @@ export const UserProfileModal: React.FC<Props> = ({
 
   const loadLocalHistory = () => {
     try {
-      const saved = localStorage.getItem('dor_game_history');
-      if (saved) {
-        setLocalHistory(JSON.parse(saved));
-      } else {
-        setLocalHistory([]);
-      }
+      const primary = localStorage.getItem('dor_history');
+      const legacy = localStorage.getItem('dor_game_history');
+      const listA = primary ? JSON.parse(primary) : [];
+      const listB = legacy ? JSON.parse(legacy) : [];
+      const seen = new Set<string>();
+      const merged = [...(Array.isArray(listA) ? listA : []), ...(Array.isArray(listB) ? listB : [])].filter((item: any) => {
+        const key = String(item?.id || item?.date || JSON.stringify(item));
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+      setLocalHistory(merged);
     } catch {
       setLocalHistory([]);
     }
   };
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleEsc = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        sound.playClick();
+        onClose();
+      }
+    };
+    window.addEventListener('keydown', handleEsc);
+    return () => window.removeEventListener('keydown', handleEsc);
+  }, [isOpen, onClose]);
 
   useEffect(() => {
     if (isOpen) {
@@ -328,6 +348,7 @@ export const UserProfileModal: React.FC<Props> = ({
 
   const baseTabs: { id: ProfileTab; label: string; icon: React.FC<{ size?: number; className?: string; strokeWidth?: number }> }[] = [
     { id: 'history', label: tx(isRTL, 'تاریخچه بازی‌ها', 'Match History'), icon: History },
+    { id: 'appearance', label: tx(isRTL, 'ظاهر و دسترس‌پذیری', 'Appearance'), icon: Palette },
     { id: 'records', label: tx(isRTL, 'رکوردهای من', 'My Records'), icon: Sparkles },
     { id: 'leitner', label: tx(isRTL, 'جعبه لایتنر', 'Leitner'), icon: Box },
     { id: 'leaderboard', label: tx(isRTL, 'رده‌بندی', 'Ranks'), icon: Trophy },
@@ -341,12 +362,14 @@ export const UserProfileModal: React.FC<Props> = ({
 
   return (
     <div 
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/60 backdrop-blur-xs animate-fade-in font-ui"
+      role="dialog"
+      aria-modal="true"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#0E1530]/65 backdrop-blur-sm animate-fade-in font-ui"
       dir={((isRTL ? 'rtl' : 'ltr'))}
       onClick={onClose}
     >
       <div 
-        className="w-full max-w-lg max-h-[92dvh] flex flex-col bg-[var(--panel)] text-[var(--ink)] border border-[var(--line)] rounded-[28px] shadow-2xl overflow-hidden"
+        className="w-full max-w-lg max-h-[92dvh] flex flex-col bg-[var(--panel)] text-[var(--ink)] border border-[var(--line)] rounded-[24px] shadow-2xl overflow-hidden"
         onClick={e => e.stopPropagation()}
       >
         {/* Material Design 3 Dialog Header (Compact) */}
@@ -645,9 +668,14 @@ export const UserProfileModal: React.FC<Props> = ({
                 type="button"
                 role="tab"
                 aria-selected={isActive}
-                onClick={() => {
+                onClick={(e) => {
                   sound.playClick();
                   setActiveTab(tab.id);
+                  try {
+                    e.currentTarget.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                  } catch {
+                    // jsdom fallback
+                  }
                 }}
                 className={`relative flex items-center gap-1.5 px-3 py-2.5 min-h-[42px] text-xs whitespace-nowrap transition-colors cursor-pointer shrink-0 rounded-t-xl ${
                   isActive
@@ -668,6 +696,11 @@ export const UserProfileModal: React.FC<Props> = ({
         {/* Tab Contents Scroll Area */}
         <div className="flex-1 overflow-y-auto p-3.5 sm:p-4 space-y-3.5 font-ui">
           
+          {/* TAB: APPEARANCE & ACCESSIBILITY */}
+          {activeTab === 'appearance' && (
+            <AppearanceSettingsPanel isRTL={isRTL} />
+          )}
+
           {/* TAB 1: MATCH HISTORY */}
           {activeTab === 'history' && (
             <div className="space-y-3">
@@ -963,7 +996,9 @@ export const UserProfileModal: React.FC<Props> = ({
                       >
                         <div className="flex items-center gap-3 min-w-0 text-start">
                           <div 
-                            className="w-7 h-7 rounded-full flex items-center justify-center font-bold text-xs shrink-0 text-white shadow-2xs"
+                            className={`w-7 h-7 rounded-full flex items-center justify-center font-bold text-xs shrink-0 shadow-2xs ${
+                              index === 0 ? 'text-[var(--on-saffron)]' : 'text-white'
+                            }`}
                             style={{ 
                               backgroundColor: medalBg || 'var(--mute)'
                             }}

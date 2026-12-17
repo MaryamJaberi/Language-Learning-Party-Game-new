@@ -15,6 +15,27 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png">
     <link rel="icon" type="image/svg+xml" href="./icon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      if (window.tailwind) {
+        window.tailwind.config = { darkMode: 'class' };
+      }
+      (function() {
+        try {
+          var raw = localStorage.getItem('dour_theme_prefs');
+          var prefs = raw ? JSON.parse(raw) : {};
+          var mode = (prefs.mode === 'light' || prefs.mode === 'dark' || prefs.mode === 'system') ? prefs.mode : 'system';
+          var a11y = typeof prefs.a11yTheme === 'string' ? prefs.a11yTheme : 'default';
+          var isDark = mode === 'dark' || (mode === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var resolved = isDark ? 'dark' : 'light';
+          var root = document.documentElement;
+          root.setAttribute('data-theme', resolved);
+          root.setAttribute('data-theme-mode', mode);
+          root.setAttribute('data-a11y-theme', a11y);
+          if (isDark) root.classList.add('dark'); else root.classList.remove('dark');
+          root.style.colorScheme = resolved;
+        } catch (e) {}
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Rubik:wght@400;500;700;800&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -173,19 +194,13 @@
     <style>
         body {
             font-family: 'Rubik', 'Vazirmatn', 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
-            background-color: #EEF3FA;
-            color: #15204A;
+            background-color: var(--bg, #EEF3FA);
+            color: var(--ink, #15204A);
             user-select: none;
             -webkit-tap-highlight-color: transparent;
             overflow-x: hidden;
             touch-action: manipulation;
             font-synthesis: none;
-        }
-        @media (prefers-color-scheme: dark) {
-            body:not([data-theme="light"]) {
-                background-color: #0E1530;
-                color: #EAF0FF;
-            }
         }
         [dir="rtl"] {
             letter-spacing: 0;

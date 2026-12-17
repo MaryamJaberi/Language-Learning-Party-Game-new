@@ -4,6 +4,9 @@ import ReactDOM from 'react-dom/client';
 import App from './App';
 import './index.css';
 import './translations.more';
+import { initThemeSystem } from './themeManager';
+
+initThemeSystem();
 
 // Google Maps Platform client-side auth/quota failure detection
 if (typeof window !== 'undefined') {

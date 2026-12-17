@@ -1,8 +1,9 @@
 import { Language, CEFRLevel, LanguageCard, ContentType, LearningMode, CardGameMode } from './types';
 import { WORD_BANK } from './words';
-import { cardsFromPhraseBank } from './phraseBank';
+import { cardsFromPhraseBank, isCardLevelAllowed } from './phraseBank';
 import { getC1CardsForSession } from './c1SentencesData';
 import { buildCardsFromConcepts, getPromptForCard, UNIVERSAL_CONCEPTS } from './multiLangDictionary';
+import { selectCardsAntiRepetition, matchesCefrLevel } from './src/engine/antiRepetition';
 import { SUPPORTED_LANGUAGES } from './constants';
 
 // Rich Curated Language Cards Database
@@ -1538,7 +1539,7 @@ export function buildSessionCardPool(
   //   * Compared only against nativeLanguage translation
   let sanitizedPool = transformedPool.filter(card => {
     if (!card) return false;
-    if (cefrLevel !== 'all' && card.cefrLevel !== cefrLevel) return false;
+    if (!matchesCefrLevel(card.cefrLevel, cefrLevel)) return false;
     const tt = typeof card.targetText === 'string' ? card.targetText.trim() : '';
     const tr = typeof card.translation === 'string' ? card.translation.trim() : '';
     if (!tt || tt === 'undefined' || !tr || tr === 'undefined') return false;
@@ -1617,6 +1618,11 @@ export function buildSessionCardPool(
     });
   }
 
+  // Strict final CEFR level lock across all 13 levels
+  if (cefrLevel !== 'all') {
+    sanitizedPool = sanitizedPool.filter(c => isCardLevelAllowed(c.cefrLevel, cefrLevel));
+  }
+
   // 7. Round-Robin Interleaving for Multiple Target Languages (1 to 4 target languages)
   // Ensures perfectly balanced distribution across all chosen target languages!
   if (activeTargets.length > 1) {
@@ -1630,11 +1636,11 @@ export function buildSessionCardPool(
       }
     });
 
-    // Shuffle cards within each language bucket
+    // Order cards within each language bucket via anti-repetition (unseen -> least-seen -> oldest cycle)
     activeTargets.forEach(t => {
       const bucket = byLang.get(t);
-      if (bucket) {
-        bucket.sort(() => Math.random() - 0.5);
+      if (bucket && bucket.length > 0) {
+        byLang.set(t, selectCardsAntiRepetition(bucket, bucket.length));
       }
     });
 
@@ -1653,11 +1659,13 @@ export function buildSessionCardPool(
       roundIdx++;
     }
 
-    const finalCards = interleaved.length > 0 ? interleaved : [...sanitizedPool].sort(() => Math.random() - 0.5);
+    const finalCards = interleaved.length > 0
+      ? interleaved
+      : selectCardsAntiRepetition(sanitizedPool, sanitizedPool.length);
     return tagPedagogicalRatio(finalCards, cefrLevel);
   }
 
-  const finalCards = [...sanitizedPool].sort(() => Math.random() - 0.5);
+  const finalCards = selectCardsAntiRepetition(sanitizedPool, sanitizedPool.length);
   return tagPedagogicalRatio(finalCards, cefrLevel);
 }
 

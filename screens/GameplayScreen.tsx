@@ -100,6 +100,7 @@ const GameplayScreen: React.FC<Props> = ({
   roundTimer, 
   setRoundTimer, 
   currentCard, 
+  setCurrentCard,
   swapCooldown, 
   onGetNextWord, 
   onResume, 
@@ -193,12 +194,27 @@ const GameplayScreen: React.FC<Props> = ({
     snapshot?: UndoSnapshot;
   } | null>(null);
   const revealTimeoutRef = useRef<any>(null);
+  const revealCardRef = useRef<typeof revealCard>(null);
+  revealCardRef.current = revealCard;
 
-  const dismissRevealCard = () => {
-    if (revealTimeoutRef.current) clearTimeout(revealTimeoutRef.current);
-    if (!revealCard) return;
+  // Clean up reveal timeout on unmount
+  useEffect(() => {
+    return () => {
+      if (revealTimeoutRef.current) clearTimeout(revealTimeoutRef.current);
+    };
+  }, []);
 
-    const { nextIndex, snapshot } = revealCard;
+  const dismissRevealCard = (e?: React.MouseEvent) => {
+    if (e) e.stopPropagation();
+    if (revealTimeoutRef.current) {
+      clearTimeout(revealTimeoutRef.current);
+      revealTimeoutRef.current = null;
+    }
+    const activeReveal = revealCardRef.current;
+    if (!activeReveal) return;
+    revealCardRef.current = null;
+
+    const { nextIndex, snapshot } = activeReveal;
     setRevealCard(null);
 
     setActivePlayerIndex(nextIndex);
@@ -276,6 +292,9 @@ const GameplayScreen: React.FC<Props> = ({
     setActivePlayerIndex(undoSnapshot.activePlayerIndex);
     setRoundTimer(undoSnapshot.roundTimer);
     setTeams(undoSnapshot.teams);
+    if (setCurrentCard && undoSnapshot.currentCard) {
+      setCurrentCard(undoSnapshot.currentCard);
+    }
     if (setPlayedCards) {
       setPlayedCards(undoSnapshot.playedCards);
     }
@@ -609,23 +628,23 @@ const GameplayScreen: React.FC<Props> = ({
   return (
     <div className="w-full max-w-md sm:max-w-xl md:max-w-2xl lg:max-w-3xl mx-auto h-full max-h-[100dvh] min-h-0 flex-1 flex flex-col justify-between p-2 sm:p-2.5 select-none relative overflow-hidden bg-[var(--bg)] text-[var(--ink)] font-ui" dir={((isRTL ? 'rtl' : 'ltr'))}>
       
-      {/* Turn Change Flash Banner */}
+      {/* Turn Change Flash Banner (Unified Modern Pill) */}
       {turnFlash && (
         <div 
-          className="absolute inset-x-4 top-2 z-50 py-2 px-4 rounded-2xl border-[3px] border-[#241442] shadow-[4px_4px_0px_0px_#241442] text-center animate-bounce flex items-center justify-center gap-2"
-          style={{ backgroundColor: turnFlash.teamColor }}
+          className="absolute inset-x-4 top-2 z-50 py-2 px-4 rounded-full bg-[var(--panel)] border border-[var(--line)] shadow-lg text-center animate-fade-in flex items-center justify-center gap-2"
         >
-          <Zap size={18} color="#1a0833" fill="#1a0833" />
-          <span className="font-black text-sm text-[#1a0833] uppercase">
+          <span className="w-2.5 h-2.5 rounded-full shrink-0" style={{ backgroundColor: turnFlash.teamColor }} />
+          <Zap size={16} className="text-[var(--lapis)] shrink-0" />
+          <span className="font-black text-sm text-[var(--ink)]">
             {txt((language === 'fa'), 'نوبت: {0}!', 'TURN: {0}!', [turnFlash.playerName])}
           </span>
         </div>
       )}
 
-      {/* Bonus Notification Pop */}
+      {/* Bonus Notification Pop (Unified Saffron Pill) */}
       {bonusNotification && (
-        <div className="absolute top-16 inset-x-6 z-40 bg-[#FFE600] border-2 border-[#241442] text-[#1a0833] py-1.5 px-3 rounded-2xl font-black text-xs text-center shadow-[3px_3px_0px_0px_#241442] animate-pulse flex items-center justify-center gap-1.5">
-          <Sparkles size={14} className="text-[#FF007F]" />
+        <div className="absolute top-16 inset-x-6 z-40 bg-[var(--saffron)] text-[var(--on-saffron)] border border-[var(--line)] py-1.5 px-3.5 rounded-full font-black text-xs text-center shadow-md animate-fade-in flex items-center justify-center gap-1.5">
+          <Sparkles size={14} className="shrink-0" />
           <span>{bonusNotification}</span>
         </div>
       )}
@@ -1130,11 +1149,11 @@ const GameplayScreen: React.FC<Props> = ({
       {revealCard && (
         <div 
           onClick={dismissRevealCard}
-          className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 animate-fade-in cursor-pointer select-none"
+          className="fixed inset-0 z-50 bg-[#0E1530]/65 backdrop-blur-sm flex items-center justify-center p-4 animate-fade-in cursor-pointer select-none"
         >
           <div 
-            onClick={dismissRevealCard}
-            className="w-full max-w-sm bg-[var(--panel)] border-2 border-[var(--line)] rounded-3xl p-5 shadow-2xl flex flex-col items-center text-center space-y-3 relative animate-scale-up"
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-sm bg-[var(--panel)] border border-[var(--line)] rounded-3xl p-5 shadow-2xl flex flex-col items-center text-center space-y-3 relative animate-scale-up"
           >
             {/* Status chip */}
             <div className={`px-3 py-1 rounded-full text-xs font-black flex items-center gap-1.5 shadow-xs ${

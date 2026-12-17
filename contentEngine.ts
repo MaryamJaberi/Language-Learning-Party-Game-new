@@ -1,8 +1,17 @@
 import { LanguageCard, Language, CEFRLevel, LeaderboardEntry, WeakCardItem, PersonalRecords } from './types';
 import { CURATED_LANGUAGE_CARDS, CURATED_EN_TRANSLATIONS, tagPedagogicalRatio } from './cardsData';
-import { cardsFromPhraseBank } from './phraseBank';
+import { cardsFromPhraseBank, isCardLevelAllowed } from './phraseBank';
 import { getC1CardsForSession } from './c1SentencesData';
 import { buildCardsFromConcepts, UNIVERSAL_CONCEPTS, getPromptForCard } from './multiLangDictionary';
+import {
+  getSeenHistory,
+  recordCardsSeen,
+  clearAllSeenHistory,
+  selectCardsAntiRepetition,
+  matchesCefrLevel,
+  fisherYatesShuffle,
+} from './src/engine/antiRepetition';
+import { getCachedRemoteExtraCards } from './src/services/remoteContentService';
 import { SUPPORTED_LANGUAGES } from './constants';
 import { db, auth } from './firebase';
 import { 
@@ -26,45 +35,21 @@ const STORAGE_PERSONAL_RECORDS = 'dor_personal_records';
  * Get all card IDs previously seen by the user to prevent repetition
  */
 export function getSeenCardIds(): Set<string> {
-  try {
-    const raw = localStorage.getItem(STORAGE_SEEN_CARDS);
-    if (raw) {
-      const arr = JSON.parse(raw);
-      if (Array.isArray(arr)) {
-        return new Set<string>(arr);
-      }
-    }
-  } catch (e) {
-    // Ignore parse errors
-  }
-  return new Set<string>();
+  return new Set<string>(Object.keys(getSeenHistory()));
 }
 
 /**
  * Mark cards as seen so they won't be repeated
  */
 export function markCardsAsSeen(cardIds: string[]): void {
-  try {
-    const current = getSeenCardIds();
-    cardIds.forEach(id => current.add(id));
-    // Keep reasonable max size (e.g. 5000 IDs)
-    const arr = Array.from(current);
-    const trimmed = arr.length > 5000 ? arr.slice(arr.length - 4000) : arr;
-    localStorage.setItem(STORAGE_SEEN_CARDS, JSON.stringify(trimmed));
-  } catch (e) {
-    console.warn('Failed to save seen cards:', e);
-  }
+  recordCardsSeen(cardIds);
 }
 
 /**
  * Clear seen cards history if user wants a full reset
  */
 export function clearSeenCardHistory(): void {
-  try {
-    localStorage.removeItem(STORAGE_SEEN_CARDS);
-  } catch (e) {
-    // ignore
-  }
+  clearAllSeenHistory();
 }
 
 /**
@@ -230,14 +215,9 @@ const TIME_SUBS = [
   { time: "this Friday", time_fa: "این جمعه" }
 ];
 
-const LEVEL_ORDER = ['Pre-A1', 'A0+', 'A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C1+', 'C2'];
-/** true when cardLevel is at or below the chosen level (unknown levels pass). */
+/** Strict CEFR level check — never leaks unrelated or higher levels. */
 function isWithinLevel(cardLevel: string | undefined, chosen: CEFRLevel): boolean {
-  if (chosen === 'all' || !cardLevel) return true;
-  const normalizedLevel = cardLevel === 'easy' ? 'A1' : cardLevel === 'medium' ? 'A2' : (cardLevel === 'hard' || cardLevel === 'Collocation') ? 'B2' : cardLevel;
-  const c = LEVEL_ORDER.indexOf(normalizedLevel), m = LEVEL_ORDER.indexOf(chosen);
-  if (c < 0 || m < 0) return true;
-  return c <= m;
+  return isCardLevelAllowed(cardLevel, chosen);
 }
 
 function generateDynamicCards(targetLang: Language, nativeLang: Language, count: number, cefrLevel: CEFRLevel = 'all'): LanguageCard[] {
@@ -382,11 +362,24 @@ export function getUniqueCardsForSession(
     }
   });
 
-  // 4. Separate unseen vs seen
-  const unseenCards = pool.filter(c => !seenIds.has(c.id));
-  let finalSelection: LanguageCard[] = [];
+  // 3.6 Merge server-driven live extra cards cached from Firestore `cards/`
+  const remoteExtraCards = getCachedRemoteExtraCards();
+  remoteExtraCards.forEach(card => {
+    const matchTarget = card.targetLanguage === targetLanguage || (targetLanguage === 'en' && card.targetLanguage === 'en-US');
+    const matchNative = !card.nativeLanguage || card.nativeLanguage === nativeLanguage;
+    const matchTopic = selectedCategories.length === 0 || selectedCategories.includes(card.topic);
+    const matchLevel = matchesCefrLevel(card.cefrLevel, cefrLevel);
+    if (matchTarget && matchNative && matchTopic && matchLevel && !pool.some(p => p.id === card.id)) {
+      pool.push({ ...card, nativeLanguage });
+    }
+  });
 
-  // 4. If requested, inject weak cards that need review
+  // 4. Anti-repetition selection (respects seen history, recency, and least-recently-seen cycles)
+  const history = getSeenHistory();
+  let finalSelection: LanguageCard[] = [];
+  const chosenIds = new Set<string>();
+
+  // 4.1 If requested, inject weak cards that need review
   if (includeWeakCards) {
     const weakItems = getSavedWeakCards().filter(item => {
       const matchTarget = item.card.targetLanguage === targetLanguage || (targetLanguage === 'en' && item.card.targetLanguage === 'en-US');
@@ -398,52 +391,72 @@ export function getUniqueCardsForSession(
     });
     const weakCardsToInject = weakItems.slice(0, Math.max(1, Math.floor(requestedCount * 0.3))).map(w => w.card);
     weakCardsToInject.forEach(wc => {
-      if (!finalSelection.some(c => c.id === wc.id)) {
+      if (!chosenIds.has(wc.id)) {
+        chosenIds.add(wc.id);
         finalSelection.push(wc);
       }
     });
   }
 
-  // 4.5 Prioritize creative cards (roleplay scenarios & idioms) for engaging variety
+  // 4.2 Prioritize creative cards using anti-repetition weighting (prefers unseen/least-seen)
   const creativeCandidates = pool.filter(c => c.isCreative);
-  if (creativeCandidates.length > 0) {
-    const targetCreativeCount = Math.max(1, Math.min(3, Math.floor(requestedCount * 0.3)));
-    const shuffledCreative = [...creativeCandidates].sort(() => Math.random() - 0.5);
-    for (const cc of shuffledCreative.slice(0, targetCreativeCount)) {
-      if (finalSelection.length >= requestedCount) break;
-      if (!finalSelection.some(c => c.id === cc.id)) {
-        finalSelection.push(cc);
-      }
+  if (creativeCandidates.length > 0 && finalSelection.length < requestedCount) {
+    const targetCreativeCount = Math.min(
+      requestedCount - finalSelection.length,
+      Math.max(1, Math.min(3, Math.floor(requestedCount * 0.3)))
+    );
+    const pickedCreative = selectCardsAntiRepetition(creativeCandidates, targetCreativeCount, {
+      history,
+      excludeIds: chosenIds,
+    });
+    for (const cc of pickedCreative) {
+      chosenIds.add(cc.id);
+      finalSelection.push(cc);
     }
   }
 
-  // 4.6 Include hard cards of the requested level for challenge card pedagogical ratio
-  const hardCandidates = pool.filter(c => (cefrLevel === 'all' || c.cefrLevel === cefrLevel) && c.difficulty === 'hard');
-  if (hardCandidates.length > 0) {
-    const targetHardCount = Math.max(1, Math.min(3, Math.floor(requestedCount * 0.25)));
-    const shuffledHard = [...hardCandidates].sort(() => Math.random() - 0.5);
-    for (const hc of shuffledHard.slice(0, targetHardCount)) {
-      if (finalSelection.length >= requestedCount) break;
-      if (!finalSelection.some(c => c.id === hc.id)) {
-        finalSelection.push(hc);
-      }
+  // 4.3 Include hard cards of the requested level for challenge card pedagogical ratio (anti-repetition weighted)
+  const hardCandidates = pool.filter(c => matchesCefrLevel(c.cefrLevel, cefrLevel) && c.difficulty === 'hard');
+  if (hardCandidates.length > 0 && finalSelection.length < requestedCount) {
+    const targetHardCount = Math.min(
+      requestedCount - finalSelection.length,
+      Math.max(1, Math.min(3, Math.floor(requestedCount * 0.25)))
+    );
+    const pickedHard = selectCardsAntiRepetition(hardCandidates, targetHardCount, {
+      history,
+      excludeIds: chosenIds,
+    });
+    for (const hc of pickedHard) {
+      chosenIds.add(hc.id);
+      finalSelection.push(hc);
     }
   }
 
-  // 5. Fill with unseen cards
-  const shuffledUnseen = [...unseenCards].sort(() => Math.random() - 0.5);
-  for (const card of shuffledUnseen) {
-    if (finalSelection.length >= requestedCount) break;
-    if (!finalSelection.some(c => c.id === card.id)) {
+  // 5. Fill remaining slots via anti-repetition engine:
+  //    Unseen first -> cooled-down weighted toward least-seen -> new cycle from least-recently-seen
+  if (finalSelection.length < requestedCount) {
+    const remainingCount = requestedCount - finalSelection.length;
+    const pickedMain = selectCardsAntiRepetition(pool, remainingCount, {
+      history,
+      excludeIds: chosenIds,
+    });
+    for (const card of pickedMain) {
+      chosenIds.add(card.id);
       finalSelection.push(card);
     }
   }
 
-  // 6. If every card of this level has been seen, recycle cards of the SAME level first
-  //    (repetition at the right level beats new cards at the wrong level).
-  if (finalSelection.length < requestedCount) {
-    const recycled = [...pool].sort(() => Math.random() - 0.5);
-    for (const card of recycled) {
+  // 6.5 If a narrow category filter left fewer cards than requested, relax ONLY the category filter
+  //     while keeping the CEFR level strictly locked (never pull off-level cards).
+  if (finalSelection.length < requestedCount && selectedCategories.length > 0) {
+    const sameLevelAllTopics = cardsFromPhraseBank(
+      [targetLanguage],
+      [],
+      cefrLevel,
+      nativeLanguage,
+      'standard'
+    ).sort(() => Math.random() - 0.5);
+    for (const card of sameLevelAllTopics) {
       if (finalSelection.length >= requestedCount) break;
       if (!finalSelection.some(c => c.id === card.id)) {
         finalSelection.push(card);
@@ -457,12 +470,19 @@ export function getUniqueCardsForSession(
     const dynamicCards = generateDynamicCards(targetLanguage, nativeLanguage, needed + 5, cefrLevel);
     for (const card of dynamicCards) {
       if (finalSelection.length >= requestedCount) break;
-      finalSelection.push(card);
+      if (!chosenIds.has(card.id)) {
+        chosenIds.add(card.id);
+        finalSelection.push(card);
+      }
     }
   }
 
-  // Final Safety Sanitize: Ensure NO Persian text leaks into non-Persian sessions for any language
-  let safeSelection = finalSelection;
+  // Final Safety Sanitize:
+  // 1. Strict CEFR level lock (guarantee zero off-level leaks across all 13 levels)
+  let safeSelection = cefrLevel === 'all'
+    ? finalSelection
+    : finalSelection.filter(c => isCardLevelAllowed(c.cefrLevel, cefrLevel));
+  // 2. Ensure NO Persian text leaks into non-Persian sessions for any language
   const isArabicScriptSession = ['fa', 'ar', 'ku', 'ur'].includes(nativeLanguage) || ['fa', 'ar', 'ku', 'ur'].includes(targetLanguage);
   if (!isArabicScriptSession) {
     safeSelection = finalSelection.filter(c => {

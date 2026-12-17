@@ -55,21 +55,22 @@ const HistoryScreen: React.FC<Props> = ({ language, history, onBack }) => {
       >
         <div className="p-3 bg-[var(--panel)] border-b border-[var(--line)] flex items-center justify-between text-[var(--ink)] shadow-xs">
           <div className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-full bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shadow-xs">
+            <button 
+              type="button"
+              onClick={() => {
+                sound.playClick();
+                onBack();
+              }}
+              aria-label={t.back}
+              className="w-10 h-10 flex items-center justify-center bg-[var(--bg)] hover:bg-[var(--line)] text-[var(--ink)] border border-[var(--line)] rounded-full transition-transform active:scale-95 cursor-pointer shrink-0"
+            >
+              <ArrowRight size={18} className={isRTL ? '' : 'rotate-180'} />
+            </button>
+            <div className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0">
               <Trophy size={18} />
             </div>
             <h2 className="text-base sm:text-lg font-black font-display leading-tight">{t.history}</h2>
           </div>
-          <button 
-            type="button"
-            onClick={() => {
-              sound.playClick();
-              onBack();
-            }} 
-            className="h-10 px-4 flex items-center justify-center bg-[var(--panel)] hover:bg-slate-100 dark:hover:bg-slate-800 text-[var(--ink)] border border-[var(--line)] font-bold text-xs rounded-full shadow-xs transition-transform active:scale-95 cursor-pointer"
-          >
-            {t.back}
-          </button>
         </div>
       </div>
 

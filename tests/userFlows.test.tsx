@@ -51,8 +51,8 @@ describe('Complete End-to-End User Flow Tests', () => {
     expect(await screen.findByText(/راهنمای بازی «دور»/i)).toBeInTheDocument();
     expect(screen.getByText(/معرفی بازی/i)).toBeInTheDocument();
 
-    // Close Help Screen using ✕ button
-    const closeHelpBtn = screen.getByText('✕');
+    // Close Help Screen using unified Back button
+    const closeHelpBtn = screen.getByRole('button', { name: /بازگشت|Back/i });
     fireEvent.click(closeHelpBtn);
 
     // Verify we returned to Intro Screen
@@ -149,7 +149,7 @@ describe('Complete End-to-End User Flow Tests', () => {
     expect(await screen.findByText(/راهنمای بازی «دور»/i)).toBeInTheDocument();
 
     // Close In-Game Help
-    fireEvent.click(screen.getByText('✕'));
+    fireEvent.click(screen.getByRole('button', { name: /بازگشت|Back/i }));
     expect(screen.getByRole('button', { name: /درست بود!/i })).toBeInTheDocument();
   });
 

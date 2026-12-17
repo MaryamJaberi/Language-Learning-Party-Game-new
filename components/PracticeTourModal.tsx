@@ -72,13 +72,13 @@ export const PracticeTourModal: React.FC<Props> = ({
       titleEn: 'Smart Microphone & Speech Scoring',
       badgeFa: 'قدم ۲: صحبت کردن',
       badgeEn: 'Step 2: Speaking',
-      descFa: 'دکمه صورتی میکروفون را لمس کنید و عبارت انگلیسی را با صدای رسا بخوانید. بعد از پایان، هوش مصنوعی دقیقاً به گفتارتان امتیاز می‌دهد.',
-      descEn: 'Tap the pink microphone button and speak the phrase out loud. AI instantly analyzes your accent and accuracy.',
-      icon: <Mic size={28} className="text-rose-500" />,
-      iconBg: 'bg-rose-500/15 border-rose-400/30',
+      descFa: 'دکمه میکروفون را لمس کنید و عبارت زبان هدف را با صدای رسا بخوانید. پس از پایان، سیستم فوراً تلفظ و دقت گفتارتان را بررسی می‌کند.',
+      descEn: 'Tap the microphone button and speak the target phrase out loud. Your pronunciation and accuracy are scored instantly.',
+      icon: <Mic size={28} className="text-[var(--lapis)]" />,
+      iconBg: 'bg-[var(--lapis-soft)] border-[var(--lapis)]/30',
       exampleUi: (
         <div className="flex items-center justify-center py-2">
-          <div className="px-5 py-2.5 rounded-xl bg-rose-500 text-white text-xs font-black flex items-center gap-2 shadow-md">
+          <div className="px-5 py-2.5 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] text-xs font-black flex items-center gap-2 shadow-md">
             <Mic size={16} />
             <span>{tx(isRTL, 'لمس برای صحبت', 'Touch to Speak')}</span>
           </div>
@@ -124,19 +124,19 @@ export const PracticeTourModal: React.FC<Props> = ({
       )
     },
     {
-      titleFa: 'جزئیات بیشتر: تلفظ فارسی و گرامر',
-      titleEn: 'More Details: Phonetics & Grammar',
-      badgeFa: 'قدم ۵: خلوت و متمرکز',
-      badgeEn: 'Step 5: Clean & Focused',
-      descFa: 'برای جلوگیری از شلوغی صفحه و سردرگمی، تلفظ نوشتاری فارسی و نکات گرامری زیر دکمه «نکات و جزئیات بیشتر» قرار دارند و هر زمان بخواهید باز می‌شوند.',
-      descEn: 'To prevent cognitive overload, Persian phonetic guides and grammar points are neatly tucked under "More Details".',
-      icon: <Star size={28} className="text-indigo-500" />,
-      iconBg: 'bg-indigo-500/15 border-indigo-400/30',
+      titleFa: 'راهنما و حالت بی‌صدا برای محیط‌های شلوغ',
+      titleEn: 'Smart Hints & Silent Commuter Mode',
+      badgeFa: 'قدم ۵: یادگیری بی‌دردسر',
+      badgeEn: 'Step 5: Flexible Study',
+      descFa: 'در مترو یا محیط‌های آرام می‌توانید «حالت بی‌صدا» را روشن کنید تا فقط با تایپ یا انتخاب گزینه تمرین کنید؛ و هر وقت نیاز داشتید از دکمه راهنما (کلید H) کمک بگیرید.',
+      descEn: 'In quiet places or commutes, toggle Silent Mode to practice without the mic — and press Hint (key H) whenever you need a clue.',
+      icon: <Star size={28} className="text-[var(--saffron)]" />,
+      iconBg: 'bg-[var(--saffron-soft)] border-[var(--saffron)]/35',
       exampleUi: (
         <div className="flex items-center justify-center py-2">
-          <div className="px-4 py-2 rounded-xl bg-[var(--panel)] border border-amber-500/30 text-[var(--ink)] text-xs font-black flex items-center gap-2 shadow-2xs">
-            <Star size={14} className="text-amber-500" />
-            <span>{tx(isRTL, 'نکات و تلفظ فارسی (بیشتر)', 'More Details (Grammar & Hints)')}</span>
+          <div className="px-4 py-2 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[var(--ink)] text-xs font-black flex items-center gap-2 shadow-2xs">
+            <Star size={14} className="text-[var(--saffron)]" />
+            <span>{tx(isRTL, 'راهنما و حالت بی‌صدا همیشه در دسترس است', 'Hints & Silent Mode always within reach')}</span>
           </div>
         </div>
       )

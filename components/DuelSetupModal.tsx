@@ -5,7 +5,6 @@ import { SUPPORTED_LANGUAGES, ARCADE_AVATARS, ARCADE_CHARACTERS, CEFR_LEVELS, ge
 import { sound } from '../soundManager';
 import { toPersianDigits } from '../ui';
 import { tx, txt, uiDigits, langName } from '../i18n/runtime';
-import PatternGamePicker from './PatternGamePicker';
 
 export interface DuelSettings {
   player1Name: string;
@@ -109,36 +108,41 @@ export const DuelSetupModal: React.FC<Props> = ({
 
   return (
     <div 
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/60 backdrop-blur-xs animate-fade-in font-ui"
+      role="dialog"
+      aria-modal="true"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#0E1530]/65 backdrop-blur-sm animate-fade-in font-ui"
       dir={((isRTL ? 'rtl' : 'ltr'))}
       onClick={onClose}
     >
       <div 
-        className="w-full max-w-md bg-[var(--panel)] border border-[var(--line)] rounded-[24px] shadow-2xl overflow-hidden text-[var(--ink)] flex flex-col max-h-[90vh]"
+        className="w-full max-w-md bg-[var(--panel)] border border-[var(--line)] rounded-[24px] shadow-2xl overflow-hidden text-[var(--ink)] flex flex-col max-h-[92dvh]"
         onClick={e => e.stopPropagation()}
       >
-        {/* Header */}
-        <div className="bg-[var(--panel)] p-4 flex items-center justify-between border-b border-[var(--line)]">
-          <div className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-[#2347C5] to-[#E0533C] text-white flex items-center justify-center shadow-md">
-              <Swords size={22} className="animate-pulse" />
+        {/* Unified Modal Header */}
+        <div className="bg-[var(--panel)] px-4 py-3 flex items-center justify-between border-b border-[var(--line)] shrink-0">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="w-9 h-9 rounded-xl bg-[var(--vermilion-soft)] text-[var(--vermilion)] flex items-center justify-center shrink-0">
+              <Swords size={18} />
             </div>
-            <div>
-              <h2 className="text-base sm:text-lg font-black text-[var(--ink)]">
+            <div className="min-w-0">
+              <h2 className="text-sm sm:text-base font-black text-[var(--ink)] leading-tight truncate">
                 {tx(isRTL, 'دوئل سرعتی دونفره ⚔️', '1v1 Speed Duel')}
               </h2>
-              <span className="text-[11px] font-bold text-[var(--mute)]">
+              <span className="text-[11px] font-medium text-[var(--mute)] block truncate">
                 {tx(isRTL, 'مسابقه سرعتی دونفره (حضوری یا آنلاین اینترنتی)', 'Head-to-head duel (Local or Online Match)')}
               </span>
             </div>
           </div>
           <button
             type="button"
-            onClick={onClose}
+            onClick={() => {
+              sound.playClick();
+              onClose();
+            }}
             aria-label={tx(isRTL, 'بستن', 'Close')}
-            className="w-8 h-8 rounded-full bg-[var(--bg)] hover:bg-[var(--line)] text-[var(--ink)] flex items-center justify-center transition-colors cursor-pointer"
+            className="w-10 h-10 rounded-full bg-[var(--bg)] hover:bg-[var(--line)] border border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center transition-colors cursor-pointer shrink-0"
           >
-            <X size={16} />
+            <X size={18} />
           </button>
         </div>
 
@@ -282,8 +286,6 @@ export const DuelSetupModal: React.FC<Props> = ({
             </div>
           </div>
 
-          <PatternGamePicker mode="duel" targetLanguage={targetLanguage} nativeLanguage={duelNative} isRTL={!!isRTL} />
-
           {/* Match Score Target */}
           <div className="bg-[var(--bg)] p-3 rounded-2xl border border-[var(--line)] space-y-2">
             <div className="flex items-center text-xs font-bold">
@@ -413,6 +415,7 @@ export const DuelSetupModal: React.FC<Props> = ({
                         onClick={() => {
                           sound.playClick();
                           setTargetLanguage(l.code);
+                          setIsLangPickerOpen(false);
                         }}
                         className={`w-full flex items-center justify-between p-2 rounded-lg text-xs font-bold transition-all min-h-[40px] ${
                           isSelected
@@ -478,17 +481,11 @@ export const DuelSetupModal: React.FC<Props> = ({
           </div>
         </div>
 
-        {/* Footer Action */}
-        <div className="p-4 bg-[var(--panel)] border-t border-[var(--line)] flex items-center justify-between gap-3">
+        {/* Unified Full-Width Primary CTA Footer */}
+        <div className="p-3.5 bg-[var(--panel)] border-t border-[var(--line)] shrink-0">
           <button
             type="button"
-            onClick={onClose}
-            className="w-1/3 py-2.5 rounded-xl border border-[var(--line)] text-xs font-bold text-[var(--mute)] hover:text-[var(--ink)] cursor-pointer"
-          >
-            {tx(isRTL, 'انصراف', 'Cancel')}
-          </button>
-          <button
-            type="button"
+            disabled={deviceMode === 'single_phone' && !targetLanguage}
             onClick={() => {
               if (deviceMode === 'two_phones') {
                 sound.playClick();
@@ -498,7 +495,7 @@ export const DuelSetupModal: React.FC<Props> = ({
                 handleStart();
               }
             }}
-            className="w-2/3 py-3 rounded-xl bg-gradient-to-r from-[#2347C5] to-[#E0533C] text-white text-sm font-black flex items-center justify-center gap-2 shadow-lg active:scale-98 transition-transform cursor-pointer"
+            className="disabled:opacity-50 disabled:cursor-not-allowed w-full min-h-[46px] py-2.5 rounded-2xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm font-extrabold flex items-center justify-center gap-2 shadow-md active:scale-98 transition-all cursor-pointer"
           >
             {deviceMode === 'two_phones' ? (
               <>

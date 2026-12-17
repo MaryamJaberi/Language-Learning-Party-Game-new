@@ -231,6 +231,9 @@ const SinglePlayerScreen: React.FC<Props> = ({
   const [personalRecords] = useState(getPersonalRecords());
   const fastestAnswerRef = useRef<number>(999);
   const [isNewRecordAlert, setIsNewRecordAlert] = useState(false);
+  const [noMicMode, setNoMicMode] = useState<boolean>(() => {
+    try { return localStorage.getItem('dor_no_mic_mode') === 'true'; } catch { return false; }
+  });
 
   const currentCard: LanguageCard | undefined = cards[currentIndex];
 
@@ -411,15 +414,28 @@ const SinglePlayerScreen: React.FC<Props> = ({
 
     // Audio is an on-demand hint in translation/reading modes.
     // Only in audio_only mode (where text is hidden for listening challenge) does it play automatically.
+    // For Pre-A1 / A0 / A0+ beginners, use adaptive slower TTS speed automatically.
     if (settings.displayMode === 'audio_only') {
-      sound.speakNative(currentCard.targetText, currentCard.targetLanguage);
+      const adaptiveSpeed = getAdaptiveTtsSpeed(settings.cefrLevel);
+      if (adaptiveSpeed < 0.85) {
+        sound.speakSlow(currentCard.targetText, currentCard.targetLanguage);
+      } else {
+        sound.speakNative(currentCard.targetText, currentCard.targetLanguage);
+      }
     }
+
+    // Auto-focus typing input on desktop when not in puzzle/choice-only view
+    window.setTimeout(() => {
+      if (textInputRef.current && window.innerWidth >= 768) {
+        textInputRef.current.focus();
+      }
+    }, 60);
 
   }, [currentIndex, currentCard?.id, settings.displayMode, settings.hideOptionsByDefault]);
 
-  // Global Timed Match Session Countdown Timer
+  // Global Timed Match Session Countdown Timer (pauses cleanly when Pause or Tour modal is open)
   useEffect(() => {
-    if (!isTimedMatch) return;
+    if (!isTimedMatch || showExitConfirm || showTourModal) return;
     isFinishedRef.current = false;
 
     matchTimerRef.current = window.setInterval(() => {
@@ -440,7 +456,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
     return () => {
       if (matchTimerRef.current) clearInterval(matchTimerRef.current);
     };
-  }, [isTimedMatch]);
+  }, [isTimedMatch, showExitConfirm, showTourModal]);
 
   // Stopwatch timer for Fixed Card Count mode
   useEffect(() => {
@@ -656,7 +672,12 @@ const SinglePlayerScreen: React.FC<Props> = ({
     if (!currentCard) return;
     sound.playClick();
     setIsPlayingAudio(true);
-    sound.speakNative(currentCard.targetText, currentCard.targetLanguage);
+    const adaptiveSpeed = getAdaptiveTtsSpeed(settings.cefrLevel);
+    if (adaptiveSpeed < 0.85) {
+      sound.speakSlow(currentCard.targetText, currentCard.targetLanguage);
+    } else {
+      sound.speakNative(currentCard.targetText, currentCard.targetLanguage);
+    }
     // Fallback timer to reset playing state
     window.setTimeout(() => setIsPlayingAudio(false), 3000);
   };
@@ -673,13 +694,14 @@ const SinglePlayerScreen: React.FC<Props> = ({
   // Keyboard ergonomics for desktop / tablet flow state (1-4 choices, Space audio, S slow, H hint, Z zen)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
+      // Do not trigger game shortcuts while a modal is open
+      if (showExitConfirm || showTourModal || showMicPermissionModal) return;
+
       const activeEl = document.activeElement as HTMLElement | null;
       const isInput = activeEl?.tagName === 'INPUT' || activeEl?.tagName === 'TEXTAREA';
 
       if (isInput) {
-        if (e.key === 'Enter') {
-          handleCheckAnswer();
-        }
+        // Input's own onKeyDown handles Enter to prevent double-submit
         return;
       }
 
@@ -697,11 +719,13 @@ const SinglePlayerScreen: React.FC<Props> = ({
       } else if (e.key.toLowerCase() === 's') {
         handlePlaySlowAudio();
       } else if (e.key.toLowerCase() === 'h') {
-        setShowHintSection(prev => !prev);
+        handleTriggerRandomHint();
       } else if (e.key.toLowerCase() === 'z') {
         setIsZenMode(prev => !prev);
       } else if (e.key === 'Enter') {
-        if (evaluation?.isCorrect) {
+        if (skippedCardInfo) {
+          handleConfirmSkipAndNext();
+        } else if (evaluation?.isCorrect) {
           handleNextCard(false);
         } else if (evaluation && !evaluation.isCorrect) {
           handleTryAgain();
@@ -711,7 +735,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [quickQuizOptions, evaluation, currentCard, userInput]);
+  }, [quickQuizOptions, evaluation, skippedCardInfo, currentCard, userInput]);
 
   const recordAdaptiveAnswer = (isCorrect: boolean, ms: number) => {
     if (!adaptiveSessionRef.current || !adaptivePlayerRef.current || !currentCard) return;
@@ -852,12 +876,12 @@ const SinglePlayerScreen: React.FC<Props> = ({
         setIsNewRecordAlert(true);
         feedbackDirector.triggerLeaderboardDelta({
           type: 'personal_best',
-          subText: `ثبت رکورد نو: ${newScore} امتیاز`
+          subText: txt(isRTL, 'ثبت رکورد نو: {0} امتیاز', 'New personal best: {0} pts', [newScore])
         });
       } else if (newStreak === 3 || newStreak === 5 || newStreak === 10) {
         feedbackDirector.triggerLeaderboardDelta({
           type: 'threshold',
-          subText: `تسلط بر ${newStreak} کلمه پیاپی`
+          subText: txt(isRTL, 'تسلط بر {0} کلمه پیاپی', '{0} words mastered in a row', [newStreak])
         });
       }
 
@@ -1143,9 +1167,11 @@ const SinglePlayerScreen: React.FC<Props> = ({
   const puzzleLang = currentCard?.targetLanguage || settings.targetLanguage || 'en';
   const puzzleKey = currentCard ? `${puzzleLang}:${(currentCard as any).conceptId || currentCard.id}` : '';
   const puzzleStage = currentCard ? getPuzzleStage(puzzleKey) : 0;
+  const isAdvancedLevel = ['C1', 'C1+', 'C2'].includes(String(settings.cefrLevel || ''));
   const puzzleActive =
     !!currentCard &&
     !puzzleDismissed &&
+    !isAdvancedLevel &&
     settings.displayMode !== 'translate_to_native' &&
     puzzleStage < MAX_PUZZLE_STAGE &&
     ((currentCard.puzzleChunks?.length || 0) >= 3 || isLongSentence(currentCard.targetText || '', puzzleLang));
@@ -1184,6 +1210,29 @@ const SinglePlayerScreen: React.FC<Props> = ({
         </div>
 
         <div className="flex items-center gap-1.5 shrink-0">
+          {/* Silent / No-Mic Commuter Mode Quick Toggle */}
+          <button
+            type="button"
+            data-testid="sp-no-mic-toggle"
+            aria-pressed={noMicMode}
+            onClick={() => {
+              sound.playToggle();
+              const next = !noMicMode;
+              setNoMicMode(next);
+              try { localStorage.setItem('dor_no_mic_mode', String(next)); } catch {}
+            }}
+            title={tx(isRTL, 'حالت بی‌صدا (بدون میکروفن)', 'Silent Mode (No Mic)')}
+            aria-label={tx(isRTL, 'حالت بی‌صدا (بدون میکروفن)', 'Silent Mode (No Mic)')}
+            className={`h-8 px-2 rounded-xl border text-[11px] font-extrabold flex items-center gap-1 cursor-pointer transition-all ${
+              noMicMode
+                ? 'bg-[var(--lapis-soft)] border-[var(--lapis)]/40 text-[var(--lapis-on-soft)]'
+                : 'bg-[var(--panel)] border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)]'
+            }`}
+          >
+            <MicOff size={12} />
+            <span className="hidden sm:inline">{tx(isRTL, 'بی‌صدا', 'Silent')}</span>
+          </button>
+
           {/* Timed Tournament Clock (Only shown in explicit timed tournament mode) */}
           {isTimedMatch && (
             <div className={`px-2 py-1 rounded-xl border text-[11px] font-black flex items-center gap-1 transition-all ${
@@ -1326,7 +1375,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
             type="button"
             onClick={() => setLevelSuggestion(null)}
             className="text-[var(--mute)] hover:text-[var(--ink)] p-0.5"
-            aria-label="بستن"
+            aria-label={tx(isRTL, 'بستن', 'Close')}
           >
             <X size={15} />
           </button>
@@ -1445,6 +1494,13 @@ const SinglePlayerScreen: React.FC<Props> = ({
               >
                 {skippedCardInfo.translation}
               </div>
+
+              {(skippedCardInfo.grammarPoint || skippedCardInfo.card.note) && (
+                <div className="max-w-sm mx-auto px-3 py-1.5 mb-2 rounded-xl bg-[var(--bg)] border border-[var(--line)] text-[11px] font-bold text-[var(--ink)] leading-relaxed">
+                  <span className="text-[var(--turq)]">{tx(isRTL, 'نکته: ', 'Note: ')}</span>
+                  <span>{skippedCardInfo.grammarPoint || skippedCardInfo.card.note}</span>
+                </div>
+              )}
 
               {/* Unified Audio Controls on Skipped Card Review */}
               <div className="flex items-center justify-center gap-2 my-2">
@@ -1700,8 +1756,14 @@ const SinglePlayerScreen: React.FC<Props> = ({
                 <div className="flex-1 min-w-0">
                   <div className="font-bold text-sm text-[var(--ink)] leading-snug">{evaluation.feedbackMessage}</div>
                   {evaluation.isCorrect && (
-                    <div className="text-[11px] text-emerald-600 mt-0.5 font-bold">
+                    <div className="text-[11px] text-emerald-700 dark:text-emerald-300 mt-0.5 font-bold">
                       +{toPersian(evaluation.pointsAwarded, isRTL)} {t.pointsUnit || (tx(isRTL, 'امتیاز', 'PTS'))}
+                    </div>
+                  )}
+                  {(currentCard?.grammarPoint || currentCard?.note) && (
+                    <div className="text-[11px] text-[var(--mute)] mt-1 font-medium leading-relaxed">
+                      <span className="font-bold text-[var(--turq)]">{tx(isRTL, 'نکته: ', 'Note: ')}</span>
+                      <span>{currentCard.grammarPoint || currentCard.note}</span>
                     </div>
                   )}
                 </div>
@@ -1791,7 +1853,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
                     type="button"
                     onClick={() => submitAnswer(opt)}
                     className="p-2 sm:p-2.5 rounded-xl border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] hover:border-[var(--lapis)] text-xs sm:text-sm font-bold text-[var(--ink)] text-center transition-all cursor-pointer active:scale-98 shadow-xs line-clamp-2"
-                    aria-label={`گزینه ${optIdx + 1}: ${opt}`}
+                    aria-label={txt(isRTL, 'گزینه {0}: {1}', 'Option {0}: {1}', [optIdx + 1, opt])}
                   >
                     <span className="opacity-60 text-[10px] ml-1.5">{optIdx + 1}.</span>
                     <bdi dir="auto">{opt}</bdi>
@@ -1826,7 +1888,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
             )}
 
             {/* Unsupported Browser Note */}
-            {!speechSupported && (
+            {!speechSupported && !noMicMode && (
               <div className="text-[10px] text-[var(--mute)] font-medium text-center">
                 {tx(isRTL, '⚠️ تشخیص صوت در این مرورگر فعال نیست (از مرورگر Chrome یا Edge استفاده فرمایید).', '⚠️ Voice input is not supported in this browser (use Chrome or Edge).')}
               </div>
@@ -1857,7 +1919,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
                       ? (tx(isRTL, 'در حال شنیدن... صحبت کنید تا به متن تبدیل شود', 'Listening... Speak to convert to text'))
                       : (t.enterAnswerPlaceholder || (tx(isRTL, 'پاسخ را تایپ کنید یا با میکروفون بگویید...', 'Type or speak your answer...')))
                 }
-                className={`w-full bg-[var(--panel)] text-[var(--ink)] px-3 py-1.5 h-9 rounded-xl border text-xs font-bold focus:outline-none transition-colors shadow-2xs ${
+                className={`w-full bg-[var(--panel)] text-[var(--ink)] px-3.5 py-2 min-h-[44px] h-11 rounded-xl border text-xs sm:text-sm font-bold focus:outline-none transition-colors shadow-2xs ${
                   isListening || isGeminiRecording
                     ? 'border-[var(--turq)] ring-2 ring-[var(--turq)]/20'
                     : 'border-[var(--line)] focus:border-[var(--lapis)]'
@@ -1865,21 +1927,23 @@ const SinglePlayerScreen: React.FC<Props> = ({
               />
             </div>
 
-            {/* Compact 3-Button Action Bar (Check Answer + Voice-to-Text Mic + Skip) */}
-            <div className="grid grid-cols-3 gap-1.5">
+            {/* Ergonomic Action Bar (Check Answer + Optional Mic + Skip) */}
+            <div className={`grid gap-2 ${noMicMode ? 'grid-cols-2' : 'grid-cols-3'}`}>
               <button
                 type="button"
                 onClick={handleCheckAnswer}
                 disabled={isTranscribingWithGemini}
-                className="btn-primary !min-h-[34px] !h-8.5 !px-2.5 !py-1 !text-xs !rounded-xl whitespace-nowrap flex items-center justify-center gap-1.5 font-extrabold cursor-pointer disabled:opacity-60"
+                className="btn-primary !min-h-[44px] !h-11 !px-3 !py-1.5 !text-xs !rounded-xl whitespace-nowrap flex items-center justify-center gap-1.5 font-extrabold cursor-pointer disabled:opacity-60"
                 aria-label={t.checkAnswer || (tx(isRTL, 'بررسی پاسخ', 'Check Answer'))}
               >
-                <Send size={13} className={`shrink-0 ${((isRTL ? 'rotate-180' : ''))}`} />
+                <Send size={14} className={`shrink-0 ${((isRTL ? 'rotate-180' : ''))}`} />
                 <span className="truncate">{t.checkAnswer || (tx(isRTL, 'بررسی پاسخ', 'Check'))}</span>
               </button>
 
+              {!noMicMode && (
               <button
                 type="button"
+                data-testid="sp-mic-btn"
                 onClick={toggleListening}
                 disabled={!speechSupported}
                 title={
@@ -1887,31 +1951,32 @@ const SinglePlayerScreen: React.FC<Props> = ({
                     ? (tx(isRTL, 'تشخیص صوت در این مرورگر پشتیبانی نمی‌شود (از Chrome یا Edge استفاده کنید)', 'Voice input not supported in this browser (use Chrome or Edge)'))
                     : undefined
                 }
-                className={`min-h-[34px] h-8.5 px-2.5 py-1 rounded-xl border flex items-center justify-center gap-1.5 cursor-pointer transition-all active:scale-95 shadow-2xs text-xs font-extrabold ${
+                className={`min-h-[44px] h-11 px-3 py-1.5 rounded-xl border flex items-center justify-center gap-1.5 cursor-pointer transition-all active:scale-95 shadow-2xs text-xs font-extrabold ${
                   !speechSupported
                     ? 'opacity-40 cursor-not-allowed bg-slate-100 dark:bg-slate-800 border-[var(--line)] text-[var(--mute)]'
                     : isListening
                       ? 'bg-[var(--turq)] border-[var(--turq)] text-white animate-pulse'
-                      : 'bg-[var(--lapis-soft)] border-[var(--lapis)]/30 text-[var(--lapis)] hover:brightness-95'
+                      : 'bg-[var(--lapis-soft)] border-[var(--lapis)]/30 text-[var(--lapis-on-soft)] hover:brightness-95'
                 }`}
                 aria-label={t.touchToSpeakBtn || (tx(isRTL, 'تبدیل صوت به متن (میکروفون)', 'Voice to Text'))}
               >
-                {isListening ? <MicOff size={14} className="shrink-0" /> : <Mic size={14} className="shrink-0" />}
+                {isListening ? <MicOff size={15} className="shrink-0" /> : <Mic size={15} className="shrink-0" />}
                 <span className="truncate">
                   {isListening
                     ? (tx(isRTL, 'در حال شنیدن...', 'Listening...'))
                     : (tx(isRTL, 'صحبت', 'Speak'))}
                 </span>
               </button>
+              )}
 
               <button
                 type="button"
                 onClick={handleSkip}
-                className="btn-ghost !min-h-[34px] !h-8.5 !px-2.5 !py-1 !text-xs !rounded-xl flex items-center justify-center gap-1.5 cursor-pointer"
+                className="btn-ghost !min-h-[44px] !h-11 !px-3 !py-1.5 !text-xs !rounded-xl flex items-center justify-center gap-1.5 cursor-pointer"
                 aria-label={t.skipBtn || (tx(isRTL, 'رد کردن / مشاهده پاسخ', 'Skip / Show Answer'))}
                 title={tx(isRTL, 'رد کردن این کارت و مشاهده پاسخ صحیح', 'Skip card & see correct answer')}
               >
-                <SkipForward size={14} className="shrink-0" />
+                <SkipForward size={15} className="shrink-0" />
                 <span className="truncate">{t.skipBtn || (tx(isRTL, 'رد کردن', 'Skip'))}</span>
               </button>
             </div>
