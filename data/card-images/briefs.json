@@ -33331,5 +33331,199 @@
    "ja": "よかった、お腹ぺこぺこだよ！",
    "ko": "좋아요, 배고파 죽겠어요!"
   }
+ },
+ "c_ill_share_the_document_with_you": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a student shares a document from her laptop and it appears right away on her study partner's laptop",
+  "moment": "At a library study table: Nika clicks on her laptop and a paper sheet shape flies like a little paper plane across the gap between the two laptops; on Adam's laptop opposite, the same paper sheet shape lands on his screen and he gives a thumbs up",
+  "show": [
+   "two open laptops facing each other on a study table",
+   "a paper sheet shape flying like a paper plane from Nika's screen to Adam's",
+   "Adam giving a thumbs up"
+  ],
+  "hook": "the document flying from one laptop to the other",
+  "avoid": [
+   "text",
+   "numbers",
+   "logos",
+   "writing on screens",
+   "writing on the document"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Got it, thanks!",
+  "reply_show": "Adam gives a thumbs up as the document lands on his screen",
+  "reply_tr": {
+   "nl": "Ontvangen, bedankt!",
+   "de": "Hab's bekommen, danke!",
+   "fr": "Reçu, merci !",
+   "es": "¡Recibido, gracias!",
+   "it": "Ricevuto, grazie!",
+   "pt": "Recebi, obrigado!",
+   "tr": "Geldi, teşekkürler!",
+   "pl": "Mam, dzięki!",
+   "uk": "Отримав, дякую!",
+   "ar": "وصلني، شكرًا!",
+   "fa": "رسید، مرسی!",
+   "hi": "मिल गया, धन्यवाद!",
+   "zh": "收到了，谢谢！",
+   "ja": "届いたよ、ありがとう！",
+   "ko": "받았어, 고마워!"
+  }
+ },
+ "c_id_rather_go_by_train_than_fly": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "planning a trip, a woman prefers the relaxed train to the plane, and her husband agrees",
+  "moment": "At the kitchen table over a big unfolded map with no writing: Sam holds up a small toy aeroplane with a questioning look; Leila shakes her head with a smile and pushes a small toy train along a winding railway line drawn across the map toward a hill town; through the window a real train passes through green fields",
+  "show": [
+   "big map on the kitchen table",
+   "Sam holding up a toy aeroplane",
+   "Leila pushing a toy train along a railway line on the map, shaking her head at the plane",
+   "a real train in green fields through the window"
+  ],
+  "hook": "Leila choosing the toy train over Sam's toy plane",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on the map",
+   "signs with writing"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "All right, the train it is!",
+  "reply_show": "Sam lowers the toy aeroplane and nods",
+  "reply_tr": {
+   "nl": "Goed, dan wordt het de trein!",
+   "de": "Gut, dann nehmen wir den Zug!",
+   "fr": "D'accord, va pour le train !",
+   "es": "Vale, ¡pues en tren!",
+   "it": "Va bene, allora treno!",
+   "pt": "Tudo bem, então vamos de trem!",
+   "tr": "Tamam, trenle gidiyoruz o zaman!",
+   "pl": "Dobra, jedziemy pociągiem!",
+   "uk": "Гаразд, тоді поїздом!",
+   "ar": "حسنًا، القطار إذن!",
+   "fa": "باشه، پس با قطار!",
+   "hi": "ठीक है, ट्रेन ही सही!",
+   "zh": "好吧，那就坐火车！",
+   "ja": "わかった、電車にしよう！",
+   "ko": "좋아, 기차로 가자!"
+  }
+ },
+ "c_if_its_not_too_much_trouble_could_you_print_this": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a student politely asks the library assistant to print her assignment, and he starts the printer",
+  "moment": "At the help desk of a university library with bookshelves behind: Nika leans in politely, a little apologetic, and holds out a small USB stick; Adam the library assistant takes it with a friendly nod while the printer beside him is already pushing out pages",
+  "show": [
+   "library help desk with bookshelves behind",
+   "Nika politely holding out a USB stick",
+   "Adam taking it with a nod",
+   "printer pushing out pages"
+  ],
+  "hook": "the USB stick handed over and the printer already printing",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on pages",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "No trouble at all, one moment.",
+  "reply_show": "Adam nods and the printer pushes out pages",
+  "reply_tr": {
+   "nl": "Geen enkele moeite, momentje.",
+   "de": "Überhaupt kein Problem, einen Moment.",
+   "fr": "Aucun problème, un instant.",
+   "es": "Ninguna molestia, un momento.",
+   "it": "Nessun disturbo, un attimo.",
+   "pt": "Trabalho nenhum, só um momento.",
+   "tr": "Hiç zahmet değil, bir dakika.",
+   "pl": "Żaden kłopot, chwileczkę.",
+   "uk": "Жодних проблем, хвилинку.",
+   "ar": "لا إزعاج أبدًا، لحظة واحدة.",
+   "fa": "اصلاً زحمتی نیست، یه لحظه.",
+   "hi": "कोई परेशानी नहीं, एक पल।",
+   "zh": "一点也不麻烦，稍等。",
+   "ja": "全然かまいませんよ、少々お待ちください。",
+   "ko": "전혀 번거롭지 않아요, 잠시만요."
+  }
+ },
+ "c_is_there_wifi_on_board": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a train a passenger asks the conductor about wifi, and he points to the wifi symbol on the wall",
+  "moment": "Inside a modern train carriage with fields rushing past the window: Nika in her seat holds up her phone with a puzzled face, looking at it; Adam as the train conductor in a uniform cap smiles and points to a small blue wifi fan symbol on the wall above the window",
+  "show": [
+   "train carriage with fields rushing past",
+   "Nika holding up her phone, puzzled",
+   "Adam the conductor in uniform cap pointing",
+   "blue wifi fan symbol on the wall"
+  ],
+  "hook": "the wifi symbol the conductor points to",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Yes, it's free for everyone.",
+  "reply_show": "Adam points to the wifi symbol on the wall",
+  "reply_tr": {
+   "nl": "Ja, het is gratis voor iedereen.",
+   "de": "Ja, es ist für alle kostenlos.",
+   "fr": "Oui, c'est gratuit pour tout le monde.",
+   "es": "Sí, es gratis para todos.",
+   "it": "Sì, è gratuito per tutti.",
+   "pt": "Sim, é grátis para todos.",
+   "tr": "Evet, herkes için ücretsiz.",
+   "pl": "Tak, jest darmowe dla wszystkich.",
+   "uk": "Так, він безкоштовний для всіх.",
+   "ar": "نعم، إنه مجاني للجميع.",
+   "fa": "آره، برای همه رایگانه.",
+   "hi": "हाँ, सबके लिए मुफ़्त है।",
+   "zh": "有，大家都可以免费用。",
+   "ja": "はい、どなたでも無料です。",
+   "ko": "네, 누구나 무료예요."
+  }
+ },
+ "c_i_didnt_realise_it_was_so_late": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "two brothers-in-law chatting over tea suddenly notice it is the middle of the night",
+  "moment": "At a kitchen table covered with empty tea glasses, a finished plate of biscuits and a chess board: Omid looks out of the window at the dark night with the moon and stars and slaps his forehead in surprise; Sam opposite stretches and yawns; behind them the rest of the house is dark",
+  "show": [
+   "kitchen table with many empty tea glasses and a chess board",
+   "dark night with moon and stars through the window",
+   "Omid slapping his forehead in surprise",
+   "Sam stretching and yawning"
+  ],
+  "hook": "the pile of empty tea glasses and the dark moonlit window",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "watches",
+   "signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ]
  }
 }
