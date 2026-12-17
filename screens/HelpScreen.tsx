@@ -772,7 +772,7 @@ export const HelpScreen: React.FC<Props> = ({
                 {/* Review Badge */}
                 <div className="p-3 rounded-xl bg-emerald-500/10 border border-emerald-400/40 space-y-1">
                   <div className="font-black text-emerald-800 dark:text-emerald-300 flex items-center gap-1">
-                    <span>🌱 مرور (Review)</span>
+                    <span>{tx(isRTL, '🌱 مرور', '🌱 Review')}</span>
                   </div>
                   <p className="text-[11px] text-[var(--ink)] leading-relaxed">
                     {tx(isRTL, 'کارت‌هایی که قبلاً یاد گرفته‌اید یا کارت‌های تثبیت و نجات. هدف آن بازیابی آسان، مرور در زمان مناسب (FSRS) و بالا بردن اعتمادبه‌نفس شماست.', 'Previously seen or rescue cards. Designed for easy recall and confidence building.')}
@@ -782,7 +782,7 @@ export const HelpScreen: React.FC<Props> = ({
                 {/* Balanced Badge */}
                 <div className="p-3 rounded-xl bg-blue-500/10 border border-blue-400/40 space-y-1">
                   <div className="font-black text-blue-800 dark:text-blue-300 flex items-center gap-1">
-                    <span>⚖️ متعادل (Balanced)</span>
+                    <span>{tx(isRTL, '⚖️ متعادل', '⚖️ Balanced')}</span>
                   </div>
                   <p className="text-[11px] text-[var(--ink)] leading-relaxed">
                     {tx(isRTL, 'کارت‌های متناسب با سطح تخمینی شما (ناحیه ۷۰ تا ۹۰٪). نه خیلی ساده و نه خسته‌کننده؛ دقیقاً در نقطه‌ای که مغز بیشترین یادگیری را تجربه می‌کند.', 'Cards matching your estimated ability in the flow band (70–90% success).')}
@@ -792,7 +792,7 @@ export const HelpScreen: React.FC<Props> = ({
                 {/* Challenge Badge */}
                 <div className="p-3 rounded-xl bg-amber-500/10 border border-amber-400/40 space-y-1">
                   <div className="font-black text-amber-800 dark:text-amber-300 flex items-center gap-1">
-                    <span>🔥 چالش (Challenge)</span>
+                    <span>{tx(isRTL, '🔥 چالش', '🔥 Challenge')}</span>
                   </div>
                   <p className="text-[11px] text-[var(--ink)] leading-relaxed">
                     {tx(isRTL, 'کارت‌های کمی بالاتر یا تمرین‌های تولیدی. در صورت پاسخ درست امتیاز بیشتری دارند و در صورت اشتباه یا رد کردن، هیچ جریمه و کسر امتیازی ندارند!', 'Stretch cards for growth. Higher reward when correct, zero penalty on miss or skip!')}

@@ -980,7 +980,9 @@ export const UserProfileModal: React.FC<Props> = ({
                       >
                         <div className="flex items-center gap-3 min-w-0 text-start">
                           <div 
-                            className="w-7 h-7 rounded-full flex items-center justify-center font-bold text-xs shrink-0 text-white shadow-2xs"
+                            className={`w-7 h-7 rounded-full flex items-center justify-center font-bold text-xs shrink-0 shadow-2xs ${
+                              index === 0 ? 'text-[var(--on-saffron)]' : 'text-white'
+                            }`}
                             style={{ 
                               backgroundColor: medalBg || 'var(--mute)'
                             }}

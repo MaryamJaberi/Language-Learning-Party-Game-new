@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { SinglePlayerSessionReport, Language, LanguageCard } from '../types';
 import { sound } from '../soundManager';
+import { enrollMissedCardsInLeitner } from '../leitnerBoxService';
 import { tUI, isRtlLang } from '../ui';
 import { submitScoreToLeaderboard, getPersonalRecords } from '../contentEngine';
 import { FlagIcon } from '../components/FlagIcon';
@@ -54,6 +55,7 @@ const SinglePlayerReportScreen: React.FC<Props> = ({
   });
   const [isScoreSubmitted, setIsScoreSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [sentToLeitner, setSentToLeitner] = useState(false);
   const personalRecords = getPersonalRecords();
   const isAllTimeBest = report.totalScore >= personalRecords.highestScore && report.totalScore > 0;
 
@@ -175,9 +177,14 @@ const SinglePlayerReportScreen: React.FC<Props> = ({
             {/* Steps Visualizer */}
             <div className="grid grid-cols-5 gap-1 text-center font-mono font-bold text-[10px]">
               {(['A1', 'A2', 'B1', 'B2', 'C1'] as const).map((lvl) => {
-                const currentLvl = report.settings?.cefrLevel || 'A1';
-                const levels = ['A1', 'A2', 'B1', 'B2', 'C1'];
-                const currentIndex = levels.indexOf(currentLvl);
+                const rawLvl = String(report.settings?.cefrLevel || 'A1');
+                const levels = ['A1', 'A2', 'B1', 'B2', 'C1'] as const;
+                const normalizedLvl = rawLvl === 'Pre-A1' || rawLvl === 'A0' || rawLvl === 'A0+'
+                  ? 'A1'
+                  : rawLvl === 'C2' || rawLvl === 'C1+'
+                    ? 'C1'
+                    : rawLvl.replace(/\+$/, '');
+                const currentIndex = Math.max(0, levels.indexOf(normalizedLvl as any));
                 const stepIndex = levels.indexOf(lvl);
                 const isPassed = stepIndex < currentIndex;
                 const isCurrent = stepIndex === currentIndex;
@@ -185,6 +192,8 @@ const SinglePlayerReportScreen: React.FC<Props> = ({
                 return (
                   <div
                     key={lvl}
+                    data-testid={`report-cefr-step-${lvl}`}
+                    data-current={isCurrent ? 'true' : 'false'}
                     className={`py-1.5 px-1 rounded-xl border transition-all flex flex-col items-center justify-center ${
                       isCurrent
                         ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs scale-105'
@@ -193,7 +202,7 @@ const SinglePlayerReportScreen: React.FC<Props> = ({
                         : 'bg-[var(--panel)] text-[var(--mute)] border-[var(--line)] opacity-60'
                     }`}
                   >
-                    <div>{lvl}</div>
+                    <div>{isCurrent && rawLvl !== lvl ? rawLvl : lvl}</div>
                     <div className="text-[8px] mt-0.5 flex items-center justify-center">
                       {isCurrent ? (
                         tx(isRTL, 'فعلی', 'Current')
@@ -332,16 +341,41 @@ const SinglePlayerReportScreen: React.FC<Props> = ({
                 <AlertCircle size={15} />
                 <span>{t.weakCards} ({report.weakCards.length})</span>
               </div>
-              <button
-                onClick={() => {
-                  sound.playClick();
-                  onPracticeWeakCards(report.weakCards);
-                }}
-                className="px-2.5 py-1 bg-red-500 hover:bg-red-600 text-white rounded-lg text-[10px] font-bold flex items-center gap-1 cursor-pointer transition-all active:scale-95"
-              >
-                <RotateCcw size={11} />
-                <span>{t.practiceWeakCards}</span>
-              </button>
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  data-testid="report-send-to-leitner"
+                  disabled={sentToLeitner}
+                  onClick={() => {
+                    sound.playSuccess();
+                    enrollMissedCardsInLeitner(
+                      report.weakCards,
+                      (report.settings?.targetLanguage || 'en') as any,
+                      (report.settings?.nativeLanguage || language) as any,
+                      (report.settings?.cefrLevel || 'A1') as any
+                    );
+                    setSentToLeitner(true);
+                  }}
+                  className={`px-2.5 py-1 rounded-lg text-[10px] font-bold flex items-center gap-1 cursor-pointer transition-all active:scale-95 ${
+                    sentToLeitner
+                      ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30'
+                      : 'bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] border border-[var(--lapis)]/25'
+                  }`}
+                >
+                  <Check size={11} />
+                  <span>{sentToLeitner ? tx(isRTL, 'ارسال شد به لایتنر', 'Added to Leitner') : tx(isRTL, 'ارسال به لایتنر', 'Send to Leitner')}</span>
+                </button>
+                <button
+                  onClick={() => {
+                    sound.playClick();
+                    onPracticeWeakCards(report.weakCards);
+                  }}
+                  className="px-2.5 py-1 bg-red-500 hover:bg-red-600 text-white rounded-lg text-[10px] font-bold flex items-center gap-1 cursor-pointer transition-all active:scale-95"
+                >
+                  <RotateCcw size={11} />
+                  <span>{t.practiceWeakCards}</span>
+                </button>
+              </div>
             </div>
 
             <div className="space-y-1.5 max-h-40 overflow-y-auto pr-1">

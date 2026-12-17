@@ -7,6 +7,7 @@ import ArtThumb, { artHasVisual } from '../src/visual/ArtThumb';
 import { useArt } from '../src/visual/ArtScene';
 import { LEXICON, type LexEntry } from '../src/visual/lexicon';
 import { tx, txt, uiDigits } from '../i18n/runtime';
+import { isRtlLang } from '../ui';
 import { sound } from '../soundManager';
 import { TrainingWheelText } from '../components/trainingWheels/TrainingWheelText';
 import type { LanguageCard } from '../types';
@@ -53,10 +54,14 @@ interface Props {
 }
 
 export default function PictureDictionaryScreen({ language, isRTL, targetLanguage, nativeLanguage, onExit }: Props) {
+  const defaultNativeFallback: DictLang = isRTL ? 'fa' : 'en';
+  const requestedTargetBase = (targetLanguage || '').split('-')[0];
+  const isRequestedTargetUnsupported = Boolean(requestedTargetBase) && !(LANGS as readonly string[]).includes(requestedTargetBase);
   const [target, setTarget] = useState<DictLang>(toDictLang(targetLanguage, 'en'));
   const [native, setNative] = useState<DictLang>(() => {
-    const n = toDictLang(nativeLanguage || language, 'fa');
-    return n === toDictLang(targetLanguage, 'en') ? (n === 'fa' ? 'en' : 'fa') : n;
+    const resolvedTarget = toDictLang(targetLanguage, 'en');
+    const n = toDictLang(nativeLanguage || language, defaultNativeFallback);
+    return n === resolvedTarget ? (n === 'fa' ? 'en' : 'fa') : n;
   });
   const [catId, setCatId] = useState(LEXICON[0].id);
   // «واژه‌ها» (دنیای تصویری) یا «جمله‌ها» (کارت‌های تصویری بازی، در دسته‌های موضوعی بازی)
@@ -133,6 +138,19 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
           <LangPick value={native} onChange={(l) => { setNative(l); if (l === target) setTarget(l === 'en' ? 'nl' : 'en'); }} label={tx(isRTL, 'زبان من:', 'My language:')} />
         </div>
 
+        {isRequestedTargetUnsupported && (
+          <div
+            data-testid="dict-unsupported-lang-banner"
+            className="px-3 py-2 rounded-xl bg-[var(--saffron-soft)] border border-[var(--saffron)]/40 text-xs font-bold text-[var(--ink)]"
+          >
+            {tx(
+              isRTL,
+              'دیکشنری تصویری فعلاً برای فارسی، انگلیسی، هلندی و آلمانی آماده است؛ زبان‌های دیگر به‌زودی اضافه می‌شوند.',
+              'Picture Dictionary currently covers Persian, English, Dutch, and German; more languages are coming soon.'
+            )}
+          </div>
+        )}
+
         <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--panel)] p-0.5" role="tablist" aria-label={tx(isRTL, 'بخش دیکشنری', 'Dictionary section')}>
           {([['words', 'واژه‌ها', 'Words'], ['sentences', 'جمله‌ها', 'Sentences'], ['dialogues', 'گفت‌وگوها', 'Dialogues']] as const).map(([k, fa, en]) => (
             <button
@@ -199,10 +217,10 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                     <LexThumb visual={entry.visual} title={entry[target]} className="block w-full h-full" />
                   )}
                 </div>
-                <div className="mt-1 text-sm font-black leading-tight" dir={target === 'fa' ? 'rtl' : 'ltr'} lang={target}>
+                <div className="mt-1 text-sm font-black leading-tight" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'} lang={target}>
                   <Word entry={entry} lang={target} uiLanguage={language} />
                 </div>
-                <div className="text-[11px] text-[var(--mute)] font-medium leading-tight" dir={native === 'fa' ? 'rtl' : 'ltr'} lang={native}>{entry[native]}</div>
+                <div className="text-[11px] text-[var(--mute)] font-medium leading-tight" dir={isRtlLang(native as any) ? 'rtl' : 'ltr'} lang={native}>{entry[native]}</div>
                 <Volume2 size={12} className="mx-auto mt-0.5 text-[var(--mute)] opacity-60 group-hover:opacity-100" aria-hidden="true" />
               </button>
             );

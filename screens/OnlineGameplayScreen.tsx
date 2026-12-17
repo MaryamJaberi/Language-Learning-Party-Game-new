@@ -170,16 +170,12 @@ export const OnlineGameplayScreen: React.FC<Props> = ({
   const handleSendReaction = (emoji: string) => {
     sound.playClick();
     const myPlayer = room.players.find(p => p.id === myPlayerId);
-    sendReactionToRoom(room.id, myPlayer?.name || 'بازیکن', emoji);
+    sendReactionToRoom(room.id, myPlayer?.name || tx(isRTL, 'بازیکن', 'Player'), emoji);
   };
 
-  // Pronounce word
+  // Pronounce word via unified soundManager (respects mute, voice fallback & mobile audio)
   const handlePronounce = (text: string, lang: string) => {
-    if ('speechSynthesis' in window) {
-      const utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = getSpeechLanguageCode(lang);
-      window.speechSynthesis.speak(utterance);
-    }
+    sound.speakTargetPhrase(text, lang as any);
   };
 
   const currentCard = room.currentCard;
@@ -394,7 +390,10 @@ export const OnlineGameplayScreen: React.FC<Props> = ({
                     {tf(language, 'describeFor', { player: activePlayer?.name || '' })}
                   </span>
                   <div className="flex items-center justify-center gap-2">
-                    <h2 dir="ltr" className="text-2xl sm:text-3xl font-bold text-[var(--ink)] font-card-word">
+                    <h2
+                      dir={isRtlLang((currentCard?.targetLanguage || 'en') as any) ? 'rtl' : 'ltr'}
+                      className="text-2xl sm:text-3xl font-bold text-[var(--ink)] font-card-word"
+                    >
                       {currentCard?.targetText || 'Loading...'}
                     </h2>
                     {currentCard && (

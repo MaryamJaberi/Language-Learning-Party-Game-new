@@ -8,6 +8,7 @@
   --line: #DFE6F2;
   --lapis: #2347C5;
   --lapis-soft: #E3EAFB;
+  --lapis-on-soft: #1D3AA3;
   --turq: #12B5A4;
   --teal: #12B5A4;
   --turq-soft: rgba(18, 181, 164, 0.12);
@@ -35,6 +36,7 @@
     --line: #27346A;
     --lapis: #4B6CEB;
     --lapis-soft: #22306A;
+    --lapis-on-soft: #B5C8FF;
     --turq: #12B5A4;
     --teal: #12B5A4;
     --turq-soft: rgba(18, 181, 164, 0.18);
@@ -60,6 +62,7 @@
   --line: #27346A;
   --lapis: #4B6CEB;
   --lapis-soft: #22306A;
+  --lapis-on-soft: #B5C8FF;
   --turq: #12B5A4;
   --teal: #12B5A4;
   --turq-soft: rgba(18, 181, 164, 0.18);
@@ -113,7 +116,7 @@
 .badge-balanced {
   background: var(--lapis-soft);
   border-color: rgba(35, 71, 197, 0.3);
-  color: var(--lapis);
+  color: var(--lapis-on-soft);
 }
 
 /* User design system components - Google Material Design 3 (m3.material.io) */

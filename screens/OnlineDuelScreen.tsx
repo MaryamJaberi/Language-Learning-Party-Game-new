@@ -17,7 +17,8 @@ import {
   Smartphone,
   Crown,
   Users,
-  Pause
+  Pause,
+  Volume2
 } from 'lucide-react';
 import { OnlineDuelRoom, Language, LanguageCard } from '../types';
 import { 
@@ -141,9 +142,9 @@ export const OnlineDuelScreen: React.FC<Props> = ({
     if (navigator.share) {
       try {
         await navigator.share({
-          title: 'دوئل آنلاین ۲ نفره',
+          title: tx(isRTL, 'دوئل آنلاین ۲ نفره', '1v1 Online Duel'),
           text: shareText,
-          url: window.location.origin
+          url: `${window.location.origin}${window.location.pathname}?duel=${encodeURIComponent(room.roomCode)}`
         });
       } catch (e) {}
     } else {
@@ -451,15 +452,27 @@ export const OnlineDuelScreen: React.FC<Props> = ({
                     : (tx(isRTL, 'کارت متعادل دوئل آنلاین', 'Online duel balanced card'))
               }
             >
-              {currentCard.isChallenge ? '🔥 چالش' : currentCard.cefrLevel === 'A1' ? '🌱 مرور' : '⚖️ متعادل'}
+              {currentCard.isChallenge
+                ? tx(isRTL, '🔥 چالش', '🔥 Challenge')
+                : currentCard.cefrLevel === 'A1'
+                  ? tx(isRTL, '🌱 مرور', '🌱 Review')
+                  : tx(isRTL, '⚖️ متعادل', '⚖️ Balanced')}
             </span>
           </div>
 
-          {/* Main Target prompt */}
-          <div className="py-2">
+          {/* Main Target prompt + audio */}
+          <div className="py-2 flex items-center justify-center gap-2">
             <h3 className="text-xl sm:text-2xl font-black text-[var(--ink)] leading-snug">
               {currentCard.prompt || currentCard.translation}
             </h3>
+            <button
+              type="button"
+              onClick={() => sound.speakTargetPhrase(currentCard.targetText, (currentCard.targetLanguage || room.targetLanguage) as any)}
+              aria-label={tx(isRTL, 'پخش تلفظ', 'Play pronunciation')}
+              className="w-10 h-10 rounded-full bg-[var(--bg)] hover:bg-[var(--lapis-soft)] border border-[var(--line)] text-[var(--lapis-on-soft)] flex items-center justify-center shrink-0 cursor-pointer active:scale-95 transition-all"
+            >
+              <Volume2 size={16} />
+            </button>
           </div>
 
           {/* Locked out indicator if I made a mistake */}
