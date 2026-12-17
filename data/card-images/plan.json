@@ -57802,6 +57802,10 @@
    "total": 9,
    "note": "half-down shutter at dusk, Sam rushing with bag, Zara open hand; small motion marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca is smiling. A cashier looks thoughtful and unsure. Luca is the one saying \"What time does the shop close?\" to a cashier. A table and a clock clearly visible.",
   "cast": [
    "sam",
@@ -57809,11 +57813,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2263,
@@ -57889,6 +57889,10 @@
    "total": 9,
    "note": "red flag jumps left on blank calendar grid via dotted arrow, Adam shocked with papers; small shock marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Nora is smiling. Adam is listening. Nora is the one saying \"The project deadline has been moved forward.\" to Adam.",
   "cast": [
    "leila",
@@ -57896,11 +57900,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2266,
@@ -58155,6 +58155,10 @@
    "total": 9,
    "note": "Nika packing big backpack with hiking boots, Adam with mug in doorway; tent only small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling. Zara is listening. Adam is the one saying \"I'm looking forward to the weekend.\" to Zara.",
   "cast": [
    "nika",
@@ -58162,11 +58166,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2276,
@@ -58214,17 +58214,17 @@
    "total": 9,
    "note": "Yusuf in armchair, bandaged knee, phone, red-cross card and stick; small pain marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Yusuf is smiling and is holding a book. Ryan is listening. Yusuf is the one saying \"I need to book an appointment.\" to Ryan.",
   "cast": [
    "yusuf"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2278,
@@ -58353,6 +58353,10 @@
    "total": 9,
    "note": "Leila holds dry toast, disappointed; Sam points at bakery outside; clean white table"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is smiling. Marta is listening. Eva is the one saying \"The hotel was clean but the breakfast was disappointing.\" to Marta.",
   "cast": [
    "leila",
@@ -58360,11 +58364,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2283,
@@ -59474,6 +59474,10 @@
    "total": 10,
    "note": "Leila hands rain jacket to Timo with football, rainstorm through open door"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Mia is talking. Tony is listening. Mia is the one saying \"You might want to take a jacket\" to Tony. A jacket clearly visible.",
   "cast": [
    "leila",
@@ -59481,11 +59485,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2331,
@@ -59853,6 +59853,10 @@
    "total": 9,
    "note": "Rosa holds Nika hand at yellow-blue train, suitcase; phone near ear rather than held up"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling. Nika is listening. Adam is the one saying \"Safe journey\" to Nika.",
   "cast": [
    "rosa",
@@ -59860,11 +59864,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2347,
@@ -60804,6 +60804,10 @@
    "total": 8,
    "note": "Sam frowning in car beside a full row of parked cars, Leila points at cyclists; tiny gap not clear"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Marta is talking. Sara is listening. Marta is the one saying \"It's getting more and more difficult to park\" to Sara.",
   "cast": [
    "sam",
@@ -60811,11 +60815,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2387,
@@ -61714,15 +61714,17 @@
   "en": "I binged the whole series over the weekend",
   "character": "nora",
   "file": "c_i_binged_the_whole_series_over_the_weekend.webp",
-  "prompt": "Card illustration for the sentence \"I binged the whole series over the weekend\": a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I binged the whole series over the weekend\". What a learner must understand from the picture alone: a sleepy teenager on Monday morning admits he watched a whole TV series over the weekend, and his dad is amazed. The moment: In a living room on a grey morning: Ryan slumps on the sofa in pyjamas with sleepy half-closed eyes, a tablet on his lap with a play triangle on its screen, surrounded by empty popcorn bowls and a tangle of blankets; Omid stands beside the sofa holding a coffee mug, eyebrows raised in amazement. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Ryan in pyjamas slumped on the sofa with sleepy eyes, tablet with a play triangle on the screen, many empty popcorn bowls around him, Omid with a mug, eyebrows raised. The detail that makes it stick: the pile of empty popcorn bowls around the sleepy teen with the tablet. Two people talk: the first person says \"I binged the whole series over the weekend\" and the second person answers \"The whole thing? No wonder you're tired!\". Show the answer through action and objects, never as words: Omid raises his eyebrows, mug in hand, looking at the popcorn bowls. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, clocks, logos, screens with writing. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Zara is listening. Yusuf is the one saying \"I binged the whole series over the weekend\" to Zara.",
   "cast": [
-   "yusuf",
-   "zara"
+   "ryan",
+   "omid"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2426,
@@ -64359,14 +64361,18 @@
   "en": "I need to call an ambulance",
   "character": "yusuf",
   "file": "c_i_need_to_call_an_ambulance.webp",
-  "prompt": "Card illustration for the phrase \"I need to call an ambulance\". Setting: in a doctor's examination room. Yusuf is smiling and is holding a phone, talking on a phone. A doctor is listening. Yusuf is the one saying \"I need to call an ambulance\" to a doctor. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I need to call an ambulance\". What a learner must understand from the picture alone: an old man has fallen on the pavement and his son kneels beside him, calling for an ambulance. The moment: On a pavement in front of a bakery: Yusuf sits on the ground holding his ankle with a pained face, his walking stick and a fallen bread bag beside him; Sam kneels next to him with one hand on his shoulder and the phone pressed to his ear, looking urgent; Rosa crouches on the other side, worried. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Yusuf sitting on the pavement holding his ankle, in pain, fallen walking stick and bread bag, Sam kneeling with the phone to his ear, urgent, Rosa crouching, worried. The detail that makes it stick: Sam on the phone kneeling beside the fallen grandfather. Do not show: text, numbers, blood, signs with writing. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Yusuf is smiling and is holding a phone, talking on a phone. A doctor is listening. Yusuf is the one saying \"I need to call an ambulance\" to a doctor.",
   "cast": [
-   "yusuf"
+   "sam",
+   "yusuf",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2524,
@@ -64908,15 +64914,17 @@
   "en": "They've banned single-use plastic bags here",
   "character": "marta",
   "file": "c_theyve_banned_singleuse_plastic_bags_here.webp",
-  "prompt": "Card illustration for the phrase \"They've banned single-use plastic bags here\". Setting: in a green park. Rona is smiling. Marta is listening. Rona is the one saying \"They've banned single-use plastic bags here\" to Marta. A bag clearly visible. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"They've banned single-use plastic bags here\". What a learner must understand from the picture alone: at a supermarket checkout the cashier explains there are no plastic bags any more, and the shopper has brought her own cloth bag. The moment: At a supermarket checkout: on the counter stands an empty bag holder with a small round sign showing a plastic bag crossed out in red; Adam the cashier taps the sign with an apologetic shrug; Leila smiles and holds up her own big cloth shopping bag, already putting apples into it. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: checkout counter with groceries, small round sign with a plastic bag crossed out in red, Adam the cashier tapping the sign, Leila holding up her own cloth bag. The detail that makes it stick: the crossed-out plastic bag sign next to Leila's cloth bag. Two people talk: the first person says \"They've banned single-use plastic bags here\" and the second person answers \"Good thing I brought my own.\". Show the answer through action and objects, never as words: Leila smiles and holds up her own cloth bag. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, prices, brand logos, letters on the sign. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Rona is smiling. Marta is listening. Rona is the one saying \"They've banned single-use plastic bags here\" to Marta. A bag clearly visible.",
   "cast": [
-   "rona",
-   "marta"
+   "adam",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2546,
@@ -66310,14 +66318,18 @@
   "en": "Could we have the bill when you're ready?",
   "character": "dani",
   "file": "c_could_we_have_the_bill_when_youre_ready.webp",
-  "prompt": "Card illustration for the phrase \"Could we have the bill when you're ready?\". Setting: at a restaurant table. Sofia is talking. A waiter looks thoughtful and unsure. Sofia is the one saying \"Could we have the bill when you're ready?\" to a waiter. A table and a receipt clearly visible. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could we have the bill when you're ready?\". What a learner must understand from the picture alone: after dinner in a restaurant a man politely signals the waiter that they would like the bill. The moment: At a restaurant table with empty plates and two coffee cups: Omid catches the waiter's eye and mimes signing on his palm with a polite smile while Zara (a grown-up woman as tall as Omid) gets her purse; Adam, the waiter in a black apron, nods and holds up a small dark bill folder. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: table with empty plates and coffee cups, Omid miming signing on his palm, Zara taking out her purse, Adam the waiter nodding with a small bill folder. The detail that makes it stick: the mime of signing on the palm answered by the bill folder. Two people talk: the first person says \"Could we have the bill when you're ready?\" and the second person answers \"Of course, I'll bring it right away.\". Show the answer through action and objects, never as words: Adam nods and holds up the small bill folder. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, prices, menus with writing, signs with writing. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Sofia is talking. A waiter looks thoughtful and unsure. Sofia is the one saying \"Could we have the bill when you're ready?\" to a waiter. A table and a receipt clearly visible.",
   "cast": [
-   "sofia"
+   "omid",
+   "zara",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2603,

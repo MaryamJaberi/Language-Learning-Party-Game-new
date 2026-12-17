@@ -31807,5 +31807,159 @@
    "ja": "明日はパン屋で朝ごはんにしよう。",
    "ko": "내일은 빵집에서 아침 먹자."
   }
+ },
+ "c_could_we_have_the_bill_when_youre_ready": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "after dinner in a restaurant a man politely signals the waiter that they would like the bill",
+  "moment": "At a restaurant table with empty plates and two coffee cups: Omid catches the waiter's eye and mimes signing on his palm with a polite smile while Zara (a grown-up woman as tall as Omid) gets her purse; Adam, the waiter in a black apron, nods and holds up a small dark bill folder",
+  "show": [
+   "table with empty plates and coffee cups",
+   "Omid miming signing on his palm",
+   "Zara taking out her purse",
+   "Adam the waiter nodding with a small bill folder"
+  ],
+  "hook": "the mime of signing on the palm answered by the bill folder",
+  "avoid": [
+   "text",
+   "numbers",
+   "prices",
+   "menus with writing",
+   "signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "zara",
+   "adam"
+  ],
+  "reply": "Of course, I'll bring it right away.",
+  "reply_show": "Adam nods and holds up the small bill folder",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik breng hem meteen.",
+   "de": "Natürlich, ich bringe sie sofort.",
+   "fr": "Bien sûr, je vous l'apporte tout de suite.",
+   "es": "Claro, se la traigo enseguida.",
+   "it": "Certo, ve lo porto subito.",
+   "pt": "Claro, já trago.",
+   "tr": "Tabii, hemen getiriyorum.",
+   "pl": "Oczywiście, zaraz przyniosę.",
+   "uk": "Звісно, зараз принесу.",
+   "ar": "بالطبع، سأحضره فورًا.",
+   "fa": "حتماً، الان میارم.",
+   "hi": "ज़रूर, अभी लाता हूँ।",
+   "zh": "当然，我马上拿来。",
+   "ja": "かしこまりました、すぐお持ちします。",
+   "ko": "물론이죠, 바로 가져다 드릴게요."
+  }
+ },
+ "c_theyve_banned_singleuse_plastic_bags_here": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a supermarket checkout the cashier explains there are no plastic bags any more, and the shopper has brought her own cloth bag",
+  "moment": "At a supermarket checkout: on the counter stands an empty bag holder with a small round sign showing a plastic bag crossed out in red; Adam the cashier taps the sign with an apologetic shrug; Leila smiles and holds up her own big cloth shopping bag, already putting apples into it",
+  "show": [
+   "checkout counter with groceries",
+   "small round sign with a plastic bag crossed out in red",
+   "Adam the cashier tapping the sign",
+   "Leila holding up her own cloth bag"
+  ],
+  "hook": "the crossed-out plastic bag sign next to Leila's cloth bag",
+  "avoid": [
+   "text",
+   "numbers",
+   "prices",
+   "brand logos",
+   "letters on the sign"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "Good thing I brought my own.",
+  "reply_show": "Leila smiles and holds up her own cloth bag",
+  "reply_tr": {
+   "nl": "Gelukkig heb ik mijn eigen tas.",
+   "de": "Gut, dass ich meine eigene dabeihabe.",
+   "fr": "Heureusement que j'ai apporté le mien.",
+   "es": "Menos mal que traje la mía.",
+   "it": "Meno male che ho portato la mia.",
+   "pt": "Ainda bem que trouxe a minha.",
+   "tr": "İyi ki kendiminkini getirdim.",
+   "pl": "Dobrze, że mam własną.",
+   "uk": "Добре, що я взяла свою.",
+   "ar": "من الجيد أنني أحضرت حقيبتي.",
+   "fa": "خوب شد کیسهٔ خودم رو آوردم.",
+   "hi": "अच्छा हुआ मैं अपना थैला लाई।",
+   "zh": "幸好我带了自己的。",
+   "ja": "自分のを持ってきてよかった。",
+   "ko": "내 거 가져와서 다행이다."
+  }
+ },
+ "c_i_need_to_call_an_ambulance": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "an old man has fallen on the pavement and his son kneels beside him, calling for an ambulance",
+  "moment": "On a pavement in front of a bakery: Yusuf sits on the ground holding his ankle with a pained face, his walking stick and a fallen bread bag beside him; Sam kneels next to him with one hand on his shoulder and the phone pressed to his ear, looking urgent; Rosa crouches on the other side, worried",
+  "show": [
+   "Yusuf sitting on the pavement holding his ankle, in pain",
+   "fallen walking stick and bread bag",
+   "Sam kneeling with the phone to his ear, urgent",
+   "Rosa crouching, worried"
+  ],
+  "hook": "Sam on the phone kneeling beside the fallen grandfather",
+  "avoid": [
+   "text",
+   "numbers",
+   "blood",
+   "signs with writing"
+  ],
+  "cast": [
+   "sam",
+   "yusuf",
+   "rosa"
+  ]
+ },
+ "c_i_binged_the_whole_series_over_the_weekend": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a sleepy teenager on Monday morning admits he watched a whole TV series over the weekend, and his dad is amazed",
+  "moment": "In a living room on a grey morning: Ryan slumps on the sofa in pyjamas with sleepy half-closed eyes, a tablet on his lap with a play triangle on its screen, surrounded by empty popcorn bowls and a tangle of blankets; Omid stands beside the sofa holding a coffee mug, eyebrows raised in amazement",
+  "show": [
+   "Ryan in pyjamas slumped on the sofa with sleepy eyes",
+   "tablet with a play triangle on the screen",
+   "many empty popcorn bowls around him",
+   "Omid with a mug, eyebrows raised"
+  ],
+  "hook": "the pile of empty popcorn bowls around the sleepy teen with the tablet",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "logos",
+   "screens with writing"
+  ],
+  "cast": [
+   "ryan",
+   "omid"
+  ],
+  "reply": "The whole thing? No wonder you're tired!",
+  "reply_show": "Omid raises his eyebrows, mug in hand, looking at the popcorn bowls",
+  "reply_tr": {
+   "nl": "Alles? Geen wonder dat je moe bent!",
+   "de": "Alles? Kein Wunder, dass du müde bist!",
+   "fr": "Tout ? Pas étonnant que tu sois fatigué !",
+   "es": "¿Entera? ¡Normal que estés cansado!",
+   "it": "Tutta? Per forza sei stanco!",
+   "pt": "Tudo? Não admira que esteja cansado!",
+   "tr": "Hepsini mi? Yorgun olmana şaşmamalı!",
+   "pl": "Cały? Nic dziwnego, że jesteś zmęczony!",
+   "uk": "Увесь? Не дивно, що ти втомлений!",
+   "ar": "كله؟ لا عجب أنك متعب!",
+   "fa": "همه‌اش رو؟ پس عجیب نیست خسته‌ای!",
+   "hi": "पूरी? तभी तो तुम थके हुए हो!",
+   "zh": "全部？难怪你这么累！",
+   "ja": "全部？道理で眠そうなわけだ！",
+   "ko": "전부? 어쩐지 피곤해 보이더라!"
+  }
  }
 }
