@@ -46,7 +46,19 @@ export function CardDialogue({ lines, ownId, lang }: { lines: DialogueLine[]; ow
 let manifestPromise: Promise<Manifest> | null = null;
 function loadManifest(): Promise<Manifest> {
   if (!manifestPromise) {
-    manifestPromise = fetchContentJSON<Manifest>('data/card-images/manifest.json').catch(() => ({} as Manifest));
+    manifestPromise = fetchContentJSON<Manifest>('data/card-images/manifest.json')
+      .then((m) => {
+        if (!m || Object.keys(m).length === 0) {
+          manifestPromise = null;
+          return {} as Manifest;
+        }
+        return m;
+      })
+      .catch(() => {
+        // Never permanently cache a failed fetch so iPad/Safari can recover on retry
+        manifestPromise = null;
+        return {} as Manifest;
+      });
   }
   return manifestPromise;
 }
@@ -140,16 +152,18 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
   if (failed && fallbackKey) return <CardScene sceneKey={fallbackKey} className={className} />;
   if (!src || failed) return null;
   const img = (
-    <ResilientImg
-      src={src}
-      alt=""
-      aria-hidden="true"
-      loading="lazy"
-      decoding="async"
-      onFail={() => setFailed(true)}
-      className={`card-image block mx-auto rounded-2xl border border-[var(--line)] object-cover shadow-xs ${className}`}
-      style={{ aspectRatio: ratio, maxHeight: '28vh', width: 'auto', maxWidth: '100%' }}
-    />
+    <div className="w-full flex justify-center">
+      <ResilientImg
+        src={src}
+        alt=""
+        aria-hidden="true"
+        loading="eager"
+        decoding="async"
+        onFail={() => setFailed(true)}
+        className={`card-image block mx-auto rounded-2xl border border-[var(--line)] object-cover shadow-xs w-full max-w-[320px] ${className}`}
+        style={{ aspectRatio: ratio, maxHeight: '28vh', height: 'auto' }}
+      />
+    </div>
   );
   if (!dialogue) return img;
   return (

@@ -3,7 +3,13 @@ import { getContentBaseUrl } from '../../contentStore';
 
 export function artAssetUrl(relPathWithoutExt: string): string {
   const clean = relPathWithoutExt.replace(/^\//, '').replace(/\.webp$/i, '');
-  return `${getContentBaseUrl()}data/art/${clean}.webp`;
+  const rel = `${getContentBaseUrl()}data/art/${clean}.webp`;
+  try {
+    if (typeof window !== 'undefined' && window.location?.href && !rel.startsWith('http')) {
+      return new URL(rel, window.location.href).href;
+    }
+  } catch {}
+  return rel;
 }
 
 function withRetryParam(url: string, attempt: number): string {

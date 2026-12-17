@@ -174,7 +174,15 @@ export const LeitnerScreen: React.FC<Props> = ({
   // Keyboard navigation & audio hotkeys for Leitner flow state
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (reviewResult !== null || !currentDueItem) return;
+      if (showExitModal || showNotificationModal || !currentDueItem) return;
+      if (reviewResult === 'fail') {
+        if (e.key === 'Enter' || e.key === ' ' || e.code === 'Space') {
+          e.preventDefault();
+          proceedToNextLeitnerCard();
+        }
+        return;
+      }
+      if (reviewResult !== null) return;
       if (e.key === ' ' || e.code === 'Space') {
         e.preventDefault();
         sound.playClick();
@@ -225,10 +233,10 @@ export const LeitnerScreen: React.FC<Props> = ({
               </div>
               <div>
                 <h1 className="text-sm font-black text-[var(--ink)] leading-none">
-                  {tx(isRTL, 'جعبه لایتنر ۵ خانه', '5-Box Leitner Spaced Repetition')}
+                  {txt(isRTL, 'جعبه لایتنر {0} خانه', '{0}-Box Leitner Spaced Repetition', [LEITNER_INTERVALS.length])}
                 </h1>
                 <span className="text-[10px] font-bold text-[var(--mute)]">
-                  {tx(isRTL, 'مرور هوشمند و ملکه شدن در حافظه', 'Smart spaced memory review (1, 2, 4, 8, 16 days)')}
+                  {txt(isRTL, 'مرور هوشمند ({0} روزه)', 'Smart spaced review ({0} days)', [LEITNER_INTERVALS.join(', ')])}
                 </span>
               </div>
             </div>
@@ -236,7 +244,7 @@ export const LeitnerScreen: React.FC<Props> = ({
 
           {/* Streak Counter & Bell */}
           <div className="flex items-center gap-2">
-            <div className="flex items-center gap-1 px-2.5 py-1 bg-amber-500/15 border border-amber-500/30 rounded-xl text-amber-600 text-xs font-black">
+            <div className="flex items-center gap-1 px-2.5 py-1 bg-amber-500/15 border border-amber-500/30 rounded-xl text-amber-700 dark:text-amber-300 text-xs font-black">
               <Flame size={14} className="animate-bounce" />
               <span>{leitnerState.consecutiveStreak} {tx(isRTL, 'روز متوالی', 'days streak')}</span>
             </div>
@@ -352,9 +360,11 @@ export const LeitnerScreen: React.FC<Props> = ({
                     <TrainingWheelText
                       card={currentDueItem.item.card}
                       stage={
-                        currentDueItem.item.boxIndex >= 3
+                        ['B2', 'B2+', 'C1', 'C1+', 'C2'].includes(String(leitnerState.cefrLevel || ''))
                           ? 3
-                          : (currentDueItem.item.boxIndex as any)
+                          : currentDueItem.item.boxIndex >= 3
+                            ? 3
+                            : (currentDueItem.item.boxIndex as any)
                       }
                       uiLanguage={language}
                       showWhy
@@ -366,6 +376,11 @@ export const LeitnerScreen: React.FC<Props> = ({
                 {isFlipped && (
                   <p className="text-xs font-bold text-[var(--mute)] mt-1.5">
                     {currentDueItem.item.card.translation}
+                  </p>
+                )}
+                {isFlipped && currentDueItem.item.card.pronunciation && (
+                  <p className="text-[11px] font-medium text-[var(--turq)] mt-1">
+                    {currentDueItem.item.card.pronunciation}
                   </p>
                 )}
               </div>
@@ -432,7 +447,7 @@ export const LeitnerScreen: React.FC<Props> = ({
                       type="button"
                       disabled={reviewResult !== null}
                       onClick={() => handleAnswer(isCorrect, choice)}
-                      className={`p-3 rounded-2xl text-xs sm:text-sm font-black border-2 transition-all cursor-pointer flex items-center justify-center text-center shadow-xs active:scale-95 min-h-[56px] ${
+                      className={`p-3 rounded-2xl text-xs sm:text-sm font-black border-2 transition-all cursor-pointer flex items-center justify-center gap-1.5 text-center shadow-xs active:scale-95 min-h-[56px] ${
                         showGreen 
                           ? 'bg-emerald-500 border-emerald-500 text-white' 
                           : showRed 
@@ -440,7 +455,9 @@ export const LeitnerScreen: React.FC<Props> = ({
                             : 'bg-[var(--panel)] hover:bg-[var(--bg)] border-[var(--line)] text-[var(--ink)] hover:border-[var(--lapis)]'
                       }`}
                     >
-                      {choice}
+                      {showGreen && <Check size={16} className="shrink-0" aria-hidden="true" data-testid="leitner-choice-correct-icon" />}
+                      {showRed && <X size={16} className="shrink-0" aria-hidden="true" data-testid="leitner-choice-wrong-icon" />}
+                      <span>{choice}</span>
                     </button>
                   );
                 })}

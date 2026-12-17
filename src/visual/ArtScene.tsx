@@ -27,7 +27,18 @@ export interface ArtIndex {
 
 let artPromise: Promise<ArtIndex | null> | null = null;
 export function loadArt(): Promise<ArtIndex | null> {
-  if (!artPromise) artPromise = fetchContentJSON<ArtIndex>('data/art/art.json').then((a) => (a && a.char && a.places ? a : null)).catch(() => null);
+  if (!artPromise) {
+    artPromise = fetchContentJSON<ArtIndex>('data/art/art.json')
+      .then((a) => {
+        if (a && a.char && a.places) return a;
+        artPromise = null;
+        return null;
+      })
+      .catch(() => {
+        artPromise = null;
+        return null;
+      });
+  }
   return artPromise;
 }
 export function useArt(): ArtIndex | null {

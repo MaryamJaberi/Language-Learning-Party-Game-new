@@ -112,7 +112,7 @@ const EndGameScreen: React.FC<Props> = ({
       
       {/* Pool warning banner */}
       {isPoolExhausted && (
-        <div className="mb-1.5 px-3 py-1 bg-[var(--saffron)] text-[var(--ink)] rounded-xl font-bold text-xs shadow-xs flex items-center gap-2 shrink-0">
+        <div className="mb-1.5 px-3 py-1 bg-[var(--saffron)] text-[var(--on-saffron)] rounded-xl font-bold text-xs shadow-xs flex items-center gap-2 shrink-0">
           <Zap size={14} fill="currentColor" />
           <span>{t.wordsFinished}</span>
         </div>
@@ -373,7 +373,7 @@ const EndGameScreen: React.FC<Props> = ({
                   sound.playClick();
                   if (onOpenLeitner) onOpenLeitner();
                 }}
-                className="w-full py-2.5 px-3 rounded-xl bg-[var(--saffron)] text-[var(--ink)] font-black text-xs shadow-xs hover:brightness-105 active:scale-98 transition-all flex items-center justify-center gap-2 mb-2 cursor-pointer"
+                className="w-full py-2.5 px-3 rounded-xl bg-[var(--saffron)] text-[var(--on-saffron)] font-black text-xs shadow-xs hover:brightness-105 active:scale-98 transition-all flex items-center justify-center gap-2 mb-2 cursor-pointer"
               >
                 <Flame size={15} />
                 <span>

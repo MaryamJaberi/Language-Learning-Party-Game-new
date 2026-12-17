@@ -126,12 +126,12 @@ export function checkAndApplyDailyDecay(state: LeitnerState): LeitnerState {
   state.lastVisitDate = today;
   state.missedDayWarningShown = true;
 
-  // Demote all unmastered cards back to Box 0 (House 1)
+  // Soft 1-box demotion on missed days (prevents discouraging full wipes while reinforcing memory)
   state.cards = state.cards.map(c => {
     if (c.boxIndex < LEITNER_INTERVALS.length) {
       return {
         ...c,
-        boxIndex: 0,
+        boxIndex: Math.max(0, c.boxIndex - 1),
         nextReviewDate: today
       };
     }
@@ -231,24 +231,33 @@ export function getDueLeitnerCards(state: LeitnerState): Array<{
 
     const target = item.card.targetText;
     const trans = item.card.translation;
+    const useFa = state.nativeLanguage === 'fa';
 
     switch (gameType) {
       case 'speed_recall':
-        entertainingQuestion = `⚡ چالش سرعتی: معادل «${trans}» را به زبان مقصد بیان کن!`;
+        entertainingQuestion = useFa
+          ? `⚡ چالش سرعتی: معادل «${trans}» را به زبان مقصد بیان کن!`
+          : `⚡ Speed Recall: Say the equivalent of "${trans}"!`;
         break;
       case 'scenario':
-        entertainingQuestion = `🎭 موقعیت واقعی: در موقعیت «${item.card.prompt || trans}» بهترین جمله چیه؟`;
+        entertainingQuestion = useFa
+          ? `🎭 موقعیت واقعی: در موقعیت «${item.card.prompt || trans}» بهترین جمله چیه؟`
+          : `🎭 Real Scenario: What is the best phrase for "${item.card.prompt || trans}"?`;
         break;
       case 'mystery_word':
-        entertainingQuestion = `🔍 کلمه گمشده: در جمله مربوط به «${trans}»، کلمه کلیدی کدام است؟`;
+        entertainingQuestion = useFa
+          ? `🔍 کلمه گمشده: در جمله مربوط به «${trans}»، کلمه کلیدی کدام است؟`
+          : `🔍 Key Phrase: Which expression matches "${trans}"?`;
         break;
       case 'reverse_flip':
-        entertainingQuestion = `🔄 چالش ترجمه دقیق: عبارت «${target}» یعنی چی؟`;
+        entertainingQuestion = useFa
+          ? `🔄 چالش ترجمه دقیق: عبارت «${target}» یعنی چی؟`
+          : `🔄 Reverse Flip: What does "${target}" mean?`;
         break;
     }
 
     if (item.card.isChallenge) {
-      entertainingQuestion = `⭐ [کارت چالش +یادگیری - بدون جریمه]: ` + entertainingQuestion;
+      entertainingQuestion = (useFa ? `⭐ [کارت چالش - بدون جریمه]: ` : `⭐ [Challenge - No Penalty]: `) + entertainingQuestion;
     }
 
     return {

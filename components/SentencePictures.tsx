@@ -139,15 +139,16 @@ export default function SentencePictures({ target, native, isRTL, language, kind
             {failedFiles[p.file] ? (
               <CardScene sceneKey={p.cards[0]} className="w-full" />
             ) : (
-              <ResilientImg
-                src={getContentBaseUrl() + 'data/card-images/' + p.file}
-                alt=""
-                loading="lazy"
-                decoding="async"
-                onFail={() => setFailedFiles((prev) => ({ ...prev, [p.file]: true }))}
-                className="block w-full h-auto rounded-xl object-cover"
-                style={{ aspectRatio: p.ratio }}
-              />
+              <div className="w-full overflow-hidden rounded-xl bg-[var(--bg)]" style={{ aspectRatio: p.ratio }}>
+                <ResilientImg
+                  src={getContentBaseUrl() + 'data/card-images/' + p.file}
+                  alt=""
+                  loading="eager"
+                  decoding="async"
+                  onFail={() => setFailedFiles((prev) => ({ ...prev, [p.file]: true }))}
+                  className="block w-full h-full object-cover"
+                />
+              </div>
             )}
             {kind === 'dialogues' && p.dialogue ? (
               <div className="mt-1 space-y-0.5">

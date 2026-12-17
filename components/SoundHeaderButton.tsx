@@ -4,6 +4,7 @@ import { Volume2, VolumeX } from 'lucide-react';
 import { tx, txt } from '../i18n/runtime';
 
 interface Props {
+  id?: string;
   className?: string;
   language?: string;
   onToggle?: (muted: boolean) => void;
@@ -11,6 +12,7 @@ interface Props {
 }
 
 export const SoundHeaderButton: React.FC<Props> = ({
+  id,
   className = '',
   language = 'fa',
   onToggle,
@@ -51,6 +53,7 @@ export const SoundHeaderButton: React.FC<Props> = ({
 
   return (
     <button
+      id={id}
       type="button"
       onClick={handleToggle}
       title={titleText}

@@ -27,10 +27,10 @@ import {
   AlertCircle,
   Box,
   Target,
-  Zap
+  Zap,
+  VolumeX
 } from 'lucide-react';
 import { tx, txt, langName } from '../i18n/runtime';
-import PatternGamePicker from './PatternGamePicker';
 
 interface Props {
   isOpen: boolean;
@@ -56,6 +56,9 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
   const isFa = isPersianLang(language);
 
   const [settings, setSettings] = useState<SinglePlayerSettings>(initialSettings);
+  const [noMicMode, setNoMicMode] = useState<boolean>(() => {
+    try { return localStorage.getItem('dor_no_mic_mode') === 'true'; } catch { return false; }
+  });
   const [selectedLevel, setSelectedLevel] = useState<CEFRLevel>(
     initialSettings.cefrLevel && initialSettings.cefrLevel !== 'all' ? initialSettings.cefrLevel : 'A1'
   );
@@ -104,23 +107,25 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
   return (
     <>
     <div 
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 bg-black/60 backdrop-blur-xs animate-fade-in font-ui"
+      role="dialog"
+      aria-modal="true"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#0E1530]/65 backdrop-blur-sm animate-fade-in font-ui"
       dir={((isRTL ? 'rtl' : 'ltr'))}
       onClick={onClose}
     >
       <div 
-        className="w-full max-w-sm max-h-[92dvh] flex flex-col bg-[var(--panel)] border border-[var(--line)] rounded-[24px] shadow-2xl overflow-hidden text-[var(--ink)]"
+        className="w-full max-w-md max-h-[92dvh] flex flex-col bg-[var(--panel)] border border-[var(--line)] rounded-[24px] shadow-2xl overflow-hidden text-[var(--ink)]"
         onClick={e => e.stopPropagation()}
       >
-        {/* Header */}
-        <div className="bg-[var(--bg)] p-3 text-[var(--ink)] flex items-center justify-between border-b border-[var(--line)] shrink-0">
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-[12px] bg-[var(--lapis)] text-white flex items-center justify-center shadow-xs">
-              <Sparkles size={16} />
+        {/* Unified Modal Header */}
+        <div className="bg-[var(--panel)] px-4 py-3 text-[var(--ink)] flex items-center justify-between border-b border-[var(--line)] shrink-0">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0">
+              <Sparkles size={18} />
             </div>
-            <div>
-              <h2 className="text-sm font-extrabold tracking-tight font-display">{t.singlePlayer}</h2>
-              <p className="text-[10px] text-[var(--mute)] font-bold">{tx(isRTL, 'فلش‌کارت انفرادی و چالش گفتار', 'Flashcard & Voice Challenge')}</p>
+            <div className="min-w-0">
+              <h2 className="text-sm sm:text-base font-black tracking-tight font-display truncate">{t.singlePlayer}</h2>
+              <p className="text-[11px] text-[var(--mute)] font-medium truncate">{tx(isRTL, 'فلش‌کارت انفرادی و چالش گفتار', 'Flashcard & Voice Challenge')}</p>
             </div>
           </div>
           <button 
@@ -129,11 +134,11 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
               sound.playClick();
               onClose();
             }}
-            className="w-8 h-8 rounded-full bg-[var(--panel)] hover:bg-[var(--bg)] text-[var(--ink)] border border-[var(--line)] flex items-center justify-center transition-all cursor-pointer"
+            className="w-10 h-10 rounded-full bg-[var(--bg)] hover:bg-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] border border-[var(--line)] flex items-center justify-center transition-all cursor-pointer shrink-0"
             aria-label={t.close || (tx(isRTL, 'بستن', 'Close'))}
             title={t.close || (tx(isRTL, 'بستن', 'Close'))}
           >
-            <X size={16} />
+            <X size={18} />
           </button>
         </div>
 
@@ -246,10 +251,11 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
                     nativeLanguage: s.targetLanguage
                   }));
                 }}
-                className="w-7 h-7 rounded-full bg-[var(--panel)] border border-[var(--line)] hover:border-[var(--lapis)] text-[var(--ink)] flex items-center justify-center shadow-2xs active:scale-90 transition-all cursor-pointer"
+                className="w-10 h-10 rounded-full bg-[var(--panel)] border border-[var(--line)] hover:border-[var(--lapis)] text-[var(--ink)] flex items-center justify-center shadow-2xs active:scale-90 transition-all cursor-pointer shrink-0"
                 title={tx(isRTL, 'جابجایی زبان‌ها', 'Swap languages')}
+                aria-label={tx(isRTL, 'جابجایی زبان‌ها', 'Swap languages')}
               >
-                <ArrowRightLeft size={12} className="text-[var(--mute)]" />
+                <ArrowRightLeft size={15} className="text-[var(--mute)]" />
               </button>
 
               {/* Native / Reference Language Card */}
@@ -330,7 +336,7 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
                         <span className="w-12 shrink-0 text-[10px] font-bold text-[var(--mute)] leading-tight">
                           {tx(isRTL, band.fa, band.en)}
                         </span>
-                        <div className="flex-1 grid grid-cols-6 gap-1">
+                        <div className="flex-1 grid grid-cols-3 sm:grid-cols-6 gap-1.5">
                           {levels.map(lvl => {
                             const isSelected = selectedLevel === lvl.id;
                             return (
@@ -345,7 +351,7 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
                                   setSelectedLevel(lvl.id);
                                   setSettings(s => ({ ...s, cefrLevel: lvl.id }));
                                 }}
-                                className={`min-h-[34px] px-0.5 rounded-lg border text-center text-[11px] font-black whitespace-nowrap transition-all cursor-pointer active:scale-95 ${
+                                className={`min-h-[42px] px-1 rounded-xl border text-center text-xs font-black whitespace-nowrap transition-all cursor-pointer active:scale-95 ${
                                   isSelected
                                     ? 'bg-[var(--lapis)] text-white border-[var(--lapis)] shadow-xs'
                                     : 'bg-[var(--panel)] border-[var(--line)] text-[var(--ink)] hover:border-[var(--lapis)]/50'
@@ -498,7 +504,42 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
               </div>
             )}
           </div>
-          <PatternGamePicker mode="solo" targetLanguage={settings.targetLanguage} nativeLanguage={settings.nativeLanguage || (isRTL ? 'fa' : 'en')} isRTL={isRTL} />
+
+          {/* 6. Silent / No-Mic Commuter Mode */}
+          <div className="p-2.5 bg-[var(--bg)] border border-[var(--line)] rounded-2xl flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2 min-w-0">
+              <div className="w-8 h-8 rounded-xl bg-[var(--panel)] border border-[var(--line)] flex items-center justify-center text-[var(--lapis-on-soft)] shrink-0">
+                <VolumeX size={15} />
+              </div>
+              <div className="min-w-0">
+                <div className="text-xs font-bold text-[var(--ink)] truncate">
+                  {tx(isRTL, 'حالت بی‌صدا (بدون میکروفن)', 'Silent Mode (No Mic)')}
+                </div>
+                <div className="text-[10.5px] text-[var(--mute)] truncate">
+                  {tx(isRTL, 'مناسب مترو و محیط‌های شلوغ', 'Great for commutes & quiet places')}
+                </div>
+              </div>
+            </div>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={noMicMode}
+              data-testid="setup-no-mic-toggle"
+              onClick={() => {
+                sound.playToggle();
+                const next = !noMicMode;
+                setNoMicMode(next);
+                try { localStorage.setItem('dor_no_mic_mode', String(next)); } catch {}
+              }}
+              className={`min-h-[36px] px-3 rounded-xl text-xs font-extrabold border transition-all cursor-pointer shrink-0 ${
+                noMicMode
+                  ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)]'
+                  : 'bg-[var(--panel)] text-[var(--ink)] border-[var(--line)]'
+              }`}
+            >
+              {noMicMode ? tx(isRTL, 'روشن', 'ON') : tx(isRTL, 'خاموش', 'OFF')}
+            </button>
+          </div>
         </div>
 
         {/* Start Button */}

@@ -154,16 +154,34 @@ export const UserProfileModal: React.FC<Props> = ({
 
   const loadLocalHistory = () => {
     try {
-      const saved = localStorage.getItem('dor_game_history');
-      if (saved) {
-        setLocalHistory(JSON.parse(saved));
-      } else {
-        setLocalHistory([]);
-      }
+      const primary = localStorage.getItem('dor_history');
+      const legacy = localStorage.getItem('dor_game_history');
+      const listA = primary ? JSON.parse(primary) : [];
+      const listB = legacy ? JSON.parse(legacy) : [];
+      const seen = new Set<string>();
+      const merged = [...(Array.isArray(listA) ? listA : []), ...(Array.isArray(listB) ? listB : [])].filter((item: any) => {
+        const key = String(item?.id || item?.date || JSON.stringify(item));
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+      setLocalHistory(merged);
     } catch {
       setLocalHistory([]);
     }
   };
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleEsc = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        sound.playClick();
+        onClose();
+      }
+    };
+    window.addEventListener('keydown', handleEsc);
+    return () => window.removeEventListener('keydown', handleEsc);
+  }, [isOpen, onClose]);
 
   useEffect(() => {
     if (isOpen) {
@@ -341,12 +359,14 @@ export const UserProfileModal: React.FC<Props> = ({
 
   return (
     <div 
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/60 backdrop-blur-xs animate-fade-in font-ui"
+      role="dialog"
+      aria-modal="true"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#0E1530]/65 backdrop-blur-sm animate-fade-in font-ui"
       dir={((isRTL ? 'rtl' : 'ltr'))}
       onClick={onClose}
     >
       <div 
-        className="w-full max-w-lg max-h-[92dvh] flex flex-col bg-[var(--panel)] text-[var(--ink)] border border-[var(--line)] rounded-[28px] shadow-2xl overflow-hidden"
+        className="w-full max-w-lg max-h-[92dvh] flex flex-col bg-[var(--panel)] text-[var(--ink)] border border-[var(--line)] rounded-[24px] shadow-2xl overflow-hidden"
         onClick={e => e.stopPropagation()}
       >
         {/* Material Design 3 Dialog Header (Compact) */}
@@ -963,7 +983,9 @@ export const UserProfileModal: React.FC<Props> = ({
                       >
                         <div className="flex items-center gap-3 min-w-0 text-start">
                           <div 
-                            className="w-7 h-7 rounded-full flex items-center justify-center font-bold text-xs shrink-0 text-white shadow-2xs"
+                            className={`w-7 h-7 rounded-full flex items-center justify-center font-bold text-xs shrink-0 shadow-2xs ${
+                              index === 0 ? 'text-[var(--on-saffron)]' : 'text-white'
+                            }`}
                             style={{ 
                               backgroundColor: medalBg || 'var(--mute)'
                             }}

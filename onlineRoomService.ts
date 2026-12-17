@@ -30,7 +30,7 @@ import {
 import { buildSessionCardPool } from './cardsData';
 import { getRandomCharacters } from './characters';
 import { getUniqueCardsForSession } from './contentEngine';
-import { applyPatternDeck } from './patterns';
+import { mixPatternCardsIntoSession } from './patterns';
 
 /**
  * Get or generate a persistent local device ID for the player
@@ -322,14 +322,18 @@ export const startOnlineGame = async (roomId: string) => {
 
   await preloadLanguageDecks(Array.from(new Set([...(room.settings.targetLanguages || ['en-US', 'nl']), room.settings.nativeLanguage || 'fa', 'en'])));
   // Build full card pool
-  // اتاق آنلاین: میزبان کارت‌ها را می‌سازد؛ اگر «بازی الگو» را انتخاب کرده باشد همان‌ها به همه می‌رسد
-  const pool = applyPatternDeck('group', room.settings.targetLanguages || ['en-US', 'nl'], room.settings.nativeLanguage || room.settings.language || 'fa', () => buildSessionCardPool(
-    room.settings.targetLanguages || ['en-US', 'nl'],
+  // اتاق آنلاین: کارت‌های معمول + بازی‌های الگو هم‌سطح به صورت خودکار و رندوم ترکیب می‌شوند
+  const roomTargets = room.settings.targetLanguages || ['en-US', 'nl'];
+  const roomNative = room.settings.nativeLanguage || room.settings.language || 'fa';
+  const roomLevel = room.settings.cefrLevel || 'A1';
+  const regularRoomPool = buildSessionCardPool(
+    roomTargets,
     room.settings.selectedCategories,
-    room.settings.cefrLevel || 'all',
-    room.settings.nativeLanguage || room.settings.language || 'fa',
+    roomLevel,
+    roomNative,
     room.settings.cardGameMode || 'mixed'
-  ));
+  );
+  const pool = mixPatternCardsIntoSession(roomTargets, roomNative, roomLevel, regularRoomPool);
 
   const firstCard = pool.length > 0 ? pool[0] : null;
 
