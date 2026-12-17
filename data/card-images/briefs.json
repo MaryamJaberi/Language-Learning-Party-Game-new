@@ -31961,5 +31961,136 @@
    "ja": "全部？道理で眠そうなわけだ！",
    "ko": "전부? 어쩐지 피곤해 보이더라!"
   }
+ },
+ "c_shes_thinking_of_dropping_the_course": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "parents in the doorway worry about a young student who looks ready to give up her course",
+  "moment": "In a student room: Nika slumps at her desk with her head in one hand, pushing a huge thick textbook full of sticky notes away from her with the other; in the doorway Leila whispers to Sam with a worried look, and Sam frowns with concern",
+  "show": [
+   "Nika slumped at her desk pushing away a thick textbook full of sticky notes",
+   "Leila whispering in the doorway, worried",
+   "Sam frowning with concern"
+  ],
+  "hook": "the thick textbook being pushed away by the discouraged student",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "signs with writing",
+   "writing on the book"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "nika"
+  ],
+  "reply": "Really? Let's talk to her.",
+  "reply_show": "Sam frowns with concern and looks toward Nika",
+  "reply_tr": {
+   "nl": "Echt? Laten we met haar praten.",
+   "de": "Wirklich? Lass uns mit ihr reden.",
+   "fr": "Vraiment ? Parlons-lui.",
+   "es": "¿En serio? Hablemos con ella.",
+   "it": "Davvero? Parliamole.",
+   "pt": "Sério? Vamos conversar com ela.",
+   "tr": "Gerçekten mi? Onunla konuşalım.",
+   "pl": "Naprawdę? Porozmawiajmy z nią.",
+   "uk": "Справді? Поговорімо з нею.",
+   "ar": "حقًا؟ لنتحدث معها.",
+   "fa": "جدی؟ بیا باهاش حرف بزنیم.",
+   "hi": "सच में? चलो उससे बात करते हैं।",
+   "zh": "真的吗？我们跟她谈谈吧。",
+   "ja": "本当？話してみよう。",
+   "ko": "정말? 우리가 얘기해 보자."
+  }
+ },
+ "c_i_think_the_tap_is_leaking": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman notices the kitchen tap is dripping and her husband comes to fix it",
+  "moment": "At a kitchen sink: water drips steadily from the closed tap into a bowl already half full; Leila points at the dripping tap with a puzzled frown; Sam arrives with a red toolbox and a wrench, rolling up his sleeves",
+  "show": [
+   "kitchen tap dripping drops of water",
+   "bowl under the tap half full of water",
+   "Leila pointing at the drip",
+   "Sam with a toolbox and a wrench"
+  ],
+  "hook": "the drops falling from the closed tap into the bowl",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "flood"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "I'll have a look.",
+  "reply_show": "Sam arrives with a toolbox and a wrench, rolling up his sleeves",
+  "reply_tr": {
+   "nl": "Ik kijk er even naar.",
+   "de": "Ich schau's mir an.",
+   "fr": "Je vais regarder.",
+   "es": "Le echo un vistazo.",
+   "it": "Ci do un'occhiata.",
+   "pt": "Vou dar uma olhada.",
+   "tr": "Bir bakayım.",
+   "pl": "Zaraz zobaczę.",
+   "uk": "Я гляну.",
+   "ar": "سألقي نظرة.",
+   "fa": "الان نگاهش می‌کنم.",
+   "hi": "मैं देखता हूँ।",
+   "zh": "我来看看。",
+   "ja": "見てみるよ。",
+   "ko": "내가 한번 볼게."
+  }
+ },
+ "c_theres_been_a_power_cut_in_our_street": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in the evening all the houses and streetlights in a street go dark and the neighbours come out with lights",
+  "moment": "A street of terraced houses at night: every window and every streetlight is dark; Omid stands on his doorstep shining his phone torch down the street with a puzzled look, while across the road a neighbour peeks out holding a candle",
+  "show": [
+   "row of houses with all windows dark at night",
+   "streetlights switched off",
+   "Omid on his doorstep shining a phone torch",
+   "neighbour across the road with a candle"
+  ],
+  "hook": "the whole street dark except for a torch and a candle",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "fire"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_i_need_to_book_a_table_for_four": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a father phones a restaurant to reserve a table for his family of four",
+  "moment": "In a hallway at home: Sam holds the phone to his ear and holds up four fingers with his other hand while counting his family; behind him Leila, Timo and Mia are putting on their coats, Mia hopping excitedly",
+  "show": [
+   "Sam on the phone holding up four fingers",
+   "Leila, Timo and Mia putting on coats behind him",
+   "family of exactly four people"
+  ],
+  "hook": "the four raised fingers matching the four family members",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "signs with writing"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo",
+   "mia"
+  ]
  }
 }
