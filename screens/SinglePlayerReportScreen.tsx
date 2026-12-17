@@ -348,12 +348,7 @@ const SinglePlayerReportScreen: React.FC<Props> = ({
                   disabled={sentToLeitner}
                   onClick={() => {
                     sound.playSuccess();
-                    enrollMissedCardsInLeitner(
-                      report.weakCards,
-                      (report.settings?.targetLanguage || 'en') as any,
-                      (report.settings?.nativeLanguage || language) as any,
-                      (report.settings?.cefrLevel || 'A1') as any
-                    );
+                    enrollMissedCardsInLeitner(report.weakCards);
                     setSentToLeitner(true);
                   }}
                   className={`px-2.5 py-1 rounded-lg text-[10px] font-bold flex items-center gap-1 cursor-pointer transition-all active:scale-95 ${

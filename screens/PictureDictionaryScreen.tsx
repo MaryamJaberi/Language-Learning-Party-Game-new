@@ -70,10 +70,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
   // تصویرهای Canva دیکشنری (d_<id>)؛ تا ساخته نشده‌اند، طرح موقت با کد نشان داده می‌شود
   const [images, setImages] = useState<Record<string, string>>({});
   const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
-<<<<<<< HEAD
-=======
   const [selectedEntry, setSelectedEntry] = useState<LexEntry | null>(null);
->>>>>>> feature/unified-ux-design-system
   const art = useArt();
   useEffect(() => {
     let alive = true;

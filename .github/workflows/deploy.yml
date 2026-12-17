@@ -60,3 +60,24 @@ jobs:
       - name: Deploy to GitHub Pages (redirect to the canonical address)
         id: deployment
         uses: actions/deploy-pages@v4
+
+  sync-canonical-site:
+    needs: build
+    if: github.repository == 'MaryamJaberi/Language-Learning-Party-Game-new'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger MaryamJaberi.github.io auto-sync
+        env:
+          SYNC_TOKEN: ${{ secrets.SITE_SYNC_TOKEN }}
+        run: |
+          if [ -z "$SYNC_TOKEN" ]; then
+            echo "::notice::SITE_SYNC_TOKEN secret is not set yet; skipping automatic trigger to MaryamJaberi/MaryamJaberi.github.io. See redirect/README.md for 1-time setup."
+            exit 0
+          fi
+          curl -fsSL -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $SYNC_TOKEN" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/MaryamJaberi/MaryamJaberi.github.io/dispatches \
+            -d "{\"event_type\":\"sync-project\",\"client_payload\":{\"repo\":\"${GITHUB_REPOSITORY}\",\"sha\":\"${GITHUB_SHA}\",\"ref\":\"${GITHUB_REF_NAME}\"}}"
+          echo "Triggered sync-project dispatch on MaryamJaberi/MaryamJaberi.github.io for ${GITHUB_SHA}."
