@@ -32414,5 +32414,153 @@
    "ja": "どうぞ、ごゆっくり。",
    "ko": "물론이죠, 천천히 보세요."
   }
+ },
+ "c_my_bag_was_stolen_on_the_train": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a train a young woman discovers that her bag has been taken from the luggage rack",
+  "moment": "Inside a train carriage: Nika stands in the aisle staring up at the empty luggage rack above her seat with both hands on her cheeks in shock; through the open sliding door at the end of the carriage a hooded figure is just slipping away with her bright yellow bag",
+  "show": [
+   "train carriage with an empty luggage rack",
+   "Nika in shock, hands on her cheeks",
+   "hooded figure slipping away with a bright yellow bag through the end door"
+  ],
+  "hook": "the empty rack and the yellow bag disappearing through the door",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "weapons",
+   "violence"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_could_you_possibly_move_your_car_a_little": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a neighbour politely asks a man to move his car because it is blocking the driveway",
+  "moment": "On a residential street: Omid stands at his garage door with his own car behind him, unable to drive out because Sam's blue car is parked across the end of the driveway; Omid gestures politely toward the blocking car; Sam hurries out of his front door holding up his car keys with an embarrassed grin",
+  "show": [
+   "driveway with Omid's car behind",
+   "blue car parked across the end of the driveway",
+   "Omid gesturing politely at the blocking car",
+   "Sam hurrying out holding up his keys, embarrassed"
+  ],
+  "hook": "the blue car parked right across the driveway",
+  "avoid": [
+   "text",
+   "numbers",
+   "licence plates with numbers",
+   "signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ],
+  "reply": "Oh, sorry! Of course.",
+  "reply_show": "Sam hurries out holding up his car keys with an embarrassed grin",
+  "reply_tr": {
+   "nl": "O, sorry! Natuurlijk.",
+   "de": "Oh, Entschuldigung! Natürlich.",
+   "fr": "Oh, pardon ! Bien sûr.",
+   "es": "¡Ay, perdón! Claro.",
+   "it": "Oh, scusa! Certo.",
+   "pt": "Ah, desculpe! Claro.",
+   "tr": "Ah, pardon! Tabii.",
+   "pl": "Och, przepraszam! Oczywiście.",
+   "uk": "Ой, вибачте! Звісно.",
+   "ar": "آه، آسف! بالطبع.",
+   "fa": "وای، ببخشید! حتماً.",
+   "hi": "अरे, माफ़ कीजिए! ज़रूर।",
+   "zh": "哦，抱歉！当然。",
+   "ja": "あっ、すみません！もちろん。",
+   "ko": "아, 죄송해요! 물론이죠."
+  }
+ },
+ "c_do_you_giftwrap": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a toy shop a customer asks whether the shop can wrap the present, and the assistant shows wrapping paper",
+  "moment": "At a toy shop counter: Leila sets a brown teddy bear on the counter and points at it with a questioning smile; Adam, the shop assistant, holds up two rolls of wrapping paper, one with stars and one with stripes, plus a red ribbon",
+  "show": [
+   "toy shop counter with a teddy bear",
+   "Leila pointing at the teddy bear",
+   "Adam holding up two rolls of wrapping paper and a red ribbon"
+  ],
+  "hook": "the two rolls of wrapping paper held up next to the teddy",
+  "avoid": [
+   "text",
+   "numbers",
+   "prices",
+   "brand logos",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Yes! Which paper would you like?",
+  "reply_show": "Adam holds up two rolls of wrapping paper to choose from",
+  "reply_tr": {
+   "nl": "Ja! Welk papier wilt u?",
+   "de": "Ja! Welches Papier möchten Sie?",
+   "fr": "Oui ! Quel papier voulez-vous ?",
+   "es": "¡Sí! ¿Qué papel prefiere?",
+   "it": "Sì! Quale carta preferisce?",
+   "pt": "Sim! Qual papel prefere?",
+   "tr": "Evet! Hangi kâğıdı istersiniz?",
+   "pl": "Tak! Jaki papier pani woli?",
+   "uk": "Так! Який папір бажаєте?",
+   "ar": "نعم! أي ورق تفضلين؟",
+   "fa": "بله! کدوم کاغذ رو می‌خواید؟",
+   "hi": "हाँ! कौन-सा कागज़ चाहिए?",
+   "zh": "可以！您要哪种包装纸？",
+   "ja": "はい！どの紙になさいますか？",
+   "ko": "네! 어떤 포장지로 하시겠어요?"
+  }
+ },
+ "c_shes_just_finished_her_degree": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a grandmother proudly tells someone that the young woman has just graduated from university",
+  "moment": "Outside a university building on graduation day: Nika in a dark blue graduation gown and square cap throws her cap into the air with a huge grin, a rolled diploma with a red ribbon in her other hand; beside her Rosa proudly presses her hands to her heart, then claps",
+  "show": [
+   "university building with columns",
+   "Nika in graduation gown throwing her cap",
+   "rolled diploma with red ribbon",
+   "Rosa proudly clapping"
+  ],
+  "hook": "the graduation cap flying up and the rolled diploma",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on the diploma",
+   "signs with writing"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ],
+  "reply": "Congratulations! That's wonderful!",
+  "reply_show": "Rosa claps proudly with shining eyes",
+  "reply_tr": {
+   "nl": "Gefeliciteerd! Wat geweldig!",
+   "de": "Herzlichen Glückwunsch! Wie wunderbar!",
+   "fr": "Félicitations ! C'est merveilleux !",
+   "es": "¡Enhorabuena! ¡Qué maravilla!",
+   "it": "Congratulazioni! Che bello!",
+   "pt": "Parabéns! Que maravilha!",
+   "tr": "Tebrikler! Harika!",
+   "pl": "Gratulacje! To wspaniale!",
+   "uk": "Вітаю! Це чудово!",
+   "ar": "مبروك! هذا رائع!",
+   "fa": "تبریک! عالیه!",
+   "hi": "बधाई हो! बहुत बढ़िया!",
+   "zh": "恭喜！太棒了！",
+   "ja": "おめでとう！すばらしい！",
+   "ko": "축하해요! 정말 멋져요!"
+  }
  }
 }

@@ -66588,6 +66588,10 @@
    "total": 9,
    "note": "Omid with picture menu and raised finger, Adam with notepad; small motion marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Eva is pointing towards a waiter. A waiter is listening. Eva is the one saying \"I'll have a look at the menu first\" to a waiter.",
   "cast": [
    "omid",
@@ -66595,11 +66599,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2608,
@@ -67206,6 +67206,10 @@
    "total": 8,
    "note": "Mia in bed with tissues, Leila hand on forehead with soup; sickness signs mild"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Adam is smiling. A doctor is listening. Adam is the one saying \"I feel a bit better than yesterday\" to a doctor.",
   "cast": [
    "mia",
@@ -67213,11 +67217,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2631,
@@ -67389,6 +67389,10 @@
    "total": 10,
    "note": "Yusuf holds blank letter far away squinting, glasses on forehead, Rosa picks up phone"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Ryan is talking. A doctor is listening. Ryan is the one saying \"I need to get my eyes tested\" to a doctor.",
   "cast": [
    "yusuf",
@@ -67396,11 +67400,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2638,
@@ -68289,6 +68289,10 @@
    "total": 9,
    "note": "frosty window, Leila in scarf at radiator, kids under blanket, Sam shivering; shiver marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Tony is listening. Zara is the one saying \"The landlord still hasn't fixed the heating\" to Tony.",
   "cast": [
    "leila",
@@ -68298,11 +68302,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2673,
@@ -69103,6 +69103,10 @@
    "total": 9,
    "note": "Nika on picnic blanket pats empty spot, Adam with drink steps on; small motion marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Nika looks thoughtful and unsure and is with a hand on the chin. Timo is listening. Nika is the one saying \"I was wondering if you'd like to join us\" to Timo.",
   "cast": [
    "nika",
@@ -69110,11 +69114,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2708,
@@ -69438,6 +69438,10 @@
    "total": 8,
    "note": "three at cafe table, Adam and Omid hold cards, Zara with card machine; three fingers unclear, small contactless marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Tony is smiling. Adam looks thoughtful and unsure. Tony is the one saying \"Could you split the bill three ways?\" to Adam. A table and a receipt clearly visible.",
   "cast": [
    "nika",
@@ -69447,11 +69451,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2721,
@@ -69522,6 +69522,10 @@
    "total": 10,
    "note": "Leila slides blue notes under glass, Adam counts green notes, suitcase, airport window"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Nora is holding some money.",
   "cast": [
    "leila",
@@ -69529,11 +69533,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2724,
@@ -70005,17 +70005,17 @@
    "total": 10,
    "note": "Sam shocked at brick-wall ATM with empty wallet, hand on machine"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Sam is smiling and is holding a card. Nora is listening. Sam is the one saying \"The machine swallowed my card\" to Nora.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2745,
@@ -71140,15 +71140,16 @@
   "en": "My bag was stolen on the train",
   "character": "zara",
   "file": "c_my_bag_was_stolen_on_the_train.webp",
-  "prompt": "Card illustration for the phrase \"My bag was stolen on the train\". Setting: on a train station platform. Tony is smiling. Eva is listening. Tony is the one saying \"My bag was stolen on the train\" to Eva. A bag clearly visible. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"My bag was stolen on the train\". What a learner must understand from the picture alone: on a train a young woman discovers that her bag has been taken from the luggage rack. The moment: Inside a train carriage: Nika stands in the aisle staring up at the empty luggage rack above her seat with both hands on her cheeks in shock; through the open sliding door at the end of the carriage a hooded figure is just slipping away with her bright yellow bag. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: train carriage with an empty luggage rack, Nika in shock, hands on her cheeks, hooded figure slipping away with a bright yellow bag through the end door. The detail that makes it stick: the empty rack and the yellow bag disappearing through the door. Do not show: text, numbers, signs with writing, weapons, violence. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Tony is smiling. Eva is listening. Tony is the one saying \"My bag was stolen on the train\" to Eva. A bag clearly visible.",
   "cast": [
-   "tony",
-   "eva"
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2795,
@@ -72332,15 +72333,17 @@
   "en": "She's just finished her degree",
   "character": "yusuf",
   "file": "c_shes_just_finished_her_degree.webp",
-  "prompt": "Card illustration for the sentence \"She's just finished her degree\": a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"She's just finished her degree\". What a learner must understand from the picture alone: a grandmother proudly tells someone that the young woman has just graduated from university. The moment: Outside a university building on graduation day: Nika in a dark blue graduation gown and square cap throws her cap into the air with a huge grin, a rolled diploma with a red ribbon in her other hand; beside her Rosa proudly presses her hands to her heart, then claps. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: university building with columns, Nika in graduation gown throwing her cap, rolled diploma with red ribbon, Rosa proudly clapping. The detail that makes it stick: the graduation cap flying up and the rolled diploma. Two people talk: the first person says \"She's just finished her degree\" and the second person answers \"Congratulations! That's wonderful!\". Show the answer through action and objects, never as words: Rosa claps proudly with shining eyes. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, writing on the diploma, signs with writing. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Tony is smiling. Leila is listening. Tony is the one saying \"She's just finished her degree\" to Leila.",
   "cast": [
-   "tony",
-   "leila"
+   "nika",
+   "rosa"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2846,
@@ -73155,15 +73158,17 @@
   "en": "Could you possibly move your car a little?",
   "character": "nika",
   "file": "c_could_you_possibly_move_your_car_a_little.webp",
-  "prompt": "Card illustration for the phrase \"Could you possibly move your car a little?\". Setting: on a city street. Kim is talking. Luca looks thoughtful and unsure. Kim is the one saying \"Could you possibly move your car a little?\" to Luca. A car clearly visible. Kim is a 60-year-old polite Korean man with neat grey hair and a beige cardigan. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could you possibly move your car a little?\". What a learner must understand from the picture alone: a neighbour politely asks a man to move his car because it is blocking the driveway. The moment: On a residential street: Omid stands at his garage door with his own car behind him, unable to drive out because Sam's blue car is parked across the end of the driveway; Omid gestures politely toward the blocking car; Sam hurries out of his front door holding up his car keys with an embarrassed grin. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: driveway with Omid's car behind, blue car parked across the end of the driveway, Omid gesturing politely at the blocking car, Sam hurrying out holding up his keys, embarrassed. The detail that makes it stick: the blue car parked right across the driveway. Two people talk: the first person says \"Could you possibly move your car a little?\" and the second person answers \"Oh, sorry! Of course.\". Show the answer through action and objects, never as words: Sam hurries out holding up his car keys with an embarrassed grin. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, licence plates with numbers, signs with writing. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a city street. Kim is talking. Luca looks thoughtful and unsure. Kim is the one saying \"Could you possibly move your car a little?\" to Luca. A car clearly visible.",
   "cast": [
-   "kim",
-   "luca"
+   "omid",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2881,
@@ -73992,15 +73997,17 @@
   "en": "Do you gift-wrap?",
   "character": "luca",
   "file": "c_do_you_giftwrap.webp",
-  "prompt": "Card illustration for the phrase \"Do you gift-wrap?\". Setting: in a small grocery shop. Sam is smiling and is holding a gift. Rosa looks thoughtful and unsure. Sam is the one saying \"Do you gift-wrap?\" to Rosa. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Do you gift-wrap?\". What a learner must understand from the picture alone: in a toy shop a customer asks whether the shop can wrap the present, and the assistant shows wrapping paper. The moment: At a toy shop counter: Leila sets a brown teddy bear on the counter and points at it with a questioning smile; Adam, the shop assistant, holds up two rolls of wrapping paper, one with stars and one with stripes, plus a red ribbon. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: toy shop counter with a teddy bear, Leila pointing at the teddy bear, Adam holding up two rolls of wrapping paper and a red ribbon. The detail that makes it stick: the two rolls of wrapping paper held up next to the teddy. Two people talk: the first person says \"Do you gift-wrap?\" and the second person answers \"Yes! Which paper would you like?\". Show the answer through action and objects, never as words: Adam holds up two rolls of wrapping paper to choose from. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, prices, brand logos, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Sam is smiling and is holding a gift. Rosa looks thoughtful and unsure. Sam is the one saying \"Do you gift-wrap?\" to Rosa.",
   "cast": [
-   "sam",
-   "rosa"
+   "leila",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2917,
