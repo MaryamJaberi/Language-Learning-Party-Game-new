@@ -1,17 +1,30 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { Volume2 } from 'lucide-react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Volume2, Check, Sparkles, Shuffle, Layers } from 'lucide-react';
 import { loadManifest, lineText, type DialogueLine } from './CardImage';
 import CardScene from './CardScene';
 import { ResilientImg } from '../src/visual/ArtImage';
-import { fetchContentJSON, getContentBaseUrl } from '../contentStore';
+import { fetchContentJSON, resolveCardImageUrl } from '../contentStore';
 import { topicCategory, TOPIC_ORDER } from '../src/visual/topicCategories';
 import { tUI } from '../ui';
 import { tx, txt, uiDigits } from '../i18n/runtime';
 import { sound } from '../soundManager';
+import {
+  enrollDictionaryItemInLeitner,
+  getMasteryMap,
+  isTrueSentenceText,
+  normalizeSentenceKey,
+  orderDictionaryItems,
+  recordDictionaryShown,
+  setItemMastery,
+  type MasteryMap,
+} from '../src/services/dictionaryMasteryService';
 
 /**
- * بخش «جمله‌ها» در دیکشنری تصویری: کارت‌های جمله، عبارت و پرسش که تصویر دارند، در همان دسته‌های موضوعی بازی.
- * کارت‌هایی که یک گفت‌وگو را می‌سازند یک تصویر مشترک دارند؛ اینجا زیر همان یک تصویر، همه با هم می‌آیند.
+ * بخش «جمله‌ها» و «گفت‌وگوها» در دیکشنری تصویری:
+ * - واژه‌های تک‌کلمه‌ای (مثل basketbal، glas، fornuis) از تب جمله‌ها فیلتر می‌شوند.
+ * - جمله‌های تکراری/هم‌معنا (مثل om zeven uur / om 7 uur) خودکار یکی می‌شوند.
+ * - پخش صدای یکی‌درمیان: بار اول عادی (1.0)، بار دوم آهسته (0.68).
+ * - نشانه‌گذاری «بلدم ✓»، «جدید ★» و «+ لایتنر» + ترتیب تازه در هر بازدید.
  */
 type Meta = { conceptId: string; topic?: string; excluded?: boolean };
 type Deck = Record<string, { text: string }>;
@@ -49,14 +62,18 @@ export function groupPictures(
 interface Props { target: string; native: string; isRTL: boolean; language: string; kind?: 'sentences' | 'dialogues' }
 
 /**
- * kind="sentences": تصویرهای یک‌جمله‌ای. kind="dialogues": کارت‌های گفت‌وگو، با خط‌های گفت‌وگو و گوینده‌ها.
- * هر دو در همان دسته‌های موضوعی بازی.
+ * kind="sentences": تصویرهای یک‌جمله‌ای (بدون تک‌کلمه‌ها و بدون تکراری‌ها).
+ * kind="dialogues": کارت‌های گفت‌وگو، با خط‌های گفت‌وگو و گوینده‌ها.
  */
 export default function SentencePictures({ target, native, isRTL, language, kind = 'sentences' }: Props) {
   const [pictures, setPictures] = useState<Picture[] | null>(null);
   const [decks, setDecks] = useState<Record<string, Deck>>({});
   const [cat, setCat] = useState<string | null>(null);
   const [failedFiles, setFailedFiles] = useState<Record<string, boolean>>({});
+  const [mastery, setMastery] = useState<MasteryMap>(() => getMasteryMap());
+  const [shuffleNonce, setShuffleNonce] = useState(0);
+  const [lastSpeedByKey, setLastSpeedByKey] = useState<Record<string, 'normal' | 'slow'>>({});
+  const slowNextRef = useRef<Record<string, boolean>>({});
 
   useEffect(() => {
     let alive = true;
@@ -85,118 +102,322 @@ export default function SentencePictures({ target, native, isRTL, language, kind
 
   const tDeck = decks[target];
   const nDeck = decks[native];
-  // فقط تصویرهایی که دست‌کم یک جملهٔ آن به زبانِ یادگیری ترجمه دارد
-  const visible = useMemo(
-    () => (pictures || []).filter((p) => {
-      if (!tDeck) return false;
+
+  // Filter out single words from Sentences tab and deduplicate semantically identical sentences
+  const visible = useMemo(() => {
+    if (!pictures || !tDeck) return [];
+    const seenTargetKeys = new Set<string>();
+    const seenNativeKeys = new Set<string>();
+    const out: Picture[] = [];
+
+    for (const p of pictures) {
       if (kind === 'dialogues') {
-        return !!p.dialogue && p.dialogue.length > 1 && p.dialogue.every((l) => lineText(l, target));
+        if (!p.dialogue || p.dialogue.length <= 1 || !p.dialogue.every((l) => lineText(l, target))) continue;
+        const dlgKey = p.dialogue.map((l) => normalizeSentenceKey(lineText(l, target))).join('|');
+        if (dlgKey && seenTargetKeys.has(dlgKey)) continue;
+        if (dlgKey) seenTargetKeys.add(dlgKey);
+        out.push(p);
+        continue;
       }
-      return !p.dialogue && p.cards.some((c) => tDeck[c]?.text);
-    }),
-    [pictures, tDeck, kind, target],
-  );
+
+      if (p.dialogue) continue;
+      // Keep only cards in this picture that are true multi-word sentences in the target language
+      const sentenceCards = p.cards.filter((c) => isTrueSentenceText(tDeck[c]?.text));
+      if (sentenceCards.length === 0) continue;
+
+      const primaryCid = sentenceCards[0];
+      const normTarget = normalizeSentenceKey(tDeck[primaryCid]?.text);
+      const normNative = normalizeSentenceKey(nDeck?.[primaryCid]?.text);
+      if (normTarget && seenTargetKeys.has(normTarget)) continue;
+      if (normNative && normNative.length > 6 && seenNativeKeys.has(normNative)) continue;
+
+      if (normTarget) seenTargetKeys.add(normTarget);
+      if (normNative && normNative.length > 6) seenNativeKeys.add(normNative);
+      out.push({ ...p, cards: sentenceCards });
+    }
+    return out;
+  }, [pictures, tDeck, nDeck, kind, target]);
+
   const counts = useMemo(() => {
     const out: Record<string, number> = {};
     for (const p of visible) out[p.cat] = (out[p.cat] || 0) + 1;
     return out;
   }, [visible]);
+
   const cats = TOPIC_ORDER.filter((c) => counts[c]);
   const active = cat && counts[cat] ? cat : cats[0];
   const labels: Record<string, string> = tUI(language)?.categories || {};
+
+  const orderedActive = useMemo(() => {
+    if (!active) return [];
+    const inCat = visible.filter((p) => p.cat === active);
+    return orderDictionaryItems<Picture>(
+      inCat,
+      (p) => p.cards[0] || p.file,
+      (p) => (p.dialogue ? p.dialogue.map((l) => lineText(l, target) || '').join(' ') : (tDeck?.[p.cards[0]]?.text || ''))
+    );
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [visible, active, target, shuffleNonce]);
+
+  useEffect(() => {
+    if (orderedActive.length === 0) return;
+    recordDictionaryShown(orderedActive.slice(0, 6).map((p) => p.cards[0] || p.file));
+  }, [orderedActive]);
+
+  const speakAlternating = (audioKey: string, text: string) => {
+    const playSlow = Boolean(slowNextRef.current[audioKey]);
+    slowNextRef.current[audioKey] = !playSlow;
+    setLastSpeedByKey((prev) => ({ ...prev, [audioKey]: playSlow ? 'slow' : 'normal' }));
+    sound.speak(text, target, { force: true, rate: playSlow ? 0.68 : 1.0 });
+  };
+
+  const toggleMastery = (key: string, text: string, status: 'known' | 'new') => {
+    sound.playClick();
+    const next = mastery[key]?.status === status ? null : status;
+    setMastery(setItemMastery(key, next, { text }));
+  };
+
+  const addSentenceToLeitner = (key: string, targetText: string, translation: string, catCode: string) => {
+    sound.playSuccess();
+    enrollDictionaryItemInLeitner({
+      key,
+      conceptId: key,
+      targetText,
+      translation,
+      targetLanguage: target,
+      nativeLanguage: native,
+      category: catCode,
+    });
+    setMastery(getMasteryMap());
+  };
 
   if (!pictures || !tDeck) {
     return <p className="text-xs text-[var(--mute)] text-center py-6">{tx(isRTL, 'در حال بارگذاری…', 'Loading…')}</p>;
   }
   if (cats.length === 0) {
-    return <p className="text-xs text-[var(--mute)] text-center py-6">{kind === 'dialogues'
+    return (
+      <p className="text-xs text-[var(--mute)] text-center py-6">
+        {kind === 'dialogues'
           ? tx(isRTL, 'هنوز برای این زبان گفت‌وگوی تصویری نداریم.', 'No picture dialogues for this language yet.')
-          : tx(isRTL, 'هنوز برای این زبان جمله‌ای با تصویر نداریم.', 'No picture sentences for this language yet.')}</p>;
+          : tx(isRTL, 'هنوز برای این زبان جمله‌ای با تصویر نداریم.', 'No picture sentences for this language yet.')}
+      </p>
+    );
   }
 
   return (
     <div className="space-y-3" data-testid="sentence-pictures">
-      <div className="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1" role="tablist">
-        {cats.map((c) => (
-          <button
-            key={c}
-            type="button"
-            role="tab"
-            aria-selected={c === active}
-            onClick={() => { sound.playClick(); setCat(c); }}
-            className={`shrink-0 min-h-[36px] px-3 rounded-xl border text-xs font-black cursor-pointer transition-colors ${
-              c === active ? 'bg-[var(--lapis)] border-[var(--lapis)] text-white' : 'bg-[var(--panel)] border-[var(--line)] text-[var(--ink)]'
-            }`}
-          >
-            {labels[c] || c.replace('CAT_', '')} <span className="opacity-70">{uiDigits(isRTL, counts[c])}</span>
-          </button>
-        ))}
+      <div className="flex items-center gap-2">
+        <div className="flex flex-1 gap-1.5 overflow-x-auto pb-1 -mx-1 px-1" role="tablist">
+          {cats.map((c) => (
+            <button
+              key={c}
+              type="button"
+              role="tab"
+              aria-selected={c === active}
+              onClick={() => {
+                sound.playClick();
+                setCat(c);
+                setShuffleNonce((n) => n + 1);
+              }}
+              className={`shrink-0 min-h-[36px] px-3 rounded-xl border text-xs font-black cursor-pointer transition-colors ${
+                c === active ? 'bg-[var(--lapis)] border-[var(--lapis)] text-white' : 'bg-[var(--panel)] border-[var(--line)] text-[var(--ink)]'
+              }`}
+            >
+              {labels[c] || c.replace('CAT_', '')} <span className="opacity-70">{uiDigits(isRTL, counts[c])}</span>
+            </button>
+          ))}
+        </div>
+
+        <button
+          type="button"
+          data-testid="sentence-shuffle-btn"
+          onClick={() => {
+            sound.playClick();
+            setShuffleNonce((n) => n + 1);
+          }}
+          className="shrink-0 min-h-[36px] px-3 rounded-xl border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-xs font-black text-[var(--ink)] flex items-center gap-1.5 cursor-pointer active:scale-95 transition-all"
+        >
+          <Shuffle size={14} className="text-[var(--lapis)]" />
+          <span>{tx(isRTL, 'ترتیب تازه', 'Shuffle')}</span>
+        </button>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" role="list" aria-label={txt(isRTL, '{0} تصویر', '{0} pictures', [counts[active!] || 0])}>
-        {visible.filter((p) => p.cat === active).map((p) => (
-          <div key={p.file} role="listitem" className="rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-1.5" data-testid={`sentence-pic-${p.cards[0]}`}>
-            {failedFiles[p.file] ? (
-              <CardScene sceneKey={p.cards[0]} className="w-full" />
-            ) : (
-              <div className="w-full overflow-hidden rounded-xl bg-[var(--bg)]" style={{ aspectRatio: p.ratio }}>
-                <ResilientImg
-                  src={getContentBaseUrl() + 'data/card-images/' + p.file}
-                  alt=""
-                  loading="eager"
-                  decoding="async"
-                  onFail={() => setFailedFiles((prev) => ({ ...prev, [p.file]: true }))}
-                  className="block w-full h-full object-cover"
-                />
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3" role="list" aria-label={txt(isRTL, '{0} تصویر', '{0} pictures', [counts[active!] || 0])}>
+        {orderedActive.map((p) => {
+          const primaryCid = p.cards[0] || p.file;
+          const primaryTargetText = p.dialogue
+            ? p.dialogue.map((l) => lineText(l, target) || '').filter(Boolean).join(' ')
+            : (tDeck[primaryCid]?.text || '');
+          const primaryNativeText = p.dialogue
+            ? p.dialogue.map((l) => lineText(l, native) || '').filter(Boolean).join(' ')
+            : (nDeck?.[primaryCid]?.text || '');
+          const rec = mastery[primaryCid];
+          const isKnown = rec?.status === 'known';
+          const isNew = rec?.status === 'new';
+          const inLeitner = Boolean(rec?.addedToLeitner);
+
+          return (
+            <div
+              key={p.file}
+              role="listitem"
+              data-testid={`sentence-pic-${primaryCid}`}
+              className={`rounded-2xl border p-2 flex flex-col justify-between transition-all ${
+                isKnown
+                  ? 'border-emerald-400/60 bg-emerald-500/[0.04]'
+                  : isNew
+                    ? 'border-amber-400/70 bg-amber-500/[0.05]'
+                    : 'border-[var(--line)] bg-[var(--panel)]'
+              }`}
+            >
+              <div>
+                {failedFiles[p.file] ? (
+                  <CardScene sceneKey={primaryCid} className="w-full" />
+                ) : (
+                  <div
+                    onClick={() => primaryTargetText && speakAlternating(primaryCid, primaryTargetText)}
+                    className="w-full overflow-hidden rounded-xl bg-[var(--bg)] cursor-pointer active:scale-[0.99] transition-transform"
+                    style={{ aspectRatio: p.ratio }}
+                  >
+                    <ResilientImg
+                      src={resolveCardImageUrl(p.file)}
+                      alt=""
+                      loading="eager"
+                      decoding="async"
+                      onFail={() => setFailedFiles((prev) => ({ ...prev, [p.file]: true }))}
+                      className="block w-full h-full object-cover"
+                    />
+                  </div>
+                )}
+
+                {kind === 'dialogues' && p.dialogue ? (
+                  <div className="mt-2 space-y-1">
+                    {p.dialogue.map((l, i) => {
+                      const text = lineText(l, target)!;
+                      const tr = lineText(l, native);
+                      const lineKey = `${p.file}_line_${i}`;
+                      const lineSpeed = lastSpeedByKey[lineKey];
+                      return (
+                        <div key={i} className="flex items-start justify-between gap-2 rounded-xl px-2 py-1 hover:bg-[var(--bg)]">
+                          <div className="min-w-0 flex-1 text-start">
+                            <span className="block text-sm leading-snug" dir="auto" lang={target}>
+                              <span className="font-black text-[var(--lapis)]">{speakerName(l.by)}: </span>
+                              <span className="font-bold">{text}</span>
+                            </span>
+                            {tr && tr !== text && (
+                              <span className="block text-[11px] text-[var(--mute)] font-medium leading-snug" dir="auto" lang={native}>
+                                {tr}
+                              </span>
+                            )}
+                          </div>
+                          <button
+                            type="button"
+                            onClick={() => speakAlternating(lineKey, text)}
+                            aria-label={tx(isRTL, 'پخش صدا (عادی / آهسته)', 'Play audio (normal / slow)')}
+                            className={`shrink-0 min-w-[34px] min-h-[34px] px-1.5 rounded-lg border flex flex-col items-center justify-center cursor-pointer active:scale-95 ${
+                              lineSpeed === 'slow'
+                                ? 'bg-[var(--turq-soft)] border-[var(--turq)]/50 text-[var(--turq)]'
+                                : 'bg-[var(--lapis-soft)] border-[var(--lapis)]/30 text-[var(--lapis)]'
+                            }`}
+                          >
+                            <Volume2 size={14} />
+                            {lineSpeed === 'slow' && <span className="text-[9px] font-black leading-none mt-0.5">0.7x</span>}
+                          </button>
+                        </div>
+                      );
+                    })}
+                  </div>
+                ) : (
+                  <div className="mt-2 space-y-1">
+                    {p.cards
+                      .filter((c) => tDeck[c]?.text)
+                      .map((c) => {
+                        const speed = lastSpeedByKey[c];
+                        return (
+                          <div key={c} className="flex items-start justify-between gap-2 rounded-xl px-2 py-1">
+                            <div className="min-w-0 flex-1 text-start">
+                              <span className="block text-sm font-black leading-snug" dir="auto" lang={target}>
+                                {tDeck[c].text}
+                              </span>
+                              {nDeck?.[c]?.text && (
+                                <span className="block text-[11px] text-[var(--mute)] font-medium leading-snug" dir="auto" lang={native}>
+                                  {nDeck[c].text}
+                                </span>
+                              )}
+                            </div>
+                            <button
+                              type="button"
+                              data-testid={`sentence-play-${c}`}
+                              onClick={() => speakAlternating(c, tDeck[c].text)}
+                              aria-label={tx(isRTL, 'پخش تلفظ (عادی / آهسته)', 'Play audio (normal / slow)')}
+                              title={tx(isRTL, 'بار اول عادی، بار دوم آهسته (0.7x)', 'Alternates normal and slow (0.7x)')}
+                              className={`shrink-0 min-w-[36px] min-h-[36px] px-2 rounded-xl border flex flex-col items-center justify-center cursor-pointer active:scale-95 transition-all ${
+                                speed === 'slow'
+                                  ? 'bg-[var(--turq-soft)] border-[var(--turq)]/50 text-[var(--turq)]'
+                                  : 'bg-[var(--lapis-soft)] border-[var(--lapis)]/30 text-[var(--lapis)]'
+                              }`}
+                            >
+                              <Volume2 size={15} />
+                              {speed === 'slow' && <span className="text-[9px] font-black leading-none mt-0.5">0.7x</span>}
+                            </button>
+                          </div>
+                        );
+                      })}
+                  </div>
+                )}
               </div>
-            )}
-            {kind === 'dialogues' && p.dialogue ? (
-              <div className="mt-1 space-y-0.5">
-                {p.dialogue.map((l, i) => {
-                  const text = lineText(l, target)!;
-                  const tr = lineText(l, native);
-                  return (
-                    <button
-                      key={i}
-                      type="button"
-                      onClick={() => sound.speak(text, target, { force: true })}
-                      className="group w-full rounded-xl px-2 py-1 text-start cursor-pointer hover:bg-[var(--bg)]"
-                    >
-                      <span className="block text-sm leading-snug" dir="auto" lang={target}>
-                        <span className="font-black text-[var(--lapis)]">{speakerName(l.by)}: </span>
-                        <span className="font-bold">{text}</span>
-                      </span>
-                      {tr && tr !== text && (
-                        <span className="block text-[11px] text-[var(--mute)] font-medium leading-snug" dir="auto" lang={native}>{tr}</span>
-                      )}
-                    </button>
-                  );
-                })}
-              </div>
-            ) : (
-            <div className="mt-1 space-y-1">
-              {p.cards.filter((c) => tDeck[c]?.text).map((c) => (
+
+              {/* Inline Mastery & Leitner Controls */}
+              <div className="mt-2 pt-1.5 border-t border-[var(--line)]/70 flex items-center gap-1.5">
                 <button
-                  key={c}
                   type="button"
-                  onClick={() => sound.speak(tDeck[c].text, target, { force: true })}
-                  className="group w-full rounded-xl px-2 py-1 text-start cursor-pointer hover:bg-[var(--bg)]"
+                  data-testid={`sentence-known-${primaryCid}`}
+                  aria-pressed={isKnown}
+                  onClick={() => toggleMastery(primaryCid, primaryTargetText, 'known')}
+                  className={`flex-1 min-h-[30px] px-2 rounded-lg border text-[11px] font-black flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all ${
+                    isKnown
+                      ? 'bg-emerald-600 border-emerald-600 text-white'
+                      : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-emerald-700'
+                  }`}
                 >
-                  <span className="flex items-start gap-1.5">
-                    <Volume2 size={13} className="mt-1 shrink-0 text-[var(--mute)] opacity-60 group-hover:opacity-100" aria-hidden="true" />
-                    <span className="min-w-0">
-                      <span className="block text-sm font-black leading-snug" dir="auto" lang={target}>{tDeck[c].text}</span>
-                      {nDeck?.[c]?.text && (
-                        <span className="block text-[11px] text-[var(--mute)] font-medium leading-snug" dir="auto" lang={native}>{nDeck[c].text}</span>
-                      )}
-                    </span>
-                  </span>
+                  <Check size={12} />
+                  <span>{tx(isRTL, 'بلدم', 'Known')}</span>
                 </button>
-              ))}
+
+                <button
+                  type="button"
+                  data-testid={`sentence-new-${primaryCid}`}
+                  aria-pressed={isNew}
+                  onClick={() => toggleMastery(primaryCid, primaryTargetText, 'new')}
+                  className={`flex-1 min-h-[30px] px-2 rounded-lg border text-[11px] font-black flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all ${
+                    isNew
+                      ? 'bg-amber-500 border-amber-500 text-white'
+                      : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-amber-700'
+                  }`}
+                >
+                  <Sparkles size={12} />
+                  <span>{tx(isRTL, 'جدید', 'New')}</span>
+                </button>
+
+                {isNew && (
+                  <button
+                    type="button"
+                    data-testid={`sentence-leitner-${primaryCid}`}
+                    disabled={inLeitner}
+                    onClick={() => addSentenceToLeitner(primaryCid, primaryTargetText, primaryNativeText, p.cat)}
+                    className={`min-h-[30px] px-2.5 rounded-lg border text-[11px] font-black flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all ${
+                      inLeitner
+                        ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-700 dark:text-emerald-300 cursor-default'
+                        : 'bg-[var(--lapis-soft)] border-[var(--lapis)]/40 text-[var(--lapis)]'
+                    }`}
+                  >
+                    <Layers size={12} />
+                    <span>{inLeitner ? tx(isRTL, 'در لایتنر ✓', 'In Leitner ✓') : tx(isRTL, '+ لایتنر', '+ Leitner')}</span>
+                  </button>
+                )}
+              </div>
             </div>
-            )}
-          </div>
-        ))}
+          );
+        })}
       </div>
     </div>
   );

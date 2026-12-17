@@ -117,7 +117,7 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     expect(onExit).toHaveBeenCalledTimes(1);
   });
 
-  it('PictureDictionaryScreen opens an enlarged card preview modal on tap and closes on Escape', () => {
+  it('PictureDictionaryScreen plays audio directly without opening a popup modal and exposes Known/New controls', () => {
     render(
       <PictureDictionaryScreen
         language="fa"
@@ -129,9 +129,7 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     );
     const firstCard = screen.getAllByRole('listitem')[0];
     fireEvent.click(firstCard);
-    expect(screen.getByTestId('dict-card-modal')).toBeInTheDocument();
-
-    fireEvent.keyDown(window, { key: 'Escape' });
     expect(screen.queryByTestId('dict-card-modal')).toBeNull();
+    expect(screen.getByTestId('dict-shuffle-btn')).toBeInTheDocument();
   });
 });

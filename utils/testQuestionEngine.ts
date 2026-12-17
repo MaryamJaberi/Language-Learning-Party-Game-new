@@ -2,24 +2,22 @@ import { LanguageCard, Language } from '../types';
 import { UNIVERSAL_CONCEPTS } from '../multiLangDictionary';
 import { CURATED_LANGUAGE_CARDS } from '../cardsData';
 
-
-
 /**
- * Intelligent Test Design Skill Engine
+ * Psychometric Test & Distractor Design Engine
  * ----------------------------------------------------
- * Designs pedagogically rigorous, structurally parallel, and challenging
- * multiple-choice options for language reflex duels and tests.
- * 
- * Rules:
- * 1. Parallel Grammar: Questions match Questions, Sentences match Sentences,
- *    Phrases match Phrases, single Words match single Words.
- * 2. Parallel Length & Shape: No single option stands out merely by word count.
- * 3. Semantic Plausibility: Distractors come from the same or adjacent topic domain
- *    (e.g., ordering food, asking directions, schedule/time, greetings).
- * 4. Foil Synthesis: If dataset is sparse, synthesizes grammatically valid foils.
+ * Designs pedagogically rigorous, structurally parallel, and genuinely tricky
+ * multiple-choice distractors across all CEFR levels (Pre-A1/A0 through C2).
+ *
+ * Principles (Cambridge / NT2 / Goethe / ACTFL item-writing standards):
+ * 1. Surface & Grammatical Parity: Questions match questions, statements match statements,
+ *    neutral phrases never mix with exclamation idioms (e.g. no "Helaas pindakaas!" next to "Centraal Station").
+ * 2. Minimal-Pair Psychometric Traps: Generates 1–2 grammatically valid, unambiguously-wrong
+ *    near-miss traps via semantic-sibling, antonym, question-word, time/number, or modal swaps.
+ * 3. High-Confusion Domain Scoring: Rewards same-topic domain, shared lexical roots,
+ *    same opening frame, and orthographic bigram similarity; penalizes unrelated topics.
+ * 4. Strict Safety Guards: Never offers synonyms, substrings, or above-horizon CEFR vocabulary.
  */
 
-// Heuristic to detect if a text is a full question
 export function isQuestionText(text: string): boolean {
   if (!text) return false;
   const t = text.trim();
@@ -27,19 +25,251 @@ export function isQuestionText(text: string): boolean {
   return /^(wat|waar|hoe|wanneer|wie|welke|waarom|is|kan|mag|heeft|ben|what|where|how|when|who|which|why|is|can|may|do|does|did|que|donde|como|cuand|por que|pourquoi|ou|quand|comment|est-ce|wo|warum|wann|wie|ist|kann|darf|können|کجا|چه|کی|چگونه|چرا|آیا|nerede|ne|nasıl|ne zaman|kim|neden|اين|ماذا|كيف|متى|هل)\b/i.test(t);
 }
 
-// Normalize text for comparison
 function cleanText(t: string): string {
-  return t.trim().toLowerCase().replace(/[.,!?;:]/g, '');
+  return t.trim().toLowerCase().replace(/[.,!?;:؟،«»"'()[\]¡¿…]+/g, '').replace(/\s+/g, ' ').trim();
 }
 
 const CEFR_LEVEL_ORDER = [
-  'Pre-A1', 'A0', 'A0+', 'A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C1+', 'C2'
+  'Pre-A1', 'A0', 'A0+', 'A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C1+', 'C2',
 ];
+
+function bigramSet(s: string): Set<string> {
+  const clean = cleanText(s);
+  const out = new Set<string>();
+  for (let i = 0; i < clean.length - 1; i++) {
+    out.add(clean.slice(i, i + 2));
+  }
+  return out;
+}
+
+/** Orthographic / phonetic similarity in [0, 1] using character bigrams (Dice coefficient). */
+function bigramSimilarity(a: string, b: string): number {
+  const sa = bigramSet(a);
+  const sb = bigramSet(b);
+  if (sa.size === 0 || sb.size === 0) return 0;
+  let overlap = 0;
+  for (const bg of sa) if (sb.has(bg)) overlap++;
+  return (2 * overlap) / (sa.size + sb.size);
+}
+
+/** Preserves initial capitalization of the original token when substituting a foil token. */
+function matchCase(original: string, replacement: string): string {
+  if (!original || !replacement) return replacement;
+  if (original === original.toUpperCase() && original !== original.toLowerCase()) {
+    return replacement.toUpperCase();
+  }
+  if (original[0] === original[0].toUpperCase() && original[0] !== original[0].toLowerCase()) {
+    return replacement[0].toUpperCase() + replacement.slice(1);
+  }
+  return replacement;
+}
+
+/**
+ * Curated minimal-pair swap groups per language.
+ * Every sibling inside a group is grammatically interchangeable in the same slot
+ * while clearly changing the meaning (never synonyms!).
+ */
+const SEMANTIC_SWAP_GROUPS: Record<string, string[][]> = {
+  nl: [
+    // Places & Transport (fixes "Centraal Station" -> "Regionaal Station", "Centraal Plein", "Busstation"!)
+    ['centraal', 'regionaal', 'lokaal', 'noordelijk', 'zuidelijk'],
+    ['station', 'plein', 'vliegveld', 'busstation', 'haven'],
+    ['trein', 'bus', 'tram', 'metro', 'vliegtuig'],
+    ['treinstation', 'busstation', 'vliegveld', 'parkeerplaats'],
+    ['luchthaven', 'treinstation', 'bushalte', 'haven'],
+    ['halte', 'ingang', 'uitgang', 'perron'],
+    ['ingang', 'uitgang', 'balie', 'kassa'],
+    ['links', 'rechts', 'rechtdoor'],
+    ['binnen', 'buiten', 'boven', 'beneden'],
+    ['hier', 'daar', 'ergens', 'overal'],
+    // Time & Frequency
+    ['vandaag', 'morgen', 'gisteren', 'vanavond'],
+    ['ochtend', 'middag', 'avond', 'nacht'],
+    ['vroeg', 'laat', 'op tijd'],
+    ['altijd', 'nooit', 'soms', 'zelden'],
+    ['nu', 'straks', 'later', 'eerder'],
+    ['uur', 'minuten', 'seconden'],
+    ['zes', 'zeven', 'acht', 'negen', 'tien'],
+    ['5', '6', '7', '8', '9', '10'],
+    // Modals & Verbs
+    ['wil', 'moet', 'mag', 'kan'],
+    ['wilt', 'moet', 'mag', 'kunt'],
+    ['beginnen', 'eindigen', 'sluiten', 'openen'],
+    ['begint', 'eindigt', 'sluit', 'opent'],
+    ['kopen', 'verkopen', 'huren', 'betalen'],
+    ['eten', 'drinken', 'koken', 'bestellen'],
+    // Food & Drink
+    ['koffie', 'thee', 'water', 'melk', 'sap'],
+    ['ontbijt', 'lunch', 'diner', 'tussendoortje'],
+    ['brood', 'kaas', 'soep', 'salade', 'rijst'],
+    ['warm', 'koud', 'heet', 'fris'],
+    // Adjectives & States
+    ['groot', 'klein', 'lang', 'kort'],
+    ['duur', 'goedkoop', 'gratis'],
+    ['open', 'gesloten', 'dicht'],
+    ['snel', 'langzaam', 'rustig'],
+    ['blij', 'boos', 'verdrietig', 'moe', 'bang'],
+    ['nieuw', 'oud', 'modern', 'klassiek'],
+    // Family & People
+    ['broer', 'zus', 'neef', 'oom'],
+    ['vader', 'moeder', 'opa', 'oma'],
+    ['zoon', 'dochter', 'kleinzoon', 'kleindochter'],
+    ['collega', 'buurman', 'klant', 'docent'],
+    // Question words
+    ['waar', 'wanneer', 'waarom', 'hoe'],
+    ['welke', 'wiens', 'hoeveel'],
+  ],
+  en: [
+    ['central', 'regional', 'local', 'northern', 'southern'],
+    ['station', 'airport', 'square', 'harbor', 'terminal'],
+    ['train', 'bus', 'tram', 'subway', 'flight'],
+    ['entrance', 'exit', 'platform', 'counter'],
+    ['left', 'right', 'straight'],
+    ['inside', 'outside', 'upstairs', 'downstairs'],
+    ['here', 'there', 'nearby', 'abroad'],
+    ['today', 'tomorrow', 'yesterday', 'tonight'],
+    ['morning', 'afternoon', 'evening', 'night'],
+    ['early', 'late', 'delayed'],
+    ['always', 'never', 'rarely', 'sometimes'],
+    ['six', 'seven', 'eight', 'nine', 'ten'],
+    ['5', '6', '7', '8', '9', '10'],
+    ['want', 'need', 'must', 'should'],
+    ['can', 'must', 'should', 'might'],
+    ['open', 'closed', 'packed', 'empty'],
+    ['buy', 'sell', 'rent', 'return'],
+    ['coffee', 'tea', 'water', 'juice', 'milk'],
+    ['breakfast', 'lunch', 'dinner', 'dessert'],
+    ['warm', 'cold', 'hot', 'chilly'],
+    ['big', 'small', 'wide', 'narrow'],
+    ['expensive', 'cheap', 'affordable', 'free'],
+    ['fast', 'slow', 'quiet', 'loud'],
+    ['happy', 'angry', 'worried', 'tired', 'scared'],
+    ['brother', 'sister', 'cousin', 'uncle'],
+    ['father', 'mother', 'grandfather', 'grandmother'],
+    ['where', 'when', 'why', 'how'],
+  ],
+  de: [
+    ['hauptbahnhof', 'busbahnhof', 'flughafen', 'stadtplatz'],
+    ['bahnhof', 'flughafen', 'haltestelle', 'platz'],
+    ['zug', 'bus', 'straßenbahn', 'u-bahn', 'flugzeug'],
+    ['eingang', 'ausgang', 'bahnsteig', 'schalter'],
+    ['links', 'rechts', 'geradeaus'],
+    ['innen', 'außen', 'oben', 'unten'],
+    ['heute', 'morgen', 'gestern', 'heute abend'],
+    ['früh', 'spät', 'pünktlich'],
+    ['immer', 'nie', 'selten', 'manchmal'],
+    ['möchte', 'muss', 'kann', 'darf'],
+    ['kaffee', 'tee', 'wasser', 'milch', 'saft'],
+    ['frühstück', 'mittagessen', 'abendessen'],
+    ['warm', 'kalt', 'heiß', 'kühl'],
+    ['groß', 'klein', 'lang', 'kurz'],
+    ['teuer', 'billig', 'günstig', 'kostenlos'],
+    ['offen', 'geschlossen', 'voll', 'leer'],
+    ['bruder', 'schwester', 'onkel', 'cousin'],
+    ['vater', 'mutter', 'opa', 'oma'],
+    ['wo', 'wann', 'warum', 'wie'],
+  ],
+  fr: [
+    ['gare', 'aéroport', 'station', 'place'],
+    ['train', 'bus', 'métro', 'tramway', 'avion'],
+    ['gauche', 'droite', 'tout droit'],
+    ["aujourd'hui", 'demain', 'hier', 'ce soir'],
+    ['toujours', 'jamais', 'rarement', 'parfois'],
+    ['café', 'thé', 'eau', 'lait', 'jus'],
+    ['chaud', 'froid', 'tiède'],
+    ['grand', 'petit', 'long', 'court'],
+    ['cher', 'bon marché', 'gratuit'],
+    ['ouvert', 'fermé', 'complet'],
+    ['frère', 'sœur', 'oncle', 'cousin'],
+    ['où', 'quand', 'pourquoi', 'comment'],
+  ],
+  es: [
+    ['estación', 'aeropuerto', 'plaza', 'parada'],
+    ['tren', 'autobús', 'metro', 'avión'],
+    ['izquierda', 'derecha', 'todo recto'],
+    ['hoy', 'mañana', 'ayer', 'esta noche'],
+    ['siempre', 'nunca', 'rara vez', 'a veces'],
+    ['café', 'té', 'agua', 'leche', 'jugo'],
+    ['caliente', 'frío', 'tibio'],
+    ['grande', 'pequeño', 'largo', 'corto'],
+    ['caro', 'barato', 'gratis'],
+    ['abierto', 'cerrado', 'lleno'],
+    ['hermano', 'hermana', 'tío', 'primo'],
+    ['dónde', 'cuándo', 'por qué', 'cómo'],
+  ],
+  fa: [
+    ['قطار', 'اتوبوس', 'مترو', 'هواپیما'],
+    ['ایستگاه', 'فرودگاه', 'میدان', 'بندر'],
+    ['مرکزی', 'شمالی', 'جنوبی', 'محلی'],
+    ['چپ', 'راست', 'مستقیم'],
+    ['امروز', 'فردا', 'دیروز', 'امشب'],
+    ['همیشه', 'هرگز', 'گاهی', 'به‌ندرت'],
+    ['زود', 'دیر', 'به‌موقع'],
+    ['قهوه', 'چای', 'آب', 'شیر', 'آب‌میوه'],
+    ['صبحانه', 'ناهار', 'شام'],
+    ['گرم', 'سرد', 'داغ', 'خنک'],
+    ['بزرگ', 'کوچک', 'بلند', 'کوتاه'],
+    ['گران', 'ارزان', 'رایگان'],
+    ['باز', 'بسته', 'شلوغ', 'خلوت'],
+    ['برادر', 'خواهر', 'عمو', 'پسرعمو'],
+    ['کجا', 'کی', 'چرا', 'چطور'],
+  ],
+};
+
+/**
+ * Generates high-confusion, grammatically valid minimal-pair distractors directly
+ * by swapping a single semantic token in the correct answer for a non-synonym sibling.
+ * E.g. "Centraal Station" -> ["Regionaal Station", "Centraal Plein", "Centraal Vliegveld"]
+ */
+export function generatePsychometricTraps(correct: string, lang: Language | string): string[] {
+  const baseLang = String(lang || 'en').split('-')[0];
+  const groups = SEMANTIC_SWAP_GROUPS[baseLang];
+  if (!groups || !correct) return [];
+
+  const trimmed = correct.trim();
+  const cleanCorrect = cleanText(trimmed);
+  const traps: string[] = [];
+  const seen = new Set<string>([cleanCorrect]);
+
+  // Split preserving punctuation/spaces so replacements keep natural formatting
+  const tokens = trimmed.split(/(\s+)/);
+
+  for (let tIdx = 0; tIdx < tokens.length; tIdx++) {
+    const rawTok = tokens[tIdx];
+    if (!rawTok || /^\s+$/.test(rawTok)) continue;
+
+    // Separate leading/trailing punctuation
+    const match = rawTok.match(/^([.,!?;:؟،«»"'()[\]¡¿…]*)(.*?)([.,!?;:؟،«»"'()[\]¡¿…]*)$/);
+    if (!match) continue;
+    const [, lead, core, trail] = match;
+    if (!core) continue;
+    const coreLower = core.toLowerCase();
+
+    for (const group of groups) {
+      if (!group.includes(coreLower)) continue;
+      for (const sibling of group) {
+        if (sibling === coreLower) continue;
+        const replaced = matchCase(core, sibling);
+        const nextTokens = [...tokens];
+        nextTokens[tIdx] = `${lead}${replaced}${trail}`;
+        const candidate = nextTokens.join('').replace(/\s+/g, ' ').trim();
+        const cleanCand = cleanText(candidate);
+        if (!cleanCand || seen.has(cleanCand)) continue;
+        // Preserve question parity
+        if (isQuestionText(trimmed) !== isQuestionText(candidate)) continue;
+        seen.add(cleanCand);
+        traps.push(candidate);
+        if (traps.length >= 4) return traps;
+      }
+    }
+  }
+
+  return traps;
+}
 
 /**
  * Synthesizes plausible near-miss distractors for sentences or phrases
  * when the local bank doesn't have enough matching grammatical frames.
- * Respects topic category (Food, Travel, Work, Social) to prevent comical/irrelevant options.
  */
 function synthesizeParallelFoils(correct: string, lang: Language | string, topic?: string): string[] {
   const isQ = isQuestionText(correct);
@@ -49,235 +279,143 @@ function synthesizeParallelFoils(correct: string, lang: Language | string, topic
   const isFood = topic === 'CAT_FOOD' || topic === 'CAT_RESTAURANT';
   const isTravel = topic === 'CAT_TRAVEL' || topic === 'CAT_TRANSPORT';
   const isWork = topic === 'CAT_WORK';
+  const baseLang = String(lang || 'en').split('-')[0];
 
-  // Dutch (nl) Foil Generation
-  if (lang === 'nl') {
+  if (baseLang === 'nl') {
     if (isQ) {
       if (/hoe laat/i.test(correct)) {
-        synthesized.push('Hoe laat sluit het?');
-        synthesized.push('Hoe laat begint de film?');
-        synthesized.push('Wanneer is het open?');
+        synthesized.push('Hoe laat sluit het?', 'Hoe laat begint de film?', 'Wanneer gaat het open?');
       } else if (/waar is/i.test(correct)) {
-        synthesized.push('Waar is de ingang?');
-        synthesized.push('Waar is de bushalte?');
-        synthesized.push('Hoe kom ik bij het station?');
+        synthesized.push('Waar is de ingang?', 'Waar is de bushalte?', 'Hoe kom ik bij het station?');
       } else if (/mag ik/i.test(correct)) {
-        synthesized.push('Mag ik de menukaart zien?');
-        synthesized.push('Mag ik hier zitten?');
-        synthesized.push('Kan ik met pin betalen?');
-      } else if (/hoeveel kost/i.test(correct) || /wat kost/i.test(correct)) {
-        synthesized.push('Hoeveel kost een kaartje?');
-        synthesized.push('Wat is de totale prijs?');
-        synthesized.push('Is dit met korting?');
+        synthesized.push('Mag ik de menukaart zien?', 'Mag ik hier zitten?', 'Kan ik met pin betalen?');
+      } else if (/hoeveel kost|wat kost/i.test(correct)) {
+        synthesized.push('Hoeveel kost een kaartje?', 'Wat is de totale prijs?', 'Is dit met korting?');
       } else {
-        synthesized.push('Wanneer begint het?');
-        synthesized.push('Kunt u dat herhalen?');
-        synthesized.push('Is dit de juiste richting?');
+        synthesized.push('Wanneer begint het?', 'Kunt u dat herhalen?', 'Is dit de juiste richting?');
       }
     } else if (words.length >= 4) {
       if (isFood) {
-        synthesized.push('Ik wil graag wat bestellen.');
-        synthesized.push('Mag ik een glas water?');
-        synthesized.push('Het eten smaakt erg lekker.');
+        synthesized.push('Ik wil graag wat bestellen.', 'Mag ik een glas water?', 'Het eten smaakt erg lekker.');
       } else if (isTravel) {
-        synthesized.push('Ik zoek het treinstation.');
-        synthesized.push('De bus vertrekt over tien minuten.');
-        synthesized.push('Hoe ver is het lopen?');
+        synthesized.push('Ik zoek het treinstation.', 'De bus vertrekt over tien minuten.', 'Het vliegveld is vrij ver.');
       } else {
-        synthesized.push('Ik ga morgen naar kantoor.');
-        synthesized.push('Het duurt ongeveer een uur.');
-        synthesized.push('We zien elkaar later vandaag.');
+        synthesized.push('Ik ga morgen naar kantoor.', 'Het duurt ongeveer een uur.', 'We zien elkaar later vandaag.');
       }
     } else if (words.length >= 2) {
       if (isFood) {
-        synthesized.push('Een warme maaltijd');
-        synthesized.push('Koud mineraalwater');
-        synthesized.push('Een vers broodje');
+        synthesized.push('Een warme maaltijd', 'Koud mineraalwater', 'Een vers broodje');
       } else if (isTravel) {
-        synthesized.push('Het centraal station');
-        synthesized.push('Een enkele reis');
-        synthesized.push('De volgende halte');
+        synthesized.push('Regionaal busstation', 'Een enkele reis', 'De volgende halte');
       } else if (isWork) {
-        synthesized.push('Een belangrijk verslag');
-        synthesized.push('De wekelijkse vergadering');
-        synthesized.push('Een nieuw project');
+        synthesized.push('Een belangrijk verslag', 'De wekelijkse vergadering', 'Een nieuw project');
       } else {
-        synthesized.push('Tot morgenochtend');
-        synthesized.push('Een fijne dag nog');
-        synthesized.push('Met veel plezier');
+        synthesized.push('Tot morgenochtend', 'Een fijne dag nog', 'Met veel plezier');
       }
     }
-  }
-
-  // English (en, en-US) Foil Generation
-  if (lang === 'en' || lang === 'en-US') {
+  } else if (baseLang === 'en') {
     if (isQ) {
       if (/what time/i.test(correct)) {
-        synthesized.push('What time does it close?');
-        synthesized.push('What time does it begin?');
-        synthesized.push('When is it open?');
+        synthesized.push('What time does it close?', 'What time does it begin?', 'When is it open?');
       } else if (/where is/i.test(correct)) {
-        synthesized.push('Where is the entrance?');
-        synthesized.push('Where is the bus stop?');
-        synthesized.push('How do I get there?');
+        synthesized.push('Where is the entrance?', 'Where is the bus stop?', 'How do I get there?');
       } else if (/can i|may i|could i/i.test(correct)) {
-        synthesized.push('May I see the menu?');
-        synthesized.push('Could you help me please?');
-        synthesized.push('Can I pay by card?');
+        synthesized.push('May I see the menu?', 'Could you help me please?', 'Can I pay by card?');
       } else {
-        synthesized.push('Could you repeat that?');
-        synthesized.push('When does it start?');
-        synthesized.push('Is this the right way?');
+        synthesized.push('Could you repeat that?', 'When does it start?', 'Is this the right way?');
       }
     } else if (words.length >= 4) {
       if (isFood) {
-        synthesized.push('I would like to order now.');
-        synthesized.push('Could I have the check please?');
-        synthesized.push('The food is very delicious.');
+        synthesized.push('I would like to order now.', 'The food is very delicious.', 'We reserved a table inside.');
       } else if (isTravel) {
-        synthesized.push('Where does this train go?');
-        synthesized.push('It takes about half an hour.');
-        synthesized.push('The airport is far away.');
+        synthesized.push('The bus leaves in ten minutes.', 'It takes about half an hour.', 'The airport is far away.');
       } else {
-        synthesized.push('I would like to order now.');
-        synthesized.push('I am going there tomorrow morning.');
-        synthesized.push('It takes about half an hour.');
+        synthesized.push('I am going there tomorrow morning.', 'It takes about half an hour.', 'We will meet later today.');
       }
     } else if (words.length >= 2) {
       if (isFood) {
-        synthesized.push('A cup of coffee');
-        synthesized.push('Fresh bread and butter');
-        synthesized.push('Cold mineral water');
+        synthesized.push('A cup of coffee', 'Fresh bread and butter', 'Cold mineral water');
       } else if (isTravel) {
-        synthesized.push('A one-way ticket');
-        synthesized.push('The next train');
-        synthesized.push('Central railway station');
+        synthesized.push('Regional bus terminal', 'A one-way ticket', 'The next platform');
       } else if (isWork) {
-        synthesized.push('An important report');
-        synthesized.push('The weekly meeting');
-        synthesized.push('A successful project');
+        synthesized.push('An important report', 'The weekly meeting', 'A successful project');
       } else {
-        synthesized.push('See you tomorrow morning');
-        synthesized.push('Have a wonderful day');
-        synthesized.push('With great pleasure');
+        synthesized.push('See you tomorrow morning', 'Have a wonderful day', 'With great pleasure');
       }
     }
-  }
-
-  // German (de) Foil Generation
-  if (lang === 'de') {
+  } else if (baseLang === 'de') {
     if (isQ) {
-      synthesized.push('Um wie viel Uhr schließt es?');
-      synthesized.push('Wo ist die nächste Haltestelle?');
-      synthesized.push('Kann ich mit Karte zahlen?');
+      synthesized.push('Um wie viel Uhr schließt es?', 'Wo ist die nächste Haltestelle?', 'Kann ich mit Karte zahlen?');
     } else if (words.length >= 3) {
       if (isFood) {
-        synthesized.push('Ich möchte bitte bezahlen.');
-        synthesized.push('Ein Glas Wasser bitte.');
-        synthesized.push('Das Essen schmeckt sehr gut.');
+        synthesized.push('Ich möchte bitte bezahlen.', 'Ein Glas Wasser bitte.', 'Das Essen schmeckt sehr gut.');
       } else {
-        synthesized.push('Ich möchte bitte bezahlen.');
-        synthesized.push('Wir sehen uns morgen wieder.');
-        synthesized.push('Das ist eine gute Idee.');
+        synthesized.push('Wir sehen uns morgen wieder.', 'Das ist eine gute Idee.', 'Es dauert ungefähr eine Stunde.');
       }
     } else if (words.length >= 2) {
       if (isFood) {
-        synthesized.push('Eine Tasse Kaffee');
-        synthesized.push('Frisches Brot');
-        synthesized.push('Kaltes Mineralwasser');
+        synthesized.push('Eine Tasse Kaffee', 'Frisches Brot', 'Kaltes Mineralwasser');
       } else {
-        synthesized.push('Bis morgen früh');
-        synthesized.push('Einen schönen Tag');
-        synthesized.push('Mit großem Vergnügen');
+        synthesized.push('Bis morgen früh', 'Einen schönen Tag', 'Mit großem Vergnügen');
       }
     }
-  }
-
-  // French (fr) Foil Generation
-  if (lang === 'fr') {
+  } else if (baseLang === 'fr') {
     if (isQ) {
-      synthesized.push('À quelle heure est-ce que ça ferme ?');
-      synthesized.push('Où se trouve la station ?');
-      synthesized.push('Puis-je payer par carte ?');
+      synthesized.push('À quelle heure est-ce que ça ferme ?', 'Où se trouve la station ?', 'Puis-je payer par carte ?');
     } else if (words.length >= 3) {
       if (isFood) {
-        synthesized.push("Je voudrais régler l'addition.");
-        synthesized.push('Un verre de vin blanc, s’il vous plaît.');
-        synthesized.push('Le plat principal est délicieux.');
+        synthesized.push("Je voudrais régler l'addition.", 'Un verre d’eau fraîche, s’il vous plaît.', 'Le plat principal est délicieux.');
       } else {
-        synthesized.push("Je voudrais régler l'addition.");
-        synthesized.push('On se voit demain matin.');
-        synthesized.push("C'est une très bonne idée.");
+        synthesized.push('On se voit demain matin.', "C'est une très bonne idée.", 'Cela prend environ une heure.');
       }
     } else if (words.length >= 2) {
       if (isFood) {
-        synthesized.push('Une tasse de café');
-        synthesized.push('Du pain frais');
-        synthesized.push('De l’eau minérale');
+        synthesized.push('Une tasse de café', 'Du pain frais', 'De l’eau minérale');
       } else {
-        synthesized.push('À demain matin');
-        synthesized.push('Bonne journée');
-        synthesized.push('Avec grand plaisir');
+        synthesized.push('À demain matin', 'Bonne journée', 'Avec grand plaisir');
       }
     }
-  }
-
-  // Spanish (es) Foil Generation
-  if (lang === 'es') {
+  } else if (baseLang === 'es') {
     if (isQ) {
-      synthesized.push('¿A qué hora cierra?');
-      synthesized.push('¿Dónde está la estación?');
-      synthesized.push('¿Puedo pagar con tarjeta?');
+      synthesized.push('¿A qué hora cierra?', '¿Dónde está la estación?', '¿Puedo pagar con tarjeta?');
     } else if (words.length >= 3) {
       if (isFood) {
-        synthesized.push('Me gustaría pedir la cuenta.');
-        synthesized.push('Un vaso de agua fría por favor.');
-        synthesized.push('La comida está muy sabrosa.');
+        synthesized.push('Me gustaría pedir la cuenta.', 'Un vaso de agua fría por favor.', 'La comida está muy sabrosa.');
       } else {
-        synthesized.push('Me gustaría pedir la cuenta.');
-        synthesized.push('Nos vemos mañana por la mañana.');
-        synthesized.push('Es una excelente idea.');
+        synthesized.push('Nos vemos mañana por la mañana.', 'Es una excelente idea.', 'Tarda alrededor de una hora.');
       }
     } else if (words.length >= 2) {
       if (isFood) {
-        synthesized.push('Una taza de café');
-        synthesized.push('Pan recién horneado');
-        synthesized.push('Agua mineral fría');
+        synthesized.push('Una taza de café', 'Pan recién horneado', 'Agua mineral fría');
       } else {
-        synthesized.push('Hasta mañana por la mañana');
-        synthesized.push('Que tengas un buen día');
-        synthesized.push('Con mucho gusto');
+        synthesized.push('Hasta mañana por la mañana', 'Que tengas un buen día', 'Con mucho gusto');
       }
     }
-  }
-
-  // Persian (fa) Foil Generation
-  if (lang === 'fa') {
+  } else if (baseLang === 'fa') {
     if (isQ) {
-      synthesized.push('ساعت چند شروع می‌شود؟');
-      synthesized.push('نزدیک‌ترین ایستگاه کجاست؟');
-      synthesized.push('می‌توانم با کارت پرداخت کنم؟');
+      synthesized.push('ساعت چند شروع می‌شود؟', 'نزدیک‌ترین ایستگاه کجاست؟', 'می‌توانم با کارت پرداخت کنم؟');
     } else if (words.length >= 3) {
-      synthesized.push('من می‌خواهم یک سفارش ثبت کنم.');
-      synthesized.push('فردا صبح همدیگر را می‌بینیم.');
-      synthesized.push('این ایده بسیار خوبی است.');
+      synthesized.push('من می‌خواهم یک سفارش ثبت کنم.', 'فردا صبح همدیگر را می‌بینیم.', 'این ایده بسیار خوبی است.');
     } else if (words.length >= 2) {
-      synthesized.push('روز خوبی داشته باشید');
-      synthesized.push('صبح شما بخیر');
-      synthesized.push('با کمال میل');
+      synthesized.push('روز خوبی داشته باشید', 'صبح شما بخیر', 'با کمال میل');
     } else {
-      synthesized.push('سلام');
-      synthesized.push('متشکرم');
-      synthesized.push('خواهش می‌کنم');
+      synthesized.push('سلام', 'متشکرم', 'خواهش می‌کنم');
     }
   }
 
   return synthesized;
 }
 
-/**
- * Main Test Design function to generate 4 challenging options
- */
+/** Unbiased Fisher-Yates shuffle. */
+function fisherYates<T>(arr: T[]): T[] {
+  const out = [...arr];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
 /**
  * دو گزینه برای تمرین «انتخاب از دو»: همیشه پاسخ درست و بهترین گزینهٔ غلط.
  * جای پاسخ درست (اول یا دوم) از روی متن کارت ثابت است تا با هر بار رندر عوض نشود.
@@ -285,9 +423,10 @@ function synthesizeParallelFoils(correct: string, lang: Language | string, topic
 export function pickTwoChoiceOptions(options: string[], correctText: string): string[] {
   const clean = cleanText(correctText.trim());
   const correct = options.find((o) => cleanText(o) === clean) ?? correctText.trim();
-  let distractor = options.find((o) => cleanText(o) !== clean);
+  const distractors = options.filter((o) => cleanText(o) !== clean);
+  // Pick the most similar (trickiest!) distractor for 2-choice mode
+  let distractor = distractors.sort((a, b) => bigramSimilarity(b, correct) - bigramSimilarity(a, correct))[0];
   if (!distractor) {
-    // اگر گزینه‌ها حاوی گزینهٔ غلط نبودند، یک گزینهٔ انحرافی مطمئن بساز
     distractor = correct === 'بله' ? 'خیر' : correct === 'Yes' ? 'No' : `${correct} (گزینه دوم)`;
   }
   let h = 0;
@@ -304,49 +443,62 @@ export function generateChallengingReflexOptions(
   if (!currentCard || (!currentCard.targetText && !currentCard.translation)) return [];
 
   const lang = targetLangOverride || currentCard.targetLanguage || 'nl';
-  const isReverse = (targetLangOverride && targetLangOverride === currentCard.nativeLanguage) ||
+  const isReverse =
+    (targetLangOverride && targetLangOverride === currentCard.nativeLanguage) ||
     (currentCard.nativeLanguage && targetLangOverride !== currentCard.targetLanguage && targetLangOverride === 'fa');
-  const correct = (expectedAnswerOverride || (isReverse ? currentCard.translation : currentCard.targetText) || currentCard.targetText || '').trim();
+  const correct = (
+    expectedAnswerOverride ||
+    (isReverse ? currentCard.translation : currentCard.targetText) ||
+    currentCard.targetText ||
+    ''
+  ).trim();
   const isQ = isQuestionText(correct);
-  // کارت‌های «بازی الگو» گزینه‌های غلط خودشان را دارند (اشتباه‌های رایج). چینش از روی شناسهٔ کارت ثابت است
-  // تا در دوئل آنلاین هر دو گوشی یک ترتیب ببینند.
-  if (!isReverse && Array.isArray(currentCard.fixedOptions) && currentCard.fixedOptions.length > 0 && correct === (currentCard.targetText || '').trim()) {
+  const isExclaim = correct.endsWith('!');
+
+  // Pattern-game cards carry authored common-mistake distractors; keep deterministic order
+  if (
+    !isReverse &&
+    Array.isArray(currentCard.fixedOptions) &&
+    currentCard.fixedOptions.length > 0 &&
+    correct === (currentCard.targetText || '').trim()
+  ) {
     const all = [correct, ...currentCard.fixedOptions.slice(0, 3)];
     let h = 7;
     for (const ch of String(currentCard.id || correct)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
     for (let i = all.length - 1; i > 0; i--) {
       h = (h * 1103515245 + 12345) >>> 0;
-      const j = (h >>> 16) % (i + 1); // بیت‌های بالایی؛ بیت‌های پایینی این مولد تکراری‌اند
+      const j = (h >>> 16) % (i + 1);
       [all[i], all[j]] = [all[j], all[i]];
     }
     return all;
   }
 
-  const correctWordsCount = correct.split(/\s+/).length;
+  const correctWords = cleanText(correct).split(/\s+/).filter(Boolean);
+  const correctWordsCount = correctWords.length;
+  const correctFirstWord = correctWords[0] || '';
+  const correctWordSet = new Set(correctWords.filter((w) => w.length >= 3));
   const correctCharLen = correct.length;
   const cleanCorrect = cleanText(correct);
 
-  // Score candidate texts
-  interface Candidate {
-    text: string;
-    score: number;
-  }
-
   const candidateMap = new Map<string, number>();
 
-  const evaluateAndAdd = (text: string, topic?: string, level?: string, candTranslation?: string) => {
+  const evaluateAndAdd = (
+    text: string,
+    topic?: string,
+    level?: string,
+    candTranslation?: string,
+    baseBonus: number = 0
+  ) => {
     if (!text) return;
     const t = text.trim();
     if (!t) return;
     const cleanT = cleanText(t);
-    if (cleanT === cleanCorrect) return; // Ignore identical
-    // A distractor that contains the answer (or is contained in it) is also correct in practice:
-    // "Die Speisekarte" vs "Die Speisekarte, bitte!" — never offer both.
-    if (cleanT.length > 1 && cleanCorrect.length > 1 && (cleanT.includes(cleanCorrect) || cleanCorrect.includes(cleanT))) return;
+    if (!cleanT || cleanT === cleanCorrect) return;
+    if (cleanT.length > 1 && cleanCorrect.length > 1 && (cleanT.includes(cleanCorrect) || cleanCorrect.includes(cleanT))) {
+      return;
+    }
 
     // RULE 0: SEMANTIC COLLISION & SYNONYM EXCLUSION
-    // A distractor must not share the same meaning or translation with the correct answer
-    // (e.g. "Dank je wel" vs "Bedankt", "Hallo" vs "Hoi", "Tot ziens" vs "Dag", "Check, please" vs "The bill, please")
     const expectedRefText = isReverse ? currentCard.targetText : currentCard.translation;
     if (candTranslation && expectedRefText) {
       const cleanCandTrans = cleanText(candTranslation);
@@ -360,77 +512,102 @@ export function generateChallengingReflexOptions(
     }
 
     const candIsQ = isQuestionText(t);
-    const candWordsCount = t.split(/\s+/).length;
+    const candWords = cleanT.split(/\s+/).filter(Boolean);
+    const candWordsCount = candWords.length;
     const candCharLen = t.length;
 
     // RULE 1: STRICT QUESTION PARITY
-    // If correct is a question, distractor MUST be a question
     if (isQ && !candIsQ) return;
     if (!isQ && candIsQ) return;
 
     // RULE 2: WORD COUNT PARITY
-    // If correct is a single word, distractor MUST be a single word (or at most 2 short words)
     if (correctWordsCount === 1 && candWordsCount > 2) return;
-    // If correct is a long sentence (>= 4 words), distractor MUST NOT be a single word!
-    if (correctWordsCount >= 4 && candWordsCount <= 1) return;
     if (correctWordsCount >= 3 && candWordsCount <= 1) return;
 
     // RULE 3: STRICT CEFR LEVEL HORIZON
-    // Beginner learners (A1) must NOT be bombarded with B2/C1 academic/formal distractors
     if (currentCard.cefrLevel && level) {
       const cardLevelIdx = CEFR_LEVEL_ORDER.indexOf(currentCard.cefrLevel);
       const candLevelIdx = CEFR_LEVEL_ORDER.indexOf(level);
       if (cardLevelIdx >= 0 && candLevelIdx >= 0) {
         const diff = candLevelIdx - cardLevelIdx;
-        // Never present distractors > 1 CEFR level above the student's current card level
         if (cardLevelIdx <= 4 && diff > 1) return;
         if (diff > 2) return;
       }
     }
 
-    // Base score
-    let score = 50;
+    let score = 50 + baseBonus;
 
-    // Topic affinity bonus (same domain: food, directions, schedule, greetings)
-    if (topic && currentCard.topic && topic === currentCard.topic) {
-      score += 45;
+    // Strong Topic Affinity: same domain gets big boost; unrelated domain gets penalized
+    if (topic && currentCard.topic) {
+      if (topic === currentCard.topic) score += 60;
+      else score -= 30;
     }
 
-    // Length proximity bonus
+    // Surface / Punctuation Parity: avoid exclamation idioms next to neutral phrases
+    const candIsExclaim = t.endsWith('!');
+    if (isExclaim !== candIsExclaim) {
+      score -= 45;
+    }
+
+    // Length Proximity
     const ratio = candCharLen / Math.max(1, correctCharLen);
-    if (ratio >= 0.7 && ratio <= 1.4) {
-      score += 35;
-    } else if (ratio >= 0.5 && ratio <= 1.8) {
-      score += 15;
-    }
+    if (ratio >= 0.75 && ratio <= 1.35) score += 35;
+    else if (ratio >= 0.6 && ratio <= 1.55) score += 15;
+    else score -= 20;
 
-    // Word count proximity bonus
+    // Word Count Proximity
     const wordDiff = Math.abs(candWordsCount - correctWordsCount);
     if (wordDiff === 0) score += 25;
-    else if (wordDiff === 1) score += 15;
+    else if (wordDiff === 1) score += 12;
+    else if (wordDiff >= 3) score -= 25;
 
-    // CEFR level affinity bonus
+    // Opening Frame Parity (e.g. "Ik ...", "Waar ...", "de ...", "het ...")
+    if (correctFirstWord && candWords[0] === correctFirstWord) {
+      score += 30;
+    }
+
+    // Shared Lexical Root / Key Word Overlap (e.g. "Station" in "Centraal Station" vs "Busstation")
+    let sharedWords = 0;
+    for (const w of candWords) {
+      if (w.length >= 3 && correctWordSet.has(w)) sharedWords++;
+    }
+    if (sharedWords > 0) {
+      score += Math.min(55, sharedWords * 40);
+    }
+
+    // Orthographic / Phonetic Bigram Similarity (0..35 pts)
+    const sim = bigramSimilarity(t, correct);
+    score += Math.round(sim * 35);
+
+    // CEFR Level Affinity
     if (level && currentCard.cefrLevel) {
       const cardLevelIdx = CEFR_LEVEL_ORDER.indexOf(currentCard.cefrLevel);
       const candLevelIdx = CEFR_LEVEL_ORDER.indexOf(level);
       if (cardLevelIdx >= 0 && candLevelIdx >= 0) {
         const diff = Math.abs(candLevelIdx - cardLevelIdx);
-        if (diff === 0) score += 25;
-        else if (diff === 1) score += 10;
+        if (diff === 0) score += 20;
+        else if (diff === 1) score += 8;
         else score -= 15;
       }
     }
 
-    // Initial letter similarity (subtle cognitive trap)
+    // Subtle Initial-Letter Trap
     if (cleanT[0] && cleanCorrect[0] && cleanT[0] === cleanCorrect[0]) {
-      score += 10;
+      score += 8;
     }
 
-    const currentScore = candidateMap.get(t) || 0;
+    const currentScore = candidateMap.get(t) ?? -Infinity;
     if (score > currentScore) {
       candidateMap.set(t, score);
     }
   };
+
+  // 1. Minimal-pair psychometric traps (grammatically valid, high-confusion near-misses!)
+  // Reserve up to 2 trap slots so questions always feel genuinely challenging & educational
+  const psychometricTraps = generatePsychometricTraps(correct, lang);
+  for (const trap of psychometricTraps.slice(0, 2)) {
+    evaluateAndAdd(trap, currentCard.topic, currentCard.cefrLevel, undefined, 55);
+  }
 
   // 2. Search curated language cards for same language
   for (const card of CURATED_LANGUAGE_CARDS) {
@@ -454,66 +631,55 @@ export function generateChallengingReflexOptions(
 
   // 4. Search session pool cards
   for (const c of sessionPool) {
-    const poolText = isReverse ? c.translation : (c.targetLanguage === lang ? c.targetText : undefined);
+    const poolText = isReverse ? c.translation : c.targetLanguage === lang ? c.targetText : undefined;
     if (poolText) {
       evaluateAndAdd(poolText, c.topic, c.cefrLevel, isReverse ? c.targetText : c.translation);
     }
   }
 
-  // Sort candidates by descending pedagogical quality score
+  // Sort candidates by descending psychometric quality score
   const sortedCandidates = Array.from(candidateMap.entries())
     .map(([text, score]) => ({ text, score }))
     .sort((a, b) => b.score - a.score);
 
-  // Pick top plausible distractors
   const chosenDistractors: string[] = [];
 
   for (const c of sortedCandidates) {
-    // Avoid near-duplicate candidates (e.g. slight punctuation diffs)
     const cleanCand = cleanText(c.text);
-    if (chosenDistractors.some(d => cleanText(d) === cleanCand)) continue;
-
+    if (chosenDistractors.some((d) => cleanText(d) === cleanCand)) continue;
     chosenDistractors.push(c.text);
     if (chosenDistractors.length === 3) break;
   }
 
-  // If we still have fewer than 3 distractors, supplement with synthesized foils
+  // Supplement with remaining psychometric traps if needed
+  if (chosenDistractors.length < 3) {
+    for (const trap of psychometricTraps) {
+      const cleanT = cleanText(trap);
+      if (cleanT !== cleanCorrect && !chosenDistractors.some((d) => cleanText(d) === cleanT)) {
+        chosenDistractors.push(trap);
+        if (chosenDistractors.length === 3) break;
+      }
+    }
+  }
+
+  // Supplement with domain-aware synthesized foils if still < 3
   if (chosenDistractors.length < 3) {
     const synth = synthesizeParallelFoils(correct, lang, currentCard.topic);
     for (const s of synth) {
       const cleanS = cleanText(s);
-      if (cleanS !== cleanCorrect && !chosenDistractors.some(d => cleanText(d) === cleanS)) {
+      if (cleanS !== cleanCorrect && !chosenDistractors.some((d) => cleanText(d) === cleanS)) {
         chosenDistractors.push(s);
         if (chosenDistractors.length === 3) break;
       }
     }
   }
 
-  // Smart contextual mutation fallback: produce a high-confusion foil by swapping words
-  if (chosenDistractors.length < 3 && correctWordsCount >= 3) {
-    const words = correct.split(/\s+/);
-    // Subtle mutation 1: swap last word or punctuation
-    if (isQ && (words[0].toLowerCase() === 'where' || words[0].toLowerCase() === 'waar' || words[0].toLowerCase() === 'wo')) {
-      const mutated = correct.replace(/^(Where|Waar|Wo|Où|Dónde)\b/i, (m) => {
-        if (/where/i.test(m)) return 'When';
-        if (/waar/i.test(m)) return 'Wanneer';
-        if (/wo/i.test(m)) return 'Wann';
-        if (/où/i.test(m)) return 'Quand';
-        return 'Cuándo';
-      });
-      if (mutated !== correct && !chosenDistractors.includes(mutated)) {
-        chosenDistractors.push(mutated);
-      }
-    }
-  }
-
-  // If still fewer than 3, fallback to best remaining from pool without breaking length/language rule
+  // Final fallback from session pool respecting word-count & language parity
   if (chosenDistractors.length < 3) {
     for (const c of sessionPool) {
       const candText = (isReverse ? c.translation : c.targetText)?.trim();
       if (!isReverse && c.targetLanguage && c.targetLanguage !== lang) continue;
-      if (candText && candText !== correct && !chosenDistractors.includes(candText)) {
-        // Enforce basic sentence vs word rule
+      if (candText && cleanText(candText) !== cleanCorrect && !chosenDistractors.some((d) => cleanText(d) === cleanText(candText))) {
         const candWords = candText.split(/\s+/).length;
         if (correctWordsCount >= 3 && candWords < 2) continue;
         if (correctWordsCount === 1 && candWords > 2) continue;
@@ -523,9 +689,5 @@ export function generateChallengingReflexOptions(
     }
   }
 
-  // Combine correct and 3 distractors, then shuffle
-  const finalChoices = [correct, ...chosenDistractors.slice(0, 3)];
-
-  // Deterministic shuffle with random seed
-  return finalChoices.sort(() => Math.random() - 0.5);
+  return fisherYates([correct, ...chosenDistractors.slice(0, 3)]);
 }

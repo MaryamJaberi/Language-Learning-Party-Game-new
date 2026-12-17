@@ -1,7 +1,7 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { loadManifest } from '../components/CardImage';
-import { getContentBaseUrl } from '../contentStore';
-import { ArrowLeft, ArrowRight, Volume2, Volume1, BookOpenText, X } from 'lucide-react';
+import { resolveCardImageUrl } from '../contentStore';
+import { ArrowLeft, ArrowRight, Volume2, BookOpenText, Check, Sparkles, Shuffle, Layers } from 'lucide-react';
 import LexThumb from '../src/visual/LexThumb';
 import ArtThumb, { artHasVisual } from '../src/visual/ArtThumb';
 import { ResilientImg } from '../src/visual/ArtImage';
@@ -10,13 +10,22 @@ import { LEXICON, type LexEntry } from '../src/visual/lexicon';
 import { tx, txt, uiDigits } from '../i18n/runtime';
 import { isRtlLang } from '../ui';
 import { sound } from '../soundManager';
-import { TrainingWheelText } from '../components/trainingWheels/TrainingWheelText';
-import type { LanguageCard } from '../types';
 import SentencePictures from '../components/SentencePictures';
+import {
+  enrollDictionaryItemInLeitner,
+  getMasteryMap,
+  orderDictionaryItems,
+  recordDictionaryShown,
+  setItemMastery,
+  type MasteryMap,
+} from '../src/services/dictionaryMasteryService';
 
 /**
  * دیکشنری تصویری: همهٔ واژه‌های دنیای تصویری «دور»، دسته به دسته.
- * هر واژه به زبانی که یاد می‌گیری (بزرگ، با رنگ حرف تعریف) و زبان خودت (کوچک) نشان داده می‌شود؛ لمس کن تا بشنوی.
+ * - بدون پاپ‌آپ: روی دکمهٔ صدا (یا خود کارت) بزن تا مستقیم تلفظ پخش شود.
+ * - پخش یکی‌درمیان: بار اول با سرعت معمولی، بار دوم آهسته (0.7x) و یکی‌درمیان همین‌طور.
+ * - نشانه‌گذاری یادگیری: «بلدم ✓» و «جدید ★» (متصل به الگوریتم بازی + افزودن یک‌لمسی به لایتنر).
+ * - چیدمان تازه در هر بازدید: با الگوریتم ضدتکرار و شافل هوشمند هر بار ترتیب تازه نشان می‌دهد.
  */
 const LANGS = ['fa', 'en', 'nl', 'de'] as const;
 type DictLang = (typeof LANGS)[number];
@@ -38,12 +47,25 @@ function splitArticle(word: string, lang: DictLang): { article?: string; text: s
   return m ? { article: m[1], text: m[2] } : { text: word };
 }
 
-function Word({ entry, lang, uiLanguage }: { entry: LexEntry; lang: DictLang; uiLanguage: string }) {
+/** رنگ حرف تعریف بدون آیکون لوزی/مربع تا چیدمان کارت تمیز بماند: de/der آبی، het/die قرمز، das سبز */
+const ARTICLE_COLOR: Record<string, string> = {
+  de: 'text-blue-600 dark:text-blue-400',
+  het: 'text-red-600 dark:text-red-400',
+  der: 'text-blue-600 dark:text-blue-400',
+  die: 'text-red-600 dark:text-red-400',
+  das: 'text-emerald-600 dark:text-emerald-400',
+};
+
+function Word({ entry, lang }: { entry: LexEntry; lang: DictLang }) {
   const word = entry[lang];
   const { article, text } = splitArticle(word, lang);
   if (!article) return <span>{word}</span>;
-  const card = { id: `dict_${lang}_${entry.id}`, targetText: `${article} ${text}`, article, targetLanguage: lang, cefrLevel: 'A1' } as unknown as LanguageCard;
-  return <TrainingWheelText card={card} stage={1} uiLanguage={uiLanguage} />;
+  const colorClass = ARTICLE_COLOR[article.toLowerCase()] || '';
+  return (
+    <span className={colorClass}>
+      <span>{article}</span> <span>{text}</span>
+    </span>
+  );
 }
 
 interface Props {
@@ -65,41 +87,85 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
     return n === resolvedTarget ? (n === 'fa' ? 'en' : 'fa') : n;
   });
   const [catId, setCatId] = useState(LEXICON[0].id);
-  // «واژه‌ها» (دنیای تصویری) یا «جمله‌ها» (کارت‌های تصویری بازی، در دسته‌های موضوعی بازی)
   const [mode, setMode] = useState<'words' | 'sentences' | 'dialogues'>('words');
-  // تصویرهای Canva دیکشنری (d_<id>)؛ تا ساخته نشده‌اند، طرح موقت با کد نشان داده می‌شود
   const [images, setImages] = useState<Record<string, string>>({});
   const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
-  const [selectedEntry, setSelectedEntry] = useState<LexEntry | null>(null);
+  const [mastery, setMastery] = useState<MasteryMap>(() => getMasteryMap());
+  const [shuffleNonce, setShuffleNonce] = useState(0);
+  // Tracks the last spoken speed per card so UI can briefly show 0.7x when playing slow
+  const [lastSpeedByKey, setLastSpeedByKey] = useState<Record<string, 'normal' | 'slow'>>({});
+  const slowNextRef = useRef<Record<string, boolean>>({});
   const art = useArt();
+
   useEffect(() => {
     let alive = true;
-    loadManifest().then((m) => {
-      if (!alive) return;
-      const out: Record<string, string> = {};
-      for (const [k, v] of Object.entries(m)) if (k.startsWith('d_')) out[k] = getContentBaseUrl() + 'data/card-images/' + v.file;
-      setImages(out);
-    }).catch(() => {});
-    return () => { alive = false; };
-  }, []);
-  useEffect(() => {
-    if (!selectedEntry) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setSelectedEntry(null);
+    loadManifest()
+      .then((m) => {
+        if (!alive) return;
+        const out: Record<string, string> = {};
+        for (const [k, v] of Object.entries(m)) if (k.startsWith('d_')) out[k] = resolveCardImageUrl(v.file);
+        setImages(out);
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
     };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [selectedEntry]);
+  }, []);
+
   const cat = useMemo(() => LEXICON.find((c) => c.id === catId) || LEXICON[0], [catId]);
   const titleKey = (['fa', 'en', 'nl', 'de'].includes(language.split('-')[0]) ? language.split('-')[0] : 'en') as 'fa' | 'en' | 'nl' | 'de';
 
-  const say = (entry: LexEntry) => {
-    sound.speak(entry[target], target, { force: true });
+  // Fresh anti-repetition & mastery-aware randomized ordering on every category visit or shuffle tap
+  const orderedEntries = useMemo(() => {
+    return orderDictionaryItems<LexEntry>(
+      cat.entries,
+      (e) => `d_${e.id}`,
+      (e) => e[target]
+    );
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cat, target, shuffleNonce]);
+
+  useEffect(() => {
+    if (mode !== 'words') return;
+    recordDictionaryShown(orderedEntries.slice(0, 8).map((e) => `d_${e.id}`));
+  }, [mode, orderedEntries]);
+
+  /** Alternating normal (1.0) / slow (0.68) pronunciation on every tap — no popup modal. */
+  const speakAlternating = (entry: LexEntry) => {
+    const key = `d_${entry.id}`;
+    const playSlow = Boolean(slowNextRef.current[key]);
+    slowNextRef.current[key] = !playSlow;
+    setLastSpeedByKey((prev) => ({ ...prev, [key]: playSlow ? 'slow' : 'normal' }));
+    sound.speak(entry[target], target, { force: true, rate: playSlow ? 0.68 : 1.0 });
   };
 
-  const openCard = (entry: LexEntry) => {
-    setSelectedEntry(entry);
-    say(entry);
+  const toggleKnown = (entry: LexEntry) => {
+    sound.playClick();
+    const key = `d_${entry.id}`;
+    const next = mastery[key]?.status === 'known' ? null : 'known';
+    setMastery(setItemMastery(key, next, { text: entry[target] }));
+  };
+
+  const toggleNew = (entry: LexEntry) => {
+    sound.playClick();
+    const key = `d_${entry.id}`;
+    const next = mastery[key]?.status === 'new' ? null : 'new';
+    setMastery(setItemMastery(key, next, { text: entry[target] }));
+  };
+
+  const addToLeitner = (entry: LexEntry) => {
+    sound.playSuccess();
+    const key = `d_${entry.id}`;
+    enrollDictionaryItemInLeitner({
+      key,
+      conceptId: key,
+      targetText: entry[target],
+      translation: entry[native],
+      targetLanguage: target,
+      nativeLanguage: native,
+      category: `DICT_${cat.id.toUpperCase()}`,
+    });
+    setMastery(getMasteryMap());
   };
 
   const LangPick = ({ value, onChange, label }: { value: DictLang; onChange: (l: DictLang) => void; label: string }) => (
@@ -110,39 +176,85 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
         onChange={(e) => onChange(e.target.value as DictLang)}
         className="min-h-[36px] rounded-xl border border-[var(--line)] bg-[var(--panel)] px-2 text-xs font-black text-[var(--ink)] cursor-pointer"
       >
-        {LANGS.map((l) => <option key={l} value={l}>{tx(isRTL, LANG_LABEL[l].fa, LANG_LABEL[l].en)}</option>)}
+        {LANGS.map((l) => (
+          <option key={l} value={l}>
+            {tx(isRTL, LANG_LABEL[l].fa, LANG_LABEL[l].en)}
+          </option>
+        ))}
       </select>
     </label>
   );
 
   return (
     <div className="min-h-[100dvh] bg-[var(--bg)] text-[var(--ink)]" dir={isRTL ? 'rtl' : 'ltr'} data-testid="picture-dictionary">
-      <div className="max-w-3xl mx-auto px-3 pt-3 pb-24 space-y-3">
+      <div className="max-w-4xl mx-auto px-3 pt-3 pb-24 space-y-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
-            onClick={() => { sound.playClick(); onExit(); }}
+            onClick={() => {
+              sound.playClick();
+              onExit();
+            }}
             aria-label={tx(isRTL, 'بازگشت', 'Back')}
             className="w-10 h-10 rounded-xl border border-[var(--line)] bg-[var(--panel)] flex items-center justify-center cursor-pointer"
           >
             {isRTL ? <ArrowRight size={18} /> : <ArrowLeft size={18} />}
           </button>
-          <div className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center"><BookOpenText size={18} /></div>
-          <div className="min-w-0">
+          <div className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center">
+            <BookOpenText size={18} />
+          </div>
+          <div className="min-w-0 flex-1">
             <h1 className="text-base sm:text-lg font-black leading-tight">{tx(isRTL, 'دیکشنری تصویری', 'Picture dictionary')}</h1>
-            <p className="text-[11px] text-[var(--mute)] font-medium leading-snug">{tx(isRTL, 'هر واژه یک تصویر از دنیای فامیل «دور». لمس کن تا تلفظش را بشنوی.', 'Every word has a picture from the Dour family’s world. Tap to hear it.')}</p>
+            <p className="text-[11px] text-[var(--mute)] font-medium leading-snug">
+              {tx(
+                isRTL,
+                'روی دکمهٔ صدا بزن تا بشنوی (یکی‌درمیان عادی و آهسته). واژه‌ها را «بلدم» یا «جدید» نشانه‌گذاری کن.',
+                'Tap the audio button to hear (alternates normal & slow). Mark words Known or New for smart practice.'
+              )}
+            </p>
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center gap-3">
-          <LangPick value={target} onChange={(l) => { setTarget(l); if (l === native) setNative(l === 'fa' ? 'en' : 'fa'); }} label={tx(isRTL, 'یاد می‌گیرم:', 'Learning:')} />
-          <LangPick value={native} onChange={(l) => { setNative(l); if (l === target) setTarget(l === 'en' ? 'nl' : 'en'); }} label={tx(isRTL, 'زبان من:', 'My language:')} />
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-3">
+            <LangPick
+              value={target}
+              onChange={(l) => {
+                setTarget(l);
+                if (l === native) setNative(l === 'fa' ? 'en' : 'fa');
+              }}
+              label={tx(isRTL, 'یاد می‌گیرم:', 'Learning:')}
+            />
+            <LangPick
+              value={native}
+              onChange={(l) => {
+                setNative(l);
+                if (l === target) setTarget(l === 'en' ? 'nl' : 'en');
+              }}
+              label={tx(isRTL, 'زبان من:', 'My language:')}
+            />
+          </div>
+
+          {mode === 'words' && (
+            <button
+              type="button"
+              data-testid="dict-shuffle-btn"
+              onClick={() => {
+                sound.playClick();
+                setShuffleNonce((n) => n + 1);
+              }}
+              className="min-h-[36px] px-3 rounded-xl border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-xs font-black text-[var(--ink)] flex items-center gap-1.5 cursor-pointer active:scale-95 transition-all"
+            >
+              <Shuffle size={14} className="text-[var(--lapis)]" />
+              <span>{tx(isRTL, 'ترتیب تازه', 'Shuffle')}</span>
+            </button>
+          )}
         </div>
 
         {isRequestedTargetUnsupported && (
           <div
-            data-testid="dict-unsupported-lang-banner"
-            className="px-3 py-2 rounded-xl bg-[var(--saffron-soft)] border border-[var(--saffron)]/40 text-xs font-bold text-[var(--ink)]"
+            role="status"
+            className="rounded-xl border border-[var(--line)] bg-[var(--lapis-soft)]/50 px-3 py-2 text-[11px] font-bold text-[var(--ink)] leading-snug"
           >
             {tx(
               isRTL,
@@ -153,14 +265,21 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
         )}
 
         <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--panel)] p-0.5" role="tablist" aria-label={tx(isRTL, 'بخش دیکشنری', 'Dictionary section')}>
-          {([['words', 'واژه‌ها', 'Words'], ['sentences', 'جمله‌ها', 'Sentences'], ['dialogues', 'گفت‌وگوها', 'Dialogues']] as const).map(([k, fa, en]) => (
+          {([
+            ['words', 'واژه‌ها', 'Words'],
+            ['sentences', 'جمله‌ها', 'Sentences'],
+            ['dialogues', 'گفت‌وگوها', 'Dialogues'],
+          ] as const).map(([k, fa, en]) => (
             <button
               key={k}
               type="button"
               role="tab"
               aria-selected={mode === k}
               data-testid={`dict-mode-${k}`}
-              onClick={() => { sound.playClick(); setMode(k); }}
+              onClick={() => {
+                sound.playClick();
+                setMode(k);
+              }}
               className={`min-h-[36px] px-3 rounded-lg text-xs font-black cursor-pointer ${mode === k ? 'bg-[var(--lapis)] text-white' : 'text-[var(--ink)]'}`}
             >
               {tx(isRTL, fa, en)}
@@ -170,134 +289,161 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
 
         {mode !== 'words' ? (
           <SentencePictures kind={mode} target={target} native={native} isRTL={isRTL} language={language} />
-        ) : (<>
-        <div className="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1" role="tablist">
-          {LEXICON.map((c) => (
-            <button
-              key={c.id}
-              type="button"
-              role="tab"
-              aria-selected={c.id === catId}
-              onClick={() => { sound.playClick(); setCatId(c.id); }}
-              className={`shrink-0 min-h-[36px] px-3 rounded-xl border text-xs font-black cursor-pointer transition-colors ${
-                c.id === catId ? 'bg-[var(--lapis)] border-[var(--lapis)] text-white' : 'bg-[var(--panel)] border-[var(--line)] text-[var(--ink)]'
-              }`}
-            >
-              {c.title[titleKey]} <span className="opacity-70">{uiDigits(isRTL, c.entries.length)}</span>
-            </button>
-          ))}
-        </div>
+        ) : (
+          <>
+            <div className="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1" role="tablist">
+              {LEXICON.map((c) => (
+                <button
+                  key={c.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={c.id === catId}
+                  onClick={() => {
+                    sound.playClick();
+                    setCatId(c.id);
+                    setShuffleNonce((n) => n + 1);
+                  }}
+                  className={`shrink-0 min-h-[36px] px-3 rounded-xl border text-xs font-black cursor-pointer transition-colors ${
+                    c.id === catId ? 'bg-[var(--lapis)] border-[var(--lapis)] text-white' : 'bg-[var(--panel)] border-[var(--line)] text-[var(--ink)]'
+                  }`}
+                >
+                  {c.title[titleKey]} <span className="opacity-70">{uiDigits(isRTL, c.entries.length)}</span>
+                </button>
+              ))}
+            </div>
 
-        <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-2" role="list" aria-label={txt(isRTL, '{0} واژه', '{0} words', [cat.entries.length])}>
-          {cat.entries.map((entry) => {
-            const imgKey = `d_${entry.id}`;
-            const imgSrc = !failedImages[imgKey] ? images[imgKey] : undefined;
-            return (
-              <button
-                key={entry.id}
-                type="button"
-                role="listitem"
-                onClick={() => openCard(entry)}
-                className="group rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-1.5 text-center cursor-pointer active:scale-[0.97] transition-transform"
-                data-testid={`dict-${entry.id}`}
-              >
-                <div className="w-full overflow-hidden rounded-xl bg-[var(--bg)]" style={{ aspectRatio: '1 / 1' }}>
-                  {imgSrc ? (
-                    <ResilientImg
-                      src={imgSrc}
-                      alt={entry[target]}
-                      loading="eager"
-                      decoding="async"
-                      onFail={() => setFailedImages((prev) => ({ ...prev, [imgKey]: true }))}
-                      className="block w-full h-full object-cover"
-                      style={{ objectPosition: '50% 35%' }}
-                    />
-                  ) : art && artHasVisual(art, entry.visual) ? (
-                    <ArtThumb visual={entry.visual} art={art} title={entry[target]} className="block w-full h-full" />
-                  ) : (
-                    <LexThumb visual={entry.visual} title={entry[target]} className="block w-full h-full" />
-                  )}
-                </div>
-                <div className="mt-1 text-sm font-black leading-tight" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'} lang={target}>
-                  <Word entry={entry} lang={target} uiLanguage={language} />
-                </div>
-                <div className="text-[11px] text-[var(--mute)] font-medium leading-tight" dir={isRtlLang(native as any) ? 'rtl' : 'ltr'} lang={native}>{entry[native]}</div>
-                <Volume2 size={12} className="mx-auto mt-0.5 text-[var(--mute)] opacity-60 group-hover:opacity-100" aria-hidden="true" />
-              </button>
-            );
-          })}
-        </div>
-        </>)}
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5" role="list" aria-label={txt(isRTL, '{0} واژه', '{0} words', [cat.entries.length])}>
+              {orderedEntries.map((entry) => {
+                const imgKey = `d_${entry.id}`;
+                const imgSrc = !failedImages[imgKey] ? images[imgKey] : undefined;
+                const rec = mastery[imgKey];
+                const isKnown = rec?.status === 'known';
+                const isNew = rec?.status === 'new';
+                const inLeitner = Boolean(rec?.addedToLeitner);
+                const lastSpeed = lastSpeedByKey[imgKey];
+
+                return (
+                  <div
+                    key={entry.id}
+                    role="listitem"
+                    data-testid={`dict-${entry.id}`}
+                    className={`rounded-2xl border p-2 flex flex-col justify-between transition-all ${
+                      isKnown
+                        ? 'border-emerald-400/60 bg-emerald-500/[0.04]'
+                        : isNew
+                          ? 'border-amber-400/70 bg-amber-500/[0.05]'
+                          : 'border-[var(--line)] bg-[var(--panel)]'
+                    }`}
+                  >
+                    <div>
+                      <div
+                        onClick={() => speakAlternating(entry)}
+                        className="w-full overflow-hidden rounded-xl bg-[var(--bg)] cursor-pointer active:scale-[0.98] transition-transform"
+                        style={{ aspectRatio: '1 / 1' }}
+                      >
+                        {imgSrc ? (
+                          <ResilientImg
+                            src={imgSrc}
+                            alt={entry[target]}
+                            loading="eager"
+                            decoding="async"
+                            onFail={() => setFailedImages((prev) => ({ ...prev, [imgKey]: true }))}
+                            className="block w-full h-full object-cover"
+                            style={{ objectPosition: '50% 35%' }}
+                          />
+                        ) : art && artHasVisual(art, entry.visual) ? (
+                          <ArtThumb visual={entry.visual} art={art} title={entry[target]} className="block w-full h-full" />
+                        ) : (
+                          <LexThumb visual={entry.visual} title={entry[target]} className="block w-full h-full" />
+                        )}
+                      </div>
+
+                      {/* Word + Native translation + Inline Audio Button */}
+                      <div className="mt-2 flex items-start justify-between gap-1.5">
+                        <div className="min-w-0 flex-1 text-start">
+                          <div className="text-sm font-black leading-snug break-words" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'} lang={target}>
+                            <Word entry={entry} lang={target} />
+                          </div>
+                          <div className="text-[11px] text-[var(--mute)] font-medium leading-snug break-words" dir={isRtlLang(native as any) ? 'rtl' : 'ltr'} lang={native}>
+                            {entry[native]}
+                          </div>
+                        </div>
+
+                        <button
+                          type="button"
+                          data-testid={`dict-play-${entry.id}`}
+                          onClick={() => speakAlternating(entry)}
+                          aria-label={tx(isRTL, 'پخش تلفظ (عادی / آهسته)', 'Play audio (normal / slow)')}
+                          title={tx(isRTL, 'بار اول عادی، بار دوم آهسته (0.7x)', 'Alternates normal and slow (0.7x)')}
+                          className={`shrink-0 min-w-[36px] min-h-[36px] px-2 rounded-xl border flex flex-col items-center justify-center cursor-pointer active:scale-95 transition-all ${
+                            lastSpeed === 'slow'
+                              ? 'bg-[var(--turq-soft)] border-[var(--turq)]/50 text-[var(--turq)]'
+                              : 'bg-[var(--lapis-soft)] border-[var(--lapis)]/30 text-[var(--lapis)]'
+                          }`}
+                        >
+                          <Volume2 size={15} />
+                          {lastSpeed === 'slow' && <span className="text-[9px] font-black leading-none mt-0.5">0.7x</span>}
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Inline Mastery & Leitner Controls */}
+                    <div className="mt-2 pt-1.5 border-t border-[var(--line)]/70 flex items-center gap-1">
+                      <button
+                        type="button"
+                        data-testid={`dict-known-${entry.id}`}
+                        aria-pressed={isKnown}
+                        onClick={() => toggleKnown(entry)}
+                        className={`flex-1 min-h-[28px] px-1.5 rounded-lg border text-[10px] font-black flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all ${
+                          isKnown
+                            ? 'bg-emerald-600 border-emerald-600 text-white'
+                            : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-emerald-700'
+                        }`}
+                      >
+                        <Check size={11} />
+                        <span>{tx(isRTL, 'بلدم', 'Known')}</span>
+                      </button>
+
+                      <button
+                        type="button"
+                        data-testid={`dict-new-${entry.id}`}
+                        aria-pressed={isNew}
+                        onClick={() => toggleNew(entry)}
+                        className={`flex-1 min-h-[28px] px-1.5 rounded-lg border text-[10px] font-black flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all ${
+                          isNew
+                            ? 'bg-amber-500 border-amber-500 text-white'
+                            : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-amber-700'
+                        }`}
+                      >
+                        <Sparkles size={11} />
+                        <span>{tx(isRTL, 'جدید', 'New')}</span>
+                      </button>
+
+                      {isNew && (
+                        <button
+                          type="button"
+                          data-testid={`dict-leitner-${entry.id}`}
+                          disabled={inLeitner}
+                          onClick={() => addToLeitner(entry)}
+                          title={tx(isRTL, 'افزودن به جعبه لایتنر برای مرور', 'Add to Leitner box for review')}
+                          className={`min-h-[28px] px-1.5 rounded-lg border text-[10px] font-black flex items-center justify-center gap-0.5 cursor-pointer active:scale-95 transition-all ${
+                            inLeitner
+                              ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-700 dark:text-emerald-300 cursor-default'
+                              : 'bg-[var(--lapis-soft)] border-[var(--lapis)]/40 text-[var(--lapis)]'
+                          }`}
+                        >
+                          <Layers size={11} />
+                          <span>{inLeitner ? '✓' : '+'}</span>
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </>
+        )}
       </div>
-
-      {/* Enlarged Picture Dictionary Card Preview Modal (Tap any word card to open & listen) */}
-      {selectedEntry && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          data-testid="dict-card-modal"
-          className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-[#0E1530]/65 backdrop-blur-sm animate-fade-in"
-          onClick={() => setSelectedEntry(null)}
-        >
-          <div
-            className="w-full max-w-xs sm:max-w-sm bg-[var(--panel)] border border-[var(--line)] rounded-[24px] p-4 shadow-2xl text-center space-y-3 relative"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              type="button"
-              onClick={() => setSelectedEntry(null)}
-              aria-label={tx(isRTL, 'بستن', 'Close')}
-              className="absolute top-3 rtl:left-3 ltr:right-3 w-10 h-10 rounded-full bg-[var(--bg)] hover:bg-[var(--line)] border border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center cursor-pointer z-10"
-            >
-              <X size={18} />
-            </button>
-
-            <div className="w-full max-w-[240px] mx-auto overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--bg)]" style={{ aspectRatio: '1 / 1' }}>
-              {images[`d_${selectedEntry.id}`] && !failedImages[`d_${selectedEntry.id}`] ? (
-                <img
-                  src={images[`d_${selectedEntry.id}`]}
-                  alt={selectedEntry[target]}
-                  onError={() => setFailedImages((prev) => ({ ...prev, [`d_${selectedEntry.id}`]: true }))}
-                  className="block w-full h-full object-cover"
-                  style={{ objectPosition: '50% 35%' }}
-                />
-              ) : art && artHasVisual(art, selectedEntry.visual) ? (
-                <ArtThumb visual={selectedEntry.visual} art={art} title={selectedEntry[target]} className="block w-full h-full" />
-              ) : (
-                <LexThumb visual={selectedEntry.visual} title={selectedEntry[target]} className="block w-full h-full" />
-              )}
-            </div>
-
-            <div className="space-y-1">
-              <div className="text-2xl font-black text-[var(--ink)]" dir={target === 'fa' ? 'rtl' : 'ltr'} lang={target}>
-                <Word entry={selectedEntry} lang={target} uiLanguage={language} />
-              </div>
-              <div className="text-sm font-bold text-[var(--mute)]" dir={native === 'fa' ? 'rtl' : 'ltr'} lang={native}>
-                {selectedEntry[native]}
-              </div>
-            </div>
-
-            <div className="flex items-center justify-center gap-2 pt-1">
-              <button
-                type="button"
-                onClick={() => say(selectedEntry)}
-                className="flex-1 min-h-[44px] px-4 py-2 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition-all"
-              >
-                <Volume2 size={16} />
-                <span>{tx(isRTL, 'پخش تلفظ', 'Listen')}</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => sound.speakSlow(selectedEntry[target], target)}
-                className="min-h-[44px] px-3.5 py-2 rounded-xl bg-[var(--bg)] border border-[var(--line)] text-[var(--ink)] font-extrabold text-xs flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all"
-              >
-                <Volume1 size={16} className="text-[var(--turq)]" />
-                <span>0.7x</span>
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   );
 }
