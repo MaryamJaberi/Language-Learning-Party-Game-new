@@ -32882,5 +32882,156 @@
    "omid",
    "zara"
   ]
+ },
+ "c_weve_already_booked_the_tickets": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a couple proudly shows that the train tickets for their trip are already booked, and the grandmother is delighted",
+  "moment": "In a cosy living room with a packed suitcase by the door: Leila holds up two printed train tickets in a fan with a proud grin, Sam beside her gives a thumbs up; Grandma Rosa in her armchair claps her hands with joy",
+  "show": [
+   "Leila holding up two train tickets in a fan",
+   "Sam giving a thumbs up",
+   "packed suitcase by the door",
+   "Rosa in an armchair clapping"
+  ],
+  "hook": "the two train tickets held up in a fan, ready for the trip",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on the tickets",
+   "calendars with writing"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "rosa"
+  ],
+  "reply": "Wonderful, have a great trip!",
+  "reply_show": "Rosa claps her hands with joy",
+  "reply_tr": {
+   "nl": "Geweldig, goede reis!",
+   "de": "Wunderbar, gute Reise!",
+   "fr": "Formidable, bon voyage !",
+   "es": "¡Estupendo, buen viaje!",
+   "it": "Fantastico, buon viaggio!",
+   "pt": "Que maravilha, boa viagem!",
+   "tr": "Harika, iyi yolculuklar!",
+   "pl": "Wspaniale, udanej podróży!",
+   "uk": "Чудово, гарної подорожі!",
+   "ar": "رائع، رحلة سعيدة!",
+   "fa": "عالیه، سفر خوش بگذره!",
+   "hi": "बहुत बढ़िया, यात्रा शुभ हो!",
+   "zh": "太好了，旅途愉快！",
+   "ja": "すてき、いい旅をね！",
+   "ko": "잘됐다, 즐거운 여행 해!"
+  }
+ },
+ "c_i_wish_i_had_studied_harder_at_university": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a young man struggling with a hard book late at night regrets that he played instead of studying at university",
+  "moment": "Late at night at a desk under a lamp: Adam holds his head in both hands over a thick open textbook full of diagrams, with crumpled paper around him; a soft thought cloud above him shows his younger self at university lying on the grass playing guitar while other students walk past carrying books",
+  "show": [
+   "Adam at a desk at night, head in hands over a thick textbook",
+   "crumpled paper",
+   "thought cloud: young Adam playing guitar on the campus lawn while students carry books"
+  ],
+  "hook": "the thought cloud of young Adam playing guitar instead of studying",
+  "avoid": [
+   "text",
+   "numbers",
+   "formulas",
+   "letters on the book",
+   "writing"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_i_am_not_sure_if_i_can_make_it_on_time": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a man stuck in a traffic jam phones to say he may not arrive on time, and the person waiting says it is fine",
+  "moment": "Split into two sides of one picture: on the left Omid sits in his car in a long traffic jam of cars nose to tail, phone to his ear, grimacing with one hand raised in doubt; on the right Zara (a grown-up woman as tall as Omid) stands outside a cinema with two popcorn boxes, phone at her ear, calmly nodding",
+  "show": [
+   "long traffic jam",
+   "Omid in his car on the phone, doubtful hand raised",
+   "Zara outside a cinema with two popcorn boxes on the phone, calm"
+  ],
+  "hook": "Omid stuck in the endless line of cars while Zara waits",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "watches",
+   "signs with writing",
+   "posters with writing"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "No problem, I'll wait for you.",
+  "reply_show": "Zara at the cinema nods calmly on the phone",
+  "reply_tr": {
+   "nl": "Geen probleem, ik wacht op je.",
+   "de": "Kein Problem, ich warte auf dich.",
+   "fr": "Pas de souci, je t'attends.",
+   "es": "No pasa nada, te espero.",
+   "it": "Nessun problema, ti aspetto.",
+   "pt": "Sem problema, eu te espero.",
+   "tr": "Sorun değil, seni beklerim.",
+   "pl": "Nie ma sprawy, poczekam na ciebie.",
+   "uk": "Без проблем, я тебе почекаю.",
+   "ar": "لا مشكلة، سأنتظرك.",
+   "fa": "اشکالی نداره، منتظرت می‌مونم.",
+   "hi": "कोई बात नहीं, मैं तुम्हारा इंतज़ार करूँगी।",
+   "zh": "没关系，我等你。",
+   "ja": "大丈夫、待ってるね。",
+   "ko": "괜찮아, 기다릴게."
+  }
+ },
+ "c_the_appointment_is_at_the_town_hall": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a man with a folder of papers asks where his appointment is, and his wife points to the town hall",
+  "moment": "On a city square: Sam holds a folder of documents and looks around, lost; Leila beside him points across the square to a grand old town hall with a clock tower, wide stone steps, columns and flags, where people with folders are going in",
+  "show": [
+   "Sam with a folder of documents, looking lost",
+   "Leila pointing",
+   "grand old town hall with clock tower, columns, stone steps and flags",
+   "people with folders going in"
+  ],
+  "hook": "the grand town hall building Leila points to",
+  "avoid": [
+   "text",
+   "numbers",
+   "clock numbers",
+   "signs with writing",
+   "writing on the building"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Oh, the big building with the tower?",
+  "reply_show": "Sam looks up at the town hall tower",
+  "reply_tr": {
+   "nl": "O, het grote gebouw met de toren?",
+   "de": "Ach, das große Gebäude mit dem Turm?",
+   "fr": "Ah, le grand bâtiment avec la tour ?",
+   "es": "Ah, ¿el edificio grande con la torre?",
+   "it": "Ah, il grande edificio con la torre?",
+   "pt": "Ah, o prédio grande com a torre?",
+   "tr": "Ha, kuleli büyük bina mı?",
+   "pl": "Aha, ten duży budynek z wieżą?",
+   "uk": "А, та велика будівля з вежею?",
+   "ar": "آه، المبنى الكبير ذو البرج؟",
+   "fa": "آهان، همون ساختمون بزرگِ برج‌دار؟",
+   "hi": "अच्छा, वह मीनार वाली बड़ी इमारत?",
+   "zh": "哦，那座带塔楼的大楼？",
+   "ja": "あ、塔のある大きな建物？",
+   "ko": "아, 탑 있는 저 큰 건물?"
+  }
  }
 }

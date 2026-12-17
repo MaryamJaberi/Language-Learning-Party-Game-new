@@ -58424,14 +58424,25 @@
   "en": "I wish I had studied harder at university.",
   "character": "rona",
   "file": "c_i_wish_i_had_studied_harder_at_university.webp",
-  "prompt": "Card illustration for the phrase \"I wish I had studied harder at university.\". Setting: in a classroom. Eva is smiling. A teacher is listening. Eva is the one saying \"I wish I had studied harder at university.\" to a teacher. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"I wish I had studied harder at university.\". What a learner must understand from the picture alone: a young man struggling with a hard book late at night regrets that he played instead of studying at university. The moment: Late at night at a desk under a lamp: Adam holds his head in both hands over a thick open textbook full of diagrams, with crumpled paper around him; a soft thought cloud above him shows his younger self at university lying on the grass playing guitar while other students walk past carrying books. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Adam at a desk at night, head in hands over a thick textbook, crumpled paper, thought cloud: young Adam playing guitar on the campus lawn while students carry books. The detail that makes it stick: the thought cloud of young Adam playing guitar instead of studying. Do not show: text, numbers, formulas, letters on the book, writing. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHd97c9BJY",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Adam head in hands over textbook at night, thought cloud of young Adam playing guitar on campus while students carry books"
+  },
   "situation": "Setting: in a classroom. Eva is smiling. A teacher is listening. Eva is the one saying \"I wish I had studied harder at university.\" to a teacher.",
   "cast": [
-   "eva"
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2286,
@@ -58504,15 +58515,18 @@
   "en": "We've already booked the tickets.",
   "character": "eva",
   "file": "c_weve_already_booked_the_tickets.webp",
-  "prompt": "Card illustration for the phrase \"We've already booked the tickets.\". Setting: on a train station platform. Eva is talking. Marta is listening. Eva is the one saying \"We've already booked the tickets.\" to Marta. A table and a ticket clearly visible. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"We've already booked the tickets.\". What a learner must understand from the picture alone: a couple proudly shows that the train tickets for their trip are already booked, and the grandmother is delighted. The moment: In a cosy living room with a packed suitcase by the door: Leila holds up two printed train tickets in a fan with a proud grin, Sam beside her gives a thumbs up; Grandma Rosa in her armchair claps her hands with joy. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Leila holding up two train tickets in a fan, Sam giving a thumbs up, packed suitcase by the door, Rosa in an armchair clapping. The detail that makes it stick: the two train tickets held up in a fan, ready for the trip. Two people talk: the first person says \"We've already booked the tickets.\" and the second person answers \"Wonderful, have a great trip!\". Show the answer through action and objects, never as words: Rosa claps her hands with joy. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, writing on the tickets, calendars with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Eva is talking. Marta is listening. Eva is the one saying \"We've already booked the tickets.\" to Marta. A table and a ticket clearly visible.",
   "cast": [
-   "eva",
-   "marta"
+   "leila",
+   "sam",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2289,
@@ -58616,15 +58630,17 @@
   "en": "I am not sure if I can make it on time.",
   "character": "eva",
   "file": "c_i_am_not_sure_if_i_can_make_it_on_time.webp",
-  "prompt": "Card illustration for the phrase \"I am not sure if I can make it on time.\". Setting: in a cozy family living room. Zara looks thoughtful and unsure and is with a hand on the chin. Timo is listening. Zara is the one saying \"I am not sure if I can make it on time.\" to Timo. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I am not sure if I can make it on time.\". What a learner must understand from the picture alone: a man stuck in a traffic jam phones to say he may not arrive on time, and the person waiting says it is fine. The moment: Split into two sides of one picture: on the left Omid sits in his car in a long traffic jam of cars nose to tail, phone to his ear, grimacing with one hand raised in doubt; on the right Zara (a grown-up woman as tall as Omid) stands outside a cinema with two popcorn boxes, phone at her ear, calmly nodding. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: long traffic jam, Omid in his car on the phone, doubtful hand raised, Zara outside a cinema with two popcorn boxes on the phone, calm. The detail that makes it stick: Omid stuck in the endless line of cars while Zara waits. Two people talk: the first person says \"I am not sure if I can make it on time.\" and the second person answers \"No problem, I'll wait for you.\". Show the answer through action and objects, never as words: Zara at the cinema nods calmly on the phone. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, clocks, watches, signs with writing, posters with writing. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Zara looks thoughtful and unsure and is with a hand on the chin. Timo is listening. Zara is the one saying \"I am not sure if I can make it on time.\" to Timo.",
   "cast": [
-   "zara",
-   "timo"
+   "omid",
+   "zara"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2294,
@@ -59052,15 +59068,17 @@
   "en": "The appointment is at the town hall",
   "character": "sam",
   "file": "c_the_appointment_is_at_the_town_hall.webp",
-  "prompt": "Card illustration for the phrase \"The appointment is at the town hall\". Setting: in an office. Zara is talking. Sofia is listening. Zara is the one saying \"The appointment is at the town hall\" to Sofia. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The appointment is at the town hall\". What a learner must understand from the picture alone: a man with a folder of papers asks where his appointment is, and his wife points to the town hall. The moment: On a city square: Sam holds a folder of documents and looks around, lost; Leila beside him points across the square to a grand old town hall with a clock tower, wide stone steps, columns and flags, where people with folders are going in. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Sam with a folder of documents, looking lost, Leila pointing, grand old town hall with clock tower, columns, stone steps and flags, people with folders going in. The detail that makes it stick: the grand town hall building Leila points to. Two people talk: the first person says \"The appointment is at the town hall\" and the second person answers \"Oh, the big building with the tower?\". Show the answer through action and objects, never as words: Sam looks up at the town hall tower. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, clock numbers, signs with writing, writing on the building. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Zara is talking. Sofia is listening. Zara is the one saying \"The appointment is at the town hall\" to Sofia.",
   "cast": [
-   "zara",
-   "sofia"
+   "sam",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2313,
