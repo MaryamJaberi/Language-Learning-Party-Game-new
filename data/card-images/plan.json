@@ -65129,6 +65129,10 @@
    "total": 10,
    "note": "Plastic-littered left half, clean right half with crab; Leila fills bag, Timo frees seagull from ring"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Marta is talking. Timo is listening. Marta is the one saying \"If everyone used less plastic, it would make a difference\" to Timo.",
   "cast": [
    "leila",
@@ -65136,11 +65140,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2545,
@@ -67858,14 +67858,26 @@
   "en": "The waiting room was packed",
   "character": "ryan",
   "file": "c_the_waiting_room_was_packed.webp",
-  "prompt": "Card illustration for the phrase \"The waiting room was packed\". Setting: in a doctor's examination room. Ryan is smiling. A doctor is listening. Ryan is the one saying \"The waiting room was packed\" to a doctor. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"The waiting room was packed\". What a learner must understand from the picture alone: at the doctor's an old man finds the waiting room completely full and has to stand. The moment: In a doctor's waiting room where every chair is taken by coughing, sneezing and bandaged patients, more people standing along the wall: Grandpa Yusuf stands in the doorway with his cane, looking around with a sigh for an empty seat; Adam, sitting nearby with his arm in a sling, starts to stand up to offer his chair. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: waiting room with every chair taken by sick patients, people standing along the wall, Yusuf with his cane in the doorway, sighing, Adam with his arm in a sling getting up to offer his chair. The detail that makes it stick: every chair full and Grandpa Yusuf left standing with his cane. Do not show: text, numbers, signs with writing, posters with writing, clocks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHd_I2YlyQ",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Packed waiting room of sick patients, Yusuf with cane at door, Adam with sling; Adam not clearly rising"
+  },
   "situation": "Setting: in a doctor's examination room. Ryan is smiling. A doctor is listening. Ryan is the one saying \"The waiting room was packed\" to a doctor.",
   "cast": [
-   "ryan"
+   "yusuf",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2648,
@@ -72482,6 +72494,10 @@
    "total": 9,
    "note": "Sam holds toy plane, Leila with toy train on map railway, real train outside; small question mark by Sam"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Sofia is smiling. Tony is listening. Sofia is the one saying \"I'd rather go by train than fly\" to Tony. A train clearly visible.",
   "cast": [
    "sam",
@@ -72489,11 +72505,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2842,
@@ -73506,6 +73518,10 @@
    "total": 9,
    "note": "Nika hands USB stick at library desk, Adam takes it, printer pushing out page; small marks by Adams head"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Rosa looks thoughtful and unsure. Yusuf is the one saying \"If it's not too much trouble, could you print this?\" to Rosa.",
   "cast": [
    "nika",
@@ -73513,11 +73529,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2884,
@@ -74737,14 +74749,18 @@
   "en": "Keep the receipt just in case",
   "character": "rosa",
   "file": "c_keep_the_receipt_just_in_case.webp",
-  "prompt": "Card illustration for the phrase \"Keep the receipt just in case\". Setting: in a small grocery shop. Sam is smiling. A cashier is listening. Sam is the one saying \"Keep the receipt just in case\" to a cashier. A table and a receipt clearly visible. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Keep the receipt just in case\". What a learner must understand from the picture alone: a mother buys a jumper for her son and the shop assistant hands her the receipt in case it needs to be returned. The moment: At a clothes shop till: Leila holds up a new striped jumper against Timo, and the sleeves hang far past his hands because it is clearly too big; Adam the shop assistant behind the till holds out a long paper receipt with no writing toward Leila with a knowing smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: clothes shop till, Leila holding a striped jumper against Timo, sleeves hanging far past Timo's hands, Adam holding out a long receipt. The detail that makes it stick: the receipt held out while the jumper's sleeves hang far past Timo's hands. Two people talk: the first person says \"Keep the receipt just in case\" and the second person answers \"Good idea, it might be too big.\". Show the answer through action and objects, never as words: Leila takes the receipt, looking at the long sleeves. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, writing on the receipt, price tags, logos. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Sam is smiling. A cashier is listening. Sam is the one saying \"Keep the receipt just in case\" to a cashier. A table and a receipt clearly visible.",
   "cast": [
-   "sam"
+   "leila",
+   "timo",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2935,
@@ -75142,6 +75158,10 @@
    "total": 9,
    "note": "Sam in sun hat with camera and Adam with coconut point at each other in tropical market; small surprise marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is talking. Zara is listening. Rosa is the one saying \"It's a small world\" to Zara.",
   "cast": [
    "sam",
@@ -75149,11 +75169,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2953,
@@ -75630,6 +75646,10 @@
    "total": 9,
    "note": "Omid points down dark street to lit station, Leila links arms; Omid drawn with glasses"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Tony is smiling. Eva is listening. Tony is the one saying \"I'll walk you to the station\" to Eva.",
   "cast": [
    "omid",
@@ -75637,11 +75657,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2974,
@@ -76892,6 +76908,10 @@
    "total": 9,
    "note": "Document flies between Nikas and Adams laptops, Adam thumbs up; flying sheet is small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Adam is listening. Tony is the one saying \"I'll share the document with you\" to Adam.",
   "cast": [
    "nika",
@@ -76899,11 +76919,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3023,
@@ -77486,6 +77502,10 @@
    "total": 9,
    "note": "Omid hand on forehead, Sam stretching and yawning, many empty tea glasses and chess board, moon and stars in window; small surprise marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is running. Nika is listening. Rosa is the one saying \"I didn't realise it was so late\" to Nika.",
   "cast": [
    "omid",
@@ -77493,11 +77513,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3044,
@@ -78679,15 +78695,17 @@
   "en": "I'll travel light this time",
   "character": "tony",
   "file": "c_ill_travel_light_this_time.webp",
-  "prompt": "Card illustration for the phrase \"I'll travel light this time\". Setting: on a train station platform. Eva is smiling. Omid is listening. Eva is the one saying \"I'll travel light this time\" to Omid. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll travel light this time\". What a learner must understand from the picture alone: a woman packs only a small backpack for her trip, unlike last time when she took a huge suitcase. The moment: In a bedroom: Leila happily zips up one small light backpack on the bed and lifts it easily with one finger; beside the bed stands a huge old suitcase so overstuffed that clothes stick out of it, and Sam is sitting on it trying to close it. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Leila lifting one small backpack with one finger, a huge overstuffed suitcase with clothes sticking out, Sam sitting on the suitcase trying to close it. The detail that makes it stick: the tiny backpack on one finger next to the bursting suitcase. Do not show: text, numbers, labels, logos. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Eva is smiling. Omid is listening. Eva is the one saying \"I'll travel light this time\" to Omid.",
   "cast": [
-   "eva",
-   "omid"
+   "leila",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3090,
@@ -78795,6 +78813,10 @@
    "total": 10,
    "note": "Nika puzzled with phone on train, conductor Adam points to blue wifi symbol above window, fields outside"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Sofia is smiling. Omid looks thoughtful and unsure. Sofia is the one saying \"Is there wifi on board?\" to Omid.",
   "cast": [
    "nika",
@@ -78802,11 +78824,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3094,
@@ -89971,15 +89989,17 @@
   "en": "The heatwave made the city feel unliveable by noon",
   "character": "biscuit",
   "file": "c_the_heatwave_made_the_city_feel_unliveable_by_noon.webp",
-  "prompt": "Card illustration for the phrase \"The heatwave made the city feel unliveable by noon\". Setting: in a green park. Marta is talking. Eva is listening. Marta is the one saying \"The heatwave made the city feel unliveable by noon\" to Eva. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The heatwave made the city feel unliveable by noon\". What a learner must understand from the picture alone: during a heatwave the city at midday is so hot that people can hardly bear to be outside. The moment: On a city square at midday under a huge blazing white sun: heat waves shimmer above the asphalt, the trees droop, a dog pants in the only small patch of shade; Sam and Leila drag themselves along, Sam fanning himself with a newspaper with no writing and dripping with sweat, Leila holding an ice cream that is melting down her hand. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: huge blazing sun, heat waves shimmering over the asphalt, drooping trees and a panting dog in a small patch of shade, Sam sweating, fanning himself, Leila with an ice cream melting down her hand. The detail that makes it stick: the ice cream melting down Leila's hand in the blazing heat. Do not show: text, numbers, thermometers with numbers, signs with writing, writing on the newspaper. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Marta is talking. Eva is listening. Marta is the one saying \"The heatwave made the city feel unliveable by noon\" to Eva.",
   "cast": [
-   "marta",
-   "eva"
+   "sam",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3580,
@@ -90828,14 +90848,18 @@
   "en": "Could we split a dessert?",
   "character": "nika",
   "file": "c_could_we_split_a_dessert.webp",
-  "prompt": "Card illustration for the phrase \"Could we split a dessert?\". Setting: at a restaurant table. Nika is smiling. A waiter looks thoughtful and unsure. Nika is the one saying \"Could we split a dessert?\" to a waiter. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could we split a dessert?\". What a learner must understand from the picture alone: after a big dinner a couple is too full for two desserts and asks to share one. The moment: At a restaurant table with two empty dinner plates pushed aside: Leila leans back holding her full stomach and with her other hand holds up one finger, then points to herself and Sam; Sam nods and points at a big slice of chocolate cake on the dessert trolley; Adam the waiter smiles and puts down the one slice of cake with two spoons in the middle of the table. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: two empty dinner plates pushed aside, Leila holding her full stomach, one finger up, one big slice of chocolate cake with two spoons in the middle of the table, Adam the waiter serving it. The detail that makes it stick: one slice of cake with two spoons between them. Two people talk: the first person says \"Could we split a dessert?\" and the second person answers \"Of course, I'll bring two spoons.\". Show the answer through action and objects, never as words: Adam puts down the slice of cake with two spoons. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, menus with writing, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Nika is smiling. A waiter looks thoughtful and unsure. Nika is the one saying \"Could we split a dessert?\" to a waiter.",
   "cast": [
-   "nika"
+   "leila",
+   "sam",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3617,

@@ -33632,5 +33632,163 @@
    "ja": "ここで何してるの？！",
    "ko": "여기서 뭐 해요?!"
   }
+ },
+ "c_the_heatwave_made_the_city_feel_unliveable_by_noon": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "during a heatwave the city at midday is so hot that people can hardly bear to be outside",
+  "moment": "On a city square at midday under a huge blazing white sun: heat waves shimmer above the asphalt, the trees droop, a dog pants in the only small patch of shade; Sam and Leila drag themselves along, Sam fanning himself with a newspaper with no writing and dripping with sweat, Leila holding an ice cream that is melting down her hand",
+  "show": [
+   "huge blazing sun",
+   "heat waves shimmering over the asphalt",
+   "drooping trees and a panting dog in a small patch of shade",
+   "Sam sweating, fanning himself",
+   "Leila with an ice cream melting down her hand"
+  ],
+  "hook": "the ice cream melting down Leila's hand in the blazing heat",
+  "avoid": [
+   "text",
+   "numbers",
+   "thermometers with numbers",
+   "signs with writing",
+   "writing on the newspaper"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_the_waiting_room_was_packed": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at the doctor's an old man finds the waiting room completely full and has to stand",
+  "moment": "In a doctor's waiting room where every chair is taken by coughing, sneezing and bandaged patients, more people standing along the wall: Grandpa Yusuf stands in the doorway with his cane, looking around with a sigh for an empty seat; Adam, sitting nearby with his arm in a sling, starts to stand up to offer his chair",
+  "show": [
+   "waiting room with every chair taken by sick patients",
+   "people standing along the wall",
+   "Yusuf with his cane in the doorway, sighing",
+   "Adam with his arm in a sling getting up to offer his chair"
+  ],
+  "hook": "every chair full and Grandpa Yusuf left standing with his cane",
+  "avoid": [
+   "text",
+   "numbers",
+   "signs with writing",
+   "posters with writing",
+   "clocks"
+  ],
+  "cast": [
+   "yusuf",
+   "adam"
+  ]
+ },
+ "c_could_we_split_a_dessert": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "after a big dinner a couple is too full for two desserts and asks to share one",
+  "moment": "At a restaurant table with two empty dinner plates pushed aside: Leila leans back holding her full stomach and with her other hand holds up one finger, then points to herself and Sam; Sam nods and points at a big slice of chocolate cake on the dessert trolley; Adam the waiter smiles and puts down the one slice of cake with two spoons in the middle of the table",
+  "show": [
+   "two empty dinner plates pushed aside",
+   "Leila holding her full stomach, one finger up",
+   "one big slice of chocolate cake with two spoons in the middle of the table",
+   "Adam the waiter serving it"
+  ],
+  "hook": "one slice of cake with two spoons between them",
+  "avoid": [
+   "text",
+   "numbers",
+   "menus with writing",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "adam"
+  ],
+  "reply": "Of course, I'll bring two spoons.",
+  "reply_show": "Adam puts down the slice of cake with two spoons",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik breng twee lepels.",
+   "de": "Natürlich, ich bringe zwei Löffel.",
+   "fr": "Bien sûr, j'apporte deux cuillères.",
+   "es": "Claro, les traigo dos cucharas.",
+   "it": "Certo, porto due cucchiai.",
+   "pt": "Claro, vou trazer duas colheres.",
+   "tr": "Tabii, iki kaşık getiriyorum.",
+   "pl": "Oczywiście, przyniosę dwie łyżeczki.",
+   "uk": "Звісно, принесу дві ложки.",
+   "ar": "بالطبع، سأحضر ملعقتين.",
+   "fa": "حتماً، دو تا قاشق میارم.",
+   "hi": "ज़रूर, मैं दो चम्मच ले आता हूँ।",
+   "zh": "当然，我给您拿两把勺子。",
+   "ja": "かしこまりました、スプーンを二つお持ちします。",
+   "ko": "물론이죠, 숟가락 두 개 갖다 드릴게요."
+  }
+ },
+ "c_keep_the_receipt_just_in_case": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a mother buys a jumper for her son and the shop assistant hands her the receipt in case it needs to be returned",
+  "moment": "At a clothes shop till: Leila holds up a new striped jumper against Timo, and the sleeves hang far past his hands because it is clearly too big; Adam the shop assistant behind the till holds out a long paper receipt with no writing toward Leila with a knowing smile",
+  "show": [
+   "clothes shop till",
+   "Leila holding a striped jumper against Timo",
+   "sleeves hanging far past Timo's hands",
+   "Adam holding out a long receipt"
+  ],
+  "hook": "the receipt held out while the jumper's sleeves hang far past Timo's hands",
+  "avoid": [
+   "text",
+   "numbers",
+   "writing on the receipt",
+   "price tags",
+   "logos"
+  ],
+  "cast": [
+   "leila",
+   "timo",
+   "adam"
+  ],
+  "reply": "Good idea, it might be too big.",
+  "reply_show": "Leila takes the receipt, looking at the long sleeves",
+  "reply_tr": {
+   "nl": "Goed idee, hij is misschien te groot.",
+   "de": "Gute Idee, er könnte zu groß sein.",
+   "fr": "Bonne idée, il est peut-être trop grand.",
+   "es": "Buena idea, puede que le quede grande.",
+   "it": "Buona idea, potrebbe essere troppo grande.",
+   "pt": "Boa ideia, pode ficar grande.",
+   "tr": "İyi fikir, büyük gelebilir.",
+   "pl": "Dobry pomysł, może być za duży.",
+   "uk": "Гарна ідея, він може бути завеликий.",
+   "ar": "فكرة جيدة، قد يكون كبيرًا.",
+   "fa": "فکر خوبیه، شاید بزرگ باشه.",
+   "hi": "अच्छा विचार है, शायद बड़ा हो।",
+   "zh": "好主意，可能太大了。",
+   "ja": "いい考えね、大きすぎるかも。",
+   "ko": "좋은 생각이네요, 클 수도 있어요."
+  }
+ },
+ "c_ill_travel_light_this_time": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a woman packs only a small backpack for her trip, unlike last time when she took a huge suitcase",
+  "moment": "In a bedroom: Leila happily zips up one small light backpack on the bed and lifts it easily with one finger; beside the bed stands a huge old suitcase so overstuffed that clothes stick out of it, and Sam is sitting on it trying to close it",
+  "show": [
+   "Leila lifting one small backpack with one finger",
+   "a huge overstuffed suitcase with clothes sticking out",
+   "Sam sitting on the suitcase trying to close it"
+  ],
+  "hook": "the tiny backpack on one finger next to the bursting suitcase",
+  "avoid": [
+   "text",
+   "numbers",
+   "labels",
+   "logos"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ]
  }
 }
