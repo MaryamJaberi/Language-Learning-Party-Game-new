@@ -280,13 +280,14 @@ const App: React.FC = () => {
   useEffect(() => {
     const isSoundOn = settings.soundEnabled ?? true;
     const isIntroScreen = currentScreen === 'INTRO';
+    const isBgmOn = isIntroScreen && sound.isBgmEnabledPref();
 
-    // Background music plays ONLY on the first screen (Intro)
-    sound.setBgmAllowed(isIntroScreen);
+    // Background music is OFF by default; plays on Intro ONLY if explicitly enabled
+    sound.setBgmAllowed(isBgmOn);
     sound.setSoundEnabled(isSoundOn);
     sound.setBgmDucking(false);
 
-    if (isSoundOn && isIntroScreen && !(typeof document !== 'undefined' && document.hidden)) {
+    if (isSoundOn && isBgmOn && !(typeof document !== 'undefined' && document.hidden)) {
       sound.startMenuBGM();
     } else {
       sound.stopBGM();

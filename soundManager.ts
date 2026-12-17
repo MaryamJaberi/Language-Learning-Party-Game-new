@@ -13,7 +13,8 @@ class SoundManager {
   private bgmStep: number = 0;
   private bgmDucked: boolean = false;
   private bgmVolumeMultiplier: number = 1.0;
-  private bgmAllowed: boolean = true;
+  private bgmAllowed: boolean = false;
+  private bgmEnabledPref: boolean = false;
   private isBackgrounded: boolean = false;
   private bgmModeBeforeBackground: 'none' | 'menu' | 'game' = 'none';
 
@@ -47,6 +48,10 @@ class SoundManager {
         const savedHaptics = localStorage.getItem('dor_haptics_enabled');
         if (savedHaptics !== null) {
           this.isHapticsEnabled = savedHaptics === 'true';
+        }
+        const savedBgm = localStorage.getItem('dor_bgm_enabled');
+        if (savedBgm !== null) {
+          this.bgmEnabledPref = savedBgm === 'true';
         }
       }
     } catch {}
@@ -107,6 +112,21 @@ class SoundManager {
 
   public isBgmAllowed(): boolean {
     return this.bgmAllowed;
+  }
+
+  public isBgmEnabledPref(): boolean {
+    return this.bgmEnabledPref;
+  }
+
+  public setBgmEnabledPref(enabled: boolean) {
+    this.bgmEnabledPref = enabled;
+    try {
+      localStorage.setItem('dor_bgm_enabled', enabled ? 'true' : 'false');
+    } catch {}
+    if (!enabled) {
+      this.bgmModeBeforeBackground = 'none';
+      this.stopBGM();
+    }
   }
 
   public pauseForBackground() {
