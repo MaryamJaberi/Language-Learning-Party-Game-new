@@ -32562,5 +32562,174 @@
    "ja": "おめでとう！すばらしい！",
    "ko": "축하해요! 정말 멋져요!"
   }
+ },
+ "c_how_long_will_the_repair_take": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a teenager hands his phone with a cracked screen to a repair shop and asks how long it will take",
+  "moment": "At a phone repair counter with tiny screwdrivers and spare parts: Ryan hands over his phone with a badly cracked screen, looking anxious; Adam the technician, wearing a magnifying headband, takes it and holds up one finger with a reassuring smile",
+  "show": [
+   "phone with a badly cracked screen",
+   "repair counter with tiny screwdrivers and parts",
+   "Ryan anxious, handing over the phone",
+   "Adam with a magnifier headband holding up one finger"
+  ],
+  "hook": "the cracked phone being handed across the repair counter",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "logos",
+   "signs with writing"
+  ],
+  "cast": [
+   "ryan",
+   "adam"
+  ],
+  "reply": "About an hour.",
+  "reply_show": "Adam holds up one finger with a reassuring smile",
+  "reply_tr": {
+   "nl": "Ongeveer een uur.",
+   "de": "Etwa eine Stunde.",
+   "fr": "Environ une heure.",
+   "es": "Más o menos una hora.",
+   "it": "Circa un'ora.",
+   "pt": "Mais ou menos uma hora.",
+   "tr": "Yaklaşık bir saat.",
+   "pl": "Około godziny.",
+   "uk": "Приблизно годину.",
+   "ar": "حوالي ساعة.",
+   "fa": "حدود یک ساعت.",
+   "hi": "लगभग एक घंटा।",
+   "zh": "大约一个小时。",
+   "ja": "一時間くらいです。",
+   "ko": "한 시간 정도요."
+  }
+ },
+ "c_is_there_a_pharmacy_nearby_thats_still_open": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "late in the evening a man with a bad headache asks a passer-by where he can still find an open pharmacy",
+  "moment": "On a city street late in the evening with most shops dark: Omid presses one hand to his forehead with a pained face and looks around; Nika, walking past with her bag, stops and points down the street toward a glowing green cross sign above the only lit shop window",
+  "show": [
+   "evening street with dark shop windows",
+   "one lit shop with a glowing green cross sign",
+   "Omid holding his forehead in pain",
+   "Nika pointing toward the green cross"
+  ],
+  "hook": "the single glowing green cross in the dark street",
+  "avoid": [
+   "text",
+   "numbers",
+   "clocks",
+   "signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "nika"
+  ],
+  "reply": "Yes, just around the corner.",
+  "reply_show": "Nika points down the street toward the glowing green cross",
+  "reply_tr": {
+   "nl": "Ja, net om de hoek.",
+   "de": "Ja, gleich um die Ecke.",
+   "fr": "Oui, juste au coin de la rue.",
+   "es": "Sí, justo a la vuelta de la esquina.",
+   "it": "Sì, proprio dietro l'angolo.",
+   "pt": "Sim, logo ali na esquina.",
+   "tr": "Evet, hemen köşede.",
+   "pl": "Tak, tuż za rogiem.",
+   "uk": "Так, одразу за рогом.",
+   "ar": "نعم، عند الزاوية مباشرة.",
+   "fa": "آره، همین سر کوچه.",
+   "hi": "हाँ, बस नुक्कड़ पर।",
+   "zh": "有，就在拐角那儿。",
+   "ja": "はい、すぐそこの角です。",
+   "ko": "네, 바로 모퉁이에 있어요."
+  }
+ },
+ "c_i_need_to_return_this_parcel": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at the post office a woman brings back a parcel to return to the online shop",
+  "moment": "At a post office counter: Leila puts a taped-up brown parcel with a blank white return label on the counter, holding a pair of shoes that are clearly too big in her other hand; Adam the clerk pats the scale next to him, ready to weigh it",
+  "show": [
+   "brown parcel with a blank white label on the counter",
+   "Leila holding up shoes that are clearly too big",
+   "Adam the clerk patting the parcel scale"
+  ],
+  "hook": "the too-big shoes held up next to the parcel going back",
+  "avoid": [
+   "text",
+   "numbers",
+   "barcodes with numbers",
+   "logos",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Sure, just put it on the scale.",
+  "reply_show": "Adam pats the scale next to him",
+  "reply_tr": {
+   "nl": "Natuurlijk, zet het maar op de weegschaal.",
+   "de": "Klar, legen Sie es einfach auf die Waage.",
+   "fr": "Bien sûr, posez-le sur la balance.",
+   "es": "Claro, póngalo en la báscula.",
+   "it": "Certo, lo metta sulla bilancia.",
+   "pt": "Claro, coloque na balança.",
+   "tr": "Tabii, teraziye koyun.",
+   "pl": "Jasne, proszę położyć na wadze.",
+   "uk": "Звісно, покладіть на ваги.",
+   "ar": "بالطبع، ضعيه على الميزان.",
+   "fa": "حتماً، بذاریدش روی ترازو.",
+   "hi": "ज़रूर, इसे तराज़ू पर रख दीजिए।",
+   "zh": "好的，放在秤上就行。",
+   "ja": "はい、はかりに載せてください。",
+   "ko": "네, 저울에 올려 주세요."
+  }
+ },
+ "c_whats_the_monthly_fee": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at a gym reception a man asks how much the membership costs each month",
+  "moment": "At a bright gym front desk with treadmills and dumbbells behind: Sam, in a sports shirt with a towel over his shoulder, holds his open wallet and asks with raised eyebrows; Adam the gym receptionist slides a blank membership card across the desk with a friendly smile",
+  "show": [
+   "gym with treadmills and dumbbells in the background",
+   "Sam with a towel and an open wallet",
+   "Adam sliding a blank membership card across the desk"
+  ],
+  "hook": "the open wallet facing the membership card at the gym desk",
+  "avoid": [
+   "text",
+   "numbers",
+   "prices",
+   "logos",
+   "signs with writing"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Thirty euros a month.",
+  "reply_show": "Adam slides a membership card across the desk",
+  "reply_tr": {
+   "nl": "Dertig euro per maand.",
+   "de": "Dreißig Euro im Monat.",
+   "fr": "Trente euros par mois.",
+   "es": "Treinta euros al mes.",
+   "it": "Trenta euro al mese.",
+   "pt": "Trinta euros por mês.",
+   "tr": "Ayda otuz avro.",
+   "pl": "Trzydzieści euro miesięcznie.",
+   "uk": "Тридцять євро на місяць.",
+   "ar": "ثلاثون يورو شهريًا.",
+   "fa": "ماهی سی یورو.",
+   "hi": "महीने के तीस यूरो।",
+   "zh": "每月三十欧元。",
+   "ja": "月三十ユーロです。",
+   "ko": "한 달에 30유로예요."
+  }
  }
 }
