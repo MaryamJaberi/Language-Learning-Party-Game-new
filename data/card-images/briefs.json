@@ -34969,5 +34969,143 @@
    "ja": "じゃあホットチョコ持ってくるね！",
    "ko": "그럼 내가 핫초코 갖다줄게!"
   }
+ },
+ "c_ill_pay_by_card_if_thats_all_right": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at the end of a restaurant meal a man holds up his bank card and the waiter brings the card machine",
+  "moment": "At a restaurant table with empty plates, a small bill tray and two glasses: Sam holds up a blue bank card between two fingers with a questioning smile; Adam the waiter, in a black apron, steps up and holds out a small handheld card machine toward him",
+  "show": [
+   "restaurant table with empty plates and a small bill tray",
+   "Sam holding up a blue bank card",
+   "Adam the waiter in a black apron holding out a handheld card machine"
+  ],
+  "hook": "the bank card held up toward the card machine",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "price tags"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Of course. Here's the machine.",
+  "reply_show": "Adam holds out the handheld card machine",
+  "reply_tr": {
+   "nl": "Natuurlijk. Hier is het apparaat.",
+   "de": "Natürlich. Hier ist das Gerät.",
+   "fr": "Bien sûr. Voici le terminal.",
+   "es": "Por supuesto. Aquí tiene el datáfono.",
+   "it": "Certo. Ecco il POS.",
+   "pt": "Claro. Aqui está a maquininha.",
+   "tr": "Tabii. Buyurun, cihaz burada.",
+   "pl": "Oczywiście. Proszę, oto terminal.",
+   "uk": "Звісно. Ось термінал.",
+   "ar": "بالطبع. تفضل الجهاز.",
+   "fa": "حتماً. این هم دستگاه.",
+   "hi": "ज़रूर। यह रही मशीन।",
+   "zh": "当然可以。这是刷卡机。",
+   "ja": "もちろんです。こちらが端末です。",
+   "ko": "물론이죠. 여기 단말기요."
+  }
+ },
+ "c_my_card_was_declined": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at a café counter a woman's card does not work on the card machine, and the barista kindly lets her try again",
+  "moment": "At a café counter with a coffee machine and two takeaway cups ready: Leila holds her bank card above the card machine, which shows a big red cross symbol on its screen; she looks at it with an embarrassed face, one hand on her cheek; Nika the barista behind the counter smiles kindly and gestures to try once more",
+  "show": [
+   "café counter with a coffee machine and two takeaway cups",
+   "card machine with a big red cross symbol",
+   "Leila holding her card, embarrassed, hand on cheek",
+   "Nika the barista smiling kindly, gesturing to try again"
+  ],
+  "hook": "the big red cross on the card machine",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "price tags"
+  ],
+  "cast": [
+   "leila",
+   "nika"
+  ],
+  "reply": "No problem, just try again.",
+  "reply_show": "Nika smiles and gestures toward the card machine",
+  "reply_tr": {
+   "nl": "Geen probleem, probeer het gewoon nog eens.",
+   "de": "Kein Problem, versuchen Sie es einfach noch einmal.",
+   "fr": "Pas de problème, réessayez.",
+   "es": "No pasa nada, inténtelo otra vez.",
+   "it": "Nessun problema, riprovi pure.",
+   "pt": "Sem problema, tente de novo.",
+   "tr": "Sorun değil, tekrar deneyin.",
+   "pl": "Nie ma problemu, proszę spróbować jeszcze raz.",
+   "uk": "Нічого страшного, спробуйте ще раз.",
+   "ar": "لا مشكلة، حاولي مرة أخرى.",
+   "fa": "اشکالی نداره، دوباره امتحان کنید.",
+   "hi": "कोई बात नहीं, फिर से कोशिश कीजिए।",
+   "zh": "没关系，再试一次吧。",
+   "ja": "大丈夫ですよ、もう一度どうぞ。",
+   "ko": "괜찮아요, 다시 해 보세요."
+  }
+ },
+ "c_we_need_to_reschedule_the_deadline_to_next_friday": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in the office a man moves the red deadline flag on the wall calendar one week later, and his boss agrees with relief",
+  "moment": "In an office in front of a large blank wall calendar grid with no writing: Sam lifts a red flag pin from one square and moves it one row down to the square a week later, with a curved dotted arrow between the two squares; a tall pile of unfinished folders sits on the desk beside him; Omid, the boss, holding a coffee mug, nods and breathes out with relief",
+  "show": [
+   "large blank wall calendar grid",
+   "red flag pin moved one row down with a curved dotted arrow",
+   "tall pile of unfinished folders on the desk",
+   "Sam moving the pin",
+   "Omid with a coffee mug, nodding with relief"
+  ],
+  "hook": "the red deadline flag moved one week later with the dotted arrow",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "price tags"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Good idea. That gives us more time.",
+  "reply_show": "Omid nods and breathes out with relief",
+  "reply_tr": {
+   "nl": "Goed idee. Dan hebben we meer tijd.",
+   "de": "Gute Idee. Dann haben wir mehr Zeit.",
+   "fr": "Bonne idée. Ça nous donne plus de temps.",
+   "es": "Buena idea. Así tenemos más tiempo.",
+   "it": "Buona idea. Così abbiamo più tempo.",
+   "pt": "Boa ideia. Assim temos mais tempo.",
+   "tr": "İyi fikir. Böylece daha çok zamanımız olur.",
+   "pl": "Dobry pomysł. Będziemy mieć więcej czasu.",
+   "uk": "Гарна ідея. Так у нас буде більше часу.",
+   "ar": "فكرة جيدة. هذا يعطينا وقتًا أطول.",
+   "fa": "فکر خوبیه. این‌طوری وقت بیشتری داریم.",
+   "hi": "अच्छा विचार है। इससे हमें ज़्यादा समय मिलेगा।",
+   "zh": "好主意。这样我们就有更多时间了。",
+   "ja": "いい考えだね。これで時間に余裕ができる。",
+   "ko": "좋은 생각이에요. 그러면 시간이 더 생기네요."
+  }
  }
 }

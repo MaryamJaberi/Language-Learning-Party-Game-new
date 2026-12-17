@@ -58829,6 +58829,10 @@
    "total": 10,
    "note": "pharmacy bag with cross, medicine box, Rosa with water and pill organiser"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Yusuf is talking. A doctor is listening. Yusuf is the one saying \"The doctor prescribed some medicine.\" to a doctor. A table and a medicine bottle clearly visible.",
   "cast": [
    "yusuf",
@@ -58836,11 +58840,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2299,
@@ -58933,6 +58933,10 @@
    "total": 10,
    "note": "town-hall counter with glass, waiting chairs, Adam stamping the form, red ink pad"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Zara is talking. Sofia looks thoughtful and unsure. Zara is the one saying \"Could you stamp this for me?\" to Sofia.",
   "cast": [
    "leila",
@@ -58940,11 +58944,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2303,
@@ -61731,6 +61731,10 @@
    "total": 9,
    "note": "long rainy queue at concert hall, Adam with umbrella thermos and stool; Nika smiling not worried"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Leila is listening. Tony is the one saying \"I'll queue for tickets if I have to\" to Leila. A table and a ticket clearly visible.",
   "cast": [
    "adam",
@@ -61738,11 +61742,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2418,
@@ -61768,6 +61768,10 @@
    "total": 9,
    "note": "Rona holds noisy earbud away with jagged sound lines, own phone with calm wave; Ryan on park bench"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Nika is listening. Tony is the one saying \"I'm not really into that kind of music\" to Nika. A guitar clearly visible.",
   "cast": [
    "ryan",
@@ -61775,11 +61779,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2419,
@@ -65995,6 +65995,10 @@
    "total": 9,
    "note": "Leila under blanket with tea, Sam in jacket jingling keys, night window; pizza already on table"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room, at night. Zara is smiling. Leila is listening. Zara is the one saying \"I don't feel like going out tonight\" to Leila.",
   "cast": [
    "leila",
@@ -66002,11 +66006,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2572,
@@ -66032,6 +66032,10 @@
    "total": 9,
    "note": "Adam with cake, hand on heart, coat half on; empty cup and plate; Nika already smiling"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila looks sad. Rosa is listening. Leila is the one saying \"I owe you an apology\" to Rosa.",
   "cast": [
    "nika",
@@ -66039,11 +66043,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2573,
@@ -66450,6 +66450,10 @@
    "total": 10,
    "note": "Nika points at pink and brown tubs, puzzled; Adam holds two tasting spoons"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Yusuf looks thoughtful and unsure and is with a hand on the chin. Adam is listening. Yusuf is the one saying \"I'm a bit torn between the two\" to Adam.",
   "cast": [
    "nika",
@@ -66457,11 +66461,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2590,
@@ -70005,14 +70005,17 @@
   "en": "I'll pay by card if that's all right",
   "character": "eva",
   "file": "c_ill_pay_by_card_if_thats_all_right.webp",
-  "prompt": "Card illustration for the phrase \"I'll pay by card if that's all right\". Setting: at a bank counter. Nora is holding some money. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll pay by card if that's all right\". What a learner must understand from the picture alone: at the end of a restaurant meal a man holds up his bank card and the waiter brings the card machine. The moment: At a restaurant table with empty plates, a small bill tray and two glasses: Sam holds up a blue bank card between two fingers with a questioning smile; Adam the waiter, in a black apron, steps up and holds out a small handheld card machine toward him. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: restaurant table with empty plates and a small bill tray, Sam holding up a blue bank card, Adam the waiter in a black apron holding out a handheld card machine. The detail that makes it stick: the bank card held up toward the card machine. Two people talk: the first person says \"I'll pay by card if that's all right\" and the second person answers \"Of course. Here's the machine.\". Show the answer through action and objects, never as words: Adam holds out the handheld card machine. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, price tags. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a bank counter. Nora is holding some money.",
   "cast": [
-   "nora"
+   "sam",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2727,
@@ -70159,15 +70162,17 @@
   "en": "My card was declined",
   "character": "eva",
   "file": "c_my_card_was_declined.webp",
-  "prompt": "Card illustration for the phrase \"My card was declined\". Setting: at a bank counter. Nora is smiling and is holding a card. Luca is listening. Nora is the one saying \"My card was declined\" to Luca. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"My card was declined\". What a learner must understand from the picture alone: at a café counter a woman's card does not work on the card machine, and the barista kindly lets her try again. The moment: At a café counter with a coffee machine and two takeaway cups ready: Leila holds her bank card above the card machine, which shows a big red cross symbol on its screen; she looks at it with an embarrassed face, one hand on her cheek; Nika the barista behind the counter smiles kindly and gestures to try once more. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: café counter with a coffee machine and two takeaway cups, card machine with a big red cross symbol, Leila holding her card, embarrassed, hand on cheek, Nika the barista smiling kindly, gesturing to try again. The detail that makes it stick: the big red cross on the card machine. Two people talk: the first person says \"My card was declined\" and the second person answers \"No problem, just try again.\". Show the answer through action and objects, never as words: Nika smiles and gestures toward the card machine. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, price tags. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a bank counter. Nora is smiling and is holding a card. Luca is listening. Nora is the one saying \"My card was declined\" to Luca.",
   "cast": [
-   "nora",
-   "luca"
+   "leila",
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2734,
@@ -72808,6 +72813,10 @@
    "total": 9,
    "note": "Omid fans two tickets, football on TV, Ryan jumps in scarf; Omid drawn with glasses"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Nika is listening. Tony is the one saying \"I've already booked the tickets\" to Nika. A table and a ticket clearly visible.",
   "cast": [
    "omid",
@@ -72815,11 +72824,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2845,
@@ -82324,15 +82329,17 @@
   "en": "We need to reschedule the deadline to next Friday.",
   "character": "sam",
   "file": "c_we_need_to_reschedule_the_deadline_to_next_friday.webp",
-  "prompt": "Card illustration for the phrase \"We need to reschedule the deadline to next Friday.\". Setting: in an office. Luca is talking. Adam is listening. Luca is the one saying \"We need to reschedule the deadline to next Friday.\" to Adam. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"We need to reschedule the deadline to next Friday.\". What a learner must understand from the picture alone: in the office a man moves the red deadline flag on the wall calendar one week later, and his boss agrees with relief. The moment: In an office in front of a large blank wall calendar grid with no writing: Sam lifts a red flag pin from one square and moves it one row down to the square a week later, with a curved dotted arrow between the two squares; a tall pile of unfinished folders sits on the desk beside him; Omid, the boss, holding a coffee mug, nods and breathes out with relief. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: large blank wall calendar grid, red flag pin moved one row down with a curved dotted arrow, tall pile of unfinished folders on the desk, Sam moving the pin, Omid with a coffee mug, nodding with relief. The detail that makes it stick: the red deadline flag moved one week later with the dotted arrow. Two people talk: the first person says \"We need to reschedule the deadline to next Friday.\" and the second person answers \"Good idea. That gives us more time.\". Show the answer through action and objects, never as words: Omid nods and breathes out with relief. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, price tags. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Luca is talking. Adam is listening. Luca is the one saying \"We need to reschedule the deadline to next Friday.\" to Adam.",
   "cast": [
-   "luca",
-   "adam"
+   "sam",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3227,
