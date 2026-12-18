@@ -40,6 +40,7 @@ interface Props {
   onStart: (settings: SinglePlayerSettings) => void;
   onPracticeMistakes?: () => void;
   onOpenLeitner?: () => void;
+  onOpenPlacementTest?: () => void;
 }
 
 const SinglePlayerSetupModal: React.FC<Props> = ({
@@ -49,7 +50,8 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
   onClose,
   onStart,
   onPracticeMistakes,
-  onOpenLeitner
+  onOpenLeitner,
+  onOpenPlacementTest
 }) => {
   const t = tUI(language);
   const isRTL = isRtlLang(language);
@@ -307,14 +309,29 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
 
           {/* 4. CEFR Difficulty Level Grid - 5 real levels (A1 to C1) */}
           <div className="space-y-1.5 p-2.5 bg-[var(--bg)] border border-[var(--line)] rounded-2xl">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-2">
               <label className="text-[11px] font-bold text-[var(--ink)] flex items-center gap-1.5">
                 <Layers size={13} className="text-[var(--turq)]" />
                 <span>{tx(isRTL, 'انتخاب سطح دشواری (CEFR):', 'Select Level (CEFR):')}</span>
               </label>
-              <span className="text-[10px] font-black px-2 py-0.5 rounded-lg bg-[var(--lapis-soft)] text-[var(--lapis)]">
-                <bdi dir="ltr">{selectedLevel}</bdi>
-              </span>
+              <div className="flex items-center gap-1.5">
+                {onOpenPlacementTest && (
+                  <button
+                    type="button"
+                    data-testid="setup-placement-btn"
+                    onClick={() => {
+                      sound.playClick();
+                      onOpenPlacementTest();
+                    }}
+                    className="text-[10px] font-black px-2 py-0.5 rounded-lg bg-[var(--turq-soft)] text-[var(--turq)] border border-[var(--turq)]/30 cursor-pointer hover:brightness-95"
+                  >
+                    {tx(isRTL, 'تعیین سطح', 'Level Test')}
+                  </button>
+                )}
+                <span className="text-[10px] font-black px-2 py-0.5 rounded-lg bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)]">
+                  <bdi dir="ltr">{selectedLevel}</bdi>
+                </span>
+              </div>
             </div>
 
             {(() => {

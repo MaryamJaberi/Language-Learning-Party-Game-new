@@ -10,6 +10,7 @@ import DuelScreen from '../screens/DuelScreen';
 import PictureDictionaryScreen from '../screens/PictureDictionaryScreen';
 import SinglePlayerReportScreen from '../screens/SinglePlayerReportScreen';
 import { getA0AlphabetCards } from '../utils/a0AlphabetDeck';
+import PlacementTestModal, { hasCompletedPlacement } from '../components/PlacementTestModal';
 
 describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
   beforeEach(() => {
@@ -278,5 +279,25 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     const nlAlpha = getA0AlphabetCards('nl', 'fa', 6);
     expect(nlAlpha.length).toBe(6);
     expect(nlAlpha[0].cefrLevel).toBe('Pre-A1');
+  });
+
+  it('PlacementTestModal allows complete beginners to jump straight to A0 and marks placement completed', () => {
+    const onComplete = vi.fn();
+    render(
+      <PlacementTestModal
+        isOpen
+        uiLanguage="fa"
+        targetLanguage="nl"
+        nativeLanguage="fa"
+        isFirstTimePrompt
+        onClose={vi.fn()}
+        onComplete={onComplete}
+      />
+    );
+    expect(screen.getByTestId('placement-test-modal')).toBeInTheDocument();
+    expect(hasCompletedPlacement('nl')).toBe(false);
+    fireEvent.click(screen.getByTestId('placement-zero-btn'));
+    expect(onComplete).toHaveBeenCalledWith('Pre-A1', true);
+    expect(hasCompletedPlacement('nl')).toBe(true);
   });
 });

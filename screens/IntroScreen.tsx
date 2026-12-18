@@ -76,6 +76,7 @@ interface Props {
   onNext: () => void;
   onQuickStart?: () => void;
   onOpenBlitz?: () => void;
+  onOpenPlacementTest?: () => void;
   onOpenSinglePlayer: () => void;
   onOpenDuel?: () => void;
   onOpenOnline: () => void;
@@ -96,6 +97,7 @@ const IntroScreen: React.FC<Props> = ({
   onNext, 
   onQuickStart,
   onOpenBlitz,
+  onOpenPlacementTest,
   onOpenSinglePlayer,
   onOpenDuel,
   onOpenOnline,
@@ -580,19 +582,37 @@ const IntroScreen: React.FC<Props> = ({
               <>
                 {/* Language-First Header Row: Active Learning Language + Level + Streak + Daily Tips */}
                 <div className="flex items-center justify-between gap-1.5 flex-wrap">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      sound.playClick();
-                      onOpenSinglePlayer();
-                    }}
-                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] text-[11px] font-black text-[var(--ink)] cursor-pointer transition-all"
-                    title={tx(isRTL, 'تغییر زبان یا سطح تمرین', 'Change practice language or level')}
-                  >
-                    <FlagIcon language={targetCode as Language} size={15} />
-                    <span>{targetLangLabel}</span>
-                    <span className="text-[var(--lapis-on-soft)]">• <bdi dir="ltr">{activeCefrInfo.code}</bdi></span>
-                  </button>
+                  <div className="flex items-center gap-1.5 flex-wrap">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        sound.playClick();
+                        onOpenSinglePlayer();
+                      }}
+                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] text-[11px] font-black text-[var(--ink)] cursor-pointer transition-all"
+                      title={tx(isRTL, 'تغییر زبان یا سطح تمرین', 'Change practice language or level')}
+                    >
+                      <FlagIcon language={targetCode as Language} size={15} />
+                      <span>{targetLangLabel}</span>
+                      <span className="text-[var(--lapis-on-soft)]">• <bdi dir="ltr">{activeCefrInfo.code}</bdi></span>
+                    </button>
+
+                    {onOpenPlacementTest && (
+                      <button
+                        type="button"
+                        data-testid="intro-placement-btn"
+                        onClick={() => {
+                          sound.playClick();
+                          onOpenPlacementTest();
+                        }}
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--turq-soft)] hover:brightness-95 border border-[var(--turq)]/35 text-[10.5px] font-black text-[var(--turq)] cursor-pointer active:scale-95 transition-all"
+                        title={tx(isRTL, 'تست سریع تعیین سطح زبان', 'Quick language level placement test')}
+                      >
+                        <Award size={12} />
+                        <span>{tx(isRTL, 'تعیین سطح', 'Level Test')}</span>
+                      </button>
+                    )}
+                  </div>
 
                   <div className="flex items-center gap-1.5">
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--saffron-soft)] text-[var(--ink)] text-[11px] font-black">
