@@ -35529,5 +35529,185 @@
    "ja": "確かに、僕のピザが一番大きかったし！",
    "ko": "공평하네, 내 피자가 제일 컸으니까!"
   }
+ },
+ "c_i_need_to_get_this_prescription_filled": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at a pharmacy counter a woman hands over her prescription and the pharmacist turns to the medicine shelves",
+  "moment": "In a pharmacy with tall shelves of medicine boxes and a green cross shape on the wall: Leila hands a small blank prescription paper across the counter; Adam the pharmacist, in a white coat, takes it and turns half toward the shelves, reaching for a medicine box",
+  "show": [
+   "pharmacy with tall shelves of medicine boxes",
+   "green cross shape on the wall",
+   "Leila handing over a small blank prescription paper",
+   "Adam in a white coat taking it and reaching for a medicine box"
+  ],
+  "hook": "the prescription paper passing across the pharmacy counter",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Of course. One moment, please.",
+  "reply_show": "Adam turns to the shelves and reaches for a medicine box",
+  "reply_tr": {
+   "nl": "Natuurlijk. Een ogenblikje, alstublieft.",
+   "de": "Natürlich. Einen Moment, bitte.",
+   "fr": "Bien sûr. Un instant, s'il vous plaît.",
+   "es": "Por supuesto. Un momento, por favor.",
+   "it": "Certo. Un attimo, per favore.",
+   "pt": "Claro. Um momento, por favor.",
+   "tr": "Tabii. Bir dakika lütfen.",
+   "pl": "Oczywiście. Chwileczkę.",
+   "uk": "Звісно. Хвилинку, будь ласка.",
+   "ar": "بالطبع. لحظة من فضلك.",
+   "fa": "حتماً. یک لحظه لطفاً.",
+   "hi": "ज़रूर। एक पल रुकिए।",
+   "zh": "好的。请稍等。",
+   "ja": "かしこまりました。少々お待ちください。",
+   "ko": "네. 잠시만요."
+  }
+ },
+ "c_im_a_bit_anxious_about_the_results": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "in a clinic waiting room an old man nervously holds a sealed envelope with his test results while his wife comforts him",
+  "moment": "In a clinic waiting room with chairs and a plant: Grandpa Yusuf sits holding a sealed white envelope tightly in both hands, his knee bouncing and a worried face; Grandma Rosa beside him puts her hand on his and smiles warmly",
+  "show": [
+   "clinic waiting room with chairs and a plant",
+   "Yusuf holding a sealed white envelope tightly, worried",
+   "his knee bouncing",
+   "Rosa's hand on his, warm smile"
+  ],
+  "hook": "the sealed envelope gripped in Yusuf's hands",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Don't worry, I'm sure it's fine.",
+  "reply_show": "Rosa puts her hand on his and smiles warmly",
+  "reply_tr": {
+   "nl": "Maak je geen zorgen, het is vast goed.",
+   "de": "Keine Sorge, bestimmt ist alles gut.",
+   "fr": "Ne t'inquiète pas, je suis sûre que ça va.",
+   "es": "No te preocupes, seguro que está bien.",
+   "it": "Non preoccuparti, sono sicura che va bene.",
+   "pt": "Não se preocupe, tenho certeza de que está tudo bem.",
+   "tr": "Merak etme, eminim her şey yolundadır.",
+   "pl": "Nie martw się, na pewno wszystko w porządku.",
+   "uk": "Не хвилюйся, я впевнена, що все добре.",
+   "ar": "لا تقلق، أنا متأكدة أن كل شيء بخير.",
+   "fa": "نگران نباش، مطمئنم همه چی خوبه.",
+   "hi": "चिंता मत करो, मुझे यकीन है सब ठीक है।",
+   "zh": "别担心，肯定没事的。",
+   "ja": "心配しないで、きっと大丈夫よ。",
+   "ko": "걱정 마, 분명 괜찮을 거야."
+  }
+ },
+ "c_i_completely_forgot_about_the_meeting": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a man eating lunch at his desk suddenly sees his colleagues waiting for him in the meeting room and realises he forgot the meeting",
+  "moment": "In an office: Sam sits at his desk with a big sandwich halfway to his mouth, eyes wide in shock, slapping his forehead; behind the glass wall of a meeting room, colleagues sit around a table looking at him and one taps on the glass; Leila stands in the doorway pointing urgently to the meeting room",
+  "show": [
+   "office desk with a big sandwich",
+   "Sam slapping his forehead in shock",
+   "glass-walled meeting room with waiting colleagues",
+   "Leila in the doorway pointing urgently at the meeting room"
+  ],
+  "hook": "the colleagues waiting behind the glass while Sam holds his sandwich",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Quick, they're all waiting for you!",
+  "reply_show": "Leila points urgently at the meeting room",
+  "reply_tr": {
+   "nl": "Snel, ze wachten allemaal op je!",
+   "de": "Schnell, alle warten auf dich!",
+   "fr": "Vite, ils t'attendent tous !",
+   "es": "¡Rápido, todos te están esperando!",
+   "it": "Presto, ti stanno aspettando tutti!",
+   "pt": "Rápido, estão todos esperando por você!",
+   "tr": "Çabuk, herkes seni bekliyor!",
+   "pl": "Szybko, wszyscy na ciebie czekają!",
+   "uk": "Швидше, усі на тебе чекають!",
+   "ar": "بسرعة، الجميع ينتظرونك!",
+   "fa": "زود باش، همه منتظرت هستن!",
+   "hi": "जल्दी करो, सब तुम्हारा इंतज़ार कर रहे हैं!",
+   "zh": "快点，大家都在等你！",
+   "ja": "急いで、みんな待ってるよ！",
+   "ko": "빨리, 다들 기다리고 있어!"
+  }
+ },
+ "c_i_prefer_working_from_home": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a man working at home in slippers with a cat and a coffee tells his colleague on a video call that he prefers it, while the colleague sits in a noisy busy office",
+  "moment": "Split into two halves of one picture: on the left, Sam at a cosy kitchen table at home in a sweater and slippers, a laptop, a big mug of coffee and orange cat Pepper curled up beside the laptop, smiling relaxed; on the right, Omid at a crowded open-plan office desk with people walking behind him and a ringing phone, looking at his screen with an envious smile",
+  "show": [
+   "cosy kitchen table at home with laptop and big mug",
+   "Sam in sweater and slippers, relaxed",
+   "orange cat curled beside the laptop",
+   "Omid in a busy crowded office with a ringing phone, envious smile"
+  ],
+  "hook": "the cat and slippers at home next to the busy office",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Lucky you! It's so noisy here.",
+  "reply_show": "Omid smiles enviously while people rush behind him",
+  "reply_tr": {
+   "nl": "Bofkont! Het is hier zo lawaaierig.",
+   "de": "Du Glücklicher! Hier ist es so laut.",
+   "fr": "Veinard ! C'est tellement bruyant ici.",
+   "es": "¡Qué suerte! Aquí hay mucho ruido.",
+   "it": "Beato te! Qui c'è così tanto rumore.",
+   "pt": "Sortudo! Aqui é muito barulhento.",
+   "tr": "Şanslısın! Burası çok gürültülü.",
+   "pl": "Szczęściarz! Tu jest tak głośno.",
+   "uk": "Щасливчик! Тут так галасливо.",
+   "ar": "محظوظ! المكان صاخب جدًا هنا.",
+   "fa": "خوش به حالت! اینجا خیلی شلوغه.",
+   "hi": "किस्मत वाले हो! यहाँ बहुत शोर है।",
+   "zh": "真羡慕你！这里太吵了。",
+   "ja": "いいなあ！こっちはすごくうるさいよ。",
+   "ko": "좋겠다! 여긴 너무 시끄러워."
+  }
  }
 }
