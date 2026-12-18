@@ -254,6 +254,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
         {isRequestedTargetUnsupported && (
           <div
             role="status"
+            data-testid="dict-unsupported-lang-banner"
             className="rounded-xl border border-[var(--line)] bg-[var(--lapis-soft)]/50 px-3 py-2 text-[11px] font-bold text-[var(--ink)] leading-snug"
           >
             {tx(

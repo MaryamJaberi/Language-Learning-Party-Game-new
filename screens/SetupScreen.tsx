@@ -192,6 +192,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
   // Party Mode Tab: 'local' (1 Phone) vs 'online' (Online Room) vs 'nearby' (Nearby In-Person Meetups)
   const [partyTab, setPartyTab] = useState<'local' | 'online' | 'nearby'>('local');
   const [isMeetupMapOpen, setIsMeetupMapOpen] = useState(false);
+  const [showAdvancedSettings, setShowAdvancedSettings] = useState(false);
 
   // Local UI states
   const [isSheetOpen, setIsSheetOpen] = useState(false);
@@ -715,7 +716,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           }`}
         >
           <Smartphone size={15} className="shrink-0" />
-          <span className="truncate">{t.localOnePhone || (tx(isFa, 'حضوری (۱ گوشی)', 'Local (1 Phone)'))}</span>
+          <span className="truncate">{tx(isFa, 'حضوری', 'Local')}</span>
         </button>
 
         <button
@@ -731,7 +732,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           }`}
         >
           <Globe size={15} className="shrink-0" />
-          <span className="truncate">{t.onlineMultiPhone || (tx(isFa, 'اتاق آنلاین', 'Online Room'))}</span>
+          <span className="truncate">{tx(isFa, 'آنلاین', 'Online')}</span>
         </button>
 
         <button
@@ -748,7 +749,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           }`}
         >
           <MapPin size={15} className="shrink-0" />
-          <span className="truncate">{tx(isFa, 'دورهمی اطراف', 'Nearby Meetups')}</span>
+          <span className="truncate">{tx(isFa, 'اطراف من', 'Nearby')}</span>
         </button>
       </div>
 
@@ -920,7 +921,9 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
                       {currentTargetLangInfo.short}
                     </span>
                     <span className="text-xs font-extrabold text-[var(--ink)] truncate">
-                      {currentTargetLangInfo.name} {isFa ? (PERSIAN_LANG_NAMES[currentTargetLangInfo.code] || '') : ''}
+                      {isFa
+                        ? (PERSIAN_LANG_NAMES[currentTargetLangInfo.code] || currentTargetLangInfo.name)
+                        : currentTargetLangInfo.name}
                     </span>
                     <span
                       role="button"
@@ -1088,14 +1091,14 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
             <Award size={14} className="text-[var(--lapis)]" />
             <span>{t.cefrLevel || (tx(isRTL, 'سطح تسلط و دشواری (CEFR)', 'Proficiency Level (CEFR)'))}</span>
           </div>
-          <span className="text-[11px] font-black px-2 py-0.5 rounded-lg bg-[var(--lapis-soft)] text-[var(--lapis)] border border-[var(--lapis)]/20 shadow-xs whitespace-nowrap">
-            {activeCefrInfo?.badge}
+          <span className="text-[11px] font-black px-2 py-0.5 rounded-lg bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] border border-[var(--lapis)]/20 shadow-xs whitespace-nowrap">
+            <bdi dir="ltr">{activeCefrInfo?.badge}</bdi>
           </span>
         </div>
 
-        {/* Level Pills Responsive Grid (All 13 CEFR levels: A0 to C2) */}
+        {/* Single-Row Horizontal Scroll CEFR Level Strip (Compact, Zero Vertical Bloat) */}
         <div 
-          className="grid grid-cols-4 sm:grid-cols-7 gap-1.5"
+          className="flex items-center gap-1.5 overflow-x-auto scrollbar-none pb-1 -mx-0.5 px-0.5 flex-nowrap"
           role="radiogroup" 
           aria-label={t.cefrLevel || (tx(isRTL, 'سطح دشواری', 'Proficiency Level'))}
         >
@@ -1110,14 +1113,13 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
               sound.playToggle();
               updateSettings('cefrLevel', 'all');
             }}
-            className={`py-2 px-1 rounded-xl border flex flex-col items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[44px] ${
+            className={`min-w-[54px] shrink-0 py-2 px-3 rounded-xl border flex items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[42px] ${
               settings.cefrLevel === 'all'
-                ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs -translate-y-0.5 font-bold'
-                : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-medium'
+                ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs font-black'
+                : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-bold'
             }`}
           >
-            <span className="font-black text-xs leading-none mb-0.5">ALL</span>
-            <span className="text-[9.5px] leading-tight truncate max-w-[95%] opacity-90">{tx(isRTL, 'همه', 'All')}</span>
+            <span className="text-xs leading-none whitespace-nowrap">{tx(isRTL, 'همه', 'ALL')}</span>
           </button>
           {CEFR_LEVELS.map(level => {
             const isSelected = settings.cefrLevel !== 'all' && currentCefr === level.id;
@@ -1133,14 +1135,13 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
                   sound.playToggle();
                   updateSettings('cefrLevel', level.id as CEFRLevel);
                 }}
-                className={`py-2 px-1 rounded-xl border flex flex-col items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[44px] ${
+                className={`min-w-[50px] shrink-0 py-2 px-3 rounded-xl border flex items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[42px] ${
                   isSelected
-                    ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs -translate-y-0.5 font-bold'
-                    : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-medium'
+                    ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs font-black'
+                    : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-bold'
                 }`}
               >
-                <span className="font-black text-xs leading-none mb-0.5">{level.code}</span>
-                <span className="text-[9.5px] leading-tight truncate max-w-[95%] opacity-90">{levelName}</span>
+                <bdi dir="ltr" className="text-xs leading-none whitespace-nowrap">{level.code}</bdi>
               </button>
             );
           })}
@@ -1164,7 +1165,8 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
         )}
       </section>
 
-      {/* PANEL 3: PLAYER COUNT (4, 6, 8) */}
+      {/* PANEL 3: PLAYER COUNT (4, 6, 8) — Shown only in Local mode */}
+      {partyTab === 'local' && (
       <section className="panel">
         <div className="lab whitespace-nowrap">{t.howManyPlayers || (tx(isFa, 'تعداد بازیکنان', 'How many players?'))}</div>
         <div className="seg" id="players">
@@ -1189,9 +1191,41 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           })}
         </div>
       </section>
+      )}
+
+      {/* COLLAPSIBLE ADVANCED SETTINGS ACCORDION (Rounds, Duration, Switches, Direction) */}
+      {partyTab === 'local' && (
+      <div className="mt-3">
+        <button
+          type="button"
+          data-testid="setup-advanced-toggle"
+          aria-expanded={showAdvancedSettings}
+          onClick={() => {
+            sound.playClick();
+            setShowAdvancedSettings(v => !v);
+          }}
+          className="w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-[var(--panel)] border border-[var(--line)] hover:border-[var(--lapis)]/50 flex items-center justify-between gap-2 text-start cursor-pointer transition-all shadow-xs"
+        >
+          <div className="min-w-0">
+            <div className="text-xs font-black text-[var(--ink)]">
+              {tx(isFa, 'تنظیمات پیشرفته بازی', 'Advanced Game Settings')}
+            </div>
+            <div className="text-[11px] font-bold text-[var(--mute)] truncate">
+              {txt(isFa, '{0} راند • {1} • {2}', '{0} rounds • {1} • {2}', [
+                toPersian(settings.roundsCount, isFa),
+                formatTime(settings.roundDuration),
+                dirOptions.find(d => d.id === (settings.cardGameMode || 'mixed'))?.text || ''
+              ])}
+            </div>
+          </div>
+          <ChevronDown size={16} className={`text-[var(--mute)] shrink-0 transition-transform duration-200 ${showAdvancedSettings ? 'rotate-180' : ''}`} />
+        </button>
+      </div>
+      )}
 
       {/* PANEL 3: LUGGAGE LOCK WHEELS (Rounds & Separate Minutes / Seconds Turn Time) */}
-      <section className="panel">
+      {partyTab === 'local' && showAdvancedSettings && (
+      <section className="panel animate-fade-in">
         <div className="lock">
           {/* Rounds Column */}
           <div className="flex flex-col items-center">
@@ -1332,9 +1366,11 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           </div>
         </div>
       </section>
+      )}
 
       {/* PANEL 4: SWITCHES & TRANSLATION DIRECTION */}
-      <section className="panel">
+      {partyTab === 'local' && showAdvancedSettings && (
+      <section className="panel animate-fade-in">
         {/* Row 1: Auto Pronunciation */}
         <div className="row-ux">
           <div className="min-w-0 pr-2 rtl:pr-0 rtl:pl-2">
@@ -1425,13 +1461,16 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           })}
         </div>
       </section>
+      )}
 
-      {/* POOL SIZE GUARD WARNING BANNER */}
+      {/* POOL SIZE GUARD & STICKY BOTTOM ACTION BAR (Only for Local 1-Phone Party mode) */}
+      {partyTab === 'local' && (
+      <>
       {isPoolEmpty ? (
         <div className="mx-4 sm:mx-6 mb-3 p-3 rounded-2xl bg-rose-500/15 border border-rose-500/30 text-rose-700 dark:text-rose-300 text-xs font-bold flex items-center gap-2 animate-fade-in text-start">
           <AlertTriangle size={18} className="shrink-0 text-rose-600" />
           <span>
-            {txt(isRTL, 'ترکیب سطح ({0}) و موضوعات انتخابی هیچ کارتی ندارد (۰ کارت). لطفاً دسته‌های موضوعی دیگری را اضافه کنید یا سطح را به «همه سطوح» تغییر دهید.', 'No cards available for this CEFR level and topic selection (0 cards). Please choose more categories or select All levels.', [activeCefrInfo?.title || settings.cefrLevel])}
+            {txt(isRTL, 'ترکیب سطح ({0}) و موضوعات انتخابی هیچ کارتی ندارد (۰ کارت). لطفاً دسته‌های موضوعی دیگری را اضافه کنید یا سطح را به «همه سطوح» تغییر دهید.', 'No cards available for this CEFR level and topic selection (0 cards). Please choose more categories or select All levels.', [activeCefrInfo ? getCefrText(activeCefrInfo.name, settings.language) : settings.cefrLevel])}
           </span>
         </div>
       ) : isPoolInsufficient ? (
@@ -1443,8 +1482,8 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
         </div>
       ) : null}
 
-      {/* STICKY BOTTOM ACTION BAR */}
-      <div className="start-bar">
+      {/* STICKY BOTTOM ACTION BAR (Solid surface so content never peeks awkwardly underneath) */}
+      <div className="start-bar bg-[var(--bg)]/95 backdrop-blur-md border-t border-[var(--line)] pt-2.5 pb-3">
         <button 
           type="button"
           className="start-btn disabled:opacity-50 disabled:cursor-not-allowed"
@@ -1470,6 +1509,8 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           {isRTL ? <ArrowLeft size={20} className="shrink-0" /> : <ArrowRight size={20} className="shrink-0" />}
         </button>
       </div>
+      </>
+      )}
 
       {/* GUIDE BOTTOM SHEET */}
       <div 

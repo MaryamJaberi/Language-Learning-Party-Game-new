@@ -3,11 +3,14 @@ import { describe, test, expect, vi, beforeEach } from 'vitest';
 import { render, fireEvent, screen } from '@testing-library/react';
 import {
   buildShareableResultText,
+  claimDailyChest,
+  getLeagueMeta,
   getLifecyclePrompt,
   getRetentionProfile,
   markPostRoundWord,
   recordCompletedRound,
   rollVariableReward,
+  updateNotificationPref,
 } from '../src/services/retentionService';
 import { getCardMasteryStatus } from '../src/services/dictionaryMasteryService';
 import { getLeitnerState } from '../leitnerBoxService';
@@ -170,5 +173,63 @@ describe('Phase 4 QA: Behavioral Retention, Quick-Start, Post-Round Review & Edg
     expect(screen.queryByTestId('endgame-quick-review')).toBeNull();
     expect(buildShareableResultText({ winners: [], players: [], playedCards: [], accuracy: 100, streak: 1, isRTL: false })).toContain('Dour');
     expect(rollVariableReward({ accuracy: 95, totalCards: 5, isNewBestScore: false, gamesPlayed: 2, rng: () => 0.1 })?.id).toBe('golden_precision');
+  });
+
+  test('6. Streak Freeze rescues a 1-day gap, Daily Quest Chest awards +1 freeze & +40 trophies, and Android notification bridge syncs', () => {
+    const cards = [1, 2, 3, 4, 5].map((i) => sampleCard(`q_${i}`, `Word ${i}`, `کلمه ${i}`));
+    const day1 = recordCompletedRound({ score: 100, correctCards: cards, mode: 'duel', now: new Date('2026-12-10T10:00:00Z') });
+    expect(day1.profile.streakFreezes).toBe(1);
+    expect(day1.profile.dailyStreak).toBe(1);
+    expect(getLeagueMeta(day1.profile.trophies).nameEn).toBe('Bronze League');
+
+    // All 3 daily quests completed -> claim chest (+1 freeze, +40 trophies)
+    const chest = claimDailyChest(new Date('2026-12-10T10:00:00Z'));
+    expect(chest.claimed).toBe(true);
+    expect(chest.profile.streakFreezes).toBe(2);
+    expect(chest.profile.trophies).toBeGreaterThanOrEqual(65);
+
+    // Miss 1 full day (Dec 10 -> Dec 12): Streak Freeze automatically rescues streak!
+    const day3 = recordCompletedRound({ score: 80, correctCards: [cards[0]], mode: 'solo', now: new Date('2026-12-12T10:00:00Z') });
+    expect(day3.profile.dailyStreak).toBe(2);
+    expect(day3.profile.streakFreezes).toBe(1);
+
+    // Android offline notification bridge sync
+    const scheduleSpy = vi.fn().mockReturnValue(true);
+    (window as any).AndroidNotificationBridge = {
+      isAvailable: () => true,
+      requestPermission: () => true,
+      scheduleDailyReminders: scheduleSpy,
+      cancelDailyReminders: vi.fn(),
+    };
+    updateNotificationPref({ enabled: true }, [{ title: 'Test', body: 'Body' }], true);
+    expect(scheduleSpy).toHaveBeenCalledTimes(1);
+    delete (window as any).AndroidNotificationBridge;
+  });
+
+  test('7. IntroScreen prioritizes Solo + 60s Blitz + Daily Quests and moves Meetup Map out of header into Party section', () => {
+    const onOpenBlitz = vi.fn();
+    const { container } = render(
+      <IntroScreen
+        language="fa"
+        settings={DEFAULT_SETTINGS}
+        onUpdateSettings={vi.fn()}
+        onLanguageChange={vi.fn()}
+        onNext={vi.fn()}
+        onQuickStart={vi.fn()}
+        onOpenBlitz={onOpenBlitz}
+        onOpenSinglePlayer={vi.fn()}
+        onOpenOnline={vi.fn()}
+        onOpenHistory={vi.fn()}
+      />
+    );
+
+    // Map is NOT in top header anymore, it lives in the Party section!
+    expect(container.querySelector('#header-meetup-map-btn')).toBeNull();
+    expect(screen.getByTestId('party-meetup-map-btn')).toBeInTheDocument();
+    expect(screen.getByTestId('intro-daily-quests')).toBeInTheDocument();
+    expect(screen.getByTestId('intro-notif-toggle-btn')).toBeInTheDocument();
+
+    fireEvent.click(screen.getByTestId('intro-blitz-btn'));
+    expect(onOpenBlitz).toHaveBeenCalledTimes(1);
   });
 });

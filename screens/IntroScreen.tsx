@@ -12,7 +12,15 @@ import { LanguagePickerModal } from '../components/LanguagePickerModal';
 import { UserProfileModal } from '../components/lazyModals';
 import { SoundHeaderButton } from '../components/SoundHeaderButton';
 import ArcadeBackground from '../components/ArcadeBackground';
-import { getRetentionProfile, getLifecyclePrompt } from '../src/services/retentionService';
+import {
+  claimDailyChest,
+  getLeagueMeta,
+  getLifecyclePrompt,
+  getRetentionProfile,
+  updateNotificationPref,
+  type RetentionProfile,
+} from '../src/services/retentionService';
+import { Bell, BellOff, Gift } from 'lucide-react';
 import { BookOpenText, 
   Gamepad2, 
   Trophy, 
@@ -64,6 +72,7 @@ interface Props {
   onLanguageChange: (l: Language) => void;
   onNext: () => void;
   onQuickStart?: () => void;
+  onOpenBlitz?: () => void;
   onOpenSinglePlayer: () => void;
   onOpenDuel?: () => void;
   onOpenOnline: () => void;
@@ -83,6 +92,7 @@ const IntroScreen: React.FC<Props> = ({
   onLanguageChange, 
   onNext, 
   onQuickStart,
+  onOpenBlitz,
   onOpenSinglePlayer,
   onOpenDuel,
   onOpenOnline,
@@ -98,6 +108,8 @@ const IntroScreen: React.FC<Props> = ({
   const [mascotBounce, setMascotBounce] = useState(false);
   const [partyEmote, setPartyEmote] = useState<string | null>(null);
   const [user, setUser] = useState<User | null>(null);
+  const [retProfile, setRetProfile] = useState<RetentionProfile>(() => getRetentionProfile());
+  const [chestToast, setChestToast] = useState<string | null>(null);
   const [avatarFailed, setAvatarFailed] = useState(false);
   useEffect(() => { setAvatarFailed(false); }, [user?.photoURL]);
   const [isAuthLoading, setIsAuthLoading] = useState(false);
@@ -251,10 +263,10 @@ const IntroScreen: React.FC<Props> = ({
       {/* Retro Arcade Ambient Background (Exclusive to Intro Page) */}
       <ArcadeBackground />
       
-      {/* Top Bar: Material 3 Top App Bar (44x44dp Touch Targets, Symmetrical Spacing) */}
-      <div className="w-full max-w-sm sm:max-w-md flex items-center justify-between px-1 mb-3 shrink-0 gap-2">
+      {/* Top Bar: Clean Material 3 Top App Bar */}
+      <div className="w-full max-w-sm sm:max-w-md flex items-center justify-between px-0.5 mb-2 shrink-0 gap-1.5">
         <div className="flex items-center gap-1.5 shrink-0">
-          {/* Language button: Flag icon (Unified Circular Action) */}
+          {/* Language button */}
           <button
             id="header-language-btn"
             data-testid="header-language-btn"
@@ -263,11 +275,11 @@ const IntroScreen: React.FC<Props> = ({
               sound.playClick();
               setIsLanguageModalOpen(true);
             }}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] rounded-full border border-[var(--line)] shadow-xs text-xs font-bold text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
+            className="w-10 h-10 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] rounded-full border border-[var(--line)] shadow-xs text-xs font-bold text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
             title={`${t.changeLanguage} (${currentLangInfo.nativeName || currentLangInfo.name})`}
             aria-label={t.changeLanguage || (tx(isRTL, 'تغییر زبان', 'Change Language'))}
           >
-            <FlagIcon language={language} size={22} />
+            <FlagIcon language={language} size={20} />
           </button>
 
           {/* Quick Day / Night Theme Toggle */}
@@ -280,7 +292,7 @@ const IntroScreen: React.FC<Props> = ({
               const next = toggleLightDarkMode();
               setResolvedTheme(resolveThemeMode(next.mode));
             }}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] rounded-full border border-[var(--line)] shadow-xs text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
+            className="w-10 h-10 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] rounded-full border border-[var(--line)] shadow-xs text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
             title={
               resolvedTheme === 'dark'
                 ? tx(isRTL, 'تغییر به حالت روز', 'Switch to Light Mode')
@@ -293,66 +305,48 @@ const IntroScreen: React.FC<Props> = ({
             }
           >
             {resolvedTheme === 'dark' ? (
-              <Sun size={19} className="text-[var(--saffron)]" />
+              <Sun size={18} className="text-[var(--saffron)]" />
             ) : (
-              <Moon size={19} className="text-[var(--lapis)]" />
+              <Moon size={18} className="text-[var(--lapis)]" />
             )}
           </button>
         </div>
 
-        {/* Top Controls: Sound, Help, AI Coach, Map & Profile (Unified 44x44dp Circular Chrome) */}
-        <div className="flex items-center gap-2">
-          {/* Sound Mute / Unmute Button */}
-          <SoundHeaderButton variant="icon-only" language={language} className="w-11 h-11 p-0 justify-center rounded-full border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] shadow-xs active:scale-95 transition-all" />
+        {/* Right Controls: Sound, Help, AI Coach & Profile */}
+        <div className="flex items-center gap-1.5">
+          <SoundHeaderButton variant="icon-only" language={language} className="w-10 h-10 p-0 justify-center rounded-full border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] shadow-xs active:scale-95 transition-all" />
 
-          {/* Help / Guide button */}
           <button
             id="header-guide-btn"
             onClick={handleOpenHelpWithNudge}
             aria-label={t.guide || (tx(isRTL, 'راهنما', 'Guide'))}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--ink)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
+            className="w-10 h-10 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--ink)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
             title={t.gameRules || (tx(isRTL, 'راهنمای بازی', 'Game Rules'))}
           >
-            <BookOpen size={20} className={!hasSeenGuideNudge ? 'text-[var(--lapis)]' : ''} />
+            <BookOpen size={18} className={!hasSeenGuideNudge ? 'text-[var(--lapis)]' : ''} />
             {!hasSeenGuideNudge && (
-              <span className="absolute -top-0.5 -end-0.5 w-2.5 h-2.5 rounded-full bg-[var(--saffron)] border-2 border-[var(--panel)]" />
+              <span className="absolute top-0.5 end-0.5 w-2 h-2 rounded-full bg-[var(--saffron)] border border-[var(--panel)]" />
             )}
           </button>
 
-          {/* AI Coach & Referee Button (Gemini AI) */}
           <button
             id="header-ai-coach-btn"
             onClick={() => {
               sound.playClick();
               setIsAICoachOpen(true);
             }}
-            aria-label={tx(isRTL, 'مربی و داور هوشمند دور (Gemini AI)', 'Turn AI Coach & Game Referee (Gemini AI)')}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--saffron)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
-            title={tx(isRTL, 'مربی هوشمند و داور بازی دور (Gemini AI)', 'Turn AI Coach & Game Referee (Gemini AI)')}
+            aria-label={tx(isRTL, 'مربی و داور هوشمند دور', 'AI Coach & Game Referee')}
+            className="w-10 h-10 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--saffron)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
+            title={tx(isRTL, 'مربی هوشمند و داور بازی', 'AI Coach & Referee')}
           >
-            <Bot size={20} className="text-[var(--saffron)]" />
+            <Bot size={18} className="text-[var(--saffron)]" />
           </button>
 
-          {/* Public Nearby Meetups Map (Open to all users) */}
-          <button
-            id="header-meetup-map-btn"
-            onClick={() => {
-              sound.playClick();
-              setIsAdminMeetupMapOpen(true);
-            }}
-            aria-label={tx(isRTL, 'نقشه دورهمی‌های اطراف (Google Maps)', 'Nearby Meetups Map (Google Maps)')}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--turq)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
-            title={tx(isRTL, 'دورهمی‌های حضوری اطراف روی نقشه', 'Find Nearby In-Person Meetups')}
-          >
-            <MapPin size={20} className="text-[var(--turq)]" />
-          </button>
-
-          {/* User Profile button (Hosts History, Records & Leaderboard) */}
           <button
             id="header-profile-btn"
             onClick={handleHistoryClick}
             aria-label={t.userProfileTitle || (tx(isRTL, 'پروفایل کاربری', 'User Profile'))}
-            className="w-11 h-11 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--ink)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
+            className="w-10 h-10 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] text-[var(--ink)] border border-[var(--line)] rounded-full shadow-xs active:scale-95 transition-all cursor-pointer relative"
             title={t.userProfileTitle || (tx(isRTL, 'پروفایل کاربری', 'User Profile'))}
           >
             {user?.photoURL && !avatarFailed ? (
@@ -364,80 +358,33 @@ const IntroScreen: React.FC<Props> = ({
                 referrerPolicy="no-referrer"
               />
             ) : (
-              <UserIcon size={20} />
+              <UserIcon size={18} />
             )}
-            {/* Small status dot if logged in */}
             {user && (
-              <span className="absolute top-1 end-1 w-2.5 h-2.5 rounded-full bg-emerald-500 border-2 border-[var(--panel)]" />
+              <span className="absolute top-0.5 end-0.5 w-2 h-2 rounded-full bg-emerald-500 border border-[var(--panel)]" />
             )}
           </button>
         </div>
       </div>
 
-      {/* Friendly, Calm Guide Invitation Nudge */}
-      {!hasSeenGuideNudge && (
-        <div 
-          onClick={handleOpenHelpWithNudge}
-          className="w-full max-w-sm sm:max-w-md mx-auto mb-2.5 p-2.5 rounded-2xl bg-[var(--panel)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs flex items-center justify-between gap-2.5 cursor-pointer transition-all active:scale-[0.98] group animate-fade-in"
-        >
-          <div className="flex items-center gap-2.5 min-w-0 text-start">
-            <div className="w-8 h-8 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0">
-              <BookOpen size={16} />
-            </div>
-            <div className="min-w-0">
-              <div className="text-xs font-black text-[var(--ink)] flex items-center gap-1.5 truncate">
-                <span>{tx(isRTL, 'با ۴ سبک جذاب بازی «دور» آشنا شوید!', 'Discover the 4 exciting game modes!')}</span>
-              </div>
-              <div className="text-[10px] text-[var(--mute)] font-medium truncate">
-                {tx(isRTL, 'دورهمی تیمی • دوئل دونفره • چالش تک‌نفره • جعبه لایتنر', 'Team Party • 2P Duel • Single-Player • Leitner Box')}
-              </div>
-            </div>
+      {/* Open, Calm Brand Header (No heavy container box — frees up mobile above-the-fold space) */}
+      <div className="relative w-full max-w-sm sm:max-w-md mx-auto mt-1 mb-2.5 shrink-0">
+        <div className="flex items-center justify-center gap-3 py-1.5">
+          <div 
+            onClick={handleMascotClick}
+            className="cursor-pointer transition-transform hover:scale-105 active:scale-95 inline-block relative select-none shrink-0"
+            title={tx(isRTL, 'برای شادی بزن روی کاراکتر!', 'Tap mascot for party cheer!')}
+          >
+            <TeamMascot color="BLUE" size={46} className={mascotBounce ? 'animate-bounce' : ''} />
+            {partyEmote && (
+              <span className="absolute -top-3 -right-2 text-2xl animate-ping select-none">{partyEmote}</span>
+            )}
           </div>
-          <div className="flex items-center gap-1 shrink-0">
-            <span className="text-[10px] bg-[var(--lapis)] text-white font-black px-2.5 py-1 rounded-lg shadow-2xs group-hover:brightness-110 flex items-center gap-1">
-              <span>{tx(isRTL, 'راهنما', 'Guide')}</span>
-            </span>
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                sound.playClick();
-                setHasSeenGuideNudge(true);
-                try {
-                  localStorage.setItem('dor_guide_nudge_seen', 'true');
-                } catch {}
-              }}
-              className="p-1 rounded-full text-[var(--mute)] hover:text-[var(--ink)] hover:bg-[var(--line)]/50 cursor-pointer"
-              aria-label={t.dismiss || (tx(isRTL, 'رد کردن', 'Dismiss'))}
-              title={t.dismiss || (tx(isRTL, 'رد کردن', 'Dismiss'))}
-            >
-              <X size={13} />
-            </button>
-          </div>
-        </div>
-      )}
-
-      {/* Hero Modern Card Area (Material Design 3 Surface Container) — mt-auto here and mb-auto on the modes keep hero and modes together, centred, instead of two islands with a big gap */}
-      <div className="relative w-full max-w-sm sm:max-w-md mx-auto mt-auto shrink-0">
-        <div className="bg-[var(--panel)] border border-[var(--line)] p-5 sm:p-6 text-center flex flex-col justify-center min-h-[170px] sm:min-h-[185px] rounded-[24px] shadow-sm transition-all">
-          {/* Interactive Mascot & Hero Title */}
-          <div className="py-1 flex flex-col items-center">
-            {/* Mascot Character with bouncy party feel */}
-            <div 
-              onClick={handleMascotClick}
-              className="cursor-pointer transition-transform hover:scale-105 active:scale-95 inline-block relative mb-2.5 select-none"
-              title={tx(isRTL, 'برای شادی بزن روی کاراکتر!', 'Tap mascot for party cheer!')}
-            >
-              <TeamMascot color="BLUE" size={60} className={mascotBounce ? 'animate-bounce' : ''} />
-              {partyEmote && (
-                <span className="absolute -top-3 -right-2 text-2xl animate-ping select-none">{partyEmote}</span>
-              )}
-            </div>
-
-            <h1 className="text-4xl sm:text-5xl font-black text-[var(--ink)] leading-none tracking-tight font-display mb-1.5">
+          <div className="text-start min-w-0">
+            <h1 className="text-3xl sm:text-4xl font-black text-[var(--ink)] leading-none tracking-tight font-display">
               {t.title || 'دور'}
             </h1>
-            <h2 className="text-sm sm:text-base font-bold text-[var(--lapis)] leading-snug font-display max-w-xs mx-auto">
+            <h2 className="text-xs sm:text-sm font-bold text-[var(--mute)] leading-snug font-display mt-0.5 truncate">
               {t.subtitle || (tx(isRTL, 'هیجان حدس کلمات و یادگیری زبان', 'Word Guessing Party Game'))}
             </h2>
           </div>
@@ -501,33 +448,85 @@ const IntroScreen: React.FC<Props> = ({
           </div>
         )}
 
-        {/* Quick-Start Activation (<15s) + Client-Side Retention Progress Strip */}
+        {/* SOLO-FIRST HERO: Retention Progress, Daily Quests, Micro-Word Notifications & Dead-Time Instant Play */}
         <div
           data-testid="intro-retention-strip"
-          className="w-full rounded-2xl border border-[var(--lapis)]/25 bg-[var(--panel)] p-3 shadow-xs space-y-2 text-start"
+          className="w-full rounded-2xl border border-[var(--lapis)]/25 bg-[var(--panel)] p-3 shadow-xs space-y-2.5 text-start"
         >
           {(() => {
-            const retProfile = getRetentionProfile();
             const lifecycleMsg = getLifecyclePrompt(retProfile, isRTL);
+            const league = getLeagueMeta(retProfile.trophies || 0);
+            const dq = retProfile.dailyQuests;
+            const allQuestsDone = Boolean(dq && dq.quests.every((q) => q.progress >= q.target));
+            const notifOn = Boolean(retProfile.notificationPref?.enabled);
+
+            const handleToggleNotifications = () => {
+              sound.playClick();
+              const nextEnabled = !notifOn;
+              const sampleMicroWords = [
+                { title: tx(isRTL, '💡 کلمهٔ امروز: Een glas thee', '💡 Word of the Day: Een glas thee'), body: tx(isRTL, 'یک استکان چای — لمس کن تا تلفظش را بشنوی', 'A glass of tea — tap to practice!') },
+                { title: tx(isRTL, '💡 نکتهٔ سریع: Centraal Station', '💡 Quick Tip: Centraal Station'), body: tx(isRTL, 'ایستگاه مرکزی قطار — ۶۰ ثانیه تمرین؟', 'Central Station — 60s practice?') },
+                { title: tx(isRTL, '💡 عبارت روز: Tot morgen!', '💡 Daily Phrase: Tot morgen!'), body: tx(isRTL, 'تا فردا! — استریکت را زنده نگه دار', 'See you tomorrow! Keep your streak alive') },
+              ];
+              const updated = updateNotificationPref({ enabled: nextEnabled }, sampleMicroWords, isRTL);
+              setRetProfile(updated);
+              setChestToast(
+                nextEnabled
+                  ? tx(isRTL, '🔔 نوتیف کلمهٔ روز (۳ بار در روز) و نجات استریک فعال شد!', '🔔 Daily micro-words (3x/day) & streak rescue enabled!')
+                  : tx(isRTL, 'نوتیفیکیشن روزانه خاموش شد.', 'Daily reminders turned off.')
+              );
+              window.setTimeout(() => setChestToast(null), 3200);
+            };
+
+            const handleClaimChest = () => {
+              sound.playWinner();
+              const { claimed, profile: nextP } = claimDailyChest();
+              if (claimed) {
+                setRetProfile(nextP);
+                setChestToast(tx(isRTL, '🎁 صندوقچه باز شد! +۱ فریز استریک ❄️ و +۴۰ کاپ 🏆', '🎁 Chest opened! +1 Streak Freeze ❄️ & +40 Trophies 🏆'));
+                window.setTimeout(() => setChestToast(null), 3500);
+              }
+            };
+
             return (
               <>
-                <div className="flex items-center justify-between gap-2 flex-wrap">
+                <div className="flex items-center justify-between gap-1.5 flex-wrap">
                   <div className="flex items-center gap-1.5 flex-wrap">
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--saffron-soft)] text-[var(--ink)] text-[11px] font-black">
                       <span>🔥</span>
                       <span>{tx(isRTL, `${retProfile.dailyStreak} روز`, `${retProfile.dailyStreak}d`)}</span>
                     </span>
-                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--ink)] text-[11px] font-black">
-                      <span>✨</span>
-                      <span>{tx(isRTL, `${retProfile.masteredWordIds.length} واژه`, `${retProfile.masteredWordIds.length} words`)}</span>
+                    <span
+                      title={tx(isRTL, 'فریز استریک: اگر یک روز یادت رفت، استریکت را نجات می‌دهد', 'Streak Freeze protects a missed day')}
+                      className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300 text-[11px] font-black"
+                    >
+                      <span>❄️</span>
+                      <span>{retProfile.streakFreezes ?? 1}</span>
                     </span>
-                    {retProfile.unlockedBadges.length > 0 && (
-                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--lapis-soft)] text-[var(--lapis)] text-[11px] font-black">
-                        <span>🏅</span>
-                        <span>{retProfile.unlockedBadges.length}</span>
-                      </span>
-                    )}
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--ink)] text-[11px] font-black">
+                      <span>{league.icon}</span>
+                      <span>{retProfile.trophies ?? 0}</span>
+                    </span>
                   </div>
+
+                  <button
+                    type="button"
+                    data-testid="intro-notif-toggle-btn"
+                    onClick={handleToggleNotifications}
+                    title={tx(isRTL, 'ارسال روزانه ۲–۳ کلمه و یادآور استریک در نوتیفیکیشن', 'Daily 2–3 micro-words & streak rescue notifications')}
+                    className={`min-h-[30px] px-2.5 py-1 rounded-full border text-[10.5px] font-black flex items-center gap-1 cursor-pointer active:scale-95 transition-all ${
+                      notifOn
+                        ? 'bg-[var(--lapis)] border-[var(--lapis)] text-white'
+                        : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)]'
+                    }`}
+                  >
+                    {notifOn ? <Bell size={12} /> : <BellOff size={12} />}
+                    <span>{notifOn ? tx(isRTL, 'کلمهٔ روز فعال', 'Daily Tips On') : tx(isRTL, 'نوتیف کلمهٔ روز', 'Daily Tips')}</span>
+                  </button>
+                </div>
+
+                {/* Instant Dead-Time Action Buttons (Solo 15s + 60s Instant Blitz) */}
+                <div className="grid grid-cols-2 gap-2">
                   {onQuickStart && (
                     <button
                       type="button"
@@ -536,125 +535,203 @@ const IntroScreen: React.FC<Props> = ({
                         sound.playStartGame();
                         onQuickStart();
                       }}
-                      className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-xs font-black flex items-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer shrink-0"
+                      className="min-h-[42px] px-3 py-2 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
                     >
                       <Sparkles size={14} />
                       <span>{tx(isRTL, 'شروع فوری (۱۵ ثانیه)', 'Quick Play (15s)')}</span>
                     </button>
                   )}
+                  {onOpenBlitz && (
+                    <button
+                      type="button"
+                      data-testid="intro-blitz-btn"
+                      onClick={() => {
+                        sound.playStartGame();
+                        onOpenBlitz();
+                      }}
+                      className="min-h-[42px] px-3 py-2 rounded-xl bg-[var(--saffron)] hover:brightness-105 text-[var(--on-saffron)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
+                    >
+                      <Zap size={14} />
+                      <span>{tx(isRTL, 'دوئل ۶۰ ثانیه‌ای ⚡', '60s Blitz ⚡')}</span>
+                    </button>
+                  )}
                 </div>
+
+                {/* 3 Daily Quests Mini Progress */}
+                {dq && (
+                  <div className="space-y-1 pt-0.5" data-testid="intro-daily-quests">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[10.5px] font-black text-[var(--mute)]">
+                        {tx(isRTL, 'مأموریت‌های امروز', "Today's Quests")}
+                      </span>
+                      {allQuestsDone && !dq.chestClaimed && (
+                        <button
+                          type="button"
+                          data-testid="claim-daily-chest-btn"
+                          onClick={handleClaimChest}
+                          className="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-black flex items-center gap-1 animate-pulse cursor-pointer"
+                        >
+                          <Gift size={11} />
+                          <span>{tx(isRTL, 'باز کردن صندوقچه 🎁', 'Claim Chest 🎁')}</span>
+                        </button>
+                      )}
+                    </div>
+                    <div className="grid grid-cols-3 gap-1.5">
+                      {dq.quests.map((q) => {
+                        const done = q.progress >= q.target;
+                        return (
+                          <div
+                            key={q.id}
+                            className={`rounded-lg border px-1.5 py-1 text-[10px] font-bold leading-tight ${
+                              done
+                                ? 'bg-emerald-500/12 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
+                                : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)]'
+                            }`}
+                          >
+                            <div className="truncate">{tx(isRTL, q.titleFa, q.titleEn)}</div>
+                            <div className="text-[9.5px] font-black mt-0.5">
+                              {done ? '✓' : `${q.progress}/${q.target}`}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+
                 <p className="text-[11px] text-[var(--mute)] font-bold leading-snug">
-                  {lifecycleMsg}
+                  {chestToast || lifecycleMsg}
                 </p>
               </>
             );
           })()}
         </div>
 
-        {/* MODE 1: بازی دورهمی گروهی (Group Party - Local Pass&Play + Online Multiplayer Room) */}
-        <div 
-          id="intro-party-btn"
-          role="button"
-          tabIndex={0}
-          aria-label={t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
-          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playStartGame(); onNext(); } }}
-          onClick={() => {
-            sound.playStartGame();
-            onNext();
-          }}
-          className="group relative w-full min-h-[66px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-              <Users size={22} />
+        {/* SOLO LEARNING SECTION (Compact 2-Column Grid for Zero Vertical Clutter) */}
+        <div className={`grid gap-2 ${onOpenDictionary ? 'grid-cols-2' : 'grid-cols-1'}`}>
+          <div
+            id="intro-single-player-btn"
+            role="button"
+            tabIndex={0}
+            aria-label={t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
+            onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenSinglePlayer(); } }}
+            onClick={() => {
+              sound.playClick();
+              onOpenSinglePlayer();
+            }}
+            className="group relative w-full min-h-[76px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--turq)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-2 text-start active:scale-[0.98]"
+          >
+            <div className="flex items-center justify-between">
+              <div className="w-9 h-9 rounded-xl bg-[var(--turq-soft)] text-[var(--turq)] flex items-center justify-center shrink-0">
+                <GraduationCap size={19} />
+              </div>
+              <span className="text-[var(--mute)] group-hover:text-[var(--turq)]">
+                {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
+              </span>
             </div>
-            <span className="text-base sm:text-lg font-black text-[var(--ink)] leading-tight truncate">
-              {t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
-            </span>
-          </div>
-
-          <div className="text-[var(--mute)] group-hover:text-[var(--lapis)] transition-colors flex items-center justify-center shrink-0">
-            {isRTL ? <ChevronLeft size={20} /> : <ChevronRight size={20} />}
-          </div>
-        </div>
-
-        {/* MODE 2: دوئل دونفره (1v1 Speed Duel - Local & Online) */}
-        <div
-          id="intro-duel-btn"
-          role="button"
-          tabIndex={0}
-          aria-label={t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
-          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenDuel?.(); } }}
-          onClick={() => {
-            sound.playClick();
-            onOpenDuel?.();
-          }}
-          className="group relative w-full min-h-[66px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--vermilion)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-xl bg-[var(--vermilion-soft)] text-[var(--vermilion)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-              <Swords size={22} />
-            </div>
-            <span className="text-base sm:text-lg font-black text-[var(--ink)] leading-tight truncate">
-              {t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
-            </span>
-          </div>
-
-          <div className="text-[var(--mute)] group-hover:text-[var(--vermilion)] transition-colors flex items-center justify-center shrink-0">
-            {isRTL ? <ChevronLeft size={20} /> : <ChevronRight size={20} />}
-          </div>
-        </div>
-
-        {/* MODE 3: چالش تک‌نفره (Solo Challenge & Leitner) */}
-        <div
-          id="intro-single-player-btn"
-          role="button"
-          tabIndex={0}
-          aria-label={t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
-          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenSinglePlayer(); } }}
-          onClick={() => {
-            sound.playClick();
-            onOpenSinglePlayer();
-          }}
-          className="group relative w-full min-h-[66px] p-3.5 sm:p-4 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--turq)] shadow-xs hover:shadow-md transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
-        >
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-xl bg-[var(--turq-soft)] text-[var(--turq)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-              <GraduationCap size={22} />
-            </div>
-            <span className="text-base sm:text-lg font-black text-[var(--ink)] leading-tight truncate">
+            <span className="text-xs sm:text-sm font-black text-[var(--ink)] leading-snug line-clamp-2">
               {t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
             </span>
           </div>
 
-          <div className="text-[var(--mute)] group-hover:text-[var(--turq)] transition-colors flex items-center justify-center shrink-0">
-            {isRTL ? <ChevronLeft size={20} /> : <ChevronRight size={20} />}
-          </div>
+          {onOpenDictionary && (
+            <button
+              type="button"
+              id="intro-dictionary-btn"
+              onClick={() => {
+                sound.playClick();
+                onOpenDictionary();
+              }}
+              className="group w-full min-h-[76px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-2 text-start active:scale-[0.98]"
+            >
+              <div className="flex items-center justify-between w-full">
+                <span className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] flex items-center justify-center shrink-0">
+                  <BookOpenText size={18} />
+                </span>
+                <span className="text-[var(--mute)] group-hover:text-[var(--lapis)]">
+                  {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
+                </span>
+              </div>
+              <span className="block text-xs sm:text-sm font-black text-[var(--ink)] leading-snug line-clamp-2">
+                {tx(isRTL, 'دیکشنری تصویری', 'Picture dictionary')}
+              </span>
+            </button>
+          )}
         </div>
 
-        {/* دیکشنری تصویری */}
-        {onOpenDictionary && (
-          <button
-            type="button"
-            id="intro-dictionary-btn"
-            onClick={() => {
-              sound.playClick();
-              onOpenDictionary();
-            }}
-            className="group w-full min-h-[60px] px-3.5 py-3 rounded-2xl bg-[var(--panel)]/85 hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs transition-all cursor-pointer flex items-center justify-between gap-2.5 text-start"
-          >
-            <span className="flex items-center gap-3 min-w-0">
-              <span className="w-10 h-10 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center shrink-0">
-                <BookOpenText size={19} />
-              </span>
-              <span className="min-w-0">
-                <span className="block text-sm font-black text-[var(--ink)] leading-tight truncate">{tx(isRTL, 'دیکشنری تصویری', 'Picture dictionary')}</span>
-                <span className="block text-[11px] text-[var(--mute)] font-medium leading-tight truncate">{tx(isRTL, 'فامیل، حیوان‌ها، مکان‌ها، شغل‌ها و …', 'Family, animals, places, jobs and more')}</span>
-              </span>
+        {/* GROUP & PARTY SECTION (Compact 2-Column Grid + Nearby Meetups Pill) */}
+        <div className="w-full pt-0.5 space-y-2">
+          <div className="flex items-center justify-between px-1">
+            <span className="text-[11px] font-black text-[var(--mute)]">
+              {tx(isRTL, 'بازی دورهمی و چندنفره', 'Party & Multiplayer')}
             </span>
-            <span className="text-[var(--mute)] group-hover:text-[var(--lapis)] shrink-0">{isRTL ? <ChevronLeft size={18} /> : <ChevronRight size={18} />}</span>
-          </button>
-        )}
+            <button
+              type="button"
+              id="party-meetup-map-btn"
+              data-testid="party-meetup-map-btn"
+              onClick={() => {
+                sound.playClick();
+                setIsAdminMeetupMapOpen(true);
+              }}
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--turq-soft)] text-[var(--turq)] border border-[var(--turq)]/30 text-[10.5px] font-black cursor-pointer active:scale-95 transition-all"
+            >
+              <MapPin size={12} />
+              <span>{tx(isRTL, 'دورهمی‌های اطراف', 'Nearby Meetups')}</span>
+            </button>
+          </div>
+
+          <div className="grid grid-cols-2 gap-2">
+            <div
+              id="intro-party-btn"
+              role="button"
+              tabIndex={0}
+              aria-label={t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
+              onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playStartGame(); onNext(); } }}
+              onClick={() => {
+                sound.playStartGame();
+                onNext();
+              }}
+              className="group relative w-full min-h-[76px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-2 text-start active:scale-[0.98]"
+            >
+              <div className="flex items-center justify-between">
+                <div className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] flex items-center justify-center shrink-0">
+                  <Users size={18} />
+                </div>
+                <span className="text-[var(--mute)] group-hover:text-[var(--lapis)]">
+                  {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
+                </span>
+              </div>
+              <span className="text-xs sm:text-sm font-black text-[var(--ink)] leading-snug line-clamp-2">
+                {t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
+              </span>
+            </div>
+
+            <div
+              id="intro-duel-btn"
+              role="button"
+              tabIndex={0}
+              aria-label={t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
+              onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenDuel?.(); } }}
+              onClick={() => {
+                sound.playClick();
+                onOpenDuel?.();
+              }}
+              className="group relative w-full min-h-[76px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--vermilion)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-2 text-start active:scale-[0.98]"
+            >
+              <div className="flex items-center justify-between">
+                <div className="w-9 h-9 rounded-xl bg-[var(--vermilion-soft)] text-[var(--vermilion)] flex items-center justify-center shrink-0">
+                  <Swords size={18} />
+                </div>
+                <span className="text-[var(--mute)] group-hover:text-[var(--vermilion)]">
+                  {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
+                </span>
+              </div>
+              <span className="text-xs sm:text-sm font-black text-[var(--ink)] leading-snug line-clamp-2">
+                {t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
+              </span>
+            </div>
+          </div>
+        </div>
 
         {/* Legal, Privacy Policy & Styled Version Badge */}
         <div className="flex items-center justify-center gap-2.5 pt-1.5 text-xs text-[var(--mute)] font-medium">

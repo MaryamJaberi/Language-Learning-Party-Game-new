@@ -78,11 +78,8 @@ export const LeitnerScreen: React.FC<Props> = ({
     setIsFlipped(false);
     setReviewResult(null);
     setSelectedAnswer(null);
-    if (activeCardIndex + 1 < dueQuestions.length) {
-      setActiveCardIndex(prev => prev + 1);
-    } else {
-      setActiveCardIndex(0);
-    }
+    // dueQuestions refreshes with the reviewed card removed, so index 0 is always the next due card
+    setActiveCardIndex(0);
   };
 
   // Due Cards for Today
@@ -208,7 +205,7 @@ export const LeitnerScreen: React.FC<Props> = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [reviewResult, currentDueItem, reflexChoices, expectedLeitnerAnswer, leitnerState.targetLanguage]);
+  }, [reviewResult, currentDueItem, reflexChoices, expectedLeitnerAnswer, leitnerState.targetLanguage, showExitModal, showNotificationModal]);
 
   return (
     <div 

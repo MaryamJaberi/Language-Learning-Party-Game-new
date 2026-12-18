@@ -126,12 +126,12 @@ export function checkAndApplyDailyDecay(state: LeitnerState): LeitnerState {
   state.lastVisitDate = today;
   state.missedDayWarningShown = true;
 
-  // Soft 1-box demotion on missed days (prevents discouraging full wipes while reinforcing memory)
+  // Demote all unmastered cards back to Box 0 (House 1) on missed consecutive days
   state.cards = state.cards.map(c => {
     if (c.boxIndex < LEITNER_INTERVALS.length) {
       return {
         ...c,
-        boxIndex: Math.max(0, c.boxIndex - 1),
+        boxIndex: 0,
         nextReviewDate: today
       };
     }

@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { 
   Language,
+  CEFRLevel,
   GameSettings, 
   GameStatus, 
   GameHistoryEntry, 
@@ -60,6 +61,7 @@ import { tx, txt } from './i18n/runtime';
 import { mixPatternCardsIntoSession } from './patterns';
 import { initThemeSystem } from './themeManager';
 import { recordCompletedRound } from './src/services/retentionService';
+import BlitzDuelModal from './components/BlitzDuelModal';
 
 type ScreenType = 'INTRO' | 'LANGUAGE_SELECT' | 'CATEGORIES' | 'SETUP' | 'PLAYERS' | 'SEATING_CONFIRM' | 'GAME' | 'HISTORY' | 'HELP' | 'ONLINE_LOBBY' | 'ONLINE_GAME' | 'SINGLE_PLAYER' | 'SINGLE_REPORT' | 'DUEL_GAME' | 'ONLINE_DUEL' | 'LEITNER' | 'DICTIONARY';
 
@@ -91,6 +93,8 @@ const App: React.FC = () => {
 
   // Single-Player State
   const [isSingleSetupOpen, setIsSingleSetupOpen] = useState(false);
+  const [isBlitzOpen, setIsBlitzOpen] = useState(false);
+  const [blitzCards, setBlitzCards] = useState<LanguageCard[]>([]);
   const [isLeaderboardOpen, setIsLeaderboardOpen] = useState(false);
   const [singlePlayerSettings, setSinglePlayerSettings] = useState<SinglePlayerSettings>({
     targetLanguage: 'en',
@@ -110,14 +114,17 @@ const App: React.FC = () => {
   const [onlinePlayerId, setOnlinePlayerId] = useState<number>(0);
   const [initialRoomCode, setInitialRoomCode] = useState<string>('');
 
-  // Check URL query parameters for ?room=CODE
+  // Check URL query parameters for ?room=CODE or ?duel=CODE
   useEffect(() => {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
       const roomParam = params.get('room');
+      const duelParam = params.get('duel');
       if (roomParam) {
         setInitialRoomCode(roomParam.trim().toUpperCase());
         setCurrentScreen('ONLINE_LOBBY');
+      } else if (duelParam) {
+        void handleStartOnlineDuel(duelParam.trim().toUpperCase());
       }
     }
   }, []);
@@ -280,24 +287,29 @@ const App: React.FC = () => {
 
   useEffect(() => {
     const isSoundOn = settings.soundEnabled ?? true;
-    const isIntroScreen = currentScreen === 'INTRO';
-
-    // Background music plays ONLY on the first screen (Intro)
-    sound.setBgmAllowed(isIntroScreen);
+    // Background music is removed globally; only UI SFX and pronunciation TTS play
+    sound.setBgmAllowed(false);
     sound.setSoundEnabled(isSoundOn);
     sound.setBgmDucking(false);
-
-    if (isSoundOn && isIntroScreen && !(typeof document !== 'undefined' && document.hidden)) {
-      sound.startMenuBGM();
-    } else {
-      sound.stopBGM();
-    }
+    sound.stopBGM();
   }, [settings.soundEnabled, currentScreen]);
+
+  const [appToast, setAppToast] = useState<string | null>(null);
+  const appToastTimerRef = useRef<number | null>(null);
+  const showAppToast = (msg: string) => {
+    setAppToast(msg);
+    if (appToastTimerRef.current) window.clearTimeout(appToastTimerRef.current);
+    appToastTimerRef.current = window.setTimeout(() => setAppToast(null), 4500);
+  };
 
   useEffect(() => {
     if (typeof sound?.addMuteListener === 'function') {
       const unsub = sound.addMuteListener((muted) => {
-        setSettings(prev => ({ ...prev, soundEnabled: !muted }));
+        setSettings(prev => {
+          const next = { ...prev, soundEnabled: !muted };
+          try { localStorage.setItem('dor_settings', JSON.stringify(next)); } catch {}
+          return next;
+        });
       });
       return unsub;
     }
@@ -792,6 +804,25 @@ const App: React.FC = () => {
     });
   };
 
+  /** 60-Second Instant Blitz Duel ("Dead-Time" Quick Match) */
+  const handleOpenBlitz = async () => {
+    const targetLang = settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl';
+    const nativeLang = settings.nativeLanguage || settings.language || (isRtlLang(settings.language) ? 'fa' : 'en');
+    const level =
+      settings.cefrLevel && settings.cefrLevel !== 'all'
+        ? settings.cefrLevel
+        : singlePlayerSettings.cefrLevel || 'A1';
+    const decksPending = loadDecksIfNeeded([targetLang, nativeLang, 'en']);
+    if (decksPending) await decksPending;
+    const pool = getUniqueCardsForSession(targetLang, nativeLang, level, settings.selectedCategories, 14, false);
+    const fallbackPool =
+      pool.length > 0
+        ? pool
+        : buildSessionCardPool([targetLang], settings.selectedCategories, level, nativeLang, 'standard').slice(0, 14);
+    setBlitzCards(fallbackPool);
+    setIsBlitzOpen(true);
+  };
+
   const handlePracticeWeakCards = (weakCards: LanguageCard[]) => {
     setSinglePlayerCards(weakCards);
     setSinglePlayerSettings(prev => ({
@@ -862,7 +893,7 @@ const App: React.FC = () => {
           '👾'
         );
         if ('error' in joinResult) {
-          alert(joinResult.error);
+          showAppToast(joinResult.error);
           return;
         }
         setOnlineDuelRoom(joinResult.room);
@@ -913,7 +944,7 @@ const App: React.FC = () => {
       }
     } catch (e: any) {
       console.error('Error starting online duel:', e);
-      alert(tx(isRtlLang(settings.language), 'خطا در برقراری ارتباط با سرور آنلاین', 'Failed to connect to online room'));
+      showAppToast(tx(isRtlLang(settings.language), 'ارتباط با سرور آنلاین برقرار نشد. اینترنت خود را بررسی کنید و دوباره تلاش کنید.', 'Could not connect to the online room. Please check your connection and try again.'));
     }
   };
 
@@ -1003,6 +1034,21 @@ const App: React.FC = () => {
       {/* Remote Version Gate (Force Update / Optional Update Banner) */}
       <UpdateGate language={settings.language} />
 
+      {/* 60-Second Instant Blitz Duel Modal */}
+      <BlitzDuelModal
+        isOpen={isBlitzOpen}
+        onClose={() => setIsBlitzOpen(false)}
+        cards={blitzCards}
+        targetLanguage={settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl'}
+        nativeLanguage={settings.nativeLanguage || settings.language || 'fa'}
+        cefrLevel={(settings.cefrLevel && settings.cefrLevel !== 'all' ? settings.cefrLevel : singlePlayerSettings.cefrLevel || 'A1') as CEFRLevel}
+        isRTL={isRtlLang(settings.language)}
+        onPlayAgain={() => {
+          setIsBlitzOpen(false);
+          setTimeout(() => { handleOpenBlitz(); }, 50);
+        }}
+      />
+
       {/* Offline PWA Connectivity Indicator */}
       <OfflineIndicator language={settings.language} />
 
@@ -1015,6 +1061,7 @@ const App: React.FC = () => {
           onLanguageChange={handleGlobalLanguageChange}
           onNext={() => setCurrentScreen('SETUP')}
           onQuickStart={handleQuickStart}
+          onOpenBlitz={handleOpenBlitz}
           onOpenSinglePlayer={handleOpenSinglePlayer}
           onOpenDuel={handleOpenDuel}
           onOpenOnline={() => setCurrentScreen('ONLINE_LOBBY')}
@@ -1043,7 +1090,7 @@ const App: React.FC = () => {
             setOnlineDuelMyRole(myRole);
             setCurrentScreen('ONLINE_DUEL');
           }}
-          onBack={() => setCurrentScreen('INTRO')}
+          onBack={() => setCurrentScreen('SETUP')}
         />
       )}
 
@@ -1075,7 +1122,7 @@ const App: React.FC = () => {
           settings={settings}
           onSave={saveSettings}
           onNext={() => setCurrentScreen('SETUP')}
-          onBack={() => setCurrentScreen('INTRO')}
+          onBack={() => setCurrentScreen('SETUP')}
           onOpenHelp={() => openHelp('languageSelect')}
         />
       )}
@@ -1097,7 +1144,7 @@ const App: React.FC = () => {
           settings={settings}
           onSave={saveSettings}
           onNext={prepareGameSeating}
-          onBack={() => setCurrentScreen('INTRO')}
+          onBack={() => setCurrentScreen('SETUP')}
           onOpenHelp={() => openHelp('rules')}
           onOpenOnline={() => setCurrentScreen('ONLINE_LOBBY')}
         />
@@ -1168,7 +1215,7 @@ const App: React.FC = () => {
       {currentScreen === 'HISTORY' && (
         <HistoryScreen
           history={history}
-          onBack={() => setCurrentScreen('INTRO')}
+          onBack={() => setCurrentScreen('SETUP')}
           language={settings.language}
         />
       )}
@@ -1299,6 +1346,25 @@ const App: React.FC = () => {
         language={settings.language}
         onClose={() => setIsLeaderboardOpen(false)}
       />}
+
+      {appToast && (
+        <div
+          role="alert"
+          data-testid="app-error-toast"
+          dir={isRtlLang(settings.language) ? 'rtl' : 'ltr'}
+          className="fixed bottom-5 left-1/2 -translate-x-1/2 z-[120] w-[calc(100%-2rem)] max-w-sm bg-[var(--panel)] border border-[var(--vermilion)]/50 text-[var(--ink)] rounded-2xl px-4 py-3 shadow-2xl flex items-center justify-between gap-3 animate-fade-in"
+        >
+          <span className="text-xs font-bold leading-relaxed">{appToast}</span>
+          <button
+            type="button"
+            onClick={() => setAppToast(null)}
+            aria-label={tx(isRtlLang(settings.language), 'بستن', 'Close')}
+            className="w-8 h-8 rounded-full bg-[var(--bg)] border border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center shrink-0 text-xs font-black cursor-pointer"
+          >
+            ✕
+          </button>
+        </div>
+      )}
 
       </React.Suspense>
     </main>

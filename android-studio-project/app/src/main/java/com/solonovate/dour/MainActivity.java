@@ -35,6 +35,7 @@ public class MainActivity extends Activity {
     private TextToSpeech textToSpeech;
     private volatile boolean ttsReady = false;
     private static final int PERMISSION_REQUEST_CODE = 101;
+    private static final int NOTIFICATION_PERMISSION_REQUEST_CODE = 102;
     private static final String APP_URL = BuildConfig.APP_URL;
 
     private String getAppHost() {
@@ -109,6 +110,42 @@ public class MainActivity extends Activity {
                     textToSpeech.stop();
                 }
             } catch (Exception ignored) {}
+        }
+    }
+
+    private class AndroidNotificationBridge {
+        @JavascriptInterface
+        public boolean isAvailable() {
+            return true;
+        }
+
+        @JavascriptInterface
+        public boolean requestPermission() {
+            if (Build.VERSION.SDK_INT >= 33) {
+                if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
+                    runOnUiThread(new Runnable() {
+                        @Override
+                        public void run() {
+                            requestPermissions(
+                                new String[]{Manifest.permission.POST_NOTIFICATIONS},
+                                NOTIFICATION_PERMISSION_REQUEST_CODE
+                            );
+                        }
+                    });
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        @JavascriptInterface
+        public boolean scheduleDailyReminders(final String payloadJson) {
+            return MicroWordReminderReceiver.scheduleFromPayload(getApplicationContext(), payloadJson);
+        }
+
+        @JavascriptInterface
+        public void cancelDailyReminders() {
+            MicroWordReminderReceiver.cancelAll(getApplicationContext(), true);
         }
     }
 
@@ -214,8 +251,9 @@ public class MainActivity extends Activity {
         settings.setSupportMultipleWindows(true);
         settings.setCacheMode(WebSettings.LOAD_DEFAULT);
 
-        // Expose native Android TextToSpeech bridge to the web app
+        // Expose native Android TextToSpeech & Local Notification bridges to the web app
         webView.addJavascriptInterface(new AndroidTTSBridge(), "AndroidTTS");
+        webView.addJavascriptInterface(new AndroidNotificationBridge(), "AndroidNotificationBridge");
 
         // On-demand microphone permission for pronunciation practice (origin-validated)
         webView.setWebChromeClient(new WebChromeClient() {

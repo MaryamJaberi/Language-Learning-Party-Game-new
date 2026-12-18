@@ -243,15 +243,16 @@ export const DuelSetupModal: React.FC<Props> = ({
             </div>
           )}
 
-          {/* Players Card Configuration (Clean Name Inputs without Avatars) */}
-          <div className="grid grid-cols-2 gap-3">
+          {/* Players Card Configuration (Only for local single-phone 1v1 mode) */}
+          {deviceMode === 'single_phone' && (
+          <div className="grid grid-cols-2 gap-3" data-testid="duel-local-players">
             {/* Player 1 (Blue) */}
-            <div className="p-3 bg-blue-50/60 dark:bg-blue-950/20 border-2 border-[#2347C5]/40 rounded-2xl space-y-2">
+            <div className="p-3 bg-[var(--lapis-soft)]/50 border-2 border-[var(--lapis)]/40 rounded-2xl space-y-2">
               <div className="flex items-center justify-between">
-                <span className="text-[11px] font-black text-[#2347C5]">
+                <span className="text-[11px] font-black text-[var(--lapis-on-soft)]">
                   {tx(isRTL, 'بازیکن ۱ (پایین / آبی)', 'Player 1 (Bottom / Blue)')}
                 </span>
-                <span className="w-5 h-5 rounded-md bg-[#2347C5] text-white text-[10px] font-black flex items-center justify-center">
+                <span className="w-5 h-5 rounded-md bg-[var(--lapis)] text-[var(--on-lapis)] text-[10px] font-black flex items-center justify-center">
                   #{uiDigits(isRTL, 1)}
                 </span>
               </div>
@@ -260,18 +261,18 @@ export const DuelSetupModal: React.FC<Props> = ({
                 value={player1Name}
                 onChange={e => setPlayer1Name(e.target.value)}
                 maxLength={16}
-                className="w-full text-xs font-bold px-2.5 py-2 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[var(--ink)] outline-none focus:border-[#2347C5]"
+                className="w-full text-xs font-bold px-2.5 py-2 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[var(--ink)] outline-none focus:border-[var(--lapis)]"
                 placeholder={tx(isRTL, 'نام بازیکن ۱', 'Player 1')}
               />
             </div>
 
             {/* Player 2 (Red) */}
-            <div className="p-3 bg-red-50/60 dark:bg-red-950/20 border-2 border-[#E0533C]/40 rounded-2xl space-y-2">
+            <div className="p-3 bg-[var(--vermilion-soft)]/60 border-2 border-[var(--vermilion)]/40 rounded-2xl space-y-2">
               <div className="flex items-center justify-between">
-                <span className="text-[11px] font-black text-[#E0533C]">
+                <span className="text-[11px] font-black text-[var(--vermilion)]">
                   {tx(isRTL, 'بازیکن ۲ (بالا / قرمز)', 'Player 2 (Top / Red)')}
                 </span>
-                <span className="w-5 h-5 rounded-md bg-[#E0533C] text-white text-[10px] font-black flex items-center justify-center">
+                <span className="w-5 h-5 rounded-md bg-[var(--vermilion)] text-white text-[10px] font-black flex items-center justify-center">
                   #{uiDigits(isRTL, 2)}
                 </span>
               </div>
@@ -280,11 +281,12 @@ export const DuelSetupModal: React.FC<Props> = ({
                 value={player2Name}
                 onChange={e => setPlayer2Name(e.target.value)}
                 maxLength={16}
-                className="w-full text-xs font-bold px-2.5 py-2 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[var(--ink)] outline-none focus:border-[#E0533C]"
+                className="w-full text-xs font-bold px-2.5 py-2 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[var(--ink)] outline-none focus:border-[var(--vermilion)]"
                 placeholder={tx(isRTL, 'نام بازیکن ۲', 'Player 2')}
               />
             </div>
           </div>
+          )}
 
           {/* Match Score Target */}
           <div className="bg-[var(--bg)] p-3 rounded-2xl border border-[var(--line)] space-y-2">
@@ -441,18 +443,18 @@ export const DuelSetupModal: React.FC<Props> = ({
             )}
           </div>
 
-          {/* Unified CEFR Difficulty Level Responsive Segment Grid (A1 to C1) */}
+          {/* Unified Single-Row Horizontal Scroll CEFR Level Strip */}
           <div className="bg-[var(--bg)] p-3 rounded-2xl border border-[var(--line)] space-y-2">
             <div className="flex items-center justify-between text-xs font-bold">
               <span className="text-[var(--ink)]">
                 {tx(isRTL, 'سطح تسلط و دشواری (CEFR):', 'Proficiency Level (CEFR):')}
               </span>
-              <span className="text-[11px] font-black px-2 py-0.5 rounded-lg bg-[var(--lapis-soft)] text-[var(--lapis)]">
-                {cefrLevel === 'all' ? 'A1' : cefrLevel}
+              <span className="text-[11px] font-black px-2 py-0.5 rounded-lg bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)]">
+                <bdi dir="ltr">{cefrLevel === 'all' ? 'A1' : cefrLevel}</bdi>
               </span>
             </div>
 
-            <div className="grid grid-cols-4 sm:grid-cols-7 gap-1.5" role="radiogroup" aria-label={tx(isRTL, 'سطح دشواری', 'Proficiency Level')}>
+            <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none pb-1 -mx-0.5 px-0.5 flex-nowrap" role="radiogroup" aria-label={tx(isRTL, 'سطح دشواری', 'Proficiency Level')}>
               {CEFR_LEVELS.map(lvl => {
                 const isSelected = (cefrLevel === 'all' ? 'A1' : cefrLevel) === lvl.id;
                 const subText = getCefrText(lvl.name, uiLanguage) || lvl.id;
@@ -462,18 +464,18 @@ export const DuelSetupModal: React.FC<Props> = ({
                     type="button"
                     role="radio"
                     aria-checked={isSelected}
+                    title={subText}
                     onClick={() => {
                       sound.playToggle();
                       setCefrLevel(lvl.id as CEFRLevel);
                     }}
-                    className={`min-h-[44px] py-2 px-1 rounded-xl text-center flex flex-col items-center justify-center transition-all cursor-pointer ${
+                    className={`min-w-[50px] shrink-0 min-h-[42px] py-2 px-3 rounded-xl text-center flex items-center justify-center transition-all cursor-pointer active:scale-95 ${
                       isSelected
-                        ? 'bg-[var(--lapis)] text-white shadow-xs font-black'
+                        ? 'bg-[var(--lapis)] text-[var(--on-lapis)] shadow-xs font-black'
                         : 'bg-[var(--panel)] text-[var(--ink)] border border-[var(--line)] hover:border-[var(--lapis)]/40 font-bold'
                     }`}
                   >
-                    <span className="text-xs leading-none">{lvl.code}</span>
-                    <span className={`text-[9.5px] mt-0.5 truncate max-w-[95%] ${isSelected ? 'text-white/80' : 'text-[var(--mute)]'}`}>{subText}</span>
+                    <bdi dir="ltr" className="text-xs leading-none whitespace-nowrap">{lvl.code}</bdi>
                   </button>
                 );
               })}

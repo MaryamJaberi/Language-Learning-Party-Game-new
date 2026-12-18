@@ -209,9 +209,20 @@ export const DuelScreen: React.FC<Props> = ({
     }
   };
 
+  // Cleanup pending round timeout on unmount
+  useEffect(() => {
+    return () => {
+      if (roundTimerRef.current) clearTimeout(roundTimerRef.current);
+    };
+  }, []);
+
   // Rematch
   const handleRematch = () => {
     sound.playStartGame();
+    if (roundTimerRef.current) {
+      clearTimeout(roundTimerRef.current);
+      roundTimerRef.current = null;
+    }
     setP1Score(0);
     setP2Score(0);
     setP1Streak(0);
@@ -219,6 +230,8 @@ export const DuelScreen: React.FC<Props> = ({
     setP1SabotageUsed(false);
     setP2SabotageUsed(false);
     setMatchWinner(null);
+    setRoundWinner(null);
+    setIsRoundResolving(false);
     setCardIndex(prev => prev + 1);
   };
 
@@ -254,10 +267,9 @@ export const DuelScreen: React.FC<Props> = ({
       {/* 1. TOP ZONE: PLAYER 2 (Red) */}
       {/* ======================================================== */}
       <div 
-        className={`w-full p-2.5 sm:p-3 flex flex-col justify-between transition-transform duration-300 ${isFaceToFace ? 'rotate-180' : ''} ${
+        className={`w-full flex-1 min-h-0 p-2.5 sm:p-3 flex flex-col justify-between transition-transform duration-300 ${isFaceToFace ? 'rotate-180' : ''} ${
           isLockedP2 ? 'bg-red-500/10' : ''
         }`}
-        style={{ height: '43%' }}
       >
         {/* P2 Header & Score Bar */}
         <div className="flex items-center justify-between">
@@ -319,12 +331,12 @@ export const DuelScreen: React.FC<Props> = ({
       {/* ======================================================== */}
       {/* 2. MIDDLE ARENA: Tug-of-War Bar, Question & Stop Game ONLY */}
       {/* ======================================================== */}
-      <div className="w-full bg-[var(--panel)] border-y-2 border-[var(--line)] p-2 sm:p-2.5 flex flex-col justify-between shadow-md relative z-10" style={{ height: '14%' }}>
+      <div className="w-full shrink-0 bg-[var(--panel)] border-y-2 border-[var(--line)] p-2 sm:p-2.5 flex flex-col justify-between shadow-md relative z-10">
         
         {/* Dynamic Tug-of-War Gauge */}
         <div className="w-full h-2 rounded-full bg-[var(--line)] overflow-hidden relative mb-1">
           <div 
-            className="absolute top-0 bottom-0 bg-gradient-to-r from-[#2347C5] via-[var(--teal)] to-[#E0533C] transition-all duration-500 rounded-full"
+            className="absolute top-0 bottom-0 bg-gradient-to-r from-[var(--lapis)] via-[var(--teal)] to-[var(--vermilion)] transition-all duration-500 rounded-full"
             style={{ 
               left: 0,
               width: `${tugOfWarPercent}%`
@@ -337,14 +349,39 @@ export const DuelScreen: React.FC<Props> = ({
           />
         </div>
 
-        {/* Middle Information Plate: ONLY Question + Stop Game Button */}
+        {/* Middle Information Plate: Face-to-Face Toggle + Question + Stop Game Button */}
         <div className="flex items-center justify-between px-1 gap-2 flex-1">
-          <div className="w-9 shrink-0" />
+          <button
+            type="button"
+            data-testid="duel-face-to-face-toggle"
+            aria-pressed={isFaceToFace}
+            onClick={() => {
+              sound.playToggle();
+              setIsFaceToFace(v => !v);
+            }}
+            title={tx(isRTL, 'حالت رو در رو (چرخش ۱۸۰ درجه)', 'Face-to-Face Mode (180° flip)')}
+            aria-label={tx(isRTL, 'حالت رو در رو', 'Face-to-Face Mode')}
+            className={`w-9 h-9 rounded-xl border flex items-center justify-center transition-all active:scale-95 cursor-pointer shrink-0 ${
+              isFaceToFace
+                ? 'bg-[var(--lapis-soft)] border-[var(--lapis)]/40 text-[var(--lapis-on-soft)]'
+                : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)]'
+            }`}
+          >
+            <RotateCcw size={15} />
+          </button>
 
           {/* Central Prompt Word + Adaptive Indicator (Epic B1 / C1) */}
-          <div className="text-center px-2 min-w-0 flex-1 flex flex-col items-center">
+          <div className="text-center px-2 min-w-0 flex-1 flex flex-col items-center justify-center">
+            {isFaceToFace && (
+              <div
+                data-testid="duel-mirrored-prompt"
+                className="rotate-180 text-xs sm:text-sm font-black text-[var(--ink)]/85 leading-tight line-clamp-1 break-words mb-0.5 select-none"
+              >
+                {currentCard.translation}
+              </div>
+            )}
             <div
-              className={`mb-1 inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-black border transition-all ${
+              className={`mb-0.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-black border transition-all ${
                 cardIndicator === 'review'
                   ? 'bg-emerald-500/15 border-emerald-400 text-emerald-800 dark:text-emerald-300'
                   : cardIndicator === 'challenge'
@@ -397,10 +434,9 @@ export const DuelScreen: React.FC<Props> = ({
       {/* 3. BOTTOM ZONE: PLAYER 1 (Blue) */}
       {/* ======================================================== */}
       <div 
-        className={`w-full p-2.5 sm:p-3 flex flex-col justify-between transition-transform duration-300 ${
+        className={`w-full flex-1 min-h-0 p-2.5 sm:p-3 flex flex-col justify-between transition-transform duration-300 ${
           isLockedP1 ? 'bg-blue-500/10' : ''
         }`}
-        style={{ height: '43%' }}
       >
         {/* P1 4 Reflex Buttons */}
         <div className="grid grid-cols-2 gap-2 mb-auto">
@@ -597,16 +633,6 @@ export const DuelScreen: React.FC<Props> = ({
                   <strong className="text-[var(--ink)] block">{tx(isRTL, 'جریمه خطای لمس:', 'Mistake Penalty:')}</strong>
                   <span className="text-[var(--mute)] text-[11px]">
                     {tx(isRTL, 'لمس گزینه غلط باعث قفل و فریز شدن ۱.۴ ثانیه‌ای شما میشه، پس با دقت انتخاب کن!', 'Wrong tap locks you out for 1.4 seconds. Accuracy matters!')}
-                  </span>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-2.5 p-2 rounded-xl bg-purple-50/50 dark:bg-purple-950/20 border border-purple-500/20">
-                <Sparkles size={16} className="text-purple-500 shrink-0 mt-0.5" />
-                <div>
-                  <strong className="text-[var(--ink)] block">{tx(isRTL, 'شوک خرابکاری:', 'Sabotage Shock:')}</strong>
-                  <span className="text-[var(--mute)] text-[11px]">
-                    {tx(isRTL, 'یک‌بار در بازی می‌تونی با دکمه شوک، صفحه حریف رو موقتاً گیج و تار کنی!', 'Use your shock power-up once per match to blur the opponent’s view!')}
                   </span>
                 </div>
               </div>

@@ -13,7 +13,7 @@ class SoundManager {
   private bgmStep: number = 0;
   private bgmDucked: boolean = false;
   private bgmVolumeMultiplier: number = 1.0;
-  private bgmAllowed: boolean = true;
+  private bgmAllowed: boolean = false;
   private isBackgrounded: boolean = false;
   private bgmModeBeforeBackground: 'none' | 'menu' | 'game' = 'none';
 
@@ -97,12 +97,11 @@ class SoundManager {
     } catch {}
   }
 
-  public setBgmAllowed(allowed: boolean) {
-    this.bgmAllowed = allowed;
-    if (!allowed) {
-      this.bgmModeBeforeBackground = 'none';
-      this.stopBGM();
-    }
+  public setBgmAllowed(_allowed: boolean) {
+    // Background music is disabled globally per UX design
+    this.bgmAllowed = false;
+    this.bgmModeBeforeBackground = 'none';
+    this.stopBGM();
   }
 
   public isBgmAllowed(): boolean {
@@ -166,9 +165,13 @@ class SoundManager {
   public getAudioContext(): AudioContext | null {
     if (typeof window === 'undefined') return null;
     if (!this.ctx) {
-      const AudioCtx = window.AudioContext || (window as any).webkitAudioContext;
-      if (AudioCtx) {
-        this.ctx = new AudioCtx();
+      try {
+        const AudioCtx = window.AudioContext || (window as any).webkitAudioContext;
+        if (AudioCtx) {
+          this.ctx = new AudioCtx();
+        }
+      } catch {
+        return null;
       }
     }
     if (this.ctx && this.ctx.state === 'suspended') {
@@ -865,17 +868,9 @@ class SoundManager {
 
   // --- PROCEDURAL POLYPHONIC BACKGROUND MUSIC (BGM) ---
 
-  // 1. Menu & Ambient BGM (Warm, relaxing 32-step progression: Cmaj7 - Am7 - Dm7 - G7)
+  // 1. Menu & Ambient BGM (Disabled globally — only UI SFX & pronunciation TTS play)
   public startMenuBGM() {
-    this.lastBgmMode = 'menu';
-    if (this.isMuted || !this.bgmAllowed || this.isBackgrounded) return;
-    if (typeof document !== 'undefined' && document.hidden) return;
-    if (this.currentBgmMode === 'menu' && this.bgmTimeout !== null) return;
-
     this.stopBGM();
-    this.currentBgmMode = 'menu';
-    this.bgmStep = 0;
-    this.scheduleNextMenuBeat();
   }
 
   private scheduleNextMenuBeat() {
@@ -955,17 +950,9 @@ class SoundManager {
     }, stepMs);
   }
 
-  // 2. Gameplay Dynamic Rhythm BGM
-  public startGameplayBGM(secondsRemaining: number) {
-    this.lastBgmMode = 'game';
-    if (this.isMuted || !this.bgmAllowed || this.isBackgrounded) return;
-    if (typeof document !== 'undefined' && document.hidden) return;
-    if (this.currentBgmMode === 'game') return;
-
+  // 2. Gameplay Dynamic Rhythm BGM (Disabled globally)
+  public startGameplayBGM(_secondsRemaining: number) {
     this.stopBGM();
-    this.currentBgmMode = 'game';
-    this.bgmStep = 0;
-    this.scheduleNextGameBeat(secondsRemaining);
   }
 
   private scheduleNextGameBeat(secondsRemaining: number) {

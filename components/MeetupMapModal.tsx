@@ -277,6 +277,15 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
   const isRTL = typeof isRTLProp === 'boolean' ? isRTLProp : language === 'fa' || language === 'ar' || language === 'ur';
   const mapsApiKey = useMemo(() => getGoogleMapsApiKey(), []);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isOpen, onClose]);
+
   // Auth state
   const [currentUser, setCurrentUser] = useState<User | null>(() => auth.currentUser);
   const [authGateReason, setAuthGateReason] = useState<string | null>(null);
@@ -958,11 +967,8 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
               </button>
             </form>
 
-            {/* Quick City Chips */}
-            <div className="flex items-center gap-1.5 flex-wrap">
-              <span className="text-[11px] font-bold text-[var(--mute)]">
-                {tx(isRTL, 'شهرهای پرطرفدار:', 'Popular cities:')}
-              </span>
+            {/* Quick City Chips (Single-row horizontal scroll to keep header calm) */}
+            <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none pb-0.5 flex-nowrap">
               {CITY_COORDINATES.slice(0, 7).map((c) => {
                 const label = tx(isRTL, c.nameFa, c.nameEn);
                 return (
@@ -970,7 +976,7 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
                     key={c.nameEn}
                     type="button"
                     onClick={() => handleQuickCity(label, c.lat, c.lng)}
-                    className="px-2.5 py-1 rounded-lg bg-[var(--bg)] hover:bg-[var(--lapis)]/10 border border-[var(--line)] text-[11px] font-semibold text-[var(--ink)] cursor-pointer transition-colors"
+                    className="px-2.5 py-1.5 rounded-xl bg-[var(--bg)] hover:bg-[var(--lapis)]/10 border border-[var(--line)] text-[11px] font-semibold text-[var(--ink)] cursor-pointer transition-colors shrink-0 whitespace-nowrap"
                   >
                     {label}
                   </button>
@@ -980,7 +986,7 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
                 <button
                   type="button"
                   onClick={() => setCityInput('')}
-                  className="px-2 py-1 rounded-lg text-[11px] font-bold text-rose-600 hover:bg-rose-500/10 cursor-pointer"
+                  className="px-2.5 py-1.5 rounded-xl text-[11px] font-bold text-rose-600 hover:bg-rose-500/10 cursor-pointer shrink-0 whitespace-nowrap"
                 >
                   {tx(isRTL, 'پاک کردن', 'Clear')}
                 </button>
@@ -1035,64 +1041,52 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
             )}
           </div>
 
-          {/* REAL GOOGLE MAP (Maps JavaScript API via @vis.gl/react-google-maps) */}
+          {/* REAL GOOGLE MAP (Only rendered when Maps API key is active — never show developer env var errors to users) */}
+          {mapsApiKey && (
           <div className="rounded-2xl overflow-hidden border border-[var(--line)] bg-[var(--bg)] shadow-xs">
-            {mapsApiKey ? (
-              <APIProvider apiKey={mapsApiKey} language={((language as string) || 'en')}>
-                <div className="w-full h-[260px] sm:h-[320px] relative">
-                  <GoogleMap
-                    mapId="DEMO_MAP_ID"
-                    internalUsageAttributionIds={['gmp_mcp_codeassist_v1_aistudio']}
-                    defaultCenter={DEFAULT_MAP_CENTER}
-                    defaultZoom={11}
-                    gestureHandling="greedy"
-                    streetViewControl={false}
-                    mapTypeControl={false}
-                    onClick={handleMapClick}
-                    style={{ width: '100%', height: '100%' }}
-                  >
-                    <MapCameraAndPlacesBridge
-                      target={cameraTarget}
-                      citySearchRequest={citySearchRequest}
-                      onCityResolved={handleCityResolved}
-                      venueSearchRequest={venueSearchRequest}
-                      onVenueResults={handleVenueResults}
+            <APIProvider apiKey={mapsApiKey} language={((language as string) || 'en')}>
+              <div className="w-full h-[240px] sm:h-[300px] relative">
+                <GoogleMap
+                  mapId="DEMO_MAP_ID"
+                  internalUsageAttributionIds={['gmp_mcp_codeassist_v1_aistudio']}
+                  defaultCenter={DEFAULT_MAP_CENTER}
+                  defaultZoom={11}
+                  gestureHandling="greedy"
+                  streetViewControl={false}
+                  mapTypeControl={false}
+                  onClick={handleMapClick}
+                  style={{ width: '100%', height: '100%' }}
+                >
+                  <MapCameraAndPlacesBridge
+                    target={cameraTarget}
+                    citySearchRequest={citySearchRequest}
+                    onCityResolved={handleCityResolved}
+                    venueSearchRequest={venueSearchRequest}
+                    onVenueResults={handleVenueResults}
+                  />
+
+                  {visibleMeetups.map((m) => (
+                    <MeetupPinMarker
+                      key={m.id}
+                      meetup={m}
+                      isSelected={selectedMeetupId === m.id}
+                      isRTL={isRTL}
+                      onSelect={() => setSelectedMeetupId(m.id)}
+                      onCloseInfo={() => setSelectedMeetupId(null)}
                     />
+                  ))}
 
-                    {visibleMeetups.map((m) => (
-                      <MeetupPinMarker
-                        key={m.id}
-                        meetup={m}
-                        isSelected={selectedMeetupId === m.id}
-                        isRTL={isRTL}
-                        onSelect={() => setSelectedMeetupId(m.id)}
-                        onCloseInfo={() => setSelectedMeetupId(null)}
-                      />
-                    ))}
-
-                    {/* Draft pin when user is creating/editing a meetup */}
-                    {showForm && typeof formLat === 'number' && typeof formLng === 'number' && (
-                      <AdvancedMarker position={{ lat: formLat, lng: formLng }}>
-                        <Pin background="#F5B52E" borderColor="#15204A" glyphColor="#15204A" />
-                      </AdvancedMarker>
-                    )}
-                  </GoogleMap>
-                </div>
-              </APIProvider>
-            ) : (
-              <div className="p-5 text-center space-y-2">
-                <div className="w-10 h-10 mx-auto rounded-full bg-[var(--lapis)]/10 text-[var(--lapis)] flex items-center justify-center">
-                  <MapPin size={20} />
-                </div>
-                <p className="text-xs font-bold text-[var(--ink)]">
-                  {tx(isRTL, 'نقشهٔ تعاملی Google Maps پس از تنظیم کلید VITE_GOOGLE_MAPS_API_KEY فعال می‌شود.', 'Interactive Google Map activates once VITE_GOOGLE_MAPS_API_KEY is configured.')}
-                </p>
-                <p className="text-[11px] text-[var(--mute)]">
-                  {tx(isRTL, 'همچنان می‌توانید فهرست دورهمی‌ها را ببینید، جستجو کنید، دورهمی بسازید یا به آن‌ها بپیوندید.', 'You can still browse, search, create, and join meetups below.')}
-                </p>
+                  {/* Draft pin when user is creating/editing a meetup */}
+                  {showForm && typeof formLat === 'number' && typeof formLng === 'number' && (
+                    <AdvancedMarker position={{ lat: formLat, lng: formLng }}>
+                      <Pin background="#F5B52E" borderColor="#15204A" glyphColor="#15204A" />
+                    </AdvancedMarker>
+                  )}
+                </GoogleMap>
               </div>
-            )}
+            </APIProvider>
           </div>
+          )}
 
           {/* ACTION ROW: CREATE MEETUP + SERVER-ONLY GEMINI VENUE SUGGESTIONS (HIDDEN ON GITHUB PAGES) */}
           <div className="flex flex-wrap items-center justify-between gap-2">

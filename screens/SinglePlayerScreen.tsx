@@ -735,7 +735,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [quickQuizOptions, evaluation, skippedCardInfo, currentCard, userInput]);
+  }, [quickQuizOptions, evaluation, skippedCardInfo, currentCard, userInput, showExitConfirm, showTourModal, showMicPermissionModal]);
 
   const recordAdaptiveAnswer = (isCorrect: boolean, ms: number) => {
     if (!adaptiveSessionRef.current || !adaptivePlayerRef.current || !currentCard) return;
@@ -1054,7 +1054,8 @@ const SinglePlayerScreen: React.FC<Props> = ({
     if (!currentCard) return;
     sound.playClick();
 
-    if (skipCurrent && !evaluation?.isCorrect) {
+    const willRequeue = skipCurrent && !evaluation?.isCorrect;
+    if (willRequeue) {
       // Mark as skipped/failed
       const timeSpent = Math.max(1, Math.round((Date.now() - startTimeRef.current) / 1000));
       const resEntry: SinglePlayerCardResult = {
@@ -1075,7 +1076,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
       setCards(prev => [...prev, { ...currentCard }]);
     }
 
-    if (currentIndex + 1 < cards.length) {
+    if (currentIndex + 1 < cards.length || willRequeue) {
       setCurrentIndex(prev => prev + 1);
     } else {
       if (isTimedMatch && matchRemainingSeconds > 0) {
@@ -1112,6 +1113,20 @@ const SinglePlayerScreen: React.FC<Props> = ({
     const corrected = finalResults.filter(r => r.isCorrect && r.attempts > 1).length;
     const failed = finalResults.filter(r => !r.isCorrect).length;
     const accuracy = total > 0 ? Math.round(((correctFirst + corrected) / total) * 100) : 0;
+    const computedScore = Math.max(
+      totalScore,
+      finalResults.reduce((sum, r) => sum + (r.pointsEarned || 0), 0)
+    );
+    const computedBestStreak = Math.max(
+      bestStreak,
+      finalResults.reduce(
+        (acc, r) => {
+          const cur = r.isCorrect ? acc.cur + 1 : 0;
+          return { cur, max: Math.max(acc.max, cur) };
+        },
+        { cur: 0, max: 0 }
+      ).max
+    );
 
     const weakCards = finalResults.filter(r => !r.isCorrect || r.attempts > 1).map(r => r.card);
 
@@ -1123,9 +1138,9 @@ const SinglePlayerScreen: React.FC<Props> = ({
 
     // Persist personal records and update high scores
     updatePersonalRecords({
-      score: totalScore,
+      score: computedScore,
       accuracy,
-      streak: bestStreak,
+      streak: computedBestStreak,
       answerTimeSeconds: fastestAnswerRef.current < 999 ? fastestAnswerRef.current : 0,
       cardsCount: total,
       roundsCount: 3
@@ -1136,13 +1151,13 @@ const SinglePlayerScreen: React.FC<Props> = ({
       timestamp: new Date().toISOString(),
       settings,
       results: finalResults,
-      totalScore,
+      totalScore: computedScore,
       totalCards: total,
       correctFirstTry: correctFirst,
       correctedCount: corrected,
       failedCount: failed,
       accuracy,
-      bestStreak,
+      bestStreak: computedBestStreak,
       weakCards,
       totalDurationSeconds: Math.max(1, Math.round((Date.now() - sessionStartTimeRef.current) / 1000))
     };
@@ -1201,9 +1216,9 @@ const SinglePlayerScreen: React.FC<Props> = ({
             <h1 className="text-sm font-black leading-tight text-[var(--ink)] truncate">
               {t.singlePlayer || (tx(isRTL, 'تمرین تک‌نفره', 'Practice'))}
             </h1>
-            <span className="text-[11px] font-bold text-[var(--mute)]">
+            <span className="block text-[11px] font-bold text-[var(--mute)] whitespace-nowrap truncate">
               {isTimedMatch 
-                ? (txt(isRTL, 'مسابقه زمان‌دار • {1} حل‌شده', 'Timed Match • {0} solved', [results.filter(r => r.isCorrect).length, toPersian(results.filter(r => r.isCorrect).length, isRTL)]))
+                ? (txt(isRTL, 'زمان‌دار • {1} حل‌شده', 'Timed • {0} solved', [results.filter(r => r.isCorrect).length, toPersian(results.filter(r => r.isCorrect).length, isRTL)]))
                 : (txt(isRTL, 'کارت {2} از {3}', 'Card {0} of {1}', [currentIndex + 1, cards.length, toPersian(currentIndex + 1, isRTL), toPersian(cards.length, isRTL)]))}
             </span>
           </div>
@@ -1462,8 +1477,8 @@ const SinglePlayerScreen: React.FC<Props> = ({
         )}
 
         {/* Center Card Content Area */}
-        <div className="flex-1 flex flex-col items-center justify-center py-2">
-          <CardImage card={currentCard} className="mb-2" />
+        <div className="flex-1 flex flex-col items-center justify-center py-1">
+          <CardImage card={currentCard} className="mb-1.5 max-h-[145px] sm:max-h-[180px]" />
           {/* State: Skipped Card Review (User sees correct answer before proceeding to next card) */}
           {skippedCardInfo ? (
             <div className="py-1 flex flex-col items-center justify-center w-full text-center animate-fade-in">
@@ -1593,7 +1608,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
                 {currentCard.translation}
               </div>
 
-              {currentCard.article && (
+              {currentCard.article && !(isRevealed || evaluation?.isCorrect) && (
                 <div className="mt-1 flex items-center justify-center">
                   <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">
                     {tx(isRTL, 'حرف تعریف:', 'Article:')} {currentCard.article}
