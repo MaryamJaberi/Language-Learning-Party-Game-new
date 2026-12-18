@@ -41,6 +41,7 @@ const LeitnerScreen = React.lazy(() => import('./screens/LeitnerScreen').then((m
 const PictureDictionaryScreen = React.lazy(() => import('./screens/PictureDictionaryScreen'));
 import ArcadeBackground from './components/ArcadeBackground';
 import SinglePlayerSetupModal from './components/SinglePlayerSetupModal';
+import PlacementTestModal, { hasCompletedPlacement } from './components/PlacementTestModal';
 import { DuelSetupModal, DuelSettings } from './components/DuelSetupModal';
 const LeaderboardModal = React.lazy(() => import('./components/LeaderboardModal'));
 import OfflineIndicator from './components/OfflineIndicator';
@@ -786,14 +787,18 @@ const App: React.FC = () => {
     setCurrentScreen('SINGLE_REPORT');
   };
 
-  /** Quick-Start Activation (<15s): 1-click launch with smart saved defaults */
-  const handleQuickStart = () => {
+  const [isPlacementOpen, setIsPlacementOpen] = useState(false);
+  const [placementIsFirstTime, setPlacementIsFirstTime] = useState(false);
+
+  /** Quick-Start Activation (<15s): 1-click launch with smart saved defaults (prompts placement test on first run) */
+  const launchQuickStartWithLevel = (levelOverride?: CEFRLevel) => {
     const targetLang = settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl';
     const nativeLang = settings.nativeLanguage || settings.language || (isRtlLang(settings.language) ? 'fa' : 'en');
     const level =
-      settings.cefrLevel && settings.cefrLevel !== 'all'
+      levelOverride ||
+      (settings.cefrLevel && settings.cefrLevel !== 'all'
         ? settings.cefrLevel
-        : singlePlayerSettings.cefrLevel || 'A1';
+        : singlePlayerSettings.cefrLevel || 'A1');
     handleStartSinglePlayer({
       ...singlePlayerSettings,
       targetLanguage: targetLang,
@@ -802,6 +807,16 @@ const App: React.FC = () => {
       questionCount: 10,
       displayMode: singlePlayerSettings.displayMode || 'translate_to_target',
     });
+  };
+
+  const handleQuickStart = () => {
+    const targetLang = settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl';
+    if (!hasCompletedPlacement(targetLang)) {
+      setPlacementIsFirstTime(true);
+      setIsPlacementOpen(true);
+      return;
+    }
+    launchQuickStartWithLevel();
   };
 
   /** 60-Second Instant Blitz Duel ("Dead-Time" Quick Match) */
@@ -1062,6 +1077,10 @@ const App: React.FC = () => {
           onNext={() => setCurrentScreen('SETUP')}
           onQuickStart={handleQuickStart}
           onOpenBlitz={handleOpenBlitz}
+          onOpenPlacementTest={() => {
+            setPlacementIsFirstTime(false);
+            setIsPlacementOpen(true);
+          }}
           onOpenSinglePlayer={handleOpenSinglePlayer}
           onOpenDuel={handleOpenDuel}
           onOpenOnline={() => setCurrentScreen('ONLINE_LOBBY')}
@@ -1327,6 +1346,32 @@ const App: React.FC = () => {
         onOpenLeitner={() => {
           setIsSingleSetupOpen(false);
           setCurrentScreen('LEITNER');
+        }}
+        onOpenPlacementTest={() => {
+          setIsSingleSetupOpen(false);
+          setPlacementIsFirstTime(false);
+          setIsPlacementOpen(true);
+        }}
+      />
+
+      <PlacementTestModal
+        isOpen={isPlacementOpen}
+        uiLanguage={settings.language}
+        targetLanguage={(settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl') as Language}
+        nativeLanguage={(settings.nativeLanguage || settings.language || (isRtlLang(settings.language) ? 'fa' : 'en')) as Language}
+        isFirstTimePrompt={placementIsFirstTime}
+        onClose={() => setIsPlacementOpen(false)}
+        onComplete={(recommendedLevel, startPracticeNow) => {
+          setIsPlacementOpen(false);
+          saveSettings({ ...settings, cefrLevel: recommendedLevel });
+          setSinglePlayerSettings(prev => ({ ...prev, cefrLevel: recommendedLevel }));
+          if (startPracticeNow) {
+            launchQuickStartWithLevel(recommendedLevel);
+          }
+        }}
+        onSkipToPractice={() => {
+          setIsPlacementOpen(false);
+          launchQuickStartWithLevel();
         }}
       />
 

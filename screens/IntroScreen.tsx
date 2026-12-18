@@ -57,7 +57,10 @@ import {
   getThemePreferences,
   resolveThemeMode,
   toggleLightDarkMode,
-  subscribeThemePreferences
+  saveThemePreferences,
+  subscribeThemePreferences,
+  ACCESSIBILITY_THEMES,
+  type AccessibilityTheme
 } from '../themeManager';
 import { GameSettings } from '../types';
 import { CEFR_LEVELS, isAdminUser } from '../constants';
@@ -73,6 +76,7 @@ interface Props {
   onNext: () => void;
   onQuickStart?: () => void;
   onOpenBlitz?: () => void;
+  onOpenPlacementTest?: () => void;
   onOpenSinglePlayer: () => void;
   onOpenDuel?: () => void;
   onOpenOnline: () => void;
@@ -93,6 +97,7 @@ const IntroScreen: React.FC<Props> = ({
   onNext, 
   onQuickStart,
   onOpenBlitz,
+  onOpenPlacementTest,
   onOpenSinglePlayer,
   onOpenDuel,
   onOpenOnline,
@@ -126,6 +131,11 @@ const IntroScreen: React.FC<Props> = ({
   const [resolvedTheme, setResolvedTheme] = useState<'light' | 'dark'>(() =>
     resolveThemeMode(getThemePreferences().mode)
   );
+  const [activeA11yTheme, setActiveA11yTheme] = useState<AccessibilityTheme>(() =>
+    getThemePreferences().a11yTheme
+  );
+  const [isThemeMenuOpen, setIsThemeMenuOpen] = useState(false);
+  const [showQuestsExpanded, setShowQuestsExpanded] = useState(false);
 
   useEffect(() => {
     return subscribeThemePreferences((_prefs, resolved) => {
@@ -282,34 +292,97 @@ const IntroScreen: React.FC<Props> = ({
             <FlagIcon language={language} size={20} />
           </button>
 
-          {/* Quick Day / Night Theme Toggle */}
-          <button
-            id="header-theme-btn"
-            data-testid="header-theme-btn"
-            type="button"
-            onClick={() => {
-              sound.playClick();
-              const next = toggleLightDarkMode();
-              setResolvedTheme(resolveThemeMode(next.mode));
-            }}
-            className="w-10 h-10 flex items-center justify-center bg-[var(--panel)] hover:bg-[var(--lapis-soft)] rounded-full border border-[var(--line)] shadow-xs text-[var(--ink)] active:scale-95 transition-all cursor-pointer shrink-0"
-            title={
-              resolvedTheme === 'dark'
-                ? tx(isRTL, 'تغییر به حالت روز', 'Switch to Light Mode')
-                : tx(isRTL, 'تغییر به حالت شب', 'Switch to Dark Mode')
-            }
-            aria-label={
-              resolvedTheme === 'dark'
-                ? tx(isRTL, 'تغییر به حالت روز', 'Switch to Light Mode')
-                : tx(isRTL, 'تغییر به حالت شب', 'Switch to Dark Mode')
-            }
-          >
-            {resolvedTheme === 'dark' ? (
-              <Sun size={18} className="text-[var(--saffron)]" />
-            ) : (
-              <Moon size={18} className="text-[var(--lapis)]" />
+          {/* Theme & Accessibility Modes Picker (Light/Dark + Colorblind, Dyslexia, ADHD, Autism) */}
+          <div className="relative">
+            <button
+              id="header-theme-btn"
+              data-testid="header-theme-btn"
+              type="button"
+              aria-expanded={isThemeMenuOpen}
+              onClick={() => {
+                sound.playClick();
+                setIsThemeMenuOpen(v => !v);
+              }}
+              className={`h-10 px-2.5 flex items-center justify-center gap-1.5 rounded-full border shadow-xs text-xs font-bold active:scale-95 transition-all cursor-pointer shrink-0 ${
+                activeA11yTheme !== 'default'
+                  ? 'bg-[var(--lapis-soft)] border-[var(--lapis)]/50 text-[var(--lapis-on-soft)]'
+                  : 'bg-[var(--panel)] hover:bg-[var(--lapis-soft)] border-[var(--line)] text-[var(--ink)]'
+              }`}
+              title={tx(isRTL, 'نمایش، حالت شب و دسترس‌پذیری (کوررنگی، دیسلکسیا، ADHD، اوتیسم)', 'Display, Dark Mode & Accessibility (Colorblind, Dyslexia, ADHD, Autism)')}
+              aria-label={tx(isRTL, 'تنظیمات نمایش و دسترس‌پذیری', 'Display & Accessibility Modes')}
+            >
+              {resolvedTheme === 'dark' ? (
+                <Sun size={17} className="text-[var(--saffron)]" />
+              ) : (
+                <Moon size={17} className="text-[var(--lapis)]" />
+              )}
+              {activeA11yTheme !== 'default' && (
+                <span className="w-2 h-2 rounded-full bg-[var(--turq)]" />
+              )}
+            </button>
+
+            {isThemeMenuOpen && (
+              <>
+                <div className="fixed inset-0 z-40" onClick={() => setIsThemeMenuOpen(false)} />
+                <div
+                  data-testid="a11y-theme-menu"
+                  className="absolute top-12 start-0 z-50 w-72 max-w-[calc(100vw-2rem)] bg-[var(--panel)] border border-[var(--line)] rounded-2xl shadow-2xl p-3 text-start space-y-2.5 animate-fade-in"
+                >
+                  <div className="flex items-center justify-between pb-2 border-b border-[var(--line)]">
+                    <span className="text-xs font-black text-[var(--ink)]">
+                      {tx(isRTL, 'نمایش و دسترس‌پذیری', 'Display & Accessibility')}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        sound.playToggle();
+                        const next = toggleLightDarkMode();
+                        setResolvedTheme(resolveThemeMode(next.mode));
+                      }}
+                      className="px-2.5 py-1 rounded-full bg-[var(--bg)] border border-[var(--line)] text-[11px] font-extrabold text-[var(--ink)] flex items-center gap-1 cursor-pointer"
+                    >
+                      {resolvedTheme === 'dark' ? <Sun size={13} className="text-[var(--saffron)]" /> : <Moon size={13} className="text-[var(--lapis)]" />}
+                      <span>{resolvedTheme === 'dark' ? tx(isRTL, 'حالت روز', 'Light') : tx(isRTL, 'حالت شب', 'Dark')}</span>
+                    </button>
+                  </div>
+
+                  <div className="space-y-1 max-h-64 overflow-y-auto scrollbar-none">
+                    {ACCESSIBILITY_THEMES.map((item) => {
+                      const active = activeA11yTheme === item.id;
+                      const swatches = resolvedTheme === 'dark' ? item.swatchesDark : item.swatchesLight;
+                      return (
+                        <button
+                          key={item.id}
+                          type="button"
+                          data-testid={`a11y-option-${item.id}`}
+                          onClick={() => {
+                            sound.playToggle();
+                            saveThemePreferences({ a11yTheme: item.id });
+                            setActiveA11yTheme(item.id);
+                          }}
+                          className={`w-full p-2 rounded-xl border text-start transition-all cursor-pointer flex items-center justify-between gap-2 ${
+                            active
+                              ? 'bg-[var(--lapis-soft)] border-[var(--lapis)] text-[var(--ink)]'
+                              : 'bg-[var(--bg)]/60 border-transparent hover:border-[var(--line)] text-[var(--ink)]'
+                          }`}
+                        >
+                          <div className="min-w-0">
+                            <div className="text-[11.5px] font-black truncate">{tx(isRTL, item.titleFa, item.titleEn)}</div>
+                            <div className="text-[10px] text-[var(--mute)] line-clamp-1">{tx(isRTL, item.descFa, item.descEn)}</div>
+                          </div>
+                          <div className="flex items-center gap-0.5 shrink-0">
+                            {swatches.slice(1, 4).map((hex, i) => (
+                              <span key={i} className="w-2.5 h-2.5 rounded-full border border-black/15" style={{ backgroundColor: hex }} />
+                            ))}
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              </>
             )}
-          </button>
+          </div>
         </div>
 
         {/* Right Controls: Help, AI Coach & Profile (No Sound or Location icons in top bar) */}
@@ -365,25 +438,39 @@ const IntroScreen: React.FC<Props> = ({
         </div>
       </div>
 
-      {/* Open, Calm Brand Header (No heavy container box — frees up mobile above-the-fold space) */}
-      <div className="relative w-full max-w-sm sm:max-w-md mx-auto mt-1 mb-2.5 shrink-0">
-        <div className="flex items-center justify-center gap-3 py-1.5">
-          <div 
+      {/* Redesigned Language-Learning Hero Banner */}
+      <div
+        data-testid="intro-hero-banner"
+        className="relative w-full max-w-sm sm:max-w-md mx-auto mt-1 mb-2.5 shrink-0 overflow-hidden rounded-[24px] border border-[var(--lapis)]/20 bg-gradient-to-br from-[var(--lapis-soft)] via-[var(--panel)] to-[var(--turq-soft)] p-4 shadow-sm"
+      >
+        {/* Subtle decorative script badges */}
+        <span aria-hidden="true" className="pointer-events-none select-none absolute -top-2 end-3 text-3xl font-black text-[var(--lapis)]/10">Aa</span>
+        <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-1 end-12 text-xl font-black text-[var(--turq)]/15">اب</span>
+        <span aria-hidden="true" className="pointer-events-none select-none absolute top-2 start-3 text-lg font-black text-[var(--saffron)]/25">あ</span>
+
+        <div className="relative flex items-center gap-3.5 text-start">
+          <div
             onClick={handleMascotClick}
-            className="cursor-pointer transition-transform hover:scale-105 active:scale-95 inline-block relative select-none shrink-0"
+            className="w-14 h-14 rounded-2xl bg-[var(--panel)]/90 border border-[var(--line)] shadow-xs flex items-center justify-center cursor-pointer transition-transform hover:scale-105 active:scale-95 shrink-0 relative select-none"
             title={tx(isRTL, 'برای شادی بزن روی کاراکتر!', 'Tap mascot for party cheer!')}
           >
-            <TeamMascot color="BLUE" size={46} className={mascotBounce ? 'animate-bounce' : ''} />
+            <TeamMascot color="BLUE" size={44} className={mascotBounce ? 'animate-bounce' : ''} />
             {partyEmote && (
               <span className="absolute -top-3 -right-2 text-2xl animate-ping select-none">{partyEmote}</span>
             )}
           </div>
-          <div className="text-start min-w-0">
-            <h1 className="text-3xl sm:text-4xl font-black text-[var(--ink)] leading-none tracking-tight font-display">
-              {t.title || 'دور'}
-            </h1>
-            <h2 className="text-xs sm:text-sm font-bold text-[var(--mute)] leading-snug font-display mt-0.5 truncate">
-              {t.subtitle || (tx(isRTL, 'هیجان حدس کلمات و یادگیری زبان', 'Word Guessing Party Game'))}
+
+          <div className="min-w-0 flex-1">
+            <div className="flex items-center gap-2 flex-wrap">
+              <h1 className="text-2xl sm:text-3xl font-black text-[var(--ink)] leading-none tracking-tight font-display">
+                {t.title || 'دور'}
+              </h1>
+              <span className="px-2 py-0.5 rounded-full bg-[var(--lapis)] text-[var(--on-lapis)] text-[10px] font-black">
+                {tx(isRTL, 'بازی یادگیری زبان', 'Language Game')}
+              </span>
+            </div>
+            <h2 className="text-xs font-bold text-[var(--mute)] leading-relaxed font-display mt-1">
+              {tx(isRTL, 'از الفبا تا مکالمه — با تصویر، تلفظ و رقابت شاد!', 'From alphabet to fluency — through visuals, audio & play!')}
             </h2>
           </div>
         </div>
@@ -486,44 +573,76 @@ const IntroScreen: React.FC<Props> = ({
               }
             };
 
+            const targetCode = settings?.targetLanguages?.[0] || settings?.targetLanguage || 'nl';
+            const targetLangObj = SUPPORTED_LANGUAGES.find(l => l.code === targetCode) || SUPPORTED_LANGUAGES[0];
+            const targetLangLabel = isRTL ? (targetLangObj.persianName || targetLangObj.nativeName) : targetLangObj.name;
+            const doneCount = dq ? dq.quests.filter(q => q.progress >= q.target).length : 0;
+
             return (
               <>
+                {/* Language-First Header Row: Active Learning Language + Level + Streak + Daily Tips */}
                 <div className="flex items-center justify-between gap-1.5 flex-wrap">
                   <div className="flex items-center gap-1.5 flex-wrap">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        sound.playClick();
+                        onOpenSinglePlayer();
+                      }}
+                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] text-[11px] font-black text-[var(--ink)] cursor-pointer transition-all"
+                      title={tx(isRTL, 'تغییر زبان یا سطح تمرین', 'Change practice language or level')}
+                    >
+                      <FlagIcon language={targetCode as Language} size={15} />
+                      <span>{targetLangLabel}</span>
+                      <span className="text-[var(--lapis-on-soft)]">• <bdi dir="ltr">{activeCefrInfo.code}</bdi></span>
+                    </button>
+
+                    {onOpenPlacementTest && (
+                      <button
+                        type="button"
+                        data-testid="intro-placement-btn"
+                        onClick={() => {
+                          sound.playClick();
+                          onOpenPlacementTest();
+                        }}
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--turq-soft)] hover:brightness-95 border border-[var(--turq)]/35 text-[10.5px] font-black text-[var(--turq)] cursor-pointer active:scale-95 transition-all"
+                        title={tx(isRTL, 'تست سریع تعیین سطح زبان', 'Quick language level placement test')}
+                      >
+                        <Award size={12} />
+                        <span>{tx(isRTL, 'تعیین سطح', 'Level Test')}</span>
+                      </button>
+                    )}
+                  </div>
+
+                  <div className="flex items-center gap-1.5">
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--saffron-soft)] text-[var(--ink)] text-[11px] font-black">
                       <span>🔥</span>
-                      <span>{tx(isRTL, `${retProfile.dailyStreak} روز`, `${retProfile.dailyStreak}d`)}</span>
+                      <span>{tx(isRTL, `${retProfile.dailyStreak}`, `${retProfile.dailyStreak}`)}</span>
                     </span>
                     <span
-                      title={tx(isRTL, 'فریز استریک: اگر یک روز یادت رفت، استریکت را نجات می‌دهد', 'Streak Freeze protects a missed day')}
+                      title={tx(isRTL, 'فریز استریک', 'Streak Freeze')}
                       className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300 text-[11px] font-black"
                     >
                       <span>❄️</span>
                       <span>{retProfile.streakFreezes ?? 1}</span>
                     </span>
-                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--ink)] text-[11px] font-black">
-                      <span>{league.icon}</span>
-                      <span>{retProfile.trophies ?? 0}</span>
-                    </span>
+                    <button
+                      type="button"
+                      data-testid="intro-notif-toggle-btn"
+                      onClick={handleToggleNotifications}
+                      title={tx(isRTL, 'نوتیف کلمهٔ روز', 'Daily word tips')}
+                      className={`w-7 h-7 rounded-full border flex items-center justify-center cursor-pointer active:scale-95 transition-all ${
+                        notifOn
+                          ? 'bg-[var(--lapis)] border-[var(--lapis)] text-white'
+                          : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)]'
+                      }`}
+                    >
+                      {notifOn ? <Bell size={13} /> : <BellOff size={13} />}
+                    </button>
                   </div>
-
-                  <button
-                    type="button"
-                    data-testid="intro-notif-toggle-btn"
-                    onClick={handleToggleNotifications}
-                    title={tx(isRTL, 'ارسال روزانه ۲–۳ کلمه و یادآور استریک در نوتیفیکیشن', 'Daily 2–3 micro-words & streak rescue notifications')}
-                    className={`min-h-[30px] px-2.5 py-1 rounded-full border text-[10.5px] font-black flex items-center gap-1 cursor-pointer active:scale-95 transition-all ${
-                      notifOn
-                        ? 'bg-[var(--lapis)] border-[var(--lapis)] text-white'
-                        : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)]'
-                    }`}
-                  >
-                    {notifOn ? <Bell size={12} /> : <BellOff size={12} />}
-                    <span>{notifOn ? tx(isRTL, 'کلمهٔ روز فعال', 'Daily Tips On') : tx(isRTL, 'نوتیف کلمهٔ روز', 'Daily Tips')}</span>
-                  </button>
                 </div>
 
-                {/* Instant Dead-Time Action Buttons (Solo 15s + 60s Instant Blitz) */}
+                {/* Inviting Language-Focused Instant Action Buttons */}
                 <div className="grid grid-cols-2 gap-2">
                   {onQuickStart && (
                     <button
@@ -533,10 +652,10 @@ const IntroScreen: React.FC<Props> = ({
                         sound.playStartGame();
                         onQuickStart();
                       }}
-                      className="min-h-[42px] px-3 py-2 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
+                      className="min-h-[44px] px-3 py-2 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
                     >
-                      <Sparkles size={14} />
-                      <span>{tx(isRTL, 'شروع فوری (۱۵ ثانیه)', 'Quick Play (15s)')}</span>
+                      <Sparkles size={14} className="shrink-0" />
+                      <span className="truncate">{tx(isRTL, `تمرین سریع ${targetLangLabel}`, `Quick ${targetLangLabel}`)}</span>
                     </button>
                   )}
                   {onOpenBlitz && (
@@ -547,59 +666,71 @@ const IntroScreen: React.FC<Props> = ({
                         sound.playStartGame();
                         onOpenBlitz();
                       }}
-                      className="min-h-[42px] px-3 py-2 rounded-xl bg-[var(--saffron)] hover:brightness-105 text-[var(--on-saffron)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
+                      className="min-h-[44px] px-3 py-2 rounded-xl bg-[var(--saffron)] hover:brightness-105 text-[var(--on-saffron)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
                     >
-                      <Zap size={14} />
-                      <span>{tx(isRTL, 'دوئل ۶۰ ثانیه‌ای ⚡', '60s Blitz ⚡')}</span>
+                      <Zap size={14} className="shrink-0" />
+                      <span className="truncate">{tx(isRTL, 'رقابت ۶۰ ثانیه‌ای ⚡', '60s Blitz ⚡')}</span>
                     </button>
                   )}
                 </div>
 
-                {/* 3 Daily Quests Mini Progress */}
+                {/* Compact Collapsible Daily Quests Bar */}
                 {dq && (
-                  <div className="space-y-1 pt-0.5" data-testid="intro-daily-quests">
+                  <div className="pt-0.5" data-testid="intro-daily-quests">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-[10.5px] font-black text-[var(--mute)]">
-                        {tx(isRTL, 'مأموریت‌های امروز', "Today's Quests")}
-                      </span>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          sound.playClick();
+                          setShowQuestsExpanded(v => !v);
+                        }}
+                        className="flex items-center gap-1.5 text-[11px] font-bold text-[var(--mute)] hover:text-[var(--ink)] cursor-pointer"
+                      >
+                        <span>{league.icon} {tx(isRTL, `مأموریت‌های امروز (${doneCount}/${dq.quests.length})`, `Today's Quests (${doneCount}/${dq.quests.length})`)}</span>
+                        <ChevronDown size={13} className={`transition-transform ${showQuestsExpanded ? 'rotate-180' : ''}`} />
+                      </button>
                       {allQuestsDone && !dq.chestClaimed && (
                         <button
                           type="button"
                           data-testid="claim-daily-chest-btn"
                           onClick={handleClaimChest}
-                          className="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-black flex items-center gap-1 animate-pulse cursor-pointer"
+                          className="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-black flex items-center gap-1 cursor-pointer"
                         >
                           <Gift size={11} />
-                          <span>{tx(isRTL, 'باز کردن صندوقچه 🎁', 'Claim Chest 🎁')}</span>
+                          <span>{tx(isRTL, 'صندوقچه 🎁', 'Chest 🎁')}</span>
                         </button>
                       )}
                     </div>
-                    <div className="grid grid-cols-3 gap-1.5">
-                      {dq.quests.map((q) => {
-                        const done = q.progress >= q.target;
-                        return (
-                          <div
-                            key={q.id}
-                            className={`rounded-lg border px-1.5 py-1 text-[10px] font-bold leading-tight ${
-                              done
-                                ? 'bg-emerald-500/12 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
-                                : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)]'
-                            }`}
-                          >
-                            <div className="truncate">{tx(isRTL, q.titleFa, q.titleEn)}</div>
-                            <div className="text-[9.5px] font-black mt-0.5">
-                              {done ? '✓' : `${q.progress}/${q.target}`}
+                    {showQuestsExpanded && (
+                      <div className="grid grid-cols-3 gap-1.5 mt-1.5 animate-fade-in">
+                        {dq.quests.map((q) => {
+                          const done = q.progress >= q.target;
+                          return (
+                            <div
+                              key={q.id}
+                              className={`rounded-lg border px-1.5 py-1 text-[10px] font-bold leading-tight ${
+                                done
+                                  ? 'bg-emerald-500/12 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
+                                  : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)]'
+                              }`}
+                            >
+                              <div className="truncate">{tx(isRTL, q.titleFa, q.titleEn)}</div>
+                              <div className="text-[9.5px] font-black mt-0.5">
+                                {done ? '✓' : `${q.progress}/${q.target}`}
+                              </div>
                             </div>
-                          </div>
-                        );
-                      })}
-                    </div>
+                          );
+                        })}
+                      </div>
+                    )}
                   </div>
                 )}
 
-                <p className="text-[11px] text-[var(--mute)] font-bold leading-snug">
-                  {chestToast || lifecycleMsg}
-                </p>
+                {chestToast && (
+                  <p className="text-[11px] text-[var(--turq)] font-bold leading-snug">
+                    {chestToast}
+                  </p>
+                )}
               </>
             );
           })()}

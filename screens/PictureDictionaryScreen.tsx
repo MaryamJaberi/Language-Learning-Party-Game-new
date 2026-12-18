@@ -11,6 +11,7 @@ import { tx, txt, uiDigits } from '../i18n/runtime';
 import { isRtlLang } from '../ui';
 import { sound } from '../soundManager';
 import SentencePictures from '../components/SentencePictures';
+import { getA0AlphabetCards } from '../utils/a0AlphabetDeck';
 import {
   enrollDictionaryItemInLeitner,
   getMasteryMap,
@@ -88,6 +89,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
   });
   const [catId, setCatId] = useState(LEXICON[0].id);
   const [mode, setMode] = useState<'words' | 'sentences' | 'dialogues'>('words');
+  const [dictLevel, setDictLevel] = useState<'all' | 'A0' | 'A1' | 'A2' | 'B1' | 'B2' | 'C1'>('all');
   const [images, setImages] = useState<Record<string, string>>({});
   const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
   const [mastery, setMastery] = useState<MasteryMap>(() => getMasteryMap());
@@ -265,6 +267,38 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
           </div>
         )}
 
+        {/* CEFR Level Filter Strip for Picture Dictionary */}
+        <div
+          data-testid="dict-level-strip"
+          className="flex items-center gap-1.5 overflow-x-auto scrollbar-none pb-0.5 flex-nowrap"
+          role="radiogroup"
+          aria-label={tx(isRTL, 'سطح دیکشنری تصویری', 'Picture Dictionary CEFR Level')}
+        >
+          {(['all', 'A0', 'A1', 'A2', 'B1', 'B2', 'C1'] as const).map((lvl) => {
+            const active = dictLevel === lvl;
+            return (
+              <button
+                key={lvl}
+                type="button"
+                role="radio"
+                aria-checked={active}
+                data-testid={`dict-level-${lvl}`}
+                onClick={() => {
+                  sound.playToggle();
+                  setDictLevel(lvl);
+                }}
+                className={`min-h-[34px] px-3 rounded-xl border text-xs font-black shrink-0 cursor-pointer transition-all active:scale-95 ${
+                  active
+                    ? 'bg-[var(--turq)] border-[var(--turq)] text-white shadow-xs'
+                    : 'bg-[var(--panel)] border-[var(--line)] text-[var(--ink)] hover:border-[var(--turq)]/50'
+                }`}
+              >
+                {lvl === 'all' ? tx(isRTL, 'همه سطوح', 'All Levels') : <bdi dir="ltr">{lvl}</bdi>}
+              </button>
+            );
+          })}
+        </div>
+
         <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--panel)] p-0.5" role="tablist" aria-label={tx(isRTL, 'بخش دیکشنری', 'Dictionary section')}>
           {([
             ['words', 'واژه‌ها', 'Words'],
@@ -289,9 +323,36 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
         </div>
 
         {mode !== 'words' ? (
-          <SentencePictures kind={mode} target={target} native={native} isRTL={isRTL} language={language} />
+          <SentencePictures kind={mode} target={target} native={native} isRTL={isRTL} language={language} levelFilter={dictLevel} />
         ) : (
           <>
+            {dictLevel === 'A0' && (
+              <div data-testid="dict-a0-alphabet" className="space-y-2 pb-1">
+                <div className="text-xs font-black text-[var(--turq)] flex items-center gap-1.5">
+                  <span>{tx(isRTL, 'الفبا و آواهای پایه (سطح A0) — لمس کن تا بشنوی', 'Alphabet & Sounds (Level A0) — Tap to listen')}</span>
+                </div>
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                  {getA0AlphabetCards(target as any, native as any, 12).map((card) => (
+                    <button
+                      key={card.id}
+                      type="button"
+                      onClick={() => sound.speak(card.targetText, target, { force: true, rate: 0.72 })}
+                      className="p-3 rounded-2xl bg-[var(--panel)] border border-[var(--turq)]/35 hover:border-[var(--turq)] text-center space-y-1 shadow-xs cursor-pointer active:scale-95 transition-all"
+                    >
+                      <div className="text-lg font-black text-[var(--lapis)]" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'}>
+                        {card.targetText}
+                      </div>
+                      <div className="text-[11px] font-bold text-[var(--ink)] leading-snug">
+                        {card.translation}
+                      </div>
+                      {card.pronunciation && (
+                        <div className="text-[10px] font-mono text-[var(--mute)]">/{card.pronunciation}/</div>
+                      )}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
             <div className="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1" role="tablist">
               {LEXICON.map((c) => (
                 <button

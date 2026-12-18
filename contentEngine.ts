@@ -14,6 +14,7 @@ import {
 import { getCachedRemoteExtraCards } from './src/services/remoteContentService';
 import { SUPPORTED_LANGUAGES } from './constants';
 import { db, auth } from './firebase';
+import { getA0AlphabetCards } from './utils/a0AlphabetDeck';
 import { 
   collection, 
   addDoc, 
@@ -524,6 +525,15 @@ export function getUniqueCardsForSession(
 
   // Shuffle final selection and apply 70/30 Pedagogical Ratio
   const shuffled = safeSelection.sort(() => Math.random() - 0.5);
+
+  // For A0 (Pre-A1) absolute beginners, start the session with foundational Alphabet & Sounds cards
+  if (cefrLevel === 'Pre-A1') {
+    const alphaCount = Math.min(4, Math.max(2, Math.floor(requestedCount / 2)));
+    const alphaCards = getA0AlphabetCards(targetLanguage, nativeLanguage, alphaCount);
+    const remaining = shuffled.slice(0, Math.max(0, requestedCount - alphaCards.length));
+    return tagPedagogicalRatio([...alphaCards, ...remaining], cefrLevel);
+  }
+
   return tagPedagogicalRatio(shuffled, cefrLevel);
 }
 
