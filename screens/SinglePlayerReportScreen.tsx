@@ -232,7 +232,7 @@ const SinglePlayerReportScreen: React.FC<Props> = ({
               if (navigator.share) {
                 try {
                   await navigator.share({
-                    title: 'چالش رکورد در بازی دور',
+                    title: tx(isRTL, 'چالش رکورد در بازی دور', 'DOŪR Score Challenge'),
                     text: shareText,
                     url: window.location.origin
                   });

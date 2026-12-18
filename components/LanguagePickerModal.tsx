@@ -4,7 +4,7 @@ import { Language } from '../types';
 import { SUPPORTED_LANGUAGES, LanguageInfo, LanguageRegion, isPracticeReady } from '../constants';
 import { FlagIcon } from './FlagIcon';
 import { sound } from '../soundManager';
-import { tx, txt } from '../i18n/runtime';
+import { tx, txt, langName } from '../i18n/runtime';
 
 const DEFAULT_SELECTED_LANGUAGES: Language[] = [];
 
@@ -226,7 +226,7 @@ export const LanguagePickerModal: React.FC<LanguagePickerModalProps> = ({
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" dir="ltr">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
               {filteredLanguages.map(lang => {
                 const isSelected = mode === 'single' 
                   ? selectedLanguage === lang.code 
@@ -263,9 +263,9 @@ export const LanguagePickerModal: React.FC<LanguagePickerModalProps> = ({
                       <div className="min-w-0">
                         <div className="flex items-center gap-1.5 flex-wrap">
                           <span className={`font-bold text-sm truncate ${isSelected ? 'text-white' : 'text-[var(--ink)]'}`}>
-                            {isRTL ? (lang.persianName || lang.nativeName) : lang.name}
+                            {langName(lang, isRTL)}
                           </span>
-                          {lang.nativeName && lang.nativeName !== (isRTL ? lang.persianName : lang.name) && (
+                          {lang.nativeName && lang.nativeName !== langName(lang, isRTL) && (
                             <span className={`text-[11px] truncate ${isSelected ? 'text-white/80' : 'text-[var(--mute)]'}`}>
                               ({lang.nativeName})
                             </span>

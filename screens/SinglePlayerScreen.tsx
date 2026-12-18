@@ -735,7 +735,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [quickQuizOptions, evaluation, skippedCardInfo, currentCard, userInput]);
+  }, [quickQuizOptions, evaluation, skippedCardInfo, currentCard, userInput, showExitConfirm, showTourModal, showMicPermissionModal]);
 
   const recordAdaptiveAnswer = (isCorrect: boolean, ms: number) => {
     if (!adaptiveSessionRef.current || !adaptivePlayerRef.current || !currentCard) return;
@@ -1054,7 +1054,8 @@ const SinglePlayerScreen: React.FC<Props> = ({
     if (!currentCard) return;
     sound.playClick();
 
-    if (skipCurrent && !evaluation?.isCorrect) {
+    const willRequeue = skipCurrent && !evaluation?.isCorrect;
+    if (willRequeue) {
       // Mark as skipped/failed
       const timeSpent = Math.max(1, Math.round((Date.now() - startTimeRef.current) / 1000));
       const resEntry: SinglePlayerCardResult = {
@@ -1075,7 +1076,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
       setCards(prev => [...prev, { ...currentCard }]);
     }
 
-    if (currentIndex + 1 < cards.length) {
+    if (currentIndex + 1 < cards.length || willRequeue) {
       setCurrentIndex(prev => prev + 1);
     } else {
       if (isTimedMatch && matchRemainingSeconds > 0) {
@@ -1112,6 +1113,20 @@ const SinglePlayerScreen: React.FC<Props> = ({
     const corrected = finalResults.filter(r => r.isCorrect && r.attempts > 1).length;
     const failed = finalResults.filter(r => !r.isCorrect).length;
     const accuracy = total > 0 ? Math.round(((correctFirst + corrected) / total) * 100) : 0;
+    const computedScore = Math.max(
+      totalScore,
+      finalResults.reduce((sum, r) => sum + (r.pointsEarned || 0), 0)
+    );
+    const computedBestStreak = Math.max(
+      bestStreak,
+      finalResults.reduce(
+        (acc, r) => {
+          const cur = r.isCorrect ? acc.cur + 1 : 0;
+          return { cur, max: Math.max(acc.max, cur) };
+        },
+        { cur: 0, max: 0 }
+      ).max
+    );
 
     const weakCards = finalResults.filter(r => !r.isCorrect || r.attempts > 1).map(r => r.card);
 
@@ -1123,9 +1138,9 @@ const SinglePlayerScreen: React.FC<Props> = ({
 
     // Persist personal records and update high scores
     updatePersonalRecords({
-      score: totalScore,
+      score: computedScore,
       accuracy,
-      streak: bestStreak,
+      streak: computedBestStreak,
       answerTimeSeconds: fastestAnswerRef.current < 999 ? fastestAnswerRef.current : 0,
       cardsCount: total,
       roundsCount: 3
@@ -1136,13 +1151,13 @@ const SinglePlayerScreen: React.FC<Props> = ({
       timestamp: new Date().toISOString(),
       settings,
       results: finalResults,
-      totalScore,
+      totalScore: computedScore,
       totalCards: total,
       correctFirstTry: correctFirst,
       correctedCount: corrected,
       failedCount: failed,
       accuracy,
-      bestStreak,
+      bestStreak: computedBestStreak,
       weakCards,
       totalDurationSeconds: Math.max(1, Math.round((Date.now() - sessionStartTimeRef.current) / 1000))
     };

@@ -1463,12 +1463,14 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
       </section>
       )}
 
-      {/* POOL SIZE GUARD WARNING BANNER */}
+      {/* POOL SIZE GUARD & STICKY BOTTOM ACTION BAR (Only for Local 1-Phone Party mode) */}
+      {partyTab === 'local' && (
+      <>
       {isPoolEmpty ? (
         <div className="mx-4 sm:mx-6 mb-3 p-3 rounded-2xl bg-rose-500/15 border border-rose-500/30 text-rose-700 dark:text-rose-300 text-xs font-bold flex items-center gap-2 animate-fade-in text-start">
           <AlertTriangle size={18} className="shrink-0 text-rose-600" />
           <span>
-            {txt(isRTL, 'ترکیب سطح ({0}) و موضوعات انتخابی هیچ کارتی ندارد (۰ کارت). لطفاً دسته‌های موضوعی دیگری را اضافه کنید یا سطح را به «همه سطوح» تغییر دهید.', 'No cards available for this CEFR level and topic selection (0 cards). Please choose more categories or select All levels.', [activeCefrInfo?.title || settings.cefrLevel])}
+            {txt(isRTL, 'ترکیب سطح ({0}) و موضوعات انتخابی هیچ کارتی ندارد (۰ کارت). لطفاً دسته‌های موضوعی دیگری را اضافه کنید یا سطح را به «همه سطوح» تغییر دهید.', 'No cards available for this CEFR level and topic selection (0 cards). Please choose more categories or select All levels.', [activeCefrInfo ? getCefrText(activeCefrInfo.name, settings.language) : settings.cefrLevel])}
           </span>
         </div>
       ) : isPoolInsufficient ? (
@@ -1507,6 +1509,8 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           {isRTL ? <ArrowLeft size={20} className="shrink-0" /> : <ArrowRight size={20} className="shrink-0" />}
         </button>
       </div>
+      </>
+      )}
 
       {/* GUIDE BOTTOM SHEET */}
       <div 

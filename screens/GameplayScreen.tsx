@@ -1075,8 +1075,8 @@ const GameplayScreen: React.FC<Props> = ({
         </Modal>
       )}
 
-      {/* STOP / PAUSE GAME MODAL */}
-      {(showExitConfirm || (isUserPaused && gameStatus === GameStatus.Paused && !revealCard)) && (
+      {/* STOP / PAUSE GAME MODAL (Also unlocks resumed/background-paused sessions without deadlocking) */}
+      {(showExitConfirm || (gameStatus === GameStatus.Paused && !revealCard && !showAlmostModal && !isAICoachOpen)) && (
         <ExitConfirmModal
           isRTL={isRTL}
           onCancel={() => {

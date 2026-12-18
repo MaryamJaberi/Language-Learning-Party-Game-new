@@ -114,14 +114,17 @@ const App: React.FC = () => {
   const [onlinePlayerId, setOnlinePlayerId] = useState<number>(0);
   const [initialRoomCode, setInitialRoomCode] = useState<string>('');
 
-  // Check URL query parameters for ?room=CODE
+  // Check URL query parameters for ?room=CODE or ?duel=CODE
   useEffect(() => {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
       const roomParam = params.get('room');
+      const duelParam = params.get('duel');
       if (roomParam) {
         setInitialRoomCode(roomParam.trim().toUpperCase());
         setCurrentScreen('ONLINE_LOBBY');
+      } else if (duelParam) {
+        void handleStartOnlineDuel(duelParam.trim().toUpperCase());
       }
     }
   }, []);
@@ -302,7 +305,11 @@ const App: React.FC = () => {
   useEffect(() => {
     if (typeof sound?.addMuteListener === 'function') {
       const unsub = sound.addMuteListener((muted) => {
-        setSettings(prev => ({ ...prev, soundEnabled: !muted }));
+        setSettings(prev => {
+          const next = { ...prev, soundEnabled: !muted };
+          try { localStorage.setItem('dor_settings', JSON.stringify(next)); } catch {}
+          return next;
+        });
       });
       return unsub;
     }
@@ -1083,7 +1090,7 @@ const App: React.FC = () => {
             setOnlineDuelMyRole(myRole);
             setCurrentScreen('ONLINE_DUEL');
           }}
-          onBack={() => setCurrentScreen('INTRO')}
+          onBack={() => setCurrentScreen('SETUP')}
         />
       )}
 
@@ -1115,7 +1122,7 @@ const App: React.FC = () => {
           settings={settings}
           onSave={saveSettings}
           onNext={() => setCurrentScreen('SETUP')}
-          onBack={() => setCurrentScreen('INTRO')}
+          onBack={() => setCurrentScreen('SETUP')}
           onOpenHelp={() => openHelp('languageSelect')}
         />
       )}
@@ -1137,7 +1144,7 @@ const App: React.FC = () => {
           settings={settings}
           onSave={saveSettings}
           onNext={prepareGameSeating}
-          onBack={() => setCurrentScreen('INTRO')}
+          onBack={() => setCurrentScreen('SETUP')}
           onOpenHelp={() => openHelp('rules')}
           onOpenOnline={() => setCurrentScreen('ONLINE_LOBBY')}
         />
@@ -1208,7 +1215,7 @@ const App: React.FC = () => {
       {currentScreen === 'HISTORY' && (
         <HistoryScreen
           history={history}
-          onBack={() => setCurrentScreen('INTRO')}
+          onBack={() => setCurrentScreen('SETUP')}
           language={settings.language}
         />
       )}

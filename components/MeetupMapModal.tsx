@@ -277,6 +277,15 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
   const isRTL = typeof isRTLProp === 'boolean' ? isRTLProp : language === 'fa' || language === 'ar' || language === 'ur';
   const mapsApiKey = useMemo(() => getGoogleMapsApiKey(), []);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isOpen, onClose]);
+
   // Auth state
   const [currentUser, setCurrentUser] = useState<User | null>(() => auth.currentUser);
   const [authGateReason, setAuthGateReason] = useState<string | null>(null);

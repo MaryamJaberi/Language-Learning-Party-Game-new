@@ -267,10 +267,9 @@ export const DuelScreen: React.FC<Props> = ({
       {/* 1. TOP ZONE: PLAYER 2 (Red) */}
       {/* ======================================================== */}
       <div 
-        className={`w-full p-2.5 sm:p-3 flex flex-col justify-between transition-transform duration-300 ${isFaceToFace ? 'rotate-180' : ''} ${
+        className={`w-full flex-1 min-h-0 p-2.5 sm:p-3 flex flex-col justify-between transition-transform duration-300 ${isFaceToFace ? 'rotate-180' : ''} ${
           isLockedP2 ? 'bg-red-500/10' : ''
         }`}
-        style={{ height: '43%' }}
       >
         {/* P2 Header & Score Bar */}
         <div className="flex items-center justify-between">
@@ -332,7 +331,7 @@ export const DuelScreen: React.FC<Props> = ({
       {/* ======================================================== */}
       {/* 2. MIDDLE ARENA: Tug-of-War Bar, Question & Stop Game ONLY */}
       {/* ======================================================== */}
-      <div className="w-full bg-[var(--panel)] border-y-2 border-[var(--line)] p-2 sm:p-2.5 flex flex-col justify-between shadow-md relative z-10" style={{ height: '14%' }}>
+      <div className="w-full shrink-0 bg-[var(--panel)] border-y-2 border-[var(--line)] p-2 sm:p-2.5 flex flex-col justify-between shadow-md relative z-10">
         
         {/* Dynamic Tug-of-War Gauge */}
         <div className="w-full h-2 rounded-full bg-[var(--line)] overflow-hidden relative mb-1">
@@ -435,10 +434,9 @@ export const DuelScreen: React.FC<Props> = ({
       {/* 3. BOTTOM ZONE: PLAYER 1 (Blue) */}
       {/* ======================================================== */}
       <div 
-        className={`w-full p-2.5 sm:p-3 flex flex-col justify-between transition-transform duration-300 ${
+        className={`w-full flex-1 min-h-0 p-2.5 sm:p-3 flex flex-col justify-between transition-transform duration-300 ${
           isLockedP1 ? 'bg-blue-500/10' : ''
         }`}
-        style={{ height: '43%' }}
       >
         {/* P1 4 Reflex Buttons */}
         <div className="grid grid-cols-2 gap-2 mb-auto">
