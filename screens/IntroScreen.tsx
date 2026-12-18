@@ -312,10 +312,8 @@ const IntroScreen: React.FC<Props> = ({
           </button>
         </div>
 
-        {/* Right Controls: Sound, Help, AI Coach & Profile */}
+        {/* Right Controls: Help, AI Coach & Profile (No Sound or Location icons in top bar) */}
         <div className="flex items-center gap-1.5">
-          <SoundHeaderButton variant="icon-only" language={language} className="w-10 h-10 p-0 justify-center rounded-full border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] shadow-xs active:scale-95 transition-all" />
-
           <button
             id="header-guide-btn"
             onClick={handleOpenHelpWithNudge}
@@ -607,127 +605,127 @@ const IntroScreen: React.FC<Props> = ({
           })()}
         </div>
 
-        {/* SOLO LEARNING SECTION (Compact 2-Column Grid for Zero Vertical Clutter) */}
-        <div className={`grid gap-2 ${onOpenDictionary ? 'grid-cols-2' : 'grid-cols-1'}`}>
-          <div
-            id="intro-single-player-btn"
-            role="button"
-            tabIndex={0}
-            aria-label={t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
-            onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenSinglePlayer(); } }}
+        {/* PRIORITY 1: SOLO CHALLENGE & LEARNING (Featured Hero Card) */}
+        <div
+          id="intro-single-player-btn"
+          role="button"
+          tabIndex={0}
+          aria-label={t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenSinglePlayer(); } }}
+          onClick={() => {
+            sound.playClick();
+            onOpenSinglePlayer();
+          }}
+          className="group relative w-full min-h-[72px] p-3.5 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border-2 border-[var(--turq)]/50 hover:border-[var(--turq)] shadow-sm transition-all cursor-pointer flex items-center justify-between gap-3 text-start active:scale-[0.98]"
+        >
+          <div className="flex items-center gap-3 min-w-0">
+            <div className="w-11 h-11 rounded-xl bg-[var(--turq-soft)] text-[var(--turq)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+              <GraduationCap size={22} />
+            </div>
+            <div className="min-w-0">
+              <span className="block text-sm sm:text-base font-black text-[var(--ink)] leading-tight truncate">
+                {t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
+              </span>
+              <span className="block text-[11px] font-medium text-[var(--mute)] truncate mt-0.5">
+                {tx(isRTL, 'تمرین سطح‌بندی‌شده، تلفظ و جعبه لایتنر', 'Level-locked practice, audio & Leitner')}
+              </span>
+            </div>
+          </div>
+          <span className="text-[var(--turq)] shrink-0">
+            {isRTL ? <ChevronLeft size={19} /> : <ChevronRight size={19} />}
+          </span>
+        </div>
+
+        {/* PRIORITY 2: PICTURE DICTIONARY */}
+        {onOpenDictionary && (
+          <button
+            type="button"
+            id="intro-dictionary-btn"
             onClick={() => {
               sound.playClick();
-              onOpenSinglePlayer();
+              onOpenDictionary();
             }}
-            className="group relative w-full min-h-[76px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--turq)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-2 text-start active:scale-[0.98]"
+            className="group w-full min-h-[64px] p-3.5 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs transition-all cursor-pointer flex items-center justify-between gap-3 text-start active:scale-[0.98]"
+          >
+            <div className="flex items-center gap-3 min-w-0">
+              <span className="w-10 h-10 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] flex items-center justify-center shrink-0">
+                <BookOpenText size={19} />
+              </span>
+              <div className="min-w-0">
+                <span className="block text-sm font-black text-[var(--ink)] leading-tight truncate">
+                  {tx(isRTL, 'دیکشنری تصویری', 'Picture dictionary')}
+                </span>
+                <span className="block text-[11px] font-medium text-[var(--mute)] truncate mt-0.5">
+                  {tx(isRTL, 'واژه‌ها، جمله‌ها و گفت‌وگوها با تلفظ آهسته', 'Words, sentences & dialogues with slow audio')}
+                </span>
+              </div>
+            </div>
+            <span className="text-[var(--mute)] group-hover:text-[var(--lapis)] shrink-0">
+              {isRTL ? <ChevronLeft size={18} /> : <ChevronRight size={18} />}
+            </span>
+          </button>
+        )}
+
+        {/* PRIORITY 3 & 4: 2-PLAYER DUEL first, then PARTY (Local + Online Match + Nearby Meetups) */}
+        <div className="grid grid-cols-2 gap-2 pt-0.5">
+          {/* PRIORITY 3: 1v1 DUEL */}
+          <div
+            id="intro-duel-btn"
+            role="button"
+            tabIndex={0}
+            aria-label={t.duelModeTitle || (tx(isRTL, 'دوئل دونفره', '1v1 Speed Duel'))}
+            onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenDuel?.(); } }}
+            onClick={() => {
+              sound.playClick();
+              onOpenDuel?.();
+            }}
+            className="group relative w-full min-h-[82px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--vermilion)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-1.5 text-start active:scale-[0.98]"
           >
             <div className="flex items-center justify-between">
-              <div className="w-9 h-9 rounded-xl bg-[var(--turq-soft)] text-[var(--turq)] flex items-center justify-center shrink-0">
-                <GraduationCap size={19} />
+              <div className="w-9 h-9 rounded-xl bg-[var(--vermilion-soft)] text-[var(--vermilion)] flex items-center justify-center shrink-0">
+                <Swords size={18} />
               </div>
-              <span className="text-[var(--mute)] group-hover:text-[var(--turq)]">
+              <span className="text-[var(--mute)] group-hover:text-[var(--vermilion)]">
                 {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
               </span>
             </div>
-            <span className="text-xs sm:text-sm font-black text-[var(--ink)] leading-snug line-clamp-2">
-              {t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
-            </span>
-          </div>
-
-          {onOpenDictionary && (
-            <button
-              type="button"
-              id="intro-dictionary-btn"
-              onClick={() => {
-                sound.playClick();
-                onOpenDictionary();
-              }}
-              className="group w-full min-h-[76px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-2 text-start active:scale-[0.98]"
-            >
-              <div className="flex items-center justify-between w-full">
-                <span className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] flex items-center justify-center shrink-0">
-                  <BookOpenText size={18} />
-                </span>
-                <span className="text-[var(--mute)] group-hover:text-[var(--lapis)]">
-                  {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
-                </span>
-              </div>
-              <span className="block text-xs sm:text-sm font-black text-[var(--ink)] leading-snug line-clamp-2">
-                {tx(isRTL, 'دیکشنری تصویری', 'Picture dictionary')}
+            <div>
+              <span className="block text-xs sm:text-sm font-black text-[var(--ink)] leading-snug truncate">
+                {t.duelModeTitle || (tx(isRTL, 'دوئل دونفره', '1v1 Speed Duel'))}
               </span>
-            </button>
-          )}
-        </div>
-
-        {/* GROUP & PARTY SECTION (Compact 2-Column Grid + Nearby Meetups Pill) */}
-        <div className="w-full pt-0.5 space-y-2">
-          <div className="flex items-center justify-between px-1">
-            <span className="text-[11px] font-black text-[var(--mute)]">
-              {tx(isRTL, 'بازی دورهمی و چندنفره', 'Party & Multiplayer')}
-            </span>
-            <button
-              type="button"
-              id="party-meetup-map-btn"
-              data-testid="party-meetup-map-btn"
-              onClick={() => {
-                sound.playClick();
-                setIsAdminMeetupMapOpen(true);
-              }}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--turq-soft)] text-[var(--turq)] border border-[var(--turq)]/30 text-[10.5px] font-black cursor-pointer active:scale-95 transition-all"
-            >
-              <MapPin size={12} />
-              <span>{tx(isRTL, 'دورهمی‌های اطراف', 'Nearby Meetups')}</span>
-            </button>
-          </div>
-
-          <div className="grid grid-cols-2 gap-2">
-            <div
-              id="intro-party-btn"
-              role="button"
-              tabIndex={0}
-              aria-label={t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
-              onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playStartGame(); onNext(); } }}
-              onClick={() => {
-                sound.playStartGame();
-                onNext();
-              }}
-              className="group relative w-full min-h-[76px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-2 text-start active:scale-[0.98]"
-            >
-              <div className="flex items-center justify-between">
-                <div className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] flex items-center justify-center shrink-0">
-                  <Users size={18} />
-                </div>
-                <span className="text-[var(--mute)] group-hover:text-[var(--lapis)]">
-                  {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
-                </span>
-              </div>
-              <span className="text-xs sm:text-sm font-black text-[var(--ink)] leading-snug line-clamp-2">
-                {t.startNewGame || (tx(isRTL, 'شروع بازی دورهمی', 'Start New Game'))}
+              <span className="block text-[10px] font-medium text-[var(--mute)] truncate">
+                {tx(isRTL, 'حضوری یا آنلاین', 'Local or online')}
               </span>
             </div>
+          </div>
 
-            <div
-              id="intro-duel-btn"
-              role="button"
-              tabIndex={0}
-              aria-label={t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
-              onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playClick(); onOpenDuel?.(); } }}
-              onClick={() => {
-                sound.playClick();
-                onOpenDuel?.();
-              }}
-              className="group relative w-full min-h-[76px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--vermilion)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-2 text-start active:scale-[0.98]"
-            >
-              <div className="flex items-center justify-between">
-                <div className="w-9 h-9 rounded-xl bg-[var(--vermilion-soft)] text-[var(--vermilion)] flex items-center justify-center shrink-0">
-                  <Swords size={18} />
-                </div>
-                <span className="text-[var(--mute)] group-hover:text-[var(--vermilion)]">
-                  {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
-                </span>
+          {/* PRIORITY 4: PARTY (Includes Online Match & Nearby Meetups inside SetupScreen) */}
+          <div
+            id="intro-party-btn"
+            role="button"
+            tabIndex={0}
+            aria-label={t.startNewGame || (tx(isRTL, 'بازی دورهمی', 'Party Game'))}
+            onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sound.playStartGame(); onNext(); } }}
+            onClick={() => {
+              sound.playStartGame();
+              onNext();
+            }}
+            className="group relative w-full min-h-[82px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-1.5 text-start active:scale-[0.98]"
+          >
+            <div className="flex items-center justify-between">
+              <div className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] flex items-center justify-center shrink-0">
+                <Users size={18} />
               </div>
-              <span className="text-xs sm:text-sm font-black text-[var(--ink)] leading-snug line-clamp-2">
-                {t.duelModeTitle || (tx(isRTL, 'دوئل سرعتی دونفره', '1v1 Speed Duel'))}
+              <span className="text-[var(--mute)] group-hover:text-[var(--lapis)]">
+                {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
+              </span>
+            </div>
+            <div>
+              <span className="block text-xs sm:text-sm font-black text-[var(--ink)] leading-snug truncate">
+                {t.startNewGame || (tx(isRTL, 'بازی دورهمی', 'Party Game'))}
+              </span>
+              <span className="block text-[10px] font-medium text-[var(--mute)] truncate">
+                {tx(isRTL, 'حضوری • مچ آنلاین • اطراف', 'Local • Online • Nearby')}
               </span>
             </div>
           </div>

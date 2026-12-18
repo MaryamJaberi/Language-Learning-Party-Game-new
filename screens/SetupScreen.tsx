@@ -602,19 +602,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
             <BookOpen size={20} />
           </button>
 
-          {/* Sound Toggle Button */}
-          <SoundHeaderButton 
-            id="soundBtn"
-            variant="icon-only" 
-            language={settings.language} 
-            className="w-11 h-11 p-0 justify-center rounded-full border border-[var(--line)] bg-[var(--panel)] hover:bg-slate-100 dark:hover:bg-slate-800 shadow-xs active:scale-95 transition-all"
-            onToggle={(muted) => {
-              setIsSoundMuted(muted);
-              updateSettings('soundEnabled', !muted);
-            }} 
-          />
-
-          {/* UI Language Dropdown Button */}
+          {/* UI Language Dropdown Button (Sound icon removed from header per UX redesign) */}
           <button 
             type="button"
             id="uiLangBtn" 
@@ -732,7 +720,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           }`}
         >
           <Globe size={15} className="shrink-0" />
-          <span className="truncate">{tx(isFa, 'آنلاین', 'Online')}</span>
+          <span className="truncate">{tx(isFa, 'مچ آنلاین', 'Online Match')}</span>
         </button>
 
         <button
