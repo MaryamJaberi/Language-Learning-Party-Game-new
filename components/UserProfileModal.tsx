@@ -295,7 +295,8 @@ export const UserProfileModal: React.FC<Props> = ({
       setTimeout(() => setDeleteSuccessMsg(null), 4000);
     } catch (err) {
       console.error('Delete account error:', err);
-      alert(tx(isRTL, 'خطا در حذف حساب. لطفاً یک‌بار خارج شده، دوباره وارد شوید و مجدداً تلاش کنید.', 'Failed to delete account. Please re-authenticate and try again.'));
+      setDeleteSuccessMsg(tx(isRTL, 'خطا در حذف حساب. لطفاً یک‌بار خارج شده، دوباره وارد شوید و مجدداً تلاش کنید.', 'Failed to delete account. Please re-authenticate and try again.'));
+      setTimeout(() => setDeleteSuccessMsg(null), 5000);
     } finally {
       setIsDeletingAccount(false);
     }
@@ -559,26 +560,18 @@ export const UserProfileModal: React.FC<Props> = ({
                   </div>
                 )}
 
-                {/* Clear Guest vs Cloud Explanation Pill */}
-                <div className="px-3 py-1.5 rounded-xl bg-[var(--bg)] border border-[var(--line)] text-[11px] text-[var(--mute)] text-start leading-relaxed flex items-center justify-between gap-2">
-                  <span>
-                    {tx(isRTL, 'حالت مهمان فعال است (رکوردها و لایتنر روی همین گوشی ذخیره می‌شوند). برای نگه‌داشتن اطلاعات روی پروفایل و ثبت امتیاز در رده‌بندی، با گوگل یا با ایمیل و رمز وارد شوید.', 'Guest mode is active (records & Leitner saved on this phone). Sign in with Google or with email and password to keep them on your profile and join the leaderboard.')}
-                  </span>
-                </div>
-
-                {/* Login Action Buttons Grid */}
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
-                  {/* Button 1: Fast Google Login (Auto / Popup) */}
+                {/* Clean Guest Auth Controls (44px touch targets, zero clutter) */}
+                <div className="space-y-2">
                   <button 
                     type="button"
                     onClick={() => handleGoogleLogin('auto')}
                     disabled={isSigningIn || isDirectSigningIn}
-                    className="flex-1 flex items-center justify-center gap-2 h-10 px-3.5 rounded-full bg-[var(--panel)] hover:bg-[var(--bg)] text-[var(--ink)] border border-[var(--line)] text-xs font-semibold shadow-xs transition-all active:scale-95 cursor-pointer disabled:opacity-60"
+                    className="w-full flex items-center justify-center gap-2 min-h-[44px] h-11 px-4 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-xs font-extrabold shadow-xs transition-all active:scale-98 cursor-pointer disabled:opacity-60"
                   >
                     {isSigningIn ? (
-                      <Loader2 size={15} className="animate-spin text-[var(--lapis)]" />
+                      <Loader2 size={15} className="animate-spin text-white" />
                     ) : (
-                      <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24">
+                      <svg className="w-4 h-4 shrink-0 bg-white rounded-full p-0.5" viewBox="0 0 24 24">
                         <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
                         <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
                         <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
@@ -588,68 +581,46 @@ export const UserProfileModal: React.FC<Props> = ({
                     <span>{isSigningIn ? (tx(isRTL, 'در حال اتصال...', 'Signing in...')) : (tx(isRTL, 'ورود با حساب گوگل', 'Sign in with Google'))}</span>
                   </button>
 
-                  {/* Button 2: Direct Redirect Sign-In (Guaranteed for Samsung Galaxy S23+, Chrome mobile, PWA) */}
-                  <button 
-                    type="button"
-                    onClick={() => handleGoogleLogin('redirect')}
-                    disabled={isSigningIn || isDirectSigningIn}
-                    className="flex-1 flex items-center justify-center gap-1.5 h-10 px-3.5 rounded-full bg-[var(--lapis)] hover:brightness-105 text-white text-xs font-bold shadow-xs transition-all active:scale-95 cursor-pointer disabled:opacity-60 relative"
-                    title={tx(isRTL, 'ورود مستقیم بدون پاپ‌آپ مخصوص گوشی‌های سامسونگ و وب‌اپلیکیشن', 'Direct login without popups for mobile & Samsung')}
-                  >
-                    {isDirectSigningIn ? (
-                      <Loader2 size={15} className="animate-spin text-white" />
-                    ) : (
-                      <Smartphone size={15} className="text-white shrink-0" />
-                    )}
-                    <span>{isDirectSigningIn ? (tx(isRTL, 'انتقال به گوگل...', 'Redirecting...')) : (tx(isRTL, 'ورود مستقیم (مخصوص سامسونگ)', 'Direct Mobile Login'))}</span>
-                  </button>
+                  {/* ورود با ایمیل و رمز — گوگل اجباری نیست */}
+                  <EmailAuthForm
+                    isRTL={isRTL}
+                    onSignedIn={(user) => {
+                      if (onAuthChange) onAuthChange(user);
+                      loadCloudHistory(user.uid);
+                      sound.playSuccess();
+                    }}
+                  />
                 </div>
 
-                {/* ورود با ایمیل و رمز — گوگل اجباری نیست */}
-                <EmailAuthForm
-                  isRTL={isRTL}
-                  onSignedIn={(user) => {
-                    if (onAuthChange) onAuthChange(user);
-                    loadCloudHistory(user.uid);
-                    sound.playSuccess();
-                  }}
-                />
-
-                {/* Mobile Troubleshooting Accordion Toggle */}
-                <div className="pt-0.5 flex items-center justify-between">
+                {/* Subtle Mobile Help Link (houses redirect fallback cleanly) */}
+                <div className="pt-0.5 flex items-center justify-between gap-2">
                   <button
                     type="button"
                     onClick={() => setShowMobileHelp(!showMobileHelp)}
                     className="text-[11px] text-[var(--mute)] hover:text-[var(--lapis)] flex items-center gap-1 font-semibold cursor-pointer"
                   >
                     <HelpCircle size={13} />
-                    <span>{tx(isRTL, 'مشکل در ورود با گوشی سامسونگ یا وب‌ویو دارید؟', 'Having login issues on your phone?')}</span>
+                    <span>{tx(isRTL, 'مشکل ورود در موبایل؟', 'Login issue on mobile?')}</span>
                     {showMobileHelp ? <ChevronUp size={13} /> : <ChevronDown size={13} />}
                   </button>
                   <div className="flex items-center gap-1 text-[11px] text-[var(--mute)]">
                     <ShieldCheck size={13} className="text-emerald-500" />
-                    <span>{tx(isRTL, 'پروفایل محلی فعال است', 'Local profile active')}</span>
+                    <span>{tx(isRTL, 'ذخیره محلی فعال', 'Saved locally')}</span>
                   </div>
                 </div>
 
-                {/* Mobile Troubleshooting Drawer */}
                 {showMobileHelp && (
-                  <div className="p-3 rounded-2xl bg-slate-50 dark:bg-slate-900/50 border border-[var(--line)] text-[11px] text-[var(--mute)] space-y-1.5 leading-relaxed animate-fade-in text-start">
-                    <div className="font-bold text-[var(--ink)] flex items-center gap-1.5">
-                      <Smartphone size={14} className="text-[var(--lapis)]" />
-                      <span>{tx(isRTL, 'راهنمای ورود در گوشی‌های سامسونگ (S23+ و سری گلکسی) و شیائومی:', 'Mobile Phone Sign-in Guide:')}</span>
-                    </div>
-                    <ul className="list-disc list-inside space-y-1 ps-1">
-                      <li>
-                        <strong className="text-[var(--ink)]">{tx(isRTL, 'مرورگر Samsung Internet:', 'Samsung Internet Browser:')}</strong> {tx(isRTL, 'این مرورگر به طور پیش‌فرض پاپ‌آپ‌ها را مسدود می‌کند. دکمه «ورود مستقیم (مخصوص سامسونگ)» بدون نیاز به پاپ‌آپ عمل می‌کند و مشکل را ۱۰۰٪ حل می‌کند.', 'Blocks popups by default. Tap "Direct Mobile Login" to sign in without popups.')}
-                      </li>
-                      <li>
-                        <strong className="text-[var(--ink)]">{tx(isRTL, 'ورود از پیام‌رسان‌ها:', 'Telegram / Instagram:')}</strong> {tx(isRTL, 'اگر لینک بازی را از تلگرام یا اینستاگرام باز کرده‌اید، از سه‌نقطه بالای صفحه گزینه «باز کردن در مرورگر اصلی (Chrome / Samsung)» را بزنید.', 'Tap the 3 dots menu and select "Open in Browser".')}
-                      </li>
-                      <li>
-                        <strong className="text-[var(--ink)]">{tx(isRTL, 'بازی بدون حساب گوگل:', 'Play without Google:')}</strong> {tx(isRTL, 'نیازی به ورود اجباری نیست! می‌توانید با کلیک روی آواتار بالا نام و تصویر خود را شخصی‌سازی کنید؛ تمام بازی‌ها و رکوردهای شما روی گوشی ذخیره می‌ماند.', 'Google login is optional. All stats save locally on your phone.')}
-                      </li>
-                    </ul>
+                  <div className="p-3 rounded-2xl bg-[var(--bg)] border border-[var(--line)] text-[11px] text-[var(--mute)] space-y-2 leading-relaxed animate-fade-in text-start">
+                    <p>{tx(isRTL, 'در مرورگرهای موبایل که پاپ‌آپ را مسدود می‌کنند، از دکمه ورود مستقیم زیر استفاده کنید:', 'If your mobile browser blocks popups, use direct login below:')}</p>
+                    <button
+                      type="button"
+                      onClick={() => handleGoogleLogin('redirect')}
+                      disabled={isSigningIn || isDirectSigningIn}
+                      className="w-full min-h-[40px] px-3 rounded-xl bg-[var(--panel)] hover:bg-[var(--lapis-soft)] border border-[var(--line)] text-[var(--ink)] text-xs font-bold flex items-center justify-center gap-1.5 cursor-pointer"
+                    >
+                      {isDirectSigningIn ? <Loader2 size={14} className="animate-spin" /> : <Smartphone size={14} />}
+                      <span>{isDirectSigningIn ? tx(isRTL, 'انتقال به گوگل...', 'Redirecting...') : tx(isRTL, 'ورود مستقیم گوگل (بدون پاپ‌آپ)', 'Direct Google Login (No Popup)')}</span>
+                    </button>
                   </div>
                 )}
               </div>

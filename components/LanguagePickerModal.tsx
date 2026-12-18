@@ -124,7 +124,7 @@ export const LanguagePickerModal: React.FC<LanguagePickerModalProps> = ({
       dir={((isRTL ? 'rtl' : 'ltr'))}
     >
       <div 
-        className="bg-[var(--panel)] border border-[var(--line)] rounded-[24px] w-full max-w-lg max-h-[90vh] flex flex-col shadow-[var(--shadow)] overflow-hidden text-[var(--ink)]"
+        className="bg-[var(--panel)] border border-[var(--line)] rounded-[24px] w-full max-w-lg max-h-[82dvh] flex flex-col shadow-[var(--shadow)] overflow-hidden text-[var(--ink)]"
         onClick={e => e.stopPropagation()}
       >
         {/* Modal Header */}
@@ -261,10 +261,15 @@ export const LanguagePickerModal: React.FC<LanguagePickerModalProps> = ({
                         <FlagIcon language={lang.code} size={22} />
                       </div>
                       <div className="min-w-0">
-                        <div className="flex items-center gap-1.5">
+                        <div className="flex items-center gap-1.5 flex-wrap">
                           <span className={`font-bold text-sm truncate ${isSelected ? 'text-white' : 'text-[var(--ink)]'}`}>
-                            {lang.nativeName}
+                            {isRTL ? (lang.persianName || lang.nativeName) : lang.name}
                           </span>
+                          {lang.nativeName && lang.nativeName !== (isRTL ? lang.persianName : lang.name) && (
+                            <span className={`text-[11px] truncate ${isSelected ? 'text-white/80' : 'text-[var(--mute)]'}`}>
+                              ({lang.nativeName})
+                            </span>
+                          )}
                           {isSoon && (
                             <span className="shrink-0 text-[9px] font-bold px-1.5 py-0.5 rounded-md bg-[var(--line)] text-[var(--mute)]" dir={((isRTL ? 'rtl' : 'ltr'))}>
                               {tx(isRTL, 'به‌زودی', 'Soon')}

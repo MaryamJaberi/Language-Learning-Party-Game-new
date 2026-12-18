@@ -1201,9 +1201,9 @@ const SinglePlayerScreen: React.FC<Props> = ({
             <h1 className="text-sm font-black leading-tight text-[var(--ink)] truncate">
               {t.singlePlayer || (tx(isRTL, 'تمرین تک‌نفره', 'Practice'))}
             </h1>
-            <span className="text-[11px] font-bold text-[var(--mute)]">
+            <span className="block text-[11px] font-bold text-[var(--mute)] whitespace-nowrap truncate">
               {isTimedMatch 
-                ? (txt(isRTL, 'مسابقه زمان‌دار • {1} حل‌شده', 'Timed Match • {0} solved', [results.filter(r => r.isCorrect).length, toPersian(results.filter(r => r.isCorrect).length, isRTL)]))
+                ? (txt(isRTL, 'زمان‌دار • {1} حل‌شده', 'Timed • {0} solved', [results.filter(r => r.isCorrect).length, toPersian(results.filter(r => r.isCorrect).length, isRTL)]))
                 : (txt(isRTL, 'کارت {2} از {3}', 'Card {0} of {1}', [currentIndex + 1, cards.length, toPersian(currentIndex + 1, isRTL), toPersian(cards.length, isRTL)]))}
             </span>
           </div>
@@ -1462,8 +1462,8 @@ const SinglePlayerScreen: React.FC<Props> = ({
         )}
 
         {/* Center Card Content Area */}
-        <div className="flex-1 flex flex-col items-center justify-center py-2">
-          <CardImage card={currentCard} className="mb-2" />
+        <div className="flex-1 flex flex-col items-center justify-center py-1">
+          <CardImage card={currentCard} className="mb-1.5 max-h-[145px] sm:max-h-[180px]" />
           {/* State: Skipped Card Review (User sees correct answer before proceeding to next card) */}
           {skippedCardInfo ? (
             <div className="py-1 flex flex-col items-center justify-center w-full text-center animate-fade-in">
@@ -1593,7 +1593,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
                 {currentCard.translation}
               </div>
 
-              {currentCard.article && (
+              {currentCard.article && !(isRevealed || evaluation?.isCorrect) && (
                 <div className="mt-1 flex items-center justify-center">
                   <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">
                     {tx(isRTL, 'حرف تعریف:', 'Article:')} {currentCard.article}

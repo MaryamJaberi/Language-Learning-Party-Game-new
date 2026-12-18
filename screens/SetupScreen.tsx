@@ -715,7 +715,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           }`}
         >
           <Smartphone size={15} className="shrink-0" />
-          <span className="truncate">{t.localOnePhone || (tx(isFa, 'حضوری (۱ گوشی)', 'Local (1 Phone)'))}</span>
+          <span className="truncate">{tx(isFa, 'حضوری', 'Local')}</span>
         </button>
 
         <button
@@ -731,7 +731,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           }`}
         >
           <Globe size={15} className="shrink-0" />
-          <span className="truncate">{t.onlineMultiPhone || (tx(isFa, 'اتاق آنلاین', 'Online Room'))}</span>
+          <span className="truncate">{tx(isFa, 'آنلاین', 'Online')}</span>
         </button>
 
         <button
@@ -748,7 +748,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           }`}
         >
           <MapPin size={15} className="shrink-0" />
-          <span className="truncate">{tx(isFa, 'دورهمی اطراف', 'Nearby Meetups')}</span>
+          <span className="truncate">{tx(isFa, 'اطراف من', 'Nearby')}</span>
         </button>
       </div>
 
@@ -920,7 +920,9 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
                       {currentTargetLangInfo.short}
                     </span>
                     <span className="text-xs font-extrabold text-[var(--ink)] truncate">
-                      {currentTargetLangInfo.name} {isFa ? (PERSIAN_LANG_NAMES[currentTargetLangInfo.code] || '') : ''}
+                      {isFa
+                        ? (PERSIAN_LANG_NAMES[currentTargetLangInfo.code] || currentTargetLangInfo.name)
+                        : currentTargetLangInfo.name}
                     </span>
                     <span
                       role="button"
@@ -1088,12 +1090,12 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
             <Award size={14} className="text-[var(--lapis)]" />
             <span>{t.cefrLevel || (tx(isRTL, 'سطح تسلط و دشواری (CEFR)', 'Proficiency Level (CEFR)'))}</span>
           </div>
-          <span className="text-[11px] font-black px-2 py-0.5 rounded-lg bg-[var(--lapis-soft)] text-[var(--lapis)] border border-[var(--lapis)]/20 shadow-xs whitespace-nowrap">
-            {activeCefrInfo?.badge}
+          <span className="text-[11px] font-black px-2 py-0.5 rounded-lg bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] border border-[var(--lapis)]/20 shadow-xs whitespace-nowrap">
+            <bdi dir="ltr">{activeCefrInfo?.badge}</bdi>
           </span>
         </div>
 
-        {/* Level Pills Responsive Grid (All 13 CEFR levels: A0 to C2) */}
+        {/* Clean Code-Only Level Pills Grid (Zero truncated subtitles; details shown below) */}
         <div 
           className="grid grid-cols-4 sm:grid-cols-7 gap-1.5"
           role="radiogroup" 
@@ -1110,14 +1112,13 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
               sound.playToggle();
               updateSettings('cefrLevel', 'all');
             }}
-            className={`py-2 px-1 rounded-xl border flex flex-col items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[44px] ${
+            className={`py-2 px-1 rounded-xl border flex items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[42px] ${
               settings.cefrLevel === 'all'
-                ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs -translate-y-0.5 font-bold'
-                : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-medium'
+                ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs font-black'
+                : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-bold'
             }`}
           >
-            <span className="font-black text-xs leading-none mb-0.5">ALL</span>
-            <span className="text-[9.5px] leading-tight truncate max-w-[95%] opacity-90">{tx(isRTL, 'همه', 'All')}</span>
+            <span className="text-xs leading-none">{tx(isRTL, 'همه', 'ALL')}</span>
           </button>
           {CEFR_LEVELS.map(level => {
             const isSelected = settings.cefrLevel !== 'all' && currentCefr === level.id;
@@ -1133,14 +1134,13 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
                   sound.playToggle();
                   updateSettings('cefrLevel', level.id as CEFRLevel);
                 }}
-                className={`py-2 px-1 rounded-xl border flex flex-col items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[44px] ${
+                className={`py-2 px-1 rounded-xl border flex items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[42px] ${
                   isSelected
-                    ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs -translate-y-0.5 font-bold'
-                    : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-medium'
+                    ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs font-black'
+                    : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-bold'
                 }`}
               >
-                <span className="font-black text-xs leading-none mb-0.5">{level.code}</span>
-                <span className="text-[9.5px] leading-tight truncate max-w-[95%] opacity-90">{levelName}</span>
+                <bdi dir="ltr" className="text-xs leading-none">{level.code}</bdi>
               </button>
             );
           })}
@@ -1443,8 +1443,8 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
         </div>
       ) : null}
 
-      {/* STICKY BOTTOM ACTION BAR */}
-      <div className="start-bar">
+      {/* STICKY BOTTOM ACTION BAR (Solid surface so content never peeks awkwardly underneath) */}
+      <div className="start-bar bg-[var(--bg)]/95 backdrop-blur-md border-t border-[var(--line)] pt-2.5 pb-3">
         <button 
           type="button"
           className="start-btn disabled:opacity-50 disabled:cursor-not-allowed"

@@ -660,26 +660,23 @@ export const AICoachChatModal: React.FC<AICoachChatModalProps> = ({
           </div>
         </div>
 
-        {/* Model Speed Tabs */}
-        <div className="flex items-center justify-between px-4 py-2 bg-[var(--bg)] border-b border-[var(--line)] text-xs shrink-0 gap-2">
-          <span className="text-[var(--muted)] text-[11px] font-bold hidden sm:inline shrink-0">
-            {copy.speedLabel}
-          </span>
-          <div className="flex items-center gap-1.5 w-full sm:w-auto justify-between sm:justify-start overflow-x-auto no-scrollbar">
+        {/* Clean 3-Column Mode Selector (Never clips on mobile, zero technical version jargon) */}
+        <div className="px-3.5 py-2 bg-[var(--bg)] border-b border-[var(--line)] text-xs shrink-0">
+          <div className="grid grid-cols-3 gap-1.5">
             <button
               type="button"
               onClick={() => {
                 sound.playClick();
                 setTaskType('fast');
               }}
-              className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg font-bold text-[11px] transition-all shrink-0 cursor-pointer border ${
+              className={`min-h-[36px] flex items-center justify-center gap-1 px-2 py-1.5 rounded-xl font-bold text-[11px] transition-all cursor-pointer border ${
                 taskType === 'fast'
-                  ? 'bg-[var(--turq)] text-white border-[var(--turq)] shadow-sm'
-                  : 'bg-[var(--panel)] text-[var(--muted)] border-[var(--line)] hover:text-[var(--ink)]'
+                  ? 'bg-[var(--turq)] text-white border-[var(--turq)] shadow-xs'
+                  : 'bg-[var(--panel)] text-[var(--mute)] border-[var(--line)] hover:text-[var(--ink)]'
               }`}
             >
-              <Zap className="w-3 h-3" />
-              {copy.speedFast}
+              <Zap className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate">{isRTL ? 'سریع' : 'Fast'}</span>
             </button>
             <button
               type="button"
@@ -687,14 +684,14 @@ export const AICoachChatModal: React.FC<AICoachChatModalProps> = ({
                 sound.playClick();
                 setTaskType('general');
               }}
-              className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg font-bold text-[11px] transition-all shrink-0 cursor-pointer border ${
+              className={`min-h-[36px] flex items-center justify-center gap-1 px-2 py-1.5 rounded-xl font-bold text-[11px] transition-all cursor-pointer border ${
                 taskType === 'general'
-                  ? 'bg-[var(--lapis)] text-white border-[var(--lapis)] shadow-sm'
-                  : 'bg-[var(--panel)] text-[var(--muted)] border-[var(--line)] hover:text-[var(--ink)]'
+                  ? 'bg-[var(--lapis)] text-white border-[var(--lapis)] shadow-xs'
+                  : 'bg-[var(--panel)] text-[var(--mute)] border-[var(--line)] hover:text-[var(--ink)]'
               }`}
             >
-              <Brain className="w-3 h-3" />
-              {copy.speedGeneral}
+              <Brain className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate">{isRTL ? 'مکالمه' : 'Chat'}</span>
             </button>
             <button
               type="button"
@@ -702,14 +699,14 @@ export const AICoachChatModal: React.FC<AICoachChatModalProps> = ({
                 sound.playClick();
                 setTaskType('complex');
               }}
-              className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg font-bold text-[11px] transition-all shrink-0 cursor-pointer border ${
+              className={`min-h-[36px] flex items-center justify-center gap-1 px-2 py-1.5 rounded-xl font-bold text-[11px] transition-all cursor-pointer border ${
                 taskType === 'complex'
-                  ? 'bg-[var(--saffron)] text-white border-[var(--saffron)] shadow-sm'
-                  : 'bg-[var(--panel)] text-[var(--muted)] border-[var(--line)] hover:text-[var(--ink)]'
+                  ? 'bg-[var(--saffron)] text-[var(--on-saffron)] border-[var(--saffron)] shadow-xs'
+                  : 'bg-[var(--panel)] text-[var(--mute)] border-[var(--line)] hover:text-[var(--ink)]'
               }`}
             >
-              <BookOpen className="w-3 h-3" />
-              {copy.speedComplex}
+              <BookOpen className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate">{isRTL ? 'گرامر عمیق' : 'Grammar'}</span>
             </button>
           </div>
         </div>
@@ -755,21 +752,16 @@ export const AICoachChatModal: React.FC<AICoachChatModalProps> = ({
                 }`}
               >
                 {m.content}
-                {m.modelUsed && (
-                  <div className={`mt-2 pt-1.5 border-t flex items-center justify-between text-[10px] gap-3 ${
-                    m.role === 'user' ? 'border-white/20 text-white/70' : 'border-[var(--line)] text-[var(--muted)]'
-                  }`}>
-                    <span>
-                      {copy.modelLabel} {m.modelUsed}
-                    </span>
-                    <span>
-                      {new Date(m.timestamp).toLocaleTimeString([], {
-                        hour: '2-digit',
-                        minute: '2-digit',
-                      })}
-                    </span>
-                  </div>
-                )}
+                <div className={`mt-1.5 flex justify-end text-[10px] ${
+                  m.role === 'user' ? 'text-white/70' : 'text-[var(--mute)]'
+                }`}>
+                  <span>
+                    {new Date(m.timestamp).toLocaleTimeString([], {
+                      hour: '2-digit',
+                      minute: '2-digit',
+                    })}
+                  </span>
+                </div>
               </div>
 
               {m.role === 'user' && (
