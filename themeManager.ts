@@ -4,6 +4,7 @@ export type AccessibilityTheme =
   | 'default'
   | 'dyslexia'
   | 'adhd'
+  | 'autism'
   | 'protanopia'
   | 'deuteranopia'
   | 'tritanopia'
@@ -65,6 +66,16 @@ export const ACCESSIBILITY_THEMES: AccessibilityThemeMeta[] = [
     swatchesDark: ['#12161E', '#6B9BF2', '#4CAF96', '#D9A74A', '#D96B5B'],
   },
   {
+    id: 'autism',
+    group: 'cognitive',
+    titleFa: 'حالت آرام و کم‌محرک (اوتیسم)',
+    titleEn: 'Autism Sensory-Calm',
+    descFa: 'رنگ‌های پاستلی بسیار ملایم، حذف کامل چشمک‌زدن و انیمیشن‌ها و حاشیهٔ آرامش‌بخش.',
+    descEn: 'Soft muted pastel tones, zero flashing or bouncing motion, and gentle sensory contrast.',
+    swatchesLight: ['#F3F5F2', '#4A6B82', '#528078', '#B89A58', '#A8645B'],
+    swatchesDark: ['#161A1D', '#7FA1B8', '#78ABA1', '#C9B179', '#C98A82'],
+  },
+  {
     id: 'protanopia',
     group: 'colorblind',
     titleFa: 'پروتانوپیا (کوررنگی قرمز)',
@@ -111,6 +122,7 @@ const VALID_A11Y: AccessibilityTheme[] = [
   'default',
   'dyslexia',
   'adhd',
+  'autism',
   'protanopia',
   'deuteranopia',
   'tritanopia',

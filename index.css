@@ -1428,3 +1428,44 @@ body {
 @keyframes dor-shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
 .animate-shake { animation: dor-shake 0.3s ease-in-out; }
 @media (prefers-reduced-motion: reduce) { .animate-shake { animation: none; } }
+
+/* Autism Sensory-Calm Theme: muted pastel low-stimulation palette + zero jarring motion */
+:root[data-a11y-theme="autism"] {
+  --bg: #F3F5F2;
+  --panel: #FAFBF9;
+  --ink: #243138;
+  --mute: #61717A;
+  --line: #DCE2DC;
+  --lapis: #4A6B82;
+  --lapis-soft: #E5EDF2;
+  --lapis-on-soft: #355166;
+  --turq: #528078;
+  --teal: #528078;
+  --turq-soft: rgba(82, 128, 120, 0.14);
+  --saffron: #C8AE6B;
+  --saffron-soft: rgba(200, 174, 107, 0.16);
+  --vermilion: #A8645B;
+  --danger: #A8645B;
+  --vermilion-soft: rgba(168, 100, 91, 0.14);
+}
+:root[data-a11y-theme="autism"][data-theme="dark"] {
+  --bg: #161A1D;
+  --panel: #1E2428;
+  --ink: #E1E7EA;
+  --mute: #96A4AD;
+  --line: #2E373D;
+  --lapis: #7FA1B8;
+  --lapis-soft: #26333C;
+  --lapis-on-soft: #B9D2E2;
+  --turq: #78ABA1;
+  --teal: #78ABA1;
+  --saffron: #C9B179;
+  --vermilion: #C98A82;
+}
+:root[data-a11y-theme="autism"] *,
+:root[data-a11y-theme="autism"] *::before,
+:root[data-a11y-theme="autism"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.08s !important;
+}

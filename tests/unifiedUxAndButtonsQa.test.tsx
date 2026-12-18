@@ -9,6 +9,7 @@ import HelpScreen from '../screens/HelpScreen';
 import DuelScreen from '../screens/DuelScreen';
 import PictureDictionaryScreen from '../screens/PictureDictionaryScreen';
 import SinglePlayerReportScreen from '../screens/SinglePlayerReportScreen';
+import { getA0AlphabetCards } from '../utils/a0AlphabetDeck';
 
 describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
   beforeEach(() => {
@@ -259,5 +260,23 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
       />
     );
     expect(screen.getByTestId('duel-local-players')).toBeInTheDocument();
+  });
+
+  it('PictureDictionaryScreen supports CEFR level filter and shows A0 Alphabet cards when A0 is selected', () => {
+    render(
+      <PictureDictionaryScreen
+        language="fa"
+        isRTL
+        targetLanguage="nl"
+        nativeLanguage="fa"
+        onExit={vi.fn()}
+      />
+    );
+    expect(screen.getByTestId('dict-level-strip')).toBeInTheDocument();
+    fireEvent.click(screen.getByTestId('dict-level-A0'));
+    expect(screen.getByTestId('dict-a0-alphabet')).toBeInTheDocument();
+    const nlAlpha = getA0AlphabetCards('nl', 'fa', 6);
+    expect(nlAlpha.length).toBe(6);
+    expect(nlAlpha[0].cefrLevel).toBe('Pre-A1');
   });
 });

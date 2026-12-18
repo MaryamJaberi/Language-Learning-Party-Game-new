@@ -26,10 +26,10 @@ import {
  * - پخش صدای یکی‌درمیان: بار اول عادی (1.0)، بار دوم آهسته (0.68).
  * - نشانه‌گذاری «بلدم ✓»، «جدید ★» و «+ لایتنر» + ترتیب تازه در هر بازدید.
  */
-type Meta = { conceptId: string; topic?: string; excluded?: boolean };
+type Meta = { conceptId: string; topic?: string; cefrLevel?: string; level?: string; excluded?: boolean };
 type Deck = Record<string, { text: string }>;
 
-export interface Picture { file: string; ratio: string; cards: string[]; cat: string; dialogue?: DialogueLine[] }
+export interface Picture { file: string; ratio: string; cards: string[]; cat: string; cefrLevel?: string; dialogue?: DialogueLine[] }
 
 const PET_NAMES: Record<string, string> = { pepper: 'Pepper', biscuit: 'Biscuit', coco: 'Coco' };
 const speakerName = (by: string) => PET_NAMES[by] || by.charAt(0).toUpperCase() + by.slice(1);
@@ -59,13 +59,13 @@ export function groupPictures(
   return Array.from(byFile.values());
 }
 
-interface Props { target: string; native: string; isRTL: boolean; language: string; kind?: 'sentences' | 'dialogues' }
+interface Props { target: string; native: string; isRTL: boolean; language: string; kind?: 'sentences' | 'dialogues'; levelFilter?: string }
 
 /**
  * kind="sentences": تصویرهای یک‌جمله‌ای (بدون تک‌کلمه‌ها و بدون تکراری‌ها).
  * kind="dialogues": کارت‌های گفت‌وگو، با خط‌های گفت‌وگو و گوینده‌ها.
  */
-export default function SentencePictures({ target, native, isRTL, language, kind = 'sentences' }: Props) {
+export default function SentencePictures({ target, native, isRTL, language, kind = 'sentences', levelFilter = 'all' }: Props) {
   const [pictures, setPictures] = useState<Picture[] | null>(null);
   const [decks, setDecks] = useState<Record<string, Deck>>({});
   const [cat, setCat] = useState<string | null>(null);
@@ -81,8 +81,18 @@ export default function SentencePictures({ target, native, isRTL, language, kind
       .then(([m, meta]) => {
         if (!alive) return;
         const topicOf: Record<string, string | undefined> = {};
-        for (const x of meta) if (!x.excluded) topicOf[x.conceptId] = x.topic;
-        setPictures(groupPictures(m, topicOf));
+        const levelOf: Record<string, string | undefined> = {};
+        for (const x of meta) {
+          if (!x.excluded) {
+            topicOf[x.conceptId] = x.topic;
+            levelOf[x.conceptId] = x.cefrLevel || x.level;
+          }
+        }
+        const grouped = groupPictures(m, topicOf).map((p) => ({
+          ...p,
+          cefrLevel: levelOf[p.cards[0]],
+        }));
+        setPictures(grouped);
       })
       .catch(() => alive && setPictures([]));
     return () => { alive = false; };
@@ -135,8 +145,16 @@ export default function SentencePictures({ target, native, isRTL, language, kind
       if (normNative && normNative.length > 6) seenNativeKeys.add(normNative);
       out.push({ ...p, cards: sentenceCards });
     }
+    if (levelFilter && levelFilter !== 'all') {
+      const normalizedFilter = levelFilter === 'A0' ? 'Pre-A1' : levelFilter;
+      const matched = out.filter((p) => {
+        const raw = (p.cefrLevel || 'A1').replace(/\+$/, '');
+        return raw === normalizedFilter || raw === levelFilter || (levelFilter === 'A0' && raw === 'A1');
+      });
+      if (matched.length > 0) return matched;
+    }
     return out;
-  }, [pictures, tDeck, nDeck, kind, target]);
+  }, [pictures, tDeck, nDeck, kind, target, levelFilter]);
 
   const counts = useMemo(() => {
     const out: Record<string, number> = {};
