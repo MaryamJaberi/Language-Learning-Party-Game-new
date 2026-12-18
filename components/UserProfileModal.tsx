@@ -422,6 +422,8 @@ export const UserProfileModal: React.FC<Props> = ({
                           setLocalProfile(updated);
                           saveLocalPlayerProfile(updated);
                           setIsEditingName(false);
+                          setDeleteSuccessMsg(tx(isRTL, 'نام پروفایل ذخیره شد ✓', 'Profile name saved ✓'));
+                          window.setTimeout(() => setDeleteSuccessMsg(null), 2400);
                           sound.playSuccess();
                         }}
                         className="h-7 px-2.5 rounded-lg bg-[var(--lapis)] text-white text-[11px] font-bold shadow-xs cursor-pointer"

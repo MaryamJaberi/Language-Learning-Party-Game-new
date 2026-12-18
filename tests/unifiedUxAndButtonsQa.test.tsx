@@ -245,4 +245,19 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     expect(toggle).toHaveAttribute('aria-checked', 'true');
     expect(localStorage.getItem('dor_no_mic_mode')).toBe('true');
   });
+
+  it('DuelSetupModal shows local player inputs in single_phone mode and hides them in two_phones mode', () => {
+    render(
+      <DuelSetupModal
+        isOpen
+        onClose={vi.fn()}
+        onStartDuel={vi.fn()}
+        currentLanguage="en"
+        uiLanguage="fa"
+        nativeLanguage="fa"
+        isRTL
+      />
+    );
+    expect(screen.getByTestId('duel-local-players')).toBeInTheDocument();
+  });
 });

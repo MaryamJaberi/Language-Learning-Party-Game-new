@@ -192,6 +192,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
   // Party Mode Tab: 'local' (1 Phone) vs 'online' (Online Room) vs 'nearby' (Nearby In-Person Meetups)
   const [partyTab, setPartyTab] = useState<'local' | 'online' | 'nearby'>('local');
   const [isMeetupMapOpen, setIsMeetupMapOpen] = useState(false);
+  const [showAdvancedSettings, setShowAdvancedSettings] = useState(false);
 
   // Local UI states
   const [isSheetOpen, setIsSheetOpen] = useState(false);
@@ -1095,9 +1096,9 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           </span>
         </div>
 
-        {/* Clean Code-Only Level Pills Grid (Zero truncated subtitles; details shown below) */}
+        {/* Single-Row Horizontal Scroll CEFR Level Strip (Compact, Zero Vertical Bloat) */}
         <div 
-          className="grid grid-cols-4 sm:grid-cols-7 gap-1.5"
+          className="flex items-center gap-1.5 overflow-x-auto scrollbar-none pb-1 -mx-0.5 px-0.5 flex-nowrap"
           role="radiogroup" 
           aria-label={t.cefrLevel || (tx(isRTL, 'سطح دشواری', 'Proficiency Level'))}
         >
@@ -1112,13 +1113,13 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
               sound.playToggle();
               updateSettings('cefrLevel', 'all');
             }}
-            className={`py-2 px-1 rounded-xl border flex items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[42px] ${
+            className={`min-w-[54px] shrink-0 py-2 px-3 rounded-xl border flex items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[42px] ${
               settings.cefrLevel === 'all'
                 ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs font-black'
                 : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-bold'
             }`}
           >
-            <span className="text-xs leading-none">{tx(isRTL, 'همه', 'ALL')}</span>
+            <span className="text-xs leading-none whitespace-nowrap">{tx(isRTL, 'همه', 'ALL')}</span>
           </button>
           {CEFR_LEVELS.map(level => {
             const isSelected = settings.cefrLevel !== 'all' && currentCefr === level.id;
@@ -1134,13 +1135,13 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
                   sound.playToggle();
                   updateSettings('cefrLevel', level.id as CEFRLevel);
                 }}
-                className={`py-2 px-1 rounded-xl border flex items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[42px] ${
+                className={`min-w-[50px] shrink-0 py-2 px-3 rounded-xl border flex items-center justify-center transition-all touch-manipulation active:scale-95 cursor-pointer min-h-[42px] ${
                   isSelected
                     ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs font-black'
                     : 'bg-[var(--bg)] hover:bg-[var(--panel)] text-[var(--ink)] border-[var(--line)] font-bold'
                 }`}
               >
-                <bdi dir="ltr" className="text-xs leading-none">{level.code}</bdi>
+                <bdi dir="ltr" className="text-xs leading-none whitespace-nowrap">{level.code}</bdi>
               </button>
             );
           })}
@@ -1164,7 +1165,8 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
         )}
       </section>
 
-      {/* PANEL 3: PLAYER COUNT (4, 6, 8) */}
+      {/* PANEL 3: PLAYER COUNT (4, 6, 8) — Shown only in Local mode */}
+      {partyTab === 'local' && (
       <section className="panel">
         <div className="lab whitespace-nowrap">{t.howManyPlayers || (tx(isFa, 'تعداد بازیکنان', 'How many players?'))}</div>
         <div className="seg" id="players">
@@ -1189,9 +1191,41 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           })}
         </div>
       </section>
+      )}
+
+      {/* COLLAPSIBLE ADVANCED SETTINGS ACCORDION (Rounds, Duration, Switches, Direction) */}
+      {partyTab === 'local' && (
+      <div className="mt-3">
+        <button
+          type="button"
+          data-testid="setup-advanced-toggle"
+          aria-expanded={showAdvancedSettings}
+          onClick={() => {
+            sound.playClick();
+            setShowAdvancedSettings(v => !v);
+          }}
+          className="w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-[var(--panel)] border border-[var(--line)] hover:border-[var(--lapis)]/50 flex items-center justify-between gap-2 text-start cursor-pointer transition-all shadow-xs"
+        >
+          <div className="min-w-0">
+            <div className="text-xs font-black text-[var(--ink)]">
+              {tx(isFa, 'تنظیمات پیشرفته بازی', 'Advanced Game Settings')}
+            </div>
+            <div className="text-[11px] font-bold text-[var(--mute)] truncate">
+              {txt(isFa, '{0} راند • {1} • {2}', '{0} rounds • {1} • {2}', [
+                toPersian(settings.roundsCount, isFa),
+                formatTime(settings.roundDuration),
+                dirOptions.find(d => d.id === (settings.cardGameMode || 'mixed'))?.text || ''
+              ])}
+            </div>
+          </div>
+          <ChevronDown size={16} className={`text-[var(--mute)] shrink-0 transition-transform duration-200 ${showAdvancedSettings ? 'rotate-180' : ''}`} />
+        </button>
+      </div>
+      )}
 
       {/* PANEL 3: LUGGAGE LOCK WHEELS (Rounds & Separate Minutes / Seconds Turn Time) */}
-      <section className="panel">
+      {partyTab === 'local' && showAdvancedSettings && (
+      <section className="panel animate-fade-in">
         <div className="lock">
           {/* Rounds Column */}
           <div className="flex flex-col items-center">
@@ -1332,9 +1366,11 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           </div>
         </div>
       </section>
+      )}
 
       {/* PANEL 4: SWITCHES & TRANSLATION DIRECTION */}
-      <section className="panel">
+      {partyTab === 'local' && showAdvancedSettings && (
+      <section className="panel animate-fade-in">
         {/* Row 1: Auto Pronunciation */}
         <div className="row-ux">
           <div className="min-w-0 pr-2 rtl:pr-0 rtl:pl-2">
@@ -1425,6 +1461,7 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           })}
         </div>
       </section>
+      )}
 
       {/* POOL SIZE GUARD WARNING BANNER */}
       {isPoolEmpty ? (

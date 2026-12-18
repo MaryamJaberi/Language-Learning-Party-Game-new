@@ -318,56 +318,38 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
             </div>
 
             {(() => {
-              const bands: { key: string; fa: string; en: string; ids: string[] }[] = [
-                { key: 'A', fa: 'پایه', en: 'Basic', ids: ['Pre-A1', 'A0+', 'A1', 'A1+', 'A2', 'A2+'] },
-                { key: 'B', fa: 'میانی', en: 'Independent', ids: ['B1', 'B1+', 'B2', 'B2+'] },
-                { key: 'C', fa: 'پیشرفته', en: 'Proficient', ids: ['C1', 'C1+', 'C2'] },
-              ];
               const selectedInfo = CEFR_LEVELS.find(l => l.id === selectedLevel);
               return (
-                <div className="space-y-1.5 pt-0.5">
-                  {bands.map(band => {
-                    const levels = band.ids
-                      .map(id => CEFR_LEVELS.find(l => l.id === id))
-                      .filter((l): l is NonNullable<typeof l> => !!l);
-                    if (!levels.length) return null;
-                    return (
-                      <div key={band.key} className="flex items-center gap-1.5">
-                        <span className="w-12 shrink-0 text-[10px] font-bold text-[var(--mute)] leading-tight">
-                          {tx(isRTL, band.fa, band.en)}
-                        </span>
-                        <div className="flex-1 grid grid-cols-3 sm:grid-cols-6 gap-1.5">
-                          {levels.map(lvl => {
-                            const isSelected = selectedLevel === lvl.id;
-                            return (
-                              <button
-                                key={lvl.id}
-                                data-testid={`single-level-${lvl.id}`}
-                                type="button"
-                                aria-pressed={isSelected}
-                                title={getCefrText(lvl.name, language) || lvl.id}
-                                onClick={() => {
-                                  sound.playToggle();
-                                  setSelectedLevel(lvl.id);
-                                  setSettings(s => ({ ...s, cefrLevel: lvl.id }));
-                                }}
-                                className={`min-h-[42px] px-1 rounded-xl border text-center text-xs font-black whitespace-nowrap transition-all cursor-pointer active:scale-95 ${
-                                  isSelected
-                                    ? 'bg-[var(--lapis)] text-white border-[var(--lapis)] shadow-xs'
-                                    : 'bg-[var(--panel)] border-[var(--line)] text-[var(--ink)] hover:border-[var(--lapis)]/50'
-                                }`}
-                              >
-                                <bdi dir="ltr">{lvl.code}</bdi>
-                              </button>
-                            );
-                          })}
-                        </div>
-                      </div>
-                    );
-                  })}
+                <div className="space-y-2 pt-0.5">
+                  <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none pb-1 -mx-0.5 px-0.5 flex-nowrap">
+                    {CEFR_LEVELS.map(lvl => {
+                      const isSelected = selectedLevel === lvl.id;
+                      return (
+                        <button
+                          key={lvl.id}
+                          data-testid={`single-level-${lvl.id}`}
+                          type="button"
+                          aria-pressed={isSelected}
+                          title={getCefrText(lvl.name, language) || lvl.id}
+                          onClick={() => {
+                            sound.playToggle();
+                            setSelectedLevel(lvl.id);
+                            setSettings(s => ({ ...s, cefrLevel: lvl.id }));
+                          }}
+                          className={`min-w-[50px] shrink-0 min-h-[42px] px-3 rounded-xl border text-center text-xs font-black whitespace-nowrap transition-all cursor-pointer active:scale-95 ${
+                            isSelected
+                              ? 'bg-[var(--lapis)] text-[var(--on-lapis)] border-[var(--lapis)] shadow-xs'
+                              : 'bg-[var(--panel)] border-[var(--line)] text-[var(--ink)] hover:border-[var(--lapis)]/50'
+                          }`}
+                        >
+                          <bdi dir="ltr">{lvl.code}</bdi>
+                        </button>
+                      );
+                    })}
+                  </div>
                   {selectedInfo && (
-                    <div className="mt-1 px-2.5 py-1.5 rounded-xl bg-[var(--panel)] border border-[var(--line)]">
-                      <div className="text-xs font-black text-[var(--lapis)]">
+                    <div className="px-2.5 py-1.5 rounded-xl bg-[var(--panel)] border border-[var(--line)]">
+                      <div className="text-xs font-black text-[var(--lapis-on-soft)]">
                         {getCefrText(selectedInfo.name, language) || selectedInfo.id}
                       </div>
                       {selectedInfo.desc && (
