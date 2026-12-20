@@ -66,7 +66,7 @@ import { GameSettings } from '../types';
 import { CEFR_LEVELS, isAdminUser } from '../constants';
 import { AICoachChatModal } from '../components/lazyModals';
 import { MeetupMapModal } from '../components/lazyModals';
-import { tx, txt } from '../i18n/runtime';
+import { tx, txt, langName } from '../i18n/runtime';
 
 interface Props {
   language: Language;
@@ -578,7 +578,7 @@ const IntroScreen: React.FC<Props> = ({
 
             const targetCode = settings?.targetLanguages?.[0] || settings?.targetLanguage || 'nl';
             const targetLangObj = SUPPORTED_LANGUAGES.find(l => l.code === targetCode) || SUPPORTED_LANGUAGES[0];
-            const rawTargetLabel = isRTL ? (targetLangObj.persianName || targetLangObj.nativeName) : targetLangObj.name;
+            const rawTargetLabel = langName(targetLangObj, isRTL);
             const targetLangLabel = rawTargetLabel.split(' ')[0];
             const doneCount = dq ? dq.quests.filter(q => q.progress >= q.target).length : 0;
 

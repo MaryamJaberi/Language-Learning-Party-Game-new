@@ -741,11 +741,17 @@ const SinglePlayerScreen: React.FC<Props> = ({
     if (!adaptiveSessionRef.current || !adaptivePlayerRef.current || !currentCard) return;
 
     const hintWasUsed = showHintSection || showRandomHint || activeHintType !== 'none';
-    const res = adaptiveSessionRef.current.answer({
-      correct: isCorrect,
-      ms,
-      hintUsed: hintWasUsed
-    });
+    let res: any;
+    try {
+      res = adaptiveSessionRef.current.answer({
+        correct: isCorrect,
+        ms,
+        hintUsed: hintWasUsed
+      });
+    } catch {
+      // Guard against duplicate answer() call before next() runs
+      return;
+    }
 
     const targetLang = settings.targetLanguage || 'en';
     const playerId = adaptivePlayerRef.current.id;
@@ -1869,7 +1875,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
                     key={`opt-${optIdx}-${opt}`}
                     type="button"
                     onClick={() => submitAnswer(opt)}
-                    className="p-2 sm:p-2.5 rounded-xl border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] hover:border-[var(--lapis)] text-xs sm:text-sm font-bold text-[var(--ink)] flex items-center justify-center gap-1.5 text-center transition-all cursor-pointer active:scale-98 shadow-xs"
+                    className="min-h-[44px] p-2.5 rounded-xl border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] hover:border-[var(--lapis)] text-xs sm:text-sm font-bold text-[var(--ink)] flex items-center justify-center gap-1.5 text-center transition-all cursor-pointer active:scale-98 shadow-xs"
                     aria-label={txt(isRTL, 'گزینه {0}: {1}', 'Option {0}: {1}', [optIdx + 1, opt])}
                   >
                     <span dir="ltr" className="opacity-60 text-[10px] shrink-0">{optIdx + 1}.</span>

@@ -120,7 +120,7 @@ export function getA0AlphabetCards(
     learningMode: 'Translate',
     difficulty: 'easy',
     points: 1,
-    fixedOptions: item.foils ? [item.exampleWord, ...item.foils] : undefined,
+    fixedOptions: item.foils ? [...item.foils] : undefined,
     grammarPoint: useFa ? `الفبا و آوا: حرف ${item.letter} (${item.soundFa})` : `Alphabet & Sound: ${item.letter} (${item.soundEn})`,
   }));
 }

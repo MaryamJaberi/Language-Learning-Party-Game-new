@@ -133,7 +133,8 @@ export const createOnlineRoom = async (
   };
 
   const roomRef = doc(db, 'rooms', roomId);
-  await setDoc(roomRef, roomState);
+  const cleanRoomState = JSON.parse(JSON.stringify(roomState));
+  await setDoc(roomRef, cleanRoomState);
 
   return { roomId, roomCode, playerId: 0 };
 };
@@ -545,8 +546,9 @@ export const createOnlineDuelRoom = async (
     updatedAt: new Date().toISOString()
   };
 
-  await setDoc(doc(db, 'rooms', roomId), duelRoom);
-  return duelRoom;
+  const cleanDuelRoom = JSON.parse(JSON.stringify(duelRoom));
+  await setDoc(doc(db, 'rooms', roomId), cleanDuelRoom);
+  return cleanDuelRoom;
 };
 
 /**
