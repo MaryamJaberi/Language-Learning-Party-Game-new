@@ -443,11 +443,6 @@ const IntroScreen: React.FC<Props> = ({
         data-testid="intro-hero-banner"
         className="relative w-full max-w-sm sm:max-w-md mx-auto mt-1 mb-2.5 shrink-0 overflow-hidden rounded-[24px] border border-[var(--lapis)]/20 bg-gradient-to-br from-[var(--lapis-soft)] via-[var(--panel)] to-[var(--turq-soft)] p-4 shadow-sm"
       >
-        {/* Subtle decorative script badges */}
-        <span aria-hidden="true" className="pointer-events-none select-none absolute -top-2 end-3 text-3xl font-black text-[var(--lapis)]/10">Aa</span>
-        <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-1 end-12 text-xl font-black text-[var(--turq)]/15">اب</span>
-        <span aria-hidden="true" className="pointer-events-none select-none absolute top-2 start-3 text-lg font-black text-[var(--saffron)]/25">あ</span>
-
         <div className="relative flex items-center gap-3.5 text-start">
           <div
             onClick={handleMascotClick}

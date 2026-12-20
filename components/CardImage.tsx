@@ -160,7 +160,7 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
   if (failed && fallbackKey) return <CardScene sceneKey={fallbackKey} className={className} />;
   if (!src || failed) return null;
   const img = (
-    <div className="w-full flex justify-center">
+    <div className={`w-full flex justify-center overflow-hidden shrink-0 ${className}`}>
       <ResilientImg
         src={src}
         alt=""
@@ -168,8 +168,7 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
         loading="eager"
         decoding="async"
         onFail={() => setFailed(true)}
-        className={`card-image block mx-auto rounded-2xl border border-[var(--line)] object-cover shadow-xs w-full max-w-[320px] ${className}`}
-        style={{ aspectRatio: ratio, maxHeight: '28vh', height: 'auto' }}
+        className="card-image block mx-auto rounded-2xl border border-[var(--line)] object-contain shadow-xs w-auto max-w-[260px] max-h-[140px] sm:max-h-[175px]"
       />
     </div>
   );

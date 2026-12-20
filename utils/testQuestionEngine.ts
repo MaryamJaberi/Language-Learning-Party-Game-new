@@ -671,9 +671,12 @@ export function generateChallengingReflexOptions(
       score += Math.min(70, sharedWords * 35);
     }
 
-    // Orthographic / Phonetic Bigram Similarity (0..40 pts)
+    // Orthographic / Phonetic Bigram Similarity (0..45 pts) + Same-Initial Letter Boost for single words
     const sim = bigramSimilarity(t, correct);
-    score += Math.round(sim * 40);
+    score += Math.round(sim * 45);
+    if (correctWordsCount === 1 && candWords.length === 1 && cleanT[0] && cleanT[0] === cleanCorrect[0]) {
+      score += 22;
+    }
 
     // CEFR Level Affinity
     if (level && currentCard.cefrLevel) {
@@ -729,13 +732,28 @@ export function generateChallengingReflexOptions(
     }
   }
 
+  // Respect curated human-designed foils when provided on the card (e.g. A0 same-letter alphabet foils)
+  if (!isReverse && Array.isArray(currentCard.fixedOptions) && currentCard.fixedOptions.length >= 4) {
+    const uniqueFixed = Array.from(new Set(currentCard.fixedOptions.map(s => s.trim()).filter(Boolean)));
+    if (uniqueFixed.length >= 4 && uniqueFixed.some(o => cleanText(o) === cleanCorrect)) {
+      return fisherYates(uniqueFixed.slice(0, 4));
+    }
+  }
+
   const sortedCandidates = Array.from(candidateMap.entries())
     .map(([text, score]) => ({ text, score }))
     .sort((a, b) => b.score - a.score);
 
+  // Sample with controlled variety from the top competitive band so consecutive cards
+  // do NOT repeat the exact same 3 distractors (e.g. grape/pizza/cake/rice every turn)
+  const topScore = sortedCandidates[0]?.score ?? 0;
+  const competitiveBand = sortedCandidates.filter(c => c.score >= topScore - 22).slice(0, 12);
+  const tailBand = sortedCandidates.slice(competitiveBand.length);
+  const variedOrder = [...fisherYates(competitiveBand), ...tailBand];
+
   const chosenDistractors: string[] = [];
 
-  for (const c of sortedCandidates) {
+  for (const c of variedOrder) {
     const cleanCand = cleanText(c.text);
     if (chosenDistractors.some((d) => cleanText(d) === cleanCand)) continue;
     chosenDistractors.push(c.text);

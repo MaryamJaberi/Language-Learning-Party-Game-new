@@ -896,6 +896,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
         aiFeedback: evalResult.feedbackMessage
       };
       setResults(prev => [...prev, resEntry]);
+      markCardsAsSeen([currentCard.id]);
       recordAdaptiveAnswer(true, timeSpent * 1000);
 
       if (autoAdvance) {
@@ -1069,6 +1070,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
         aiFeedback: 'Card skipped'
       };
       setResults(prev => [...prev, resEntry]);
+      markCardsAsSeen([currentCard.id]);
 
       recordAdaptiveAnswer(false, timeSpent * 1000);
 
@@ -1477,8 +1479,8 @@ const SinglePlayerScreen: React.FC<Props> = ({
         )}
 
         {/* Center Card Content Area */}
-        <div className="flex-1 flex flex-col items-center justify-center py-1">
-          <CardImage card={currentCard} className="mb-1.5 max-h-[145px] sm:max-h-[180px]" />
+        <div className="flex-1 flex flex-col items-center justify-center gap-2 py-1.5">
+          <CardImage card={currentCard} className="mb-1" />
           {/* State: Skipped Card Review (User sees correct answer before proceeding to next card) */}
           {skippedCardInfo ? (
             <div className="py-1 flex flex-col items-center justify-center w-full text-center animate-fade-in">
