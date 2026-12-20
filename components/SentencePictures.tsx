@@ -186,7 +186,7 @@ export default function SentencePictures({ target, native, isRTL, language, kind
     const playSlow = Boolean(slowNextRef.current[audioKey]);
     slowNextRef.current[audioKey] = !playSlow;
     setLastSpeedByKey((prev) => ({ ...prev, [audioKey]: playSlow ? 'slow' : 'normal' }));
-    sound.speak(text, target, { force: true, rate: playSlow ? 0.68 : 1.0 });
+    sound.speak(text, target, { force: true, rate: playSlow ? 0.55 : 1.0 });
   };
 
   const toggleMastery = (key: string, text: string, status: 'known' | 'new') => {

@@ -1197,7 +1197,7 @@ class SoundManager {
 
       source.buffer = buffer;
       const desiredRate = options?.rate ?? 1.0;
-      source.playbackRate.value = desiredRate < 0.8 ? 0.72 : 1.0;
+      source.playbackRate.value = Math.max(0.45, Math.min(1.5, desiredRate));
 
       const vol = (!options?.force && this.isMuted) ? 0 : 1.25;
       gainNode.gain.setValueAtTime(vol, ctx.currentTime);
@@ -1286,7 +1286,7 @@ class SoundManager {
       const blobUrl = URL.createObjectURL(blob);
       const audio = new Audio(blobUrl);
       const desiredRate = options?.rate ?? 1.0;
-      audio.playbackRate = desiredRate < 0.8 ? 0.72 : 1.0;
+      audio.playbackRate = Math.max(0.45, Math.min(1.5, desiredRate));
       audio.volume = (!options?.force && this.isMuted) ? 0 : 1.0;
       this.fallbackAudio = audio;
       this.fallbackBlobUrl = blobUrl;
@@ -1357,7 +1357,7 @@ class SoundManager {
       (window as any).__lastUtterance = utterance;
 
       utterance.lang = targetBCP;
-      utterance.rate = options?.rate ?? 0.88;
+      utterance.rate = Math.max(0.4, Math.min(1.8, options?.rate ?? 1.0));
       utterance.pitch = 1.0;
       utterance.volume = (!options?.force && this.isMuted) ? 0 : 1.0;
 
@@ -1521,7 +1521,7 @@ class SoundManager {
       try {
         const u = new SpeechSynthesisUtterance(cleanText);
         u.lang = targetBCP;
-        u.rate = options?.rate ?? 0.88;
+        u.rate = Math.max(0.4, Math.min(1.8, options?.rate ?? 1.0));
         (window as any).__lastUtterance = u;
       } catch {}
     }
@@ -1532,7 +1532,7 @@ class SoundManager {
       const available = typeof androidTts.isAvailable === 'function' ? androidTts.isAvailable() : true;
       if (available) {
         try {
-          const rate = options?.rate ?? 0.9;
+          const rate = Math.max(0.4, Math.min(1.8, options?.rate ?? 1.0));
           const started = androidTts.speak(cleanText, targetBCP, rate);
           if (started) {
             options?.onStart?.();
@@ -1589,7 +1589,7 @@ class SoundManager {
     lang: string = 'en-US',
     options?: { onStart?: () => void; onEnd?: () => void; rate?: number }
   ): void {
-    this.speak(text, lang, { force: true, ...options });
+    this.speak(text, lang, { force: true, rate: 1.0, ...options });
   }
 
   public speakSlow(
@@ -1597,7 +1597,7 @@ class SoundManager {
     lang: string = 'en-US',
     options?: { onStart?: () => void; onEnd?: () => void }
   ): void {
-    this.speak(text, lang, { force: true, rate: 0.68, ...options });
+    this.speak(text, lang, { force: true, rate: 0.55, ...options });
   }
 
   public hapticFeedback(pattern: 'light' | 'success' | 'warning' | 'error' | 'victory' | 'streak' = 'light'): void {

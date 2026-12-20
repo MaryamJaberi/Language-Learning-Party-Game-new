@@ -12,6 +12,7 @@ import SinglePlayerReportScreen from '../screens/SinglePlayerReportScreen';
 import { getA0AlphabetCards } from '../utils/a0AlphabetDeck';
 import PlacementTestModal, { hasCompletedPlacement } from '../components/PlacementTestModal';
 import { toggleLargeTextMode, resetThemePreferences } from '../themeManager';
+import { sound } from '../soundManager';
 
 describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
   beforeEach(() => {
@@ -324,5 +325,66 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     expect(document.documentElement.getAttribute('data-large-text')).toBe('true');
     toggleLargeTextMode();
     expect(document.documentElement.getAttribute('data-large-text')).toBe('false');
+  });
+
+  it('Audio engine uses unmistakably distinct speeds for Normal (1.0) vs Slow (0.55)', () => {
+    const spokenRates: number[] = [];
+    const origUtterance = (window as any).SpeechSynthesisUtterance;
+    const origSynth = (window as any).speechSynthesis;
+    class MockUtterance {
+      text: string;
+      lang = '';
+      rate = 1;
+      pitch = 1;
+      volume = 1;
+      constructor(t: string) { this.text = t; }
+    }
+    (window as any).SpeechSynthesisUtterance = MockUtterance;
+    (window as any).speechSynthesis = {
+      speaking: false,
+      pending: false,
+      paused: false,
+      getVoices: () => [],
+      cancel: vi.fn(),
+      resume: vi.fn(),
+      speak: vi.fn((u: any) => spokenRates.push(u.rate)),
+    };
+    try {
+      sound.speakNative('Grape', 'en');
+      sound.speakSlow('Grape', 'en');
+      expect(spokenRates).toEqual([1.0, 0.55]);
+      expect(spokenRates[0] - spokenRates[1]).toBeGreaterThanOrEqual(0.4);
+    } finally {
+      (window as any).SpeechSynthesisUtterance = origUtterance;
+      (window as any).speechSynthesis = origSynth;
+    }
+  });
+
+  it('PictureDictionaryScreen renders distinct CEFR-filtered vocabulary when switching between A1, B1 and C1', () => {
+    render(
+      <PictureDictionaryScreen
+        language="fa"
+        isRTL
+        targetLanguage="en"
+        nativeLanguage="fa"
+        onExit={vi.fn()}
+      />
+    );
+    fireEvent.click(screen.getByTestId('dict-level-A1'));
+    const a1Container = screen.getByTestId('dict-level-cards-A1');
+    const a1Text = a1Container.textContent || '';
+    expect(a1Text.length).toBeGreaterThan(20);
+
+    fireEvent.click(screen.getByTestId('dict-level-B1'));
+    const b1Container = screen.getByTestId('dict-level-cards-B1');
+    const b1Text = b1Container.textContent || '';
+    expect(b1Text.length).toBeGreaterThan(20);
+    expect(b1Text).not.toBe(a1Text);
+
+    fireEvent.click(screen.getByTestId('dict-level-C1'));
+    const c1Container = screen.getByTestId('dict-level-cards-C1');
+    const c1Text = c1Container.textContent || '';
+    expect(c1Text.length).toBeGreaterThan(20);
+    expect(c1Text).not.toBe(b1Text);
   });
 });

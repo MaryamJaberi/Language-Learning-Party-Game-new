@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { loadManifest } from '../components/CardImage';
 import { resolveCardImageUrl } from '../contentStore';
-import { ArrowLeft, ArrowRight, Volume2, BookOpenText, Check, Sparkles, Shuffle, Layers } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Volume2, Volume1, BookOpenText, Check, Sparkles, Shuffle, Layers } from 'lucide-react';
 import LexThumb from '../src/visual/LexThumb';
 import ArtThumb, { artHasVisual } from '../src/visual/ArtThumb';
 import { ResilientImg } from '../src/visual/ArtImage';
@@ -12,6 +12,8 @@ import { isRtlLang } from '../ui';
 import { sound } from '../soundManager';
 import SentencePictures from '../components/SentencePictures';
 import { getA0AlphabetCards } from '../utils/a0AlphabetDeck';
+import { getUniqueCardsForSession } from '../contentEngine';
+import type { CEFRLevel, Language, LanguageCard } from '../types';
 import {
   enrollDictionaryItemInLeitner,
   getMasteryMap,
@@ -132,14 +134,33 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
     recordDictionaryShown(orderedEntries.slice(0, 8).map((e) => `d_${e.id}`));
   }, [mode, orderedEntries]);
 
-  /** Alternating normal (1.0) / slow (0.68) pronunciation on every tap — no popup modal. */
+  /** Alternating normal (1.0) / slow (0.55) pronunciation on every tap — no popup modal. */
   const speakAlternating = (entry: LexEntry) => {
     const key = `d_${entry.id}`;
     const playSlow = Boolean(slowNextRef.current[key]);
     slowNextRef.current[key] = !playSlow;
     setLastSpeedByKey((prev) => ({ ...prev, [key]: playSlow ? 'slow' : 'normal' }));
-    sound.speak(entry[target], target, { force: true, rate: playSlow ? 0.68 : 1.0 });
+    sound.speak(entry[target], target, { force: true, rate: playSlow ? 0.55 : 1.0 });
   };
+
+  // Real CEFR-level-filtered vocabulary & expressions when a specific level (A1..C1) is selected
+  const levelFilteredCards = useMemo<LanguageCard[]>(() => {
+    if (dictLevel === 'all' || dictLevel === 'A0') return [];
+    const cards = getUniqueCardsForSession(
+      target as Language,
+      native as Language,
+      dictLevel as CEFRLevel,
+      [],
+      48,
+      false
+    );
+    return orderDictionaryItems<LanguageCard>(
+      cards,
+      (c) => `lvl_${dictLevel}_${c.id}`,
+      (c) => c.targetText
+    );
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dictLevel, target, native, shuffleNonce]);
 
   const toggleKnown = (entry: LexEntry) => {
     sound.playClick();
@@ -324,40 +345,223 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
 
         {mode !== 'words' ? (
           <SentencePictures kind={mode} target={target} native={native} isRTL={isRTL} language={language} levelFilter={dictLevel} />
-        ) : (
-          <>
-            {dictLevel === 'A0' && (
-              <div data-testid="dict-a0-alphabet" className="space-y-2 pb-1">
-                <div className="text-xs font-black text-[var(--turq)] flex items-center gap-1.5">
-                  <span>{tx(isRTL, 'الفبا و آواهای پایه (سطح A0) — لمس کن تا بشنوی', 'Alphabet & Sounds (Level A0) — Tap to listen')}</span>
-                </div>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                  {getA0AlphabetCards(target as any, native as any, 26).map((card) => (
-                    <button
-                      key={card.id}
-                      type="button"
-                      onClick={() => sound.speak(card.targetText, target, { force: true, rate: 0.72 })}
-                      className="p-3 rounded-2xl bg-[var(--panel)] border border-[var(--turq)]/35 hover:border-[var(--turq)] text-center space-y-1 shadow-xs cursor-pointer active:scale-95 transition-all"
-                    >
+        ) : dictLevel === 'A0' ? (
+          <div data-testid="dict-a0-alphabet" className="space-y-3 pb-2">
+            <div className="rounded-2xl bg-[var(--turq-soft)]/50 border border-[var(--turq)]/35 p-3 text-start space-y-1">
+              <div className="text-xs sm:text-sm font-black text-[var(--ink)]">
+                {tx(isRTL, 'آموزش گام‌به‌گام الفبا و آواهای پایه (سطح A0)', 'Step-by-Step Alphabet & Phonics (Level A0)')}
+              </div>
+              <p className="text-[11px] font-medium text-[var(--mute)] leading-relaxed">
+                {tx(
+                  isRTL,
+                  'برای هر حرف، نام و صدای آن را یاد بگیر، مثال‌ها را ببین و با دکمه‌های «عادی» و «شمرده» تلفظش را تمرین کن.',
+                  'Learn each letter’s sound, read the examples, and practice with Normal and Slow pronunciation.'
+                )}
+              </p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
+              {getA0AlphabetCards(target as any, native as any, 26).map((card) => {
+                const letterMatch = card.translation.match(/^(?:حرف|Letter)\s+([^(]+)\(([^)]+)\)\s+—\s+(.+)$/);
+                const letterHeading = letterMatch ? letterMatch[1].trim() : card.targetText.slice(0, 1);
+                const soundGuide = letterMatch ? letterMatch[2].trim() : '';
+                const meaningText = letterMatch ? letterMatch[3].trim() : card.translation;
+                return (
+                  <div
+                    key={card.id}
+                    data-testid={`dict-a0-card-${card.id}`}
+                    className="p-3.5 rounded-2xl bg-[var(--panel)] border border-[var(--turq)]/35 shadow-xs flex flex-col justify-between gap-2.5 text-start"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <div className="flex items-center gap-2.5">
+                        <div className="w-12 h-12 rounded-2xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center text-xl font-black shrink-0" dir="ltr">
+                          {letterHeading}
+                        </div>
+                        <div className="min-w-0">
+                          {soundGuide && (
+                            <div className="text-[11px] font-black text-[var(--turq)] leading-snug">{soundGuide}</div>
+                          )}
+                          <div className="text-base font-black text-[var(--ink)] leading-tight mt-0.5" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'}>
+                            {card.targetText}
+                          </div>
+                          <div className="text-xs font-bold text-[var(--mute)]">{meaningText}</div>
+                        </div>
+                      </div>
                       {card.hint && (
-                        <div className="text-2xl leading-none" aria-hidden="true">{card.hint}</div>
+                        <span className="text-3xl leading-none shrink-0 select-none" aria-hidden="true">{card.hint}</span>
                       )}
-                      <div className="text-lg font-black text-[var(--lapis)]" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'}>
+                    </div>
+
+                    {card.pronunciation && (
+                      <div className="px-2.5 py-1 rounded-xl bg-[var(--bg)] border border-[var(--line)] text-xs font-extrabold text-[var(--ink)]">
+                        {tx(isRTL, `تلفظ ساده: ${card.pronunciation}`, `Pronunciation: /${card.pronunciation}/`)}
+                      </div>
+                    )}
+
+                    {card.fixedOptions && card.fixedOptions.length > 0 && (
+                      <div className="text-[11px] font-bold text-[var(--mute)] leading-snug">
+                        <span>{tx(isRTL, 'مثال‌های هم‌حرف: ', 'More words: ')}</span>
+                        <span dir="ltr" className="font-black text-[var(--ink)]">{card.fixedOptions.join(' • ')}</span>
+                      </div>
+                    )}
+
+                    <div className="grid grid-cols-2 gap-1.5 pt-0.5">
+                      <button
+                        type="button"
+                        onClick={() => sound.speakNative(card.targetText, target)}
+                        className="min-h-[38px] px-2.5 py-1.5 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] text-xs font-black flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition-all"
+                      >
+                        <Volume2 size={14} />
+                        <span>{tx(isRTL, 'عادی', 'Normal')}</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => sound.speakSlow(card.targetText, target)}
+                        className="min-h-[38px] px-2.5 py-1.5 rounded-xl bg-[var(--bg)] border border-[var(--turq)]/40 text-[var(--ink)] text-xs font-black flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition-all"
+                      >
+                        <Volume1 size={14} className="text-[var(--turq)]" />
+                        <span>{tx(isRTL, 'شمرده', 'Slow')}</span>
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        ) : dictLevel !== 'all' ? (
+          <div data-testid={`dict-level-cards-${dictLevel}`} className="space-y-3 pb-2">
+            <div className="flex items-center justify-between gap-2 px-1">
+              <div className="text-xs sm:text-sm font-black text-[var(--ink)]">
+                {tx(
+                  isRTL,
+                  `واژگان و عبارات اختصاصی سطح ${dictLevel} (${uiDigits(isRTL, levelFilteredCards.length)} مورد)`,
+                  `Level ${dictLevel} Vocabulary & Phrases (${levelFilteredCards.length} items)`
+                )}
+              </div>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5" role="list">
+              {levelFilteredCards.map((card) => {
+                const key = `lvl_${dictLevel}_${card.id}`;
+                const rec = mastery[key];
+                const isKnown = rec?.status === 'known';
+                const isNew = rec?.status === 'new';
+                const inLeitner = Boolean(rec?.addedToLeitner);
+                return (
+                  <div
+                    key={card.id}
+                    role="listitem"
+                    data-testid={`dict-lvl-card-${card.id}`}
+                    className={`rounded-2xl border p-3 flex flex-col justify-between gap-2 transition-all ${
+                      isKnown
+                        ? 'border-emerald-400/60 bg-emerald-500/[0.04]'
+                        : isNew
+                          ? 'border-amber-400/70 bg-amber-500/[0.05]'
+                          : 'border-[var(--line)] bg-[var(--panel)]'
+                    }`}
+                  >
+                    <div className="space-y-1 text-start">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--turq)] text-[10px] font-black" dir="ltr">
+                          {card.cefrLevel || dictLevel}
+                        </span>
+                        {card.topic && (
+                          <span className="text-[10px] font-bold text-[var(--mute)] truncate">
+                            {card.topic.replace(/^CAT_/, '')}
+                          </span>
+                        )}
+                      </div>
+                      <div className="text-base font-black text-[var(--ink)] leading-snug" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'}>
                         {card.targetText}
                       </div>
-                      <div className="text-[11px] font-bold text-[var(--ink)] leading-snug">
+                      <div className="text-xs font-bold text-[var(--mute)] leading-snug" dir={isRtlLang(native as any) ? 'rtl' : 'ltr'}>
                         {card.translation}
                       </div>
                       {card.pronunciation && (
-                        <div className="text-[11px] font-extrabold text-[var(--turq)]">
+                        <div className="text-[11px] font-bold text-[var(--lapis)]">
                           {tx(isRTL, `تلفظ: ${card.pronunciation}`, `/${card.pronunciation}/`)}
                         </div>
                       )}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )}
+                    </div>
+
+                    <div className="grid grid-cols-2 gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => sound.speakNative(card.targetText, target)}
+                        className="min-h-[36px] px-2.5 py-1 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] text-xs font-black flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all"
+                      >
+                        <Volume2 size={13} />
+                        <span>{tx(isRTL, 'پخش صدا', 'Play')}</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => sound.speakSlow(card.targetText, target)}
+                        className="min-h-[36px] px-2.5 py-1 rounded-xl bg-[var(--bg)] border border-[var(--turq)]/40 text-[var(--ink)] text-xs font-black flex items-center justify-center gap-1 cursor-pointer active:scale-95 transition-all"
+                      >
+                        <Volume1 size={13} className="text-[var(--turq)]" />
+                        <span>{tx(isRTL, 'شمرده', 'Slow')}</span>
+                      </button>
+                    </div>
+
+                    <div className="flex items-center gap-1 pt-0.5">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          sound.playClick();
+                          setMastery(setItemMastery(key, isKnown ? null : 'known', { text: card.targetText }));
+                        }}
+                        className={`flex-1 min-h-[30px] rounded-lg border text-[10.5px] font-black cursor-pointer ${
+                          isKnown
+                            ? 'bg-emerald-600 border-emerald-600 text-white'
+                            : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)]'
+                        }`}
+                      >
+                        {tx(isRTL, 'بلدم ✓', 'Known ✓')}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          sound.playClick();
+                          setMastery(setItemMastery(key, isNew ? null : 'new', { text: card.targetText }));
+                        }}
+                        className={`flex-1 min-h-[30px] rounded-lg border text-[10.5px] font-black cursor-pointer ${
+                          isNew
+                            ? 'bg-amber-500 border-amber-500 text-white'
+                            : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)]'
+                        }`}
+                      >
+                        {tx(isRTL, 'جدید ★', 'New ★')}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          sound.playSuccess();
+                          enrollDictionaryItemInLeitner({
+                            key,
+                            conceptId: card.id,
+                            targetText: card.targetText,
+                            translation: card.translation,
+                            targetLanguage: target,
+                            nativeLanguage: native,
+                            category: card.category || `DICT_${dictLevel}`,
+                          });
+                          setMastery(getMasteryMap());
+                        }}
+                        className={`min-h-[30px] px-2 rounded-lg border text-[10.5px] font-black cursor-pointer ${
+                          inLeitner
+                            ? 'bg-[var(--turq)] border-[var(--turq)] text-white'
+                            : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)]'
+                        }`}
+                        title={tx(isRTL, 'افزودن به مرور هوشمند', 'Add to Smart Review')}
+                      >
+                        <Layers size={12} />
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        ) : (
+          <>
             <div className="flex gap-1.5 overflow-x-auto scrollbar-none pb-1 -mx-1 px-1" role="tablist">
               {LEXICON.map((c) => (
                 <button

@@ -672,12 +672,10 @@ const SinglePlayerScreen: React.FC<Props> = ({
     if (!currentCard) return;
     sound.playClick();
     setIsPlayingAudio(true);
-    const adaptiveSpeed = getAdaptiveTtsSpeed(settings.cefrLevel);
-    if (adaptiveSpeed < 0.85) {
-      sound.speakSlow(currentCard.targetText, currentCard.targetLanguage);
-    } else {
-      sound.speakNative(currentCard.targetText, currentCard.targetLanguage);
-    }
+    // Always play at true normal native speed (1.0x) so Play Audio & Slow are unmistakably distinct
+    sound.speakNative(currentCard.targetText, currentCard.targetLanguage, {
+      onEnd: () => setIsPlayingAudio(false),
+    });
     // Fallback timer to reset playing state
     window.setTimeout(() => setIsPlayingAudio(false), 3000);
   };
@@ -686,9 +684,12 @@ const SinglePlayerScreen: React.FC<Props> = ({
     if (!currentCard) return;
     sound.playClick();
     setIsPlayingAudio(true);
-    sound.speakSlow(currentCard.targetText, currentCard.targetLanguage);
+    // Always play at genuinely slow syllable-clear speed (0.55x)
+    sound.speakSlow(currentCard.targetText, currentCard.targetLanguage, {
+      onEnd: () => setIsPlayingAudio(false),
+    });
     // Fallback timer to reset playing state
-    window.setTimeout(() => setIsPlayingAudio(false), 4500);
+    window.setTimeout(() => setIsPlayingAudio(false), 5000);
   };
 
   // Keyboard ergonomics for desktop / tablet flow state (1-4 choices, Space audio, S slow, H hint, Z zen)
