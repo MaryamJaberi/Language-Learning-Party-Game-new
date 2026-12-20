@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback, useRef } from 'react';
+import React, { Component, useState, useEffect, useCallback, useRef } from 'react';
 import { 
   Language,
   CEFRLevel,
@@ -65,6 +65,73 @@ import { recordCompletedRound } from './src/services/retentionService';
 import BlitzDuelModal from './components/BlitzDuelModal';
 
 type ScreenType = 'INTRO' | 'LANGUAGE_SELECT' | 'CATEGORIES' | 'SETUP' | 'PLAYERS' | 'SEATING_CONFIRM' | 'GAME' | 'HISTORY' | 'HELP' | 'ONLINE_LOBBY' | 'ONLINE_GAME' | 'SINGLE_PLAYER' | 'SINGLE_REPORT' | 'DUEL_GAME' | 'ONLINE_DUEL' | 'LEITNER' | 'DICTIONARY';
+
+interface ErrorBoundaryProps {
+  children: React.ReactNode;
+  isRTL: boolean;
+  onResetHome: () => void;
+}
+
+class AppErrorBoundary extends Component<ErrorBoundaryProps, { hasError: boolean }> {
+  declare readonly props: Readonly<ErrorBoundaryProps>;
+  declare setState: (next: { hasError: boolean }) => void;
+  state: { hasError: boolean } = { hasError: false };
+  constructor(props: ErrorBoundaryProps) {
+    super(props);
+  }
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+  componentDidCatch(error: unknown) {
+    const msg = String((error as any)?.message || error || '');
+    // Auto-recover once if a stale PWA chunk failed to fetch after a new deploy
+    if (/chunk|dynamically imported module|loading css/i.test(msg)) {
+      try {
+        const key = 'dor_chunk_reload_once';
+        if (!sessionStorage.getItem(key)) {
+          sessionStorage.setItem(key, '1');
+          window.location.reload();
+        }
+      } catch {}
+    }
+  }
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div className="flex-1 flex flex-col items-center justify-center p-6 text-center gap-4 bg-[var(--bg)] text-[var(--ink)] font-ui" dir={this.props.isRTL ? 'rtl' : 'ltr'}>
+          <div className="p-5 rounded-2xl bg-[var(--panel)] border border-[var(--line)] max-w-sm w-full space-y-3 shadow-sm">
+            <h2 className="text-base font-black">{this.props.isRTL ? 'بروزرسانی نسخهٔ جدید آماده است' : 'A fresh update is ready'}</h2>
+            <p className="text-xs text-[var(--mute)] leading-relaxed">
+              {this.props.isRTL
+                ? 'برای بارگذاری کامل صفحه، یک‌بار بازخوانی کنید یا به صفحه اول برگردید.'
+                : 'Tap reload to load the latest version or return home.'}
+            </p>
+            <div className="flex gap-2 justify-center pt-1">
+              <button
+                type="button"
+                onClick={() => window.location.reload()}
+                className="min-h-[42px] px-4 py-2 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] text-xs font-black cursor-pointer"
+              >
+                {this.props.isRTL ? 'بارگذاری مجدد' : 'Reload'}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  this.setState({ hasError: false });
+                  this.props.onResetHome();
+                }}
+                className="min-h-[42px] px-4 py-2 rounded-xl bg-[var(--bg)] border border-[var(--line)] text-[var(--ink)] text-xs font-bold cursor-pointer"
+              >
+                {this.props.isRTL ? 'صفحه اول' : 'Home'}
+              </button>
+            </div>
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
 
 const App: React.FC = () => {
   const [currentScreen, setCurrentScreen] = useState<ScreenType>('INTRO');
@@ -1009,7 +1076,15 @@ const App: React.FC = () => {
         ...shakeStyle
       }}
     >
-      <React.Suspense fallback={<div className="flex-1" />}>
+      <AppErrorBoundary isRTL={isRtlLang(settings.language)} onResetHome={() => setCurrentScreen('INTRO')}>
+      <React.Suspense
+        fallback={
+          <div className="flex-1 flex flex-col items-center justify-center gap-3 p-6 text-[var(--mute)] font-ui">
+            <div className="w-8 h-8 rounded-full border-3 border-[var(--lapis)] border-t-transparent animate-spin" />
+            <span className="text-xs font-bold">{tx(isRtlLang(settings.language), 'در حال بارگذاری...', 'Loading...')}</span>
+          </div>
+        }
+      >
       {/* Decoupled Game Feel & Juice Feedback Overlay (Layers 1, 2, 3) */}
       <FeedbackOverlay />
 
@@ -1412,6 +1487,7 @@ const App: React.FC = () => {
       )}
 
       </React.Suspense>
+      </AppErrorBoundary>
     </main>
   );
 };
