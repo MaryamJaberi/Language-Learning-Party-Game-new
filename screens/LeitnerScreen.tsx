@@ -419,10 +419,10 @@ export const LeitnerScreen: React.FC<Props> = ({
                         sound.speakSlow(currentDueItem.item.card.targetText, leitnerState.targetLanguage);
                       }}
                       className="py-1.5 px-2.5 bg-[var(--bg)] hover:bg-[var(--line)] rounded-full text-[11px] font-bold text-[var(--mute)] hover:text-[var(--ink)] inline-flex items-center gap-1 transition-colors cursor-pointer"
-                      title={tx(isRTL, 'پخش آهسته ۰.۷x برای تفکیک هجاها [کلید S]', 'Slow audio 0.7x [Key S]')}
+                      title={tx(isRTL, 'پخش آهسته و شمرده برای تفکیک هجاها [کلید S]', 'Slow audio 0.55x [Key S]')}
                     >
                       <Volume1 size={13} className="text-[var(--turq)]" />
-                      <span>0.7x</span>
+                      <span>{tx(isRTL, 'شمرده', '0.55x')}</span>
                     </button>
                   </>
                 )}

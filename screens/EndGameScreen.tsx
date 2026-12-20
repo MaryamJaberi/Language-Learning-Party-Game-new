@@ -102,7 +102,7 @@ const EndGameScreen: React.FC<Props> = ({
   const speakWordAlternating = (cardId: string, text: string, lang: Language) => {
     const playSlow = Boolean(slowToggleRef.current[cardId]);
     slowToggleRef.current[cardId] = !playSlow;
-    sound.speak(text, lang, { force: true, rate: playSlow ? 0.68 : 1.0 });
+    sound.speak(text, lang, { force: true, rate: playSlow ? 0.55 : 1.0 });
   };
 
   const handleMarkWord = (record: PlayedCardRecord, status: 'known' | 'hard') => {
