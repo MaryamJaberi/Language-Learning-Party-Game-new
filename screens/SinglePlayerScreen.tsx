@@ -1869,11 +1869,11 @@ const SinglePlayerScreen: React.FC<Props> = ({
                     key={`opt-${optIdx}-${opt}`}
                     type="button"
                     onClick={() => submitAnswer(opt)}
-                    className="p-2 sm:p-2.5 rounded-xl border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] hover:border-[var(--lapis)] text-xs sm:text-sm font-bold text-[var(--ink)] text-center transition-all cursor-pointer active:scale-98 shadow-xs line-clamp-2"
+                    className="p-2 sm:p-2.5 rounded-xl border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] hover:border-[var(--lapis)] text-xs sm:text-sm font-bold text-[var(--ink)] flex items-center justify-center gap-1.5 text-center transition-all cursor-pointer active:scale-98 shadow-xs"
                     aria-label={txt(isRTL, 'گزینه {0}: {1}', 'Option {0}: {1}', [optIdx + 1, opt])}
                   >
-                    <span className="opacity-60 text-[10px] ml-1.5">{optIdx + 1}.</span>
-                    <bdi dir="auto">{opt}</bdi>
+                    <span dir="ltr" className="opacity-60 text-[10px] shrink-0">{optIdx + 1}.</span>
+                    <bdi dir="auto" className="line-clamp-2">{opt}</bdi>
                   </button>
                 ))}
               </div>

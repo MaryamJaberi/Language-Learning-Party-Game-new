@@ -353,7 +353,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                 </div>
               </div>
             )}
-            <div className="flex gap-1.5 overflow-x-auto pb-1 -mx-1 px-1" role="tablist">
+            <div className="flex gap-1.5 overflow-x-auto scrollbar-none pb-1 -mx-1 px-1" role="tablist">
               {LEXICON.map((c) => (
                 <button
                   key={c.id}

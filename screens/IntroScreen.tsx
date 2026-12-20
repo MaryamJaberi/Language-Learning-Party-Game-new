@@ -183,6 +183,15 @@ const IntroScreen: React.FC<Props> = ({
   const activeCefrInfo = CEFR_LEVELS.find(l => l.id === currentCefr) || CEFR_LEVELS[0];
 
   useEffect(() => {
+    if (!isThemeMenuOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsThemeMenuOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isThemeMenuOpen]);
+
+  useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
       setUser(currentUser);
     });
@@ -346,7 +355,7 @@ const IntroScreen: React.FC<Props> = ({
                     </button>
                   </div>
 
-                  <div className="space-y-1 max-h-64 overflow-y-auto scrollbar-none">
+                  <div className="space-y-1 max-h-72 overflow-y-auto scrollbar-none">
                     {ACCESSIBILITY_THEMES.map((item) => {
                       const active = activeA11yTheme === item.id;
                       const swatches = resolvedTheme === 'dark' ? item.swatchesDark : item.swatchesLight;
@@ -360,15 +369,14 @@ const IntroScreen: React.FC<Props> = ({
                             saveThemePreferences({ a11yTheme: item.id });
                             setActiveA11yTheme(item.id);
                           }}
-                          className={`w-full p-2 rounded-xl border text-start transition-all cursor-pointer flex items-center justify-between gap-2 ${
+                          className={`w-full px-2.5 py-1.5 rounded-xl border text-start transition-all cursor-pointer flex items-center justify-between gap-2 ${
                             active
                               ? 'bg-[var(--lapis-soft)] border-[var(--lapis)] text-[var(--ink)]'
                               : 'bg-[var(--bg)]/60 border-transparent hover:border-[var(--line)] text-[var(--ink)]'
                           }`}
                         >
                           <div className="min-w-0">
-                            <div className="text-[11.5px] font-black truncate">{tx(isRTL, item.titleFa, item.titleEn)}</div>
-                            <div className="text-[10px] text-[var(--mute)] line-clamp-1">{tx(isRTL, item.descFa, item.descEn)}</div>
+                            <div className="text-[11px] font-black truncate">{tx(isRTL, item.titleFa, item.titleEn)}</div>
                           </div>
                           <div className="flex items-center gap-0.5 shrink-0">
                             {swatches.slice(1, 4).map((hex, i) => (
@@ -570,7 +578,8 @@ const IntroScreen: React.FC<Props> = ({
 
             const targetCode = settings?.targetLanguages?.[0] || settings?.targetLanguage || 'nl';
             const targetLangObj = SUPPORTED_LANGUAGES.find(l => l.code === targetCode) || SUPPORTED_LANGUAGES[0];
-            const targetLangLabel = isRTL ? (targetLangObj.persianName || targetLangObj.nativeName) : targetLangObj.name;
+            const rawTargetLabel = isRTL ? (targetLangObj.persianName || targetLangObj.nativeName) : targetLangObj.name;
+            const targetLangLabel = rawTargetLabel.split(' ')[0];
             const doneCount = dq ? dq.quests.filter(q => q.progress >= q.target).length : 0;
 
             return (
@@ -664,7 +673,7 @@ const IntroScreen: React.FC<Props> = ({
                       className="min-h-[44px] px-3 py-2 rounded-xl bg-[var(--saffron)] hover:brightness-105 text-[var(--on-saffron)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
                     >
                       <Zap size={14} className="shrink-0" />
-                      <span className="truncate">{tx(isRTL, 'رقابت ۶۰ ثانیه‌ای ⚡', '60s Blitz ⚡')}</span>
+                      <span className="truncate">{tx(isRTL, 'رقابت ۶۰ ثانیه‌ای', '60s Blitz')}</span>
                     </button>
                   )}
                 </div>

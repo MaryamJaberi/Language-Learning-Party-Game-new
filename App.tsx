@@ -1216,7 +1216,7 @@ const App: React.FC = () => {
           settings={settings}
           onSave={saveSettings}
           onNext={() => setCurrentScreen('SETUP')}
-          onBack={() => setCurrentScreen('SETUP')}
+          onBack={() => setCurrentScreen('INTRO')}
           onOpenHelp={() => openHelp('languageSelect')}
         />
       )}
@@ -1238,7 +1238,7 @@ const App: React.FC = () => {
           settings={settings}
           onSave={saveSettings}
           onNext={prepareGameSeating}
-          onBack={() => setCurrentScreen('SETUP')}
+          onBack={() => setCurrentScreen('INTRO')}
           onOpenHelp={() => openHelp('rules')}
           onOpenOnline={() => setCurrentScreen('ONLINE_LOBBY')}
         />
@@ -1309,7 +1309,7 @@ const App: React.FC = () => {
       {currentScreen === 'HISTORY' && (
         <HistoryScreen
           history={history}
-          onBack={() => setCurrentScreen('SETUP')}
+          onBack={() => setCurrentScreen('INTRO')}
           language={settings.language}
         />
       )}

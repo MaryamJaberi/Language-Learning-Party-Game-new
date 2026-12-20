@@ -392,11 +392,11 @@ export const UserProfileModal: React.FC<Props> = ({
                     sound.playClick();
                     setIsAvatarPickerOpen(true);
                   }}
-                  className="relative group cursor-pointer focus:outline-none shrink-0"
+                  className="relative w-12 h-12 rounded-full bg-[var(--bg)] border border-[var(--line)] flex items-center justify-center group cursor-pointer focus:outline-none shrink-0"
                   title={tx(isRTL, 'انتخاب آواتار دلخواه', 'Choose Cute Avatar')}
                 >
-                  <PixelAvatar id={localProfile.avatarId} size={48} className="rounded-full shadow-xs group-hover:scale-105 transition-transform" />
-                  <span className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-[var(--lapis)] text-white text-[10px] flex items-center justify-center border-2 border-[var(--panel)] shadow-xs group-hover:scale-110">
+                  <PixelAvatar id={localProfile.avatarId} size={44} className="rounded-full shadow-xs group-hover:scale-105 transition-transform" />
+                  <span className="absolute -bottom-0.5 -end-0.5 w-5 h-5 rounded-full bg-[var(--lapis)] text-white text-[10px] flex items-center justify-center border-2 border-[var(--panel)] shadow-xs group-hover:scale-110">
                     <Edit2 size={10} />
                   </span>
                 </button>
@@ -630,8 +630,8 @@ export const UserProfileModal: React.FC<Props> = ({
           </div>
         </div>
 
-        {/* Material Design 3 Primary Scrollable Tabs */}
-        <div className="flex items-center gap-1 border-b border-[var(--line)] bg-[var(--panel)] px-2 sm:px-4 overflow-x-auto no-scrollbar scroll-smooth shrink-0">
+        {/* Material Design 3 Primary Tabs (Fits cleanly on 390px mobile without clipping) */}
+        <div className="grid grid-cols-3 border-b border-[var(--line)] bg-[var(--panel)] px-1.5 sm:px-4 shrink-0">
           {tabList.map((tab) => {
             const isActive = activeTab === tab.id;
             const Icon = tab.icon;
@@ -641,23 +641,18 @@ export const UserProfileModal: React.FC<Props> = ({
                 type="button"
                 role="tab"
                 aria-selected={isActive}
-                onClick={(e) => {
+                onClick={() => {
                   sound.playClick();
                   setActiveTab(tab.id);
-                  try {
-                    e.currentTarget.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-                  } catch {
-                    // jsdom fallback
-                  }
                 }}
-                className={`relative flex items-center gap-1.5 px-3 py-2.5 min-h-[42px] text-xs whitespace-nowrap transition-colors cursor-pointer shrink-0 rounded-t-xl ${
+                className={`relative flex items-center justify-center gap-1 px-1.5 py-2.5 min-h-[42px] text-[11px] sm:text-xs transition-colors cursor-pointer rounded-t-xl min-w-0 ${
                   isActive
-                    ? 'font-bold text-[var(--lapis)] dark:text-blue-400 bg-blue-50/40 dark:bg-blue-950/20'
+                    ? 'font-bold text-[var(--lapis-on-soft)] bg-blue-50/40 dark:bg-blue-950/20'
                     : 'font-medium text-[var(--mute)] hover:text-[var(--ink)] hover:bg-slate-100/50 dark:hover:bg-slate-800/50'
                 }`}
               >
-                <Icon size={15} strokeWidth={isActive ? 2.2 : 1.8} className={isActive ? 'text-[var(--lapis)] dark:text-blue-400' : 'text-[var(--mute)]'} />
-                <span>{tab.label}</span>
+                <Icon size={14} strokeWidth={isActive ? 2.2 : 1.8} className={`shrink-0 ${isActive ? 'text-[var(--lapis-on-soft)]' : 'text-[var(--mute)]'}`} />
+                <span className="truncate">{tab.label}</span>
                 {isActive && (
                   <span className="absolute bottom-0 inset-x-2 h-[3px] bg-[var(--lapis)] dark:bg-blue-400 rounded-t-full transition-all" />
                 )}

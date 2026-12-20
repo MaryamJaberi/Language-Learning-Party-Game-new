@@ -611,6 +611,8 @@ export const AICoachChatModal: React.FC<AICoachChatModalProps> = ({
 
   return (
     <div
+      role="dialog"
+      aria-modal="true"
       className="fixed inset-0 z-[100] flex items-center justify-center p-3 sm:p-4 bg-slate-900/50 backdrop-blur-md animate-fade-in"
       dir={effectiveIsRTL ? 'rtl' : 'ltr'}
       onClick={() => {
