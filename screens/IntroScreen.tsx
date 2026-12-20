@@ -50,13 +50,15 @@ import { BookOpenText,
   Bot,
   MapPin,
   Sun,
-  Moon
+  Moon,
+  Share2
 } from 'lucide-react';
 import { tUI, isRtlLang } from '../ui';
 import {
   getThemePreferences,
   resolveThemeMode,
   toggleLightDarkMode,
+  toggleLargeTextMode,
   saveThemePreferences,
   subscribeThemePreferences,
   ACCESSIBILITY_THEMES,
@@ -66,7 +68,7 @@ import { GameSettings } from '../types';
 import { CEFR_LEVELS, isAdminUser } from '../constants';
 import { AICoachChatModal } from '../components/lazyModals';
 import { MeetupMapModal } from '../components/lazyModals';
-import { tx, txt } from '../i18n/runtime';
+import { tx, txt, langName } from '../i18n/runtime';
 
 interface Props {
   language: Language;
@@ -134,12 +136,18 @@ const IntroScreen: React.FC<Props> = ({
   const [activeA11yTheme, setActiveA11yTheme] = useState<AccessibilityTheme>(() =>
     getThemePreferences().a11yTheme
   );
+  const [isLargeText, setIsLargeText] = useState<boolean>(() =>
+    Boolean(getThemePreferences().largeText)
+  );
   const [isThemeMenuOpen, setIsThemeMenuOpen] = useState(false);
   const [showQuestsExpanded, setShowQuestsExpanded] = useState(false);
+  const [inviteToast, setInviteToast] = useState<string | null>(null);
 
   useEffect(() => {
-    return subscribeThemePreferences((_prefs, resolved) => {
+    return subscribeThemePreferences((prefs, resolved) => {
       setResolvedTheme(resolved);
+      setActiveA11yTheme(prefs.a11yTheme);
+      setIsLargeText(Boolean(prefs.largeText));
     });
   }, []);
 
@@ -181,6 +189,15 @@ const IntroScreen: React.FC<Props> = ({
   const currentLangInfo = SUPPORTED_LANGUAGES.find(l => l.code === language) || SUPPORTED_LANGUAGES[0];
   const currentCefr = (settings?.cefrLevel && settings.cefrLevel !== 'all') ? settings.cefrLevel : 'A1';
   const activeCefrInfo = CEFR_LEVELS.find(l => l.id === currentCefr) || CEFR_LEVELS[0];
+
+  useEffect(() => {
+    if (!isThemeMenuOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsThemeMenuOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isThemeMenuOpen]);
 
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
@@ -346,7 +363,33 @@ const IntroScreen: React.FC<Props> = ({
                     </button>
                   </div>
 
-                  <div className="space-y-1 max-h-64 overflow-y-auto scrollbar-none">
+                  {/* 1-Tap Large Text Toggle (Ideal for 60+ & Low-Vision Learners) */}
+                  <button
+                    type="button"
+                    data-testid="a11y-large-text-toggle"
+                    aria-pressed={isLargeText}
+                    onClick={() => {
+                      sound.playToggle();
+                      const next = toggleLargeTextMode();
+                      setIsLargeText(Boolean(next.largeText));
+                    }}
+                    className={`w-full min-h-[40px] px-3 py-2 rounded-xl border text-start transition-all cursor-pointer flex items-center justify-between gap-2 ${
+                      isLargeText
+                        ? 'bg-[var(--turq-soft)] border-[var(--turq)] text-[var(--ink)]'
+                        : 'bg-[var(--bg)] border-[var(--line)] hover:border-[var(--turq)]/50 text-[var(--ink)]'
+                    }`}
+                  >
+                    <span className="text-xs font-black">
+                      {tx(isRTL, 'Aa  متن درشت و خوانا', 'Aa  Large Readable Text')}
+                    </span>
+                    <span className={`px-2 py-0.5 rounded-full text-[10px] font-black ${
+                      isLargeText ? 'bg-[var(--turq)] text-white' : 'bg-[var(--panel)] text-[var(--mute)] border border-[var(--line)]'
+                    }`}>
+                      {isLargeText ? tx(isRTL, 'روشن', 'ON') : tx(isRTL, 'خاموش', 'OFF')}
+                    </span>
+                  </button>
+
+                  <div className="space-y-1 max-h-72 overflow-y-auto scrollbar-none">
                     {ACCESSIBILITY_THEMES.map((item) => {
                       const active = activeA11yTheme === item.id;
                       const swatches = resolvedTheme === 'dark' ? item.swatchesDark : item.swatchesLight;
@@ -360,15 +403,14 @@ const IntroScreen: React.FC<Props> = ({
                             saveThemePreferences({ a11yTheme: item.id });
                             setActiveA11yTheme(item.id);
                           }}
-                          className={`w-full p-2 rounded-xl border text-start transition-all cursor-pointer flex items-center justify-between gap-2 ${
+                          className={`w-full px-2.5 py-1.5 rounded-xl border text-start transition-all cursor-pointer flex items-center justify-between gap-2 ${
                             active
                               ? 'bg-[var(--lapis-soft)] border-[var(--lapis)] text-[var(--ink)]'
                               : 'bg-[var(--bg)]/60 border-transparent hover:border-[var(--line)] text-[var(--ink)]'
                           }`}
                         >
                           <div className="min-w-0">
-                            <div className="text-[11.5px] font-black truncate">{tx(isRTL, item.titleFa, item.titleEn)}</div>
-                            <div className="text-[10px] text-[var(--mute)] line-clamp-1">{tx(isRTL, item.descFa, item.descEn)}</div>
+                            <div className="text-[11px] font-black truncate">{tx(isRTL, item.titleFa, item.titleEn)}</div>
                           </div>
                           <div className="flex items-center gap-0.5 shrink-0">
                             {swatches.slice(1, 4).map((hex, i) => (
@@ -570,7 +612,8 @@ const IntroScreen: React.FC<Props> = ({
 
             const targetCode = settings?.targetLanguages?.[0] || settings?.targetLanguage || 'nl';
             const targetLangObj = SUPPORTED_LANGUAGES.find(l => l.code === targetCode) || SUPPORTED_LANGUAGES[0];
-            const targetLangLabel = isRTL ? (targetLangObj.persianName || targetLangObj.nativeName) : targetLangObj.name;
+            const rawTargetLabel = langName(targetLangObj, isRTL);
+            const targetLangLabel = rawTargetLabel.split(' ')[0];
             const doneCount = dq ? dq.quests.filter(q => q.progress >= q.target).length : 0;
 
             return (
@@ -600,10 +643,10 @@ const IntroScreen: React.FC<Props> = ({
                           sound.playClick();
                           onOpenPlacementTest();
                         }}
-                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--turq-soft)] hover:brightness-95 border border-[var(--turq)]/35 text-[10.5px] font-black text-[var(--turq)] cursor-pointer active:scale-95 transition-all"
+                        className="inline-flex items-center gap-1.5 min-h-[38px] px-3 py-1.5 rounded-full bg-[var(--turq-soft)] hover:brightness-95 border border-[var(--turq)]/40 text-xs font-black text-[var(--turq)] cursor-pointer active:scale-95 transition-all"
                         title={tx(isRTL, 'تست سریع تعیین سطح زبان', 'Quick language level placement test')}
                       >
-                        <Award size={12} />
+                        <Award size={14} />
                         <span>{tx(isRTL, 'تعیین سطح', 'Level Test')}</span>
                       </button>
                     )}
@@ -664,7 +707,7 @@ const IntroScreen: React.FC<Props> = ({
                       className="min-h-[44px] px-3 py-2 rounded-xl bg-[var(--saffron)] hover:brightness-105 text-[var(--on-saffron)] text-xs font-black flex items-center justify-center gap-1.5 shadow-xs active:scale-95 transition-all cursor-pointer"
                     >
                       <Zap size={14} className="shrink-0" />
-                      <span className="truncate">{tx(isRTL, 'رقابت ۶۰ ثانیه‌ای ⚡', '60s Blitz ⚡')}</span>
+                      <span className="truncate">{tx(isRTL, 'رقابت ۶۰ ثانیه‌ای', '60s Blitz')}</span>
                     </button>
                   )}
                 </div>
@@ -753,7 +796,7 @@ const IntroScreen: React.FC<Props> = ({
                 {t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
               </span>
               <span className="block text-[11px] font-medium text-[var(--mute)] truncate mt-0.5">
-                {tx(isRTL, 'تمرین سطح‌بندی‌شده، تلفظ و جعبه لایتنر', 'Level-locked practice, audio & Leitner')}
+                {tx(isRTL, 'تمرین از الفبا تا مکالمه، تلفظ آهسته و مرور هوشمند', 'Alphabet to fluency, slow audio & smart review')}
               </span>
             </div>
           </div>
@@ -855,6 +898,53 @@ const IntroScreen: React.FC<Props> = ({
               </span>
             </div>
           </div>
+        </div>
+
+        {/* 1-Tap Viral Friend & Family Invite (WhatsApp / Telegram / Native Share) */}
+        <div className="pt-1">
+          <button
+            type="button"
+            data-testid="intro-invite-friends-btn"
+            onClick={async () => {
+              sound.playClick();
+              const shareUrl = 'https://maryamjaberi.github.io/Language-Learning-Party-Game/';
+              const shareText = tx(
+                isRTL,
+                `من با اپ رایگان «دور» خیلی راحت و شاد دارم زبان یاد می‌گیرم (از الفبا تا مکالمه با تلفظ فارسی و بازی)! تو هم بیا با هم تمرین کنیم 🌟\n${shareUrl}`,
+                `I'm learning languages playfully with DOŪR (alphabet to conversation, slow audio & games)! Come practice with me 🌟\n${shareUrl}`
+              );
+              try {
+                if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+                  await navigator.share({
+                    title: tx(isRTL, 'دور: بازی یادگیری زبان', 'DOŪR: Language Learning Game'),
+                    text: shareText,
+                    url: shareUrl,
+                  });
+                  return;
+                }
+              } catch {
+                // User cancelled or share unsupported; fall back to clipboard
+              }
+              try {
+                if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
+                  await navigator.clipboard.writeText(shareText);
+                }
+              } catch {}
+              setInviteToast(
+                tx(isRTL, 'لینک دعوت کپی شد ✓ — بفرست در واتساپ یا تلگرام برای خانواده و دوستان!', 'Invite link copied ✓ — Share on WhatsApp or Telegram!')
+              );
+              window.setTimeout(() => setInviteToast(null), 3500);
+            }}
+            className="w-full min-h-[44px] px-3.5 py-2.5 rounded-2xl bg-[var(--panel)] hover:bg-[var(--turq-soft)]/50 border border-[var(--turq)]/35 text-xs font-black text-[var(--ink)] flex items-center justify-center gap-2 shadow-2xs active:scale-[0.98] transition-all cursor-pointer"
+          >
+            <Share2 size={15} className="text-[var(--turq)] shrink-0" />
+            <span>{tx(isRTL, 'دعوت از دوستان و خانواده (واتساپ / تلگرام)', 'Invite Friends & Family')}</span>
+          </button>
+          {inviteToast && (
+            <p role="status" className="text-[11px] font-bold text-[var(--turq)] text-center mt-1.5 animate-fade-in">
+              {inviteToast}
+            </p>
+          )}
         </div>
 
         {/* Legal, Privacy Policy & Styled Version Badge */}

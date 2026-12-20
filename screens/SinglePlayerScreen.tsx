@@ -741,11 +741,17 @@ const SinglePlayerScreen: React.FC<Props> = ({
     if (!adaptiveSessionRef.current || !adaptivePlayerRef.current || !currentCard) return;
 
     const hintWasUsed = showHintSection || showRandomHint || activeHintType !== 'none';
-    const res = adaptiveSessionRef.current.answer({
-      correct: isCorrect,
-      ms,
-      hintUsed: hintWasUsed
-    });
+    let res: any;
+    try {
+      res = adaptiveSessionRef.current.answer({
+        correct: isCorrect,
+        ms,
+        hintUsed: hintWasUsed
+      });
+    } catch {
+      // Guard against duplicate answer() call before next() runs
+      return;
+    }
 
     const targetLang = settings.targetLanguage || 'en';
     const playerId = adaptivePlayerRef.current.id;
@@ -878,11 +884,15 @@ const SinglePlayerScreen: React.FC<Props> = ({
           type: 'personal_best',
           subText: txt(isRTL, 'ثبت رکورد نو: {0} امتیاز', 'New personal best: {0} pts', [newScore])
         });
-      } else if (newStreak === 3 || newStreak === 5 || newStreak === 10) {
+      } else if (newStreak === 2 || newStreak === 3 || newStreak === 5 || newStreak === 8 || newStreak === 10) {
         feedbackDirector.triggerLeaderboardDelta({
           type: 'threshold',
-          subText: txt(isRTL, 'تسلط بر {0} کلمه پیاپی', '{0} words mastered in a row', [newStreak])
+          subText: txt(isRTL, 'آفرین! {0} پاسخ درست پیاپی — فوق‌العاده‌ای! 🌟', 'Awesome! {0} in a row — you are doing great! 🌟', [newStreak])
         });
+        setAdaptiveToastMessage(
+          txt(isRTL, 'آفرین! {0} پاسخ درست پیاپی — عالی پیش می‌ری! 🌟', 'Bravo! {0} correct in a row — keep shining! 🌟', [newStreak])
+        );
+        window.setTimeout(() => setAdaptiveToastMessage(null), 2200);
       }
 
       const resEntry: SinglePlayerCardResult = {
@@ -1480,7 +1490,17 @@ const SinglePlayerScreen: React.FC<Props> = ({
 
         {/* Center Card Content Area */}
         <div className="flex-1 flex flex-col items-center justify-center gap-2 py-1.5">
-          <CardImage card={currentCard} className="mb-1" />
+          {currentCard.id?.startsWith('a0_alpha_') && currentCard.hint ? (
+            <div
+              data-testid="a0-visual-badge"
+              className="w-20 h-20 rounded-3xl bg-[var(--lapis-soft)]/70 border border-[var(--lapis)]/20 flex items-center justify-center text-5xl shadow-xs mb-1 select-none"
+              aria-hidden="true"
+            >
+              {currentCard.hint}
+            </div>
+          ) : (
+            <CardImage card={currentCard} className="mb-1" />
+          )}
           {/* State: Skipped Card Review (User sees correct answer before proceeding to next card) */}
           {skippedCardInfo ? (
             <div className="py-1 flex flex-col items-center justify-center w-full text-center animate-fade-in">
@@ -1625,6 +1645,11 @@ const SinglePlayerScreen: React.FC<Props> = ({
                 >
                   {/* جواب آشکار شده: حالا نشانه‌ها می‌آیند (رنگ فیروزه‌ای کل جمله برداشته شد، چون فیروزه‌ای یعنی «de») */}
                   <TrainingWheelText card={currentCard} uiLanguage={uiLanguage} showWhy />
+                  {currentCard.pronunciation && (
+                    <div className="text-xs font-extrabold text-[var(--turq)] mt-0.5" dir={isRTL ? 'rtl' : 'ltr'}>
+                      {tx(isRTL, `تلفظ ساده: ${currentCard.pronunciation}`, `Pronunciation: ${currentCard.pronunciation}`)}
+                    </div>
+                  )}
                 </div>
               )}
 
@@ -1777,7 +1802,9 @@ const SinglePlayerScreen: React.FC<Props> = ({
                       +{toPersian(evaluation.pointsAwarded, isRTL)} {t.pointsUnit || (tx(isRTL, 'امتیاز', 'PTS'))}
                     </div>
                   )}
-                  {(currentCard?.grammarPoint || currentCard?.note) && (
+                  {(currentCard?.grammarPoint || currentCard?.note) &&
+                    !(evaluation.feedbackMessage || '').includes('نکته:') &&
+                    !(evaluation.feedbackMessage || '').includes('تلفظ ساده:') && (
                     <div className="text-[11px] text-[var(--mute)] mt-1 font-medium leading-relaxed">
                       <span className="font-bold text-[var(--turq)]">{tx(isRTL, 'نکته: ', 'Note: ')}</span>
                       <span>{currentCard.grammarPoint || currentCard.note}</span>
@@ -1869,11 +1896,11 @@ const SinglePlayerScreen: React.FC<Props> = ({
                     key={`opt-${optIdx}-${opt}`}
                     type="button"
                     onClick={() => submitAnswer(opt)}
-                    className="p-2 sm:p-2.5 rounded-xl border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] hover:border-[var(--lapis)] text-xs sm:text-sm font-bold text-[var(--ink)] text-center transition-all cursor-pointer active:scale-98 shadow-xs line-clamp-2"
+                    className="min-h-[44px] p-2.5 rounded-xl border border-[var(--line)] bg-[var(--panel)] hover:bg-[var(--lapis-soft)] hover:border-[var(--lapis)] text-xs sm:text-sm font-bold text-[var(--ink)] flex items-center justify-center gap-1.5 text-center transition-all cursor-pointer active:scale-98 shadow-xs"
                     aria-label={txt(isRTL, 'گزینه {0}: {1}', 'Option {0}: {1}', [optIdx + 1, opt])}
                   >
-                    <span className="opacity-60 text-[10px] ml-1.5">{optIdx + 1}.</span>
-                    <bdi dir="auto">{opt}</bdi>
+                    <span dir="ltr" className="opacity-60 text-[10px] shrink-0">{optIdx + 1}.</span>
+                    <bdi dir="auto" className="line-clamp-2">{opt}</bdi>
                   </button>
                 ))}
               </div>

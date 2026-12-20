@@ -79,10 +79,11 @@ export const LanguagePickerModal: React.FC<LanguagePickerModalProps> = ({
       // Search filter
       if (!q) return true;
       const inPersian = lang.persianName.toLowerCase().includes(q);
+      const inLocalized = langName(lang, isRTL).toLowerCase().includes(q);
       const inName = lang.name.toLowerCase().includes(q);
       const inNative = lang.nativeName.toLowerCase().includes(q);
       const inCode = lang.code.toLowerCase().includes(q);
-      return inPersian || inName || inNative || inCode;
+      return inPersian || inLocalized || inName || inNative || inCode;
     });
   }, [searchQuery, activeRegion]);
 
@@ -124,6 +125,8 @@ export const LanguagePickerModal: React.FC<LanguagePickerModalProps> = ({
       dir={((isRTL ? 'rtl' : 'ltr'))}
     >
       <div 
+        role="dialog"
+        aria-modal="true"
         className="bg-[var(--panel)] border border-[var(--line)] rounded-[24px] w-full max-w-lg max-h-[82dvh] flex flex-col shadow-[var(--shadow)] overflow-hidden text-[var(--ink)]"
         onClick={e => e.stopPropagation()}
       >
@@ -144,6 +147,7 @@ export const LanguagePickerModal: React.FC<LanguagePickerModalProps> = ({
           </div>
           <button 
             type="button"
+            aria-label={tx(isRTL, 'بستن', 'Close')}
             onClick={() => {
               sound.playClick();
               onClose();

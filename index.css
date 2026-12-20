@@ -91,6 +91,11 @@
   --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
 }
 
+/* Senior & Low-Vision Friendly Large Text Mode */
+:root[data-large-text="true"] {
+  font-size: 114%;
+}
+
 /* Prevent Tailwind tracking-* utilities from breaking connected Persian/Arabic letters in RTL */
 [dir="rtl"] *:not([dir="ltr"]):not(.font-mono) {
   letter-spacing: 0 !important;

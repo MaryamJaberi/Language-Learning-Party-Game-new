@@ -557,7 +557,14 @@ export function generateChallengingReflexOptions(
     currentCard.fixedOptions.length > 0 &&
     correct === (currentCard.targetText || '').trim()
   ) {
-    const all = [correct, ...currentCard.fixedOptions.slice(0, 3)];
+    const uniqueDistractors = Array.from(
+      new Set(
+        currentCard.fixedOptions
+          .map(o => (o || '').trim())
+          .filter(o => o && cleanText(o) !== cleanText(correct))
+      )
+    );
+    const all = [correct, ...uniqueDistractors.slice(0, 3)];
     let h = 7;
     for (const ch of String(currentCard.id || correct)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
     for (let i = all.length - 1; i > 0; i--) {

@@ -199,7 +199,7 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
                   onClose();
                   onOpenLeitner();
                 }}
-                className="px-3 py-1.5 bg-amber-500 hover:bg-amber-600 text-white text-xs font-black rounded-xl shrink-0 shadow-xs active:scale-95 transition-transform cursor-pointer"
+                className="min-h-[36px] px-3 py-1.5 bg-[var(--saffron)] hover:brightness-95 text-[var(--on-saffron)] text-xs font-black rounded-xl shrink-0 shadow-xs active:scale-95 transition-transform cursor-pointer"
               >
                 <span>{tx(isRTL, 'ورود', 'Enter')}</span>
               </button>

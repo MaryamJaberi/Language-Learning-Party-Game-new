@@ -11,6 +11,7 @@ import PictureDictionaryScreen from '../screens/PictureDictionaryScreen';
 import SinglePlayerReportScreen from '../screens/SinglePlayerReportScreen';
 import { getA0AlphabetCards } from '../utils/a0AlphabetDeck';
 import PlacementTestModal, { hasCompletedPlacement } from '../components/PlacementTestModal';
+import { toggleLargeTextMode, resetThemePreferences } from '../themeManager';
 
 describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
   beforeEach(() => {
@@ -299,5 +300,29 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     fireEvent.click(screen.getByTestId('placement-zero-btn'));
     expect(onComplete).toHaveBeenCalledWith('Pre-A1', true);
     expect(hasCompletedPlacement('nl')).toBe(true);
+  });
+
+  it('A0 English alphabet covers all 26 letters (A-Z) with Persian phonetics, emoji cues & unique non-duplicate foils', () => {
+    const enAlpha = getA0AlphabetCards('en', 'fa', 26);
+    expect(enAlpha.length).toBe(26);
+    for (const card of enAlpha) {
+      expect(card.pronunciation).toBeTruthy();
+      expect(card.hint).toBeTruthy();
+      expect(card.fixedOptions?.length).toBe(3);
+      const lowerSet = new Set([
+        card.targetText.toLowerCase(),
+        ...(card.fixedOptions || []).map((o) => o.toLowerCase()),
+      ]);
+      expect(lowerSet.size).toBe(4);
+    }
+  });
+
+  it('toggleLargeTextMode switches data-large-text attribute on documentElement for senior readability', () => {
+    resetThemePreferences();
+    expect(document.documentElement.getAttribute('data-large-text')).toBe('false');
+    toggleLargeTextMode();
+    expect(document.documentElement.getAttribute('data-large-text')).toBe('true');
+    toggleLargeTextMode();
+    expect(document.documentElement.getAttribute('data-large-text')).toBe('false');
   });
 });

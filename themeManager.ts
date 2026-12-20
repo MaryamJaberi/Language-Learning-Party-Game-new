@@ -13,6 +13,7 @@ export type AccessibilityTheme =
 export interface ThemePreferences {
   mode: ThemeMode;
   a11yTheme: AccessibilityTheme;
+  largeText?: boolean;
 }
 
 export interface AccessibilityThemeMeta {
@@ -32,6 +33,7 @@ export const THEME_STORAGE_KEY = 'dour_theme_prefs';
 export const DEFAULT_THEME_PREFS: ThemePreferences = {
   mode: 'system',
   a11yTheme: 'default',
+  largeText: false,
 };
 
 export const ACCESSIBILITY_THEMES: AccessibilityThemeMeta[] = [
@@ -143,7 +145,8 @@ export function getThemePreferences(): ThemePreferences {
     const a11yTheme: AccessibilityTheme = VALID_A11Y.includes(parsed?.a11yTheme)
       ? parsed.a11yTheme
       : 'default';
-    return { mode, a11yTheme };
+    const largeText = Boolean(parsed?.largeText);
+    return { mode, a11yTheme, largeText };
   } catch {
     return { ...DEFAULT_THEME_PREFS };
   }
@@ -177,12 +180,14 @@ export function applyThemePreferences(prefs: ThemePreferences): 'light' | 'dark'
     root.setAttribute('data-theme', resolved);
     root.setAttribute('data-theme-mode', prefs.mode);
     root.setAttribute('data-a11y-theme', prefs.a11yTheme);
+    root.setAttribute('data-large-text', prefs.largeText ? 'true' : 'false');
     root.classList.toggle('dark', resolved === 'dark');
     root.style.colorScheme = resolved;
 
     if (document.body) {
       document.body.setAttribute('data-theme', resolved);
       document.body.setAttribute('data-a11y-theme', prefs.a11yTheme);
+      document.body.setAttribute('data-large-text', prefs.largeText ? 'true' : 'false');
     }
 
     const themeColorMeta = document.querySelector('meta[name="theme-color"]');
@@ -201,6 +206,8 @@ export function saveThemePreferences(partial: Partial<ThemePreferences>): ThemeP
       partial.a11yTheme && VALID_A11Y.includes(partial.a11yTheme)
         ? partial.a11yTheme
         : current.a11yTheme,
+    largeText:
+      typeof partial.largeText === 'boolean' ? partial.largeText : Boolean(current.largeText),
   };
   if (typeof window !== 'undefined') {
     try {
@@ -218,6 +225,11 @@ export function toggleLightDarkMode(): ThemePreferences {
   const current = getThemePreferences();
   const resolved = resolveThemeMode(current.mode);
   return saveThemePreferences({ mode: resolved === 'dark' ? 'light' : 'dark' });
+}
+
+export function toggleLargeTextMode(): ThemePreferences {
+  const current = getThemePreferences();
+  return saveThemePreferences({ largeText: !current.largeText });
 }
 
 export function resetThemePreferences(): ThemePreferences {
