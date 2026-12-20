@@ -332,13 +332,16 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                   <span>{tx(isRTL, 'الفبا و آواهای پایه (سطح A0) — لمس کن تا بشنوی', 'Alphabet & Sounds (Level A0) — Tap to listen')}</span>
                 </div>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                  {getA0AlphabetCards(target as any, native as any, 12).map((card) => (
+                  {getA0AlphabetCards(target as any, native as any, 26).map((card) => (
                     <button
                       key={card.id}
                       type="button"
                       onClick={() => sound.speak(card.targetText, target, { force: true, rate: 0.72 })}
                       className="p-3 rounded-2xl bg-[var(--panel)] border border-[var(--turq)]/35 hover:border-[var(--turq)] text-center space-y-1 shadow-xs cursor-pointer active:scale-95 transition-all"
                     >
+                      {card.hint && (
+                        <div className="text-2xl leading-none" aria-hidden="true">{card.hint}</div>
+                      )}
                       <div className="text-lg font-black text-[var(--lapis)]" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'}>
                         {card.targetText}
                       </div>
@@ -346,7 +349,9 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                         {card.translation}
                       </div>
                       {card.pronunciation && (
-                        <div className="text-[10px] font-mono text-[var(--mute)]">/{card.pronunciation}/</div>
+                        <div className="text-[11px] font-extrabold text-[var(--turq)]">
+                          {tx(isRTL, `تلفظ: ${card.pronunciation}`, `/${card.pronunciation}/`)}
+                        </div>
                       )}
                     </button>
                   ))}
