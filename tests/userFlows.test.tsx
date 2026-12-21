@@ -297,9 +297,9 @@ describe('Complete End-to-End User Flow Tests', () => {
     const levelBtn = screen.getByTestId('single-level-A1');
     fireEvent.click(levelBtn);
 
-    // 3. Start Single Player
-    const startSingleBtn = screen.getByRole('button', { name: /شروع تمرین/i });
-    fireEvent.click(startSingleBtn);
+    // 3. Start Single Player (pick the modal's primary CTA button)
+    const startBtns = screen.getAllByRole('button', { name: /شروع تمرین/i });
+    fireEvent.click(startBtns[startBtns.length - 1]);
 
     // 3. We are in SinglePlayerScreen, click pause / stop
     const stopBtn = screen.getByRole('button', { name: /توقف بازی|Pause/i });
@@ -313,6 +313,6 @@ describe('Complete End-to-End User Flow Tests', () => {
     // 5. Must be back on Intro with SinglePlayerSetupModal open, NOT multiplayer SetupScreen
     expect(screen.queryByText('چیدمان دور میز')).not.toBeInTheDocument();
     expect(screen.queryByText(/تعداد بازیکنان/i)).not.toBeInTheDocument();
-    expect(screen.getByRole('button', { name: /شروع تمرین/i })).toBeInTheDocument();
+    expect(screen.getAllByRole('button', { name: /شروع تمرین/i }).length).toBeGreaterThan(0);
   });
 });

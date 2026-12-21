@@ -1797,13 +1797,18 @@ const SinglePlayerScreen: React.FC<Props> = ({
                   <XCircle size={18} className="text-rose-600 shrink-0 mt-0.5" />
                 )}
                 <div className="flex-1 min-w-0">
-                  <div className="font-bold text-sm text-[var(--ink)] leading-snug">{evaluation.feedbackMessage}</div>
+                  <div className="font-bold text-sm text-[var(--ink)] leading-snug">
+                    {evaluation.isCorrect || isRevealed
+                      ? evaluation.feedbackMessage
+                      : tx(isRTL, 'هنوز دقیق نیست! دوباره تلاش کن یا «مشاهده پاسخ» را بزن.', 'Not quite yet! Try again or tap Show Answer.')}
+                  </div>
                   {evaluation.isCorrect && (
                     <div className="text-[11px] text-emerald-700 dark:text-emerald-300 mt-0.5 font-bold">
                       +{toPersian(evaluation.pointsAwarded, isRTL)} {t.pointsUnit || (tx(isRTL, 'امتیاز', 'PTS'))}
                     </div>
                   )}
-                  {(currentCard?.grammarPoint || currentCard?.note) &&
+                  {(evaluation.isCorrect || isRevealed) &&
+                    (currentCard?.grammarPoint || currentCard?.note) &&
                     !(evaluation.feedbackMessage || '').includes('نکته:') &&
                     !(evaluation.feedbackMessage || '').includes('تلفظ ساده:') && (
                     <div className="text-[11px] text-[var(--mute)] mt-1 font-medium leading-relaxed">
@@ -1939,8 +1944,15 @@ const SinglePlayerScreen: React.FC<Props> = ({
               </div>
             )}
 
-            {/* Slim Text Input */}
-            <div className="relative w-full flex items-center">
+            {/* Unified Chat-App-Style Single Composer Bar (Input + Mic + Skip + Send all in one sleek bar) */}
+            <div
+              data-testid="sp-chat-composer"
+              className={`w-full flex items-center gap-1.5 bg-[var(--panel)] rounded-2xl border-2 p-1.5 shadow-sm transition-colors ${
+                isListening || isGeminiRecording
+                  ? 'border-[var(--turq)] ring-2 ring-[var(--turq)]/20'
+                  : 'border-[var(--line)] focus-within:border-[var(--lapis)]'
+              }`}
+            >
               <input
                 ref={textInputRef}
                 type="text"
@@ -1959,70 +1971,60 @@ const SinglePlayerScreen: React.FC<Props> = ({
                 }}
                 placeholder={
                   isTranscribingWithGemini
-                    ? (tx(isRTL, 'در حال تبدیل صدا به کلمه و جمله...', 'Converting voice to text...'))
+                    ? (tx(isRTL, 'در حال تبدیل صدا به متن...', 'Converting voice...'))
                     : (isListening || isGeminiRecording)
-                      ? (tx(isRTL, 'در حال شنیدن... صحبت کنید تا به متن تبدیل شود', 'Listening... Speak to convert to text'))
-                      : (t.enterAnswerPlaceholder || (tx(isRTL, 'پاسخ را تایپ کنید یا با میکروفون بگویید...', 'Type or speak your answer...')))
+                      ? (tx(isRTL, 'در حال شنیدن... صحبت کنید', 'Listening... Speak now'))
+                      : (t.enterAnswerPlaceholder || (tx(isRTL, 'پاسخ را بنویس یا بگو...', 'Type or speak answer...')))
                 }
-                className={`w-full bg-[var(--panel)] text-[var(--ink)] px-3.5 py-2 min-h-[44px] h-11 rounded-xl border text-xs sm:text-sm font-bold focus:outline-none transition-colors shadow-2xs ${
-                  isListening || isGeminiRecording
-                    ? 'border-[var(--turq)] ring-2 ring-[var(--turq)]/20'
-                    : 'border-[var(--line)] focus:border-[var(--lapis)]'
-                }`}
+                className="flex-1 min-w-0 bg-transparent text-[var(--ink)] px-2.5 py-1.5 min-h-[40px] text-xs sm:text-sm font-bold focus:outline-none"
               />
-            </div>
-
-            {/* Ergonomic Action Bar (Check Answer + Optional Mic + Skip) */}
-            <div className={`grid gap-2 ${noMicMode ? 'grid-cols-2' : 'grid-cols-3'}`}>
-              <button
-                type="button"
-                onClick={handleCheckAnswer}
-                disabled={isTranscribingWithGemini}
-                className="btn-primary !min-h-[44px] !h-11 !px-3 !py-1.5 !text-xs !rounded-xl whitespace-nowrap flex items-center justify-center gap-1.5 font-extrabold cursor-pointer disabled:opacity-60"
-                aria-label={t.checkAnswer || (tx(isRTL, 'بررسی پاسخ', 'Check Answer'))}
-              >
-                <Send size={14} className={`shrink-0 ${((isRTL ? 'rotate-180' : ''))}`} />
-                <span className="truncate">{t.checkAnswer || (tx(isRTL, 'بررسی پاسخ', 'Check'))}</span>
-              </button>
 
               {!noMicMode && (
-              <button
-                type="button"
-                data-testid="sp-mic-btn"
-                onClick={toggleListening}
-                disabled={!speechSupported}
-                title={
-                  !speechSupported
-                    ? (tx(isRTL, 'تشخیص صوت در این مرورگر پشتیبانی نمی‌شود (از Chrome یا Edge استفاده کنید)', 'Voice input not supported in this browser (use Chrome or Edge)'))
-                    : undefined
-                }
-                className={`min-h-[44px] h-11 px-3 py-1.5 rounded-xl border flex items-center justify-center gap-1.5 cursor-pointer transition-all active:scale-95 shadow-2xs text-xs font-extrabold ${
-                  !speechSupported
-                    ? 'opacity-40 cursor-not-allowed bg-slate-100 dark:bg-slate-800 border-[var(--line)] text-[var(--mute)]'
-                    : isListening
-                      ? 'bg-[var(--turq)] border-[var(--turq)] text-white animate-pulse'
-                      : 'bg-[var(--lapis-soft)] border-[var(--lapis)]/30 text-[var(--lapis-on-soft)] hover:brightness-95'
-                }`}
-                aria-label={t.touchToSpeakBtn || (tx(isRTL, 'تبدیل صوت به متن (میکروفون)', 'Voice to Text'))}
-              >
-                {isListening ? <MicOff size={15} className="shrink-0" /> : <Mic size={15} className="shrink-0" />}
-                <span className="truncate">
-                  {isListening
-                    ? (tx(isRTL, 'در حال شنیدن...', 'Listening...'))
-                    : (tx(isRTL, 'صحبت', 'Speak'))}
-                </span>
-              </button>
+                <button
+                  type="button"
+                  data-testid="sp-mic-btn"
+                  onClick={toggleListening}
+                  disabled={!speechSupported}
+                  title={
+                    !speechSupported
+                      ? (tx(isRTL, 'تشخیص صوت در این مرورگر پشتیبانی نمی‌شود', 'Voice input not supported'))
+                      : (tx(isRTL, 'صحبت با میکروفون', 'Speak with microphone'))
+                  }
+                  className={`h-10 min-w-[40px] px-2.5 rounded-xl border flex items-center justify-center gap-1 cursor-pointer transition-all active:scale-95 text-xs font-extrabold shrink-0 ${
+                    !speechSupported
+                      ? 'opacity-40 cursor-not-allowed bg-slate-100 dark:bg-slate-800 border-[var(--line)] text-[var(--mute)]'
+                      : isListening
+                        ? 'bg-[var(--turq)] border-[var(--turq)] text-white animate-pulse'
+                        : 'bg-[var(--lapis-soft)] border-[var(--lapis)]/25 text-[var(--lapis-on-soft)] hover:brightness-95'
+                  }`}
+                  aria-label={tx(isRTL, 'صحبت (میکروفون)', 'Speak (Mic)')}
+                >
+                  {isListening ? <MicOff size={16} className="shrink-0" /> : <Mic size={16} className="shrink-0" />}
+                  <span className="hidden sm:inline">{isListening ? tx(isRTL, 'شنیدن...', 'Listening') : tx(isRTL, 'صحبت', 'Speak')}</span>
+                </button>
               )}
 
               <button
                 type="button"
                 onClick={handleSkip}
-                className="btn-ghost !min-h-[44px] !h-11 !px-3 !py-1.5 !text-xs !rounded-xl flex items-center justify-center gap-1.5 cursor-pointer"
-                aria-label={t.skipBtn || (tx(isRTL, 'رد کردن / مشاهده پاسخ', 'Skip / Show Answer'))}
-                title={tx(isRTL, 'رد کردن این کارت و مشاهده پاسخ صحیح', 'Skip card & see correct answer')}
+                className="h-10 min-w-[40px] px-2.5 rounded-xl bg-[var(--bg)] hover:bg-[var(--line)] border border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center gap-1 text-xs font-extrabold cursor-pointer active:scale-95 transition-all shrink-0"
+                aria-label={t.skipBtn || (tx(isRTL, 'رد کردن', 'Skip'))}
+                title={tx(isRTL, 'رد کردن این کارت', 'Skip card')}
               >
-                <SkipForward size={15} className="shrink-0" />
-                <span className="truncate">{t.skipBtn || (tx(isRTL, 'رد کردن', 'Skip'))}</span>
+                <SkipForward size={16} className="shrink-0" />
+                <span className="hidden sm:inline">{t.skipBtn || (tx(isRTL, 'رد کردن', 'Skip'))}</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={handleCheckAnswer}
+                disabled={isTranscribingWithGemini}
+                className="h-10 min-w-[42px] px-3 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] flex items-center justify-center gap-1.5 text-xs font-black cursor-pointer active:scale-95 transition-all shadow-xs disabled:opacity-60 shrink-0"
+                aria-label={t.checkAnswer || (tx(isRTL, 'بررسی پاسخ', 'Check Answer'))}
+                title={t.checkAnswer || (tx(isRTL, 'بررسی پاسخ', 'Check Answer'))}
+              >
+                <Send size={15} className={`shrink-0 ${((isRTL ? 'rotate-180' : ''))}`} />
+                <span className="hidden sm:inline">{t.checkAnswer || (tx(isRTL, 'بررسی پاسخ', 'Check'))}</span>
               </button>
             </div>
           </div>

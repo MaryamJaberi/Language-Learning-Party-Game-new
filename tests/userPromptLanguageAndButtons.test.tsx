@@ -76,13 +76,13 @@ describe('User Feedback: 3 Buttons Side-by-Side, Localized Results, and Online M
     expect(screen.queryByText(/ثبت ضبط/i)).not.toBeInTheDocument();
     expect(screen.queryByText(/ثبت گفتار/i)).not.toBeInTheDocument();
 
-    // Verify they are within a 3-column grid container
-    const parentGrid = checkBtn.parentElement;
-    expect(parentGrid).toBeInTheDocument();
-    expect(parentGrid?.className).toContain('grid-cols-3');
-    expect(parentGrid?.contains(checkBtn)).toBe(true);
-    expect(parentGrid?.contains(skipBtn)).toBe(true);
-    expect(parentGrid?.contains(speakBtn)).toBe(true);
+    // Verify input + 3 buttons live inside one unified chat-style composer bar
+    const parentBar = checkBtn.parentElement;
+    expect(parentBar).toBeInTheDocument();
+    expect(parentBar?.getAttribute('data-testid')).toBe('sp-chat-composer');
+    expect(parentBar?.contains(checkBtn)).toBe(true);
+    expect(parentBar?.contains(skipBtn)).toBe(true);
+    expect(parentBar?.contains(speakBtn)).toBe(true);
 
     // Submit correct answer and verify bottom input + 3 buttons disappear
     const textInput = screen.getByPlaceholderText(/جمله را اینجا تایپ کنید/i);
