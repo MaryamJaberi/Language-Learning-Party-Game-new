@@ -8,6 +8,16 @@ import { initThemeSystem } from './themeManager';
 
 initThemeSystem();
 
+// Ensure PWA updates activate immediately without trapping users on stale cached bundles
+if (typeof window !== 'undefined' && 'serviceWorker' in navigator) {
+  let swReloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (swReloaded) return;
+    swReloaded = true;
+    window.location.reload();
+  });
+}
+
 // Google Maps Platform client-side auth/quota failure detection
 if (typeof window !== 'undefined') {
   (window as any).gm_authFailure = () => {

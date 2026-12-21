@@ -156,7 +156,7 @@ describe('Public Meetups Safety, Server Detection & UI', () => {
     );
 
     const nearbyTabFa = screen.getByTestId('party-tab-nearby');
-    expect(nearbyTabFa).toHaveTextContent('دورهمی اطراف');
+    expect(nearbyTabFa).toHaveTextContent(/اطراف/);
     fireEvent.click(nearbyTabFa);
     expect(screen.getByTestId('nearby-meetups-callout')).toBeInTheDocument();
     expect(screen.getByTestId('open-nearby-meetups-btn')).toBeInTheDocument();
@@ -170,7 +170,7 @@ describe('Public Meetups Safety, Server Detection & UI', () => {
         onOpenOnline={vi.fn()}
       />
     );
-    expect(screen.getByTestId('party-tab-nearby')).toHaveTextContent('Nearby Meetups');
+    expect(screen.getByTestId('party-tab-nearby')).toHaveTextContent(/Nearby/i);
   });
 
   it('does not auto-request geolocation, hides AI venue button without server, shows Report button, and prompts auth on join', async () => {

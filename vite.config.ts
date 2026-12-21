@@ -60,6 +60,9 @@ export default defineConfig(() => {
             ],
           },
           workbox: {
+            skipWaiting: true,
+            clientsClaim: true,
+            cleanupOutdatedCaches: true,
             globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,json}'],
             // بخش‌هایی که بدون اینترنت کار نمی‌کنند (نقشه، پروفایل، مربی هوش مصنوعی، بازی آنلاین، جدول امتیاز)
             // از پیش دانلود نمی‌شوند؛ فقط وقتی کاربر بازشان کند (حجم اینترنت کمتر هنگام نصب)

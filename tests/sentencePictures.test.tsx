@@ -10,6 +10,7 @@ const TEA = [
 ];
 vi.mock('../contentStore', () => ({
   getContentBaseUrl: () => '/',
+  resolveCardImageUrl: (f: string) => `/data/card-images/${f}`,
   fetchContentJSON: async (p: string) => {
     if (p.includes('card-images/manifest')) {
       return {

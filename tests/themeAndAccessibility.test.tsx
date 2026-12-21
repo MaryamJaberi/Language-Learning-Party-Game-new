@@ -25,7 +25,7 @@ describe('Theme & Accessibility Modes (Light/Dark, Dyslexia, ADHD, Colorblindnes
 
   test('1. themeManager persists light/dark/system and updates DOM attributes & dark class', () => {
     initThemeSystem();
-    expect(getThemePreferences()).toEqual({ mode: 'system', a11yTheme: 'default' });
+    expect(getThemePreferences()).toEqual({ mode: 'system', a11yTheme: 'default', largeText: false });
 
     saveThemePreferences({ mode: 'dark' });
     expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
@@ -73,11 +73,11 @@ describe('Theme & Accessibility Modes (Light/Dark, Dyslexia, ADHD, Colorblindnes
     // Reset button restores defaults
     const resetBtn = screen.getByTestId('theme-reset-btn');
     fireEvent.click(resetBtn);
-    expect(getThemePreferences()).toEqual({ mode: 'system', a11yTheme: 'default' });
+    expect(getThemePreferences()).toEqual({ mode: 'system', a11yTheme: 'default', largeText: false });
     expect(document.documentElement.getAttribute('data-a11y-theme')).toBe('default');
   });
 
-  test('3. IntroScreen quick Day/Night toggle switches theme with one click', () => {
+  test('3. IntroScreen quick Display & Accessibility menu switches Light/Dark and modes cleanly', () => {
     saveThemePreferences({ mode: 'light' });
     render(
       <IntroScreen
@@ -94,20 +94,26 @@ describe('Theme & Accessibility Modes (Light/Dark, Dyslexia, ADHD, Colorblindnes
     expect(document.documentElement.getAttribute('data-theme')).toBe('light');
 
     fireEvent.click(toggleBtn);
+    const menu = screen.getByTestId('a11y-theme-menu');
+    expect(menu).toBeInTheDocument();
+
+    const darkBtn = screen.getByRole('button', { name: /حالت شب|Dark/i });
+    fireEvent.click(darkBtn);
     expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
     expect(document.documentElement.classList.contains('dark')).toBe(true);
 
-    fireEvent.click(toggleBtn);
+    const lightBtn = screen.getByRole('button', { name: /حالت روز|Light/i });
+    fireEvent.click(lightBtn);
     expect(document.documentElement.getAttribute('data-theme')).toBe('light');
     expect(document.documentElement.classList.contains('dark')).toBe(false);
   });
 
-  test('4. resetThemePreferences resets both mode and a11yTheme', () => {
-    saveThemePreferences({ mode: 'dark', a11yTheme: 'dyslexia' });
+  test('4. resetThemePreferences resets mode, a11yTheme and largeText', () => {
+    saveThemePreferences({ mode: 'dark', a11yTheme: 'dyslexia', largeText: true });
     expect(document.documentElement.getAttribute('data-a11y-theme')).toBe('dyslexia');
 
     resetThemePreferences();
-    expect(getThemePreferences()).toEqual({ mode: 'system', a11yTheme: 'default' });
+    expect(getThemePreferences()).toEqual({ mode: 'system', a11yTheme: 'default', largeText: false });
     expect(document.documentElement.getAttribute('data-a11y-theme')).toBe('default');
   });
 });

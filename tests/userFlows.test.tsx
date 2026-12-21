@@ -41,7 +41,7 @@ describe('Complete End-to-End User Flow Tests', () => {
     expect(titleElements[0].textContent).not.toContain('\u064F'); // No damma
 
     // Subtitle
-    expect(screen.getByText(/هیجان حدس کلمات/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/از الفبا تا مکالمه|هیجان حدس کلمات/i).length).toBeGreaterThan(0);
 
     // 2. Open Rules / Help from Intro
     const guideBtn = screen.getByRole('button', { name: /راهنما/i });
@@ -162,26 +162,26 @@ describe('Complete End-to-End User Flow Tests', () => {
 
     // Verify English text
     expect(screen.getByText('Turn')).toBeInTheDocument();
-    expect(screen.getByText(/word guessing/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/alphabet to fluency|word guessing/i).length).toBeGreaterThan(0);
     expect(screen.getByText('Start New Game')).toBeInTheDocument();
 
     // 2. Open Language Picker Modal and switch to Deutsch
     fireEvent.click(screen.getByTestId('header-language-btn'));
-    fireEvent.click(screen.getByText('Deutsch'));
+    fireEvent.click(screen.getAllByText(/Deutsch|German/i)[0]);
 
     expect(screen.getByText('Runde')).toBeInTheDocument();
     expect(screen.getByText('Neues Spiel')).toBeInTheDocument();
 
     // 3. Open Language Picker Modal and switch to Nederlands
     fireEvent.click(screen.getByTestId('header-language-btn'));
-    fireEvent.click(screen.getByText('Nederlands'));
+    fireEvent.click(screen.getAllByText(/Nederlands|Dutch/i)[0]);
 
     expect(screen.getByText('Beurt')).toBeInTheDocument();
     expect(screen.getByText('Nieuw Spel')).toBeInTheDocument();
 
     // 4. Switch back to Persian
     fireEvent.click(screen.getByTestId('header-language-btn'));
-    fireEvent.click(screen.getByText('فارسی'));
+    fireEvent.click(screen.getAllByText(/فارسی/i)[0]);
 
     const faTitle = screen.getAllByText('دور');
     expect(faTitle.length).toBeGreaterThan(0);

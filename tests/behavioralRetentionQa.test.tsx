@@ -223,9 +223,9 @@ describe('Phase 4 QA: Behavioral Retention, Quick-Start, Post-Round Review & Edg
       />
     );
 
-    // Map is NOT in top header anymore, it lives in the Party section!
+    // Map is NOT in top header or on IntroScreen anymore — it lives inside Party SetupScreen!
     expect(container.querySelector('#header-meetup-map-btn')).toBeNull();
-    expect(screen.getByTestId('party-meetup-map-btn')).toBeInTheDocument();
+    expect(container.querySelector('#intro-party-btn')).not.toBeNull();
     expect(screen.getByTestId('intro-daily-quests')).toBeInTheDocument();
     expect(screen.getByTestId('intro-notif-toggle-btn')).toBeInTheDocument();
 

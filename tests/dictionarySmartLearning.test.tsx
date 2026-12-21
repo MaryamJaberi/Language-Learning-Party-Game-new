@@ -60,9 +60,9 @@ describe('Picture Dictionary smart learning, dedup, alternating TTS & Leitner', 
     expect(screen.queryByTestId('dict-card-modal')).toBeNull();
     expect(speakSpy).toHaveBeenCalledTimes(4);
     expect(speakSpy.mock.calls[0][2]?.rate).toBe(1.0);
-    expect(speakSpy.mock.calls[1][2]?.rate).toBe(0.68);
+    expect(speakSpy.mock.calls[1][2]?.rate).toBe(0.55);
     expect(speakSpy.mock.calls[2][2]?.rate).toBe(1.0);
-    expect(speakSpy.mock.calls[3][2]?.rate).toBe(0.68);
+    expect(speakSpy.mock.calls[3][2]?.rate).toBe(0.55);
   });
 
   test('4. Marking a word New exposes +Leitner and enrolls it into Leitner Box 1', () => {
