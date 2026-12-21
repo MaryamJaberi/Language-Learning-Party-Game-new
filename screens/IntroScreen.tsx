@@ -621,16 +621,18 @@ const IntroScreen: React.FC<Props> = ({
                   <div className="flex items-center gap-1.5 flex-wrap">
                     <button
                       type="button"
+                      data-testid="intro-lang-level-btn"
                       onClick={() => {
                         sound.playClick();
                         onOpenSinglePlayer();
                       }}
-                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] text-[11px] font-black text-[var(--ink)] cursor-pointer transition-all"
+                      className="inline-flex items-center gap-1.5 min-h-[38px] px-3 py-1.5 rounded-full bg-[var(--lapis-soft)]/60 hover:bg-[var(--lapis-soft)] border border-[var(--lapis)]/40 text-xs font-black text-[var(--ink)] cursor-pointer active:scale-95 transition-all shadow-2xs"
                       title={tx(isRTL, 'تغییر زبان یا سطح تمرین', 'Change practice language or level')}
                     >
                       <FlagIcon language={targetCode as Language} size={15} />
                       <span>{targetLangLabel}</span>
                       <span className="text-[var(--lapis-on-soft)]">• <bdi dir="ltr">{activeCefrInfo.code}</bdi></span>
+                      <ChevronDown size={14} className="text-[var(--lapis)] shrink-0" />
                     </button>
 
                     {onOpenPlacementTest && (
@@ -655,19 +657,6 @@ const IntroScreen: React.FC<Props> = ({
                       <span>🔥</span>
                       <span>{tx(isRTL, `${retProfile.dailyStreak}`, `${retProfile.dailyStreak}`)}</span>
                     </span>
-                    <button
-                      type="button"
-                      data-testid="intro-notif-toggle-btn"
-                      onClick={handleToggleNotifications}
-                      title={tx(isRTL, 'نوتیف کلمهٔ روز', 'Daily word tips')}
-                      className={`w-8 h-8 rounded-full border flex items-center justify-center cursor-pointer active:scale-95 transition-all ${
-                        notifOn
-                          ? 'bg-[var(--lapis)] border-[var(--lapis)] text-white'
-                          : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)]'
-                      }`}
-                    >
-                      {notifOn ? <Bell size={14} /> : <BellOff size={14} />}
-                    </button>
                   </div>
                 </div>
 
