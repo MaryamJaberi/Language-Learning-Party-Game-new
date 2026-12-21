@@ -620,14 +620,16 @@ const IntroScreen: React.FC<Props> = ({
                 <div className="flex items-center justify-between gap-1.5 flex-wrap">
                   <div className="flex items-center gap-1.5 flex-wrap">
                     <button
+                      id="intro-single-player-btn"
                       type="button"
                       data-testid="intro-lang-level-btn"
+                      aria-label={t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
                       onClick={() => {
                         sound.playClick();
                         onOpenSinglePlayer();
                       }}
                       className="inline-flex items-center gap-1.5 min-h-[38px] px-3 py-1.5 rounded-full bg-[var(--lapis-soft)]/60 hover:bg-[var(--lapis-soft)] border border-[var(--lapis)]/40 text-xs font-black text-[var(--ink)] cursor-pointer active:scale-95 transition-all shadow-2xs"
-                      title={tx(isRTL, 'تغییر زبان یا سطح تمرین', 'Change practice language or level')}
+                      title={tx(isRTL, 'تغییر زبان، سطح و تنظیمات تمرین', 'Change language, level & practice settings')}
                     >
                       <FlagIcon language={targetCode as Language} size={15} />
                       <span>{targetLangLabel}</span>
@@ -677,36 +679,22 @@ const IntroScreen: React.FC<Props> = ({
                   </button>
                 )}
 
-                {/* 3 Compact Secondary Solo Tools in One Clean Row */}
-                <div className={`grid gap-1.5 ${onOpenDictionary && onOpenBlitz ? 'grid-cols-3' : 'grid-cols-2'}`}>
-                  {onOpenBlitz && (
+                {/* 2 Clean, Distinct Secondary Solo Tools: Leitner Review + Picture Dictionary (Zero duplication) */}
+                <div className="grid grid-cols-2 gap-2">
+                  {onOpenLeitner && (
                     <button
                       type="button"
-                      data-testid="intro-blitz-btn"
+                      data-testid="intro-leitner-btn"
                       onClick={() => {
-                        sound.playStartGame();
-                        onOpenBlitz();
+                        sound.playClick();
+                        onOpenLeitner();
                       }}
-                      className="min-h-[42px] px-2 py-2 rounded-xl bg-[var(--saffron-soft)] hover:brightness-95 border border-[var(--saffron)]/40 text-[var(--ink)] text-[11px] font-black flex items-center justify-center gap-1 active:scale-95 transition-all cursor-pointer"
+                      className="min-h-[44px] px-3 py-2 rounded-xl bg-[var(--saffron-soft)]/80 hover:bg-[var(--saffron-soft)] border border-[var(--saffron)]/45 text-[var(--ink)] text-xs font-black flex items-center justify-center gap-1.5 active:scale-95 transition-all cursor-pointer"
                     >
-                      <Zap size={13} className="text-amber-600 dark:text-amber-400 shrink-0" />
-                      <span className="truncate">{tx(isRTL, '۶۰ ثانیه‌ای', '60s Blitz')}</span>
+                      <Box size={15} className="text-amber-600 dark:text-amber-400 shrink-0" />
+                      <span className="truncate">{tx(isRTL, 'مرور و لایتنر', 'Leitner Review')}</span>
                     </button>
                   )}
-
-                  <button
-                    id="intro-single-player-btn"
-                    type="button"
-                    aria-label={t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
-                    onClick={() => {
-                      sound.playClick();
-                      onOpenSinglePlayer();
-                    }}
-                    className="min-h-[42px] px-2 py-2 rounded-xl bg-[var(--bg)] hover:bg-[var(--turq-soft)]/50 border border-[var(--line)] hover:border-[var(--turq)]/50 text-[var(--ink)] text-[11px] font-black flex items-center justify-center gap-1 active:scale-95 transition-all cursor-pointer"
-                  >
-                    <GraduationCap size={14} className="text-[var(--turq)] shrink-0" />
-                    <span className="truncate">{tx(isRTL, 'تنظیمات و مرور', 'Custom & Review')}</span>
-                  </button>
 
                   {onOpenDictionary && (
                     <button
@@ -716,10 +704,10 @@ const IntroScreen: React.FC<Props> = ({
                         sound.playClick();
                         onOpenDictionary();
                       }}
-                      className="min-h-[42px] px-2 py-2 rounded-xl bg-[var(--bg)] hover:bg-[var(--lapis-soft)]/60 border border-[var(--line)] hover:border-[var(--lapis)]/50 text-[var(--ink)] text-[11px] font-black flex items-center justify-center gap-1 active:scale-95 transition-all cursor-pointer"
+                      className="min-h-[44px] px-3 py-2 rounded-xl bg-[var(--bg)] hover:bg-[var(--lapis-soft)]/60 border border-[var(--line)] hover:border-[var(--lapis)]/50 text-[var(--ink)] text-xs font-black flex items-center justify-center gap-1.5 active:scale-95 transition-all cursor-pointer"
                     >
-                      <BookOpenText size={14} className="text-[var(--lapis)] shrink-0" />
-                      <span className="truncate">{tx(isRTL, 'دیکشنری تصویری', 'Dictionary')}</span>
+                      <BookOpenText size={15} className="text-[var(--lapis)] shrink-0" />
+                      <span className="truncate">{tx(isRTL, 'دیکشنری تصویری', 'Picture Dictionary')}</span>
                     </button>
                   )}
                 </div>
