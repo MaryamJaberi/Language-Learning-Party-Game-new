@@ -227,7 +227,7 @@ describe('Phase 4 QA: Behavioral Retention, Quick-Start, Post-Round Review & Edg
     expect(container.querySelector('#header-meetup-map-btn')).toBeNull();
     expect(container.querySelector('#intro-party-btn')).not.toBeNull();
     expect(screen.getByTestId('intro-daily-quests')).toBeInTheDocument();
-    expect(screen.getByTestId('intro-notif-toggle-btn')).toBeInTheDocument();
+    expect(screen.getByTestId('intro-lang-level-btn')).toBeInTheDocument();
 
     fireEvent.click(screen.getByTestId('intro-blitz-btn'));
     expect(onOpenBlitz).toHaveBeenCalledTimes(1);
