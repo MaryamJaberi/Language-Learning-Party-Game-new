@@ -62,7 +62,8 @@ import {
   ChevronUp,
   Edit2,
   HardDrive,
-  Palette
+  Palette,
+  Share2
 } from 'lucide-react';
 import { tx, txt, langName } from '../i18n/runtime';
 
@@ -112,6 +113,7 @@ export const UserProfileModal: React.FC<Props> = ({
   const [deleteConfirmOpen, setDeleteConfirmOpen] = useState(false);
   const [deleteSuccessMsg, setDeleteSuccessMsg] = useState<string | null>(null);
   const [exportMsg, setExportMsg] = useState<string | null>(null);
+  const [inviteToast, setInviteToast] = useState<string | null>(null);
   const [isResetConfirmOpen, setIsResetConfirmOpen] = useState(false);
   const [resetSuccessMessage, setResetSuccessMessage] = useState<string | null>(null);
 
@@ -515,6 +517,50 @@ export const UserProfileModal: React.FC<Props> = ({
 
           {/* Cloud Auth Bar & Haptics Control */}
           <div className="mt-2.5 pt-2.5 border-t border-[var(--line)] text-xs space-y-2">
+            {/* 1-Tap Invite Friends & Family (Moved cleanly into Profile) */}
+            <div>
+              <button
+                type="button"
+                data-testid="profile-invite-friends-btn"
+                onClick={async () => {
+                  sound.playClick();
+                  const shareUrl = 'https://maryamjaberi.github.io/Language-Learning-Party-Game/';
+                  const shareText = tx(
+                    isRTL,
+                    `من با اپ رایگان «دور» خیلی راحت و شاد دارم زبان یاد می‌گیرم (از الفبا تا مکالمه با تلفظ فارسی و بازی)! تو هم بیا با هم تمرین کنیم 🌟\n${shareUrl}`,
+                    `I'm learning languages playfully with DOŪR (alphabet to conversation, slow audio & games)! Come practice with me 🌟\n${shareUrl}`
+                  );
+                  try {
+                    if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+                      await navigator.share({
+                        title: tx(isRTL, 'دور: بازی یادگیری زبان', 'DOŪR: Language Learning Game'),
+                        text: shareText,
+                        url: shareUrl,
+                      });
+                      return;
+                    }
+                  } catch {}
+                  try {
+                    if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
+                      await navigator.clipboard.writeText(shareText);
+                    }
+                  } catch {}
+                  setInviteToast(
+                    tx(isRTL, 'لینک دعوت کپی شد ✓ — بفرست در واتساپ یا تلگرام برای خانواده و دوستان!', 'Invite link copied ✓ — Share on WhatsApp or Telegram!')
+                  );
+                  window.setTimeout(() => setInviteToast(null), 3500);
+                }}
+                className="w-full min-h-[40px] px-3 py-2 rounded-xl bg-[var(--turq-soft)]/60 hover:bg-[var(--turq-soft)] border border-[var(--turq)]/35 text-xs font-black text-[var(--ink)] flex items-center justify-center gap-2 transition-all active:scale-[0.98] cursor-pointer"
+              >
+                <Share2 size={14} className="text-[var(--turq)] shrink-0" />
+                <span>{tx(isRTL, 'دعوت از دوستان و خانواده (واتساپ / تلگرام)', 'Invite Friends & Family')}</span>
+              </button>
+              {inviteToast && (
+                <p role="status" className="text-[11px] font-bold text-[var(--turq)] text-center mt-1 animate-fade-in">
+                  {inviteToast}
+                </p>
+              )}
+            </div>
             {currentUser ? (
               <div className="flex items-center justify-between gap-2 flex-wrap">
                 <div className="flex items-center gap-2">
