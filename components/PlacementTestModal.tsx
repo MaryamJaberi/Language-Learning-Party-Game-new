@@ -6,6 +6,7 @@ import { loadDecksIfNeeded } from '../phraseBank';
 import { getA0AlphabetCards } from '../utils/a0AlphabetDeck';
 import { sound } from '../soundManager';
 import { FlagIcon } from './FlagIcon';
+import { CuteLevelCompassIcon, CuteRocketIcon } from './CuteIcons';
 import { tx, txt, langName } from '../i18n/runtime';
 import { isRtlLang } from '../ui';
 import {
@@ -191,7 +192,10 @@ interface Props {
   onClose: () => void;
   onComplete: (recommendedLevel: CEFRLevel, startPracticeNow: boolean) => void;
   onSkipToPractice?: () => void;
+  onChangeTargetLanguage?: (lang: Language) => void;
 }
+
+const POPULAR_PLACEMENT_LANGS: Language[] = ['en', 'nl', 'de', 'fr', 'es', 'it', 'tr', 'ar', 'ru', 'ja', 'ko', 'zh'];
 
 export const PlacementTestModal: React.FC<Props> = ({
   isOpen,
@@ -202,6 +206,7 @@ export const PlacementTestModal: React.FC<Props> = ({
   onClose,
   onComplete,
   onSkipToPractice,
+  onChangeTargetLanguage,
 }) => {
   const isRTL = isRtlLang(uiLanguage);
   const [phase, setPhase] = useState<'intro' | 'loading' | 'quiz' | 'result'>('intro');
@@ -444,9 +449,47 @@ export const PlacementTestModal: React.FC<Props> = ({
         <div className="p-4 overflow-y-auto space-y-4">
           {phase === 'intro' && (
             <div className="space-y-4 text-center py-1">
-              <div className="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-[var(--lapis-soft)] to-[var(--turq-soft)] border border-[var(--line)] flex items-center justify-center text-[var(--lapis)]">
-                <Award size={28} />
+              <div className="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-[var(--lapis-soft)] to-[var(--turq-soft)] border border-[var(--line)] flex items-center justify-center shadow-xs">
+                <CuteLevelCompassIcon size={38} />
               </div>
+
+              {/* Quick Language Switcher right inside Placement Intro so first-time users can pick ANY language */}
+              {onChangeTargetLanguage && (
+                <div className="space-y-1.5 text-start">
+                  <div className="text-[11px] font-black text-[var(--mute)] px-0.5">
+                    {tx(isRTL, 'کدام زبان را می‌خواهی یاد بگیری؟', 'Which language do you want to learn?')}
+                  </div>
+                  <div
+                    data-testid="placement-lang-strip"
+                    className="flex items-center gap-1.5 overflow-x-auto scrollbar-none pb-1"
+                  >
+                    {POPULAR_PLACEMENT_LANGS.filter((code) => code !== nativeLanguage).map((code) => {
+                      const info = SUPPORTED_LANGUAGES.find((l) => l.code === code);
+                      if (!info) return null;
+                      const active = String(targetLanguage).split('-')[0] === code;
+                      return (
+                        <button
+                          key={code}
+                          type="button"
+                          onClick={() => {
+                            sound.playToggle();
+                            onChangeTargetLanguage(code);
+                          }}
+                          className={`shrink-0 min-h-[36px] px-2.5 py-1 rounded-xl border-2 text-xs font-black flex items-center gap-1.5 cursor-pointer active:scale-95 transition-all ${
+                            active
+                              ? 'bg-[var(--lapis-soft)] border-[var(--lapis)] text-[var(--ink)] shadow-2xs'
+                              : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)] hover:border-[var(--lapis)]/40 hover:text-[var(--ink)]'
+                          }`}
+                        >
+                          <FlagIcon language={code} size={15} />
+                          <span>{langName(info, isRTL).split(' ')[0]}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
               <div className="space-y-1.5">
                 <h3 className="text-base font-black text-[var(--ink)]">
                   {txt(
@@ -470,9 +513,9 @@ export const PlacementTestModal: React.FC<Props> = ({
                   type="button"
                   data-testid="placement-start-btn"
                   onClick={handleBeginTest}
-                  className="w-full min-h-[46px] px-4 py-2.5 rounded-2xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm font-black flex items-center justify-center gap-2 shadow-md cursor-pointer active:scale-98 transition-all"
+                  className="w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm font-black flex items-center justify-center gap-2 shadow-md border-b-[3px] border-blue-900/35 active:border-b active:translate-y-[1px] cursor-pointer transition-all"
                 >
-                  <Sparkles size={16} />
+                  <CuteRocketIcon size={20} />
                   <span>{tx(isRTL, 'شروع تعیین سطح (۸ سؤال)', 'Start 8-Question Test')}</span>
                 </button>
 
