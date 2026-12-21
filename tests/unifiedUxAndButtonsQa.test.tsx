@@ -10,7 +10,7 @@ import DuelScreen from '../screens/DuelScreen';
 import PictureDictionaryScreen from '../screens/PictureDictionaryScreen';
 import SinglePlayerReportScreen from '../screens/SinglePlayerReportScreen';
 import { getA0AlphabetCards } from '../utils/a0AlphabetDeck';
-import PlacementTestModal, { hasCompletedPlacement } from '../components/PlacementTestModal';
+import PlacementTestModal, { hasCompletedPlacement, computeCalibratedPlacementLevel } from '../components/PlacementTestModal';
 import { toggleLargeTextMode, resetThemePreferences } from '../themeManager';
 import { sound } from '../soundManager';
 
@@ -386,5 +386,43 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     const c1Text = c1Container.textContent || '';
     expect(c1Text.length).toBeGreaterThan(20);
     expect(c1Text).not.toBe(b1Text);
+  });
+
+  it('computeCalibratedPlacementLevel never inflates beginner or lucky-guess scores', () => {
+    // 0 or 1 lucky guess out of 8 -> Pre-A1
+    expect(computeCalibratedPlacementLevel([
+      { level: 'A1', mode: 'reading_choice', isCorrect: true },
+      { level: 'A2', mode: 'reading_choice', isCorrect: false },
+      { level: 'A1', mode: 'listening_choice', isCorrect: false },
+      { level: 'Pre-A1', mode: 'reading_choice', isCorrect: false },
+      { level: 'Pre-A1', mode: 'reading_choice', isCorrect: false },
+      { level: 'Pre-A1', mode: 'listening_choice', isCorrect: false },
+      { level: 'Pre-A1', mode: 'reading_choice', isCorrect: false },
+      { level: 'Pre-A1', mode: 'reading_choice', isCorrect: false },
+    ])).toBe('Pre-A1');
+
+    // Passing A1 & A2 but failing B1 -> stays at A2 (never promoted to B1!)
+    expect(computeCalibratedPlacementLevel([
+      { level: 'A1', mode: 'reading_choice', isCorrect: true },
+      { level: 'A2', mode: 'reading_choice', isCorrect: true },
+      { level: 'B1', mode: 'listening_choice', isCorrect: false },
+      { level: 'A2', mode: 'reading_choice', isCorrect: true },
+      { level: 'B1', mode: 'cloze_typing', isCorrect: false },
+      { level: 'A2', mode: 'listening_choice', isCorrect: true },
+      { level: 'B1', mode: 'reading_choice', isCorrect: false },
+      { level: 'A2', mode: 'cloze_typing', isCorrect: true },
+    ])).toBe('A2');
+
+    // Passing up through C1 with >= 75% accuracy -> C1
+    expect(computeCalibratedPlacementLevel([
+      { level: 'A1', mode: 'reading_choice', isCorrect: true },
+      { level: 'A2', mode: 'reading_choice', isCorrect: true },
+      { level: 'B1', mode: 'listening_choice', isCorrect: true },
+      { level: 'B1', mode: 'reading_choice', isCorrect: true },
+      { level: 'B2', mode: 'cloze_typing', isCorrect: true },
+      { level: 'C1', mode: 'listening_choice', isCorrect: true },
+      { level: 'C1', mode: 'reading_choice', isCorrect: false },
+      { level: 'C1', mode: 'cloze_typing', isCorrect: true },
+    ])).toBe('C1');
   });
 });
