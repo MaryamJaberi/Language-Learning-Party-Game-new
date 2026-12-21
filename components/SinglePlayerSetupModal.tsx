@@ -144,67 +144,8 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
           </button>
         </div>
 
-        {/* Content */}
+        {/* Content: Pure Solo Practice Settings (Mistakes & Leitner live on the Home Solo Card) */}
         <div className="flex-1 overflow-y-auto p-3.5 space-y-3 text-[var(--ink)]">
-
-          {/* Quick Practice Mistakes Banner */}
-          {unmasteredCount > 0 && onPracticeMistakes && (
-            <div className="p-2.5 bg-gradient-to-r from-rose-500/10 via-amber-500/10 to-rose-500/10 border border-rose-500/30 rounded-2xl space-y-1.5">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-black text-rose-600 flex items-center gap-1.5">
-                  <RotateCcw size={14} />
-                  <span>{txt(isRTL, 'بانک اشتباهات: {0} کارت', 'Mistakes Bank: {0} cards', [unmasteredCount])}</span>
-                </span>
-                <span className="text-[10px] bg-rose-500/20 text-rose-600 px-2 py-0.5 rounded-full font-bold">
-                  {tx(isRTL, 'نیاز به دوره', 'Review')}
-                </span>
-              </div>
-              <p className="text-[10.5px] text-[var(--mute)] leading-relaxed">
-                {tx(isRTL, 'کارت‌هایی که قبلاً اشتباه پاسخ داده‌اید، به همراه سؤالات مشابه آماده دوره هستند.', 'Cards you missed are ready with parallel grammar variants.')}
-              </p>
-              <button
-                type="button"
-                onClick={() => {
-                  sound.playStartGame();
-                  onPracticeMistakes();
-                }}
-                className="w-full py-2 bg-rose-600 hover:bg-rose-700 text-white text-xs font-black rounded-xl shadow-xs flex items-center justify-center gap-1.5 cursor-pointer active:scale-98 transition-transform"
-              >
-                <Sparkles size={14} />
-                <span>{tx(isRTL, 'دوره این اشتباهات + سؤالات مشابه', 'Practice Mistakes & Variants')}</span>
-              </button>
-            </div>
-          )}
-
-          {/* Quick Leitner Box Spaced Repetition Card */}
-          {onOpenLeitner && (
-            <div className="p-2.5 bg-amber-500/10 border border-amber-500/30 rounded-2xl flex items-center justify-between gap-2">
-              <div className="flex items-center gap-2 min-w-0">
-                <div className="w-8 h-8 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-xs">
-                  <Box size={16} />
-                </div>
-                <div className="min-w-0">
-                  <span className="text-xs font-black text-amber-700 dark:text-amber-400 block truncate">
-                    {tx(isRTL, 'جعبه لایتنر ۵ خانه (مرور روزانه)', '5-Box Leitner Daily Review')}
-                  </span>
-                  <span className="text-[10px] text-[var(--mute)] block truncate">
-                    {tx(isRTL, 'جلوگیری از فراموشی با فواصل زمانی', 'Spaced repetition practice')}
-                  </span>
-                </div>
-              </div>
-              <button
-                type="button"
-                onClick={() => {
-                  sound.playStartGame();
-                  onClose();
-                  onOpenLeitner();
-                }}
-                className="min-h-[36px] px-3 py-1.5 bg-[var(--saffron)] hover:brightness-95 text-[var(--on-saffron)] text-xs font-black rounded-xl shrink-0 shadow-xs active:scale-95 transition-transform cursor-pointer"
-              >
-                <span>{tx(isRTL, 'ورود', 'Enter')}</span>
-              </button>
-            </div>
-          )}
           
           {/* 1. Streamlined Clean Language Selection Pair */}
           <div className="space-y-2 p-2.5 bg-[var(--bg)] border border-[var(--line)] rounded-2xl">

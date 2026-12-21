@@ -206,8 +206,8 @@ describe('Phase 4 QA: Behavioral Retention, Quick-Start, Post-Round Review & Edg
     delete (window as any).AndroidNotificationBridge;
   });
 
-  test('7. IntroScreen prioritizes Solo + 60s Blitz + Daily Quests and moves Meetup Map out of header into Party section', () => {
-    const onOpenBlitz = vi.fn();
+  test('7. IntroScreen prioritizes unified Solo card with Leitner Review & Daily Quests and keeps Meetup Map in Party', () => {
+    const onOpenLeitner = vi.fn();
     const { container } = render(
       <IntroScreen
         language="fa"
@@ -216,7 +216,7 @@ describe('Phase 4 QA: Behavioral Retention, Quick-Start, Post-Round Review & Edg
         onLanguageChange={vi.fn()}
         onNext={vi.fn()}
         onQuickStart={vi.fn()}
-        onOpenBlitz={onOpenBlitz}
+        onOpenLeitner={onOpenLeitner}
         onOpenSinglePlayer={vi.fn()}
         onOpenOnline={vi.fn()}
         onOpenHistory={vi.fn()}
@@ -229,7 +229,7 @@ describe('Phase 4 QA: Behavioral Retention, Quick-Start, Post-Round Review & Edg
     expect(screen.getByTestId('intro-daily-quests')).toBeInTheDocument();
     expect(screen.getByTestId('intro-lang-level-btn')).toBeInTheDocument();
 
-    fireEvent.click(screen.getByTestId('intro-blitz-btn'));
-    expect(onOpenBlitz).toHaveBeenCalledTimes(1);
+    fireEvent.click(screen.getByTestId('intro-leitner-btn'));
+    expect(onOpenLeitner).toHaveBeenCalledTimes(1);
   });
 });
