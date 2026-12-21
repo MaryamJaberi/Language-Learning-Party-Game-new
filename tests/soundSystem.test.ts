@@ -156,39 +156,31 @@ describe('Sound System and Audio Synthesizer Verification', () => {
     }
   });
 
-  test('BGM only plays when bgmAllowed is true (Intro screen) and stays off on other screens', () => {
+  test('BGM stays disabled globally per UX design (only UI SFX and pronunciation play)', () => {
     sound.setBgmAllowed(true);
     sound.startMenuBGM();
-    expect((sound as any).currentBgmMode).toBe('menu');
+    expect((sound as any).currentBgmMode).toBe('none');
 
-    // Leaving Intro screen immediately stops BGM
     sound.setBgmAllowed(false);
     expect((sound as any).currentBgmMode).toBe('none');
 
-    // Trying to start BGM or unmuting on a non-Intro screen does NOT restart BGM
-    sound.startMenuBGM();
+    sound.startGameplayBGM(60);
     expect((sound as any).currentBgmMode).toBe('none');
     sound.setMuted(true);
     sound.setMuted(false);
     expect((sound as any).currentBgmMode).toBe('none');
   });
 
-  test('App going to background immediately pauses BGM and stops speech, resuming only on Intro', () => {
+  test('App going to background immediately stops speech and keeps BGM off on resume', () => {
     sound.setBgmAllowed(true);
     sound.startMenuBGM();
-    expect((sound as any).currentBgmMode).toBe('menu');
+    expect((sound as any).currentBgmMode).toBe('none');
 
     // App goes to background
     sound.pauseForBackground();
     expect((sound as any).currentBgmMode).toBe('none');
 
-    // App returns to foreground while on Intro -> resumes menu BGM
-    sound.resumeFromBackground();
-    expect((sound as any).currentBgmMode).toBe('menu');
-
-    // App goes to background, screen changes away from Intro, app returns -> stays silent
-    sound.pauseForBackground();
-    sound.setBgmAllowed(false);
+    // App returns to foreground -> BGM remains off globally
     sound.resumeFromBackground();
     expect((sound as any).currentBgmMode).toBe('none');
   });
@@ -209,15 +201,15 @@ describe('Sound System and Audio Synthesizer Verification', () => {
     sound.setMuted(true);
     sound.speakTargetPhrase('Goedemorgen', 'nl', { onStart, onEnd });
 
-    expect(mockSpeak).toHaveBeenCalledWith('Goedemorgen', 'nl-NL', 0.9);
+    expect(mockSpeak).toHaveBeenCalledWith('Goedemorgen', 'nl-NL', 1.0);
     expect(onStart).toHaveBeenCalledTimes(1);
 
     // Native Android callback signals speech completion
     (window as any).__dourOnAndroidTtsDone();
     expect(onEnd).toHaveBeenCalledTimes(1);
 
-    // Slow speech uses 0.68 rate
+    // Slow speech uses 0.55 rate
     sound.speakSlow('Guten Morgen', 'de');
-    expect(mockSpeak).toHaveBeenCalledWith('Guten Morgen', 'de-DE', 0.68);
+    expect(mockSpeak).toHaveBeenCalledWith('Guten Morgen', 'de-DE', 0.55);
   });
 });

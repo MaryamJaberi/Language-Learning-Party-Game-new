@@ -50,8 +50,8 @@ describe('Comprehensive Usability, Quality, and End-to-End Audit', () => {
     expect(englishOption).toBeDefined();
     fireEvent.click(englishOption!);
 
-    // Verify English is now the active tag
-    expect(screen.getByTestId('target-lang-tag')).toHaveTextContent(/English/i);
+    // Verify English is now the active tag (localized to فارسی in fa UI)
+    expect(screen.getByTestId('target-lang-tag')).toHaveTextContent(/انگلیسی|English/i);
 
     // Verify "تایید و بستن" button does NOT exist
     expect(screen.queryByText(/تایید و بستن/i)).not.toBeInTheDocument();

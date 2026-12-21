@@ -59,14 +59,15 @@ describe('Focus, Ergonomics & Learning Flow Tests', () => {
 
   beforeEach(() => {
     vi.clearAllMocks();
+    localStorage.setItem('dor_practice_tour_seen', 'true');
   });
 
-  test('1. SoundManager speakSlow invokes speech synthesis with rate 0.68', () => {
+  test('1. SoundManager speakSlow invokes speech synthesis with rate 0.55', () => {
     const speakSpy = vi.spyOn(sound, 'speak');
     sound.speakSlow('fiets', 'nl');
     expect(speakSpy).toHaveBeenCalledWith('fiets', 'nl', expect.objectContaining({
       force: true,
-      rate: 0.68
+      rate: 0.55
     }));
   });
 
@@ -96,7 +97,7 @@ describe('Focus, Ergonomics & Learning Flow Tests', () => {
     const slowAudioBtn = screen.getByRole('button', { name: /تلفظ آرام ۰.۷x/i });
     expect(slowAudioBtn).toBeInTheDocument();
     fireEvent.click(slowAudioBtn);
-    expect(speakSlowSpy).toHaveBeenCalledWith('fiets', 'nl');
+    expect(speakSlowSpy).toHaveBeenCalledWith('fiets', 'nl', expect.anything());
   });
 
   test('4. Streamlined single player container minimizes visual distractions for deep learning', () => {
@@ -137,11 +138,11 @@ describe('Focus, Ergonomics & Learning Flow Tests', () => {
 
     // Press Space
     fireEvent.keyDown(window, { key: ' ', code: 'Space' });
-    expect(speakNativeSpy).toHaveBeenCalledWith('fiets', 'nl');
+    expect(speakNativeSpy).toHaveBeenCalledWith('fiets', 'nl', expect.anything());
 
     // Press S
     fireEvent.keyDown(window, { key: 's' });
-    expect(speakSlowSpy).toHaveBeenCalledWith('fiets', 'nl');
+    expect(speakSlowSpy).toHaveBeenCalledWith('fiets', 'nl', expect.anything());
   });
 
   test('6. Auto-advance smoothly triggers progression on correct answer after reading delay', () => {

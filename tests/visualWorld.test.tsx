@@ -127,7 +127,7 @@ describe('صفحهٔ دیکشنری تصویری', () => {
     expect(screen.getByTestId('dict-grandfather')).toBeInTheDocument();
     fireEvent.click(screen.getByRole('tab', { name: /حیوان‌ها/ }));
     await waitFor(() => expect(screen.getByTestId('dict-cat')).toBeInTheDocument());
-    fireEvent.click(screen.getByTestId('dict-cat'));
+    fireEvent.click(screen.getByTestId('dict-play-cat'));
     expect(speak).toHaveBeenCalledWith('de kat', 'nl', expect.anything());
   });
 });

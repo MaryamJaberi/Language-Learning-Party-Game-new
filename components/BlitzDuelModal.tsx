@@ -17,16 +17,10 @@ interface Props {
   onPlayAgain: () => void;
 }
 
-const RIVALS_FA = [
-  { name: 'سارا (لیگ نقره)', avatar: '🦊', paceMs: 5200, accuracy: 0.72 },
-  { name: 'آرمان (لیگ طلا)', avatar: '🦁', paceMs: 4600, accuracy: 0.78 },
-  { name: 'مینا (لیگ برنز)', avatar: '🐼', paceMs: 6000, accuracy: 0.65 },
-];
-
-const RIVALS_EN = [
-  { name: 'Sara (Silver)', avatar: '🦊', paceMs: 5200, accuracy: 0.72 },
-  { name: 'Daniel (Gold)', avatar: '🦁', paceMs: 4600, accuracy: 0.78 },
-  { name: 'Lina (Bronze)', avatar: '🐼', paceMs: 6000, accuracy: 0.65 },
+const RIVALS = [
+  { nameFa: 'سارا (لیگ نقره)', nameEn: 'Sara (Silver)', avatar: '🦊', paceMs: 5200, accuracy: 0.72 },
+  { nameFa: 'آرمان (لیگ طلا)', nameEn: 'Daniel (Gold)', avatar: '🦁', paceMs: 4600, accuracy: 0.78 },
+  { nameFa: 'مینا (لیگ برنز)', nameEn: 'Lina (Bronze)', avatar: '🐼', paceMs: 6000, accuracy: 0.65 },
 ];
 
 /**
@@ -56,10 +50,10 @@ export const BlitzDuelModal: React.FC<Props> = ({
   const [finalTrophies, setFinalTrophies] = useState<number | null>(null);
 
   const rival = useMemo(() => {
-    const list = isRTL ? RIVALS_FA : RIVALS_EN;
-    return list[Math.floor(Math.random() * list.length)];
+    const picked = RIVALS[Math.floor(Math.random() * RIVALS.length)];
+    return { ...picked, name: tx(isRTL, picked.nameFa, picked.nameEn) };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isOpen]);
+  }, [isOpen, isRTL]);
 
   const activeDeck = useMemo(() => cards.slice(0, 12), [cards]);
   const currentCard = activeDeck[idx];

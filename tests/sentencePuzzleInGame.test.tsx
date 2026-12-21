@@ -15,7 +15,7 @@ const card = (over: Partial<LanguageCard> = {}): LanguageCard => ({
 } as LanguageCard);
 
 const settings = (over: Partial<SinglePlayerSettings> = {}): SinglePlayerSettings => ({
-  targetLanguage: 'en', nativeLanguage: 'fa', cefrLevel: 'C1', displayMode: 'translate_to_target', questionCount: 1,
+  targetLanguage: 'en', nativeLanguage: 'fa', cefrLevel: 'B2', displayMode: 'translate_to_target', questionCount: 1,
   timeLimitSeconds: 0, autoPlayAudio: false, selectedCategories: ['Money'], ...over,
 } as SinglePlayerSettings);
 

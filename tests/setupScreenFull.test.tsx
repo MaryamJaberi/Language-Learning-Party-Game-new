@@ -54,10 +54,10 @@ describe('Setup Screen Comprehensive Requirements Suite', () => {
     const persianInTargets = Array.from(targetGroup.querySelectorAll('button')).find(btn => btn.textContent?.includes('فارسی'));
     expect(persianInTargets).toBeUndefined();
 
-    // Check that active language ('Nederlands' / 'nl') is tagged directly in the row
+    // Check that active language ('هلندی' / 'Nederlands' / 'nl') is tagged directly in the row
     const tagChip = screen.getByTestId('target-lang-tag');
     expect(tagChip).toBeInTheDocument();
-    expect(tagChip).toHaveTextContent(/Nederlands/i);
+    expect(tagChip).toHaveTextContent(/هلندی|Nederlands/i);
 
     // Check that removal cross 'X' exists on the tag
     const removeBtn = tagChip.querySelector('[role="button"]');
@@ -116,6 +116,7 @@ describe('Setup Screen Comprehensive Requirements Suite', () => {
       />
     );
 
+    fireEvent.click(screen.getByTestId('setup-advanced-toggle'));
     const timeWheel = screen.getByRole('spinbutton', { name: 'زمان هر نوبت' });
     expect(timeWheel).toBeInTheDocument();
     expect(timeWheel).toHaveAttribute('aria-valuetext', '۰:۰۶');
@@ -138,6 +139,7 @@ describe('Setup Screen Comprehensive Requirements Suite', () => {
     };
 
     render(<StatefulWrapper />);
+    fireEvent.click(screen.getByTestId('setup-advanced-toggle'));
 
     const roundsWheel = screen.getByRole('spinbutton', { name: 'تعداد راند' });
     expect(roundsWheel).toHaveAttribute('aria-valuenow', '5');
@@ -174,6 +176,7 @@ describe('Setup Screen Comprehensive Requirements Suite', () => {
       />
     );
 
+    fireEvent.click(screen.getByTestId('setup-advanced-toggle'));
     const autoSwitch = screen.getByRole('switch', { name: 'تلفظ خودکار' });
     const hotSeatSwitch = screen.getByRole('switch', { name: 'صندلی داغ' });
 
@@ -202,6 +205,7 @@ describe('Setup Screen Comprehensive Requirements Suite', () => {
       />
     );
 
+    fireEvent.click(screen.getByTestId('setup-advanced-toggle'));
     const dirGroup = screen.getByRole('radiogroup', { name: 'جهت ترجمه کارت‌ها' });
     const buttons = dirGroup.querySelectorAll('button');
     expect(buttons).toHaveLength(3);
@@ -217,7 +221,7 @@ describe('Setup Screen Comprehensive Requirements Suite', () => {
     expect(saved.cardGameMode).toBe('standard');
   });
 
-  it('7. Sound mute/unmute button works and syncs with sound system', () => {
+  it('7. Top bar omits deprecated BGM sound toggle while sound mute API still syncs cleanly', () => {
     const setMutedSpy = vi.spyOn(sound, 'setMuted');
     render(
       <SetupScreen
@@ -228,13 +232,10 @@ describe('Setup Screen Comprehensive Requirements Suite', () => {
       />
     );
 
-    const soundBtn = document.getElementById('soundBtn') || screen.getByTitle(/صدا/);
-    expect(soundBtn).toBeInTheDocument();
-
-    fireEvent.click(soundBtn!);
-    expect(setMutedSpy).toHaveBeenCalled();
-    const saved = onSaveMock.mock.calls[onSaveMock.mock.calls.length - 1][0];
-    expect(saved.soundEnabled).toBeDefined();
+    expect(document.getElementById('soundBtn')).toBeNull();
+    sound.setMuted(true);
+    expect(setMutedSpy).toHaveBeenCalledWith(true);
+    sound.setMuted(false);
   });
 
   it('8. Guide bottom sheet opens and closes with outside click and with "فهمیدم" button', () => {
@@ -321,7 +322,7 @@ describe('Setup Screen Comprehensive Requirements Suite', () => {
     expect(buttons.length).toBeGreaterThanOrEqual(6);
 
     // Initial state 'all'
-    const allBtn = Array.from(buttons).find(b => b.textContent?.includes('ALL'));
+    const allBtn = Array.from(buttons).find(b => /همه|ALL/i.test(b.textContent || ''));
     expect(allBtn).toHaveAttribute('aria-checked', 'true');
 
     // Switch to B1

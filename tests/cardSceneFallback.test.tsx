@@ -5,6 +5,7 @@ import { render, screen, waitFor } from '@testing-library/react';
 // c_canva_only تصویر Canva دارد؛ c_test و کارت الگو ندارند و صحنهٔ موقت می‌گیرند
 vi.mock('../contentStore', () => ({
   getContentBaseUrl: () => '/',
+  resolveCardImageUrl: (f: string) => `/data/card-images/${f}`,
   fetchContentJSON: async (p: string) => {
     if (p.includes('card-images/manifest')) return { c_canva_only: { file: 'c_canva_only.webp' } };
     if (p.includes('card-images/text')) return {};
