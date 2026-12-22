@@ -37422,5 +37422,142 @@
    "ja": "ああ、だから出なかったのね！",
    "ko": "아, 그래서 안 받았구나!"
   }
+ },
+ "pat_en_word_pairs_3": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a man runs to the bus stop just as the bus drives away, and his colleague at the stop offers him a lift on her bike",
+  "moment": "At a city bus stop on a street with trees: Sam, out of breath with his briefcase, has just run up to the stop and watches the back of a blue city bus driving away down the street; Leila waits at the stop next to her bicycle and pats its back carrier seat with her hand, a teasing smile",
+  "show": [
+   "city bus stop",
+   "Sam out of breath with his briefcase",
+   "the back of a blue bus driving away",
+   "Leila next to her bicycle patting the carrier seat"
+  ],
+  "hook": "the back of the bus driving away a few steps too early",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Hop on, I'll give you a ride.",
+  "reply_show": "Leila pats the back carrier seat of her bicycle",
+  "reply_tr": {
+   "nl": "Spring maar achterop, ik breng je wel.",
+   "de": "Spring hinten auf, ich nehme dich mit.",
+   "fr": "Monte derrière, je t'emmène.",
+   "es": "Súbete atrás, te llevo.",
+   "it": "Salta su, ti do un passaggio.",
+   "pt": "Sobe atrás, eu levo-te.",
+   "tr": "Arkaya atla, seni götüreyim.",
+   "pl": "Wskakuj, podwiozę cię.",
+   "uk": "Сідай ззаду, я тебе підвезу.",
+   "ar": "اركب خلفي، سأوصلك.",
+   "fa": "بپر ترک، می‌رسونمت.",
+   "hi": "पीछे बैठ जाओ, मैं छोड़ देती हूँ।",
+   "zh": "上来吧，我载你。",
+   "ja": "後ろに乗って、送ってあげる。",
+   "ko": "뒤에 타, 내가 태워 줄게."
+  }
+ },
+ "pat_en_connectors_6": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "on a rainy day the family still sets off for their picnic in raincoats, and the child happily jumps into a puddle",
+  "moment": "At the front door of a house in heavy rain: Omid in a yellow raincoat holds a picnic basket in one hand and a big open umbrella in the other and steps out with a determined grin; Ryan in rain boots and a raincoat already jumps into a big puddle on the path with a splash, arms up",
+  "show": [
+   "front door of a house",
+   "heavy rain",
+   "Omid in a yellow raincoat with a picnic basket and umbrella",
+   "Ryan in rain boots jumping into a puddle"
+  ],
+  "hook": "the picnic basket carried out into the pouring rain",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "ryan"
+  ],
+  "reply": "Great, I love puddles!",
+  "reply_show": "Ryan jumps into the big puddle with a splash",
+  "reply_tr": {
+   "nl": "Leuk, ik hou van plassen!",
+   "de": "Super, ich liebe Pfützen!",
+   "fr": "Génial, j'adore les flaques !",
+   "es": "¡Genial, me encantan los charcos!",
+   "it": "Fantastico, adoro le pozzanghere!",
+   "pt": "Ótimo, adoro poças!",
+   "tr": "Harika, su birikintilerini severim!",
+   "pl": "Super, uwielbiam kałuże!",
+   "uk": "Клас, я люблю калюжі!",
+   "ar": "رائع، أحب برك الماء!",
+   "fa": "عالیه، من عاشق چاله‌آبم!",
+   "hi": "बढ़िया, मुझे पानी के गड्ढे पसंद हैं!",
+   "zh": "太好了，我喜欢水坑！",
+   "ja": "やった、水たまり大好き！",
+   "ko": "좋아, 나 물웅덩이 좋아해!"
+  }
+ },
+ "pat_en_negotiation_6": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a flea market a woman holds up an old lamp and asks the seller for a lower price, and he gives in with a shrug",
+  "moment": "At an outdoor flea market stall with old lamps, vases and a stack of second-hand books on a table: Zara, a grown-up woman as tall as Adam, holds up an old brass table lamp in one hand and, with the other, holds out a few coins with a bargaining raised eyebrow; Adam the seller behind the table shrugs with both palms up and a small defeated smile",
+  "show": [
+   "flea market table with old lamps, vases and second-hand books",
+   "Zara holding up an old brass lamp and a few coins",
+   "Adam the seller shrugging, palms up"
+  ],
+  "hook": "the few coins held out next to the old lamp",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "reply": "Okay, okay, it's yours.",
+  "reply_show": "Adam shrugs with both palms up and gives in",
+  "reply_tr": {
+   "nl": "Oké, oké, hij is van jou.",
+   "de": "Okay, okay, sie gehört Ihnen.",
+   "fr": "D'accord, d'accord, elle est à vous.",
+   "es": "Vale, vale, es suya.",
+   "it": "Va bene, va bene, è sua.",
+   "pt": "Está bem, está bem, é sua.",
+   "tr": "Tamam, tamam, sizin olsun.",
+   "pl": "Dobrze, dobrze, jest pani.",
+   "uk": "Гаразд, гаразд, вона ваша.",
+   "ar": "حسناً، حسناً، إنها لكِ.",
+   "fa": "باشه، باشه، مال شما.",
+   "hi": "ठीक है, ठीक है, यह आपका हुआ।",
+   "zh": "好吧好吧，归你了。",
+   "ja": "わかった、わかった、どうぞ。",
+   "ko": "알았어요, 알았어요, 가져가세요."
+  }
  }
 }
