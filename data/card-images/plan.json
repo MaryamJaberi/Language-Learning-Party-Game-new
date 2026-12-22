@@ -173299,8 +173299,17 @@
   "en": "Go get some water from the kitchen.",
   "character": "timo",
   "file": "pat_en_get_bring_take_1.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHeeSNltSk",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Sam red-faced over chili stew pointing, Timo runs to the kitchen with a glass"
+  },
   "order": 7200,
   "situation": "Setting: in a home kitchen. Timo is holding some water. Dani is listening. Timo is the one saying \"Go get some water from the kitchen.\" to Dani.",
   "cast": [
