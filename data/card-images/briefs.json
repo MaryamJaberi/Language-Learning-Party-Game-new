@@ -35709,5 +35709,237 @@
    "ja": "いいなあ！こっちはすごくうるさいよ。",
    "ko": "좋겠다! 여긴 너무 시끄러워."
   }
+ },
+ "c_in_my_opinion_public_transport_should_be_cheaper": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a bus stop a woman shows her friend a big handful of coins needed for one ticket and frowns",
+  "moment": "At a city bus stop with a shelter, a ticket machine and a bus arriving in the background: Leila holds out an open hand full of many coins toward the ticket machine and frowns, shaking her head; Zara, a grown-up woman as tall as Leila, stands beside her and nods in agreement with one hand raised",
+  "show": [
+   "bus stop shelter",
+   "ticket machine",
+   "bus arriving",
+   "Leila holding a big handful of coins and frowning",
+   "Zara nodding beside her"
+  ],
+  "hook": "the big pile of coins in Leila's hand for just one ticket",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "I agree. It's too expensive.",
+  "reply_show": "Zara nods firmly with one hand raised",
+  "reply_tr": {
+   "nl": "Mee eens. Het is te duur.",
+   "de": "Stimmt. Es ist zu teuer.",
+   "fr": "Je suis d'accord. C'est trop cher.",
+   "es": "Estoy de acuerdo. Es demasiado caro.",
+   "it": "Sono d'accordo. È troppo caro.",
+   "pt": "Concordo. É caro demais.",
+   "tr": "Katılıyorum. Çok pahalı.",
+   "pl": "Zgadzam się. To za drogo.",
+   "uk": "Згодна. Це занадто дорого.",
+   "ar": "أوافقك. إنه غالٍ جدًا.",
+   "fa": "موافقم. خیلی گرونه.",
+   "hi": "मैं सहमत हूँ। यह बहुत महंगा है।",
+   "zh": "我同意。太贵了。",
+   "ja": "そうだね。高すぎるよ。",
+   "ko": "맞아. 너무 비싸."
+  }
+ },
+ "c_the_neighbours_are_quite_noisy_at_weekends": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "on a weekend morning a couple in their living room look up at the ceiling as the lamp shakes from the neighbours upstairs",
+  "moment": "In a cosy living room on a sunny morning with a sofa, a coffee table with two cups and a ceiling lamp: the ceiling lamp swings and the picture frame on the wall hangs crooked; Leila on the sofa covers her ears with both hands, eyes squeezed shut; Sam stands and looks up at the ceiling with a tired face, holding a coffee cup",
+  "show": [
+   "living room with sofa and coffee table with two cups",
+   "ceiling lamp swinging",
+   "picture frame hanging crooked",
+   "Leila covering her ears",
+   "Sam looking up at the ceiling, tired"
+  ],
+  "hook": "the swinging ceiling lamp shaken from the flat upstairs",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Let's go to the park.",
+  "reply_show": "Sam points at the sunny window toward green trees outside",
+  "reply_tr": {
+   "nl": "Laten we naar het park gaan.",
+   "de": "Lass uns in den Park gehen.",
+   "fr": "Allons au parc.",
+   "es": "Vamos al parque.",
+   "it": "Andiamo al parco.",
+   "pt": "Vamos ao parque.",
+   "tr": "Hadi parka gidelim.",
+   "pl": "Chodźmy do parku.",
+   "uk": "Ходімо в парк.",
+   "ar": "هيا نذهب إلى الحديقة.",
+   "fa": "بریم پارک.",
+   "hi": "चलो पार्क चलते हैं।",
+   "zh": "我们去公园吧。",
+   "ja": "公園に行こう。",
+   "ko": "공원에 가자."
+  }
+ },
+ "c_even_if_im_tired_ill_come_for_the_first_hour": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a sleepy young man yawning in the evening still arrives at the football pitch with his sports bag",
+  "moment": "At the gate of an outdoor football pitch in the evening with goals, nets and floodlights: Adam in a tracksuit with a sports bag on his shoulder yawns widely, eyes half closed, but steps through the gate; Omid in football clothes holds a ball under one arm and waves him in with a big grin",
+  "show": [
+   "football pitch with goals and floodlights",
+   "Adam in a tracksuit yawning with a sports bag",
+   "Omid holding a football and waving him in"
+  ],
+  "hook": "Adam's big yawn while he still walks onto the pitch",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ],
+  "reply": "Great! One hour is fine.",
+  "reply_show": "Omid grins and waves him in with the ball under his arm",
+  "reply_tr": {
+   "nl": "Top! Een uur is prima.",
+   "de": "Super! Eine Stunde ist okay.",
+   "fr": "Super ! Une heure, c'est bien.",
+   "es": "¡Genial! Una hora está bien.",
+   "it": "Ottimo! Un'ora va bene.",
+   "pt": "Ótimo! Uma hora está bom.",
+   "tr": "Harika! Bir saat yeter.",
+   "pl": "Super! Godzina wystarczy.",
+   "uk": "Чудово! Година — це нормально.",
+   "ar": "رائع! ساعة واحدة تكفي.",
+   "fa": "عالیه! یه ساعت هم خوبه.",
+   "hi": "बढ़िया! एक घंटा ठीक है।",
+   "zh": "太好了！一个小时就行。",
+   "ja": "いいね！一時間で十分だよ。",
+   "ko": "좋아! 한 시간이면 돼."
+  }
+ },
+ "c_give_me_a_second_to_think": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a woman asked where to go on holiday stops to think, a thought cloud showing a beach and a mountain",
+  "moment": "In a living room on the sofa: Sam holds up two travel brochures with pictures, one of a beach and one of snowy mountains; Leila sits beside him with one finger raised as if saying wait and her other hand on her chin, looking up thoughtfully, a thought cloud above her head showing a beach and a mountain side by side",
+  "show": [
+   "sofa in a living room",
+   "Sam holding two picture brochures, beach and mountains",
+   "Leila with one finger raised and hand on chin",
+   "thought cloud with a beach and a mountain"
+  ],
+  "hook": "Leila's raised finger and the thought cloud with two choices",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Take your time.",
+  "reply_show": "Sam lowers the brochures and smiles patiently",
+  "reply_tr": {
+   "nl": "Neem je tijd.",
+   "de": "Lass dir Zeit.",
+   "fr": "Prends ton temps.",
+   "es": "Tómate tu tiempo.",
+   "it": "Prenditi il tuo tempo.",
+   "pt": "Não tem pressa.",
+   "tr": "Acele etme.",
+   "pl": "Nie spiesz się.",
+   "uk": "Не поспішай.",
+   "ar": "خذي وقتك.",
+   "fa": "عجله نکن.",
+   "hi": "आराम से सोचो।",
+   "zh": "慢慢想。",
+   "ja": "ゆっくりでいいよ。",
+   "ko": "천천히 해."
+  }
+ },
+ "c_maybe_we_could_do_something_at_the_weekend_instead": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a boy looks sadly at heavy rain through the window with his football, and his mother suggests a sunny weekend instead",
+  "moment": "At a big window on a rainy grey day with rain streaming down the glass and puddles in the garden outside: Timo stands with his nose near the glass holding a football, looking sad; Leila crouches beside him with a hand on his shoulder, points up at a thought cloud that shows a sunny park with a football",
+  "show": [
+   "window with rain streaming down",
+   "grey garden with puddles",
+   "Timo holding a football, sad",
+   "Leila crouching with a hand on his shoulder",
+   "thought cloud with a sunny park and a football"
+  ],
+  "hook": "the rain on the window against the sunny-park thought cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "Yes! Saturday at the park!",
+  "reply_show": "Timo turns to her and lifts the football up happily",
+  "reply_tr": {
+   "nl": "Ja! Zaterdag naar het park!",
+   "de": "Ja! Samstag in den Park!",
+   "fr": "Oui ! Samedi au parc !",
+   "es": "¡Sí! ¡El sábado al parque!",
+   "it": "Sì! Sabato al parco!",
+   "pt": "Sim! Sábado no parque!",
+   "tr": "Evet! Cumartesi parka!",
+   "pl": "Tak! W sobotę do parku!",
+   "uk": "Так! У суботу в парк!",
+   "ar": "نعم! السبت في الحديقة!",
+   "fa": "آره! شنبه پارک!",
+   "hi": "हाँ! शनिवार को पार्क!",
+   "zh": "好！星期六去公园！",
+   "ja": "うん！土曜日は公園！",
+   "ko": "좋아! 토요일에 공원!"
+  }
  }
 }
