@@ -35941,5 +35941,145 @@
    "ja": "うん！土曜日は公園！",
    "ko": "좋아! 토요일에 공원!"
   }
+ },
+ "c_id_like_to_open_a_bank_account": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a bank counter a man hands over his passport to open a new account and the clerk gives him a new bank card",
+  "moment": "In a bright bank with a counter, a glass screen and a plant: Omid stands at the counter sliding his passport across; Adam the bank clerk in a shirt and tie smiles and holds out a shiny new blank bank card toward him",
+  "show": [
+   "bank counter with glass screen",
+   "Omid sliding a passport across the counter",
+   "Adam the clerk in shirt and tie",
+   "a shiny new blank bank card"
+  ],
+  "hook": "the passport going one way and the new bank card coming back",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "Of course. Your passport, please.",
+  "reply_show": "Adam holds out his hand for the passport, the new card ready on the counter",
+  "reply_tr": {
+   "nl": "Natuurlijk. Uw paspoort, alstublieft.",
+   "de": "Natürlich. Ihren Pass, bitte.",
+   "fr": "Bien sûr. Votre passeport, s'il vous plaît.",
+   "es": "Por supuesto. Su pasaporte, por favor.",
+   "it": "Certo. Il passaporto, per favore.",
+   "pt": "Claro. O seu passaporte, por favor.",
+   "tr": "Tabii. Pasaportunuz lütfen.",
+   "pl": "Oczywiście. Poproszę paszport.",
+   "uk": "Звісно. Ваш паспорт, будь ласка.",
+   "ar": "بالطبع. جواز سفرك من فضلك.",
+   "fa": "حتماً. پاسپورتتون لطفاً.",
+   "hi": "ज़रूर। अपना पासपोर्ट दीजिए।",
+   "zh": "好的。请出示您的护照。",
+   "ja": "かしこまりました。パスポートをお願いします。",
+   "ko": "네. 여권 주세요."
+  }
+ },
+ "c_we_should_have_booked_every_tables_gone": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a couple arrive at a busy restaurant where every table is taken and the waiter apologises",
+  "moment": "At the entrance of a cosy busy restaurant where every table is full of diners eating: Sam and Leila stand just inside the door in coats; Leila looks around at the full tables with a disappointed face and a hand on her forehead; Adam the waiter with a tray under his arm faces them and spreads his hands apologetically",
+  "show": [
+   "restaurant with every table full of diners",
+   "Sam and Leila in coats at the door",
+   "Leila disappointed, hand on forehead",
+   "Adam the waiter spreading his hands, sorry"
+  ],
+  "hook": "every single table full of diners while the couple stand at the door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "adam"
+  ],
+  "reply": "Sorry, we're full tonight.",
+  "reply_show": "Adam spreads his hands apologetically toward the full tables",
+  "reply_tr": {
+   "nl": "Sorry, we zitten vanavond vol.",
+   "de": "Tut mir leid, wir sind heute voll.",
+   "fr": "Désolé, c'est complet ce soir.",
+   "es": "Lo siento, esta noche está lleno.",
+   "it": "Mi dispiace, stasera siamo al completo.",
+   "pt": "Desculpe, hoje estamos lotados.",
+   "tr": "Üzgünüm, bu akşam doluyuz.",
+   "pl": "Przepraszam, dziś nie mamy miejsc.",
+   "uk": "Вибачте, сьогодні все зайнято.",
+   "ar": "آسف، المطعم ممتلئ الليلة.",
+   "fa": "ببخشید، امشب جا نداریم.",
+   "hi": "माफ़ कीजिए, आज सब भरा है।",
+   "zh": "抱歉，今晚客满了。",
+   "ja": "すみません、今夜は満席です。",
+   "ko": "죄송합니다, 오늘 밤은 자리가 없어요."
+  }
+ },
+ "c_the_meeting_has_been_postponed_until_monday": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a boss moves a meeting note on the wall calendar from Friday to the next Monday and a colleague nods",
+  "moment": "In an office with desks, computers and a big wall calendar grid with empty squares: Omid the boss lifts a yellow sticky note with a small drawing of people around a table from the last square of one week and sticks it on the first square of the next week row, an arrow showing the move; Leila at her desk with a coffee mug looks up and gives a thumbs up",
+  "show": [
+   "office with desks and computers",
+   "wall calendar grid with empty squares",
+   "Omid moving a yellow sticky note with a tiny meeting drawing",
+   "arrow from the end of one week to the start of the next",
+   "Leila at her desk giving a thumbs up"
+  ],
+  "hook": "the meeting sticky note jumping to the start of the next week",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "OK, Monday is better for me.",
+  "reply_show": "Leila gives a relaxed thumbs up from her desk",
+  "reply_tr": {
+   "nl": "Oké, maandag is beter voor mij.",
+   "de": "Okay, Montag passt mir besser.",
+   "fr": "D'accord, lundi c'est mieux pour moi.",
+   "es": "Vale, el lunes me va mejor.",
+   "it": "Ok, lunedì per me va meglio.",
+   "pt": "Ok, segunda é melhor para mim.",
+   "tr": "Tamam, pazartesi benim için daha iyi.",
+   "pl": "Dobrze, poniedziałek bardziej mi pasuje.",
+   "uk": "Добре, понеділок мені зручніше.",
+   "ar": "حسنًا، الاثنين أفضل لي.",
+   "fa": "باشه، دوشنبه برام بهتره.",
+   "hi": "ठीक है, सोमवार मेरे लिए बेहतर है।",
+   "zh": "好的，周一对我更合适。",
+   "ja": "わかりました、月曜のほうが助かります。",
+   "ko": "좋아요, 월요일이 더 좋아요."
+  }
  }
 }
