@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { CEFRLevel, Language, LanguageCard } from '../types';
 import { CEFR_LEVELS, SUPPORTED_LANGUAGES, getCefrText } from '../constants';
 import { getUniqueCardsForSession } from '../contentEngine';
@@ -9,6 +9,20 @@ import { FlagIcon } from './FlagIcon';
 import { CuteLevelCompassIcon, CuteRocketIcon } from './CuteIcons';
 import { tx, txt, langName } from '../i18n/runtime';
 import { isRtlLang } from '../ui';
+import {
+  PLACEMENT_LADDER,
+  PLACEMENT_MAX_STEPS,
+  PlacementAttempt,
+  PlacementEvaluationResult,
+  computeCalibratedPlacementLevel,
+  evaluatePlacementSession,
+  selectNextAdaptiveRung,
+  shouldStopPlacementEarly,
+  normalizePlacementAnswer,
+  evaluateClozeInput,
+  buildSmartCloze,
+  pickSmartNativeDistractors,
+} from '../src/engine/placementEngine';
 import {
   X,
   Sparkles,
@@ -22,78 +36,24 @@ import {
   HelpCircle,
   Loader2,
   Headphones,
-  Keyboard
+  Keyboard,
+  RotateCcw
 } from 'lucide-react';
 
-export const PLACEMENT_LADDER: CEFRLevel[] = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1'];
-const TOTAL_STEPS = 8;
+export { PLACEMENT_LADDER, computeCalibratedPlacementLevel };
+export type { PlacementAttempt };
 
-export interface PlacementAttempt {
-  level: CEFRLevel;
-  mode: 'reading_choice' | 'listening_choice' | 'cloze_typing';
-  isCorrect: boolean;
-}
+const TOTAL_STEPS = PLACEMENT_MAX_STEPS;
 
-/**
- * Calibrated, conservative CEFR placement scorer.
- * Never inflates a learner above the highest level they actually proved,
- * requires solid accuracy (and prevents lucky 1-click jumps to B2/C1).
- */
-export function computeCalibratedPlacementLevel(attempts: PlacementAttempt[]): CEFRLevel {
-  if (!attempts || attempts.length === 0) return 'Pre-A1';
-  const total = attempts.length;
-  const correct = attempts.filter((a) => a.isCorrect);
-  const accuracy = correct.length / total;
-
-  // 0 or 1 correct out of 8 -> true absolute beginner (A0 / Pre-A1)
-  if (correct.length <= 1 || accuracy < 0.25) {
-    return 'Pre-A1';
-  }
-
-  // Count correct and wrong answers per CEFR rung
-  const correctByIdx: Record<number, number> = {};
-  const wrongByIdx: Record<number, number> = {};
-  for (const a of attempts) {
-    const idx = PLACEMENT_LADDER.indexOf(a.level);
-    if (idx < 0) continue;
-    if (a.isCorrect) correctByIdx[idx] = (correctByIdx[idx] || 0) + 1;
-    else wrongByIdx[idx] = (wrongByIdx[idx] || 0) + 1;
-  }
-
-  // Highest rung where the learner actually got a correct answer
-  let highestProvedIdx = 0;
-  for (let i = PLACEMENT_LADDER.length - 1; i >= 0; i--) {
-    const wins = correctByIdx[i] || 0;
-    const losses = wrongByIdx[i] || 0;
-    // To claim B2 (4) or C1 (5), require net positive at that rung AND strong overall accuracy
-    if (i >= 4) {
-      if (wins >= 1 && wins >= losses && accuracy >= 0.75) {
-        highestProvedIdx = i;
-        break;
-      }
-    } else if (i === 3) {
-      // B1 requires proving B1 with >= 60% overall accuracy
-      if (wins >= 1 && wins >= losses && accuracy >= 0.6) {
-        highestProvedIdx = i;
-        break;
-      }
-    } else if (i === 2) {
-      // A2 requires proving A2 with >= 50% overall accuracy
-      if (wins >= 1 && accuracy >= 0.5) {
-        highestProvedIdx = i;
-        break;
-      }
-    } else if (i === 1) {
-      // A1 requires at least 2 correct overall and not failing A1 repeatedly
-      if (wins >= 1 && accuracy >= 0.35) {
-        highestProvedIdx = i;
-        break;
-      }
-    }
-  }
-
-  return PLACEMENT_LADDER[highestProvedIdx] || 'Pre-A1';
-}
+const RUNG_SHORT_FA: Record<string, string> = {
+  'Pre-A1': 'A0 · صفر',
+  A0: 'A0 · صفر',
+  A1: 'A1 · پایه',
+  A2: 'A2 · مقدماتی',
+  B1: 'B1 · متوسط',
+  B2: 'B2 · نیمه‌پیشرفته',
+  C1: 'C1 · پیشرفته',
+};
 
 export function getPlacementStorageKey(targetLang: string): string {
   const base = String(targetLang || 'en').split('-')[0].toLowerCase();
@@ -123,70 +83,9 @@ interface PlacementQuestion {
   level: CEFRLevel;
 }
 
-function normalizeAnswer(s: string): string {
-  return (s || '')
-    .replace(/İ/g, 'i')
-    .replace(/ي/g, 'ی')
-    .replace(/ك/g, 'ک')
-    .replace(/[أإآ]/g, 'ا')
-    .replace(/[\u064b-\u065f\u0670\u200c]/g, '')
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[.,!?;:'"«»()\-،؟]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function buildCloze(sentence: string): { masked: string; answer: string } | null {
-  const tokens = (sentence || '').trim().split(/\s+/).filter(Boolean);
-  if (tokens.length < 3) return null;
-  // Pick the longest meaningful content word (not the very first word if possible)
-  let bestIdx = -1;
-  let bestLen = 0;
-  for (let i = 1; i < tokens.length; i++) {
-    const clean = tokens[i].replace(/[.,!?;:'"«»()]/g, '');
-    if (clean.length >= 4 && clean.length > bestLen) {
-      bestLen = clean.length;
-      bestIdx = i;
-    }
-  }
-  if (bestIdx < 0) {
-    bestIdx = tokens.length - 1;
-  }
-  const rawToken = tokens[bestIdx];
-  const answer = rawToken.replace(/[.,!?;:'"«»()]/g, '');
-  if (answer.length < 3) return null;
-  const maskedToken = rawToken.replace(answer, '_____');
-  const masked = tokens.map((t, idx) => (idx === bestIdx ? maskedToken : t)).join(' ');
-  return { masked, answer };
-}
-
-function pickCloseNativeDistractors(card: LanguageCard, pool: LanguageCard[]): string[] {
-  const correct = (card.translation || '').trim();
-  const correctLen = correct.length;
-  const seen = new Set<string>([correct.toLowerCase()]);
-  const candidates = pool
-    .filter((c) => c.id !== card.id && c.translation && !seen.has(c.translation.trim().toLowerCase()))
-    .sort((a, b) => Math.abs((a.translation || '').length - correctLen) - Math.abs((b.translation || '').length - correctLen));
-
-  const distractors: string[] = [];
-  for (const c of candidates) {
-    const tr = (c.translation || '').trim();
-    if (!tr || seen.has(tr.toLowerCase())) continue;
-    seen.add(tr.toLowerCase());
-    distractors.push(tr);
-    if (distractors.length === 3) break;
-  }
-
-  const all = [correct, ...distractors];
-  // Fisher-Yates shuffle
-  for (let i = all.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [all[i], all[j]] = [all[j], all[i]];
-  }
-  return all;
-}
+const normalizeAnswer = normalizePlacementAnswer;
+const buildCloze = buildSmartCloze;
+const pickCloseNativeDistractors = pickSmartNativeDistractors;
 
 interface Props {
   isOpen: boolean;
@@ -223,16 +122,31 @@ export const PlacementTestModal: React.FC<Props> = ({
   const [question, setQuestion] = useState<PlacementQuestion | null>(null);
   const [selectedOpt, setSelectedOpt] = useState<string | null>(null);
   const [typedAnswer, setTypedAnswer] = useState('');
-  const [clozeResult, setClozeResult] = useState<'correct' | 'wrong' | null>(null);
+  const [clozeResult, setClozeResult] = useState<'correct' | 'typo_ok' | 'wrong' | null>(null);
   const [finalLevel, setFinalLevel] = useState<CEFRLevel>('A1');
+  const [evaluationReport, setEvaluationReport] = useState<PlacementEvaluationResult | null>(null);
+  const advanceTimerRef = useRef<number | null>(null);
+  const stepStartRef = useRef<number>(Date.now());
+  const sessionTokenRef = useRef<number>(0);
+
+  const clearAdvanceTimer = () => {
+    if (advanceTimerRef.current !== null) {
+      window.clearTimeout(advanceTimerRef.current);
+      advanceTimerRef.current = null;
+    }
+  };
+
+  useEffect(() => () => clearAdvanceTimer(), []);
 
   const targetInfo = useMemo(
     () => SUPPORTED_LANGUAGES.find(l => l.code === targetLanguage) || SUPPORTED_LANGUAGES[0],
     [targetLanguage]
   );
 
-  // Reset state whenever opened
+  // Reset state whenever opened or language changes
   useEffect(() => {
+    clearAdvanceTimer();
+    sessionTokenRef.current += 1;
     if (!isOpen) return;
     setPhase('intro');
     setStepIndex(0);
@@ -245,6 +159,7 @@ export const PlacementTestModal: React.FC<Props> = ({
     setTypedAnswer('');
     setClozeResult(null);
     setFinalLevel('A1');
+    setEvaluationReport(null);
   }, [isOpen, targetLanguage]);
 
   // Close on Escape
@@ -302,7 +217,7 @@ export const PlacementTestModal: React.FC<Props> = ({
         clozeSentence = cloze.masked;
         clozeAnswer = cloze.answer;
       }
-    } else if ((nextStepIndex === 2 || nextStepIndex === 5) && sound.isVoiceSupportedSync(targetLanguage)) {
+    } else if ((nextStepIndex === 2 || nextStepIndex === 5 || nextStepIndex === 8) && sound.isVoiceSupportedSync(targetLanguage)) {
       mode = 'listening_choice';
     }
 
@@ -319,10 +234,13 @@ export const PlacementTestModal: React.FC<Props> = ({
 
   const handleBeginTest = async () => {
     sound.playClick();
+    clearAdvanceTimer();
+    const myToken = ++sessionTokenRef.current;
     setPhase('loading');
     try {
       const pending = loadDecksIfNeeded([targetLanguage, nativeLanguage, 'en']);
       if (pending) await pending;
+      if (sessionTokenRef.current !== myToken) return;
       const q = buildQuestionForRung(1, 0, []);
       if (!q?.card) {
         setPhase('intro');
@@ -337,52 +255,55 @@ export const PlacementTestModal: React.FC<Props> = ({
       setSelectedOpt(null);
       setTypedAnswer('');
       setClozeResult(null);
+      setEvaluationReport(null);
+      stepStartRef.current = Date.now();
       setPhase('quiz');
     } catch {
-      setPhase('intro');
+      if (sessionTokenRef.current === myToken) setPhase('intro');
     }
   };
 
   const handleStartFromZero = () => {
+    clearAdvanceTimer();
     sound.playSuccess();
     markPlacementCompleted(targetLanguage, 'Pre-A1');
     setFinalLevel('Pre-A1');
     onComplete('Pre-A1', true);
   };
 
-  const advanceAfterOutcome = (isCorrect: boolean) => {
+  const advanceAfterOutcome = (isCorrect: boolean, opts?: { wasSkipped?: boolean; wasTypoNearMiss?: boolean }) => {
     if (!question) return;
     if (isCorrect) sound.playCorrect();
     else sound.playPass();
 
+    const responseTimeMs = Math.max(200, Date.now() - stepStartRef.current);
     const nextAttempts: PlacementAttempt[] = [
       ...attempts,
-      { level: question.level, mode: question.mode, isCorrect },
+      {
+        level: question.level,
+        mode: question.mode,
+        isCorrect,
+        wasSkipped: Boolean(opts?.wasSkipped),
+        wasTypoNearMiss: Boolean(opts?.wasTypoNearMiss),
+        responseTimeMs,
+      },
     ];
     setAttempts(nextAttempts);
 
-    // Conservative adaptive staircase:
-    // - At A1/A2 (rung <= 2): 1 correct steps up; at B1+ (rung >= 3): require 2 consecutive or strong streak to climb to B2/C1
-    // - Any wrong answer steps down 1 rung immediately and resets rung streak
-    let nextLadder = ladderIdx;
-    let nextRungStreak = streakAtRung;
-    if (isCorrect) {
-      if (ladderIdx <= 2 || streakAtRung >= 1 || question.mode === 'cloze_typing') {
-        nextLadder = Math.min(PLACEMENT_LADDER.length - 1, ladderIdx + 1);
-        nextRungStreak = 0;
-      } else {
-        nextRungStreak = streakAtRung + 1;
-      }
-    } else {
-      nextLadder = Math.max(0, ladderIdx - 1);
-      nextRungStreak = 0;
-    }
+    // 4PL Bayesian IRT adaptive next-rung selection
+    const nextLadder = selectNextAdaptiveRung(nextAttempts);
+    const nextRungStreak = isCorrect ? streakAtRung + 1 : 0;
+    const myToken = sessionTokenRef.current;
 
-    window.setTimeout(() => {
-      if (stepIndex + 1 >= TOTAL_STEPS) {
-        const recommended = computeCalibratedPlacementLevel(nextAttempts);
-        markPlacementCompleted(targetLanguage, recommended);
-        setFinalLevel(recommended);
+    clearAdvanceTimer();
+    advanceTimerRef.current = window.setTimeout(() => {
+      advanceTimerRef.current = null;
+      if (sessionTokenRef.current !== myToken) return;
+      if (shouldStopPlacementEarly(nextAttempts)) {
+        const report = evaluatePlacementSession(nextAttempts);
+        markPlacementCompleted(targetLanguage, report.recommendedLevel);
+        setFinalLevel(report.recommendedLevel);
+        setEvaluationReport(report);
         setPhase('result');
         sound.playSuccess();
       } else {
@@ -396,26 +317,31 @@ export const PlacementTestModal: React.FC<Props> = ({
         setSelectedOpt(null);
         setTypedAnswer('');
         setClozeResult(null);
+        stepStartRef.current = Date.now();
       }
-    }, 750);
+    }, 680);
   };
 
   const handleChoiceAnswer = (choice: string | null) => {
     if (!question || selectedOpt !== null) return;
+    const wasSkipped = choice === null;
     const isCorrect =
-      choice !== null &&
+      !wasSkipped &&
       normalizeAnswer(choice) === normalizeAnswer(question.card.translation);
     setSelectedOpt(choice ?? '__SKIP__');
-    advanceAfterOutcome(isCorrect);
+    advanceAfterOutcome(isCorrect, { wasSkipped });
   };
 
   const handleClozeSubmit = (skip: boolean = false) => {
     if (!question || clozeResult !== null) return;
-    const expected = normalizeAnswer(question.clozeAnswer || '');
-    const actual = normalizeAnswer(typedAnswer);
-    const isCorrect = !skip && actual.length > 0 && actual === expected;
-    setClozeResult(isCorrect ? 'correct' : 'wrong');
-    advanceAfterOutcome(isCorrect);
+    if (skip) {
+      setClozeResult('wrong');
+      advanceAfterOutcome(false, { wasSkipped: true });
+      return;
+    }
+    const graded = evaluateClozeInput(typedAnswer, question.clozeAnswer || '');
+    setClozeResult(graded.isCorrect ? (graded.wasTypoNearMiss ? 'typo_ok' : 'correct') : 'wrong');
+    advanceAfterOutcome(graded.isCorrect, { wasSkipped: false, wasTypoNearMiss: graded.wasTypoNearMiss });
   };
 
   if (!isOpen) return null;
@@ -446,7 +372,7 @@ export const PlacementTestModal: React.FC<Props> = ({
             </div>
             <div className="min-w-0 text-start">
               <h2 className="text-sm sm:text-base font-black text-[var(--ink)] truncate">
-                {tx(isRTL, 'تست تعیین سطح دقیق', 'Calibrated Level Placement')}
+                {tx(isRTL, 'سنجش هوشمند سطح زبان', 'Adaptive Level Placement')}
               </h2>
               <div className="flex items-center gap-1.5 text-[11px] font-bold text-[var(--mute)]">
                 <FlagIcon language={targetLanguage} size={13} />
@@ -521,11 +447,11 @@ export const PlacementTestModal: React.FC<Props> = ({
                     [targetLabel]
                   )}
                 </h3>
-                <p className="text-xs text-[var(--mute)] leading-relaxed max-w-xs mx-auto">
+                <p className="text-xs sm:text-sm text-[var(--mute)] leading-relaxed max-w-xs mx-auto">
                   {tx(
                     isRTL,
-                    '۸ سؤال ترکیبی شامل درک مطلب، شنیداری و کامل‌کردن جمله — تا دقیقاً از سطح واقعی‌تان شروع کنید.',
-                    '8 calibrated questions mixing reading, listening & fill-in-the-blank so you start at your true level.'
+                    '۸ تا ۱۰ سؤال هوشمند (درک مطلب، شنیداری و کامل‌کردن جمله) که با پاسخ‌هایت تطبیق پیدا می‌کند. اگر مطمئن نبودی «نمی‌دانم» بزن تا سطحت دقیق‌تر شود!',
+                    '8–10 adaptive questions (reading, listening & fill-in-the-blank). Tap "I don’t know" whenever unsure for maximum accuracy!'
                   )}
                 </p>
               </div>
@@ -535,10 +461,10 @@ export const PlacementTestModal: React.FC<Props> = ({
                   type="button"
                   data-testid="placement-start-btn"
                   onClick={handleBeginTest}
-                  className="w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm font-black flex items-center justify-center gap-2 shadow-md border-b-[3px] border-blue-900/35 active:border-b active:translate-y-[1px] cursor-pointer transition-all"
+                  className="w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm sm:text-base font-black flex items-center justify-center gap-2 shadow-md border-b-[3px] border-blue-900/35 active:border-b active:translate-y-[1px] cursor-pointer transition-all"
                 >
                   <CuteRocketIcon size={20} />
-                  <span>{tx(isRTL, 'شروع تعیین سطح (۸ سؤال)', 'Start 8-Question Test')}</span>
+                  <span>{tx(isRTL, 'شروع سنجش هوشمند سطح', 'Start Adaptive Placement')}</span>
                 </button>
 
                 <button
@@ -590,7 +516,7 @@ export const PlacementTestModal: React.FC<Props> = ({
                           : tx(isRTL, '📖 درک مطلب', '📖 Reading')}
                     </span>
                     <span className="px-2 py-0.5 rounded-full bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] font-black">
-                      <bdi dir="ltr">{question.level === 'Pre-A1' ? 'A0' : question.level}</bdi>
+                      {isRTL ? (RUNG_SHORT_FA[question.level] || question.level) : <bdi dir="ltr">{question.level === 'Pre-A1' ? 'A0' : question.level}</bdi>}
                     </span>
                   </div>
                 </div>
@@ -696,15 +622,17 @@ export const PlacementTestModal: React.FC<Props> = ({
                   />
                   {clozeResult && (
                     <div className={`px-3 py-2 rounded-xl text-xs font-black flex items-center gap-2 ${
-                      clozeResult === 'correct'
+                      clozeResult === 'correct' || clozeResult === 'typo_ok'
                         ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
                         : 'bg-rose-500/15 text-rose-700 dark:text-rose-300'
                     }`}>
-                      {clozeResult === 'correct' ? <CheckCircle2 size={15} /> : <XCircle size={15} />}
+                      {clozeResult === 'correct' || clozeResult === 'typo_ok' ? <CheckCircle2 size={15} /> : <XCircle size={15} />}
                       <span>
                         {clozeResult === 'correct'
                           ? tx(isRTL, 'دقیقاً درست بود!', 'Spot on!')
-                          : txt(isRTL, 'پاسخ درست: {0}', 'Correct word: {0}', [question.clozeAnswer || ''])}
+                          : clozeResult === 'typo_ok'
+                            ? txt(isRTL, 'درست حساب شد! املای دقیق: {0}', 'Counted correct! Exact spelling: {0}', [question.clozeAnswer || ''])
+                            : txt(isRTL, 'پاسخ درست: {0}', 'Correct word: {0}', [question.clozeAnswer || ''])}
                       </span>
                     </div>
                   )}
@@ -777,12 +705,19 @@ export const PlacementTestModal: React.FC<Props> = ({
                 <bdi dir="ltr">{finalInfo.code}</bdi>
               </div>
               <div className="space-y-1">
-                <div className="text-xs font-bold text-[var(--turq)]">
-                  {txt(
-                    isRTL,
-                    '{0} از {1} پاسخ درست ({2}٪ دقت)',
-                    '{0} of {1} correct ({2}% accuracy)',
-                    [totalCorrect, TOTAL_STEPS, accuracyPct]
+                <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-bold text-[var(--turq)]">
+                  <span>
+                    {txt(
+                      isRTL,
+                      '{0} از {1} پاسخ درست ({2}٪ دقت)',
+                      '{0} of {1} correct ({2}% accuracy)',
+                      [totalCorrect, attempts.length || TOTAL_STEPS, accuracyPct]
+                    )}
+                  </span>
+                  {evaluationReport && (
+                    <span className="px-2 py-0.5 rounded-full bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] text-[11px] font-black">
+                      {txt(isRTL, 'اطمینان: {0}٪', 'Confidence: {0}%', [evaluationReport.confidencePct])}
+                    </span>
                   )}
                 </div>
                 <h3 className="text-lg font-black text-[var(--ink)]">
@@ -795,18 +730,85 @@ export const PlacementTestModal: React.FC<Props> = ({
                 )}
               </div>
 
-              <button
-                type="button"
-                data-testid="placement-apply-btn"
-                onClick={() => {
-                  sound.playStartGame();
-                  onComplete(finalLevel, true);
-                }}
-                className="w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm font-black flex items-center justify-center gap-2 shadow-md cursor-pointer active:scale-98"
-              >
-                <span>{txt(isRTL, 'شروع تمرین با سطح {0}', 'Start Practice at {0}', [finalInfo.code])}</span>
-                {isRTL ? <ArrowLeft size={16} /> : <ArrowRight size={16} />}
-              </button>
+              {/* Per-Skill Diagnostic Breakdown */}
+              {evaluationReport && (
+                <div className="p-3 rounded-2xl bg-[var(--bg)] border border-[var(--line)] space-y-2 text-start">
+                  <div className="text-xs font-black text-[var(--ink)]">
+                    {tx(isRTL, 'تحلیل مهارت‌های تو:', 'Your Skill Breakdown:')}
+                  </div>
+                  <div className="grid grid-cols-3 gap-2 text-center">
+                    {[
+                      { key: 'reading', labelFa: '📖 درک مطلب', labelEn: '📖 Reading', s: evaluationReport.skills.reading },
+                      { key: 'listening', labelFa: '🎧 شنیداری', labelEn: '🎧 Listening', s: evaluationReport.skills.listening },
+                      { key: 'production', labelFa: '✍️ نوشتاری', labelEn: '✍️ Recall', s: evaluationReport.skills.production },
+                    ].map((item) => {
+                      const pct = item.s.total > 0 ? Math.round((item.s.correct / item.s.total) * 100) : null;
+                      return (
+                        <div key={item.key} className="p-2 rounded-xl bg-[var(--panel)] border border-[var(--line)]">
+                          <div className="text-[11px] font-bold text-[var(--mute)]">{tx(isRTL, item.labelFa, item.labelEn)}</div>
+                          <div className="text-sm font-black text-[var(--ink)] mt-0.5">
+                            {pct !== null ? `${pct}%` : '—'}
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                  {evaluationReport.weaknessKey !== 'none' && (
+                    <div className="text-[11px] font-bold text-[var(--turq)] leading-relaxed pt-0.5">
+                      {evaluationReport.weaknessKey === 'listening'
+                        ? tx(isRTL, '💡 پیشنهاد: مهارت شنیداری‌ات جای رشد دارد — در تمرین‌ها از دکمهٔ «شمرده» بیشتر استفاده کن!', '💡 Tip: Your listening can grow fastest — use Slow audio during practice!')
+                        : evaluationReport.weaknessKey === 'production'
+                          ? tx(isRTL, '💡 پیشنهاد: درک مطلبت عالیه! برای تقویت یادآوری فعال، تمرین تایپ/گفتار را بیشتر انجام بده.', '💡 Tip: Great comprehension! Practice active recall & typing to lock words in.')
+                          : tx(isRTL, '💡 پیشنهاد: مرور واژگان در دیکشنری تصویری سرعت درک مطلبت را چندبرابر می‌کند.', '💡 Tip: Picture Dictionary review will quickly boost your reading speed.')}
+                    </div>
+                  )}
+                </div>
+              )}
+
+              <div className="space-y-2">
+                <button
+                  type="button"
+                  data-testid="placement-apply-btn"
+                  onClick={() => {
+                    sound.playStartGame();
+                    onComplete(finalLevel, true);
+                  }}
+                  className="w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm font-black flex items-center justify-center gap-2 shadow-md cursor-pointer active:scale-98"
+                >
+                  <Award size={18} />
+                  <span>{txt(isRTL, 'شروع تمرین با سطح {0}', 'Start Practice at {0}', [finalInfo.code])}</span>
+                  {isRTL ? <ArrowLeft size={16} /> : <ArrowRight size={16} />}
+                </button>
+
+                <div className="flex items-center justify-center gap-3 pt-0.5">
+                  {PLACEMENT_LADDER.indexOf(finalLevel) > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const prevLevel = PLACEMENT_LADDER[Math.max(0, PLACEMENT_LADDER.indexOf(finalLevel) - 1)];
+                        sound.playClick();
+                        markPlacementCompleted(targetLanguage, prevLevel);
+                        onComplete(prevLevel, true);
+                      }}
+                      className="text-xs font-bold text-[var(--mute)] hover:text-[var(--ink)] cursor-pointer py-1 px-2"
+                    >
+                      {txt(isRTL, 'شروع یک سطح راحت‌تر ({0})', 'Start 1 level easier ({0})', [
+                        PLACEMENT_LADDER[Math.max(0, PLACEMENT_LADDER.indexOf(finalLevel) - 1)] === 'Pre-A1'
+                          ? 'A0'
+                          : PLACEMENT_LADDER[Math.max(0, PLACEMENT_LADDER.indexOf(finalLevel) - 1)]
+                      ])}
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={handleBeginTest}
+                    className="inline-flex items-center gap-1 text-xs font-bold text-[var(--lapis)] hover:underline cursor-pointer py-1 px-2"
+                  >
+                    <RotateCcw size={12} />
+                    <span>{tx(isRTL, 'سنجش دوباره', 'Retake')}</span>
+                  </button>
+                </div>
+              </div>
             </div>
           )}
         </div>
