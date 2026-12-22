@@ -36220,5 +36220,234 @@
    "ja": "タクシーに乗ろう。",
    "ko": "택시 타자."
   }
+ },
+ "c_could_you_water_the_plants_while_were_away": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a woman about to travel, with a suitcase beside her, hands a watering can to her neighbour in a garden full of plants",
+  "moment": "In a small back garden full of flowers in pots, tomato plants and a little tree on a sunny day: Leila with a packed suitcase beside her holds out a green watering can; Grandma Rosa reaches out and takes the watering can with both hands, nodding warmly",
+  "show": [
+   "small garden full of flowers in pots and tomato plants",
+   "packed suitcase beside Leila",
+   "Leila holding out a green watering can",
+   "Rosa taking the watering can, nodding"
+  ],
+  "hook": "the watering can passing between them next to the packed suitcase",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "rosa"
+  ],
+  "reply": "Of course! Have a nice trip.",
+  "reply_show": "Rosa takes the watering can with both hands and nods warmly",
+  "reply_tr": {
+   "nl": "Natuurlijk! Goede reis.",
+   "de": "Natürlich! Gute Reise.",
+   "fr": "Bien sûr ! Bon voyage.",
+   "es": "¡Claro! Buen viaje.",
+   "it": "Certo! Buon viaggio.",
+   "pt": "Claro! Boa viagem.",
+   "tr": "Tabii! İyi yolculuklar.",
+   "pl": "Oczywiście! Miłej podróży.",
+   "uk": "Звісно! Гарної подорожі.",
+   "ar": "بالطبع! رحلة سعيدة.",
+   "fa": "حتماً! سفر خوش.",
+   "hi": "ज़रूर! आपकी यात्रा शुभ हो।",
+   "zh": "当然！旅途愉快。",
+   "ja": "もちろん！いい旅を。",
+   "ko": "물론이죠! 즐거운 여행 되세요."
+  }
+ },
+ "c_ill_sit_this_season_out_after_the_injury": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a teenage football player with a leg in a cast on crutches watches the team train from the side, and the coach comforts him",
+  "moment": "At the side of a green football pitch where players in team shirts train in the background: Ryan, 14, in a team jacket stands on crutches with one leg in a white plaster cast, looking sadly at the players; Omid the coach with a whistle on a cord and a cap puts a hand on his shoulder and smiles kindly",
+  "show": [
+   "football pitch with players training in the background",
+   "Ryan on crutches with a white plaster cast on one leg",
+   "Omid the coach with whistle and cap, hand on Ryan's shoulder"
+  ],
+  "hook": "the white plaster cast and crutches beside the pitch",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "ryan",
+   "omid"
+  ],
+  "reply": "Get well soon. We'll miss you.",
+  "reply_show": "Omid puts a hand on Ryan's shoulder and smiles kindly",
+  "reply_tr": {
+   "nl": "Beterschap. We gaan je missen.",
+   "de": "Gute Besserung. Wir werden dich vermissen.",
+   "fr": "Bon rétablissement. Tu vas nous manquer.",
+   "es": "Que te mejores. Te vamos a echar de menos.",
+   "it": "Guarisci presto. Ci mancherai.",
+   "pt": "Melhoras. Vamos sentir sua falta.",
+   "tr": "Geçmiş olsun. Seni özleyeceğiz.",
+   "pl": "Zdrowiej szybko. Będziemy tęsknić.",
+   "uk": "Одужуй швидше. Ми сумуватимемо.",
+   "ar": "سلامتك. سنفتقدك.",
+   "fa": "زود خوب شو. دلمون برات تنگ می‌شه.",
+   "hi": "जल्दी ठीक हो जाओ। हमें तुम्हारी याद आएगी।",
+   "zh": "早日康复。我们会想你的。",
+   "ja": "早く治してね。寂しくなるよ。",
+   "ko": "빨리 나아. 보고 싶을 거야."
+  }
+ },
+ "c_have_you_heard_the_news_this_morning": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at breakfast a man shows his wife a tablet with a big picture of a storm that knocked a tree onto cars, and she is shocked",
+  "moment": "At a kitchen breakfast table with coffee cups, toast and a jar of jam in the morning: Sam holds up a tablet toward Leila, its screen showing only a big picture of a storm with a fallen tree on parked cars; Leila puts down her toast and covers her mouth with one hand, eyes wide in surprise",
+  "show": [
+   "kitchen breakfast table with coffee cups, toast and jam",
+   "Sam holding up a tablet with a picture of a storm and a fallen tree on cars",
+   "Leila covering her mouth, surprised"
+  ],
+  "hook": "the storm picture on the tablet held up across the breakfast table",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "No! What happened?",
+  "reply_show": "Leila covers her mouth and leans toward the tablet",
+  "reply_tr": {
+   "nl": "Nee! Wat is er gebeurd?",
+   "de": "Nein! Was ist passiert?",
+   "fr": "Non ! Qu'est-ce qui s'est passé ?",
+   "es": "¡No! ¿Qué pasó?",
+   "it": "No! Cos'è successo?",
+   "pt": "Não! O que aconteceu?",
+   "tr": "Hayır! Ne oldu?",
+   "pl": "Nie! Co się stało?",
+   "uk": "Ні! Що сталося?",
+   "ar": "لا! ماذا حدث؟",
+   "fa": "نه! چی شده؟",
+   "hi": "नहीं! क्या हुआ?",
+   "zh": "没有！发生什么事了？",
+   "ja": "ううん！何があったの？",
+   "ko": "아니! 무슨 일이야?"
+  }
+ },
+ "c_i_need_to_stock_up_before_the_weekend": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman opens an almost empty fridge on Friday and her husband grabs the shopping bags to go with her",
+  "moment": "In a home kitchen: Leila holds the fridge door open and stares into an almost empty fridge with only one egg and a half lemon on the shelves, one hand on her hip; Sam beside her already holds two empty reusable shopping bags and the car keys up with a ready smile",
+  "show": [
+   "home kitchen",
+   "almost empty fridge with only one egg and half a lemon",
+   "Leila holding the fridge door, hand on hip",
+   "Sam holding two empty shopping bags and car keys"
+  ],
+  "hook": "the almost empty fridge shelves",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "I'll come with you.",
+  "reply_show": "Sam holds up the empty shopping bags and the car keys, ready to go",
+  "reply_tr": {
+   "nl": "Ik ga met je mee.",
+   "de": "Ich komme mit.",
+   "fr": "Je viens avec toi.",
+   "es": "Voy contigo.",
+   "it": "Vengo con te.",
+   "pt": "Eu vou com você.",
+   "tr": "Seninle geliyorum.",
+   "pl": "Pójdę z tobą.",
+   "uk": "Я піду з тобою.",
+   "ar": "سآتي معك.",
+   "fa": "منم باهات میام.",
+   "hi": "मैं तुम्हारे साथ चलता हूँ।",
+   "zh": "我跟你一起去。",
+   "ja": "一緒に行くよ。",
+   "ko": "나도 같이 갈게."
+  }
+ },
+ "c_ill_save_you_a_seat": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at the cinema a young woman heads into the film hall while her friend waits in the long popcorn queue",
+  "moment": "In a cinema foyer with a popcorn counter, a long queue and the open dark doorway of the film hall: Nika, holding two tickets, walks toward the hall door and points to it, looking back over her shoulder; Adam stands in the long queue at the popcorn counter and gives a thumbs up",
+  "show": [
+   "cinema foyer with popcorn counter",
+   "long queue at the counter",
+   "open dark doorway of the film hall",
+   "Nika with two tickets pointing to the hall",
+   "Adam in the queue giving a thumbs up"
+  ],
+  "hook": "Nika pointing into the film hall while Adam is stuck in the popcorn queue",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Thanks! I'll bring the popcorn.",
+  "reply_show": "Adam gives a thumbs up from the popcorn queue",
+  "reply_tr": {
+   "nl": "Bedankt! Ik neem de popcorn mee.",
+   "de": "Danke! Ich bringe das Popcorn mit.",
+   "fr": "Merci ! J'apporte le pop-corn.",
+   "es": "¡Gracias! Yo llevo las palomitas.",
+   "it": "Grazie! Porto io i popcorn.",
+   "pt": "Obrigado! Eu levo a pipoca.",
+   "tr": "Teşekkürler! Patlamış mısırı ben getiririm.",
+   "pl": "Dzięki! Przyniosę popcorn.",
+   "uk": "Дякую! Я принесу попкорн.",
+   "ar": "شكرًا! سأحضر الفشار.",
+   "fa": "مرسی! من پاپ‌کورن رو میارم.",
+   "hi": "धन्यवाद! पॉपकॉर्न मैं लाऊँगा।",
+   "zh": "谢谢！我带爆米花。",
+   "ja": "ありがとう！ポップコーン持っていくね。",
+   "ko": "고마워! 팝콘은 내가 가져갈게."
+  }
  }
 }
