@@ -36081,5 +36081,144 @@
    "ja": "わかりました、月曜のほうが助かります。",
    "ko": "좋아요, 월요일이 더 좋아요."
   }
+ },
+ "c_ill_cycle_if_it_isnt_raining_at_eight": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "in the morning a young woman with her bike at the front door checks the grey sky before cycling, and her grandmother offers an umbrella",
+  "moment": "At the open front door of a house on an early morning with grey clouds and a few first raindrops outside: Nika in a jacket and helmet holds her bicycle by the handlebars and looks up at the cloudy sky with a doubtful face, one palm held out to feel for rain; Grandma Rosa in the doorway holds out a folded umbrella toward her with a caring smile",
+  "show": [
+   "front door of a house",
+   "grey clouds and first raindrops",
+   "Nika with helmet holding her bicycle",
+   "Nika's palm held out feeling for rain",
+   "Rosa holding out a folded umbrella"
+  ],
+  "hook": "Nika's open palm checking for raindrops under the grey clouds",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ],
+  "reply": "Take an umbrella, just in case.",
+  "reply_show": "Rosa holds out the folded umbrella toward Nika",
+  "reply_tr": {
+   "nl": "Neem een paraplu mee, voor de zekerheid.",
+   "de": "Nimm sicherheitshalber einen Schirm mit.",
+   "fr": "Prends un parapluie, au cas où.",
+   "es": "Llévate un paraguas, por si acaso.",
+   "it": "Prendi un ombrello, non si sa mai.",
+   "pt": "Leva um guarda-chuva, por via das dúvidas.",
+   "tr": "Ne olur ne olmaz, şemsiye al.",
+   "pl": "Weź parasol, na wszelki wypadek.",
+   "uk": "Візьми парасольку, про всяк випадок.",
+   "ar": "خذي مظلة، احتياطًا.",
+   "fa": "یه چتر بردار، محض احتیاط.",
+   "hi": "छाता ले जाओ, एहतियात के लिए।",
+   "zh": "带把伞吧，以防万一。",
+   "ja": "念のため傘を持っていきなさい。",
+   "ko": "혹시 모르니 우산 가져가."
+  }
+ },
+ "c_id_rather_walk_than_wait_another_twenty_minutes": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a bus stop with a long bored queue and an empty road, a man gives up waiting and starts walking, and his friend follows",
+  "moment": "At a bus stop with a shelter and a long queue of bored people, the road stretching away completely empty with no bus in sight: Sam steps out of the queue and starts walking along the pavement, pointing ahead down the street; Omid, still at the stop, looks down the empty road, shrugs and starts to follow him",
+  "show": [
+   "bus stop shelter with a long bored queue",
+   "completely empty road with no bus",
+   "Sam walking away along the pavement, pointing ahead",
+   "Omid shrugging and following"
+  ],
+  "hook": "the empty road with no bus while Sam walks off",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Me too. Let's go!",
+  "reply_show": "Omid shrugs and starts walking after Sam",
+  "reply_tr": {
+   "nl": "Ik ook. Kom op!",
+   "de": "Ich auch. Los geht's!",
+   "fr": "Moi aussi. On y va !",
+   "es": "Yo también. ¡Vamos!",
+   "it": "Anch'io. Andiamo!",
+   "pt": "Eu também. Vamos!",
+   "tr": "Ben de. Hadi gidelim!",
+   "pl": "Ja też. Idziemy!",
+   "uk": "Я теж. Ходімо!",
+   "ar": "وأنا أيضًا. هيا بنا!",
+   "fa": "منم همین‌طور. بریم!",
+   "hi": "मैं भी। चलो!",
+   "zh": "我也是。走吧！",
+   "ja": "僕も。行こう！",
+   "ko": "나도. 가자!"
+  }
+ },
+ "c_not_only_was_the_train_late_it_was_cancelled": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a train platform a woman with a suitcase throws up her hands at a departure board showing a big red cross, and her husband suggests a taxi",
+  "moment": "On a train station platform with empty tracks and a departure board showing only a big red cross symbol: Leila with a suitcase throws up both hands in frustration looking at the board; Sam beside her holds up his phone with a small taxi car picture on it and points toward the exit",
+  "show": [
+   "station platform with empty tracks",
+   "departure board with a big red cross symbol",
+   "Leila with a suitcase throwing up her hands",
+   "Sam holding up a phone with a small taxi car picture, pointing to the exit"
+  ],
+  "hook": "the big red cross on the departure board over the empty tracks",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Let's take a taxi.",
+  "reply_show": "Sam holds up a phone with a taxi car picture and points to the exit",
+  "reply_tr": {
+   "nl": "Laten we een taxi nemen.",
+   "de": "Lass uns ein Taxi nehmen.",
+   "fr": "Prenons un taxi.",
+   "es": "Tomemos un taxi.",
+   "it": "Prendiamo un taxi.",
+   "pt": "Vamos pegar um táxi.",
+   "tr": "Hadi taksiye binelim.",
+   "pl": "Weźmy taksówkę.",
+   "uk": "Візьмімо таксі.",
+   "ar": "لنأخذ سيارة أجرة.",
+   "fa": "بیا تاکسی بگیریم.",
+   "hi": "चलो टैक्सी ले लेते हैं।",
+   "zh": "我们打车吧。",
+   "ja": "タクシーに乗ろう。",
+   "ko": "택시 타자."
+  }
  }
 }

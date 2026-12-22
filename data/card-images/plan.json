@@ -68839,6 +68839,10 @@
    "total": 9,
    "note": "swinging lamp and crooked frame, Leila covers ears, Sam points to the sunny window"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Sam is listening. Zara is the one saying \"The neighbours are quite noisy at weekends\" to Sam.",
   "cast": [
    "leila",
@@ -68846,11 +68850,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2675,
@@ -69562,6 +69562,10 @@
    "total": 9,
    "note": "rain on window vs sunny park thought cloud, Leila points, Timo holds football; no dinosaur shirt"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sofia looks thoughtful and unsure and is with a hand on the chin. Adam is listening. Sofia is the one saying \"Maybe we could do something at the weekend instead\" to Adam.",
   "cast": [
    "timo",
@@ -69569,11 +69573,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2706,
@@ -71112,6 +71112,10 @@
    "total": 8,
    "note": "coins in hand at ticket machine, bus arriving; Zara smiles more than agrees"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Eva is smiling. A cashier is listening. Eva is the one saying \"In my opinion, public transport should be cheaper\" to a cashier.",
   "cast": [
    "leila",
@@ -71119,11 +71123,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2767,
@@ -71836,6 +71836,10 @@
    "total": 8,
    "note": "Omid moves the sticky note with an arrow on the wall calendar, Leila thumbs up; note move is small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Sofia is smiling. Sam is listening. Sofia is the one saying \"The meeting has been postponed until Monday\" to Sam.",
   "cast": [
    "omid",
@@ -71843,11 +71847,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2797,
@@ -74380,6 +74380,10 @@
    "total": 10,
    "note": "passport across the bank counter, clerk Adam with new card behind glass"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Luca is talking. Nora is listening. Luca is the one saying \"I'd like to open a bank account\" to Nora.",
   "cast": [
    "omid",
@@ -74387,11 +74391,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2901,
@@ -78016,6 +78016,10 @@
    "total": 10,
    "note": "raised finger and chin hand, thought cloud with beach and mountain, Sam holds both brochures"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling and is with a hand on the chin. Nika is listening. Zara is the one saying \"Give me a second to think\" to Nika.",
   "cast": [
    "sam",
@@ -78023,11 +78027,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3043,
@@ -87140,6 +87140,10 @@
    "total": 9,
    "note": "Adam yawns at the pitch gate with sports bag, Omid waves him in with a ball; Omid looks a bit young"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Omid looks exhausted. Sofia is listening. Omid is the one saying \"Even if I'm tired, I'll come for the first hour\" to Sofia.",
   "cast": [
    "adam",
@@ -87147,11 +87151,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3428,
@@ -92456,6 +92456,10 @@
    "total": 9,
    "note": "full restaurant behind, Leila hand on forehead, waiter Adam spreads hands"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Omid is smiling. A waiter is listening. Omid is the one saying \"We should have booked; every table's gone\" to a waiter.",
   "cast": [
    "leila",
@@ -92464,11 +92468,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3654,
@@ -97643,15 +97643,17 @@
   "en": "Not only was the train late, it was cancelled",
   "character": "leila",
   "file": "c_not_only_was_the_train_late_it_was_cancelled.webp",
-  "prompt": "Card illustration for the phrase \"Not only was the train late, it was cancelled\". Setting: on a train station platform. Omid is smiling and is running. Sofia is listening. Omid is the one saying \"Not only was the train late, it was cancelled\" to Sofia. A train clearly visible. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Not only was the train late, it was cancelled\". What a learner must understand from the picture alone: on a train platform a woman with a suitcase throws up her hands at a departure board showing a big red cross, and her husband suggests a taxi. The moment: On a train station platform with empty tracks and a departure board showing only a big red cross symbol: Leila with a suitcase throws up both hands in frustration looking at the board; Sam beside her holds up his phone with a small taxi car picture on it and points toward the exit. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: station platform with empty tracks, departure board with a big red cross symbol, Leila with a suitcase throwing up her hands, Sam holding up a phone with a small taxi car picture, pointing to the exit. The detail that makes it stick: the big red cross on the departure board over the empty tracks. Two people talk: the first person says \"Not only was the train late, it was cancelled\" and the second person answers \"Let's take a taxi.\". Show the answer through action and objects, never as words: Sam holds up a phone with a taxi car picture and points to the exit. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Omid is smiling and is running. Sofia is listening. Omid is the one saying \"Not only was the train late, it was cancelled\" to Sofia. A train clearly visible.",
   "cast": [
-   "omid",
-   "sofia"
+   "leila",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3886,
@@ -105448,15 +105450,17 @@
   "en": "I'd rather walk than wait another twenty minutes",
   "character": "zara",
   "file": "c_id_rather_walk_than_wait_another_twenty_minutes.webp",
-  "prompt": "Card illustration for the phrase \"I'd rather walk than wait another twenty minutes\". Setting: in a green park. Sara is smiling. Timo is listening. Sara is the one saying \"I'd rather walk than wait another twenty minutes\" to Timo. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'd rather walk than wait another twenty minutes\". What a learner must understand from the picture alone: at a bus stop with a long bored queue and an empty road, a man gives up waiting and starts walking, and his friend follows. The moment: At a bus stop with a shelter and a long queue of bored people, the road stretching away completely empty with no bus in sight: Sam steps out of the queue and starts walking along the pavement, pointing ahead down the street; Omid, still at the stop, looks down the empty road, shrugs and starts to follow him. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bus stop shelter with a long bored queue, completely empty road with no bus, Sam walking away along the pavement, pointing ahead, Omid shrugging and following. The detail that makes it stick: the empty road with no bus while Sam walks off. Two people talk: the first person says \"I'd rather walk than wait another twenty minutes\" and the second person answers \"Me too. Let's go!\". Show the answer through action and objects, never as words: Omid shrugs and starts walking after Sam. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Sara is smiling. Timo is listening. Sara is the one saying \"I'd rather walk than wait another twenty minutes\" to Timo.",
   "cast": [
-   "sara",
-   "timo"
+   "sam",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4231,
@@ -112983,15 +112987,17 @@
   "en": "I'll cycle if it isn't raining at eight",
   "character": "tony",
   "file": "c_ill_cycle_if_it_isnt_raining_at_eight.webp",
-  "prompt": "Card illustration for the phrase \"I'll cycle if it isn't raining at eight\". Setting: on a city street. Omid is smiling. Luca is listening. Omid is the one saying \"I'll cycle if it isn't raining at eight\" to Luca. It is raining. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll cycle if it isn't raining at eight\". What a learner must understand from the picture alone: in the morning a young woman with her bike at the front door checks the grey sky before cycling, and her grandmother offers an umbrella. The moment: At the open front door of a house on an early morning with grey clouds and a few first raindrops outside: Nika in a jacket and helmet holds her bicycle by the handlebars and looks up at the cloudy sky with a doubtful face, one palm held out to feel for rain; Grandma Rosa in the doorway holds out a folded umbrella toward her with a caring smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: front door of a house, grey clouds and first raindrops, Nika with helmet holding her bicycle, Nika's palm held out feeling for rain, Rosa holding out a folded umbrella. The detail that makes it stick: Nika's open palm checking for raindrops under the grey clouds. Two people talk: the first person says \"I'll cycle if it isn't raining at eight\" and the second person answers \"Take an umbrella, just in case.\". Show the answer through action and objects, never as words: Rosa holds out the folded umbrella toward Nika. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a city street. Omid is smiling. Luca is listening. Omid is the one saying \"I'll cycle if it isn't raining at eight\" to Luca. It is raining.",
   "cast": [
-   "omid",
-   "luca"
+   "nika",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4561,
