@@ -1255,7 +1255,7 @@ export const CURATED_EN_TRANSLATIONS: Record<string, { translation: string; prom
   'EN_US_A1_TRANSPORT_01': { translation: 'Where is the nearest subway station?', prompt: 'Asking for the nearest subway station in New York.' },
   'EN_US_A2_SHOPPING_01': { translation: 'Could you break a twenty-dollar bill for me?', prompt: 'Asking to break a $20 bill at a store.' },
   'EN_US_A2_EVERYDAY_02': { translation: 'Running a few minutes late', prompt: 'Letting someone know you will arrive a few minutes late.' },
-  'EN_US_B1_SMALLTALK_01': { translation: 'That makes total sense', prompt: 'Expressing complete understanding and agreement.' },
+  'EN_US_B1_SMALLTALK_01': { translation: "Let's take a rain check on dinner.", prompt: 'Politely postponing a dinner plan to another time.' },
   'EN_US_B2_IDIOM_01': { translation: 'Hit the nail on the head', prompt: 'Describing something exactly right or accurate.' },
   'EN_US_C1_IDIOM_01': { translation: 'Play devil\'s advocate', prompt: 'Arguing the opposing view to test the strength of an argument.' },
 };
@@ -1277,24 +1277,17 @@ export function generateSyntheticCardsForLanguage(
   const cards: LanguageCard[] = [];
 
   WORD_BANK.forEach((w, index) => {
-    const conceptFallback = UNIVERSAL_CONCEPTS[index % UNIVERSAL_CONCEPTS.length];
-    
-    // Authentically retrieve target word: never leak English words to non-English targets!
+    // Authentically retrieve target word from the SAME entry: never pair with an unrelated UNIVERSAL_CONCEPT!
     let targetWord = w.words[targetLanguage];
-    if (!targetWord && (targetLanguage === 'en-US' || targetLanguage === 'en')) {
+    if (!targetWord && (targetLanguage === 'en-US' || targetLanguage === 'en' || String(targetLanguage) === 'en-GB')) {
       targetWord = w.words['en'];
     }
-    if (!targetWord && conceptFallback?.words?.[targetLanguage]) {
-      targetWord = conceptFallback.words[targetLanguage];
-    }
-    // If targetWord is missing, do not leak an English word to a Spanish/Russian/etc. card
     if (!targetWord || targetWord === 'Word') {
       return;
     }
 
-    const nativeTranslation = w.words[nativeLanguage] 
-      || (nativeLanguage === 'en-US' ? w.words['en'] : undefined)
-      || conceptFallback?.words?.[nativeLanguage] 
+    const nativeTranslation = w.words[nativeLanguage]
+      || ((nativeLanguage === 'en-US' || String(nativeLanguage) === 'en-GB') ? w.words['en'] : undefined)
       || (isEnNative ? w.words['en'] : (nativeLanguage === 'fa' ? w.words['fa'] : undefined));
     
     if (!nativeTranslation) return;

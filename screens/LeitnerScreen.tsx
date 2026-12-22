@@ -42,6 +42,9 @@ import { tx, txt } from '../i18n/runtime';
 
 interface Props {
   language: Language;
+  targetLanguage?: Language;
+  nativeLanguage?: Language;
+  cefrLevel?: CEFRLevel;
   onExit: () => void;
   isRTL?: boolean;
 }
@@ -50,6 +53,9 @@ const STORAGE_LEITNER_TOUR_SEEN = 'dor_leitner_tour_seen';
 
 export const LeitnerScreen: React.FC<Props> = ({
   language,
+  targetLanguage,
+  nativeLanguage,
+  cefrLevel,
   onExit,
   isRTL = true
 }) => {
@@ -148,15 +154,18 @@ export const LeitnerScreen: React.FC<Props> = ({
     }
   };
 
-  // Add more cards
+  // Add more cards using the user's currently active language & CEFR level
   const handleEnrollMore = async () => {
     sound.playClick();
-    const decksPending = loadDecksIfNeeded([leitnerState.targetLanguage, leitnerState.nativeLanguage, 'en']);
+    const effectiveTarget = targetLanguage || leitnerState.targetLanguage || 'en';
+    const effectiveNative = nativeLanguage || leitnerState.nativeLanguage || (isRTL ? 'fa' : 'en');
+    const effectiveCefr = cefrLevel || leitnerState.cefrLevel || 'A1';
+    const decksPending = loadDecksIfNeeded([effectiveTarget, effectiveNative, 'en']);
     if (decksPending) await decksPending;
     const updated = enrollCardsInLeitner(
-      leitnerState.targetLanguage,
-      leitnerState.nativeLanguage,
-      leitnerState.cefrLevel,
+      effectiveTarget,
+      effectiveNative,
+      effectiveCefr,
       15
     );
     setLeitnerState({ ...updated });
@@ -187,10 +196,10 @@ export const LeitnerScreen: React.FC<Props> = ({
         sound.speakNative(currentDueItem.item.card.targetText, currentDueItem.item.card.targetLanguage);
       }
       recordLeitnerCardReview(currentDueItem.item.cardId, isCorrect);
-      // Give 3.5s to review translation/grammar or let user tap "متوجه شدم (بعدی)"
+      // Give 8s to review translation/grammar or let user tap "متوجه شدم (بعدی)"
       answerTimeoutRef.current = setTimeout(() => {
         proceedToNextLeitnerCard();
-      }, 3500);
+      }, 8000);
     }
   };
 
@@ -554,6 +563,41 @@ export const LeitnerScreen: React.FC<Props> = ({
                 </button>
               </div>
             )}
+          </div>
+        ) : leitnerState.cards.length === 0 ? (
+          /* Brand-new empty Leitner deck welcome */
+          <div className="bg-[var(--panel)] border border-[var(--line)] rounded-[28px] p-6 text-center space-y-4 shadow-xl relative overflow-hidden">
+            <div className="w-16 h-16 mx-auto rounded-3xl bg-[var(--lapis)]/15 text-[var(--lapis)] flex items-center justify-center shadow-inner">
+              <Box size={34} />
+            </div>
+
+            <div>
+              <h3 className="text-xl font-black text-[var(--ink)]">
+                {tx(isRTL, 'جعبه لایتنرت آمادهٔ شروعه!', 'Your Leitner Box is Ready!')}
+              </h3>
+              <p className="text-sm text-[var(--mute)] mt-2 leading-relaxed">
+                {tx(isRTL, 'هنوز کارتی در جعبه نداری. با دکمهٔ زیر ۱۵ کارت از زبان و سطح انتخابی‌ات اضافه کن تا مرور هوشمندت شروع بشه.', 'You have no cards yet. Tap below to add 15 cards at your chosen language & level and start spaced repetition.')}
+              </p>
+            </div>
+
+            <div className="space-y-2.5 pt-2">
+              <button
+                type="button"
+                onClick={handleEnrollMore}
+                className="w-full py-3.5 bg-[var(--lapis)] hover:bg-[#1a38a0] text-white text-sm sm:text-base font-black rounded-xl flex items-center justify-center gap-2 shadow-md cursor-pointer"
+              >
+                <Plus size={18} />
+                <span>{tx(isRTL, 'افزودن ۱۵ کارت جدید به جعبه لایتنر', 'Add 15 New Cards to Deck')}</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={onExit}
+                className="w-full py-3 border border-[var(--line)] text-sm font-bold text-[var(--mute)] hover:text-[var(--ink)] rounded-xl cursor-pointer"
+              >
+                {tx(isRTL, 'بازگشت به منوی اصلی', 'Back to Menu')}
+              </button>
+            </div>
           </div>
         ) : (
           /* All Daily Cards Completed! */

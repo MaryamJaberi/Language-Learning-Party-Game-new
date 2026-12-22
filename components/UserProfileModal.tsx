@@ -802,7 +802,7 @@ export const UserProfileModal: React.FC<Props> = ({
                     {tx(isRTL, 'بهترین رکورد ثبت‌شده شما', 'Your Personal Best')}
                   </span>
                   <div className="text-2xl font-bold text-[var(--ink)] font-display mt-0.5">
-                    {records.highestScore} <span className="text-xs text-amber-600 font-bold">{tx(isRTL, 'امتیاز', 'PTS')}</span>
+                    {records.highestScore ?? 0} <span className="text-xs text-amber-600 font-bold">{tx(isRTL, 'امتیاز', 'PTS')}</span>
                   </div>
                 </div>
                 <div className="w-12 h-12 rounded-full bg-amber-500/15 text-amber-600 flex items-center justify-center border border-amber-500/30 shadow-xs">
@@ -819,7 +819,7 @@ export const UserProfileModal: React.FC<Props> = ({
                     <span>{tx(isRTL, 'بیشترین زنجیره', 'Max Streak')}</span>
                   </div>
                   <div className="text-xl font-bold text-[var(--ink)] font-display">
-                    {records.maxStreak} <span className="text-xs font-normal text-[var(--mute)]">{tx(isRTL, 'کارت', 'cards')}</span>
+                    {records.maxStreak ?? 0} <span className="text-xs font-normal text-[var(--mute)]">{tx(isRTL, 'کارت', 'cards')}</span>
                   </div>
                 </div>
 
@@ -841,7 +841,7 @@ export const UserProfileModal: React.FC<Props> = ({
                     <span>{tx(isRTL, 'کلمات موفق', 'Correct Words')}</span>
                   </div>
                   <div className="text-xl font-bold text-[var(--ink)] font-display">
-                    {records.totalCardsGuessed}
+                    {records.totalCardsGuessed ?? 0}
                   </div>
                 </div>
 
@@ -852,7 +852,7 @@ export const UserProfileModal: React.FC<Props> = ({
                     <span>{tx(isRTL, 'مجموع امتیازها', 'Total Score')}</span>
                   </div>
                   <div className="text-xl font-bold text-[var(--ink)] font-display">
-                    {records.totalPoints}
+                    {records.totalPoints ?? 0}
                   </div>
                 </div>
               </div>
@@ -870,10 +870,10 @@ export const UserProfileModal: React.FC<Props> = ({
                     </div>
                     <div className="min-w-0">
                       <h3 className="text-sm font-bold text-[var(--ink)] truncate">
-                        {tx(isRTL, 'جعبه لایتنر ۵ خانه', '5-Box Leitner (Spaced Repetition)')}
+                        {tx(isRTL, 'جعبه لایتنر ۳ خانه', '3-Box Leitner (Spaced Repetition)')}
                       </h3>
                       <p className="text-[11px] text-[var(--mute)] truncate">
-                        {tx(isRTL, 'مرور روزانه طبق منحنی فراموشی ابینگهاوس', 'Daily spaced repetition intervals')}
+                        {tx(isRTL, 'مرور هوشمند با فاصله‌های ۱، ۳ و ۷ روزه', 'Smart spaced repetition (1, 3 & 7 days)')}
                       </p>
                     </div>
                   </div>
@@ -1031,7 +1031,7 @@ export const UserProfileModal: React.FC<Props> = ({
                         </div>
 
                         <div className="text-end font-mono font-bold text-xs text-[var(--lapis)]">
-                          {entry.score} <span className="text-[10px] text-[var(--mute)]">PTS</span>
+                          {entry.score} <span className="text-[10px] text-[var(--mute)]">{tx(isRTL, 'امتیاز', 'PTS')}</span>
                         </div>
                       </div>
                     );

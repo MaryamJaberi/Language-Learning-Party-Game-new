@@ -351,7 +351,7 @@ const IntroScreen: React.FC<Props> = ({
                 <div className="fixed inset-0 z-40" onClick={() => setIsThemeMenuOpen(false)} />
                 <div
                   data-testid="a11y-theme-menu"
-                  className="absolute top-12 start-0 z-50 w-72 max-w-[calc(100vw-2rem)] bg-[var(--panel)] border border-[var(--line)] rounded-2xl shadow-2xl p-3 text-start space-y-2.5 animate-fade-in"
+                  className="fixed top-16 inset-x-3 sm:inset-x-auto sm:absolute sm:top-12 sm:end-0 z-50 sm:w-72 max-w-[calc(100vw-1.5rem)] bg-[var(--panel)] border border-[var(--line)] rounded-2xl shadow-2xl p-3 text-start space-y-2.5 animate-fade-in"
                 >
                   <div className="flex items-center justify-between pb-2 border-b border-[var(--line)]">
                     <span className="text-xs font-black text-[var(--ink)]">
@@ -897,7 +897,7 @@ const IntroScreen: React.FC<Props> = ({
             rel="noopener noreferrer"
             className="hover:text-[var(--ink)] underline underline-offset-4 transition-colors cursor-pointer py-1 px-1.5"
           >
-            {t.webPolicy || (tx(isRTL, 'نسخه وب', 'Web Policy'))}
+            {tx(isRTL, 'سیاست حریم خصوصی', 'Web Privacy Policy')}
           </a>
           <span>•</span>
           <button

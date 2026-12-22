@@ -38,6 +38,7 @@ interface Props {
   initialSettings: SinglePlayerSettings;
   onClose: () => void;
   onStart: (settings: SinglePlayerSettings) => void;
+  onSettingsChange?: (settings: SinglePlayerSettings) => void;
   onPracticeMistakes?: () => void;
   onOpenLeitner?: () => void;
   onOpenPlacementTest?: () => void;
@@ -49,6 +50,7 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
   initialSettings,
   onClose,
   onStart,
+  onSettingsChange,
   onPracticeMistakes,
   onOpenLeitner,
   onOpenPlacementTest
@@ -97,13 +99,21 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
   const unmasteredCount = getSavedMistakes().filter(m => !m.mastered).length;
   const langsReady = isPracticeReady(settings.targetLanguage) && isPracticeReady(settings.nativeLanguage);
 
+  const handleSaveAndClose = () => {
+    const levelToUse = selectedLevel && selectedLevel !== 'all' ? selectedLevel : 'A1';
+    onSettingsChange?.({ ...settings, cefrLevel: levelToUse });
+    onClose();
+  };
+
   const handleStart = () => {
     const levelToUse = selectedLevel && selectedLevel !== 'all' ? selectedLevel : 'A1';
-    sound.playStartGame();
-    onStart({
+    const next = {
       ...settings,
       cefrLevel: levelToUse
-    });
+    };
+    onSettingsChange?.(next);
+    sound.playStartGame();
+    onStart(next);
   };
 
   return (
@@ -113,7 +123,7 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
       aria-modal="true"
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#0E1530]/65 backdrop-blur-sm animate-fade-in font-ui"
       dir={((isRTL ? 'rtl' : 'ltr'))}
-      onClick={onClose}
+      onClick={handleSaveAndClose}
     >
       <div 
         className="w-full max-w-md max-h-[92dvh] flex flex-col bg-[var(--panel)] border border-[var(--line)] rounded-[24px] shadow-2xl overflow-hidden text-[var(--ink)]"
@@ -134,7 +144,7 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
             type="button"
             onClick={() => {
               sound.playClick();
-              onClose();
+              handleSaveAndClose();
             }}
             className="w-10 h-10 rounded-full bg-[var(--bg)] hover:bg-[var(--line)] text-[var(--mute)] hover:text-[var(--ink)] border border-[var(--line)] flex items-center justify-center transition-all cursor-pointer shrink-0"
             aria-label={t.close || (tx(isRTL, 'بستن', 'Close'))}
@@ -509,11 +519,13 @@ const SinglePlayerSetupModal: React.FC<Props> = ({
         onClose={() => setPickerMode(null)}
         selectedLanguage={pickerMode === 'target' ? settings.targetLanguage : settings.nativeLanguage}
         onSelectLanguage={(lang) => {
-          if (pickerMode === 'target') {
-            setSettings(s => ({ ...s, targetLanguage: lang }));
-          } else {
-            setSettings(s => ({ ...s, nativeLanguage: lang }));
-          }
+          setSettings(s => {
+            const next = pickerMode === 'target'
+              ? { ...s, targetLanguage: lang, nativeLanguage: lang === s.nativeLanguage ? s.targetLanguage : s.nativeLanguage }
+              : { ...s, nativeLanguage: lang, targetLanguage: lang === s.targetLanguage ? s.nativeLanguage : s.targetLanguage };
+            onSettingsChange?.({ ...next, cefrLevel: selectedLevel && selectedLevel !== 'all' ? selectedLevel : 'A1' });
+            return next;
+          });
           setPickerMode(null);
         }}
         mode="single"

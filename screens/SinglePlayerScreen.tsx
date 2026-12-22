@@ -706,15 +706,22 @@ const SinglePlayerScreen: React.FC<Props> = ({
         return;
       }
 
-      if (e.key === '1' && quickQuizOptions[0]) {
-        submitAnswer(quickQuizOptions[0]);
-      } else if (e.key === '2' && quickQuizOptions[1]) {
-        submitAnswer(quickQuizOptions[1]);
-      } else if (e.key === '3' && quickQuizOptions[2]) {
-        submitAnswer(quickQuizOptions[2]);
-      } else if (e.key === '4' && quickQuizOptions[3]) {
-        submitAnswer(quickQuizOptions[3]);
-      } else if (e.key === ' ' || e.code === 'Space') {
+      if (!evaluation?.isCorrect && !skippedCardInfo && !puzzleActive) {
+        if (e.key === '1' && quickQuizOptions[0]) {
+          submitAnswer(quickQuizOptions[0]);
+          return;
+        } else if (e.key === '2' && quickQuizOptions[1]) {
+          submitAnswer(quickQuizOptions[1]);
+          return;
+        } else if (e.key === '3' && quickQuizOptions[2]) {
+          submitAnswer(quickQuizOptions[2]);
+          return;
+        } else if (e.key === '4' && quickQuizOptions[3]) {
+          submitAnswer(quickQuizOptions[3]);
+          return;
+        }
+      }
+      if (e.key === ' ' || e.code === 'Space') {
         e.preventDefault();
         handlePlayAudio();
       } else if (e.key.toLowerCase() === 's') {
@@ -1064,10 +1071,16 @@ const SinglePlayerScreen: React.FC<Props> = ({
 
   const handleNextCard = (skipCurrent: boolean = false) => {
     if (!currentCard) return;
+    if (autoAdvanceTimerRef.current) {
+      clearTimeout(autoAdvanceTimerRef.current);
+      autoAdvanceTimerRef.current = null;
+    }
+    try { (document.activeElement as HTMLElement | null)?.blur?.(); } catch {}
     sound.playClick();
 
     const willRequeue = skipCurrent && !evaluation?.isCorrect;
     if (willRequeue) {
+      setStreak(0);
       // Mark as skipped/failed
       const timeSpent = Math.max(1, Math.round((Date.now() - startTimeRef.current) / 1000));
       const resEntry: SinglePlayerCardResult = {
@@ -1102,8 +1115,12 @@ const SinglePlayerScreen: React.FC<Props> = ({
           10,
           false
         );
-        setCards(prev => [...prev, ...moreCards]);
-        setCurrentIndex(prev => prev + 1);
+        if (moreCards.length > 0) {
+          setCards(prev => [...prev, ...moreCards]);
+          setCurrentIndex(prev => prev + 1);
+        } else {
+          finishSession(results);
+        }
       } else {
         // Finished all cards! Build report
         finishSession([...results, ...(evaluation?.isCorrect ? [] : [{
@@ -1798,9 +1815,27 @@ const SinglePlayerScreen: React.FC<Props> = ({
                 )}
                 <div className="flex-1 min-w-0">
                   <div className="font-bold text-sm text-[var(--ink)] leading-snug">
-                    {evaluation.isCorrect || isRevealed
-                      ? evaluation.feedbackMessage
-                      : tx(isRTL, 'هنوز دقیق نیست! دوباره تلاش کن یا «مشاهده پاسخ» را بزن.', 'Not quite yet! Try again or tap Show Answer.')}
+                    {evaluation.isCorrect ? (
+                      evaluation.feedbackMessage
+                    ) : isRevealed ? (
+                      <div className="space-y-1">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <span className="text-rose-700 dark:text-rose-300 font-black">
+                            {tx(isRTL, 'پاسخ درست:', 'Correct answer:')}
+                          </span>
+                          <span dir="auto" className="text-base font-black text-emerald-700 dark:text-emerald-300">
+                            {settings.displayMode === 'translate_to_native' ? currentCard?.translation : currentCard?.targetText}
+                          </span>
+                        </div>
+                        {currentCard?.pronunciation && (
+                          <div className="text-xs font-bold text-[var(--turq)]">
+                            {tx(isRTL, 'تلفظ:', 'Pronunciation:')} {currentCard.pronunciation}
+                          </div>
+                        )}
+                      </div>
+                    ) : (
+                      tx(isRTL, 'هنوز دقیق نیست! دوباره تلاش کن یا «مشاهده پاسخ» را بزن.', 'Not quite yet! Try again or tap Show Answer.')
+                    )}
                   </div>
                   {evaluation.isCorrect && (
                     <div className="text-[11px] text-emerald-700 dark:text-emerald-300 mt-0.5 font-bold">
@@ -1855,7 +1890,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
                   </button>
                   )}
 
-                  {!isRevealed && (
+                  {!isRevealed ? (
                   <button
                     type="button"
                     onClick={() => {
@@ -1866,6 +1901,15 @@ const SinglePlayerScreen: React.FC<Props> = ({
                   >
                     <Eye size={14} />
                     <span>{tx(isRTL, 'مشاهده پاسخ', 'Show Answer')}</span>
+                  </button>
+                  ) : (
+                  <button
+                    type="button"
+                    onClick={() => handleNextCard(true)}
+                    className="btn-turq !min-h-[38px] !text-xs !py-1.5 !px-3.5 flex items-center gap-1.5 cursor-pointer shadow-xs"
+                  >
+                    <span>{t.nextCard || tx(isRTL, 'کارت بعدی', 'Next Card')}</span>
+                    <ArrowRight size={13} className={isRTL ? 'rotate-180' : ''} />
                   </button>
                   )}
                 </div>

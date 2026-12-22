@@ -463,7 +463,7 @@ export const OnlineDuelScreen: React.FC<Props> = ({
           {/* Main Target prompt + audio */}
           <div className="py-2 flex items-center justify-center gap-2">
             <h3 className="text-xl sm:text-2xl font-black text-[var(--ink)] leading-snug">
-              {currentCard.prompt || currentCard.translation}
+              {currentCard.translation || currentCard.prompt}
             </h3>
             <button
               type="button"
