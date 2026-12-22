@@ -36817,5 +36817,236 @@
    "ja": "大丈夫だよ。頑張って！",
    "ko": "잘할 거야. 행운을 빌어!"
   }
+ },
+ "pat_en_get_bring_take_1": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at dinner a father who ate something very spicy fans his red face and his son runs to the kitchen for water",
+  "moment": "At a family dinner table with a big bowl of red chili stew and a small red chili pepper on the side: Sam, face bright red and eyes watering, fans his open mouth with one hand and points toward the kitchen door with the other; Timo jumps up from his chair holding an empty glass and runs toward the kitchen",
+  "show": [
+   "dinner table with a bowl of red chili stew and a red chili pepper",
+   "Sam with a bright red face fanning his mouth",
+   "Sam pointing to the kitchen door",
+   "Timo running toward the kitchen with an empty glass"
+  ],
+  "hook": "Sam's bright red face after the spicy stew",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ],
+  "reply": "OK, Dad! I'm going!",
+  "reply_show": "Timo runs toward the kitchen holding an empty glass",
+  "reply_tr": {
+   "nl": "Oké, papa! Ik ga al!",
+   "de": "Okay, Papa! Ich gehe schon!",
+   "fr": "D'accord, papa ! J'y vais !",
+   "es": "¡Vale, papá! ¡Ya voy!",
+   "it": "Ok, papà! Vado!",
+   "pt": "Tá bom, pai! Já vou!",
+   "tr": "Tamam baba! Gidiyorum!",
+   "pl": "Dobrze, tato! Już idę!",
+   "uk": "Добре, тату! Уже біжу!",
+   "ar": "حسنًا يا أبي! أنا ذاهب!",
+   "fa": "باشه بابا! الان میرم!",
+   "hi": "ठीक है, पापा! मैं जा रहा हूँ!",
+   "zh": "好的，爸爸！我这就去！",
+   "ja": "わかった、パパ！今行く！",
+   "ko": "알았어요, 아빠! 갈게요!"
+  }
+ },
+ "pat_en_quick_1": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a young man stands at his closed front door patting his empty pockets while his keys lie on the table inside, and the neighbour holds up a spare key",
+  "moment": "In front of the closed door of a terraced house, with a window beside it through which a key ring is visible lying on a table inside: Adam with shopping bags at his feet pats his empty jeans pockets with a worried face; Grandma Rosa from the house next door leans over the low hedge and holds up a single spare key with a kind smile",
+  "show": [
+   "closed front door of a terraced house",
+   "window showing a key ring on a table inside",
+   "Adam patting his empty pockets, worried",
+   "shopping bags at his feet",
+   "Rosa leaning over the hedge holding up a spare key"
+  ],
+  "hook": "the keys visible inside through the window while the door is shut",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "rosa"
+  ],
+  "reply": "Don't worry, I have a spare key.",
+  "reply_show": "Rosa holds up a spare key over the hedge",
+  "reply_tr": {
+   "nl": "Geen zorgen, ik heb een reservesleutel.",
+   "de": "Keine Sorge, ich habe einen Ersatzschlüssel.",
+   "fr": "Pas de souci, j'ai un double de la clé.",
+   "es": "No te preocupes, tengo una llave de repuesto.",
+   "it": "Non preoccuparti, ho una chiave di scorta.",
+   "pt": "Não se preocupe, eu tenho uma chave reserva.",
+   "tr": "Merak etme, bende yedek anahtar var.",
+   "pl": "Spokojnie, mam zapasowy klucz.",
+   "uk": "Не хвилюйся, у мене є запасний ключ.",
+   "ar": "لا تقلق، عندي مفتاح احتياطي.",
+   "fa": "نگران نباش، من کلید یدک دارم.",
+   "hi": "चिंता मत करो, मेरे पास दूसरी चाबी है।",
+   "zh": "别担心，我有备用钥匙。",
+   "ja": "心配しないで、合鍵があるよ。",
+   "ko": "걱정 마, 나한테 여분 열쇠 있어."
+  }
+ },
+ "pat_en_quick_2": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "outside a bike rack a man points at a young woman's completely flat back tyre",
+  "moment": "At a city bike rack full of bicycles next to a canal: Nika is about to get on her bike with her bag on her shoulder; Omid stops beside her and points down at her back tyre, which is completely flat and squashed against the ground; Nika looks down and slaps her forehead",
+  "show": [
+   "city bike rack with bicycles by a canal",
+   "Nika's bicycle with a completely flat, squashed back tyre",
+   "Omid pointing down at the tyre",
+   "Nika slapping her forehead"
+  ],
+  "hook": "the completely flat back tyre squashed on the ground",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "nika"
+  ],
+  "reply": "Oh no! I'll walk, then.",
+  "reply_show": "Nika slaps her forehead and starts to push the bike",
+  "reply_tr": {
+   "nl": "O nee! Dan ga ik lopen.",
+   "de": "Oh nein! Dann gehe ich zu Fuß.",
+   "fr": "Oh non ! Je vais marcher, alors.",
+   "es": "¡Oh, no! Entonces iré andando.",
+   "it": "Oh no! Allora vado a piedi.",
+   "pt": "Ah, não! Então vou a pé.",
+   "tr": "Eyvah! O zaman yürürüm.",
+   "pl": "O nie! To pójdę pieszo.",
+   "uk": "Ой, ні! Тоді піду пішки.",
+   "ar": "يا إلهي! سأمشي إذن.",
+   "fa": "ای وای! پس پیاده می‌رم.",
+   "hi": "अरे नहीं! तो मैं पैदल चली जाऊँगी।",
+   "zh": "哦不！那我走路去吧。",
+   "ja": "ああ、もう！じゃあ歩いて行くよ。",
+   "ko": "이런! 그럼 걸어갈게."
+  }
+ },
+ "pat_en_have_been_3": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "in a doctor's room a tired woman yawns in the patient chair and the doctor gets ready to check her blood pressure",
+  "moment": "In a bright doctor's room with an examination bed, a desk and a plant: Leila sits in the patient chair with dark rings under her eyes, yawning widely and resting her head on one hand; Adam the doctor in a white coat with a stethoscope around his neck holds up a blood pressure cuff and leans toward her kindly",
+  "show": [
+   "doctor's room with an examination bed and desk",
+   "Leila yawning in the patient chair with dark rings under her eyes",
+   "Adam the doctor in a white coat with stethoscope",
+   "blood pressure cuff in Adam's hands"
+  ],
+  "hook": "Leila's big yawn and tired eyes in the patient chair",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Let's check your blood pressure.",
+  "reply_show": "Adam holds up the blood pressure cuff and leans toward her arm",
+  "reply_tr": {
+   "nl": "Laten we uw bloeddruk meten.",
+   "de": "Lassen Sie uns Ihren Blutdruck messen.",
+   "fr": "Prenons votre tension.",
+   "es": "Vamos a tomarle la tensión.",
+   "it": "Misuriamo la pressione.",
+   "pt": "Vamos medir a sua pressão.",
+   "tr": "Tansiyonunuzu ölçelim.",
+   "pl": "Zmierzmy ciśnienie.",
+   "uk": "Давайте поміряємо тиск.",
+   "ar": "دعينا نقيس ضغط دمك.",
+   "fa": "بیایید فشارتون رو بگیریم.",
+   "hi": "चलिए आपका ब्लड प्रेशर देखते हैं।",
+   "zh": "我们来量一下血压。",
+   "ja": "血圧を測りましょう。",
+   "ko": "혈압을 재 볼게요."
+  }
+ },
+ "pat_en_be_get_1": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "two women chat over a garden fence and one shows with a thought cloud that she is going hiking at the weekend",
+  "moment": "Over a low wooden garden fence between two gardens on a Friday afternoon: Leila leans on the fence with a curious smile and a cup of coffee; Zara, a grown-up woman as tall as Leila, on the other side holds up a pair of hiking boots, a thought cloud above her showing green mountains and a forest path",
+  "show": [
+   "low wooden garden fence between two gardens",
+   "Leila leaning on the fence with a cup of coffee",
+   "Zara holding up a pair of hiking boots",
+   "thought cloud with green mountains and a forest path"
+  ],
+  "hook": "the hiking boots held up under the mountain thought cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "I'm going hiking!",
+  "reply_show": "Zara holds up her hiking boots under a thought cloud of mountains",
+  "reply_tr": {
+   "nl": "Ik ga wandelen in de bergen!",
+   "de": "Ich gehe wandern!",
+   "fr": "Je vais faire de la randonnée !",
+   "es": "¡Me voy de senderismo!",
+   "it": "Vado a fare un'escursione!",
+   "pt": "Vou fazer uma trilha!",
+   "tr": "Doğa yürüyüşüne gidiyorum!",
+   "pl": "Idę w góry na wędrówkę!",
+   "uk": "Я йду в похід!",
+   "ar": "سأذهب للمشي في الجبال!",
+   "fa": "می‌رم کوه‌پیمایی!",
+   "hi": "मैं हाइकिंग पर जा रही हूँ!",
+   "zh": "我要去徒步！",
+   "ja": "ハイキングに行くの！",
+   "ko": "나 등산 가!"
+  }
  }
 }
