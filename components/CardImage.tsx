@@ -113,7 +113,7 @@ async function resolveConceptId(card: CardLike, manifest: Manifest): Promise<str
   return undefined;
 }
 
-export default function CardImage({ card, className = '' }: { card?: CardLike | null; className?: string }) {
+export default function CardImage({ card, className = '', hideDialogue = false }: { card?: CardLike | null; className?: string; hideDialogue?: boolean }) {
   const [src, setSrc] = useState<string | null>(null);
   const [resolvedCid, setResolvedCid] = useState<string | undefined>(undefined);
   const [ratio, setRatio] = useState('3 / 4');
@@ -172,7 +172,7 @@ export default function CardImage({ card, className = '' }: { card?: CardLike | 
       />
     </div>
   );
-  if (!dialogue) return img;
+  if (!dialogue || hideDialogue) return img;
   return (
     <>
       {img}

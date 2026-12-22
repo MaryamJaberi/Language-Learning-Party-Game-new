@@ -165,11 +165,19 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
       48,
       false
     );
-    return orderDictionaryItems<LanguageCard>(
+    const ordered = orderDictionaryItems<LanguageCard>(
       cards,
       (c) => `lvl_${dictLevel}_${c.id}`,
       (c) => c.targetText
     );
+    // In Words tab, prioritize shorter vocabulary & idioms before long multi-clause sentences
+    return [...ordered].sort((a, b) => {
+      const aWords = (a.targetText || '').trim().split(/\s+/).length;
+      const bWords = (b.targetText || '').trim().split(/\s+/).length;
+      const aShort = aWords <= 5 ? 0 : 1;
+      const bShort = bWords <= 5 ? 0 : 1;
+      return aShort - bShort;
+    });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dictLevel, target, native, shuffleNonce, decksReady]);
 
@@ -203,12 +211,12 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
   };
 
   const LangPick = ({ value, onChange, label }: { value: DictLang; onChange: (l: DictLang) => void; label: string }) => (
-    <label className="flex items-center gap-1.5 text-[11px] font-bold text-[var(--mute)]">
+    <label className="inline-flex items-center gap-1.5 text-xs font-bold text-[var(--mute)]">
       <span>{label}</span>
       <select
         value={value}
         onChange={(e) => onChange(e.target.value as DictLang)}
-        className="h-9 rounded-xl border border-[var(--line)] bg-[var(--panel)] px-2.5 py-1 leading-normal text-xs font-black text-[var(--ink)] cursor-pointer"
+        className="h-9 rounded-xl border border-[var(--line)] bg-[var(--panel)] px-3 py-0 text-xs font-black text-[var(--ink)] cursor-pointer align-middle"
       >
         {LANGS.map((l) => (
           <option key={l} value={l}>
@@ -242,8 +250,8 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
             <p className="text-[11px] text-[var(--mute)] font-medium leading-snug">
               {tx(
                 isRTL,
-                'روی دکمهٔ صدا بزن تا بشنوی (یکی‌درمیان عادی و آهسته). واژه‌ها را «بلدم» یا «جدید» نشانه‌گذاری کن.',
-                'Tap the audio button to hear (alternates normal & slow). Mark words Known or New for smart practice.'
+                'تلفظ عادی و شمرده را بشنو و واژه‌ها را «بلدم» یا «جدید» نشانه‌گذاری کن.',
+                'Listen at normal or slow speed and mark words Known or New for smart practice.'
               )}
             </p>
           </div>
@@ -449,7 +457,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                 )}
               </div>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5" role="list">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5 items-start" role="list">
               {levelFilteredCards.map((card) => {
                 const key = `lvl_${dictLevel}_${card.id}`;
                 const rec = mastery[key];
@@ -461,7 +469,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                     key={card.id}
                     role="listitem"
                     data-testid={`dict-lvl-card-${card.id}`}
-                    className={`rounded-2xl border p-3 flex flex-col justify-between gap-2 transition-all ${
+                    className={`rounded-2xl border p-3 flex flex-col gap-2.5 transition-all ${
                       isKnown
                         ? 'border-emerald-400/60 bg-emerald-500/[0.04]'
                         : isNew
@@ -470,13 +478,13 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                     }`}
                   >
                     <div className="space-y-1 text-start">
-                      <CardImage card={card} className="mb-1.5" />
+                      <CardImage card={card} hideDialogue className="mb-1.5" />
                       <div className="flex items-center justify-between gap-2">
                         <span className="px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--turq)] text-[10px] font-black" dir="ltr">
                           {card.cefrLevel || dictLevel}
                         </span>
                         {card.topic && (() => {
-                          const rawTopic = card.topic.replace(/^CAT_/, '').toUpperCase();
+                          const rawTopic = card.topic.replace(/^CAT_/, '').replace(/^(A1|A2|B1|B2|C1|C2)/i, '').trim().toUpperCase();
                           const TOPIC_FA: Record<string, string> = {
                             SMALLTALK: 'گپ‌وگفت',
                             EVERYDAY: 'روزمره',
@@ -492,8 +500,46 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                             HOME: 'خانه',
                             EMOTIONS: 'احساسات',
                             MONEY: 'پول و بانک',
+                            BASIC: 'پایه',
+                            BASICS: 'پایه',
+                            TIME: 'زمان',
+                            MONTHS: 'ماه‌ها',
+                            DAYS: 'روزها',
+                            NUMBERS: 'اعداد',
+                            COLORS: 'رنگ‌ها',
+                            LANGUAGE: 'زبان',
+                            LEGAL: 'حقوقی',
+                            ENVIRONMENT: 'محیط زیست',
+                            EDUCATION: 'آموزش',
+                            CLOSING: 'جمع‌بندی',
+                            NEGOTIATION: 'مذاکره',
+                            IDIOM: 'اصطلاح',
+                            IDIOMS: 'اصطلاحات',
+                            COMPLAINTS: 'شکایات',
+                            APPOINTMENTS: 'قرار ملاقات',
+                            BUSINESS: 'کسب‌وکار',
+                            GREETINGS: 'احوال‌پرسی',
+                            RESTAURANT: 'رستوران',
+                            TRANSPORT: 'حمل‌ونقل',
+                            WEATHER: 'آب‌وهوا',
+                            SPORTS: 'ورزش',
+                            CULTURE: 'فرهنگ',
+                            TECHNOLOGY: 'فناوری',
+                            MEDIA: 'رسانه',
+                            POLITICS: 'سیاست',
+                            OBJECTS: 'اشیا',
+                            ANIMALS: 'حیوانات',
+                            PLACES: 'مکان‌ها',
+                            JOBS: 'شغل‌ها',
+                            CLOTHES: 'پوشاک',
+                            BODY: 'بدن',
+                            HOBBIES: 'سرگرمی',
+                            OPINION: 'دیدگاه',
+                            FINANCE: 'مالی',
+                            ACADEMIC: 'دانشگاهی',
                           };
-                          const label = isRTL ? (TOPIC_FA[rawTopic] || card.topic.replace(/^CAT_/, '')) : card.topic.replace(/^CAT_/, '');
+                          const cleanFallback = card.topic.replace(/^CAT_/, '').replace(/^(A1|A2|B1|B2|C1|C2)/i, '').trim();
+                          const label = isRTL ? (TOPIC_FA[rawTopic] || cleanFallback || 'عمومی') : (cleanFallback || card.topic);
                           return (
                             <span className="text-[10px] font-bold text-[var(--mute)] truncate">
                               {label}
