@@ -806,7 +806,9 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
         </section>
       )}
 
-      {/* PANEL 1: SIDE-BY-SIDE NATIVE & LEARNING LANGUAGES */}
+      {/* PANEL 1: SIDE-BY-SIDE NATIVE & LEARNING LANGUAGES — Shown only in Local mode */}
+      {partyTab === 'local' && (
+      <>
       <section className="panel space-y-3" id="nativeLangContainer">
         {/* Actionable Error if user deselects all learning languages */}
         {langError && (
@@ -1152,6 +1154,8 @@ const SetupScreen: React.FC<Props> = ({ settings, onSave, onNext, onBack, onOpen
           </div>
         )}
       </section>
+      </>
+      )}
 
       {/* PANEL 3: PLAYER COUNT (4, 6, 8) — Shown only in Local mode */}
       {partyTab === 'local' && (

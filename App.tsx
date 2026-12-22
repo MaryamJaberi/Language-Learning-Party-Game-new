@@ -1419,6 +1419,9 @@ const App: React.FC = () => {
       {currentScreen === 'LEITNER' && (
         <LeitnerScreen
           language={settings.language}
+          targetLanguage={(settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'en') as Language}
+          nativeLanguage={(settings.nativeLanguage || settings.language || (isRtlLang(settings.language) ? 'fa' : 'en')) as Language}
+          cefrLevel={(settings.cefrLevel && settings.cefrLevel !== 'all' ? settings.cefrLevel : singlePlayerSettings.cefrLevel || 'A1') as CEFRLevel}
           onExit={() => setCurrentScreen('INTRO')}
           isRTL={isRtlLang(settings.language)}
         />
@@ -1430,6 +1433,15 @@ const App: React.FC = () => {
         language={settings.language}
         initialSettings={singlePlayerSettings}
         onClose={() => setIsSingleSetupOpen(false)}
+        onSettingsChange={(nextSolo) => {
+          setSinglePlayerSettings(nextSolo);
+          saveSettings({
+            ...settings,
+            targetLanguages: [nextSolo.targetLanguage],
+            nativeLanguage: nextSolo.nativeLanguage,
+            cefrLevel: nextSolo.cefrLevel
+          });
+        }}
         onStart={handleStartSinglePlayer}
         onPracticeMistakes={handlePracticeMistakes}
         onOpenLeitner={() => {
