@@ -5,9 +5,12 @@ import CardScene from './CardScene';
 import { ResilientImg } from '../src/visual/ArtImage';
 import { fetchContentJSON, resolveCardImageUrl } from '../contentStore';
 import { topicCategory, TOPIC_ORDER } from '../src/visual/topicCategories';
-import { tUI } from '../ui';
+import { tUI, isRtlLang } from '../ui';
 import { tx, txt, uiDigits } from '../i18n/runtime';
 import { sound } from '../soundManager';
+import { isCardLevelAllowed } from '../phraseBank';
+import { getUniqueCardsForSession } from '../contentEngine';
+import type { CEFRLevel, Language } from '../types';
 import {
   enrollDictionaryItemInLeitner,
   getMasteryMap,
@@ -26,7 +29,7 @@ import {
  * - پخش صدای یکی‌درمیان: بار اول عادی (1.0)، بار دوم آهسته (0.68).
  * - نشانه‌گذاری «بلدم ✓»، «جدید ★» و «+ لایتنر» + ترتیب تازه در هر بازدید.
  */
-type Meta = { conceptId: string; topic?: string; cefrLevel?: string; level?: string; excluded?: boolean };
+type Meta = { conceptId: string; topic?: string; rawLevel?: string; cefrLevel?: string; level?: string; excluded?: boolean };
 type Deck = Record<string, { text: string }>;
 
 export interface Picture { file: string; ratio: string; cards: string[]; cat: string; cefrLevel?: string; dialogue?: DialogueLine[] }
@@ -85,7 +88,7 @@ export default function SentencePictures({ target, native, isRTL, language, kind
         for (const x of meta) {
           if (!x.excluded) {
             topicOf[x.conceptId] = x.topic;
-            levelOf[x.conceptId] = x.cefrLevel || x.level;
+            levelOf[x.conceptId] = x.rawLevel || x.cefrLevel || x.level;
           }
         }
         const grouped = groupPictures(m, topicOf).map((p) => ({
@@ -146,12 +149,12 @@ export default function SentencePictures({ target, native, isRTL, language, kind
       out.push({ ...p, cards: sentenceCards });
     }
     if (levelFilter && levelFilter !== 'all') {
-      const normalizedFilter = levelFilter === 'A0' ? 'Pre-A1' : levelFilter;
-      const matched = out.filter((p) => {
-        const raw = (p.cefrLevel || 'A1').replace(/\+$/, '');
-        return raw === normalizedFilter || raw === levelFilter || (levelFilter === 'A0' && raw === 'A1');
+      const targetCefr = (levelFilter === 'A0' ? 'Pre-A1' : levelFilter) as CEFRLevel;
+      // Strict level lock: NEVER fall back to unfiltered A0/A1 sentences when a higher level (e.g. C1) has 0 Canva images yet
+      return out.filter((p) => {
+        if (!p.cefrLevel) return false;
+        return isCardLevelAllowed(p.cefrLevel, targetCefr);
       });
-      if (matched.length > 0) return matched;
     }
     return out;
   }, [pictures, tDeck, nDeck, kind, target, levelFilter]);
@@ -213,12 +216,78 @@ export default function SentencePictures({ target, native, isRTL, language, kind
     return <p className="text-xs text-[var(--mute)] text-center py-6">{tx(isRTL, 'در حال بارگذاری…', 'Loading…')}</p>;
   }
   if (cats.length === 0) {
+    // When a CEFR level (e.g. C1) has 0 Canva illustrations yet, NEVER leak A1 sentences:
+    // show an honest level notice + real text sentences from that exact CEFR level with audio!
+    const textFallbackCards =
+      kind === 'sentences' && levelFilter && levelFilter !== 'all'
+        ? getUniqueCardsForSession(
+            target as Language,
+            native as Language,
+            (levelFilter === 'A0' ? 'Pre-A1' : levelFilter) as CEFRLevel,
+            [],
+            24,
+            false
+          ).filter((c) => isTrueSentenceText(c.targetText))
+        : [];
+
+    if (textFallbackCards.length > 0) {
+      return (
+        <div className="space-y-3" data-testid={`sentence-text-fallback-${levelFilter}`}>
+          <div className="rounded-2xl border border-[var(--line)] bg-[var(--lapis-soft)]/50 px-3.5 py-2.5 text-xs font-bold text-[var(--ink)] leading-relaxed text-start">
+            {tx(
+              isRTL,
+              `تصویرهای Canva برای جمله‌های سطح ${levelFilter} به‌زودی اضافه می‌شوند — فعلاً جمله‌های واقعی سطح ${levelFilter} را با تلفظ عادی و شمرده تمرین کن:`,
+              `Canva illustrations for Level ${levelFilter} sentences are coming soon — practice real Level ${levelFilter} sentences with audio below:`
+            )}
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5" role="list">
+            {textFallbackCards.map((c) => (
+              <div
+                key={c.id}
+                role="listitem"
+                className="rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-3 space-y-2 text-start"
+              >
+                <div className="text-sm font-black text-[var(--ink)] leading-snug" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'}>
+                  {c.targetText}
+                </div>
+                <div className="text-xs font-bold text-[var(--mute)] leading-snug" dir={isRtlLang(native as any) ? 'rtl' : 'ltr'}>
+                  {c.translation}
+                </div>
+                <div className="flex items-center gap-2 pt-0.5">
+                  <button
+                    type="button"
+                    onClick={() => sound.speakNative(c.targetText, target)}
+                    className="min-h-[34px] px-3 py-1 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] text-xs font-black flex items-center gap-1 cursor-pointer active:scale-95"
+                  >
+                    <Volume2 size={13} />
+                    <span>{tx(isRTL, 'پخش صدا', 'Play')}</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => sound.speakSlow(c.targetText, target)}
+                    className="min-h-[34px] px-3 py-1 rounded-xl bg-[var(--bg)] border border-[var(--turq)]/40 text-[var(--ink)] text-xs font-black flex items-center gap-1 cursor-pointer active:scale-95"
+                  >
+                    <span>{tx(isRTL, 'شمرده', 'Slow')}</span>
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+    }
+
     return (
-      <p className="text-xs text-[var(--mute)] text-center py-6">
-        {kind === 'dialogues'
-          ? tx(isRTL, 'هنوز برای این زبان گفت‌وگوی تصویری نداریم.', 'No picture dialogues for this language yet.')
-          : tx(isRTL, 'هنوز برای این زبان جمله‌ای با تصویر نداریم.', 'No picture sentences for this language yet.')}
-      </p>
+      <div className="py-10 px-4 text-center space-y-1.5" data-testid={`sentence-empty-${levelFilter}`}>
+        <p className="text-sm font-black text-[var(--ink)]">
+          {kind === 'dialogues'
+            ? tx(isRTL, `هنوز گفت‌وگوی تصویری برای سطح ${levelFilter} اضافه نشده است.`, `No illustrated dialogues for Level ${levelFilter} yet.`)
+            : tx(isRTL, `هنوز برای این سطح جمله‌ای با تصویر نداریم.`, `No picture sentences for this level yet.`)}
+        </p>
+        <p className="text-xs font-medium text-[var(--mute)]">
+          {tx(isRTL, 'می‌توانی سطح دیگری انتخاب کنی یا از بخش «واژه‌ها» برای تمرین این سطح استفاده کنی.', 'Try another level or switch to Words to practice this level.')}
+        </p>
+      </div>
     );
   }
 
@@ -261,7 +330,7 @@ export default function SentencePictures({ target, native, isRTL, language, kind
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3" role="list" aria-label={txt(isRTL, '{0} تصویر', '{0} pictures', [counts[active!] || 0])}>
-        {orderedActive.map((p) => {
+        {orderedActive.map((p, picIdx) => {
           const primaryCid = p.cards[0] || p.file;
           const primaryTargetText = p.dialogue
             ? p.dialogue.map((l) => lineText(l, target) || '').filter(Boolean).join(' ')
@@ -299,7 +368,7 @@ export default function SentencePictures({ target, native, isRTL, language, kind
                     <ResilientImg
                       src={resolveCardImageUrl(p.file)}
                       alt=""
-                      loading="eager"
+                      loading={picIdx < 4 ? 'eager' : 'lazy'}
                       decoding="async"
                       onFail={() => setFailedFiles((prev) => ({ ...prev, [p.file]: true }))}
                       className="block w-full h-full object-cover"

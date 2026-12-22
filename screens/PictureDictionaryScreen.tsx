@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { loadManifest } from '../components/CardImage';
+import CardImage, { loadManifest } from '../components/CardImage';
 import { resolveCardImageUrl } from '../contentStore';
+import { loadDecksIfNeeded } from '../phraseBank';
 import { ArrowLeft, ArrowRight, Volume2, Volume1, BookOpenText, Check, Sparkles, Shuffle, Layers } from 'lucide-react';
 import LexThumb from '../src/visual/LexThumb';
 import ArtThumb, { artHasVisual } from '../src/visual/ArtThumb';
@@ -96,6 +97,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
   const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
   const [mastery, setMastery] = useState<MasteryMap>(() => getMasteryMap());
   const [shuffleNonce, setShuffleNonce] = useState(0);
+  const [decksReady, setDecksReady] = useState(0);
   // Tracks the last spoken speed per card so UI can briefly show 0.7x when playing slow
   const [lastSpeedByKey, setLastSpeedByKey] = useState<Record<string, 'normal' | 'slow'>>({});
   const slowNextRef = useRef<Record<string, boolean>>({});
@@ -115,6 +117,15 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
       alive = false;
     };
   }, []);
+
+  useEffect(() => {
+    let alive = true;
+    const pending = loadDecksIfNeeded([target, native, 'en']);
+    if (pending) {
+      pending.then(() => { if (alive) setDecksReady((n) => n + 1); }).catch(() => {});
+    }
+    return () => { alive = false; };
+  }, [target, native]);
 
   const cat = useMemo(() => LEXICON.find((c) => c.id === catId) || LEXICON[0], [catId]);
   const titleKey = (['fa', 'en', 'nl', 'de'].includes(language.split('-')[0]) ? language.split('-')[0] : 'en') as 'fa' | 'en' | 'nl' | 'de';
@@ -160,7 +171,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
       (c) => c.targetText
     );
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [dictLevel, target, native, shuffleNonce]);
+  }, [dictLevel, target, native, shuffleNonce, decksReady]);
 
   const toggleKnown = (entry: LexEntry) => {
     sound.playClick();
@@ -459,6 +470,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                     }`}
                   >
                     <div className="space-y-1 text-start">
+                      <CardImage card={card} className="mb-1.5" />
                       <div className="flex items-center justify-between gap-2">
                         <span className="px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--turq)] text-[10px] font-black" dir="ltr">
                           {card.cefrLevel || dictLevel}
