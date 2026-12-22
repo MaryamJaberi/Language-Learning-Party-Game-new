@@ -4,7 +4,7 @@ export const PLACEMENT_LADDER: CEFRLevel[] = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 
 export const PLACEMENT_MIN_STEPS = 8;
 export const PLACEMENT_MAX_STEPS = 10;
 
-export type PlacementMode = 'reading_choice' | 'listening_choice' | 'cloze_typing';
+export type PlacementMode = 'reading_choice' | 'listening_choice' | 'cloze_typing' | 'grammar' | 'vocab' | 'reading';
 
 export interface PlacementAttempt {
   level: CEFRLevel;
@@ -19,6 +19,8 @@ export interface PlacementSkillSummary {
   reading: { correct: number; total: number };
   listening: { correct: number; total: number };
   production: { correct: number; total: number };
+  grammar?: { correct: number; total: number };
+  vocab?: { correct: number; total: number };
 }
 
 export interface PlacementEvaluationResult {
@@ -229,6 +231,8 @@ export function evaluatePlacementSession(attempts: PlacementAttempt[]): Placemen
     reading: { correct: 0, total: 0 },
     listening: { correct: 0, total: 0 },
     production: { correct: 0, total: 0 },
+    grammar: { correct: 0, total: 0 },
+    vocab: { correct: 0, total: 0 },
   };
 
   for (const a of attempts) {
@@ -238,6 +242,16 @@ export function evaluatePlacementSession(attempts: PlacementAttempt[]): Placemen
     } else if (a.mode === 'cloze_typing') {
       skills.production.total += 1;
       if (a.isCorrect) skills.production.correct += 1;
+    } else if (a.mode === 'grammar') {
+      skills.grammar!.total += 1;
+      if (a.isCorrect) skills.grammar!.correct += 1;
+      skills.production.total += 1;
+      if (a.isCorrect) skills.production.correct += 1;
+    } else if (a.mode === 'vocab') {
+      skills.vocab!.total += 1;
+      if (a.isCorrect) skills.vocab!.correct += 1;
+      skills.reading.total += 1;
+      if (a.isCorrect) skills.reading.correct += 1;
     } else {
       skills.reading.total += 1;
       if (a.isCorrect) skills.reading.correct += 1;
