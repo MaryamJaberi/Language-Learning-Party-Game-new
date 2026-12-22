@@ -16,6 +16,7 @@ import {
   getLeitnerState, 
   enrollMissedCardsInLeitner, 
   recordLeitnerCardReview,
+  checkAndApplyDailyDecay,
   LEITNER_INTERVALS, 
   MAX_LEITNER_CARDS 
 } from '../leitnerBoxService';
@@ -449,5 +450,83 @@ describe('3. Missed-cards Review & Leitner Tests', () => {
 
     // Verify setPlayedCards was called to record missed card
     expect(setPlayedCards).toHaveBeenCalledWith(expect.any(Function));
+  });
+
+  test('first-time Leitner visitor with no prior reviews does NOT get false missed-day warning', () => {
+    const freshUnreviewedState: any = {
+      targetLanguage: 'nl',
+      nativeLanguage: 'fa',
+      cefrLevel: 'A1',
+      cards: [{
+        id: 'c_cap',
+        cardId: 'c_cap',
+        card: {
+          id: 'c_cap',
+          targetText: 'hoofdstad',
+          targetLanguage: 'nl',
+          translation: 'پایتخت',
+          topic: 'Travel',
+          cefrLevel: 'A1',
+          contentType: 'Vocabulary',
+          learningMode: 'Translate',
+          difficulty: 'easy',
+          points: 1,
+          prompt: 'عبارت را طوری توضیح بده که یارت همان جمله را بگوید'
+        },
+        boxIndex: 0,
+        dateAdded: '2026-01-01',
+        lastReviewedDate: '',
+        nextReviewDate: '2026-01-01',
+        reviewHistory: []
+      }],
+      lastVisitDate: '2026-01-01',
+      consecutiveStreak: 0,
+      totalCardsMastered: 0,
+      notificationsEnabled: false,
+      preferredReminderHour: 20,
+      missedDayWarningShown: false
+    };
+
+    const result = checkAndApplyDailyDecay(freshUnreviewedState);
+    expect(result.missedDayWarningShown).toBe(false);
+    expect(result.consecutiveStreak).toBe(0);
+  });
+
+  test('LeitnerScreen shows 3-step onboarding tour on first visit and renders real card translation instead of party prompt', () => {
+    enrollMissedCardsInLeitner([{
+      id: 'c_capital',
+      targetText: 'hoofdstad',
+      targetLanguage: 'nl',
+      translation: 'پایتخت',
+      topic: 'Travel',
+      cefrLevel: 'A1',
+      contentType: 'Vocabulary',
+      learningMode: 'Translate',
+      difficulty: 'easy',
+      points: 1,
+      prompt: 'عبارت را طوری توضیح بده که یارت همان جمله را بگوید'
+    }]);
+
+    render(<LeitnerScreen language="fa" onExit={() => {}} isRTL={true} />);
+
+    // First-time onboarding tour is visible
+    expect(screen.getByTestId('leitner-onboarding-tour')).toBeTruthy();
+    expect(screen.getByText('جعبه لایتنر چیه؟')).toBeTruthy();
+
+    // Advance through all 3 steps
+    fireEvent.click(screen.getByRole('button', { name: 'بعدی' }));
+    expect(screen.getByText('کارت‌ها چطور جلو می‌روند؟')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'بعدی' }));
+    expect(screen.getByText('چطور مرور کنم؟')).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: 'فهمیدم، شروع مرور!' }));
+
+    expect(screen.queryByTestId('leitner-onboarding-tour')).toBeNull();
+    expect(localStorage.getItem('dor_leitner_tour_seen')).toBe('1');
+
+    // Card front shows the real word/translation, NOT the party-mode instruction
+    expect(screen.queryByText('عبارت را طوری توضیح بده که یارت همان جمله را بگوید')).toBeNull();
+    expect(screen.getAllByText(/پایتخت|hoofdstad/).length).toBeGreaterThan(0);
+    // And no false missed-day warning banner
+    expect(screen.queryByText('متأسفانه یک روز غیبت داشتید!')).toBeNull();
   });
 });
