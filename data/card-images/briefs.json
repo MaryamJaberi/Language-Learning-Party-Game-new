@@ -37048,5 +37048,145 @@
    "ja": "ハイキングに行くの！",
    "ko": "나 등산 가!"
   }
+ },
+ "pat_en_get_bring_take_8": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "after a meal in a restaurant a woman raises her hand to the waiter, who comes with the bill on a small tray",
+  "moment": "In a cosy restaurant at a table with empty plates, folded napkins and two empty glasses after dinner: Zara, a grown-up woman as tall as Leila, raises one hand toward the waiter and makes a small writing gesture in the air; Leila sits across from her with her wallet; Adam the waiter in a black apron walks up holding a small tray with a folded blank bill and a card machine",
+  "show": [
+   "restaurant table with empty plates and napkins",
+   "Zara raising a hand and making a writing gesture in the air",
+   "Leila with her wallet",
+   "Adam the waiter bringing a small tray with a folded blank bill and a card machine"
+  ],
+  "hook": "the writing gesture in the air answered by the tray with the bill",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "leila",
+   "adam"
+  ],
+  "reply": "Of course, here you are.",
+  "reply_show": "Adam sets the small tray with the bill and card machine on the table",
+  "reply_tr": {
+   "nl": "Natuurlijk, alstublieft.",
+   "de": "Natürlich, bitte schön.",
+   "fr": "Bien sûr, voilà.",
+   "es": "Claro, aquí tiene.",
+   "it": "Certo, ecco a lei.",
+   "pt": "Claro, aqui está.",
+   "tr": "Tabii, buyurun.",
+   "pl": "Oczywiście, proszę.",
+   "uk": "Звісно, ось, будь ласка.",
+   "ar": "بالطبع، تفضلي.",
+   "fa": "حتماً، بفرمایید.",
+   "hi": "ज़रूर, यह लीजिए।",
+   "zh": "好的，给您。",
+   "ja": "かしこまりました、どうぞ。",
+   "ko": "네, 여기 있습니다."
+  }
+ },
+ "pat_en_common_mistakes_8": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman carries a big cardboard parcel into the living room and her son runs up excited to open it",
+  "moment": "In a living room in the morning: Leila carries a big brown cardboard parcel with tape across it into the room from the hallway, the front door behind her still half open; Timo jumps off the sofa and runs toward her with his arms up and an excited face, a pair of scissors held safely closed by Leila in her other hand",
+  "show": [
+   "living room with sofa",
+   "Leila carrying a big brown taped cardboard parcel",
+   "front door half open behind her",
+   "Timo jumping off the sofa, excited"
+  ],
+  "hook": "the big taped cardboard parcel just brought in from the door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ],
+  "reply": "Yay! Can we open it?",
+  "reply_show": "Timo runs up to the parcel with his arms up, excited",
+  "reply_tr": {
+   "nl": "Joepie! Mogen we hem openmaken?",
+   "de": "Juhu! Dürfen wir es aufmachen?",
+   "fr": "Youpi ! On peut l'ouvrir ?",
+   "es": "¡Bien! ¿Lo podemos abrir?",
+   "it": "Evviva! Possiamo aprirlo?",
+   "pt": "Oba! Podemos abrir?",
+   "tr": "Yaşasın! Açabilir miyiz?",
+   "pl": "Hura! Możemy ją otworzyć?",
+   "uk": "Ура! Можна відкрити?",
+   "ar": "رائع! هل يمكننا فتحه؟",
+   "fa": "آخ جون! می‌تونیم بازش کنیم؟",
+   "hi": "वाह! क्या हम इसे खोल सकते हैं?",
+   "zh": "耶！我们能打开吗？",
+   "ja": "やった！開けていい？",
+   "ko": "신난다! 열어 봐도 돼?"
+  }
+ },
+ "pat_en_be_get_2": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a woman covers her ears because of road works with a jackhammer outside the window, and her colleague closes it",
+  "moment": "In an office with desks and computers by an open window; outside on the street a road worker in an orange vest digs with a shaking jackhammer, dust flying: Leila at her desk presses both hands over her ears with her eyes squeezed shut; Omid stands at the window and pulls it shut",
+  "show": [
+   "office with desks and computers",
+   "open window",
+   "road worker in an orange vest with a jackhammer and flying dust outside",
+   "Leila covering her ears, eyes squeezed shut",
+   "Omid pulling the window shut"
+  ],
+  "hook": "the jackhammer shaking right outside the office window",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "reply": "I'll close the window.",
+  "reply_show": "Omid pulls the office window shut",
+  "reply_tr": {
+   "nl": "Ik doe het raam dicht.",
+   "de": "Ich mache das Fenster zu.",
+   "fr": "Je ferme la fenêtre.",
+   "es": "Voy a cerrar la ventana.",
+   "it": "Chiudo la finestra.",
+   "pt": "Vou fechar a janela.",
+   "tr": "Pencereyi kapatayım.",
+   "pl": "Zamknę okno.",
+   "uk": "Я зачиню вікно.",
+   "ar": "سأغلق النافذة.",
+   "fa": "پنجره رو می‌بندم.",
+   "hi": "मैं खिड़की बंद कर देता हूँ।",
+   "zh": "我把窗户关上。",
+   "ja": "窓を閉めるね。",
+   "ko": "창문 닫을게."
+  }
  }
 }
