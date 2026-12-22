@@ -36678,5 +36678,144 @@
    "ja": "あっ！かばんの中だ。",
    "ko": "아! 내 가방에 있어."
   }
+ },
+ "pat_en_conditionals_1": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "in the garden a father points at a big dark rain cloud coming, and his son with a football thinks of playing a board game inside",
+  "moment": "In a green back garden on a sunny afternoon with a big dark rain cloud rolling in from one side of the sky: Sam points up at the dark cloud; Timo, holding a football, looks up at it and then grins, a thought cloud above him showing a board game with dice on a table indoors",
+  "show": [
+   "green garden half in sun",
+   "big dark rain cloud rolling in",
+   "Sam pointing up at the cloud",
+   "Timo holding a football",
+   "thought cloud with a board game and dice on a table indoors"
+  ],
+  "hook": "the dark rain cloud next to Timo's board-game thought cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ],
+  "reply": "OK! Let's play a board game.",
+  "reply_show": "Timo grins under a thought cloud of a board game indoors",
+  "reply_tr": {
+   "nl": "Oké! Laten we een bordspel doen.",
+   "de": "Okay! Lass uns ein Brettspiel spielen.",
+   "fr": "D'accord ! Jouons à un jeu de société.",
+   "es": "¡Vale! Juguemos a un juego de mesa.",
+   "it": "Ok! Giochiamo a un gioco da tavolo.",
+   "pt": "Tá bom! Vamos jogar um jogo de tabuleiro.",
+   "tr": "Tamam! Hadi kutu oyunu oynayalım.",
+   "pl": "Dobra! Zagrajmy w planszówkę.",
+   "uk": "Добре! Давай пограємо в настільну гру.",
+   "ar": "حسنًا! لنلعب لعبة لوحية.",
+   "fa": "باشه! بیا بازی فکری کنیم.",
+   "hi": "ठीक है! चलो बोर्ड गेम खेलते हैं।",
+   "zh": "好！我们玩桌游吧。",
+   "ja": "いいよ！ボードゲームしよう。",
+   "ko": "좋아! 보드게임 하자."
+  }
+ },
+ "pat_en_modals_7": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a grandmother from a sunny country shivers at a window with grey drizzle outside, and her husband brings her a hot tea",
+  "moment": "In a cosy living room by a big window with grey drizzle and bare trees outside: Grandma Rosa, wrapped in a thick blanket and a scarf, shivers with her shoulders pulled up, a small thought cloud above her showing a sunny beach with palm trees; Grandpa Yusuf walks up holding out a steaming mug of tea with both hands, smiling warmly",
+  "show": [
+   "big window with grey drizzle and bare trees",
+   "Rosa wrapped in a blanket and scarf, shivering",
+   "small thought cloud with a sunny beach and palm trees",
+   "Yusuf holding out a steaming mug of tea"
+  ],
+  "hook": "the grey drizzle outside against Rosa's sunny-beach thought cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Here, have some hot tea.",
+  "reply_show": "Yusuf holds out a steaming mug of tea toward Rosa",
+  "reply_tr": {
+   "nl": "Hier, neem wat warme thee.",
+   "de": "Hier, trink einen heißen Tee.",
+   "fr": "Tiens, prends un thé chaud.",
+   "es": "Toma, un té calentito.",
+   "it": "Tieni, prendi un tè caldo.",
+   "pt": "Toma, um chá quentinho.",
+   "tr": "Al, biraz sıcak çay iç.",
+   "pl": "Proszę, napij się gorącej herbaty.",
+   "uk": "Ось, випий гарячого чаю.",
+   "ar": "تفضلي، اشربي شايًا ساخنًا.",
+   "fa": "بیا، یه چای داغ بخور.",
+   "hi": "लो, थोड़ी गरम चाय पियो।",
+   "zh": "来，喝点热茶吧。",
+   "ja": "はい、温かいお茶をどうぞ。",
+   "ko": "자, 따뜻한 차 마셔."
+  }
+ },
+ "c_ill_sit_the_exam_even_if_i_feel_underprepared": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "outside a university exam hall a nervous student clutches a thick pile of notes and her classmate cheers her on",
+  "moment": "In a university corridor outside the open door of an exam hall with rows of single desks inside: Nika hugs a thick messy pile of notes to her chest, biting her lip and looking nervous; Adam, a classmate with a backpack, gives her an encouraging thumbs up and a pat on the shoulder",
+  "show": [
+   "university corridor",
+   "open door of an exam hall with rows of single desks",
+   "Nika hugging a thick messy pile of notes, nervous",
+   "Adam with a backpack giving a thumbs up"
+  ],
+  "hook": "the thick messy pile of notes Nika hugs at the exam-hall door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "You'll be fine. Good luck!",
+  "reply_show": "Adam gives a thumbs up and pats her shoulder",
+  "reply_tr": {
+   "nl": "Het komt goed. Succes!",
+   "de": "Das schaffst du. Viel Glück!",
+   "fr": "Ça va aller. Bonne chance !",
+   "es": "Te irá bien. ¡Suerte!",
+   "it": "Andrà bene. In bocca al lupo!",
+   "pt": "Vai dar tudo certo. Boa sorte!",
+   "tr": "Başaracaksın. Bol şans!",
+   "pl": "Dasz radę. Powodzenia!",
+   "uk": "Усе буде добре. Удачі!",
+   "ar": "ستكونين بخير. بالتوفيق!",
+   "fa": "از پسش برمیای. موفق باشی!",
+   "hi": "तुम कर लोगी। शुभकामनाएँ!",
+   "zh": "你没问题的。祝你好运！",
+   "ja": "大丈夫だよ。頑張って！",
+   "ko": "잘할 거야. 행운을 빌어!"
+  }
  }
 }
