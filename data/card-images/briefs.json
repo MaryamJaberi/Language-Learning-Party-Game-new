@@ -37789,5 +37789,142 @@
    "ja": "じゃあ野菜をどうぞ。",
    "ko": "그럼 채소 좀 먹어."
   }
+ },
+ "pat_en_get_bring_take_3": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a grandmother at the front door holds out an umbrella to her grandson as dark rain clouds gather, and he takes it",
+  "moment": "At the open front door of a house; outside the sky is full of heavy dark grey rain clouds and the first big raindrops fall on the path: Rosa stands in the doorway holding out a folded blue umbrella; Timo with his school backpack, halfway out the door, turns back, looks up at the dark clouds and reaches for the umbrella",
+  "show": [
+   "open front door",
+   "heavy dark rain clouds and first raindrops outside",
+   "Rosa holding out a folded blue umbrella",
+   "Timo with his backpack turning back to take it"
+  ],
+  "hook": "the dark rain clouds above the boy who almost left without an umbrella",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "timo"
+  ],
+  "reply": "Thanks, Grandma!",
+  "reply_show": "Timo takes the blue umbrella from Rosa's hand",
+  "reply_tr": {
+   "nl": "Bedankt, oma!",
+   "de": "Danke, Oma!",
+   "fr": "Merci, mamie !",
+   "es": "¡Gracias, abuela!",
+   "it": "Grazie, nonna!",
+   "pt": "Obrigado, avó!",
+   "tr": "Teşekkürler, babaanne!",
+   "pl": "Dzięki, babciu!",
+   "uk": "Дякую, бабусю!",
+   "ar": "شكراً يا جدتي!",
+   "fa": "مرسی مامان‌بزرگ!",
+   "hi": "धन्यवाद, दादी!",
+   "zh": "谢谢奶奶！",
+   "ja": "ありがとう、おばあちゃん！",
+   "ko": "고마워요, 할머니!"
+  }
+ },
+ "pat_en_get_bring_take_5": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a man carrying a tall stack of boxes asks a passer-by to open the building door, and she holds it open",
+  "moment": "At the glass front door of a city apartment building on a street: Sam carries a tall wobbly stack of three cardboard boxes in both arms so high he can only peek around the side; Nika, walking past with her backpack, pulls the door handle and holds the heavy door wide open for him with a friendly smile",
+  "show": [
+   "glass front door of an apartment building on a city street",
+   "Sam carrying a tall wobbly stack of cardboard boxes, peeking around it",
+   "Nika with her backpack holding the door open"
+  ],
+  "hook": "both arms full of boxes in front of a closed door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "nika"
+  ],
+  "reply": "Sure, go ahead.",
+  "reply_show": "Nika holds the heavy door wide open",
+  "reply_tr": {
+   "nl": "Natuurlijk, ga je gang.",
+   "de": "Klar, bitte schön.",
+   "fr": "Bien sûr, allez-y.",
+   "es": "Claro, adelante.",
+   "it": "Certo, prego.",
+   "pt": "Claro, força.",
+   "tr": "Tabii, buyurun.",
+   "pl": "Jasne, proszę.",
+   "uk": "Звісно, проходьте.",
+   "ar": "بالتأكيد، تفضل.",
+   "fa": "حتماً، بفرمایید.",
+   "hi": "ज़रूर, आइए।",
+   "zh": "当然，请进。",
+   "ja": "どうぞ、お先に。",
+   "ko": "그럼요, 들어가세요."
+  }
+ },
+ "pat_en_common_mistakes_7": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a young student sitting in the driver's seat of a parked car asks her uncle to teach her to drive, and he hands her the car keys",
+  "moment": "In an empty car park on a quiet Sunday: Nika sits behind the steering wheel of a small parked car with the driver's door open, both hands on the wheel, looking up hopefully; Sam stands next to the open door and holds out the car keys to her with a proud, slightly nervous smile; a learner car-roof plate without any writing on top",
+  "show": [
+   "empty car park",
+   "small parked car with the driver's door open",
+   "Nika in the driver's seat, hands on the wheel, hopeful",
+   "Sam holding out the car keys"
+  ],
+  "hook": "the car keys handed to the hopeful learner in the driver's seat",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "sam"
+  ],
+  "reply": "Of course, let's start today.",
+  "reply_show": "Sam holds out the car keys to Nika",
+  "reply_tr": {
+   "nl": "Natuurlijk, laten we vandaag beginnen.",
+   "de": "Natürlich, fangen wir heute an.",
+   "fr": "Bien sûr, commençons aujourd'hui.",
+   "es": "Claro, empecemos hoy.",
+   "it": "Certo, cominciamo oggi.",
+   "pt": "Claro, vamos começar hoje.",
+   "tr": "Tabii, bugün başlayalım.",
+   "pl": "Jasne, zacznijmy dziś.",
+   "uk": "Звісно, почнімо сьогодні.",
+   "ar": "بالطبع، لنبدأ اليوم.",
+   "fa": "حتماً، بیا از امروز شروع کنیم.",
+   "hi": "ज़रूर, आज से शुरू करते हैं।",
+   "zh": "当然，我们今天就开始。",
+   "ja": "もちろん、今日から始めよう。",
+   "ko": "물론이지, 오늘 시작하자."
+  }
  }
 }
