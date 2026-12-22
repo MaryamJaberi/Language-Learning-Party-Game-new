@@ -197,7 +197,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
       <select
         value={value}
         onChange={(e) => onChange(e.target.value as DictLang)}
-        className="min-h-[36px] rounded-xl border border-[var(--line)] bg-[var(--panel)] px-2 text-xs font-black text-[var(--ink)] cursor-pointer"
+        className="h-9 rounded-xl border border-[var(--line)] bg-[var(--panel)] px-2.5 py-1 leading-normal text-xs font-black text-[var(--ink)] cursor-pointer"
       >
         {LANGS.map((l) => (
           <option key={l} value={l}>
@@ -361,7 +361,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
               {getA0AlphabetCards(target as any, native as any, 26).map((card) => {
-                const letterMatch = card.translation.match(/^(?:حرف|Letter)\s+([^(]+)\(([^)]+)\)\s+—\s+(.+)$/);
+                const letterMatch = card.translation.match(/^(?:حرف|Letter)\s+([^(]+)\((.+)\)\s+—\s+(.+)$/);
                 const letterHeading = letterMatch ? letterMatch[1].trim() : card.targetText.slice(0, 1);
                 const soundGuide = letterMatch ? letterMatch[2].trim() : '';
                 const meaningText = letterMatch ? letterMatch[3].trim() : card.translation;
@@ -463,11 +463,31 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                         <span className="px-2 py-0.5 rounded-full bg-[var(--turq-soft)] text-[var(--turq)] text-[10px] font-black" dir="ltr">
                           {card.cefrLevel || dictLevel}
                         </span>
-                        {card.topic && (
-                          <span className="text-[10px] font-bold text-[var(--mute)] truncate">
-                            {card.topic.replace(/^CAT_/, '')}
-                          </span>
-                        )}
+                        {card.topic && (() => {
+                          const rawTopic = card.topic.replace(/^CAT_/, '').toUpperCase();
+                          const TOPIC_FA: Record<string, string> = {
+                            SMALLTALK: 'گپ‌وگفت',
+                            EVERYDAY: 'روزمره',
+                            SHOPPING: 'خرید',
+                            WORK: 'کار',
+                            TRAVEL: 'سفر',
+                            FOOD: 'خوراکی',
+                            HEALTH: 'سلامت',
+                            SOCIAL: 'اجتماعی',
+                            NATURE: 'طبیعت',
+                            CITY: 'شهری',
+                            FAMILY: 'خانواده',
+                            HOME: 'خانه',
+                            EMOTIONS: 'احساسات',
+                            MONEY: 'پول و بانک',
+                          };
+                          const label = isRTL ? (TOPIC_FA[rawTopic] || card.topic.replace(/^CAT_/, '')) : card.topic.replace(/^CAT_/, '');
+                          return (
+                            <span className="text-[10px] font-bold text-[var(--mute)] truncate">
+                              {label}
+                            </span>
+                          );
+                        })()}
                       </div>
                       <div className="text-base font-black text-[var(--ink)] leading-snug" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'}>
                         {card.targetText}

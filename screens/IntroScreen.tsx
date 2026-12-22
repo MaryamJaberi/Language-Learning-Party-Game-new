@@ -7,6 +7,16 @@ import { auth, signInWithGoogle, logOut } from '../firebase';
 import { User, onAuthStateChanged } from 'firebase/auth';
 import InstallPromptModal from '../components/InstallPromptModal';
 import { FlagIcon } from '../components/FlagIcon';
+import {
+  CuteStreakStarIcon,
+  CuteLeitnerIcon,
+  CuteBookIcon,
+  CuteLevelCompassIcon,
+  CuteRocketIcon,
+  CuteQuestMedalIcon,
+  CuteDuelIcon,
+  CutePartyIcon,
+} from '../components/CuteIcons';
 import { SUPPORTED_LANGUAGES } from '../constants';
 import { LanguagePickerModal } from '../components/LanguagePickerModal';
 import { UserProfileModal } from '../components/lazyModals';
@@ -616,53 +626,53 @@ const IntroScreen: React.FC<Props> = ({
 
             return (
               <>
-                {/* Language-First Header Row: Active Learning Language + Level + Streak + Daily Tips */}
-                <div className="flex items-center justify-between gap-1.5 flex-wrap">
-                  <div className="flex items-center gap-1.5 flex-wrap">
-                    <button
-                      id="intro-single-player-btn"
-                      type="button"
-                      data-testid="intro-lang-level-btn"
-                      aria-label={t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
-                      onClick={() => {
-                        sound.playClick();
-                        onOpenSinglePlayer();
-                      }}
-                      className="inline-flex items-center gap-1.5 min-h-[38px] px-3 py-1.5 rounded-full bg-[var(--lapis-soft)]/60 hover:bg-[var(--lapis-soft)] border border-[var(--lapis)]/40 text-xs font-black text-[var(--ink)] cursor-pointer active:scale-95 transition-all shadow-2xs"
-                      title={tx(isRTL, 'تغییر زبان، سطح و تنظیمات تمرین', 'Change language, level & practice settings')}
-                    >
-                      <FlagIcon language={targetCode as Language} size={15} />
-                      <span>{targetLangLabel}</span>
-                      <span className="text-[var(--lapis-on-soft)]">• <bdi dir="ltr">{activeCefrInfo.code}</bdi></span>
-                      <ChevronDown size={14} className="text-[var(--lapis)] shrink-0" />
-                    </button>
-
-                    {onOpenPlacementTest && (
-                      <button
-                        type="button"
-                        data-testid="intro-placement-btn"
-                        onClick={() => {
-                          sound.playClick();
-                          onOpenPlacementTest();
-                        }}
-                        className="inline-flex items-center gap-1.5 min-h-[38px] px-3 py-1.5 rounded-full bg-[var(--turq-soft)] hover:brightness-95 border border-[var(--turq)]/40 text-xs font-black text-[var(--turq)] cursor-pointer active:scale-95 transition-all"
-                        title={tx(isRTL, 'تست سریع تعیین سطح زبان', 'Quick language level placement test')}
-                      >
-                        <Award size={14} />
-                        <span>{tx(isRTL, 'تعیین سطح', 'Level Test')}</span>
-                      </button>
-                    )}
-                  </div>
-
-                  <div className="flex items-center gap-1.5">
-                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--saffron-soft)] text-[var(--ink)] text-[11px] font-black">
-                      <span>🔥</span>
-                      <span>{tx(isRTL, `${retProfile.dailyStreak}`, `${retProfile.dailyStreak}`)}</span>
+                {/* Creative Learning Passport Header: Interactive Language/Level Tile + Cute Star Streak */}
+                <div className="flex items-center justify-between gap-2">
+                  <button
+                    id="intro-single-player-btn"
+                    type="button"
+                    data-testid="intro-lang-level-btn"
+                    aria-label={t.soloChallengeTitle || (tx(isRTL, 'چالش انفرادی و یادگیری', 'Solo Challenge'))}
+                    onClick={() => {
+                      sound.playClick();
+                      onOpenSinglePlayer();
+                    }}
+                    className="flex-1 min-w-0 min-h-[46px] px-3 py-2 rounded-2xl bg-gradient-to-l from-[var(--lapis-soft)] via-[var(--bg)] to-[var(--turq-soft)]/50 hover:brightness-98 border-2 border-[var(--lapis)]/30 hover:border-[var(--lapis)] flex items-center justify-between gap-2 cursor-pointer active:scale-[0.98] transition-all shadow-2xs text-start"
+                    title={tx(isRTL, 'تغییر زبان، سطح و تنظیمات تمرین', 'Change language, level & practice settings')}
+                  >
+                    <div className="flex items-center gap-2 min-w-0">
+                      <div className="w-8 h-8 rounded-xl bg-[var(--panel)] border border-[var(--line)] flex items-center justify-center shrink-0 shadow-2xs">
+                        <FlagIcon language={targetCode as Language} size={18} />
+                      </div>
+                      <div className="min-w-0">
+                        <div className="text-xs sm:text-sm font-black text-[var(--ink)] leading-tight truncate">
+                          {targetLangLabel}
+                        </div>
+                        <div className="text-[10.5px] font-bold text-[var(--lapis-on-soft)] leading-tight">
+                          {tx(isRTL, 'سطح', 'Level')} <bdi dir="ltr">{activeCefrInfo.code}</bdi>
+                        </div>
+                      </div>
+                    </div>
+                    <span className="inline-flex items-center gap-1 px-2 py-1 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-[10.5px] font-black text-[var(--lapis)] shrink-0">
+                      <span>{tx(isRTL, 'تغییر', 'Change')}</span>
+                      <ChevronDown size={13} />
                     </span>
+                  </button>
+
+                  {/* Cute Smiling Star Streak Badge (replaces fire emoji) */}
+                  <div
+                    className="min-h-[46px] px-2.5 py-1.5 rounded-2xl bg-[var(--saffron-soft)]/80 border border-[var(--saffron)]/45 flex items-center gap-1.5 shrink-0"
+                    title={tx(isRTL, 'تعداد روزهای تمرین پیاپی', 'Daily learning streak')}
+                  >
+                    <CuteStreakStarIcon size={22} />
+                    <div className="text-start leading-tight">
+                      <div className="text-xs font-black text-[var(--ink)]">{retProfile.dailyStreak}</div>
+                      <div className="text-[9.5px] font-bold text-[var(--mute)]">{tx(isRTL, 'روز', 'days')}</div>
+                    </div>
                   </div>
                 </div>
 
-                {/* ONE Clear Primary Solo CTA */}
+                {/* ONE Bold, Tactile Primary Solo CTA */}
                 {onQuickStart && (
                   <button
                     type="button"
@@ -671,16 +681,16 @@ const IntroScreen: React.FC<Props> = ({
                       sound.playStartGame();
                       onQuickStart();
                     }}
-                    className="w-full min-h-[48px] px-4 py-2.5 rounded-2xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm font-black flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-all cursor-pointer"
+                    className="w-full min-h-[50px] px-4 py-2.5 rounded-2xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm font-black flex items-center justify-center gap-2 shadow-sm border-b-[3px] border-blue-900/35 active:border-b active:translate-y-[1px] transition-all cursor-pointer"
                   >
-                    <Sparkles size={16} className="shrink-0" />
+                    <CuteRocketIcon size={22} className="shrink-0" />
                     <span>{tx(isRTL, `شروع تمرین ${targetLangLabel}`, `Start ${targetLangLabel} Practice`)}</span>
                     {isRTL ? <ChevronLeft size={16} className="shrink-0" /> : <ChevronRight size={16} className="shrink-0" />}
                   </button>
                 )}
 
-                {/* 2 Clean, Distinct Secondary Solo Tools: Leitner Review + Picture Dictionary (Zero duplication) */}
-                <div className="grid grid-cols-2 gap-2">
+                {/* 3 Playful, Unmistakably Clickable Solo Action Tiles: Leitner, Dictionary & Placement Test */}
+                <div className={`grid gap-2 ${onOpenPlacementTest ? 'grid-cols-3' : 'grid-cols-2'}`}>
                   {onOpenLeitner && (
                     <button
                       type="button"
@@ -689,10 +699,10 @@ const IntroScreen: React.FC<Props> = ({
                         sound.playClick();
                         onOpenLeitner();
                       }}
-                      className="min-h-[44px] px-3 py-2 rounded-xl bg-[var(--saffron-soft)]/80 hover:bg-[var(--saffron-soft)] border border-[var(--saffron)]/45 text-[var(--ink)] text-xs font-black flex items-center justify-center gap-1.5 active:scale-95 transition-all cursor-pointer"
+                      className="min-h-[68px] p-2 rounded-2xl bg-amber-50/90 dark:bg-amber-950/25 hover:brightness-97 border border-amber-300/70 dark:border-amber-700/50 border-b-[3px] active:border-b active:translate-y-[1px] text-[var(--ink)] flex flex-col items-center justify-center gap-1 transition-all cursor-pointer shadow-2xs"
                     >
-                      <Box size={15} className="text-amber-600 dark:text-amber-400 shrink-0" />
-                      <span className="truncate">{tx(isRTL, 'مرور و لایتنر', 'Leitner Review')}</span>
+                      <CuteLeitnerIcon size={24} />
+                      <span className="text-[11px] font-black leading-tight text-center">{tx(isRTL, 'مرور و لایتنر', 'Leitner')}</span>
                     </button>
                   )}
 
@@ -704,15 +714,30 @@ const IntroScreen: React.FC<Props> = ({
                         sound.playClick();
                         onOpenDictionary();
                       }}
-                      className="min-h-[44px] px-3 py-2 rounded-xl bg-[var(--bg)] hover:bg-[var(--lapis-soft)]/60 border border-[var(--line)] hover:border-[var(--lapis)]/50 text-[var(--ink)] text-xs font-black flex items-center justify-center gap-1.5 active:scale-95 transition-all cursor-pointer"
+                      className="min-h-[68px] p-2 rounded-2xl bg-blue-50/90 dark:bg-blue-950/25 hover:brightness-97 border border-blue-300/70 dark:border-blue-700/50 border-b-[3px] active:border-b active:translate-y-[1px] text-[var(--ink)] flex flex-col items-center justify-center gap-1 transition-all cursor-pointer shadow-2xs"
                     >
-                      <BookOpenText size={15} className="text-[var(--lapis)] shrink-0" />
-                      <span className="truncate">{tx(isRTL, 'دیکشنری تصویری', 'Picture Dictionary')}</span>
+                      <CuteBookIcon size={24} />
+                      <span className="text-[11px] font-black leading-tight text-center">{tx(isRTL, 'دیکشنری تصویری', 'Dictionary')}</span>
+                    </button>
+                  )}
+
+                  {onOpenPlacementTest && (
+                    <button
+                      type="button"
+                      data-testid="intro-placement-btn"
+                      onClick={() => {
+                        sound.playClick();
+                        onOpenPlacementTest();
+                      }}
+                      className="min-h-[68px] p-2 rounded-2xl bg-teal-50/90 dark:bg-teal-950/25 hover:brightness-97 border border-teal-300/70 dark:border-teal-700/50 border-b-[3px] active:border-b active:translate-y-[1px] text-[var(--ink)] flex flex-col items-center justify-center gap-1 transition-all cursor-pointer shadow-2xs"
+                    >
+                      <CuteLevelCompassIcon size={24} />
+                      <span className="text-[11px] font-black leading-tight text-center">{tx(isRTL, 'تعیین سطح', 'Level Test')}</span>
                     </button>
                   )}
                 </div>
 
-                {/* Compact Collapsible Daily Quests Bar */}
+                {/* Clickable Daily Quests Bar */}
                 {dq && (
                   <div className="pt-0.5" data-testid="intro-daily-quests">
                     <div className="flex items-center justify-between gap-2">
@@ -724,7 +749,8 @@ const IntroScreen: React.FC<Props> = ({
                         }}
                         className="flex items-center gap-1.5 text-[11px] font-bold text-[var(--mute)] hover:text-[var(--ink)] cursor-pointer"
                       >
-                        <span>{league.icon} {tx(isRTL, `مأموریت‌های امروز (${doneCount}/${dq.quests.length})`, `Today's Quests (${doneCount}/${dq.quests.length})`)}</span>
+                        <CuteQuestMedalIcon size={18} />
+                        <span>{tx(isRTL, `مأموریت‌های امروز (${doneCount}/${dq.quests.length})`, `Today's Quests (${doneCount}/${dq.quests.length})`)}</span>
                         <ChevronDown size={13} className={`transition-transform ${showQuestsExpanded ? 'rotate-180' : ''}`} />
                       </button>
                       {allQuestsDone && !dq.chestClaimed && (
@@ -744,19 +770,32 @@ const IntroScreen: React.FC<Props> = ({
                         {dq.quests.map((q) => {
                           const done = q.progress >= q.target;
                           return (
-                            <div
+                            <button
                               key={q.id}
-                              className={`rounded-lg border px-1.5 py-1 text-[10px] font-bold leading-tight ${
+                              type="button"
+                              data-testid={`quest-action-${q.id}`}
+                              onClick={() => {
+                                sound.playClick();
+                                if (q.id.includes('duel') && onOpenDuel) {
+                                  onOpenDuel();
+                                } else if (onQuickStart) {
+                                  onQuickStart();
+                                } else {
+                                  onOpenSinglePlayer();
+                                }
+                              }}
+                              className={`rounded-xl border px-2 py-1.5 text-start text-[10px] font-bold leading-tight cursor-pointer active:scale-95 transition-all flex flex-col justify-between gap-1 ${
                                 done
                                   ? 'bg-emerald-500/12 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
-                                  : 'bg-[var(--bg)] border-[var(--line)] text-[var(--mute)]'
+                                  : 'bg-[var(--bg)] hover:bg-[var(--lapis-soft)]/50 border-[var(--line)] hover:border-[var(--lapis)]/50 text-[var(--ink)]'
                               }`}
                             >
-                              <div className="truncate">{tx(isRTL, q.titleFa, q.titleEn)}</div>
-                              <div className="text-[9.5px] font-black mt-0.5">
-                                {done ? '✓' : `${q.progress}/${q.target}`}
+                              <div className="line-clamp-2">{tx(isRTL, q.titleFa, q.titleEn)}</div>
+                              <div className="flex items-center justify-between text-[9.5px] font-black text-[var(--lapis)]">
+                                <span>{done ? '✓' : `${q.progress}/${q.target}`}</span>
+                                {!done && (isRTL ? <ChevronLeft size={11} /> : <ChevronRight size={11} />)}
                               </div>
-                            </div>
+                            </button>
                           );
                         })}
                       </div>
@@ -790,8 +829,8 @@ const IntroScreen: React.FC<Props> = ({
             className="group relative w-full min-h-[82px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--vermilion)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-1.5 text-start active:scale-[0.98]"
           >
             <div className="flex items-center justify-between">
-              <div className="w-9 h-9 rounded-xl bg-[var(--vermilion-soft)] text-[var(--vermilion)] flex items-center justify-center shrink-0">
-                <Swords size={18} />
+              <div className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0">
+                <CuteDuelIcon size={34} />
               </div>
               <span className="text-[var(--mute)] group-hover:text-[var(--vermilion)]">
                 {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}
@@ -821,8 +860,8 @@ const IntroScreen: React.FC<Props> = ({
             className="group relative w-full min-h-[82px] p-3 rounded-2xl bg-[var(--panel)] hover:bg-[var(--bg)] border border-[var(--line)] hover:border-[var(--lapis)] shadow-xs transition-all cursor-pointer flex flex-col justify-between gap-1.5 text-start active:scale-[0.98]"
           >
             <div className="flex items-center justify-between">
-              <div className="w-9 h-9 rounded-xl bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] flex items-center justify-center shrink-0">
-                <Users size={18} />
+              <div className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0">
+                <CutePartyIcon size={34} />
               </div>
               <span className="text-[var(--mute)] group-hover:text-[var(--lapis)]">
                 {isRTL ? <ChevronLeft size={16} /> : <ChevronRight size={16} />}

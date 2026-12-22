@@ -856,6 +856,7 @@ const App: React.FC = () => {
 
   const [isPlacementOpen, setIsPlacementOpen] = useState(false);
   const [placementIsFirstTime, setPlacementIsFirstTime] = useState(false);
+  const [placementPostAction, setPlacementPostAction] = useState<'practice' | 'leitner'>('practice');
 
   /** Quick-Start Activation (<15s): 1-click launch with smart saved defaults (prompts placement test on first run) */
   const launchQuickStartWithLevel = (levelOverride?: CEFRLevel) => {
@@ -879,11 +880,23 @@ const App: React.FC = () => {
   const handleQuickStart = () => {
     const targetLang = settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl';
     if (!hasCompletedPlacement(targetLang)) {
+      setPlacementPostAction('practice');
       setPlacementIsFirstTime(true);
       setIsPlacementOpen(true);
       return;
     }
     launchQuickStartWithLevel();
+  };
+
+  const handleOpenLeitnerFromHome = () => {
+    const targetLang = settings.targetLanguages?.[0] || singlePlayerSettings.targetLanguage || 'nl';
+    if (!hasCompletedPlacement(targetLang)) {
+      setPlacementPostAction('leitner');
+      setPlacementIsFirstTime(true);
+      setIsPlacementOpen(true);
+      return;
+    }
+    setCurrentScreen('LEITNER');
   };
 
   /** 60-Second Instant Blitz Duel ("Dead-Time" Quick Match) */
@@ -1153,6 +1166,7 @@ const App: React.FC = () => {
           onQuickStart={handleQuickStart}
           onOpenBlitz={handleOpenBlitz}
           onOpenPlacementTest={() => {
+            setPlacementPostAction('practice');
             setPlacementIsFirstTime(false);
             setIsPlacementOpen(true);
           }}
@@ -1161,7 +1175,7 @@ const App: React.FC = () => {
           onOpenOnline={() => setCurrentScreen('ONLINE_LOBBY')}
           onOpenHistory={() => setCurrentScreen('HISTORY')}
           onOpenHelp={() => openHelp('intro')}
-          onOpenLeitner={() => setCurrentScreen('LEITNER')}
+          onOpenLeitner={handleOpenLeitnerFromHome}
           onOpenDictionary={() => setCurrentScreen('DICTIONARY')}
           onResumeSession={handleResumeActiveSession}
           onDiscardSession={handleDiscardActiveSession}
@@ -1436,17 +1450,27 @@ const App: React.FC = () => {
         nativeLanguage={(settings.nativeLanguage || settings.language || (isRtlLang(settings.language) ? 'fa' : 'en')) as Language}
         isFirstTimePrompt={placementIsFirstTime}
         onClose={() => setIsPlacementOpen(false)}
+        onChangeTargetLanguage={(newLang) => {
+          saveSettings({ ...settings, targetLanguages: [newLang] });
+          setSinglePlayerSettings(prev => ({ ...prev, targetLanguage: newLang }));
+        }}
         onComplete={(recommendedLevel, startPracticeNow) => {
           setIsPlacementOpen(false);
           saveSettings({ ...settings, cefrLevel: recommendedLevel });
           setSinglePlayerSettings(prev => ({ ...prev, cefrLevel: recommendedLevel }));
-          if (startPracticeNow) {
+          if (placementPostAction === 'leitner') {
+            setCurrentScreen('LEITNER');
+          } else if (startPracticeNow) {
             launchQuickStartWithLevel(recommendedLevel);
           }
         }}
         onSkipToPractice={() => {
           setIsPlacementOpen(false);
-          launchQuickStartWithLevel();
+          if (placementPostAction === 'leitner') {
+            setCurrentScreen('LEITNER');
+          } else {
+            launchQuickStartWithLevel();
+          }
         }}
       />
 

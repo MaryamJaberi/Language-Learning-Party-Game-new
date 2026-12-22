@@ -351,7 +351,7 @@ export const UserProfileModal: React.FC<Props> = ({
 
   const baseTabs: { id: ProfileTab; label: string; icon: React.FC<{ size?: number; className?: string; strokeWidth?: number }> }[] = [
     { id: 'history', label: tx(isRTL, 'تاریخچه بازی‌ها', 'Match History'), icon: History },
-    { id: 'appearance', label: tx(isRTL, 'ظاهر و دسترس‌پذیری', 'Appearance'), icon: Palette },
+    { id: 'appearance', label: tx(isRTL, 'ظاهر و رنگ', 'Appearance'), icon: Palette },
     { id: 'records', label: tx(isRTL, 'رکوردهای من', 'My Records'), icon: Sparkles },
     { id: 'leitner', label: tx(isRTL, 'جعبه لایتنر', 'Leitner'), icon: Box },
     { id: 'leaderboard', label: tx(isRTL, 'رده‌بندی', 'Ranks'), icon: Trophy },
