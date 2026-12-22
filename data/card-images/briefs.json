@@ -37188,5 +37188,239 @@
    "ja": "窓を閉めるね。",
    "ko": "창문 닫을게."
   }
+ },
+ "c_i_think_we_should_discuss_this_in_person": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a long confusing phone call about work ends with the man suggesting they meet face to face",
+  "moment": "In a small office: Omid at his desk holds his phone away from his ear with a tired frown while a big messy pile of loose papers and a tangled string of crossed-out arrows on a whiteboard sit in front of him; across the room Leila stands in the open doorway with her coat on, holding two coffee cups, and points with her chin at the empty chair at his desk",
+  "show": [
+   "office desk with a messy pile of papers",
+   "Omid holding the phone away from his ear, tired",
+   "whiteboard with tangled arrows",
+   "Leila in the doorway with two coffee cups",
+   "empty chair at the desk"
+  ],
+  "hook": "the phone held away from the ear while a real person waits at the door with coffee",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "Good idea, I'll come over now.",
+  "reply_show": "Leila walks in with two coffees toward the empty chair",
+  "reply_tr": {
+   "nl": "Goed idee, ik kom nu langs.",
+   "de": "Gute Idee, ich komme gleich vorbei.",
+   "fr": "Bonne idée, j'arrive tout de suite.",
+   "es": "Buena idea, voy ahora mismo.",
+   "it": "Buona idea, vengo subito.",
+   "pt": "Boa ideia, vou já aí.",
+   "tr": "İyi fikir, hemen geliyorum.",
+   "pl": "Dobry pomysł, zaraz przyjdę.",
+   "uk": "Гарна ідея, я зараз підійду.",
+   "ar": "فكرة جيدة، سآتي الآن.",
+   "fa": "فکر خوبیه، الان میام.",
+   "hi": "अच्छा विचार है, मैं अभी आती हूँ।",
+   "zh": "好主意，我现在就过来。",
+   "ja": "いい考えね、今行くわ。",
+   "ko": "좋은 생각이에요, 지금 갈게요."
+  }
+ },
+ "c_the_price_has_gone_up_quite_a_bit": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a market stall a woman is surprised how much more the fruit costs than last time, and her husband looks into his nearly empty wallet",
+  "moment": "At an outdoor market stall with crates of apples, oranges and tomatoes: Leila holds one small paper bag with only three apples and stares wide-eyed at a big pile of coins she has to hand over to the seller, Adam in a green apron, whose hand is still held out for more coins; Sam beside her opens his wallet and peers into it, almost empty",
+  "show": [
+   "market stall with crates of fruit and vegetables",
+   "Leila holding a small bag with three apples, surprised",
+   "a big pile of coins in her hand",
+   "Adam the seller holding out his hand for more",
+   "Sam looking into his almost empty wallet"
+  ],
+  "hook": "a big pile of coins for only three apples",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "adam"
+  ],
+  "reply": "Everything is more expensive these days.",
+  "reply_show": "Sam peers into his almost empty wallet with a sigh",
+  "reply_tr": {
+   "nl": "Alles is tegenwoordig duurder.",
+   "de": "Alles ist heutzutage teurer.",
+   "fr": "Tout est plus cher de nos jours.",
+   "es": "Hoy en día todo está más caro.",
+   "it": "Oggi è tutto più caro.",
+   "pt": "Hoje em dia está tudo mais caro.",
+   "tr": "Bugünlerde her şey daha pahalı.",
+   "pl": "Teraz wszystko jest droższe.",
+   "uk": "Зараз усе дорожче.",
+   "ar": "كل شيء أغلى هذه الأيام.",
+   "fa": "این روزها همه‌چیز گرون‌تره.",
+   "hi": "आजकल सब कुछ महँगा है।",
+   "zh": "现在什么都更贵了。",
+   "ja": "最近は何でも高いね。",
+   "ko": "요즘은 다 비싸."
+  }
+ },
+ "c_how_long_will_i_have_to_wait": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "in a full doctor's waiting room an old man asks the receptionist how long he will wait, and she points to the long row of people before him",
+  "moment": "In a doctor's waiting room with a long row of chairs, every chair taken by a waiting patient, one with a bandaged hand, one coughing into a tissue: Yusuf leans on his cane at the reception desk with a hopeful raised-eyebrows face; Adam the receptionist in a light blue shirt behind the desk gently points his open hand down the long full row of waiting people",
+  "show": [
+   "waiting room with a long row of full chairs",
+   "patients waiting, one with a bandaged hand, one coughing",
+   "Yusuf with his cane at the reception desk, hopeful",
+   "Adam the receptionist pointing down the row"
+  ],
+  "hook": "the long row of full chairs in front of the hopeful old man",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "adam"
+  ],
+  "reply": "About an hour, I'm afraid.",
+  "reply_show": "Adam points apologetically down the long row of waiting patients",
+  "reply_tr": {
+   "nl": "Ongeveer een uur, vrees ik.",
+   "de": "Etwa eine Stunde, fürchte ich.",
+   "fr": "Environ une heure, j'en ai peur.",
+   "es": "Me temo que una hora, más o menos.",
+   "it": "Circa un'ora, temo.",
+   "pt": "Cerca de uma hora, receio.",
+   "tr": "Korkarım yaklaşık bir saat.",
+   "pl": "Obawiam się, że około godziny.",
+   "uk": "Боюся, близько години.",
+   "ar": "حوالي ساعة، للأسف.",
+   "fa": "متأسفانه حدود یک ساعت.",
+   "hi": "माफ़ कीजिए, लगभग एक घंटा।",
+   "zh": "恐怕要一个小时左右。",
+   "ja": "申し訳ありませんが、一時間ほどです。",
+   "ko": "죄송하지만 한 시간쯤이요."
+  }
+ },
+ "pat_en_common_mistakes_10": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "after leaving the exam hall a student tells her friend she was stressed before it, and he hands her a calming drink",
+  "moment": "In a school corridor outside a closed exam hall door, students streaming out: Nika leans against the wall, one hand on her chest, letting out a long breath with puffed cheeks, a pencil case clutched in her other hand; Adam, her classmate with his backpack, holds out a bottle of water to her with a kind smile",
+  "show": [
+   "school corridor outside a closed exam hall door",
+   "students coming out",
+   "Nika leaning on the wall, hand on chest, breathing out",
+   "her pencil case",
+   "Adam holding out a bottle of water"
+  ],
+  "hook": "the long relieved breath out just after the exam hall door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Me too! Here, have some water.",
+  "reply_show": "Adam hands Nika a bottle of water",
+  "reply_tr": {
+   "nl": "Ik ook! Hier, neem wat water.",
+   "de": "Ich auch! Hier, trink etwas Wasser.",
+   "fr": "Moi aussi ! Tiens, bois un peu d'eau.",
+   "es": "¡Yo también! Toma, bebe un poco de agua.",
+   "it": "Anch'io! Tieni, bevi un po' d'acqua.",
+   "pt": "Eu também! Toma, bebe um pouco de água.",
+   "tr": "Ben de! Al, biraz su iç.",
+   "pl": "Ja też! Masz, napij się wody.",
+   "uk": "Я теж! Ось, випий води.",
+   "ar": "وأنا أيضاً! خذي، اشربي بعض الماء.",
+   "fa": "منم! بیا، یه کم آب بخور.",
+   "hi": "मैं भी! लो, थोड़ा पानी पी लो।",
+   "zh": "我也是！给，喝点水吧。",
+   "ja": "僕も！はい、水飲んで。",
+   "ko": "나도! 자, 물 좀 마셔."
+  }
+ },
+ "pat_en_tenses_5": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a woman explains she missed her friend's call because she was cooking, showing her hands still covered in flour",
+  "moment": "In a home kitchen with a bowl of dough, a rolling pin and flour dust on the counter: Leila stands holding up both hands covered in white flour, a guilty little smile; her phone lies face down on the counter next to the bowl; Zara, a grown-up woman as tall as Leila, stands in the kitchen doorway with her coat on and her own phone in her hand, eyebrows raised, then laughing at the floury hands",
+  "show": [
+   "kitchen counter with a bowl of dough, rolling pin and flour",
+   "Leila holding up flour-covered hands",
+   "her phone face down next to the bowl",
+   "Zara in the doorway with her coat and phone"
+  ],
+  "hook": "the flour-covered hands held up as the reason she could not answer",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Ah, that's why you didn't answer!",
+  "reply_show": "Zara laughs and points at Leila's floury hands",
+  "reply_tr": {
+   "nl": "Ah, daarom nam je niet op!",
+   "de": "Ach, deshalb bist du nicht rangegangen!",
+   "fr": "Ah, c'est pour ça que tu n'as pas répondu !",
+   "es": "¡Ah, por eso no contestaste!",
+   "it": "Ah, ecco perché non hai risposto!",
+   "pt": "Ah, foi por isso que não atendeste!",
+   "tr": "Ha, o yüzden açmadın!",
+   "pl": "Aha, dlatego nie odebrałaś!",
+   "uk": "А, ось чому ти не відповіла!",
+   "ar": "آه، لهذا لم تردّي!",
+   "fa": "آهان، برای همین جواب ندادی!",
+   "hi": "अच्छा, इसीलिए तुमने फ़ोन नहीं उठाया!",
+   "zh": "啊，原来你是因为这个没接！",
+   "ja": "ああ、だから出なかったのね！",
+   "ko": "아, 그래서 안 받았구나!"
+  }
  }
 }
