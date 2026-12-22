@@ -37559,5 +37559,235 @@
    "ja": "わかった、わかった、どうぞ。",
    "ko": "알았어요, 알았어요, 가져가세요."
   }
+ },
+ "pat_en_frames_6": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a teenage girl tells her cousin she is having a party tomorrow while blowing up balloons, and he happily grabs one to help",
+  "moment": "In a living room with a bag of uninflated balloons and a half-hung paper garland on the sofa: Rona blows up a big yellow balloon with puffed cheeks, three more blown-up balloons already floating beside her; Ryan walks in, his eyes light up, and he reaches into the bag to take a balloon",
+  "show": [
+   "living room",
+   "bag of balloons and a half-hung paper garland",
+   "Rona blowing up a yellow balloon",
+   "Ryan reaching into the balloon bag, excited"
+  ],
+  "hook": "the balloons and garland being got ready the day before",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rona",
+   "ryan"
+  ],
+  "reply": "Cool! Can I help?",
+  "reply_show": "Ryan takes a balloon from the bag to help",
+  "reply_tr": {
+   "nl": "Leuk! Kan ik helpen?",
+   "de": "Cool! Kann ich helfen?",
+   "fr": "Cool ! Je peux aider ?",
+   "es": "¡Genial! ¿Te ayudo?",
+   "it": "Forte! Posso aiutare?",
+   "pt": "Fixe! Posso ajudar?",
+   "tr": "Süper! Yardım edebilir miyim?",
+   "pl": "Super! Mogę pomóc?",
+   "uk": "Круто! Можна допомогти?",
+   "ar": "رائع! هل أستطيع المساعدة؟",
+   "fa": "چه خوب! کمک کنم؟",
+   "hi": "बढ़िया! क्या मैं मदद करूँ?",
+   "zh": "太酷了！我能帮忙吗？",
+   "ja": "いいね！手伝おうか？",
+   "ko": "좋다! 도와줄까?"
+  }
+ },
+ "pat_en_get_bring_take_7": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at the end of the work day a man closes his laptop and suggests getting some food, and his colleague happily grabs her coat",
+  "moment": "In an office in the evening with dark windows and empty desks: Omid shuts his laptop and pats his stomach with a hungry grin, his jacket already over one arm; Leila at the next desk stands up and grabs her coat off the chair back, nodding happily; outside the window across the street a small snack bar glows warmly",
+  "show": [
+   "office in the evening with dark windows",
+   "Omid closing his laptop and patting his stomach",
+   "Leila grabbing her coat, nodding",
+   "a warmly lit snack bar across the street"
+  ],
+  "hook": "the warm snack bar across the street at the end of the work day",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "Yes, I'm starving!",
+  "reply_show": "Leila grabs her coat and nods eagerly",
+  "reply_tr": {
+   "nl": "Ja, ik rammel van de honger!",
+   "de": "Ja, ich habe einen Riesenhunger!",
+   "fr": "Oui, je meurs de faim !",
+   "es": "¡Sí, me muero de hambre!",
+   "it": "Sì, sto morendo di fame!",
+   "pt": "Sim, estou cheia de fome!",
+   "tr": "Evet, açlıktan ölüyorum!",
+   "pl": "Tak, umieram z głodu!",
+   "uk": "Так, я страшенно голодна!",
+   "ar": "نعم، أنا جائعة جداً!",
+   "fa": "آره، دارم از گرسنگی می‌میرم!",
+   "hi": "हाँ, मुझे बहुत भूख लगी है!",
+   "zh": "好啊，我饿死了！",
+   "ja": "うん、お腹ぺこぺこ！",
+   "ko": "응, 배고파 죽겠어!"
+  }
+ },
+ "pat_en_collocations_10": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man wrapped in a blanket with a red nose says he caught a cold, and his wife brings him hot tea",
+  "moment": "In a living room: Sam sits on the sofa wrapped in a thick blanket, a very red nose, holding a crumpled tissue, a box of tissues and a pile of used tissues beside him, shivering; Leila walks toward him carrying a steaming mug of tea with a lemon slice and a sympathetic face",
+  "show": [
+   "sofa in a living room",
+   "Sam wrapped in a blanket with a red nose and a tissue",
+   "box of tissues and used tissues",
+   "Leila bringing a steaming mug of tea with lemon"
+  ],
+  "hook": "the red nose and pile of used tissues",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Here, drink some hot tea.",
+  "reply_show": "Leila hands Sam the steaming mug of tea",
+  "reply_tr": {
+   "nl": "Hier, drink wat warme thee.",
+   "de": "Hier, trink etwas heißen Tee.",
+   "fr": "Tiens, bois un peu de thé chaud.",
+   "es": "Toma, bébete un té caliente.",
+   "it": "Tieni, bevi un po' di tè caldo.",
+   "pt": "Toma, bebe um chá quente.",
+   "tr": "Al, biraz sıcak çay iç.",
+   "pl": "Masz, napij się gorącej herbaty.",
+   "uk": "Ось, випий гарячого чаю.",
+   "ar": "تفضل، اشرب بعض الشاي الساخن.",
+   "fa": "بیا، یه کم چای داغ بخور.",
+   "hi": "लो, थोड़ी गरम चाय पी लो।",
+   "zh": "来，喝点热茶吧。",
+   "ja": "はい、温かいお茶飲んで。",
+   "ko": "자, 따뜻한 차 좀 마셔."
+  }
+ },
+ "pat_en_errands_6": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman points at a washing machine full of soapy water that will not drain, and her husband kneels down with a toolbox",
+  "moment": "In a small laundry room: the round door window of a white washing machine shows clothes sitting in grey soapy water, a small puddle of water on the floor in front of it; Leila holds an empty laundry basket and points at the machine with a frustrated face; Sam kneels on the floor opening a red toolbox, a wrench in his hand",
+  "show": [
+   "white washing machine with clothes stuck in grey soapy water",
+   "puddle on the floor",
+   "Leila with an empty laundry basket, pointing, frustrated",
+   "Sam kneeling with a red toolbox and wrench"
+  ],
+  "hook": "the clothes stuck in soapy water behind the round machine door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Let me take a look.",
+  "reply_show": "Sam kneels and opens his toolbox in front of the machine",
+  "reply_tr": {
+   "nl": "Laat mij even kijken.",
+   "de": "Lass mich mal schauen.",
+   "fr": "Laisse-moi regarder.",
+   "es": "Déjame echar un vistazo.",
+   "it": "Fammi dare un'occhiata.",
+   "pt": "Deixa-me dar uma olhada.",
+   "tr": "Bir bakayım.",
+   "pl": "Daj, zobaczę.",
+   "uk": "Дай я подивлюся.",
+   "ar": "دعيني ألقي نظرة.",
+   "fa": "بذار یه نگاهی بندازم.",
+   "hi": "मुझे देखने दो।",
+   "zh": "我来看看。",
+   "ja": "ちょっと見せて。",
+   "ko": "내가 한번 볼게."
+  }
+ },
+ "pat_en_quantity_6": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a barbecue a woman refuses a big sausage and takes a vegetable skewer instead, and the host offers her more vegetables",
+  "moment": "At a garden barbecue grill with sausages and steaks on one side and colourful vegetable skewers with peppers and courgette on the other: Omid at the grill holds out a big sausage with tongs; Zara, a grown-up woman as tall as Omid, holding a plate, gently pushes the sausage away with one hand and points to the vegetable skewers with the other",
+  "show": [
+   "garden barbecue grill with sausages and steaks",
+   "colourful vegetable skewers on the grill",
+   "Omid holding out a sausage with tongs",
+   "Zara pushing the sausage away and pointing at the vegetable skewers"
+  ],
+  "hook": "the sausage pushed away toward the vegetable skewers",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Then take some vegetables.",
+  "reply_show": "Omid puts a vegetable skewer on Zara's plate",
+  "reply_tr": {
+   "nl": "Neem dan wat groente.",
+   "de": "Dann nimm etwas Gemüse.",
+   "fr": "Alors prends des légumes.",
+   "es": "Entonces toma verduras.",
+   "it": "Allora prendi un po' di verdure.",
+   "pt": "Então leva uns legumes.",
+   "tr": "O zaman biraz sebze al.",
+   "pl": "To weź trochę warzyw.",
+   "uk": "Тоді візьми овочів.",
+   "ar": "إذن خذي بعض الخضار.",
+   "fa": "پس یه کم سبزیجات بردار.",
+   "hi": "तो थोड़ी सब्ज़ियाँ ले लो।",
+   "zh": "那就吃点蔬菜吧。",
+   "ja": "じゃあ野菜をどうぞ。",
+   "ko": "그럼 채소 좀 먹어."
+  }
  }
 }
