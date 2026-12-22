@@ -46,7 +46,7 @@ describe('Diverse Scenarios & Deep Feature Testing', () => {
       // Verify header and titles
       expect(screen.getByText(/دوئل سرعتی دونفره ⚔️/i)).toBeInTheDocument();
       // Switch to Two Phones Online mode
-      const twoPhonesTab = screen.getByRole('button', { name: /🌐 آنلاین \(۲ گوشی\)/i });
+      const twoPhonesTab = screen.getByRole('button', { name: /آنلاین \(۲ گوشی\)/i });
       fireEvent.click(twoPhonesTab);
 
       // Verify 1v1 Online Matchmaking banner
@@ -78,15 +78,15 @@ describe('Diverse Scenarios & Deep Feature Testing', () => {
       );
 
       // Click Online 2-Phones toggle
-      const twoPhonesTab = screen.getByRole('button', { name: /🌐 آنلاین \(۲ گوشی\)/i });
+      const twoPhonesTab = screen.getByRole('button', { name: /آنلاین \(۲ گوشی\)/i });
       fireEvent.click(twoPhonesTab);
 
       // Verify Online Duel panel appears
       expect(screen.getByText(/مسابقه زنده دونفره روی دو گوشی جداگانه/i)).toBeInTheDocument();
-      expect(screen.getByText(/👑 ایجاد اتاق دوئل آنلاین \(میزبان\)/i)).toBeInTheDocument();
+      expect(screen.getByText(/ایجاد اتاق دوئل آنلاین \(میزبان\)/i)).toBeInTheDocument();
 
       // Test host room button
-      const hostRoomBtn = screen.getByRole('button', { name: /👑 ایجاد اتاق دوئل آنلاین \(میزبان\)/i });
+      const hostRoomBtn = screen.getByRole('button', { name: /ایجاد اتاق دوئل آنلاین \(میزبان\)/i });
       fireEvent.click(hostRoomBtn);
       expect(handleStartOnlineDuel).toHaveBeenCalled();
 

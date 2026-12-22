@@ -167,18 +167,18 @@ export const DuelSetupModal: React.FC<Props> = ({
               onClick={() => { sound.playClick(); setDeviceMode('two_phones'); }}
               className={`py-2 px-2.5 rounded-xl text-xs font-black flex items-center justify-center gap-1.5 transition-all cursor-pointer ${
                 deviceMode === 'two_phones'
-                  ? 'bg-gradient-to-r from-[#2347C5] to-[#E0533C] text-white shadow-xs'
+                  ? 'bg-[var(--lapis)] text-[var(--on-lapis)] shadow-xs'
                   : 'text-[var(--mute)] hover:text-[var(--ink)]'
               }`}
             >
               <Globe size={15} />
-              <span>{tx(isRTL, '🌐 آنلاین (۲ گوشی)', 'Online (2 Phones)')}</span>
+              <span>{tx(isRTL, 'آنلاین (۲ گوشی)', 'Online (2 Phones)')}</span>
             </button>
           </div>
 
           {/* TWO PHONES (ONLINE 1v1 DUEL) SECTION */}
           {deviceMode === 'two_phones' && (
-            <div className="p-3.5 bg-gradient-to-br from-blue-50/80 to-red-50/80 dark:from-blue-950/30 dark:to-red-950/30 border-2 border-[var(--lapis)]/40 rounded-2xl space-y-3">
+            <div className="p-3.5 bg-[var(--lapis-soft)]/45 border border-[var(--lapis)]/30 rounded-2xl space-y-3">
               <div className="flex items-center gap-2">
                 <Globe size={16} className="text-[var(--lapis)]" />
                 <h4 className="text-xs font-black text-[var(--ink)]">
@@ -198,7 +198,7 @@ export const DuelSetupModal: React.FC<Props> = ({
                     onClose();
                     onStartOnlineDuel?.('__matchmake__');
                   }}
-                  className="w-full py-2.5 px-3 bg-gradient-to-r from-[#2347C5] to-[#E0533C] hover:brightness-105 text-white text-xs font-black rounded-xl flex items-center justify-center gap-2 shadow-xs cursor-pointer"
+                  className="w-full py-2.5 px-3 bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-xs font-black rounded-xl flex items-center justify-center gap-2 shadow-xs cursor-pointer"
                 >
                   <Swords size={15} />
                   <span>{tx(isRTL, 'مچ‌یابی آنلاین دونفره (سریع)', 'Find 1v1 Online Duel Match')}</span>
@@ -211,10 +211,10 @@ export const DuelSetupModal: React.FC<Props> = ({
                     onClose();
                     onStartOnlineDuel?.();
                   }}
-                  className="w-full py-2.5 px-3 bg-[var(--lapis)] hover:bg-[#1a38a0] text-white text-xs font-black rounded-xl flex items-center justify-center gap-2 shadow-xs cursor-pointer"
+                  className="w-full py-2.5 px-3 bg-[var(--turq)] hover:brightness-105 text-white text-xs font-black rounded-xl flex items-center justify-center gap-2 shadow-xs cursor-pointer"
                 >
                   <Wifi size={14} />
-                  <span>{tx(isRTL, '👑 ایجاد اتاق دوئل آنلاین (میزبان)', 'Host Online Duel Room')}</span>
+                  <span>{tx(isRTL, 'ایجاد اتاق دوئل آنلاین (میزبان)', 'Host Online Duel Room')}</span>
                 </button>
 
                 <div className="flex gap-2">
@@ -233,7 +233,7 @@ export const DuelSetupModal: React.FC<Props> = ({
                       onClose();
                       onStartOnlineDuel?.(onlineRoomCodeInput.trim());
                     }}
-                    className="py-2 px-3 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white text-xs font-black rounded-xl flex items-center justify-center gap-1 cursor-pointer"
+                    className="py-2 px-3 bg-emerald-600 hover:bg-emerald-700 disabled:bg-[var(--line)] disabled:text-[var(--mute)] text-white text-xs font-black rounded-xl flex items-center justify-center gap-1 cursor-pointer disabled:cursor-not-allowed"
                   >
                     <KeyRound size={14} />
                     <span>{tx(isRTL, 'ورود', 'Join')}</span>

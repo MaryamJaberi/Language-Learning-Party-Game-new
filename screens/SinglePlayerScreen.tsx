@@ -1855,6 +1855,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
                   </button>
                   )}
 
+                  {!isRevealed && (
                   <button
                     type="button"
                     onClick={() => {
@@ -1866,6 +1867,7 @@ const SinglePlayerScreen: React.FC<Props> = ({
                     <Eye size={14} />
                     <span>{tx(isRTL, 'مشاهده پاسخ', 'Show Answer')}</span>
                   </button>
+                  )}
                 </div>
               </div>
             )}
