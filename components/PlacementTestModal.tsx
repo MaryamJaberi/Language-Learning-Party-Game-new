@@ -259,8 +259,15 @@ export const PlacementTestModal: React.FC<Props> = ({
   ): PlacementQuestion => {
     const level = PLACEMENT_LADDER[Math.max(0, Math.min(PLACEMENT_LADDER.length - 1, rungIndex))];
     let pool = getUniqueCardsForSession(targetLanguage, nativeLanguage, level, [], 24, false);
-    if (!pool || pool.length < 4) {
+    if ((!pool || pool.length < 4) && (level === 'Pre-A1' || level === 'A0')) {
       pool = getA0AlphabetCards(targetLanguage, nativeLanguage, 12);
+    } else if (!pool || pool.length < 4) {
+      // Never score A0 alphabet cards as a B1/B2/C1 win; try adjacent rung instead
+      const fallbackLevel = PLACEMENT_LADDER[Math.max(1, rungIndex - 1)];
+      pool = getUniqueCardsForSession(targetLanguage, nativeLanguage, fallbackLevel, [], 24, false);
+      if (!pool || pool.length < 4) {
+        pool = getA0AlphabetCards(targetLanguage, nativeLanguage, 12);
+      }
     }
     // Prefer real sentences/phrases at A2+ rather than single cognates
     const fresh = pool.filter(c => !excludeIds.includes(c.id));

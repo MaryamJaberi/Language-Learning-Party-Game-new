@@ -483,16 +483,17 @@ export function getUniqueCardsForSession(
   let safeSelection = cefrLevel === 'all'
     ? finalSelection
     : finalSelection.filter(c => isCardLevelAllowed(c.cefrLevel, cefrLevel));
-  // 2. Ensure NO Persian text leaks into non-Persian sessions for any language
+  // 2. Ensure NO Persian text leaks into non-Persian sessions for any language (preserving CEFR lock!)
   const isArabicScriptSession = ['fa', 'ar', 'ku', 'ur'].includes(nativeLanguage) || ['fa', 'ar', 'ku', 'ur'].includes(targetLanguage);
   if (!isArabicScriptSession) {
-    safeSelection = finalSelection.filter(c => {
+    safeSelection = safeSelection.filter(c => {
       const allText = (c.translation || '') + ' ' + (c.targetText || '') + ' ' + (c.prompt || '');
       return !/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test(allText);
     });
-    // If filtering reduced the count, backfill from conceptCards
+    // If filtering reduced the count, backfill from same-level conceptCards
     if (safeSelection.length < requestedCount) {
       for (const cc of conceptCards) {
+        if (cefrLevel !== 'all' && !isCardLevelAllowed(cc.cefrLevel, cefrLevel)) continue;
         const ccAllText = (cc.translation || '') + ' ' + (cc.targetText || '') + ' ' + (cc.prompt || '');
         if (!safeSelection.some(c => c.id === cc.id) && !/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test(ccAllText)) {
           safeSelection.push(cc);
@@ -515,6 +516,7 @@ export function getUniqueCardsForSession(
   if (safeSelection.length < requestedCount) {
     for (const c of [...pool].sort(() => Math.random() - 0.5)) {
       if (safeSelection.length >= requestedCount) break;
+      if (cefrLevel !== 'all' && !isCardLevelAllowed(c.cefrLevel, cefrLevel)) continue;
       const k = textKey(c);
       if (usedTexts.has(k) || safeSelection.some(x => x.id === c.id)) continue;
       if (!isArabicScriptSession && /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test((c.translation || '') + ' ' + (c.targetText || '') + ' ' + (c.prompt || ''))) continue;
@@ -526,8 +528,8 @@ export function getUniqueCardsForSession(
   // Shuffle final selection and apply 70/30 Pedagogical Ratio
   const shuffled = safeSelection.sort(() => Math.random() - 0.5);
 
-  // For A0 (Pre-A1) absolute beginners, start the session with foundational Alphabet & Sounds cards
-  if (cefrLevel === 'Pre-A1') {
+  // For A0 / Pre-A1 absolute beginners, start the session with foundational Alphabet & Sounds cards
+  if (cefrLevel === 'Pre-A1' || cefrLevel === 'A0') {
     const alphaCount = Math.min(4, Math.max(2, Math.floor(requestedCount / 2)));
     const alphaCards = getA0AlphabetCards(targetLanguage, nativeLanguage, alphaCount);
     const remaining = shuffled.slice(0, Math.max(0, requestedCount - alphaCards.length));

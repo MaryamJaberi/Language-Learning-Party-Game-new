@@ -19,7 +19,9 @@ const PRUNE_TARGET_ENTRIES = 6500;
 const DEFAULT_RECENT_COOLDOWN_MS = 24 * 60 * 60 * 1000; // 24 hours
 
 const PLUS_LEVEL_MAP: Record<string, string[]> = {
-  'A0+': ['Pre-A1', 'A0', 'A0+', 'A1'],
+  'Pre-A1': ['Pre-A1', 'A0', 'easy'],
+  'A0': ['Pre-A1', 'A0', 'easy'],
+  'A0+': ['A0+'],
   'A1+': ['A1', 'A1+', 'A2'],
   'A2+': ['A2', 'A2+', 'B1'],
   'B1+': ['B1', 'B1+', 'B2'],
