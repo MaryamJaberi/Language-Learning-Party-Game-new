@@ -37926,5 +37926,236 @@
    "ja": "もちろん、今日から始めよう。",
    "ko": "물론이지, 오늘 시작하자."
   }
+ },
+ "pat_en_get_bring_take_4": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman about to go out sees snow falling through the window and turns back to grab her jacket, while her husband waits at the open door already wrapped up",
+  "moment": "In a hallway by the open front door; outside, thick snowflakes fall and the street is white: Leila in a thin short-sleeved top hugs her arms and shivers, turning back toward a coat hook with a warm red jacket on it; Sam stands at the door in a thick coat, scarf and hat, holding the door and smiling patiently",
+  "show": [
+   "hallway with the front door open",
+   "thick snow falling outside",
+   "Leila in a thin top shivering, turning to the coat hook",
+   "a warm red jacket on the hook",
+   "Sam at the door in coat, scarf and hat"
+  ],
+  "hook": "the thin top against the falling snow, and the warm jacket on the hook",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Good idea, it's freezing.",
+  "reply_show": "Sam holds the door and waits while she reaches for the jacket",
+  "reply_tr": {
+   "nl": "Goed idee, het vriest.",
+   "de": "Gute Idee, es ist eiskalt.",
+   "fr": "Bonne idée, il gèle.",
+   "es": "Buena idea, hace un frío que pela.",
+   "it": "Buona idea, si gela.",
+   "pt": "Boa ideia, está um gelo.",
+   "tr": "İyi fikir, hava buz gibi.",
+   "pl": "Dobry pomysł, jest lodowato.",
+   "uk": "Гарна ідея, надворі мороз.",
+   "ar": "فكرة جيدة، الجو متجمد.",
+   "fa": "فکر خوبیه، هوا یخبندونه.",
+   "hi": "अच्छा विचार है, बहुत ठंड है।",
+   "zh": "好主意，外面冷死了。",
+   "ja": "いい考えだね、すごく寒いよ。",
+   "ko": "좋은 생각이야, 엄청 추워."
+  }
+ },
+ "pat_en_get_bring_take_6": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a grandmother with a big suitcase worries about getting to her flight, and her son jingles his car keys to say he will drive her",
+  "moment": "In the hallway of a house in the early morning: Rosa in her coat stands beside a big packed suitcase with a travel pillow on top, holding her passport case to her chest and looking worried; Sam comes down the stairs, already dressed, and holds up his car keys with a reassuring smile, reaching for the suitcase handle with his other hand",
+  "show": [
+   "house hallway in the early morning",
+   "Rosa in her coat with a big packed suitcase and travel pillow",
+   "her passport case held to her chest, worried",
+   "Sam holding up his car keys and taking the suitcase handle"
+  ],
+  "hook": "the car keys held up next to the big suitcase",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "sam"
+  ],
+  "reply": "Oh, thank you, dear!",
+  "reply_show": "Rosa smiles with relief as Sam takes the suitcase",
+  "reply_tr": {
+   "nl": "O, dank je wel, lieverd!",
+   "de": "Oh, danke, mein Schatz!",
+   "fr": "Oh, merci, mon chéri !",
+   "es": "¡Ay, gracias, cariño!",
+   "it": "Oh, grazie, tesoro!",
+   "pt": "Ai, obrigada, querido!",
+   "tr": "Ah, teşekkür ederim canım!",
+   "pl": "Och, dziękuję, kochanie!",
+   "uk": "Ой, дякую, любий!",
+   "ar": "آه، شكراً يا عزيزي!",
+   "fa": "وای، مرسی عزیزم!",
+   "hi": "अरे, धन्यवाद बेटा!",
+   "zh": "哦，谢谢你，亲爱的！",
+   "ja": "まあ、ありがとうね！",
+   "ko": "어머, 고마워 얘야!"
+  }
+ },
+ "pat_en_arranging_6": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a family hides a freshly baked cake from the dog by putting it on top of the fridge",
+  "moment": "In a kitchen: Leila holds a freshly baked round cake on a plate high above her head, while the family dog sits right beside her, nose up, sniffing and drooling toward the cake; Sam, standing on his toes next to the tall fridge, reaches out both hands to take the cake and put it on top of the fridge",
+  "show": [
+   "kitchen with a tall fridge",
+   "Leila holding a round cake high above her head",
+   "the dog sitting and sniffing up at the cake",
+   "Sam on tiptoe reaching to put the cake on top of the fridge"
+  ],
+  "hook": "the dog's nose pointing up at the cake held out of reach",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Good thinking, the dog can't reach it there.",
+  "reply_show": "Sam lifts the cake onto the top of the fridge",
+  "reply_tr": {
+   "nl": "Slim, daar kan de hond er niet bij.",
+   "de": "Gute Idee, da kommt der Hund nicht ran.",
+   "fr": "Bien vu, le chien ne peut pas l'atteindre là-haut.",
+   "es": "Bien pensado, ahí el perro no llega.",
+   "it": "Ben pensato, lì il cane non ci arriva.",
+   "pt": "Bem pensado, aí o cão não chega.",
+   "tr": "İyi düşündün, köpek oraya yetişemez.",
+   "pl": "Dobry pomysł, tam pies nie sięgnie.",
+   "uk": "Добра думка, туди пес не дістане.",
+   "ar": "فكرة ذكية، لن يصل الكلب إليها هناك.",
+   "fa": "فکر خوبیه، سگ اونجا دستش نمی‌رسه.",
+   "hi": "समझदारी है, कुत्ता वहाँ तक नहीं पहुँचेगा।",
+   "zh": "好主意，狗够不着那儿。",
+   "ja": "いいね、そこなら犬は届かない。",
+   "ko": "잘 생각했어, 거기는 개가 못 닿아."
+  }
+ },
+ "pat_en_be_get_9": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a woman opens the printer paper tray and finds only one sheet left, and her colleague goes to the cupboard to get a new pack",
+  "moment": "In an office next to a big printer: Nika, as a young intern with a lanyard, holds the pulled-out paper tray, which has only one single blank sheet left in it, and shows it with a worried face; Omid opens a supply cupboard behind her where only one last wrapped ream of paper sits on an otherwise empty shelf, and takes it out",
+  "show": [
+   "office printer with the paper tray pulled out",
+   "only one blank sheet left in the tray",
+   "Nika the intern showing the tray, worried",
+   "Omid at an almost empty supply cupboard taking out the last ream of paper"
+  ],
+  "hook": "the single sheet left in the tray and the last ream on the empty shelf",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ],
+  "reply": "I'll order more today.",
+  "reply_show": "Omid takes the last ream from the almost empty cupboard",
+  "reply_tr": {
+   "nl": "Ik bestel vandaag meer.",
+   "de": "Ich bestelle heute neues.",
+   "fr": "J'en commande aujourd'hui.",
+   "es": "Hoy pido más.",
+   "it": "Ne ordino altra oggi.",
+   "pt": "Hoje encomendo mais.",
+   "tr": "Bugün daha fazla sipariş ederim.",
+   "pl": "Dziś zamówię więcej.",
+   "uk": "Я сьогодні замовлю ще.",
+   "ar": "سأطلب المزيد اليوم.",
+   "fa": "امروز بیشتر سفارش می‌دم.",
+   "hi": "मैं आज और मँगवा दूँगा।",
+   "zh": "我今天就再订一些。",
+   "ja": "今日追加で注文するよ。",
+   "ko": "오늘 더 주문할게."
+  }
+ },
+ "pat_en_common_mistakes_9": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in a big museum hall a lost old man asks a guard where the exit is, and the guard points the way to a bright open doorway",
+  "moment": "In a large museum hall with big plain paintings and a dinosaur skeleton: Yusuf stands in the middle turning around with a confused face and a folded museum map in his hand; Adam the museum guard in a dark blue uniform points with his whole arm toward a bright open doorway at the far end with daylight and trees outside",
+  "show": [
+   "large museum hall with plain paintings and a dinosaur skeleton",
+   "Yusuf turning around, confused, with a folded map",
+   "Adam the guard in a uniform pointing",
+   "a bright open doorway with daylight and trees outside"
+  ],
+  "hook": "the bright doorway with daylight at the end of the big hall",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "adam"
+  ],
+  "reply": "Straight ahead, through that door.",
+  "reply_show": "Adam points his whole arm toward the bright doorway",
+  "reply_tr": {
+   "nl": "Rechtdoor, door die deur.",
+   "de": "Geradeaus, durch die Tür dort.",
+   "fr": "Tout droit, par cette porte.",
+   "es": "Todo recto, por esa puerta.",
+   "it": "Sempre dritto, da quella porta.",
+   "pt": "Sempre em frente, por aquela porta.",
+   "tr": "Düz ileride, o kapıdan.",
+   "pl": "Prosto, przez tamte drzwi.",
+   "uk": "Прямо, через ті двері.",
+   "ar": "إلى الأمام مباشرة، من ذلك الباب.",
+   "fa": "مستقیم، از اون در.",
+   "hi": "सीधे आगे, उस दरवाज़े से।",
+   "zh": "一直往前，从那扇门出去。",
+   "ja": "まっすぐ、あのドアからです。",
+   "ko": "쭉 가셔서 저 문으로 나가세요."
+  }
  }
 }
