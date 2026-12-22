@@ -110,6 +110,21 @@ export function checkAndApplyDailyDecay(state: LeitnerState): LeitnerState {
     return state;
   }
 
+  // If the user has NEVER actually reviewed a single card in Leitner yet
+  // (e.g. cards were only enrolled earlier in the background from a solo game),
+  // do NOT punish them or show a "you missed a day" warning on their very first visit!
+  const hasEverReviewed =
+    state.consecutiveStreak > 0 ||
+    state.totalCardsMastered > 0 ||
+    state.cards.some(c => (c.reviewHistory && c.reviewHistory.length > 0) || c.boxIndex > 0);
+
+  if (!hasEverReviewed) {
+    state.lastVisitDate = today;
+    state.missedDayWarningShown = false;
+    saveLeitnerState(state);
+    return state;
+  }
+
   if (daysPassed === 1) {
     // Perfect! Visited on the very next consecutive day
     state.consecutiveStreak += 1;
@@ -138,6 +153,16 @@ export function checkAndApplyDailyDecay(state: LeitnerState): LeitnerState {
     return c;
   });
 
+  saveLeitnerState(state);
+  return state;
+}
+
+/**
+ * Dismiss the missed-day warning banner once acknowledged by the user
+ */
+export function dismissLeitnerMissedDayWarning(): LeitnerState {
+  const state = getLeitnerState();
+  state.missedDayWarningShown = false;
   saveLeitnerState(state);
   return state;
 }
@@ -241,8 +266,8 @@ export function getDueLeitnerCards(state: LeitnerState): Array<{
         break;
       case 'scenario':
         entertainingQuestion = useFa
-          ? `🎭 موقعیت واقعی: در موقعیت «${item.card.prompt || trans}» بهترین جمله چیه؟`
-          : `🎭 Real Scenario: What is the best phrase for "${item.card.prompt || trans}"?`;
+          ? `🎭 موقعیت واقعی: برای بیان «${trans}» بهترین عبارت چیه؟`
+          : `🎭 Real Scenario: What is the best phrase for "${trans}"?`;
         break;
       case 'mystery_word':
         entertainingQuestion = useFa
@@ -293,6 +318,7 @@ export function recordLeitnerCardReview(
 
   item.lastReviewedDate = today;
   item.reviewHistory.push({ date: today, success: isCorrect });
+  state.missedDayWarningShown = false;
 
   if (isCorrect) {
     // Advance to next box (Boxes 1 to 3, index 0 to 2; boxIndex >= 3 is Mastered)
