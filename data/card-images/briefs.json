@@ -39176,5 +39176,143 @@
    "ja": "よかった、ありがとう！",
    "ko": "잘됐다, 감사합니다!"
   }
+ },
+ "pat_en_stand_up_5": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman comes home to find the painter has painted her living room bright pink instead of the soft blue she chose, and he looks at the colour sample in shock",
+  "moment": "In a living room with drop cloths on the floor: one wall is freshly painted bright hot pink; Leila stands with her hands on her hips holding up a small soft blue paint colour card next to the pink wall, frowning; Adam the painter in white overalls with a paint roller looks from the blue card to the pink wall, his mouth open in shock",
+  "show": [
+   "living room with drop cloths",
+   "a freshly painted bright pink wall",
+   "Leila holding a small soft blue colour card, frowning, hands on hips",
+   "Adam the painter in white overalls with a roller, shocked"
+  ],
+  "hook": "the small blue colour card held up against the bright pink wall",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Oh no, I'm so sorry! I'll fix it.",
+  "reply_show": "Adam stares, shocked, from the blue card to the pink wall",
+  "reply_tr": {
+   "nl": "O nee, het spijt me zo! Ik maak het goed.",
+   "de": "Oh nein, das tut mir so leid! Ich bringe das in Ordnung.",
+   "fr": "Oh non, je suis vraiment désolé ! Je vais arranger ça.",
+   "es": "¡Ay, no, lo siento mucho! Lo arreglo.",
+   "it": "Oh no, mi dispiace tanto! Rimedio subito.",
+   "pt": "Ai não, peço imensa desculpa! Eu resolvo.",
+   "tr": "Eyvah, çok özür dilerim! Düzeltirim.",
+   "pl": "O nie, bardzo przepraszam! Naprawię to.",
+   "uk": "Ой ні, мені дуже шкода! Я все виправлю.",
+   "ar": "يا إلهي، آسف جداً! سأصلحه.",
+   "fa": "وای نه، خیلی ببخشید! درستش می‌کنم.",
+   "hi": "अरे नहीं, माफ़ कीजिए! मैं ठीक कर दूँगा।",
+   "zh": "哎呀，真对不起！我会弄好的。",
+   "ja": "ああ、本当にすみません！直します。",
+   "ko": "아이고, 정말 죄송해요! 고칠게요."
+  }
+ },
+ "pat_en_errands_2": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a supermarket service desk a man shows two identical receipts because he was charged twice, and the clerk apologises and opens the till to refund him",
+  "moment": "At a supermarket customer service desk: Sam holds up two identical long paper receipts side by side, completely blank with no writing, one in each hand, with a frustrated raised eyebrow; his single bag of groceries sits on the counter; Adam the clerk in a store polo shirt leans in, compares the two receipts with a surprised face and opens the till drawer",
+  "show": [
+   "supermarket customer service desk",
+   "Sam holding up two identical blank receipts, one in each hand, frustrated",
+   "one bag of groceries on the counter",
+   "Adam the clerk comparing them, surprised, opening the till drawer"
+  ],
+  "hook": "two identical receipts held up for one bag of shopping",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Sorry about that, I'll refund you right away.",
+  "reply_show": "Adam opens the till drawer to give the money back",
+  "reply_tr": {
+   "nl": "Sorry daarvoor, ik betaal het meteen terug.",
+   "de": "Entschuldigung, ich erstatte es Ihnen sofort.",
+   "fr": "Désolé, je vous rembourse tout de suite.",
+   "es": "Disculpe, se lo devuelvo enseguida.",
+   "it": "Mi scusi, la rimborso subito.",
+   "pt": "Desculpe, devolvo-lhe já o dinheiro.",
+   "tr": "Kusura bakmayın, hemen iade ediyorum.",
+   "pl": "Przepraszam, zaraz zwrócę pieniądze.",
+   "uk": "Перепрошую, зараз поверну гроші.",
+   "ar": "آسف على ذلك، سأعيد لك المبلغ فوراً.",
+   "fa": "ببخشید، همین الان پولتون رو برمی‌گردونم.",
+   "hi": "माफ़ कीजिए, मैं अभी पैसे लौटा देता हूँ।",
+   "zh": "抱歉，我马上给您退款。",
+   "ja": "申し訳ありません、すぐに返金します。",
+   "ko": "죄송합니다, 바로 환불해 드릴게요."
+  }
+ },
+ "pat_en_common_mistakes_4": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in a bakery a young man asks for a job, and the baker shows him a huge, very detailed wedding cake to explain that the job needs experience",
+  "moment": "In the back kitchen of a bakery: Omid the baker in a white apron and baker's cap stands next to a huge five-tier white wedding cake covered in delicate sugar flowers, and gestures at it proudly; Adam in his everyday hoodie holds his cap in his hands and stares up at the enormous cake with wide eyes, swallowing nervously",
+  "show": [
+   "bakery back kitchen",
+   "a huge five-tier white wedding cake with delicate sugar flowers",
+   "Omid the baker in apron and cap gesturing at the cake",
+   "Adam holding his cap, staring up at the cake, nervous"
+  ],
+  "hook": "the enormous, delicate wedding cake",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "I see. Can I start as an assistant?",
+  "reply_show": "Adam stares up at the cake and holds his cap nervously",
+  "reply_tr": {
+   "nl": "Ik snap het. Mag ik als assistent beginnen?",
+   "de": "Verstehe. Kann ich als Assistent anfangen?",
+   "fr": "Je vois. Je peux commencer comme assistant ?",
+   "es": "Entiendo. ¿Puedo empezar como ayudante?",
+   "it": "Capisco. Posso iniziare come assistente?",
+   "pt": "Percebo. Posso começar como assistente?",
+   "tr": "Anlıyorum. Yardımcı olarak başlayabilir miyim?",
+   "pl": "Rozumiem. Mogę zacząć jako pomocnik?",
+   "uk": "Зрозуміло. Можна почати помічником?",
+   "ar": "فهمت. هل يمكنني البدء كمساعد؟",
+   "fa": "متوجهم. می‌تونم به‌عنوان دستیار شروع کنم؟",
+   "hi": "समझ गया। क्या मैं सहायक के रूप में शुरू कर सकता हूँ?",
+   "zh": "明白了。我可以从助手做起吗？",
+   "ja": "なるほど。アシスタントから始められますか？",
+   "ko": "알겠습니다. 보조로 시작해도 될까요?"
+  }
  }
 }
