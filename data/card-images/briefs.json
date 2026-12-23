@@ -40516,5 +40516,142 @@
    "sam",
    "leila"
   ]
+ },
+ "pat_en_prepositions_8": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a father with a small suitcase says goodbye at the front door, and his little daughter holds up two fingers and asks for a present",
+  "moment": "At the open front door of a house: Sam crouches down with a small wheeled suitcase beside him and hugs Mia goodbye; Mia holds up two fingers right in front of his face and grins cheekily",
+  "show": [
+   "open front door",
+   "Sam crouching with a small wheeled suitcase",
+   "Mia holding up two fingers in front of his face, grinning"
+  ],
+  "hook": "the two small fingers held up next to the suitcase",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "mia"
+  ],
+  "reply": "Two days? Okay, bring me a present!",
+  "reply_show": "Mia holds up two fingers and grins cheekily",
+  "reply_tr": {
+   "nl": "Twee dagen? Oké, neem een cadeautje mee!",
+   "de": "Zwei Tage? Okay, bring mir ein Geschenk mit!",
+   "fr": "Deux jours ? D'accord, rapporte-moi un cadeau !",
+   "es": "¿Dos días? ¡Vale, tráeme un regalo!",
+   "it": "Due giorni? Va bene, portami un regalo!",
+   "pt": "Dois dias? Está bem, traz-me um presente!",
+   "tr": "İki gün mü? Tamam, bana hediye getir!",
+   "pl": "Dwa dni? Dobra, przywieź mi prezent!",
+   "uk": "Два дні? Добре, привези мені подарунок!",
+   "ar": "يومان؟ حسناً، أحضر لي هدية!",
+   "fa": "دو روز؟ باشه، برام کادو بیار!",
+   "hi": "दो दिन? ठीक है, मेरे लिए तोहफ़ा लाना!",
+   "zh": "两天？好吧，给我带礼物！",
+   "ja": "二日？いいよ、おみやげ買ってきてね！",
+   "ko": "이틀? 좋아, 선물 사 와!"
+  }
+ },
+ "pat_en_negotiation_3": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a couple plan their holiday at the kitchen table; he shakes an almost empty piggy bank and she points to the camping picture instead of the luxury resort",
+  "moment": "At a kitchen table: two big holiday pictures lie side by side, one of a luxury beach resort with a pool and palm trees and one of a small tent by a lake; Omid shakes a pink piggy bank upside down and only one coin falls out; Zara laughs and taps the tent picture with her finger",
+  "show": [
+   "kitchen table",
+   "a picture of a luxury beach resort with a pool and palm trees",
+   "a picture of a small tent by a lake",
+   "Omid shaking a piggy bank upside down, one coin falling out",
+   "Zara laughing, tapping the tent picture"
+  ],
+  "hook": "the single coin falling out of the piggy bank over the luxury resort picture",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Then camping it is!",
+  "reply_show": "Zara laughs and taps the tent picture",
+  "reply_tr": {
+   "nl": "Dan wordt het kamperen!",
+   "de": "Dann eben Camping!",
+   "fr": "Alors ce sera le camping !",
+   "es": "¡Pues camping!",
+   "it": "Allora campeggio!",
+   "pt": "Então vai ser campismo!",
+   "tr": "O zaman kamp yapıyoruz!",
+   "pl": "To jedziemy pod namiot!",
+   "uk": "Тоді їдемо в похід з наметом!",
+   "ar": "إذن سنذهب للتخييم!",
+   "fa": "پس کمپ می‌ریم!",
+   "hi": "तो फिर कैंपिंग ही सही!",
+   "zh": "那就去露营吧！",
+   "ja": "じゃあ、キャンプに決まり！",
+   "ko": "그럼 캠핑이다!"
+  }
+ },
+ "pat_en_frames_9": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "after class a student holds up her thick project and asks the teacher about the deadline, and the teacher points to a circled day on the wall calendar",
+  "moment": "In a classroom after the lesson: Nika holds up a thick bound project with both hands and looks at Leila the teacher with raised eyebrows; Leila smiles and points at one red-circled square on a large wall calendar made of plain empty squares",
+  "show": [
+   "classroom after the lesson",
+   "Nika holding up a thick bound project, asking",
+   "Leila the teacher pointing at a red-circled square on a plain wall calendar"
+  ],
+  "hook": "the red circle on the wall calendar",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "leila"
+  ],
+  "reply": "You have until Friday.",
+  "reply_show": "Leila points at the red-circled square on the wall calendar",
+  "reply_tr": {
+   "nl": "Je hebt tot vrijdag.",
+   "de": "Du hast bis Freitag Zeit.",
+   "fr": "Tu as jusqu'à vendredi.",
+   "es": "Tienes hasta el viernes.",
+   "it": "Hai tempo fino a venerdì.",
+   "pt": "Tens até sexta-feira.",
+   "tr": "Cumaya kadar vaktin var.",
+   "pl": "Masz czas do piątku.",
+   "uk": "У тебе є час до п'ятниці.",
+   "ar": "لديك حتى يوم الجمعة.",
+   "fa": "تا جمعه وقت داری.",
+   "hi": "तुम्हारे पास शुक्रवार तक का समय है।",
+   "zh": "你可以在星期五之前交。",
+   "ja": "金曜日までです。",
+   "ko": "금요일까지예요."
+  }
  }
 }
