@@ -38024,14 +38024,15 @@
   "kind": "scene",
   "cat": "CAT_FOOD",
   "idea": "a family hides a freshly baked cake from the dog by putting it on top of the fridge",
-  "moment": "In a kitchen: Leila holds a freshly baked round cake on a plate high above her head, while the family dog sits right beside her, nose up, sniffing and drooling toward the cake; Sam, standing on his toes next to the tall fridge, reaches out both hands to take the cake and put it on top of the fridge",
+  "moment": "In a kitchen with a tall fridge: there is only ONE cake in the whole picture. Sam stands on tiptoe at the fridge and slides that single round cake on its plate onto the very top of the fridge with both hands; the family dog sits on the floor right below, nose pointing up at the cake, licking its lips; Leila stands next to the dog with empty hands and points up at the top of the fridge, nodding",
   "show": [
    "kitchen with a tall fridge",
-   "Leila holding a round cake high above her head",
-   "the dog sitting and sniffing up at the cake",
-   "Sam on tiptoe reaching to put the cake on top of the fridge"
+   "exactly one round cake, in Sam's hands on top of the fridge",
+   "Sam on tiptoe",
+   "the dog sitting below looking up at the cake",
+   "Leila with empty hands pointing up"
   ],
-  "hook": "the dog's nose pointing up at the cake held out of reach",
+  "hook": "the single cake going up out of the dog's reach",
   "avoid": [
    "text",
    "numbers",
@@ -38064,7 +38065,8 @@
    "zh": "好主意，狗够不着那儿。",
    "ja": "いいね、そこなら犬は届かない。",
    "ko": "잘 생각했어, 거기는 개가 못 닿아."
-  }
+  },
+  "redoOf": "pat_en_arranging_6"
  },
  "pat_en_be_get_9": {
   "kind": "scene",
@@ -38298,6 +38300,194 @@
    "zh": "那我们在家里玩游戏吧。",
    "ja": "じゃあ家の中でゲームしよう。",
    "ko": "그럼 안에서 게임하자."
+  }
+ },
+ "pat_en_have_been_1": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a sick man in pyjamas on the sofa says he has been home since yesterday, and his friend brings him a pot of soup",
+  "moment": "At the front door of a flat: Omid in striped pyjamas and slippers, a scarf around his neck and a pale tired face, opens the door holding a tissue; behind him the sofa has a messy blanket, a pillow and a pile of tissues; Adam stands in the doorway holding a warm pot of soup with a lid and a bag of oranges, a caring smile",
+  "show": [
+   "front door of a flat",
+   "Omid in pyjamas and slippers with a scarf, tired, holding a tissue",
+   "sofa with blanket, pillow and tissues behind him",
+   "Adam with a pot of soup and a bag of oranges"
+  ],
+  "hook": "the pyjamas and the messy sofa bed behind the door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "I brought you some soup.",
+  "reply_show": "Adam holds out the warm pot of soup",
+  "reply_tr": {
+   "nl": "Ik heb soep voor je meegenomen.",
+   "de": "Ich habe dir Suppe mitgebracht.",
+   "fr": "Je t'ai apporté de la soupe.",
+   "es": "Te he traído sopa.",
+   "it": "Ti ho portato un po' di zuppa.",
+   "pt": "Trouxe-te sopa.",
+   "tr": "Sana çorba getirdim.",
+   "pl": "Przyniosłem ci zupę.",
+   "uk": "Я приніс тобі супу.",
+   "ar": "أحضرت لك بعض الحساء.",
+   "fa": "برات سوپ آوردم.",
+   "hi": "मैं तुम्हारे लिए सूप लाया हूँ।",
+   "zh": "我给你带了点汤。",
+   "ja": "スープを持ってきたよ。",
+   "ko": "수프 좀 가져왔어."
+  }
+ },
+ "pat_en_have_been_8": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a young man proudly tells his colleague he has been chosen as the new manager, and she shakes his hand",
+  "moment": "In an open office: Adam, in a neat shirt and tie, stands proudly holding a small potted plant and a box with his things in front of a glass-walled private office with a big desk and a comfortable leather chair; Leila, his colleague, shakes his hand warmly with a big smile; behind them two other colleagues clap",
+  "show": [
+   "open office",
+   "a glass-walled private office with a big desk and leather chair",
+   "Adam in shirt and tie with a box of his things, proud",
+   "Leila shaking his hand",
+   "colleagues clapping"
+  ],
+  "hook": "the box of his things carried into the new private office",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "Congratulations, you deserve it!",
+  "reply_show": "Leila shakes Adam's hand warmly",
+  "reply_tr": {
+   "nl": "Gefeliciteerd, je verdient het!",
+   "de": "Glückwunsch, du hast es verdient!",
+   "fr": "Félicitations, tu le mérites !",
+   "es": "¡Enhorabuena, te lo mereces!",
+   "it": "Congratulazioni, te lo meriti!",
+   "pt": "Parabéns, mereces!",
+   "tr": "Tebrikler, bunu hak ettin!",
+   "pl": "Gratulacje, zasłużyłeś!",
+   "uk": "Вітаю, ти на це заслуговуєш!",
+   "ar": "مبروك، أنت تستحق ذلك!",
+   "fa": "تبریک می‌گم، حقت بود!",
+   "hi": "बधाई हो, तुम इसके हक़दार हो!",
+   "zh": "恭喜，这是你应得的！",
+   "ja": "おめでとう、当然だよ！",
+   "ko": "축하해, 넌 그럴 자격 있어!"
+  }
+ },
+ "pat_en_get_bring_take_2": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman relaxing on a garden chair calls through the open window asking her husband to bring her phone, which lies on the kitchen table",
+  "moment": "A house with an open kitchen window onto a sunny garden: outside, Leila sits on a garden chair with a glass of lemonade and leans toward the window, pointing inside; inside the kitchen, Sam with a tray of snacks in his hands looks at her through the window, and her phone lies on the kitchen table right next to him",
+  "show": [
+   "sunny garden with a garden chair",
+   "open kitchen window",
+   "Leila with lemonade pointing inside",
+   "Sam in the kitchen with a tray of snacks",
+   "her phone on the kitchen table next to him"
+  ],
+  "hook": "the phone left on the kitchen table while she sits outside",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Okay, I'll bring it with the snacks.",
+  "reply_show": "Sam picks up the phone and puts it on the tray of snacks",
+  "reply_tr": {
+   "nl": "Oké, ik neem hem mee met de hapjes.",
+   "de": "Okay, ich bringe es mit den Snacks.",
+   "fr": "D'accord, je l'apporte avec les amuse-gueules.",
+   "es": "Vale, te lo llevo con los aperitivos.",
+   "it": "Va bene, te lo porto con gli snack.",
+   "pt": "Está bem, levo-o com os petiscos.",
+   "tr": "Tamam, atıştırmalıklarla getiririm.",
+   "pl": "Dobrze, przyniosę go z przekąskami.",
+   "uk": "Гаразд, принесу разом із закусками.",
+   "ar": "حسناً، سأحضره مع الوجبات الخفيفة.",
+   "fa": "باشه، با خوراکی‌ها میارمش.",
+   "hi": "ठीक है, नाश्ते के साथ ले आता हूँ।",
+   "zh": "好，我和零食一起拿过去。",
+   "ja": "わかった、おやつと一緒に持っていくよ。",
+   "ko": "알았어, 간식이랑 같이 가져갈게."
+  }
+ },
+ "pat_en_compound_adj_9": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant a famous chef comes out of the kitchen and the guests are excited, one asking for a photo",
+  "moment": "In a busy restaurant dining room: Omid in a tall white chef's hat and white chef's jacket walks out through the kitchen swing doors, smiling and waving; at a table, Zara, a grown-up woman as tall as Leila, grabs Leila's arm excitedly and points at him with wide eyes; at the next table other diners turn around, one holding up a phone to take his picture",
+  "show": [
+   "busy restaurant dining room",
+   "kitchen swing doors",
+   "Omid as the chef in a tall white hat and white jacket, waving",
+   "Zara pointing excitedly and grabbing Leila's arm",
+   "diners turning, one taking a photo with a phone"
+  ],
+  "hook": "everyone turning to look at the chef in the tall white hat",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "leila",
+   "omid"
+  ],
+  "reply": "Really? Let's ask for a photo!",
+  "reply_show": "Leila grabs her phone to take a photo with the chef",
+  "reply_tr": {
+   "nl": "Echt? Laten we om een foto vragen!",
+   "de": "Echt? Lass uns um ein Foto bitten!",
+   "fr": "Vraiment ? Demandons une photo !",
+   "es": "¿En serio? ¡Pidámosle una foto!",
+   "it": "Davvero? Chiediamogli una foto!",
+   "pt": "A sério? Vamos pedir uma foto!",
+   "tr": "Gerçekten mi? Fotoğraf isteyelim!",
+   "pl": "Serio? Poprośmy o zdjęcie!",
+   "uk": "Справді? Попросімо фото!",
+   "ar": "حقاً؟ لنطلب صورة!",
+   "fa": "جدی؟ بیا ازش عکس بخوایم!",
+   "hi": "सच में? चलो फ़ोटो माँगते हैं!",
+   "zh": "真的吗？我们去要张合影吧！",
+   "ja": "本当？写真お願いしよう！",
+   "ko": "정말? 사진 부탁하자!"
   }
  }
 }
