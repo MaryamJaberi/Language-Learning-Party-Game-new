@@ -38678,14 +38678,14 @@
   "kind": "scene",
   "cat": "CAT_SHOPPING",
   "idea": "at a shoe shop counter a woman returns a pair of shoes that are much too small, and the shop assistant takes the box back",
-  "moment": "At the counter of a shoe shop with shelves of shoes behind: Leila puts an open shoe box on the counter and holds up one shoe next to her foot to show it is far too small, her toes clearly longer than the shoe; Adam the shop assistant behind the counter nods understandingly and reaches for the box",
+  "moment": "At the counter of a shoe shop with shelves of shoes behind: Leila, wearing her own comfortable shoes, puts an open shoe box with a pair of shiny new shoes on the counter and holds up one of the new shoes, pinching it with a wince to show it is too tight; Adam the shop assistant behind the counter nods understandingly and reaches for the box. Nobody is barefoot; no bare feet anywhere",
   "show": [
    "shoe shop counter with shelves of shoes",
-   "open shoe box on the counter",
-   "Leila holding a shoe next to her foot, clearly too small",
+   "open shoe box with a pair of new shoes on the counter",
+   "Leila holding up one new shoe with a wince",
    "Adam the shop assistant reaching for the box"
   ],
-  "hook": "the shoe held next to a foot that is much longer",
+  "hook": "the new shoe held up next to its open box on the counter",
   "avoid": [
    "text",
    "numbers",
@@ -38718,7 +38718,8 @@
    "zh": "当然，您有收据吗？",
    "ja": "かしこまりました、レシートはお持ちですか？",
    "ko": "물론이죠, 영수증 있으세요?"
-  }
+  },
+  "redoOf": "pat_en_errands_3"
  },
  "pat_en_errands_9": {
   "kind": "scene",
@@ -38993,6 +38994,187 @@
    "zh": "是的，请填写这张。",
    "ja": "はい、こちらにご記入ください。",
    "ko": "네, 이걸 작성해 주세요."
+  }
+ },
+ "pat_en_word_pairs_4": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a busy man with his hands full asks his wife to remind him to call someone, and she ties a red string around his finger",
+  "moment": "In a hallway in the morning: Sam, in a rush with a coffee cup in one hand and his briefcase in the other, holds out his little finger; Leila laughs and ties a small red string bow around his finger so he won't forget",
+  "show": [
+   "hallway in the morning",
+   "Sam with a coffee cup and briefcase, in a rush, holding out a finger",
+   "Leila tying a red string bow around his finger"
+  ],
+  "hook": "the red string bow tied around his finger",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Here, now you won't forget.",
+  "reply_show": "Leila ties the red string around Sam's finger",
+  "reply_tr": {
+   "nl": "Zo, nu vergeet je het niet.",
+   "de": "So, jetzt vergisst du es nicht.",
+   "fr": "Voilà, comme ça tu n'oublieras pas.",
+   "es": "Toma, así no se te olvida.",
+   "it": "Ecco, così non te lo dimentichi.",
+   "pt": "Pronto, assim não te esqueces.",
+   "tr": "İşte, artık unutmazsın.",
+   "pl": "Proszę, teraz nie zapomnisz.",
+   "uk": "Ось, тепер не забудеш.",
+   "ar": "ها هو، الآن لن تنسى.",
+   "fa": "بیا، حالا دیگه یادت نمی‌ره.",
+   "hi": "लो, अब तुम नहीं भूलोगे।",
+   "zh": "好了，这下你忘不了了。",
+   "ja": "はい、これで忘れないね。",
+   "ko": "자, 이제 안 잊어버리겠지."
+  }
+ },
+ "pat_en_negotiation_4": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "on a high climbing wall a man stuck halfway looks down nervously and says he is having second thoughts, while his son below cheers him on",
+  "moment": "At an indoor climbing wall with colourful holds: Sam in a harness clings to the wall halfway up, looking down at the floor far below with a nervous face, legs shaking; on the ground Timo, holding the safety rope with an instructor, cheers him on with a fist in the air",
+  "show": [
+   "indoor climbing wall with colourful holds",
+   "Sam in a harness clinging halfway up, looking down nervously",
+   "Timo on the ground cheering, holding the rope with an instructor"
+  ],
+  "hook": "the nervous look down from halfway up the wall",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ],
+  "reply": "You can do it, Dad!",
+  "reply_show": "Timo cheers with his fist in the air",
+  "reply_tr": {
+   "nl": "Je kunt het, papa!",
+   "de": "Du schaffst das, Papa!",
+   "fr": "Tu peux le faire, papa !",
+   "es": "¡Tú puedes, papá!",
+   "it": "Ce la puoi fare, papà!",
+   "pt": "Tu consegues, pai!",
+   "tr": "Yapabilirsin baba!",
+   "pl": "Dasz radę, tato!",
+   "uk": "Ти зможеш, тату!",
+   "ar": "تستطيع يا أبي!",
+   "fa": "تو می‌تونی بابا!",
+   "hi": "आप कर सकते हैं, पापा!",
+   "zh": "你能行的，爸爸！",
+   "ja": "パパ、できるよ！",
+   "ko": "아빠, 할 수 있어!"
+  }
+ },
+ "pat_en_quantity_3": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "in a park a grandmother sits alone on a bench while others are in groups, and a kind neighbour comes to sit with her with two cups of tea",
+  "moment": "In a park in autumn: Rosa sits alone at the end of a long bench feeding a few pigeons, looking a little sad; in the background other people chat and laugh in small groups; Leila walks up holding two paper cups of tea and gestures at the empty space on the bench with a warm smile",
+  "show": [
+   "park in autumn",
+   "Rosa alone on a long bench feeding pigeons, a little sad",
+   "groups of people chatting in the background",
+   "Leila arriving with two cups of tea"
+  ],
+  "hook": "the one person alone on the long bench while others stand in groups",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "leila"
+  ],
+  "reply": "May I join you?",
+  "reply_show": "Leila holds out a cup of tea and points at the empty seat",
+  "reply_tr": {
+   "nl": "Mag ik bij u komen zitten?",
+   "de": "Darf ich mich zu Ihnen setzen?",
+   "fr": "Je peux me joindre à vous ?",
+   "es": "¿Puedo sentarme con usted?",
+   "it": "Posso farle compagnia?",
+   "pt": "Posso fazer-lhe companhia?",
+   "tr": "Size katılabilir miyim?",
+   "pl": "Mogę się przysiąść?",
+   "uk": "Можна до вас приєднатися?",
+   "ar": "هل يمكنني الجلوس معك؟",
+   "fa": "اجازه هست کنارتون بشینم؟",
+   "hi": "क्या मैं आपके साथ बैठ सकती हूँ?",
+   "zh": "我可以坐这儿陪您吗？",
+   "ja": "ご一緒してもいいですか？",
+   "ko": "같이 앉아도 될까요?"
+  }
+ },
+ "pat_en_be_get_11": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "at a museum ticket desk a student shows her student card and the cashier waves her in without paying",
+  "moment": "At a museum ticket desk with a glass window: Nika holds up a plain blank student card with her photo in one hand and her open wallet in the other; Adam the cashier behind the window smiles and waves her through with an open hand toward the entrance, pushing her coins back to her",
+  "show": [
+   "museum ticket desk with a glass window",
+   "Nika holding up a blank student card with her photo and her wallet",
+   "Adam the cashier waving her through and pushing coins back"
+  ],
+  "hook": "the coins pushed back across the desk after she shows the card",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Great, thank you!",
+  "reply_show": "Nika smiles and puts her coins back in her wallet",
+  "reply_tr": {
+   "nl": "Top, dank u!",
+   "de": "Super, danke!",
+   "fr": "Super, merci !",
+   "es": "¡Genial, gracias!",
+   "it": "Ottimo, grazie!",
+   "pt": "Ótimo, obrigada!",
+   "tr": "Harika, teşekkürler!",
+   "pl": "Super, dziękuję!",
+   "uk": "Чудово, дякую!",
+   "ar": "رائع، شكراً!",
+   "fa": "عالیه، مرسی!",
+   "hi": "बढ़िया, धन्यवाद!",
+   "zh": "太好了，谢谢！",
+   "ja": "よかった、ありがとう！",
+   "ko": "잘됐다, 감사합니다!"
   }
  }
 }
