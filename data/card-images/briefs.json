@@ -41130,5 +41130,124 @@
    "ja": "うん、ここで会おう！",
    "ko": "좋아, 여기서 봐!"
   }
+ },
+ "c_have_you_seen_that_series_everyones_talking_about": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at the office coffee machine one colleague excitedly asks about a popular TV series, and the other gasps and nods eagerly because she has watched it too",
+  "moment": "At an office coffee machine, both holding paper cups: Adam leans in with wide excited eyes and makes a small TV-screen rectangle shape with his fingers; Leila gasps with delight, a hand on her chest, nodding eagerly; on the wall behind them a small framed poster shows only a dramatic picture of a dragon over a castle",
+  "show": [
+   "office coffee machine",
+   "Adam with a paper cup, making a TV-screen shape with his fingers, excited",
+   "Leila with a paper cup, gasping with delight, hand on chest, nodding",
+   "a framed poster with only a dragon over a castle, no writing"
+  ],
+  "hook": "the finger TV-screen shape and Leila's delighted gasp",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "Yes! I watched the whole thing in one weekend.",
+  "reply_show": "Leila gasps with delight and nods eagerly",
+  "reply_tr": {
+   "nl": "Ja! Ik heb alles in één weekend gekeken.",
+   "de": "Ja! Ich habe alles an einem Wochenende geschaut.",
+   "fr": "Oui ! Je l'ai regardée en entier en un week-end.",
+   "es": "¡Sí! La vi entera en un fin de semana.",
+   "it": "Sì! L'ho vista tutta in un weekend.",
+   "pt": "Sim! Vi tudo num fim de semana.",
+   "tr": "Evet! Hepsini bir hafta sonunda izledim.",
+   "pl": "Tak! Obejrzałam całość w jeden weekend.",
+   "uk": "Так! Я переглянула все за один вікенд.",
+   "ar": "نعم! شاهدته كله في عطلة نهاية أسبوع واحدة.",
+   "fa": "آره! کلش رو توی یه آخر هفته دیدم.",
+   "hi": "हाँ! मैंने पूरी एक ही वीकेंड में देख ली।",
+   "zh": "看了！我一个周末就全看完了。",
+   "ja": "うん！週末で全部見ちゃった。",
+   "ko": "응! 주말 동안 전부 다 봤어."
+  }
+ },
+ "c_have_you_got_a_loyalty_card": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a bakery till the baker asks about a loyalty card, and the customer happily pulls a small card full of stamped bread pictures from her wallet",
+  "moment": "At a bakery counter with loaves and croissants on shelves behind: Omid the baker in an apron holds a paper bag of bread out over the counter and points with his other hand toward Rosa's wallet; Rosa happily pulls out a small card covered in little stamped bread-loaf pictures, every square stamped but one",
+  "show": [
+   "bakery counter with loaves and croissants",
+   "Omid in an apron holding a paper bag of bread, asking",
+   "Rosa pulling a small card of stamped bread-loaf pictures from her wallet, pleased",
+   "one empty square left on the card"
+  ],
+  "hook": "the card full of little stamped loaves",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "rosa"
+  ],
+  "reply": "Yes, here it is. One more stamp and the next loaf is free!",
+  "reply_show": "Rosa holds up her card of stamped loaves with one empty square",
+  "reply_tr": {
+   "nl": "Ja, hier is ie. Nog één stempel en het volgende brood is gratis!",
+   "de": "Ja, hier. Noch ein Stempel und das nächste Brot ist gratis!",
+   "fr": "Oui, la voici. Encore un tampon et le prochain pain est gratuit !",
+   "es": "Sí, aquí está. ¡Un sello más y el próximo pan es gratis!",
+   "it": "Sì, eccola. Un altro timbro e il prossimo pane è gratis!",
+   "pt": "Sim, aqui está. Mais um carimbo e o próximo pão é grátis!",
+   "tr": "Evet, buyurun. Bir damga daha, sonraki ekmek bedava!",
+   "pl": "Tak, proszę. Jeszcze jedna pieczątka i następny chleb gratis!",
+   "uk": "Так, ось вона. Ще одна печатка, і наступний хліб безкоштовно!",
+   "ar": "نعم، ها هي. ختم واحد بعد ويصبح الرغيف التالي مجانيًا!",
+   "fa": "آره، بفرمایید. یه مهر دیگه، نون بعدی مجانیه!",
+   "hi": "हाँ, यह रहा। एक और मोहर और अगली ब्रेड मुफ़्त!",
+   "zh": "有，给你。再盖一个章，下一个面包就免费了！",
+   "ja": "はい、これです。あと一つスタンプで次のパンが無料！",
+   "ko": "네, 여기요. 도장 하나만 더 찍으면 다음 빵은 무료예요!"
+  }
+ },
+ "c_ill_pay_in_cash_this_time": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at a cafe table the waiter holds out a card machine, but the customer waves it away with a smile and lays paper money and coins on the small tray",
+  "moment": "At a small cafe table with two empty coffee cups: Omid the waiter holds out a plain card-payment machine; Sam gently waves it away with one hand and with the other lays a paper banknote and a few coins on a small silver tray; his closed wallet lies on the table",
+  "show": [
+   "cafe table with two empty coffee cups",
+   "Omid the waiter holding out a plain card machine",
+   "Sam waving the machine away, placing a banknote and coins on a small tray",
+   "Sam's wallet on the table"
+  ],
+  "hook": "the waved-away card machine next to the banknote on the tray",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ]
  }
 }
