@@ -37559,5 +37559,2407 @@
    "ja": "わかった、わかった、どうぞ。",
    "ko": "알았어요, 알았어요, 가져가세요."
   }
+ },
+ "pat_en_frames_6": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a teenage girl tells her cousin she is having a party tomorrow while blowing up balloons, and he happily grabs one to help",
+  "moment": "In a living room with a bag of uninflated balloons and a half-hung paper garland on the sofa: Rona blows up a big yellow balloon with puffed cheeks, three more blown-up balloons already floating beside her; Ryan walks in, his eyes light up, and he reaches into the bag to take a balloon",
+  "show": [
+   "living room",
+   "bag of balloons and a half-hung paper garland",
+   "Rona blowing up a yellow balloon",
+   "Ryan reaching into the balloon bag, excited"
+  ],
+  "hook": "the balloons and garland being got ready the day before",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rona",
+   "ryan"
+  ],
+  "reply": "Cool! Can I help?",
+  "reply_show": "Ryan takes a balloon from the bag to help",
+  "reply_tr": {
+   "nl": "Leuk! Kan ik helpen?",
+   "de": "Cool! Kann ich helfen?",
+   "fr": "Cool ! Je peux aider ?",
+   "es": "¡Genial! ¿Te ayudo?",
+   "it": "Forte! Posso aiutare?",
+   "pt": "Fixe! Posso ajudar?",
+   "tr": "Süper! Yardım edebilir miyim?",
+   "pl": "Super! Mogę pomóc?",
+   "uk": "Круто! Можна допомогти?",
+   "ar": "رائع! هل أستطيع المساعدة؟",
+   "fa": "چه خوب! کمک کنم؟",
+   "hi": "बढ़िया! क्या मैं मदद करूँ?",
+   "zh": "太酷了！我能帮忙吗？",
+   "ja": "いいね！手伝おうか？",
+   "ko": "좋다! 도와줄까?"
+  }
+ },
+ "pat_en_get_bring_take_7": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at the end of the work day a man closes his laptop and suggests getting some food, and his colleague happily grabs her coat",
+  "moment": "In an office in the evening with dark windows and empty desks: Omid shuts his laptop and pats his stomach with a hungry grin, his jacket already over one arm; Leila at the next desk stands up and grabs her coat off the chair back, nodding happily; outside the window across the street a small snack bar glows warmly",
+  "show": [
+   "office in the evening with dark windows",
+   "Omid closing his laptop and patting his stomach",
+   "Leila grabbing her coat, nodding",
+   "a warmly lit snack bar across the street"
+  ],
+  "hook": "the warm snack bar across the street at the end of the work day",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "Yes, I'm starving!",
+  "reply_show": "Leila grabs her coat and nods eagerly",
+  "reply_tr": {
+   "nl": "Ja, ik rammel van de honger!",
+   "de": "Ja, ich habe einen Riesenhunger!",
+   "fr": "Oui, je meurs de faim !",
+   "es": "¡Sí, me muero de hambre!",
+   "it": "Sì, sto morendo di fame!",
+   "pt": "Sim, estou cheia de fome!",
+   "tr": "Evet, açlıktan ölüyorum!",
+   "pl": "Tak, umieram z głodu!",
+   "uk": "Так, я страшенно голодна!",
+   "ar": "نعم، أنا جائعة جداً!",
+   "fa": "آره، دارم از گرسنگی می‌میرم!",
+   "hi": "हाँ, मुझे बहुत भूख लगी है!",
+   "zh": "好啊，我饿死了！",
+   "ja": "うん、お腹ぺこぺこ！",
+   "ko": "응, 배고파 죽겠어!"
+  }
+ },
+ "pat_en_collocations_10": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man wrapped in a blanket with a red nose says he caught a cold, and his wife brings him hot tea",
+  "moment": "In a living room: Sam sits on the sofa wrapped in a thick blanket, a very red nose, holding a crumpled tissue, a box of tissues and a pile of used tissues beside him, shivering; Leila walks toward him carrying a steaming mug of tea with a lemon slice and a sympathetic face",
+  "show": [
+   "sofa in a living room",
+   "Sam wrapped in a blanket with a red nose and a tissue",
+   "box of tissues and used tissues",
+   "Leila bringing a steaming mug of tea with lemon"
+  ],
+  "hook": "the red nose and pile of used tissues",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Here, drink some hot tea.",
+  "reply_show": "Leila hands Sam the steaming mug of tea",
+  "reply_tr": {
+   "nl": "Hier, drink wat warme thee.",
+   "de": "Hier, trink etwas heißen Tee.",
+   "fr": "Tiens, bois un peu de thé chaud.",
+   "es": "Toma, bébete un té caliente.",
+   "it": "Tieni, bevi un po' di tè caldo.",
+   "pt": "Toma, bebe um chá quente.",
+   "tr": "Al, biraz sıcak çay iç.",
+   "pl": "Masz, napij się gorącej herbaty.",
+   "uk": "Ось, випий гарячого чаю.",
+   "ar": "تفضل، اشرب بعض الشاي الساخن.",
+   "fa": "بیا، یه کم چای داغ بخور.",
+   "hi": "लो, थोड़ी गरम चाय पी लो।",
+   "zh": "来，喝点热茶吧。",
+   "ja": "はい、温かいお茶飲んで。",
+   "ko": "자, 따뜻한 차 좀 마셔."
+  }
+ },
+ "pat_en_errands_6": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman points at a washing machine full of soapy water that will not drain, and her husband kneels down with a toolbox",
+  "moment": "In a small laundry room: the round door window of a white washing machine shows clothes sitting in grey soapy water, a small puddle of water on the floor in front of it; Leila holds an empty laundry basket and points at the machine with a frustrated face; Sam kneels on the floor opening a red toolbox, a wrench in his hand",
+  "show": [
+   "white washing machine with clothes stuck in grey soapy water",
+   "puddle on the floor",
+   "Leila with an empty laundry basket, pointing, frustrated",
+   "Sam kneeling with a red toolbox and wrench"
+  ],
+  "hook": "the clothes stuck in soapy water behind the round machine door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Let me take a look.",
+  "reply_show": "Sam kneels and opens his toolbox in front of the machine",
+  "reply_tr": {
+   "nl": "Laat mij even kijken.",
+   "de": "Lass mich mal schauen.",
+   "fr": "Laisse-moi regarder.",
+   "es": "Déjame echar un vistazo.",
+   "it": "Fammi dare un'occhiata.",
+   "pt": "Deixa-me dar uma olhada.",
+   "tr": "Bir bakayım.",
+   "pl": "Daj, zobaczę.",
+   "uk": "Дай я подивлюся.",
+   "ar": "دعيني ألقي نظرة.",
+   "fa": "بذار یه نگاهی بندازم.",
+   "hi": "मुझे देखने दो।",
+   "zh": "我来看看。",
+   "ja": "ちょっと見せて。",
+   "ko": "내가 한번 볼게."
+  }
+ },
+ "pat_en_quantity_6": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a barbecue a woman refuses a big sausage and takes a vegetable skewer instead, and the host offers her more vegetables",
+  "moment": "At a garden barbecue grill with sausages and steaks on one side and colourful vegetable skewers with peppers and courgette on the other: Omid at the grill holds out a big sausage with tongs; Zara, a grown-up woman as tall as Omid, holding a plate, gently pushes the sausage away with one hand and points to the vegetable skewers with the other",
+  "show": [
+   "garden barbecue grill with sausages and steaks",
+   "colourful vegetable skewers on the grill",
+   "Omid holding out a sausage with tongs",
+   "Zara pushing the sausage away and pointing at the vegetable skewers"
+  ],
+  "hook": "the sausage pushed away toward the vegetable skewers",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Then take some vegetables.",
+  "reply_show": "Omid puts a vegetable skewer on Zara's plate",
+  "reply_tr": {
+   "nl": "Neem dan wat groente.",
+   "de": "Dann nimm etwas Gemüse.",
+   "fr": "Alors prends des légumes.",
+   "es": "Entonces toma verduras.",
+   "it": "Allora prendi un po' di verdure.",
+   "pt": "Então leva uns legumes.",
+   "tr": "O zaman biraz sebze al.",
+   "pl": "To weź trochę warzyw.",
+   "uk": "Тоді візьми овочів.",
+   "ar": "إذن خذي بعض الخضار.",
+   "fa": "پس یه کم سبزیجات بردار.",
+   "hi": "तो थोड़ी सब्ज़ियाँ ले लो।",
+   "zh": "那就吃点蔬菜吧。",
+   "ja": "じゃあ野菜をどうぞ。",
+   "ko": "그럼 채소 좀 먹어."
+  }
+ },
+ "pat_en_get_bring_take_3": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a grandmother at the front door holds out an umbrella to her grandson as dark rain clouds gather, and he takes it",
+  "moment": "At the open front door of a house; outside the sky is full of heavy dark grey rain clouds and the first big raindrops fall on the path: Rosa stands in the doorway holding out a folded blue umbrella; Timo with his school backpack, halfway out the door, turns back, looks up at the dark clouds and reaches for the umbrella",
+  "show": [
+   "open front door",
+   "heavy dark rain clouds and first raindrops outside",
+   "Rosa holding out a folded blue umbrella",
+   "Timo with his backpack turning back to take it"
+  ],
+  "hook": "the dark rain clouds above the boy who almost left without an umbrella",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "timo"
+  ],
+  "reply": "Thanks, Grandma!",
+  "reply_show": "Timo takes the blue umbrella from Rosa's hand",
+  "reply_tr": {
+   "nl": "Bedankt, oma!",
+   "de": "Danke, Oma!",
+   "fr": "Merci, mamie !",
+   "es": "¡Gracias, abuela!",
+   "it": "Grazie, nonna!",
+   "pt": "Obrigado, avó!",
+   "tr": "Teşekkürler, babaanne!",
+   "pl": "Dzięki, babciu!",
+   "uk": "Дякую, бабусю!",
+   "ar": "شكراً يا جدتي!",
+   "fa": "مرسی مامان‌بزرگ!",
+   "hi": "धन्यवाद, दादी!",
+   "zh": "谢谢奶奶！",
+   "ja": "ありがとう、おばあちゃん！",
+   "ko": "고마워요, 할머니!"
+  }
+ },
+ "pat_en_get_bring_take_5": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a man carrying a tall stack of boxes asks a passer-by to open the building door, and she holds it open",
+  "moment": "At the glass front door of a city apartment building on a street: Sam carries a tall wobbly stack of three cardboard boxes in both arms so high he can only peek around the side; Nika, walking past with her backpack, pulls the door handle and holds the heavy door wide open for him with a friendly smile",
+  "show": [
+   "glass front door of an apartment building on a city street",
+   "Sam carrying a tall wobbly stack of cardboard boxes, peeking around it",
+   "Nika with her backpack holding the door open"
+  ],
+  "hook": "both arms full of boxes in front of a closed door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "nika"
+  ],
+  "reply": "Sure, go ahead.",
+  "reply_show": "Nika holds the heavy door wide open",
+  "reply_tr": {
+   "nl": "Natuurlijk, ga je gang.",
+   "de": "Klar, bitte schön.",
+   "fr": "Bien sûr, allez-y.",
+   "es": "Claro, adelante.",
+   "it": "Certo, prego.",
+   "pt": "Claro, força.",
+   "tr": "Tabii, buyurun.",
+   "pl": "Jasne, proszę.",
+   "uk": "Звісно, проходьте.",
+   "ar": "بالتأكيد، تفضل.",
+   "fa": "حتماً، بفرمایید.",
+   "hi": "ज़रूर, आइए।",
+   "zh": "当然，请进。",
+   "ja": "どうぞ、お先に。",
+   "ko": "그럼요, 들어가세요."
+  }
+ },
+ "pat_en_common_mistakes_7": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a young student sitting in the driver's seat of a parked car asks her uncle to teach her to drive, and he hands her the car keys",
+  "moment": "In an empty car park on a quiet Sunday: Nika sits behind the steering wheel of a small parked car with the driver's door open, both hands on the wheel, looking up hopefully; Sam stands next to the open door and holds out the car keys to her with a proud, slightly nervous smile; a learner car-roof plate without any writing on top",
+  "show": [
+   "empty car park",
+   "small parked car with the driver's door open",
+   "Nika in the driver's seat, hands on the wheel, hopeful",
+   "Sam holding out the car keys"
+  ],
+  "hook": "the car keys handed to the hopeful learner in the driver's seat",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "sam"
+  ],
+  "reply": "Of course, let's start today.",
+  "reply_show": "Sam holds out the car keys to Nika",
+  "reply_tr": {
+   "nl": "Natuurlijk, laten we vandaag beginnen.",
+   "de": "Natürlich, fangen wir heute an.",
+   "fr": "Bien sûr, commençons aujourd'hui.",
+   "es": "Claro, empecemos hoy.",
+   "it": "Certo, cominciamo oggi.",
+   "pt": "Claro, vamos começar hoje.",
+   "tr": "Tabii, bugün başlayalım.",
+   "pl": "Jasne, zacznijmy dziś.",
+   "uk": "Звісно, почнімо сьогодні.",
+   "ar": "بالطبع، لنبدأ اليوم.",
+   "fa": "حتماً، بیا از امروز شروع کنیم.",
+   "hi": "ज़रूर, आज से शुरू करते हैं।",
+   "zh": "当然，我们今天就开始。",
+   "ja": "もちろん、今日から始めよう。",
+   "ko": "물론이지, 오늘 시작하자."
+  }
+ },
+ "pat_en_get_bring_take_4": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman about to go out sees snow falling through the window and turns back to grab her jacket, while her husband waits at the open door already wrapped up",
+  "moment": "In a hallway by the open front door; outside, thick snowflakes fall and the street is white: Leila in a thin short-sleeved top hugs her arms and shivers, turning back toward a coat hook with a warm red jacket on it; Sam stands at the door in a thick coat, scarf and hat, holding the door and smiling patiently",
+  "show": [
+   "hallway with the front door open",
+   "thick snow falling outside",
+   "Leila in a thin top shivering, turning to the coat hook",
+   "a warm red jacket on the hook",
+   "Sam at the door in coat, scarf and hat"
+  ],
+  "hook": "the thin top against the falling snow, and the warm jacket on the hook",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Good idea, it's freezing.",
+  "reply_show": "Sam holds the door and waits while she reaches for the jacket",
+  "reply_tr": {
+   "nl": "Goed idee, het vriest.",
+   "de": "Gute Idee, es ist eiskalt.",
+   "fr": "Bonne idée, il gèle.",
+   "es": "Buena idea, hace un frío que pela.",
+   "it": "Buona idea, si gela.",
+   "pt": "Boa ideia, está um gelo.",
+   "tr": "İyi fikir, hava buz gibi.",
+   "pl": "Dobry pomysł, jest lodowato.",
+   "uk": "Гарна ідея, надворі мороз.",
+   "ar": "فكرة جيدة، الجو متجمد.",
+   "fa": "فکر خوبیه، هوا یخبندونه.",
+   "hi": "अच्छा विचार है, बहुत ठंड है।",
+   "zh": "好主意，外面冷死了。",
+   "ja": "いい考えだね、すごく寒いよ。",
+   "ko": "좋은 생각이야, 엄청 추워."
+  }
+ },
+ "pat_en_get_bring_take_6": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a grandmother with a big suitcase worries about getting to her flight, and her son jingles his car keys to say he will drive her",
+  "moment": "In the hallway of a house in the early morning: Rosa in her coat stands beside a big packed suitcase with a travel pillow on top, holding her passport case to her chest and looking worried; Sam comes down the stairs, already dressed, and holds up his car keys with a reassuring smile, reaching for the suitcase handle with his other hand",
+  "show": [
+   "house hallway in the early morning",
+   "Rosa in her coat with a big packed suitcase and travel pillow",
+   "her passport case held to her chest, worried",
+   "Sam holding up his car keys and taking the suitcase handle"
+  ],
+  "hook": "the car keys held up next to the big suitcase",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "sam"
+  ],
+  "reply": "Oh, thank you, dear!",
+  "reply_show": "Rosa smiles with relief as Sam takes the suitcase",
+  "reply_tr": {
+   "nl": "O, dank je wel, lieverd!",
+   "de": "Oh, danke, mein Schatz!",
+   "fr": "Oh, merci, mon chéri !",
+   "es": "¡Ay, gracias, cariño!",
+   "it": "Oh, grazie, tesoro!",
+   "pt": "Ai, obrigada, querido!",
+   "tr": "Ah, teşekkür ederim canım!",
+   "pl": "Och, dziękuję, kochanie!",
+   "uk": "Ой, дякую, любий!",
+   "ar": "آه، شكراً يا عزيزي!",
+   "fa": "وای، مرسی عزیزم!",
+   "hi": "अरे, धन्यवाद बेटा!",
+   "zh": "哦，谢谢你，亲爱的！",
+   "ja": "まあ、ありがとうね！",
+   "ko": "어머, 고마워 얘야!"
+  }
+ },
+ "pat_en_arranging_6": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a family hides a freshly baked cake from the dog by putting it on top of the fridge",
+  "moment": "In a kitchen with a tall fridge: there is only ONE cake in the whole picture. Sam stands on tiptoe at the fridge and slides that single round cake on its plate onto the very top of the fridge with both hands; the family dog sits on the floor right below, nose pointing up at the cake, licking its lips; Leila stands next to the dog with empty hands and points up at the top of the fridge, nodding",
+  "show": [
+   "kitchen with a tall fridge",
+   "exactly one round cake, in Sam's hands on top of the fridge",
+   "Sam on tiptoe",
+   "the dog sitting below looking up at the cake",
+   "Leila with empty hands pointing up"
+  ],
+  "hook": "the single cake going up out of the dog's reach",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Good thinking, the dog can't reach it there.",
+  "reply_show": "Sam lifts the cake onto the top of the fridge",
+  "reply_tr": {
+   "nl": "Slim, daar kan de hond er niet bij.",
+   "de": "Gute Idee, da kommt der Hund nicht ran.",
+   "fr": "Bien vu, le chien ne peut pas l'atteindre là-haut.",
+   "es": "Bien pensado, ahí el perro no llega.",
+   "it": "Ben pensato, lì il cane non ci arriva.",
+   "pt": "Bem pensado, aí o cão não chega.",
+   "tr": "İyi düşündün, köpek oraya yetişemez.",
+   "pl": "Dobry pomysł, tam pies nie sięgnie.",
+   "uk": "Добра думка, туди пес не дістане.",
+   "ar": "فكرة ذكية، لن يصل الكلب إليها هناك.",
+   "fa": "فکر خوبیه، سگ اونجا دستش نمی‌رسه.",
+   "hi": "समझदारी है, कुत्ता वहाँ तक नहीं पहुँचेगा।",
+   "zh": "好主意，狗够不着那儿。",
+   "ja": "いいね、そこなら犬は届かない。",
+   "ko": "잘 생각했어, 거기는 개가 못 닿아."
+  },
+  "redoOf": "pat_en_arranging_6"
+ },
+ "pat_en_be_get_9": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a young man opens the printer paper tray and finds only one sheet left, and his colleague goes to the cupboard to get a new pack",
+  "moment": "In an office next to a big printer: Adam, a young office clerk with a lanyard, holds the pulled-out paper tray, which has only one single blank sheet left in it, and shows it with a worried face; Omid opens a supply cupboard behind him where only one last wrapped ream of paper sits on an otherwise empty shelf, and takes it out",
+  "show": [
+   "office printer with the paper tray pulled out",
+   "only one blank sheet left in the tray",
+   "Adam the clerk showing the tray, worried",
+   "Omid at an almost empty supply cupboard taking out the last ream of paper"
+  ],
+  "hook": "the single sheet left in the tray and the last ream on the empty shelf",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ],
+  "reply": "I'll order more today.",
+  "reply_show": "Omid takes the last ream from the almost empty cupboard",
+  "reply_tr": {
+   "nl": "Ik bestel vandaag meer.",
+   "de": "Ich bestelle heute neues.",
+   "fr": "J'en commande aujourd'hui.",
+   "es": "Hoy pido más.",
+   "it": "Ne ordino altra oggi.",
+   "pt": "Hoje encomendo mais.",
+   "tr": "Bugün daha fazla sipariş ederim.",
+   "pl": "Dziś zamówię więcej.",
+   "uk": "Я сьогодні замовлю ще.",
+   "ar": "سأطلب المزيد اليوم.",
+   "fa": "امروز بیشتر سفارش می‌دم.",
+   "hi": "मैं आज और मँगवा दूँगा।",
+   "zh": "我今天就再订一些。",
+   "ja": "今日追加で注文するよ。",
+   "ko": "오늘 더 주문할게."
+  }
+ },
+ "pat_en_common_mistakes_9": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in a big museum hall a lost old man asks a guard where the exit is, and the guard points the way to a bright open doorway",
+  "moment": "In a large museum hall with big plain paintings and a dinosaur skeleton: Yusuf stands in the middle turning around with a confused face and a folded museum map in his hand; Adam the museum guard in a dark blue uniform points with his whole arm toward a bright open doorway at the far end with daylight and trees outside",
+  "show": [
+   "large museum hall with plain paintings and a dinosaur skeleton",
+   "Yusuf turning around, confused, with a folded map",
+   "Adam the guard in a uniform pointing",
+   "a bright open doorway with daylight and trees outside"
+  ],
+  "hook": "the bright doorway with daylight at the end of the big hall",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "adam"
+  ],
+  "reply": "Straight ahead, through that door.",
+  "reply_show": "Adam points his whole arm toward the bright doorway",
+  "reply_tr": {
+   "nl": "Rechtdoor, door die deur.",
+   "de": "Geradeaus, durch die Tür dort.",
+   "fr": "Tout droit, par cette porte.",
+   "es": "Todo recto, por esa puerta.",
+   "it": "Sempre dritto, da quella porta.",
+   "pt": "Sempre em frente, por aquela porta.",
+   "tr": "Düz ileride, o kapıdan.",
+   "pl": "Prosto, przez tamte drzwi.",
+   "uk": "Прямо, через ті двері.",
+   "ar": "إلى الأمام مباشرة، من ذلك الباب.",
+   "fa": "مستقیم، از اون در.",
+   "hi": "सीधे आगे, उस दरवाज़े से।",
+   "zh": "一直往前，从那扇门出去。",
+   "ja": "まっすぐ、あのドアからです。",
+   "ko": "쭉 가셔서 저 문으로 나가세요."
+  }
+ },
+ "pat_en_tenses_9": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "on a train platform a young woman about to board promises to phone when she arrives, and her grandmother waves her off",
+  "moment": "On a train platform next to a waiting train with its doors open: Nika with a backpack and a small rolling suitcase stands at the open train door, one foot on the step, and holds her phone up to her ear in a little pretend-call gesture toward her grandmother; Rosa on the platform holds a folded handkerchief and waves goodbye with a warm, slightly teary smile",
+  "show": [
+   "train platform",
+   "train with open doors",
+   "Nika with backpack and small suitcase at the train door",
+   "Nika's phone held to her ear as a pretend call gesture",
+   "Rosa waving goodbye with a handkerchief"
+  ],
+  "hook": "the pretend phone call gesture at the train door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ],
+  "reply": "Have a safe trip, sweetheart!",
+  "reply_show": "Rosa waves goodbye with her handkerchief",
+  "reply_tr": {
+   "nl": "Goede reis, lieverd!",
+   "de": "Gute Reise, mein Schatz!",
+   "fr": "Bon voyage, ma chérie !",
+   "es": "¡Buen viaje, cariño!",
+   "it": "Buon viaggio, tesoro!",
+   "pt": "Boa viagem, querida!",
+   "tr": "İyi yolculuklar, canım!",
+   "pl": "Szerokiej drogi, kochanie!",
+   "uk": "Щасливої дороги, люба!",
+   "ar": "رحلة سعيدة يا حبيبتي!",
+   "fa": "سفر به سلامت عزیزم!",
+   "hi": "सुरक्षित यात्रा करना, बेटी!",
+   "zh": "一路平安，宝贝！",
+   "ja": "気をつけて行ってらっしゃい！",
+   "ko": "조심히 다녀와, 얘야!"
+  }
+ },
+ "pat_en_common_mistakes_5": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a tired family drags their suitcases into a hotel lobby late at night under the moon, and the sleepy receptionist hands them the room key",
+  "moment": "At a small hotel reception late at night, dark windows with a bright moon and stars outside: Sam and Leila drag suitcases in, yawning, Sam carrying sleeping Timo on his shoulder; Adam the night receptionist behind the desk, in a dim pool of lamp light, rubs his eye sleepily and holds out a room key on a big wooden key ring",
+  "show": [
+   "small hotel reception at night",
+   "dark window with the moon and stars",
+   "Sam and Leila with suitcases, yawning",
+   "Timo asleep on Sam's shoulder",
+   "Adam the sleepy receptionist holding out a room key"
+  ],
+  "hook": "the moon in the window and the sleeping child on the shoulder",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo",
+   "adam"
+  ],
+  "reply": "Welcome! Here's your key.",
+  "reply_show": "Adam holds out the room key on a wooden key ring",
+  "reply_tr": {
+   "nl": "Welkom! Hier is uw sleutel.",
+   "de": "Willkommen! Hier ist Ihr Schlüssel.",
+   "fr": "Bienvenue ! Voici votre clé.",
+   "es": "¡Bienvenidos! Aquí tienen la llave.",
+   "it": "Benvenuti! Ecco la vostra chiave.",
+   "pt": "Bem-vindos! Aqui está a chave.",
+   "tr": "Hoş geldiniz! Anahtarınız burada.",
+   "pl": "Witamy! Oto klucz.",
+   "uk": "Ласкаво просимо! Ось ваш ключ.",
+   "ar": "أهلاً بكم! هذا مفتاحكم.",
+   "fa": "خوش اومدید! اینم کلیدتون.",
+   "hi": "स्वागत है! यह रही आपकी चाबी।",
+   "zh": "欢迎！这是你们的钥匙。",
+   "ja": "ようこそ！こちらが鍵です。",
+   "ko": "어서 오세요! 열쇠 여기 있습니다."
+  }
+ },
+ "pat_en_tenses_2": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a bored boy presses his face to a rain-streaked window looking at a flooded garden after days of rain, and his grandfather brings out a board game",
+  "moment": "In a living room by a big window streaked with rain; outside the garden is soaked, with big puddles, a drooping football goal and a muddy ball: Timo sits on the window seat, chin on his hands, face close to the glass, bored and sad; Yusuf walks up behind him holding a board game box with a playful wink",
+  "show": [
+   "big window streaked with rain",
+   "soaked garden with big puddles and a muddy football",
+   "Timo bored at the window, chin on his hands",
+   "Yusuf bringing a board game box"
+  ],
+  "hook": "the flooded garden with the muddy ball after days of rain",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "timo",
+   "yusuf"
+  ],
+  "reply": "Then let's play a game inside.",
+  "reply_show": "Yusuf holds up a board game box with a wink",
+  "reply_tr": {
+   "nl": "Laten we dan binnen een spelletje doen.",
+   "de": "Dann spielen wir drinnen ein Spiel.",
+   "fr": "Alors jouons à un jeu à l'intérieur.",
+   "es": "Entonces juguemos a algo dentro.",
+   "it": "Allora giochiamo a qualcosa dentro.",
+   "pt": "Então vamos jogar um jogo cá dentro.",
+   "tr": "O zaman içeride oyun oynayalım.",
+   "pl": "To zagrajmy w coś w domu.",
+   "uk": "Тоді пограймо в гру вдома.",
+   "ar": "إذن لنلعب لعبة في الداخل.",
+   "fa": "پس بیا تو خونه بازی کنیم.",
+   "hi": "तो चलो अंदर कोई खेल खेलते हैं।",
+   "zh": "那我们在家里玩游戏吧。",
+   "ja": "じゃあ家の中でゲームしよう。",
+   "ko": "그럼 안에서 게임하자."
+  }
+ },
+ "pat_en_have_been_1": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a sick man in pyjamas on the sofa says he has been home since yesterday, and his friend brings him a pot of soup",
+  "moment": "At the front door of a flat: Omid in striped pyjamas and slippers, a scarf around his neck and a pale tired face, opens the door holding a tissue; behind him the sofa has a messy blanket, a pillow and a pile of tissues; Adam stands in the doorway holding a warm pot of soup with a lid and a bag of oranges, a caring smile",
+  "show": [
+   "front door of a flat",
+   "Omid in pyjamas and slippers with a scarf, tired, holding a tissue",
+   "sofa with blanket, pillow and tissues behind him",
+   "Adam with a pot of soup and a bag of oranges"
+  ],
+  "hook": "the pyjamas and the messy sofa bed behind the door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "I brought you some soup.",
+  "reply_show": "Adam holds out the warm pot of soup",
+  "reply_tr": {
+   "nl": "Ik heb soep voor je meegenomen.",
+   "de": "Ich habe dir Suppe mitgebracht.",
+   "fr": "Je t'ai apporté de la soupe.",
+   "es": "Te he traído sopa.",
+   "it": "Ti ho portato un po' di zuppa.",
+   "pt": "Trouxe-te sopa.",
+   "tr": "Sana çorba getirdim.",
+   "pl": "Przyniosłem ci zupę.",
+   "uk": "Я приніс тобі супу.",
+   "ar": "أحضرت لك بعض الحساء.",
+   "fa": "برات سوپ آوردم.",
+   "hi": "मैं तुम्हारे लिए सूप लाया हूँ।",
+   "zh": "我给你带了点汤。",
+   "ja": "スープを持ってきたよ。",
+   "ko": "수프 좀 가져왔어."
+  }
+ },
+ "pat_en_have_been_8": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a young man proudly tells his colleague he has been chosen as the new manager, and she shakes his hand",
+  "moment": "In an open office: Adam, in a neat shirt and tie, stands proudly holding a small potted plant and a box with his things in front of a glass-walled private office with a big desk and a comfortable leather chair; Leila, his colleague, shakes his hand warmly with a big smile; behind them two other colleagues clap",
+  "show": [
+   "open office",
+   "a glass-walled private office with a big desk and leather chair",
+   "Adam in shirt and tie with a box of his things, proud",
+   "Leila shaking his hand",
+   "colleagues clapping"
+  ],
+  "hook": "the box of his things carried into the new private office",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "Congratulations, you deserve it!",
+  "reply_show": "Leila shakes Adam's hand warmly",
+  "reply_tr": {
+   "nl": "Gefeliciteerd, je verdient het!",
+   "de": "Glückwunsch, du hast es verdient!",
+   "fr": "Félicitations, tu le mérites !",
+   "es": "¡Enhorabuena, te lo mereces!",
+   "it": "Congratulazioni, te lo meriti!",
+   "pt": "Parabéns, mereces!",
+   "tr": "Tebrikler, bunu hak ettin!",
+   "pl": "Gratulacje, zasłużyłeś!",
+   "uk": "Вітаю, ти на це заслуговуєш!",
+   "ar": "مبروك، أنت تستحق ذلك!",
+   "fa": "تبریک می‌گم، حقت بود!",
+   "hi": "बधाई हो, तुम इसके हक़दार हो!",
+   "zh": "恭喜，这是你应得的！",
+   "ja": "おめでとう、当然だよ！",
+   "ko": "축하해, 넌 그럴 자격 있어!"
+  }
+ },
+ "pat_en_get_bring_take_2": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman relaxing on a garden chair calls through the open window asking her husband to bring her phone, which lies on the kitchen table",
+  "moment": "A house with an open kitchen window onto a sunny garden: outside, Leila sits on a garden chair with a glass of lemonade and leans toward the window, pointing inside; inside the kitchen, Sam with a tray of snacks in his hands looks at her through the window, and her phone lies on the kitchen table right next to him",
+  "show": [
+   "sunny garden with a garden chair",
+   "open kitchen window",
+   "Leila with lemonade pointing inside",
+   "Sam in the kitchen with a tray of snacks",
+   "her phone on the kitchen table next to him"
+  ],
+  "hook": "the phone left on the kitchen table while she sits outside",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Okay, I'll bring it with the snacks.",
+  "reply_show": "Sam picks up the phone and puts it on the tray of snacks",
+  "reply_tr": {
+   "nl": "Oké, ik neem hem mee met de hapjes.",
+   "de": "Okay, ich bringe es mit den Snacks.",
+   "fr": "D'accord, je l'apporte avec les amuse-gueules.",
+   "es": "Vale, te lo llevo con los aperitivos.",
+   "it": "Va bene, te lo porto con gli snack.",
+   "pt": "Está bem, levo-o com os petiscos.",
+   "tr": "Tamam, atıştırmalıklarla getiririm.",
+   "pl": "Dobrze, przyniosę go z przekąskami.",
+   "uk": "Гаразд, принесу разом із закусками.",
+   "ar": "حسناً، سأحضره مع الوجبات الخفيفة.",
+   "fa": "باشه، با خوراکی‌ها میارمش.",
+   "hi": "ठीक है, नाश्ते के साथ ले आता हूँ।",
+   "zh": "好，我和零食一起拿过去。",
+   "ja": "わかった、おやつと一緒に持っていくよ。",
+   "ko": "알았어, 간식이랑 같이 가져갈게."
+  }
+ },
+ "pat_en_compound_adj_9": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant a famous chef comes out of the kitchen and the guests are excited, one asking for a photo",
+  "moment": "In a busy restaurant dining room: Omid in a tall white chef's hat and white chef's jacket walks out through the kitchen swing doors carrying a steaming plate of his famous dish; at a table, Zara, a grown-up woman as tall as Leila, grabs Leila's arm excitedly and points at him with wide eyes; at the next table other diners turn around, one holding up a phone to take his picture",
+  "show": [
+   "busy restaurant dining room",
+   "kitchen swing doors",
+   "Omid as the chef in a tall white hat and white jacket with a steaming plate",
+   "Zara pointing excitedly and grabbing Leila's arm",
+   "diners turning, one taking a photo with a phone"
+  ],
+  "hook": "everyone turning to look at the chef in the tall white hat",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "leila",
+   "omid"
+  ],
+  "reply": "Really? Let's ask for a photo!",
+  "reply_show": "Leila grabs her phone to take a photo with the chef",
+  "reply_tr": {
+   "nl": "Echt? Laten we om een foto vragen!",
+   "de": "Echt? Lass uns um ein Foto bitten!",
+   "fr": "Vraiment ? Demandons une photo !",
+   "es": "¿En serio? ¡Pidámosle una foto!",
+   "it": "Davvero? Chiediamogli una foto!",
+   "pt": "A sério? Vamos pedir uma foto!",
+   "tr": "Gerçekten mi? Fotoğraf isteyelim!",
+   "pl": "Serio? Poprośmy o zdjęcie!",
+   "uk": "Справді? Попросімо фото!",
+   "ar": "حقاً؟ لنطلب صورة!",
+   "fa": "جدی؟ بیا ازش عکس بخوایم!",
+   "hi": "सच में? चलो फ़ोटो माँगते हैं!",
+   "zh": "真的吗？我们去要张合影吧！",
+   "ja": "本当？写真お願いしよう！",
+   "ko": "정말? 사진 부탁하자!"
+  }
+ },
+ "pat_en_stand_up_8": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "in a youth football match a girl on the grass says the other player tripped her on purpose, and the referee shows him a yellow card",
+  "moment": "On a green football pitch during a youth match: Rona sits on the grass holding her knee, pointing angrily at Ryan, whose foot is still stuck out where he tripped her, a guilty look on his face; Omid as the referee in a black shirt with a whistle on a cord runs up and holds a blank yellow card high in the air toward Ryan",
+  "show": [
+   "green football pitch",
+   "Rona on the grass holding her knee, pointing angrily",
+   "Ryan with his foot still stuck out, guilty",
+   "Omid the referee in black holding up a blank yellow card",
+   "football nearby"
+  ],
+  "hook": "the foot still stuck out where she tripped",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rona",
+   "ryan",
+   "omid"
+  ],
+  "reply": "Yellow card!",
+  "reply_show": "Omid holds the yellow card high toward Ryan",
+  "reply_tr": {
+   "nl": "Gele kaart!",
+   "de": "Gelbe Karte!",
+   "fr": "Carton jaune !",
+   "es": "¡Tarjeta amarilla!",
+   "it": "Cartellino giallo!",
+   "pt": "Cartão amarelo!",
+   "tr": "Sarı kart!",
+   "pl": "Żółta kartka!",
+   "uk": "Жовта картка!",
+   "ar": "بطاقة صفراء!",
+   "fa": "کارت زرد!",
+   "hi": "पीला कार्ड!",
+   "zh": "黄牌！",
+   "ja": "イエローカード！",
+   "ko": "옐로카드!"
+  }
+ },
+ "pat_en_connectors_9": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "in a long traffic jam on the motorway a man at the wheel sighs that the trip depends on traffic, and his wife hands him a snack",
+  "moment": "Inside a car on a motorway, seen through the windscreen: in front of them a long line of cars with red brake lights stretches to the horizon, nothing moving; Sam at the steering wheel rests his chin on his hand and sighs; Leila in the passenger seat calmly opens a bag of crisps and holds it out to him with a patient smile",
+  "show": [
+   "motorway with a long line of stopped cars and red brake lights",
+   "Sam at the wheel sighing, chin on his hand",
+   "Leila in the passenger seat offering a bag of crisps"
+  ],
+  "hook": "the endless line of red brake lights ahead",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Then let's have a snack while we wait.",
+  "reply_show": "Leila holds out the open bag of crisps to Sam",
+  "reply_tr": {
+   "nl": "Laten we dan iets eten terwijl we wachten.",
+   "de": "Dann essen wir eben was, während wir warten.",
+   "fr": "Alors grignotons en attendant.",
+   "es": "Entonces piquemos algo mientras esperamos.",
+   "it": "Allora mangiamo qualcosa mentre aspettiamo.",
+   "pt": "Então vamos petiscar enquanto esperamos.",
+   "tr": "O zaman beklerken bir şeyler atıştıralım.",
+   "pl": "To przekąśmy coś, czekając.",
+   "uk": "Тоді перекусімо, поки чекаємо.",
+   "ar": "إذن لنأكل شيئاً خفيفاً بينما ننتظر.",
+   "fa": "پس تا وقتی منتظریم یه چیزی بخوریم.",
+   "hi": "तो इंतज़ार करते हुए कुछ खा लेते हैं।",
+   "zh": "那我们边等边吃点零食吧。",
+   "ja": "じゃあ待つ間におやつ食べよう。",
+   "ko": "그럼 기다리는 동안 간식 먹자."
+  }
+ },
+ "pat_en_common_mistakes_6": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at a neighbourhood get-together a man shows a neighbour an old photo of himself as an engineer in a hard hat at a big bridge, and she is impressed",
+  "moment": "In a small community centre with a table of tea cups and biscuits: Sam holds out an old printed photograph in which a younger Sam in a white hard hat and safety vest stands proudly in front of a big half-built bridge; Zara, a grown-up woman as tall as Sam, holding a cup of tea, leans in to look at the photo with raised eyebrows and an impressed open mouth",
+  "show": [
+   "community centre with tea cups and biscuits",
+   "Sam holding out an old photo",
+   "inside the photo: younger Sam in a white hard hat in front of a half-built bridge",
+   "Zara with a tea cup leaning in, impressed"
+  ],
+  "hook": "the photo of the hard hat in front of the big bridge",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "zara"
+  ],
+  "reply": "Wow, what did you build?",
+  "reply_show": "Zara leans in, impressed, to look at the photo",
+  "reply_tr": {
+   "nl": "Wauw, wat heb je gebouwd?",
+   "de": "Wow, was hast du gebaut?",
+   "fr": "Waouh, qu'est-ce que tu as construit ?",
+   "es": "¡Vaya! ¿Qué construías?",
+   "it": "Wow, cosa hai costruito?",
+   "pt": "Uau, o que construíste?",
+   "tr": "Vay, ne inşa ettin?",
+   "pl": "Wow, co budowałeś?",
+   "uk": "Ого, а що ти будував?",
+   "ar": "واو، ماذا بنيت؟",
+   "fa": "وای، چی ساختی؟",
+   "hi": "वाह, तुमने क्या बनाया?",
+   "zh": "哇，你建过什么？",
+   "ja": "すごい、何を作ったの？",
+   "ko": "와, 뭘 지었어?"
+  }
+ },
+ "pat_en_word_pairs_2": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in a lecture hall a student's pen has run dry and she asks the classmate next to her to lend her one, and he hands her a spare",
+  "moment": "In a university lecture hall with rows of desks: Nika shakes her dry pen over her blank notebook with a frustrated face, a few broken scribble marks that do not work; Adam, her classmate beside her, already holds out a spare blue pen from his open pencil case with a friendly smile",
+  "show": [
+   "university lecture hall with rows of desks",
+   "Nika shaking a dry pen over a blank notebook, frustrated",
+   "Adam holding out a spare pen from his pencil case"
+  ],
+  "hook": "the dry pen being shaken over the empty notebook",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Sure, here you go.",
+  "reply_show": "Adam hands Nika a spare blue pen",
+  "reply_tr": {
+   "nl": "Tuurlijk, alsjeblieft.",
+   "de": "Klar, bitte schön.",
+   "fr": "Bien sûr, tiens.",
+   "es": "Claro, toma.",
+   "it": "Certo, tieni.",
+   "pt": "Claro, toma.",
+   "tr": "Tabii, buyur.",
+   "pl": "Jasne, proszę.",
+   "uk": "Звісно, тримай.",
+   "ar": "بالتأكيد، تفضلي.",
+   "fa": "حتماً، بفرما.",
+   "hi": "ज़रूर, यह लो।",
+   "zh": "当然，给你。",
+   "ja": "いいよ、はい。",
+   "ko": "그럼, 여기."
+  }
+ },
+ "pat_en_errands_3": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a shoe shop counter a woman returns a pair of shoes that are much too small, and the shop assistant takes the box back",
+  "moment": "At the counter of a shoe shop with shelves of shoes behind: Leila, wearing her own comfortable shoes, puts an open shoe box with a pair of shiny new shoes on the counter and holds up one of the new shoes, pinching it with a wince to show it is too tight; Adam the shop assistant behind the counter nods understandingly and reaches for the box. Nobody is barefoot; no bare feet anywhere",
+  "show": [
+   "shoe shop counter with shelves of shoes",
+   "open shoe box with a pair of new shoes on the counter",
+   "Leila holding up one new shoe with a wince",
+   "Adam the shop assistant reaching for the box"
+  ],
+  "hook": "the new shoe held up next to its open box on the counter",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Of course, do you have the receipt?",
+  "reply_show": "Adam reaches for the shoe box with an open hand",
+  "reply_tr": {
+   "nl": "Natuurlijk, heeft u de bon?",
+   "de": "Natürlich, haben Sie den Kassenbon?",
+   "fr": "Bien sûr, vous avez le ticket ?",
+   "es": "Claro, ¿tiene el tique?",
+   "it": "Certo, ha lo scontrino?",
+   "pt": "Claro, tem o talão?",
+   "tr": "Tabii, fişiniz var mı?",
+   "pl": "Oczywiście, ma pani paragon?",
+   "uk": "Звісно, у вас є чек?",
+   "ar": "بالطبع، هل معك الإيصال؟",
+   "fa": "حتماً، رسیدش رو دارید؟",
+   "hi": "ज़रूर, क्या आपके पास रसीद है?",
+   "zh": "当然，您有收据吗？",
+   "ja": "かしこまりました、レシートはお持ちですか？",
+   "ko": "물론이죠, 영수증 있으세요?"
+  },
+  "redoOf": "pat_en_errands_3"
+ },
+ "pat_en_errands_9": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant a mother stops the waiter from serving her son a dish with egg on it because he is allergic, and the waiter offers another dish",
+  "moment": "At a restaurant table: Adam the waiter is about to set down a plate with a fried egg on top in front of Timo; Leila quickly raises her hand flat between the plate and Timo with a serious, worried face; Timo looks at the egg and leans back",
+  "show": [
+   "restaurant table",
+   "Adam the waiter holding a plate with a fried egg on top",
+   "Leila raising her hand to stop the plate, worried",
+   "Timo leaning back from the egg"
+  ],
+  "hook": "the mother's hand stopping the plate with the fried egg",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "timo",
+   "adam"
+  ],
+  "reply": "No problem, I'll bring one without egg.",
+  "reply_show": "Adam pulls the plate back with an apologetic nod",
+  "reply_tr": {
+   "nl": "Geen probleem, ik breng er een zonder ei.",
+   "de": "Kein Problem, ich bringe eins ohne Ei.",
+   "fr": "Pas de problème, j'en apporte un sans œuf.",
+   "es": "No pasa nada, le traigo uno sin huevo.",
+   "it": "Nessun problema, ne porto uno senza uovo.",
+   "pt": "Sem problema, trago um sem ovo.",
+   "tr": "Sorun değil, yumurtasız getiririm.",
+   "pl": "Nie ma problemu, przyniosę bez jajka.",
+   "uk": "Без проблем, принесу без яйця.",
+   "ar": "لا مشكلة، سأحضر واحداً بدون بيض.",
+   "fa": "مشکلی نیست، یکی بدون تخم‌مرغ میارم.",
+   "hi": "कोई बात नहीं, मैं बिना अंडे वाला लाता हूँ।",
+   "zh": "没问题，我给您换一份不加蛋的。",
+   "ja": "大丈夫です、卵なしのものをお持ちします。",
+   "ko": "괜찮습니다, 달걀 없는 걸로 가져올게요."
+  }
+ },
+ "pat_en_adverbs_2": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "outside a cinema a man and woman wait with three tickets for a friend who is always late, and she finally comes running",
+  "moment": "In front of a cinema entrance in the evening, the other moviegoers already gone inside: Sam stands with crossed arms tapping his foot, holding three blank cinema tickets, and rolls his eyes; Leila next to him laughs and points down the street, where Zara, a grown-up woman as tall as Leila, comes running toward them, out of breath, her coat flapping",
+  "show": [
+   "cinema entrance in the evening, almost empty",
+   "Sam with crossed arms holding three blank tickets, rolling his eyes",
+   "Leila laughing and pointing down the street",
+   "Zara running toward them, out of breath"
+  ],
+  "hook": "the three tickets and the friend running late again",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "zara"
+  ],
+  "reply": "Look, here she comes!",
+  "reply_show": "Leila points at Zara running toward them",
+  "reply_tr": {
+   "nl": "Kijk, daar komt ze!",
+   "de": "Schau, da kommt sie!",
+   "fr": "Regarde, la voilà !",
+   "es": "¡Mira, ahí viene!",
+   "it": "Guarda, eccola!",
+   "pt": "Olha, lá vem ela!",
+   "tr": "Bak, işte geliyor!",
+   "pl": "Patrz, idzie!",
+   "uk": "Дивись, ось вона!",
+   "ar": "انظر، ها هي قادمة!",
+   "fa": "نگاه کن، داره میاد!",
+   "hi": "देखो, वह आ रही है!",
+   "zh": "看，她来了！",
+   "ja": "ほら、来たよ！",
+   "ko": "봐, 저기 온다!"
+  }
+ },
+ "pat_en_word_pairs_9": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "in the evening an old man hands his car keys to his son because he avoids driving in the dark",
+  "moment": "In a driveway at dusk, the sky dark blue with the first stars, a car parked with its headlights off: Yusuf squints at the dark road, rubs his eyes, and holds out his car keys; Sam, already in his coat, takes the keys and opens the driver's door on the left side of the car",
+  "show": [
+   "driveway at dusk with a dark blue sky and first stars",
+   "parked car with headlights off",
+   "Yusuf squinting and holding out his car keys",
+   "Sam taking the keys and opening the driver's door on the left"
+  ],
+  "hook": "the keys handed over as night falls",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "sam"
+  ],
+  "reply": "No problem, I'll drive.",
+  "reply_show": "Sam takes the keys and opens the driver's door",
+  "reply_tr": {
+   "nl": "Geen probleem, ik rijd wel.",
+   "de": "Kein Problem, ich fahre.",
+   "fr": "Pas de souci, je conduis.",
+   "es": "No hay problema, conduzco yo.",
+   "it": "Nessun problema, guido io.",
+   "pt": "Não há problema, eu conduzo.",
+   "tr": "Sorun değil, ben sürerim.",
+   "pl": "Nie ma sprawy, ja poprowadzę.",
+   "uk": "Без проблем, я поведу.",
+   "ar": "لا مشكلة، سأقود أنا.",
+   "fa": "مشکلی نیست، من رانندگی می‌کنم.",
+   "hi": "कोई बात नहीं, मैं चला लूँगा।",
+   "zh": "没问题，我来开。",
+   "ja": "大丈夫、僕が運転するよ。",
+   "ko": "괜찮아요, 제가 운전할게요."
+  }
+ },
+ "pat_en_workplace_7": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in a job interview the interviewer asks a young man why he left his last job, and he explains with an open honest gesture",
+  "moment": "In a small bright meeting room with a table and two chairs: Omid as the interviewer in a suit jacket sits behind the table with a blank folder and a pen, leaning forward with a curious raised eyebrow; Adam across from him in a neat shirt sits upright, a little nervous, and opens both hands in an honest explaining gesture",
+  "show": [
+   "small meeting room with a table",
+   "Omid in a suit jacket with a blank folder, leaning forward, curious",
+   "Adam in a neat shirt, a little nervous, explaining with open hands"
+  ],
+  "hook": "the interviewer's curious lean across the table",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "I wanted a new challenge.",
+  "reply_show": "Adam opens both hands in an honest explaining gesture",
+  "reply_tr": {
+   "nl": "Ik wilde een nieuwe uitdaging.",
+   "de": "Ich wollte eine neue Herausforderung.",
+   "fr": "Je voulais un nouveau défi.",
+   "es": "Quería un nuevo reto.",
+   "it": "Volevo una nuova sfida.",
+   "pt": "Queria um novo desafio.",
+   "tr": "Yeni bir meydan okuma istedim.",
+   "pl": "Chciałem nowego wyzwania.",
+   "uk": "Я хотів нового виклику.",
+   "ar": "أردت تحدياً جديداً.",
+   "fa": "دنبال یه چالش تازه بودم.",
+   "hi": "मुझे एक नई चुनौती चाहिए थी।",
+   "zh": "我想要新的挑战。",
+   "ja": "新しい挑戦がしたかったんです。",
+   "ko": "새로운 도전을 원했어요."
+  }
+ },
+ "pat_en_word_pairs_8": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "walking home after a birthday party a woman tells her husband it was fun and the host is really funny, still laughing",
+  "moment": "On a street at night under a street lamp, walking home: Leila holds a small party balloon on a string and a slice of cake wrapped in a napkin, laughing so hard she wipes a tear from her eye; Sam beside her, wearing a paper party hat still on his head, grins and nods",
+  "show": [
+   "street at night under a street lamp",
+   "Leila laughing, wiping a tear, holding a balloon and a wrapped slice of cake",
+   "Sam grinning with a paper party hat still on his head"
+  ],
+  "hook": "the party hat still on his head on the way home",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Yes, I haven't laughed so much in ages!",
+  "reply_show": "Sam grins and nods, the party hat still on",
+  "reply_tr": {
+   "nl": "Ja, ik heb in tijden niet zo gelachen!",
+   "de": "Ja, ich habe ewig nicht so viel gelacht!",
+   "fr": "Oui, je n'avais pas autant ri depuis longtemps !",
+   "es": "¡Sí, hacía siglos que no me reía tanto!",
+   "it": "Sì, non ridevo così da secoli!",
+   "pt": "Sim, há séculos que não me ria tanto!",
+   "tr": "Evet, uzun zamandır bu kadar gülmemiştim!",
+   "pl": "Tak, dawno się tak nie śmiałem!",
+   "uk": "Так, я давно так не сміявся!",
+   "ar": "نعم، لم أضحك هكذا منذ زمن!",
+   "fa": "آره، خیلی وقت بود این‌قدر نخندیده بودم!",
+   "hi": "हाँ, मैं बहुत दिनों बाद इतना हँसा!",
+   "zh": "是啊，好久没笑得这么开心了！",
+   "ja": "うん、こんなに笑ったのは久しぶりだよ！",
+   "ko": "응, 이렇게 웃은 건 정말 오랜만이야!"
+  }
+ },
+ "pat_en_errands_8": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at the town hall counter an old woman asks if she has to fill in a form, and the clerk slides a blank form and a pen across to her",
+  "moment": "At a counter in a town hall service desk with plain walls: Rosa stands at the counter holding her handbag and an envelope, leaning in with a questioning tilt of her head; Adam the clerk behind the counter slides a blank sheet of paper with only empty boxes and lines, no writing, and a pen across the counter to her with a helpful smile",
+  "show": [
+   "town hall service counter",
+   "Rosa with her handbag and an envelope, questioning",
+   "Adam the clerk sliding a blank form with empty boxes and a pen across the counter"
+  ],
+  "hook": "the blank form and pen slid across the counter",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ],
+  "reply": "Yes, please fill in this one.",
+  "reply_show": "Adam slides the blank form and pen to Rosa",
+  "reply_tr": {
+   "nl": "Ja, vult u deze maar in.",
+   "de": "Ja, bitte füllen Sie dieses aus.",
+   "fr": "Oui, remplissez celui-ci, s'il vous plaît.",
+   "es": "Sí, rellene este, por favor.",
+   "it": "Sì, compili questo, per favore.",
+   "pt": "Sim, preencha este, por favor.",
+   "tr": "Evet, lütfen bunu doldurun.",
+   "pl": "Tak, proszę wypełnić ten.",
+   "uk": "Так, заповніть, будь ласка, цей.",
+   "ar": "نعم، املئي هذا من فضلك.",
+   "fa": "بله، لطفاً این رو پر کنید.",
+   "hi": "हाँ, कृपया यह वाला भरिए।",
+   "zh": "是的，请填写这张。",
+   "ja": "はい、こちらにご記入ください。",
+   "ko": "네, 이걸 작성해 주세요."
+  }
+ },
+ "pat_en_word_pairs_4": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a busy man with his hands full asks his wife to remind him to call someone, and she ties a red string around his finger",
+  "moment": "In a hallway in the morning: Sam, in a rush with a coffee cup in one hand and his briefcase in the other, holds out his little finger; Leila laughs and ties a small red string bow around his finger so he won't forget",
+  "show": [
+   "hallway in the morning",
+   "Sam with a coffee cup and briefcase, in a rush, holding out a finger",
+   "Leila tying a red string bow around his finger"
+  ],
+  "hook": "the red string bow tied around his finger",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Here, now you won't forget.",
+  "reply_show": "Leila ties the red string around Sam's finger",
+  "reply_tr": {
+   "nl": "Zo, nu vergeet je het niet.",
+   "de": "So, jetzt vergisst du es nicht.",
+   "fr": "Voilà, comme ça tu n'oublieras pas.",
+   "es": "Toma, así no se te olvida.",
+   "it": "Ecco, così non te lo dimentichi.",
+   "pt": "Pronto, assim não te esqueces.",
+   "tr": "İşte, artık unutmazsın.",
+   "pl": "Proszę, teraz nie zapomnisz.",
+   "uk": "Ось, тепер не забудеш.",
+   "ar": "ها هو، الآن لن تنسى.",
+   "fa": "بیا، حالا دیگه یادت نمی‌ره.",
+   "hi": "लो, अब तुम नहीं भूलोगे।",
+   "zh": "好了，这下你忘不了了。",
+   "ja": "はい、これで忘れないね。",
+   "ko": "자, 이제 안 잊어버리겠지."
+  }
+ },
+ "pat_en_negotiation_4": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "on a high climbing wall a man stuck halfway looks down nervously and says he is having second thoughts, while his son below cheers him on",
+  "moment": "At an indoor climbing wall with colourful holds: Sam in a harness clings to the wall halfway up, looking down at the floor far below with a nervous face, legs shaking; on the ground Timo, holding the safety rope with an instructor, cheers him on with a fist in the air",
+  "show": [
+   "indoor climbing wall with colourful holds",
+   "Sam in a harness clinging halfway up, looking down nervously",
+   "Timo on the ground cheering, holding the rope with an instructor"
+  ],
+  "hook": "the nervous look down from halfway up the wall",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "timo"
+  ],
+  "reply": "You can do it, Dad!",
+  "reply_show": "Timo cheers with his fist in the air",
+  "reply_tr": {
+   "nl": "Je kunt het, papa!",
+   "de": "Du schaffst das, Papa!",
+   "fr": "Tu peux le faire, papa !",
+   "es": "¡Tú puedes, papá!",
+   "it": "Ce la puoi fare, papà!",
+   "pt": "Tu consegues, pai!",
+   "tr": "Yapabilirsin baba!",
+   "pl": "Dasz radę, tato!",
+   "uk": "Ти зможеш, тату!",
+   "ar": "تستطيع يا أبي!",
+   "fa": "تو می‌تونی بابا!",
+   "hi": "आप कर सकते हैं, पापा!",
+   "zh": "你能行的，爸爸！",
+   "ja": "パパ、できるよ！",
+   "ko": "아빠, 할 수 있어!"
+  }
+ },
+ "pat_en_quantity_3": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "in a park a grandmother sits alone on a bench while others are in groups, and a kind neighbour comes to sit with her with two cups of tea",
+  "moment": "In a park in autumn: Rosa sits alone at the end of a long bench feeding a few pigeons, looking a little sad; in the background other people chat and laugh in small groups; Leila walks up holding two paper cups of tea and gestures at the empty space on the bench with a warm smile",
+  "show": [
+   "park in autumn",
+   "Rosa alone on a long bench feeding pigeons, a little sad",
+   "groups of people chatting in the background",
+   "Leila arriving with two cups of tea"
+  ],
+  "hook": "the one person alone on the long bench while others stand in groups",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "leila"
+  ],
+  "reply": "May I join you?",
+  "reply_show": "Leila holds out a cup of tea and points at the empty seat",
+  "reply_tr": {
+   "nl": "Mag ik bij u komen zitten?",
+   "de": "Darf ich mich zu Ihnen setzen?",
+   "fr": "Je peux me joindre à vous ?",
+   "es": "¿Puedo sentarme con usted?",
+   "it": "Posso farle compagnia?",
+   "pt": "Posso fazer-lhe companhia?",
+   "tr": "Size katılabilir miyim?",
+   "pl": "Mogę się przysiąść?",
+   "uk": "Можна до вас приєднатися?",
+   "ar": "هل يمكنني الجلوس معك؟",
+   "fa": "اجازه هست کنارتون بشینم؟",
+   "hi": "क्या मैं आपके साथ बैठ सकती हूँ?",
+   "zh": "我可以坐这儿陪您吗？",
+   "ja": "ご一緒してもいいですか？",
+   "ko": "같이 앉아도 될까요?"
+  }
+ },
+ "pat_en_be_get_11": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "at a museum ticket desk a student shows her student card and the cashier waves her in without paying",
+  "moment": "At a museum ticket desk with a glass window: Nika holds up a plain blank student card with her photo in one hand and her open wallet in the other; Adam the cashier behind the window smiles and waves her through with an open hand toward the entrance, pushing her coins back to her",
+  "show": [
+   "museum ticket desk with a glass window",
+   "Nika holding up a blank student card with her photo and her wallet",
+   "Adam the cashier waving her through and pushing coins back"
+  ],
+  "hook": "the coins pushed back across the desk after she shows the card",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Great, thank you!",
+  "reply_show": "Nika smiles and puts her coins back in her wallet",
+  "reply_tr": {
+   "nl": "Top, dank u!",
+   "de": "Super, danke!",
+   "fr": "Super, merci !",
+   "es": "¡Genial, gracias!",
+   "it": "Ottimo, grazie!",
+   "pt": "Ótimo, obrigada!",
+   "tr": "Harika, teşekkürler!",
+   "pl": "Super, dziękuję!",
+   "uk": "Чудово, дякую!",
+   "ar": "رائع، شكراً!",
+   "fa": "عالیه، مرسی!",
+   "hi": "बढ़िया, धन्यवाद!",
+   "zh": "太好了，谢谢！",
+   "ja": "よかった、ありがとう！",
+   "ko": "잘됐다, 감사합니다!"
+  }
+ },
+ "pat_en_stand_up_5": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman comes home to find the painter has painted her living room bright pink instead of the soft blue she chose, and he looks at the colour sample in shock",
+  "moment": "In a living room with drop cloths on the floor: one wall is freshly painted bright hot pink; Leila stands with her hands on her hips holding up a small soft blue paint colour card next to the pink wall, frowning; Adam the painter in white overalls with a paint roller looks from the blue card to the pink wall, his mouth open in shock",
+  "show": [
+   "living room with drop cloths",
+   "a freshly painted bright pink wall",
+   "Leila holding a small soft blue colour card, frowning, hands on hips",
+   "Adam the painter in white overalls with a roller, shocked"
+  ],
+  "hook": "the small blue colour card held up against the bright pink wall",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Oh no, I'm so sorry! I'll fix it.",
+  "reply_show": "Adam stares, shocked, from the blue card to the pink wall",
+  "reply_tr": {
+   "nl": "O nee, het spijt me zo! Ik maak het goed.",
+   "de": "Oh nein, das tut mir so leid! Ich bringe das in Ordnung.",
+   "fr": "Oh non, je suis vraiment désolé ! Je vais arranger ça.",
+   "es": "¡Ay, no, lo siento mucho! Lo arreglo.",
+   "it": "Oh no, mi dispiace tanto! Rimedio subito.",
+   "pt": "Ai não, peço imensa desculpa! Eu resolvo.",
+   "tr": "Eyvah, çok özür dilerim! Düzeltirim.",
+   "pl": "O nie, bardzo przepraszam! Naprawię to.",
+   "uk": "Ой ні, мені дуже шкода! Я все виправлю.",
+   "ar": "يا إلهي، آسف جداً! سأصلحه.",
+   "fa": "وای نه، خیلی ببخشید! درستش می‌کنم.",
+   "hi": "अरे नहीं, माफ़ कीजिए! मैं ठीक कर दूँगा।",
+   "zh": "哎呀，真对不起！我会弄好的。",
+   "ja": "ああ、本当にすみません！直します。",
+   "ko": "아이고, 정말 죄송해요! 고칠게요."
+  }
+ },
+ "pat_en_errands_2": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a supermarket service desk a man shows two identical receipts because he was charged twice, and the clerk apologises and opens the till to refund him",
+  "moment": "At a supermarket customer service desk: Sam holds up two identical long paper receipts side by side, completely blank with no writing, one in each hand, with a frustrated raised eyebrow; his single bag of groceries sits on the counter; Adam the clerk in a store polo shirt leans in, compares the two receipts with a surprised face and opens the till drawer",
+  "show": [
+   "supermarket customer service desk",
+   "Sam holding up two identical blank receipts, one in each hand, frustrated",
+   "one bag of groceries on the counter",
+   "Adam the clerk comparing them, surprised, opening the till drawer"
+  ],
+  "hook": "two identical receipts held up for one bag of shopping",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Sorry about that, I'll refund you right away.",
+  "reply_show": "Adam opens the till drawer to give the money back",
+  "reply_tr": {
+   "nl": "Sorry daarvoor, ik betaal het meteen terug.",
+   "de": "Entschuldigung, ich erstatte es Ihnen sofort.",
+   "fr": "Désolé, je vous rembourse tout de suite.",
+   "es": "Disculpe, se lo devuelvo enseguida.",
+   "it": "Mi scusi, la rimborso subito.",
+   "pt": "Desculpe, devolvo-lhe já o dinheiro.",
+   "tr": "Kusura bakmayın, hemen iade ediyorum.",
+   "pl": "Przepraszam, zaraz zwrócę pieniądze.",
+   "uk": "Перепрошую, зараз поверну гроші.",
+   "ar": "آسف على ذلك، سأعيد لك المبلغ فوراً.",
+   "fa": "ببخشید، همین الان پولتون رو برمی‌گردونم.",
+   "hi": "माफ़ कीजिए, मैं अभी पैसे लौटा देता हूँ।",
+   "zh": "抱歉，我马上给您退款。",
+   "ja": "申し訳ありません、すぐに返金します。",
+   "ko": "죄송합니다, 바로 환불해 드릴게요."
+  }
+ },
+ "pat_en_common_mistakes_4": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in a bakery a young man asks for a job, and the baker shows him a huge, very detailed wedding cake to explain that the job needs experience",
+  "moment": "In the back kitchen of a bakery: Omid the baker in a white apron and baker's cap stands next to a huge five-tier white wedding cake covered in delicate sugar flowers, and gestures at it proudly; Adam in his everyday hoodie holds his cap in his hands and stares up at the enormous cake with wide eyes, swallowing nervously",
+  "show": [
+   "bakery back kitchen",
+   "a huge five-tier white wedding cake with delicate sugar flowers",
+   "Omid the baker in apron and cap gesturing at the cake",
+   "Adam holding his cap, staring up at the cake, nervous"
+  ],
+  "hook": "the enormous, delicate wedding cake",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "I see. Can I start as an assistant?",
+  "reply_show": "Adam stares up at the cake and holds his cap nervously",
+  "reply_tr": {
+   "nl": "Ik snap het. Mag ik als assistent beginnen?",
+   "de": "Verstehe. Kann ich als Assistent anfangen?",
+   "fr": "Je vois. Je peux commencer comme assistant ?",
+   "es": "Entiendo. ¿Puedo empezar como ayudante?",
+   "it": "Capisco. Posso iniziare come assistente?",
+   "pt": "Percebo. Posso começar como assistente?",
+   "tr": "Anlıyorum. Yardımcı olarak başlayabilir miyim?",
+   "pl": "Rozumiem. Mogę zacząć jako pomocnik?",
+   "uk": "Зрозуміло. Можна почати помічником?",
+   "ar": "فهمت. هل يمكنني البدء كمساعد؟",
+   "fa": "متوجهم. می‌تونم به‌عنوان دستیار شروع کنم؟",
+   "hi": "समझ गया। क्या मैं सहायक के रूप में शुरू कर सकता हूँ?",
+   "zh": "明白了。我可以从助手做起吗？",
+   "ja": "なるほど。アシスタントから始められますか？",
+   "ko": "알겠습니다. 보조로 시작해도 될까요?"
+  }
+ },
+ "pat_en_adverbs_6": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in an electronics shop an old man turns the price tag of a giant TV and is shocked, so his wife points to a small TV instead",
+  "moment": "In an electronics shop: Yusuf stands in front of an enormous wall-sized television and turns over its small blank dangling price tag, his eyes wide and his other hand on his cheek in shock; Rosa beside him pats his arm and points to a much smaller television on a low shelf",
+  "show": [
+   "electronics shop",
+   "an enormous wall-sized television",
+   "Yusuf turning its small blank price tag, shocked",
+   "Rosa patting his arm and pointing to a small television on a low shelf"
+  ],
+  "hook": "the tiny price tag on the giant television",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Then let's look at a smaller one.",
+  "reply_show": "Rosa points to the small television on the low shelf",
+  "reply_tr": {
+   "nl": "Laten we dan naar een kleinere kijken.",
+   "de": "Dann schauen wir uns einen kleineren an.",
+   "fr": "Alors regardons-en une plus petite.",
+   "es": "Entonces miremos uno más pequeño.",
+   "it": "Allora guardiamone uno più piccolo.",
+   "pt": "Então vamos ver uma mais pequena.",
+   "tr": "O zaman daha küçüğüne bakalım.",
+   "pl": "To popatrzmy na mniejszy.",
+   "uk": "Тоді подивімося менший.",
+   "ar": "إذن لننظر إلى واحد أصغر.",
+   "fa": "پس بیا یه کوچیک‌ترش رو ببینیم.",
+   "hi": "तो चलो कोई छोटा देखते हैं।",
+   "zh": "那我们看个小一点的吧。",
+   "ja": "じゃあ、もっと小さいのを見ましょう。",
+   "ko": "그럼 더 작은 걸 봐요."
+  }
+ },
+ "pat_en_have_been_9": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at the end of a restaurant dinner a man takes out his wallet, but the waiter tells him the bill has already been paid, and his brother-in-law grins",
+  "moment": "At a restaurant table after dinner with empty plates: Sam holds out his open wallet toward the waiter Adam in a black apron; Adam gently raises his palm to refuse and nods toward Omid across the table; Omid grins proudly and slips his own wallet back into his pocket",
+  "show": [
+   "restaurant table with empty plates",
+   "Sam holding out his open wallet",
+   "Adam the waiter in a black apron raising his palm and nodding toward Omid",
+   "Omid grinning, putting his wallet back in his pocket"
+  ],
+  "hook": "Omid slipping his wallet away with a proud grin while Sam still holds his out",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam",
+   "omid"
+  ],
+  "reply": "Really? Omid, thank you!",
+  "reply_show": "Sam turns to Omid, surprised, with his hand on his chest",
+  "reply_tr": {
+   "nl": "Echt? Omid, dank je!",
+   "de": "Wirklich? Omid, danke!",
+   "fr": "Vraiment ? Omid, merci !",
+   "es": "¿En serio? ¡Omid, gracias!",
+   "it": "Davvero? Omid, grazie!",
+   "pt": "A sério? Omid, obrigado!",
+   "tr": "Gerçekten mi? Omid, teşekkürler!",
+   "pl": "Naprawdę? Omid, dziękuję!",
+   "uk": "Справді? Оміде, дякую!",
+   "ar": "حقاً؟ شكراً يا أوميد!",
+   "fa": "جدی؟ امید، مرسی!",
+   "hi": "सच में? ओमिद, शुक्रिया!",
+   "zh": "真的吗？奥米德，谢谢你！",
+   "ja": "本当？オミード、ありがとう！",
+   "ko": "정말요? 오미드, 고마워요!"
+  }
+ },
+ "pat_en_stand_up_4": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a woman tries to hand her big dog's leash to a busy colleague, and he refuses because walking her dog is not part of his job",
+  "moment": "In an open office: Leila holds out the leash of a big shaggy happy dog toward Sam, who sits at his desk with a laptop; Sam leans back in his chair and raises both palms to refuse, eyebrows up; the dog wags its tail and looks up at Sam hopefully",
+  "show": [
+   "open office desk with a laptop",
+   "Leila holding out a dog leash",
+   "a big shaggy happy dog",
+   "Sam leaning back with both palms raised, refusing"
+  ],
+  "hook": "the dog leash held out to a man at his work desk",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "You're right, I'll ask someone else.",
+  "reply_show": "Leila pulls the leash back with an embarrassed smile",
+  "reply_tr": {
+   "nl": "Je hebt gelijk, ik vraag het iemand anders.",
+   "de": "Du hast recht, ich frage jemand anderen.",
+   "fr": "Tu as raison, je vais demander à quelqu'un d'autre.",
+   "es": "Tienes razón, se lo pediré a otra persona.",
+   "it": "Hai ragione, chiederò a qualcun altro.",
+   "pt": "Tens razão, vou pedir a outra pessoa.",
+   "tr": "Haklısın, başka birine sorarım.",
+   "pl": "Masz rację, poproszę kogoś innego.",
+   "uk": "Ти маєш рацію, попрошу когось іншого.",
+   "ar": "معك حق، سأطلب من شخص آخر.",
+   "fa": "حق با توئه، از یکی دیگه می‌خوام.",
+   "hi": "तुम सही हो, मैं किसी और से कहूँगी।",
+   "zh": "你说得对，我去找别人。",
+   "ja": "そうですね、ほかの人に頼みます。",
+   "ko": "맞아요, 다른 사람한테 부탁할게요."
+  }
+ },
+ "pat_en_compound_adj_2": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "the evening before a long flight a mother tells her little daughter the flight will be very long, so the girl packs a huge backpack full of things to do on the plane",
+  "moment": "In a child's bedroom the evening before a trip: two small blank plane tickets and a toy aeroplane lie on the bed; Leila sits on the bed and spreads her arms very wide to show how long the flight is; Mia stuffs a huge overflowing backpack with a thick book, colouring pencils, a teddy bear, snacks and a neck pillow, nodding seriously",
+  "show": [
+   "child's bedroom",
+   "two small blank plane tickets and a toy aeroplane on the bed",
+   "Leila on the bed, arms spread very wide",
+   "Mia stuffing a huge overflowing backpack with a book, pencils, teddy, snacks and a neck pillow"
+  ],
+  "hook": "the huge overflowing backpack packed for one long flight",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "mia"
+  ],
+  "reply": "Then I'll bring my book and my pillow.",
+  "reply_show": "Mia stuffs her book and pillow into the overflowing backpack",
+  "reply_tr": {
+   "nl": "Dan neem ik mijn boek en mijn kussen mee.",
+   "de": "Dann nehme ich mein Buch und mein Kissen mit.",
+   "fr": "Alors j'emporte mon livre et mon coussin.",
+   "es": "Entonces llevo mi libro y mi almohada.",
+   "it": "Allora porto il mio libro e il mio cuscino.",
+   "pt": "Então levo o meu livro e a minha almofada.",
+   "tr": "O zaman kitabımı ve yastığımı alırım.",
+   "pl": "To wezmę książkę i poduszkę.",
+   "uk": "Тоді я візьму книжку й подушку.",
+   "ar": "إذن سآخذ كتابي ووسادتي.",
+   "fa": "پس کتاب و بالشم رو میارم.",
+   "hi": "तो मैं अपनी किताब और तकिया ले चलूँगी।",
+   "zh": "那我带上我的书和枕头。",
+   "ja": "じゃあ、本とまくらを持っていくね。",
+   "ko": "그럼 책이랑 베개 가져갈게요."
+  },
+  "redoOf": "pat_en_compound_adj_2"
+ },
+ "pat_en_prepositions_5": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "late at night a young woman lies on her bed in pyjamas, laughing on the phone with her friend",
+  "moment": "In a cosy bedroom at night: a dark window with a crescent moon and stars; a small bedside lamp glows warm; Nika in pyjamas lies on her bed on her stomach, legs up behind her, holding a phone to her ear and laughing out loud",
+  "show": [
+   "dark window with a crescent moon and stars",
+   "warm bedside lamp",
+   "Nika in pyjamas on her bed, laughing, phone at her ear"
+  ],
+  "hook": "the moon in the dark window while she laughs on the phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "pat_en_compound_adj_4": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a grandfather sits in his armchair with big headphones, eyes closed and completely relaxed, and his wife asks to listen too",
+  "moment": "In a sunny living room: Yusuf sinks deep into a soft armchair with his feet on a footstool, big headphones over his ears, eyes closed and a peaceful smile; a cat sleeps on his lap; Rosa leans over the back of the armchair and holds out her hand for the headphones, curious",
+  "show": [
+   "sunny living room",
+   "Yusuf in a soft armchair, feet up, big headphones, eyes closed, peaceful",
+   "a cat asleep on his lap",
+   "Rosa leaning over the chair, holding out her hand for the headphones"
+  ],
+  "hook": "the big headphones and Yusuf's peaceful closed eyes",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Can I listen too?",
+  "reply_show": "Rosa holds out her hand for the headphones",
+  "reply_tr": {
+   "nl": "Mag ik ook luisteren?",
+   "de": "Darf ich auch zuhören?",
+   "fr": "Je peux écouter aussi ?",
+   "es": "¿Puedo escuchar yo también?",
+   "it": "Posso ascoltare anch'io?",
+   "pt": "Posso ouvir também?",
+   "tr": "Ben de dinleyebilir miyim?",
+   "pl": "Mogę też posłuchać?",
+   "uk": "Можна мені теж послухати?",
+   "ar": "هل يمكنني أن أستمع أيضاً؟",
+   "fa": "منم می‌تونم گوش بدم؟",
+   "hi": "क्या मैं भी सुन सकती हूँ?",
+   "zh": "我也能听听吗？",
+   "ja": "私も聴いていい？",
+   "ko": "나도 들어 봐도 돼요?"
+  }
+ },
+ "pat_en_connectors_5": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a couple views a bright flat they love, but the woman winces at the price sheet in her hand",
+  "moment": "In a bright empty flat with a big window over the city and a small balcony with plants: Zara, a grown-up woman as tall as Omid, stands in the middle smiling at the sunny window, but holds a small blank paper sheet in one hand and winces at it; Omid beside her rubs his chin and nods thoughtfully",
+  "show": [
+   "bright empty flat with a big window over the city",
+   "small balcony with plants",
+   "Zara, grown-up woman as tall as Omid, wincing at a small blank paper in her hand",
+   "Omid rubbing his chin, nodding"
+  ],
+  "hook": "the lovely sunny flat and the wince at the little paper",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Me too. Let's ask for a lower price.",
+  "reply_show": "Omid rubs his chin and nods thoughtfully",
+  "reply_tr": {
+   "nl": "Ik ook. Laten we om een lagere prijs vragen.",
+   "de": "Ich auch. Fragen wir nach einem niedrigeren Preis.",
+   "fr": "Moi aussi. Demandons un prix plus bas.",
+   "es": "Yo también. Pidamos un precio más bajo.",
+   "it": "Anche a me. Chiediamo un prezzo più basso.",
+   "pt": "Eu também. Vamos pedir um preço mais baixo.",
+   "tr": "Ben de. Daha düşük bir fiyat isteyelim.",
+   "pl": "Ja też. Poprośmy o niższą cenę.",
+   "uk": "Мені теж. Попросімо нижчу ціну.",
+   "ar": "وأنا أيضاً. لنطلب سعراً أقل.",
+   "fa": "منم همین‌طور. بیا قیمت پایین‌تری بخوایم.",
+   "hi": "मुझे भी। चलो कम कीमत माँगते हैं।",
+   "zh": "我也是。我们去问问能不能便宜点。",
+   "ja": "僕もだよ。値下げを頼んでみよう。",
+   "ko": "나도 그래. 가격을 좀 깎아 달라고 하자."
+  }
+ },
+ "pat_en_workplace_3": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "two colleagues plan a meeting at a wall calendar; one points at a day and the other agrees and sticks a note on it",
+  "moment": "In an office beside a large wall calendar made of plain empty squares: Sam points at one square in the middle of the week and looks at Adam with raised eyebrows, asking; Adam gives a thumbs up and presses a bright yellow sticky note onto that same square",
+  "show": [
+   "office wall with a large calendar of plain empty squares",
+   "Sam pointing at one square, asking",
+   "Adam giving a thumbs up and pressing a yellow sticky note onto that square"
+  ],
+  "hook": "the yellow sticky note landing on the square Sam points at",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Yes, Thursday is fine.",
+  "reply_show": "Adam gives a thumbs up and sticks a yellow note on the square",
+  "reply_tr": {
+   "nl": "Ja, donderdag is goed.",
+   "de": "Ja, Donnerstag passt.",
+   "fr": "Oui, jeudi me va.",
+   "es": "Sí, el jueves me va bien.",
+   "it": "Sì, giovedì va bene.",
+   "pt": "Sim, quinta-feira está bem.",
+   "tr": "Evet, perşembe olur.",
+   "pl": "Tak, czwartek pasuje.",
+   "uk": "Так, четвер підходить.",
+   "ar": "نعم، الخميس مناسب.",
+   "fa": "آره، پنج‌شنبه خوبه.",
+   "hi": "हाँ, गुरुवार ठीक है।",
+   "zh": "可以，星期四没问题。",
+   "ja": "はい、木曜日で大丈夫です。",
+   "ko": "네, 목요일 괜찮아요."
+  }
+ },
+ "pat_en_stand_up_7": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "in her cafe a woman calmly but firmly stops a customer who is shouting at her, and he lowers his hand, ashamed",
+  "moment": "At the counter of a small cafe: a customer, Adam, leans over the counter with his finger pointed and mouth wide open, shouting, a spilled coffee cup in front of him; Zara behind the counter stands straight with one palm raised firmly toward him and a calm, serious face",
+  "show": [
+   "small cafe counter",
+   "a spilled coffee cup",
+   "Adam leaning over the counter, pointing and shouting",
+   "Zara standing straight with one palm raised firmly, calm and serious"
+  ],
+  "hook": "Zara's firm raised palm against the shouting customer",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "reply": "Sorry, I was out of line.",
+  "reply_show": "Adam lowers his pointing hand and looks down, ashamed",
+  "reply_tr": {
+   "nl": "Sorry, dat was niet netjes van me.",
+   "de": "Entschuldigung, das war daneben.",
+   "fr": "Pardon, j'ai dépassé les bornes.",
+   "es": "Perdón, me he pasado.",
+   "it": "Scusi, ho esagerato.",
+   "pt": "Desculpe, passei dos limites.",
+   "tr": "Özür dilerim, haddimi aştım.",
+   "pl": "Przepraszam, przesadziłem.",
+   "uk": "Вибачте, я перейшов межу.",
+   "ar": "آسف، لقد تجاوزت حدودي.",
+   "fa": "ببخشید، زیاده‌روی کردم.",
+   "hi": "माफ़ कीजिए, मैंने हद पार कर दी।",
+   "zh": "对不起，我太过分了。",
+   "ja": "すみません、言い過ぎました。",
+   "ko": "죄송해요, 제가 지나쳤어요."
+  }
+ },
+ "pat_en_connectors_1": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a bike shop a student with only a few coins looks sadly at a shiny racing bike, and the seller pats a plain sturdy bike as the better deal",
+  "moment": "In a bike shop: Nika holds her open wallet with only three small coins in it and looks sadly at a shiny expensive racing bike; next to it Omid the seller in a work apron pats the saddle of a plain sturdy city bike and smiles encouragingly at her",
+  "show": [
+   "bike shop",
+   "Nika holding an open wallet with only a few coins, looking sadly at a shiny racing bike",
+   "Omid in a work apron patting the saddle of a plain sturdy city bike, smiling"
+  ],
+  "hook": "the nearly empty wallet next to the shiny racing bike",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "nika"
+  ],
+  "reply": "Then I'll take this one.",
+  "reply_show": "Nika turns toward the plain city bike Omid pats",
+  "reply_tr": {
+   "nl": "Dan neem ik deze.",
+   "de": "Dann nehme ich das hier.",
+   "fr": "Alors je prends celui-ci.",
+   "es": "Entonces me llevo esta.",
+   "it": "Allora prendo questa.",
+   "pt": "Então levo esta.",
+   "tr": "O zaman bunu alıyorum.",
+   "pl": "To biorę ten.",
+   "uk": "Тоді я візьму цей.",
+   "ar": "إذن سآخذ هذه.",
+   "fa": "پس همین رو برمی‌دارم.",
+   "hi": "तो मैं यह वाली लूँगी।",
+   "zh": "那我就要这辆。",
+   "ja": "じゃあ、これにします。",
+   "ko": "그럼 이걸로 할게요."
+  }
+ },
+ "pat_en_be_get_5": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "roadworks have torn up the street in front of a cafe; the worried owner points at it, and the road worker promises they will finish on time",
+  "moment": "On a city street: the pavement in front of Zara's small cafe is dug up with orange barriers, a pile of bricks and a small digger; Zara stands in the cafe doorway pointing worriedly at the hole that blocks her door; Adam the road worker in a yellow hard hat and orange vest puts his hand on his chest and nods with a confident promise",
+  "show": [
+   "dug-up pavement with orange barriers, bricks and a small digger",
+   "small cafe whose door is blocked",
+   "Zara in the doorway pointing worriedly at the hole",
+   "Adam in a yellow hard hat and orange vest, hand on chest, promising"
+  ],
+  "hook": "the hole blocking the cafe door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "reply": "Good, because my customers can't get in!",
+  "reply_show": "Zara points at the dug-up pavement blocking her cafe door",
+  "reply_tr": {
+   "nl": "Goed, want mijn klanten kunnen er niet in!",
+   "de": "Gut, denn meine Kunden kommen nicht rein!",
+   "fr": "Tant mieux, mes clients ne peuvent pas entrer !",
+   "es": "¡Bien, porque mis clientes no pueden entrar!",
+   "it": "Bene, perché i miei clienti non riescono a entrare!",
+   "pt": "Ainda bem, porque os meus clientes não conseguem entrar!",
+   "tr": "İyi, çünkü müşterilerim içeri giremiyor!",
+   "pl": "Dobrze, bo moi klienci nie mogą wejść!",
+   "uk": "Добре, бо мої клієнти не можуть зайти!",
+   "ar": "جيد، لأن زبائني لا يستطيعون الدخول!",
+   "fa": "خوبه، چون مشتری‌هام نمی‌تونن بیان تو!",
+   "hi": "अच्छा है, क्योंकि मेरे ग्राहक अंदर नहीं आ पा रहे!",
+   "zh": "那就好，我的客人都进不来了！",
+   "ja": "よかった、お客さんが入れないんです！",
+   "ko": "다행이네요, 손님들이 못 들어오거든요!"
+  }
+ },
+ "pat_en_frames_5": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a woman on the phone promises a client she will send the file right away and is already typing fast on her laptop",
+  "moment": "At a work desk: Leila holds her phone between her ear and shoulder and types fast on an open laptop with both hands, nodding and smiling into the phone; a paper document lies next to the laptop, ready",
+  "show": [
+   "work desk with an open laptop",
+   "Leila with the phone between ear and shoulder, typing fast with both hands",
+   "a paper document next to the laptop"
+  ],
+  "hook": "the phone squeezed on her shoulder while both hands type",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "pat_en_polite_2": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "two old men chat at a tram stop, but a tram rattles past so loudly that one cups his ear because he did not hear",
+  "moment": "At a busy tram stop on a sunny day: a long tram rushes past right behind them, blowing their scarves; Omid says something with a big smile and points up at the sunny sky; Yusuf leans toward him, cupping one hand behind his ear with a puzzled frown",
+  "show": [
+   "tram stop on a sunny day",
+   "a long tram rushing past behind them, blowing their scarves",
+   "Omid smiling and pointing at the sunny sky",
+   "Yusuf leaning in, hand cupped behind his ear, puzzled"
+  ],
+  "hook": "the hand cupped behind the ear while the tram rushes past",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "yusuf"
+  ],
+  "reply": "I said, lovely weather today!",
+  "reply_show": "Omid leans in closer and points up at the sunny sky",
+  "reply_tr": {
+   "nl": "Ik zei: heerlijk weer vandaag!",
+   "de": "Ich sagte: Schönes Wetter heute!",
+   "fr": "Je disais : il fait beau aujourd'hui !",
+   "es": "¡Decía que hoy hace un tiempo precioso!",
+   "it": "Dicevo: che bel tempo oggi!",
+   "pt": "Eu disse: está um tempo lindo hoje!",
+   "tr": "Bugün hava çok güzel dedim!",
+   "pl": "Mówiłem: piękna dziś pogoda!",
+   "uk": "Я кажу: гарна сьогодні погода!",
+   "ar": "قلت: الطقس جميل اليوم!",
+   "fa": "گفتم: امروز چه هوای خوبیه!",
+   "hi": "मैंने कहा, आज मौसम बहुत अच्छा है!",
+   "zh": "我说，今天天气真好！",
+   "ja": "今日はいい天気だねって言ったんだよ！",
+   "ko": "오늘 날씨 참 좋다고 했어요!"
+  }
+ },
+ "pat_en_modals_9": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two friends have been studying for hours in the library; one rubs his hungry stomach and points to a food truck outside, and the other happily closes her laptop",
+  "moment": "At a library table by a big window: books and an open laptop spread out; Adam stands up rubbing his stomach with one hand and points out of the window at a colourful food truck with the other; Nika happily closes her laptop and grabs her bag",
+  "show": [
+   "library table by a big window with books and a laptop",
+   "a colourful food truck outside the window",
+   "Adam rubbing his stomach and pointing at the food truck",
+   "Nika closing her laptop and grabbing her bag, happy"
+  ],
+  "hook": "the food truck in the window and the hand on the hungry stomach",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Yes, I'm starving!",
+  "reply_show": "Nika closes her laptop and grabs her bag",
+  "reply_tr": {
+   "nl": "Ja, ik rammel van de honger!",
+   "de": "Ja, ich sterbe vor Hunger!",
+   "fr": "Oui, je meurs de faim !",
+   "es": "¡Sí, me muero de hambre!",
+   "it": "Sì, sto morendo di fame!",
+   "pt": "Sim, estou cheia de fome!",
+   "tr": "Evet, açlıktan ölüyorum!",
+   "pl": "Tak, umieram z głodu!",
+   "uk": "Так, я страшенно голодна!",
+   "ar": "نعم، أنا جائعة جداً!",
+   "fa": "آره، دارم از گرسنگی می‌میرم!",
+   "hi": "हाँ, मुझे बहुत भूख लगी है!",
+   "zh": "好啊，我饿死了！",
+   "ja": "うん、お腹ぺこぺこ！",
+   "ko": "응, 배고파 죽겠어!"
+  }
+ },
+ "pat_en_idioms_8": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a nervous teenager is about to give a class presentation, and his uncle gives him a fist bump to cheer him on",
+  "moment": "In a school corridor outside an open classroom door: Ryan, 14, holds a few small blank cards and bites his lip nervously, glancing at the classroom; his uncle Sam bends a little and gives him a fist bump with a big encouraging grin",
+  "show": [
+   "school corridor with an open classroom door",
+   "Ryan holding small blank cards, biting his lip nervously",
+   "Sam giving Ryan a fist bump with an encouraging grin"
+  ],
+  "hook": "the fist bump in front of the open classroom door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "ryan"
+  ],
+  "reply": "Thanks, Uncle Sam!",
+  "reply_show": "Ryan returns the fist bump and stands up straighter",
+  "reply_tr": {
+   "nl": "Bedankt, oom Sam!",
+   "de": "Danke, Onkel Sam!",
+   "fr": "Merci, tonton Sam !",
+   "es": "¡Gracias, tío Sam!",
+   "it": "Grazie, zio Sam!",
+   "pt": "Obrigado, tio Sam!",
+   "tr": "Teşekkürler, Sam amca!",
+   "pl": "Dzięki, wujku Samie!",
+   "uk": "Дякую, дядьку Семе!",
+   "ar": "شكراً يا عمي سام!",
+   "fa": "مرسی عمو سام!",
+   "hi": "शुक्रिया, सैम चाचा!",
+   "zh": "谢谢你，萨姆叔叔！",
+   "ja": "ありがとう、サムおじさん！",
+   "ko": "고마워요, 샘 삼촌!"
+  }
  }
 }

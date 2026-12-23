@@ -58391,6 +58391,10 @@
    "total": 9,
    "note": "Omid tired on the phone by a tangled whiteboard, Leila arrives with two coffees"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Omid is with a hand on the chin. Leila is listening. Omid is the one saying \"I think we should discuss this in person.\" to Leila.",
   "cast": [
    "omid",
@@ -58398,11 +58402,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2282,
@@ -58809,6 +58809,10 @@
    "total": 9,
    "note": "Leila shocked at the market stall, Sam with coins and open wallet; small surprise marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca is holding some money. A cashier is listening. Luca is the one saying \"The price has gone up quite a bit.\" to a cashier.",
   "cast": [
    "leila",
@@ -58817,11 +58821,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2296,
@@ -59063,6 +59063,10 @@
    "total": 9,
    "note": "Yusuf with cane at reception, Adam points to a long queue (standing, not chairs)"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Sam is talking. Luca looks thoughtful and unsure. Sam is the one saying \"How long will I have to wait?\" to Luca.",
   "cast": [
    "yusuf",
@@ -59070,11 +59074,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2304,
@@ -172230,16 +172230,30 @@
   "en": "I’ll email it right now.",
   "character": "adam",
   "file": "pat_en_frames_5.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeiX1RMQU",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 1,
+   "correctness": 1,
+   "total": 8,
+   "note": "phone on shoulder while typing; small caller inset and sound lines"
+  },
   "order": 7151,
   "situation": "Setting: in an office. Adam is smiling and is holding a laptop. Zara is listening. Adam is the one saying \"I’ll email it right now.\" to Zara.",
   "cast": [
-   "adam",
-   "zara"
+   "leila"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I’ll email it right now.\". Setting: in an office. Adam is smiling and is holding a laptop. Zara is listening. Adam is the one saying \"I’ll email it right now.\" to Zara. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the phrase \"I’ll email it right now.\". What a learner must understand from the picture alone: a woman on the phone promises a client she will send the file right away and is already typing fast on her laptop. The moment: At a work desk: Leila holds her phone between her ear and shoulder and types fast on an open laptop with both hands, nodding and smiling into the phone; a paper document lies next to the laptop, ready. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: work desk with an open laptop, Leila with the phone between ear and shoulder, typing fast with both hands, a paper document next to the laptop. The detail that makes it stick: the phone squeezed on her shoulder while both hands type. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape",
+  "size": [
+   720,
+   480
+  ]
  },
  {
   "conceptId": "pat_en_frames_6",
@@ -172252,16 +172266,31 @@
   "en": "I’m having a party tomorrow.",
   "character": "leila",
   "file": "pat_en_frames_6.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHefYJw4Nw",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Rona blows up balloons by a garland, Ryan grabs from the balloon bag; small marks"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7152,
   "situation": "Setting: in a cozy family living room. Leila is talking. Sofia is listening. Leila is the one saying \"I’m having a party tomorrow.\" to Sofia.",
   "cast": [
-   "leila",
-   "sofia"
+   "rona",
+   "ryan"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I’m having a party tomorrow.\". Setting: in a cozy family living room. Leila is talking. Sofia is listening. Leila is the one saying \"I’m having a party tomorrow.\" to Sofia. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I’m having a party tomorrow.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_frames_7",
@@ -172363,16 +172392,31 @@
   "en": "I have been home since yesterday.",
   "character": "leila",
   "file": "pat_en_have_been_1.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegTijPsY",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Omid in pyjamas and scarf at the door, sofa with blanket behind, Adam brings soup and oranges"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7157,
   "situation": "Setting: in a cozy family living room. Leila is talking. Timo is listening. Leila is the one saying \"I have been home since yesterday.\" to Timo.",
   "cast": [
-   "leila",
-   "timo"
+   "omid",
+   "adam"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"I have been home since yesterday.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I have been home since yesterday.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_have_been_2",
@@ -172541,16 +172585,31 @@
   "en": "I have been chosen as the manager.",
   "character": "adam",
   "file": "pat_en_have_been_8.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegWbeJAA",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Adam with a box and plant by a glass office, Leila shakes his hand, colleagues clap"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7164,
   "situation": "Setting: in an office. Adam is smiling. Sofia is listening. Adam is the one saying \"I have been chosen as the manager.\" to Sofia.",
   "cast": [
    "adam",
-   "sofia"
+   "leila"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I have been chosen as the manager.\". Setting: in an office. Adam is smiling. Sofia is listening. Adam is the one saying \"I have been chosen as the manager.\" to Sofia. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I have been chosen as the manager.\": a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_have_been_9",
@@ -172563,15 +172622,32 @@
   "en": "The bill has been paid.",
   "character": "eva",
   "file": "pat_en_have_been_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeh0jY7r4",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 8,
+   "note": "second try; Sam holds wallet, waiter gestures to grinning Omid; Omid wallet not visible, small marks by waiter head"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7165,
   "situation": "Setting: at a restaurant table. Eva is talking. A waiter is listening. Eva is the one saying \"The bill has been paid.\" to a waiter. A table and a receipt clearly visible.",
   "cast": [
-   "eva"
+   "sam",
+   "adam",
+   "omid"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"The bill has been paid.\". Setting: at a restaurant table. Eva is talking. A waiter is listening. Eva is the one saying \"The bill has been paid.\" to a waiter. A table and a receipt clearly visible. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"The bill has been paid.\": a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_have_been_10",
@@ -172628,16 +172704,43 @@
   "en": "It’s a five-hour flight.",
   "character": "sofia",
   "file": "pat_en_compound_adj_2.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeiWHIRuE",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 9,
+   "note": "airport gate, Mia with pillow and book; only one arm spread"
+  },
+  "redoMediaId": "MAHeiWHIRuE",
+  "redoReview": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "remake: overflowing backpack, toy plane and tickets on bed; Leila spreads only one arm"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7168,
   "situation": "Setting: in an airport terminal. Sofia is smiling. Eva is listening. Sofia is the one saying \"It’s a five-hour flight.\" to Eva. A plane clearly visible.",
   "cast": [
-   "sofia",
-   "eva"
+   "leila",
+   "mia"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"It’s a five-hour flight.\". Setting: in an airport terminal. Sofia is smiling. Eva is listening. Sofia is the one saying \"It’s a five-hour flight.\" to Eva. A plane clearly visible. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the phrase \"It’s a five-hour flight.\". What a learner must understand from the picture alone: the evening before a long flight a mother tells her little daughter the flight will be very long, so the girl packs a huge backpack full of things to do on the plane. The moment: In a child's bedroom the evening before a trip: two small blank plane tickets and a toy aeroplane lie on the bed; Leila sits on the bed and spreads her arms very wide to show how long the flight is; Mia stuffs a huge overflowing backpack with a thick book, colouring pencils, a teddy bear, snacks and a neck pillow, nodding seriously. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: child's bedroom, two small blank plane tickets and a toy aeroplane on the bed, Leila on the bed, arms spread very wide, Mia stuffing a huge overflowing backpack with a book, pencils, teddy, snacks and a neck pillow. The detail that makes it stick: the huge overflowing backpack packed for one long flight. Two people talk: the first person says \"It’s a five-hour flight.\" and the second person answers \"Then I'll bring my book and my pillow.\". Show the answer through action and objects, never as words: Mia stuffs her book and pillow into the overflowing backpack. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape",
+  "redo": true,
+  "redoDone": true
  },
  {
   "conceptId": "pat_en_compound_adj_3",
@@ -172673,16 +172776,31 @@
   "en": "I’m relaxed; the song is relaxing.",
   "character": "yusuf",
   "file": "pat_en_compound_adj_4.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeiAcuQMA",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Yusuf relaxed with headphones and cat; Rosa leans in but hand not held out"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7170,
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Sam is listening. Yusuf is the one saying \"I’m relaxed; the song is relaxing.\" to Sam.",
   "cast": [
    "yusuf",
-   "sam"
+   "rosa"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I’m relaxed; the song is relaxing.\". Setting: in a cozy family living room. Yusuf is smiling. Sam is listening. Yusuf is the one saying \"I’m relaxed; the song is relaxing.\" to Sam. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I’m relaxed; the song is relaxing.\": a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_compound_adj_5",
@@ -172787,15 +172905,32 @@
   "en": "He’s a well-known chef.",
   "character": "leila",
   "file": "pat_en_compound_adj_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegToUEYY",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "chef in tall white hat comes out with a dish, diners raise phones, Zara and Leila excited; crowded"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7175,
   "situation": "Setting: in a cozy family living room. Leila is talking. A chef is listening. Leila is the one saying \"He’s a well-known chef.\" to a chef.",
   "cast": [
-   "leila"
+   "zara",
+   "leila",
+   "omid"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"He’s a well-known chef.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"He’s a well-known chef.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_compound_adj_10",
@@ -172899,16 +173034,31 @@
   "en": "It’s not part of my job description.",
   "character": "zara",
   "file": "pat_en_stand_up_4.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehzBKrKg",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "leash held out to Sam at desk, palms up refusing"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7180,
   "situation": "Setting: in an office. Zara is talking. Sam is listening. Zara is the one saying \"It’s not part of my job description.\" to Sam.",
   "cast": [
-   "zara",
+   "leila",
    "sam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"It’s not part of my job description.\". Setting: in an office. Zara is talking. Sam is listening. Zara is the one saying \"It’s not part of my job description.\" to Sam. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"It’s not part of my job description.\": a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_stand_up_5",
@@ -172921,16 +173071,31 @@
   "en": "That is not what we agreed upon.",
   "character": "adam",
   "file": "pat_en_stand_up_5.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehtUhEQE",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "blue card against pink wall, shocked painter; no roller visible"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7181,
   "situation": "Setting: in a cozy family living room. Adam looks annoyed and angry and is pointing towards Leila. Leila looks worried and concerned and is with arms crossed. Adam is the one saying \"That is not what we agreed upon.\" to Leila.",
   "cast": [
-   "adam",
-   "leila"
+   "leila",
+   "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"That is not what we agreed upon.\". Setting: in a cozy family living room. Adam looks annoyed and angry and is pointing towards Leila. Leila looks worried and concerned and is with arms crossed. Adam is the one saying \"That is not what we agreed upon.\" to Leila. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"That is not what we agreed upon.\": a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_stand_up_6",
@@ -172966,16 +173131,31 @@
   "en": "You have no right to speak to me like that.",
   "character": "timo",
   "file": "pat_en_stand_up_7.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeiYgxZmo",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Zara raised palm vs shouting Adam, spilled coffee"
+  },
   "order": 7183,
   "situation": "Setting: in a cozy family living room. Timo looks annoyed and angry and is pointing towards Adam. Adam looks worried and concerned and is with arms crossed. Timo is the one saying \"You have no right to speak to me like that.\" to Adam.",
   "cast": [
-   "timo",
+   "zara",
    "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"You have no right to speak to me like that.\". Setting: in a cozy family living room. Timo looks annoyed and angry and is pointing towards Adam. Adam looks worried and concerned and is with arms crossed. Timo is the one saying \"You have no right to speak to me like that.\" to Adam. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the phrase \"You have no right to speak to me like that.\". What a learner must understand from the picture alone: in her cafe a woman calmly but firmly stops a customer who is shouting at her, and he lowers his hand, ashamed. The moment: At the counter of a small cafe: a customer, Adam, leans over the counter with his finger pointed and mouth wide open, shouting, a spilled coffee cup in front of him; Zara behind the counter stands straight with one palm raised firmly toward him and a calm, serious face. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small cafe counter, a spilled coffee cup, Adam leaning over the counter, pointing and shouting, Zara standing straight with one palm raised firmly, calm and serious. The detail that makes it stick: Zara's firm raised palm against the shouting customer. Two people talk: the first person says \"You have no right to speak to me like that.\" and the second person answers \"Sorry, I was out of line.\". Show the answer through action and objects, never as words: Adam lowers his pointing hand and looks down, ashamed. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape",
+  "size": [
+   720,
+   480
+  ]
  },
  {
   "conceptId": "pat_en_stand_up_8",
@@ -172988,16 +173168,32 @@
   "en": "You did that on purpose.",
   "character": "mia",
   "file": "pat_en_stand_up_8.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeggvfpT0",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Rona on the grass holding her leg, Ryan with foot out, referee Omid holds up a yellow card; kids look young"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7184,
   "situation": "Setting: in a cozy family living room. Mia looks annoyed and angry and is pointing towards Timo. Timo looks worried and concerned. Mia is the one saying \"You did that on purpose.\" to Timo.",
   "cast": [
-   "mia",
-   "timo"
+   "rona",
+   "ryan",
+   "omid"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"You did that on purpose.\". Setting: in a cozy family living room. Mia looks annoyed and angry and is pointing towards Timo. Timo looks worried and concerned. Mia is the one saying \"You did that on purpose.\" to Timo. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"You did that on purpose.\": a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_stand_up_9",
@@ -173174,16 +173370,31 @@
   "en": "This job needs experience.",
   "character": "nora",
   "file": "pat_en_common_mistakes_4.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehtHidiE",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "huge wedding cake, nervous Adam; cap not clearly in hands"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7192,
   "situation": "Setting: in an office. Nora is smiling. Luca is listening. Nora is the one saying \"This job needs experience.\" to Luca.",
   "cast": [
-   "nora",
-   "luca"
+   "omid",
+   "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"This job needs experience.\". Setting: in an office. Nora is smiling. Luca is listening. Nora is the one saying \"This job needs experience.\" to Luca. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"This job needs experience.\": a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_common_mistakes_5",
@@ -173196,16 +173407,33 @@
   "en": "We reached the hotel at midnight.",
   "character": "nika",
   "file": "pat_en_common_mistakes_5.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegJcya8M",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "yawning family with suitcases at night reception under the moon, Timo asleep on Sam, Adam hands the key"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7193,
   "situation": "Setting: in a cozy family living room, at night. Nika is talking. Timo is listening. Nika is the one saying \"We reached the hotel at midnight.\" to Timo.",
   "cast": [
-   "nika",
-   "timo"
+   "sam",
+   "leila",
+   "timo",
+   "adam"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"We reached the hotel at midnight.\": a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"We reached the hotel at midnight.\": a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_common_mistakes_6",
@@ -173218,16 +173446,31 @@
   "en": "I was an engineer back home.",
   "character": "zara",
   "file": "pat_en_common_mistakes_6.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegqWfYlI",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Sam shows a photo of himself in a hard hat at a bridge, Zara impressed over tea"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7194,
   "situation": "Setting: in a cozy family living room. Zara is smiling. Rosa is listening. Zara is the one saying \"I was an engineer back home.\" to Rosa.",
   "cast": [
-   "zara",
-   "rosa"
+   "sam",
+   "zara"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"I was an engineer back home.\": a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I was an engineer back home.\": a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_common_mistakes_7",
@@ -173240,16 +173483,31 @@
   "en": "Can you teach me how to drive?",
   "character": "eva",
   "file": "pat_en_common_mistakes_7.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHefm0spgM",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Nika at the wheel of a parked car, Sam hands her the keys, blank learner plate on the roof"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7195,
   "situation": "Setting: on a city street. Eva is talking. Sara looks thoughtful and unsure. Eva is the one saying \"Can you teach me how to drive?\" to Sara.",
   "cast": [
-   "eva",
-   "sara"
+   "nika",
+   "sam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Can you teach me how to drive?\". Setting: on a city street. Eva is talking. Sara looks thoughtful and unsure. Eva is the one saying \"Can you teach me how to drive?\" to Sara. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Can you teach me how to drive?\": a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_common_mistakes_8",
@@ -173299,16 +173557,31 @@
   "en": "Tell me where the exit is.",
   "character": "nika",
   "file": "pat_en_common_mistakes_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHef4nSkwQ",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Yusuf confused with a map in a museum hall, Adam the guard points to the bright exit"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7197,
   "situation": "Setting: in a cozy family living room. Nika is talking. Omid is listening. Nika is the one saying \"Tell me where the exit is.\" to Omid.",
   "cast": [
-   "nika",
-   "omid"
+   "yusuf",
+   "adam"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"Tell me where the exit is.\": a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Tell me where the exit is.\": a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_common_mistakes_10",
@@ -173332,6 +173605,10 @@
    "total": 9,
    "note": "Nika breathes out by the exam hall door, Adam offers water; small breath puff"
   },
+  "size": [
+   720,
+   480
+  ],
   "order": 7198,
   "situation": "Setting: in a classroom. Eva is talking. A teacher is listening. Eva is the one saying \"I was stressed before the exam.\" to a teacher.",
   "cast": [
@@ -173339,13 +173616,9 @@
    "adam"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the phrase \"I was stressed before the exam.\". What a learner must understand from the picture alone: after leaving the exam hall a student tells her friend she was stressed before it, and he hands her a calming drink. The moment: In a school corridor outside a closed exam hall door, students streaming out: Nika leans against the wall, one hand on her chest, letting out a long breath with puffed cheeks, a pencil case clutched in her other hand; Adam, her classmate with his backpack, holds out a bottle of water to her with a kind smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: school corridor outside a closed exam hall door, students coming out, Nika leaning on the wall, hand on chest, breathing out, her pencil case, Adam holding out a bottle of water. The detail that makes it stick: the long relieved breath out just after the exam hall door. Two people talk: the first person says \"I was stressed before the exam.\" and the second person answers \"Me too! Here, have some water.\". Show the answer through action and objects, never as words: Adam hands Nika a bottle of water. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the sentence \"I was stressed before the exam.\": a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_common_mistakes_11",
@@ -173418,16 +173691,31 @@
   "en": "Bring my phone when you come.",
   "character": "timo",
   "file": "pat_en_get_bring_take_2.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegeJ-mc4",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Leila in the garden points through the kitchen window, Sam with snack tray and her phone"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7201,
   "situation": "Setting: in a cozy family living room. Timo is smiling and is holding a phone, talking on a phone. Sam is listening. Timo is the one saying \"Bring my phone when you come.\" to Sam.",
   "cast": [
-   "timo",
+   "leila",
    "sam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Bring my phone when you come.\". Setting: in a cozy family living room. Timo is smiling and is holding a phone, talking on a phone. Sam is listening. Timo is the one saying \"Bring my phone when you come.\" to Sam. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Bring my phone when you come.\": an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_get_bring_take_3",
@@ -173440,16 +173728,31 @@
   "en": "Take your umbrella with you.",
   "character": "rosa",
   "file": "pat_en_get_bring_take_3.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHefjZ9S68",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Rosa holds out a blue umbrella at the door, Timo with backpack under dark rain clouds"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7202,
   "situation": "Setting: in a cozy family living room. Rosa is talking. Tony is listening. Rosa is the one saying \"Take your umbrella with you.\" to Tony. An umbrella clearly visible.",
   "cast": [
    "rosa",
-   "tony"
+   "timo"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Take your umbrella with you.\". Setting: in a cozy family living room. Rosa is talking. Tony is listening. Rosa is the one saying \"Take your umbrella with you.\" to Tony. An umbrella clearly visible. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Take your umbrella with you.\": a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_get_bring_take_4",
@@ -173462,16 +173765,31 @@
   "en": "Let me grab my jacket.",
   "character": "yusuf",
   "file": "pat_en_get_bring_take_4.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHef9Mzx1M",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Leila shivers in a thin top reaching for the red jacket, Sam waits wrapped up by the snowy door; shiver marks"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7203,
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Mia is listening. Yusuf is the one saying \"Let me grab my jacket.\" to Mia. A jacket clearly visible.",
   "cast": [
-   "yusuf",
-   "mia"
+   "leila",
+   "sam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Let me grab my jacket.\". Setting: in a cozy family living room. Yusuf is smiling. Mia is listening. Yusuf is the one saying \"Let me grab my jacket.\" to Mia. A jacket clearly visible. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Let me grab my jacket.\": a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_get_bring_take_5",
@@ -173484,16 +173802,31 @@
   "en": "Can you get the door for me?",
   "character": "leila",
   "file": "pat_en_get_bring_take_5.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHefp7FRn0",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Sam with a tall stack of boxes, Nika holds the glass door open; small wobble marks"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7204,
   "situation": "Setting: in a cozy family living room. Leila is talking. Yusuf looks thoughtful and unsure. Leila is the one saying \"Can you get the door for me?\" to Yusuf.",
   "cast": [
-   "leila",
-   "yusuf"
+   "sam",
+   "nika"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"Can you get the door for me?\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Can you get the door for me?\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_get_bring_take_6",
@@ -173506,16 +173839,31 @@
   "en": "I’ll take you to the airport.",
   "character": "sofia",
   "file": "pat_en_get_bring_take_6.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHef6CX6SU",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Rosa with suitcase and travel pillow, Sam holds up car keys"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7205,
   "situation": "Setting: in an airport terminal. Sofia is smiling. Eva is listening. Sofia is the one saying \"I’ll take you to the airport.\" to Eva.",
   "cast": [
-   "sofia",
-   "eva"
+   "rosa",
+   "sam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I’ll take you to the airport.\". Setting: in an airport terminal. Sofia is smiling. Eva is listening. Sofia is the one saying \"I’ll take you to the airport.\" to Eva. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I’ll take you to the airport.\": a 26-year-old Ukrainian woman architect with wavy brown hair, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_get_bring_take_7",
@@ -173528,16 +173876,31 @@
   "en": "Let’s grab a bite after work.",
   "character": "omid",
   "file": "pat_en_get_bring_take_7.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHefRV6DQs",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 8,
+   "note": "Omid pats his stomach after closing the laptop, Leila grabs her coat; lit windows not clearly a snack bar"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7206,
   "situation": "Setting: in a cozy family living room. Omid is eating. Nika is listening. Omid is the one saying \"Let’s grab a bite after work.\" to Nika.",
   "cast": [
    "omid",
-   "nika"
+   "leila"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Let’s grab a bite after work.\". Setting: in a cozy family living room. Omid is eating. Nika is listening. Omid is the one saying \"Let’s grab a bite after work.\" to Nika. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Let’s grab a bite after work.\": a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_get_bring_take_8",
@@ -173708,16 +174071,31 @@
   "en": "We’re committed to finishing on time.",
   "character": "tony",
   "file": "pat_en_be_get_5.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeiZqEsUM",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "dug-up pavement at cafe door, worried Zara, Adam in hard hat; small marks by his head"
+  },
   "order": 7212,
   "situation": "Setting: in a cozy family living room. Tony is smiling. Adam is listening. Tony is the one saying \"We’re committed to finishing on time.\" to Adam.",
   "cast": [
-   "tony",
+   "zara",
    "adam"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"We’re committed to finishing on time.\": a 35-year-old Brazilian man with a full beard and headphones around his neck, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the phrase \"We’re committed to finishing on time.\". What a learner must understand from the picture alone: roadworks have torn up the street in front of a cafe; the worried owner points at it, and the road worker promises they will finish on time. The moment: On a city street: the pavement in front of Zara's small cafe is dug up with orange barriers, a pile of bricks and a small digger; Zara stands in the cafe doorway pointing worriedly at the hole that blocks her door; Adam the road worker in a yellow hard hat and orange vest puts his hand on his chest and nods with a confident promise. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: dug-up pavement with orange barriers, bricks and a small digger, small cafe whose door is blocked, Zara in the doorway pointing worriedly at the hole, Adam in a yellow hard hat and orange vest, hand on chest, promising. The detail that makes it stick: the hole blocking the cafe door. Two people talk: the first person says \"We’re committed to finishing on time.\" and the second person answers \"Good, because my customers can't get in!\". Show the answer through action and objects, never as words: Zara points at the dug-up pavement blocking her cafe door. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape",
+  "size": [
+   720,
+   480
+  ]
  },
  {
   "conceptId": "pat_en_be_get_6",
@@ -173799,16 +174177,31 @@
   "en": "We’re running out of printer paper.",
   "character": "tony",
   "file": "pat_en_be_get_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHefxmFTwc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Adam shows the nearly empty paper tray, Omid takes the last ream from a bare cupboard"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7216,
   "situation": "Setting: in a cozy family living room. Tony is smiling. Leila is listening. Tony is the one saying \"We’re running out of printer paper.\" to Leila.",
   "cast": [
-   "tony",
-   "leila"
+   "adam",
+   "omid"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"We’re running out of printer paper.\": a 35-year-old Brazilian man with a full beard and headphones around his neck, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"We’re running out of printer paper.\": a 35-year-old Brazilian man with a full beard and headphones around his neck, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_be_get_10",
@@ -173844,16 +174237,31 @@
   "en": "Students are exempt from this fee.",
   "character": "sofia",
   "file": "pat_en_be_get_11.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehWM2bEo",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Nika shows her student card at the museum window, Adam waves her in and pushes coins back"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7218,
   "situation": "Setting: in a cozy family living room. Sofia is talking. Tony is listening. Sofia is the one saying \"Students are exempt from this fee.\" to Tony.",
   "cast": [
-   "sofia",
-   "tony"
+   "nika",
+   "adam"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"Students are exempt from this fee.\": a 26-year-old Ukrainian woman architect with wavy brown hair, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Students are exempt from this fee.\": a 26-year-old Ukrainian woman architect with wavy brown hair, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_quick_1",
@@ -174239,16 +174647,42 @@
   "en": "Put it on top of the fridge.",
   "character": "leila",
   "file": "pat_en_arranging_6.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegXtIVVQ",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 1,
+   "correctness": 1,
+   "total": 8,
+   "note": "dog stares up at the cake, Sam puts a cake on the fridge; two cakes drawn"
+  },
+  "redoMediaId": "MAHegXtIVVQ",
+  "redoReview": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "remake: one cake only, Sam slides it onto the fridge, dog looks up, Leila points"
+  },
+  "redoDone": true,
+  "size": [
+   720,
+   480
+  ],
   "order": 7234,
   "situation": "Setting: in a home kitchen. Leila is smiling. Timo is listening. Leila is the one saying \"Put it on top of the fridge.\" to Timo. A fridge clearly visible.",
   "cast": [
    "leila",
-   "timo"
+   "sam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Put it on top of the fridge.\". Setting: in a home kitchen. Leila is smiling. Timo is listening. Leila is the one saying \"Put it on top of the fridge.\" to Timo. A fridge clearly visible. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Put it on top of the fridge.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_arranging_7",
@@ -174418,15 +174852,31 @@
   "en": "I’m having second thoughts.",
   "character": "eva",
   "file": "pat_en_negotiation_4.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehbpvNc4",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 1,
+   "correctness": 2,
+   "total": 9,
+   "note": "Sam halfway up a climbing wall in a harness, Timo cheers below with the rope holder; Sam not clearly nervous"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7242,
   "situation": "Setting: in a small grocery shop. Eva looks thoughtful and unsure and is with a hand on the chin. A cashier is listening. Eva is the one saying \"I’m having second thoughts.\" to a cashier.",
   "cast": [
-   "eva"
+   "sam",
+   "timo"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I’m having second thoughts.\". Setting: in a small grocery shop. Eva looks thoughtful and unsure and is with a hand on the chin. A cashier is listening. Eva is the one saying \"I’m having second thoughts.\" to a cashier. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I’m having second thoughts.\": a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_negotiation_5",
@@ -174473,6 +174923,10 @@
    "total": 8,
    "note": "Zara holds up an old lamp at a flea market, Adam shrugs palms up; coins not visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "order": 7244,
   "situation": "Setting: in a small grocery shop. Sam is smiling and is holding some money. A cashier looks thoughtful and unsure. Sam is the one saying \"Is that your best price?\" to a cashier.",
   "cast": [
@@ -174480,13 +174934,9 @@
    "adam"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the phrase \"Is that your best price?\". What a learner must understand from the picture alone: at a flea market a woman holds up an old lamp and asks the seller for a lower price, and he gives in with a shrug. The moment: At an outdoor flea market stall with old lamps, vases and a stack of second-hand books on a table: Zara, a grown-up woman as tall as Adam, holds up an old brass table lamp in one hand and, with the other, holds out a few coins with a bargaining raised eyebrow; Adam the seller behind the table shrugs with both palms up and a small defeated smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: flea market table with old lamps, vases and second-hand books, Zara holding up an old brass lamp and a few coins, Adam the seller shrugging, palms up. The detail that makes it stick: the few coins held out next to the old lamp. Two people talk: the first person says \"Is that your best price?\" and the second person answers \"Okay, okay, it's yours.\". Show the answer through action and objects, never as words: Adam shrugs with both palms up and gives in. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the sentence \"Is that your best price?\": a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_negotiation_7",
@@ -174631,15 +175081,31 @@
   "en": "In terms of price, it’s the better option.",
   "character": "sam",
   "file": "pat_en_connectors_1.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeirEQNHc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "third try with new brief; Nika holds coins, Omid by plain bike; wallet small"
+  },
   "order": 7251,
   "situation": "Setting: in a small grocery shop. Sam is smiling and is holding some money. A cashier is listening. Sam is the one saying \"In terms of price, it’s the better option.\" to a cashier.",
   "cast": [
-   "sam"
+   "omid",
+   "nika"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"In terms of price, it’s the better option.\". Setting: in a small grocery shop. Sam is smiling and is holding some money. A cashier is listening. Sam is the one saying \"In terms of price, it’s the better option.\" to a cashier. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the phrase \"In terms of price, it’s the better option.\". What a learner must understand from the picture alone: in a bike shop a student with only a few coins looks sadly at a shiny racing bike, and the seller pats a plain sturdy bike as the better deal. The moment: In a bike shop: Nika holds her open wallet with only three small coins in it and looks sadly at a shiny expensive racing bike; next to it Omid the seller in a work apron pats the saddle of a plain sturdy city bike and smiles encouragingly at her. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bike shop, Nika holding an open wallet with only a few coins, looking sadly at a shiny racing bike, Omid in a work apron patting the saddle of a plain sturdy city bike, smiling. The detail that makes it stick: the nearly empty wallet next to the shiny racing bike. Two people talk: the first person says \"In terms of price, it’s the better option.\" and the second person answers \"Then I'll take this one.\". Show the answer through action and objects, never as words: Nika turns toward the plain city bike Omid pats. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape",
+  "size": [
+   720,
+   480
+  ]
  },
  {
   "conceptId": "pat_en_connectors_2",
@@ -174719,15 +175185,31 @@
   "en": "Apart from the price, I like everything.",
   "character": "marta",
   "file": "pat_en_connectors_5.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeiIf3-bY",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 9,
+   "note": "sunny flat, Zara winces at small paper, Omid thinks; paper small"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7255,
   "situation": "Setting: in a small grocery shop. Marta is smiling and is holding some money. A cashier is listening. Marta is the one saying \"Apart from the price, I like everything.\" to a cashier.",
   "cast": [
-   "marta"
+   "zara",
+   "omid"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Apart from the price, I like everything.\". Setting: in a small grocery shop. Marta is smiling and is holding some money. A cashier is listening. Marta is the one saying \"Apart from the price, I like everything.\" to a cashier. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Apart from the price, I like everything.\": a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_connectors_6",
@@ -174751,6 +175233,10 @@
    "total": 9,
    "note": "Omid steps out into heavy rain with picnic basket and umbrella, Ryan splashes in a puddle; Ryan looks a bit young"
   },
+  "size": [
+   720,
+   480
+  ],
   "order": 7256,
   "situation": "Setting: in a cozy family living room. Omid is talking. Sam is listening. Omid is the one saying \"Regardless of the weather, we’re going.\" to Sam.",
   "cast": [
@@ -174758,13 +175244,9 @@
    "ryan"
   ],
   "genericSituation": true,
-  "prompt": "Illustration for a language-learning card for the phrase \"Regardless of the weather, we’re going.\". What a learner must understand from the picture alone: on a rainy day the family still sets off for their picnic in raincoats, and the child happily jumps into a puddle. The moment: At the front door of a house in heavy rain: Omid in a yellow raincoat holds a picnic basket in one hand and a big open umbrella in the other and steps out with a determined grin; Ryan in rain boots and a raincoat already jumps into a big puddle on the path with a splash, arms up. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: front door of a house, heavy rain, Omid in a yellow raincoat with a picnic basket and umbrella, Ryan in rain boots jumping into a puddle. The detail that makes it stick: the picnic basket carried out into the pouring rain. Two people talk: the first person says \"Regardless of the weather, we’re going.\" and the second person answers \"Great, I love puddles!\". Show the answer through action and objects, never as words: Ryan jumps into the big puddle with a splash. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the sentence \"Regardless of the weather, we’re going.\": a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_connectors_7",
@@ -174822,16 +175304,31 @@
   "en": "Depending on traffic, it takes an hour.",
   "character": "omid",
   "file": "pat_en_connectors_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegvGmidc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "endless red brake lights ahead, Sam sighs at the wheel, Leila offers crisps; wheel drawn on the right"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7259,
   "situation": "Setting: on a city street. Omid is smiling. Luca is listening. Omid is the one saying \"Depending on traffic, it takes an hour.\" to Luca.",
   "cast": [
-   "omid",
-   "luca"
+   "sam",
+   "leila"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Depending on traffic, it takes an hour.\". Setting: on a city street. Omid is smiling. Luca is listening. Omid is the one saying \"Depending on traffic, it takes an hour.\" to Luca. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Depending on traffic, it takes an hour.\": a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_connectors_10",
@@ -174890,16 +175387,31 @@
   "en": "It’s been raining since Monday.",
   "character": "eva",
   "file": "pat_en_tenses_2.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegEtpZQQ",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Timo bored at a rainy window over a flooded garden with a muddy ball, Yusuf brings a board game"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7262,
   "situation": "Setting: on a city street. Eva looks exhausted and is holding an umbrella. Biscuit the dog is listening. Eva is the one saying \"It’s been raining since Monday.\" to Biscuit the dog. It is raining.",
   "cast": [
-   "eva",
-   "biscuit"
+   "timo",
+   "yusuf"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"It’s been raining since Monday.\". Setting: on a city street. Eva looks exhausted and is holding an umbrella. Biscuit the dog is listening. Eva is the one saying \"It’s been raining since Monday.\" to Biscuit the dog. It is raining. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Biscuit the dog is a happy fluffy golden dog with a turquoise collar. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"It’s been raining since Monday.\": a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_tenses_3",
@@ -174969,6 +175481,10 @@
    "total": 9,
    "note": "Leila shows floury hands, phone on counter, Zara laughs and points; Zara in apron not coat"
   },
+  "size": [
+   720,
+   480
+  ],
   "order": 7265,
   "situation": "Setting: in a cozy family living room. Adam is smiling. Timo is listening. Adam is the one saying \"I was making dinner when she called.\" to Timo.",
   "cast": [
@@ -174976,13 +175492,9 @@
    "zara"
   ],
   "genericSituation": true,
-  "prompt": "Illustration for a language-learning card for the phrase \"I was making dinner when she called.\". What a learner must understand from the picture alone: a woman explains she missed her friend's call because she was cooking, showing her hands still covered in flour. The moment: In a home kitchen with a bowl of dough, a rolling pin and flour dust on the counter: Leila stands holding up both hands covered in white flour, a guilty little smile; her phone lies face down on the counter next to the bowl; Zara, a grown-up woman as tall as Leila, stands in the kitchen doorway with her coat on and her own phone in her hand, eyebrows raised, then laughing at the floury hands. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: kitchen counter with a bowl of dough, rolling pin and flour, Leila holding up flour-covered hands, her phone face down next to the bowl, Zara in the doorway with her coat and phone. The detail that makes it stick: the flour-covered hands held up as the reason she could not answer. Two people talk: the first person says \"I was making dinner when she called.\" and the second person answers \"Ah, that's why you didn't answer!\". Show the answer through action and objects, never as words: Zara laughs and points at Leila's floury hands. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the sentence \"I was making dinner when she called.\": a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_tenses_6",
@@ -175076,16 +175588,31 @@
   "en": "I’ll call you when I arrive.",
   "character": "adam",
   "file": "pat_en_tenses_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegELHAwc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Nika boards the train with phone to her ear, Rosa waves goodbye; no handkerchief"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7269,
   "situation": "Setting: in a cozy family living room. Adam is smiling and is holding a phone, talking on a phone. Omid is listening. Adam is the one saying \"I’ll call you when I arrive.\" to Omid.",
   "cast": [
-   "adam",
-   "omid"
+   "nika",
+   "rosa"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I’ll call you when I arrive.\". Setting: in a cozy family living room. Adam is smiling and is holding a phone, talking on a phone. Omid is listening. Adam is the one saying \"I’ll call you when I arrive.\" to Omid. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I’ll call you when I arrive.\": a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_articles_1",
@@ -175535,16 +176062,31 @@
   "en": "Shall we grab lunch?",
   "character": "timo",
   "file": "pat_en_modals_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeio5-lcY",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 8,
+   "note": "Adam points out at food truck, Nika closes laptop; truck looks like a bus, small marks"
+  },
   "order": 7287,
   "situation": "Setting: in a cozy family living room. Timo is smiling. Sofia looks thoughtful and unsure. Timo is the one saying \"Shall we grab lunch?\" to Sofia.",
   "cast": [
-   "timo",
-   "sofia"
+   "adam",
+   "nika"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"Shall we grab lunch?\": an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the phrase \"Shall we grab lunch?\". What a learner must understand from the picture alone: two friends have been studying for hours in the library; one rubs his hungry stomach and points to a food truck outside, and the other happily closes her laptop. The moment: At a library table by a big window: books and an open laptop spread out; Adam stands up rubbing his stomach with one hand and points out of the window at a colourful food truck with the other; Nika happily closes her laptop and grabs her bag. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: library table by a big window with books and a laptop, a colourful food truck outside the window, Adam rubbing his stomach and pointing at the food truck, Nika closing her laptop and grabbing her bag, happy. The detail that makes it stick: the food truck in the window and the hand on the hungry stomach. Two people talk: the first person says \"Shall we grab lunch?\" and the second person answers \"Yes, I'm starving!\". Show the answer through action and objects, never as words: Nika closes her laptop and grabs her bag. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape",
+  "size": [
+   720,
+   480
+  ]
  },
  {
   "conceptId": "pat_en_conditionals_1",
@@ -175841,16 +176383,30 @@
   "en": "I called my friend last night.",
   "character": "leila",
   "file": "pat_en_prepositions_5.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeiK3B5AY",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "night window with moon, Nika laughing on phone; phone barely visible"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7300,
   "situation": "Setting: in a cozy family living room, at night. Leila is talking. Tony is listening. Leila is the one saying \"I called my friend last night.\" to Tony.",
   "cast": [
-   "leila",
-   "tony"
+   "nika"
   ],
   "genericSituation": true,
-  "prompt": "Card illustration for the sentence \"I called my friend last night.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I called my friend last night.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_prepositions_6",
@@ -176204,16 +176760,31 @@
   "en": "Sorry, I didn’t catch that.",
   "character": "adam",
   "file": "pat_en_polite_2.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeioJKCpA",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Yusuf cups ear, tram rushes past, Omid points at sun"
+  },
   "order": 7316,
   "situation": "Setting: in a cozy family living room. Adam looks sad. Tony is listening. Adam is the one saying \"Sorry, I didn’t catch that.\" to Tony.",
   "cast": [
-   "adam",
-   "tony"
+   "omid",
+   "yusuf"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Sorry, I didn’t catch that.\". Setting: in a cozy family living room. Adam looks sad. Tony is listening. Adam is the one saying \"Sorry, I didn’t catch that.\" to Tony. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the phrase \"Sorry, I didn’t catch that.\". What a learner must understand from the picture alone: two old men chat at a tram stop, but a tram rattles past so loudly that one cups his ear because he did not hear. The moment: At a busy tram stop on a sunny day: a long tram rushes past right behind them, blowing their scarves; Omid says something with a big smile and points up at the sunny sky; Yusuf leans toward him, cupping one hand behind his ear with a puzzled frown. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: tram stop on a sunny day, a long tram rushing past behind them, blowing their scarves, Omid smiling and pointing at the sunny sky, Yusuf leaning in, hand cupped behind his ear, puzzled. The detail that makes it stick: the hand cupped behind the ear while the tram rushes past. Two people talk: the first person says \"Sorry, I didn’t catch that.\" and the second person answers \"I said, lovely weather today!\". Show the answer through action and objects, never as words: Omid leans in closer and points up at the sunny sky. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape",
+  "size": [
+   720,
+   480
+  ]
  },
  {
   "conceptId": "pat_en_polite_3",
@@ -176547,16 +177118,31 @@
   "en": "Don’t worry, you’ve got this.",
   "character": "leila",
   "file": "pat_en_idioms_8.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeigeJ92E",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "fist bump by classroom door; small spark marks"
+  },
   "order": 7331,
   "situation": "Setting: in a green park. Leila is smiling and is gently putting a hand on Rona's shoulder. Rona looks worried and concerned and is holding a ball. Leila is the one saying \"Don’t worry, you’ve got this.\" to Rona.",
   "cast": [
-   "leila",
-   "rona"
+   "sam",
+   "ryan"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Don’t worry, you’ve got this.\". Setting: in a green park. Leila is smiling and is gently putting a hand on Rona's shoulder. Rona looks worried and concerned and is holding a ball. Leila is the one saying \"Don’t worry, you’ve got this.\" to Rona. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Illustration for a language-learning card for the phrase \"Don’t worry, you’ve got this.\". What a learner must understand from the picture alone: a nervous teenager is about to give a class presentation, and his uncle gives him a fist bump to cheer him on. The moment: In a school corridor outside an open classroom door: Ryan, 14, holds a few small blank cards and bites his lip nervously, glancing at the classroom; his uncle Sam bends a little and gives him a fist bump with a big encouraging grin. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: school corridor with an open classroom door, Ryan holding small blank cards, biting his lip nervously, Sam giving Ryan a fist bump with an encouraging grin. The detail that makes it stick: the fist bump in front of the open classroom door. Two people talk: the first person says \"Don’t worry, you’ve got this.\" and the second person answers \"Thanks, Uncle Sam!\". Show the answer through action and objects, never as words: Ryan returns the fist bump and stands up straighter. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape",
+  "size": [
+   720,
+   480
+  ]
  },
  {
   "conceptId": "pat_en_idioms_9",
@@ -176818,16 +177404,31 @@
   "en": "I caught a cold.",
   "character": "zara",
   "file": "pat_en_collocations_10.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHefWWjGTc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Sam in a blanket with red nose and tissues, Leila brings hot tea"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7343,
   "situation": "Setting: in a cozy family living room. Zara looks unwell and pale and is coughing into a fist. Leila looks worried and concerned. Zara is the one saying \"I caught a cold.\" to Leila.",
   "cast": [
-   "zara",
+   "sam",
    "leila"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I caught a cold.\". Setting: in a cozy family living room. Zara looks unwell and pale and is coughing into a fist. Leila looks worried and concerned. Zara is the one saying \"I caught a cold.\" to Leila. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I caught a cold.\": a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_quantity_1",
@@ -176886,16 +177487,31 @@
   "en": "She’s lonely; she has few friends.",
   "character": "leila",
   "file": "pat_en_quantity_3.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehfjZ0jI",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Rosa alone on a long bench with pigeons, groups chat behind, Leila arrives with two teas"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7346,
   "situation": "Setting: in a cozy family living room. Leila looks sad. Timo looks sad. Leila is the one saying \"She’s lonely; she has few friends.\" to Timo.",
   "cast": [
-   "leila",
-   "timo"
+   "rosa",
+   "leila"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"She’s lonely; she has few friends.\". Setting: in a cozy family living room. Leila looks sad. Timo looks sad. Leila is the one saying \"She’s lonely; she has few friends.\" to Timo. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"She’s lonely; she has few friends.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_quantity_4",
@@ -176954,16 +177570,31 @@
   "en": "I’m trying to eat less meat.",
   "character": "zara",
   "file": "pat_en_quantity_6.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHefTannjA",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Zara waves away the sausage holding a vegetable skewer at the barbecue; Omid drawn with glasses"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7349,
   "situation": "Setting: in a cozy family living room. Zara is smiling and is eating. Adam is listening. Zara is the one saying \"I’m trying to eat less meat.\" to Adam. A table and a meat clearly visible.",
   "cast": [
-   "zara",
-   "adam"
+   "omid",
+   "zara"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I’m trying to eat less meat.\". Setting: in a cozy family living room. Zara is smiling and is eating. Adam is listening. Zara is the one saying \"I’m trying to eat less meat.\" to Adam. A table and a meat clearly visible. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I’m trying to eat less meat.\": a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_quantity_7",
@@ -177066,16 +177697,31 @@
   "en": "Could you lend me your pen?",
   "character": "nika",
   "file": "pat_en_word_pairs_2.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegzIeEgU",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 9,
+   "note": "Nika frowns at her pen in a lecture hall, Adam offers a pen from his pencil case"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7354,
   "situation": "Setting: in a classroom. Nika is smiling and is pointing towards Ryan. Ryan is holding a pen. Nika is the one saying \"Could you lend me your pen?\" to Ryan.",
   "cast": [
    "nika",
-   "ryan"
+   "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Could you lend me your pen?\". Setting: in a classroom. Nika is smiling and is pointing towards Ryan. Ryan is holding a pen. Nika is the one saying \"Could you lend me your pen?\" to Ryan. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Could you lend me your pen?\": a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_word_pairs_3",
@@ -177099,6 +177745,10 @@
    "total": 8,
    "note": "Sam out of breath at the bus stop, bus far down the road, Leila with her bike; small sweat marks"
   },
+  "size": [
+   720,
+   480
+  ],
   "order": 7355,
   "situation": "Setting: on a city street. Adam looks sad and is running. A bus clearly visible.",
   "cast": [
@@ -177106,13 +177756,9 @@
    "leila"
   ],
   "genericSituation": false,
-  "prompt": "Illustration for a language-learning card for the phrase \"I missed the bus.\". What a learner must understand from the picture alone: a man runs to the bus stop just as the bus drives away, and his colleague at the stop offers him a lift on her bike. The moment: At a city bus stop on a street with trees: Sam, out of breath with his briefcase, has just run up to the stop and watches the back of a blue city bus driving away down the street; Leila waits at the stop next to her bicycle and pats its back carrier seat with her hand, a teasing smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: city bus stop, Sam out of breath with his briefcase, the back of a blue bus driving away, Leila next to her bicycle patting the carrier seat. The detail that makes it stick: the back of the bus driving away a few steps too early. Two people talk: the first person says \"I missed the bus.\" and the second person answers \"Hop on, I'll give you a ride.\". Show the answer through action and objects, never as words: Leila pats the back carrier seat of her bicycle. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Card illustration for the sentence \"I missed the bus.\": a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_word_pairs_4",
@@ -177125,16 +177771,31 @@
   "en": "Remind me to call her.",
   "character": "rosa",
   "file": "pat_en_word_pairs_4.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeherAC-M",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Leila ties a red string bow on Sam's finger as he rushes out with coffee and briefcase"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7356,
   "situation": "Setting: in a cozy family living room. Rosa is holding a phone, talking on a phone. Nika is listening. Rosa is the one saying \"Remind me to call her.\" to Nika.",
   "cast": [
-   "rosa",
-   "nika"
+   "sam",
+   "leila"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Remind me to call her.\". Setting: in a cozy family living room. Rosa is holding a phone, talking on a phone. Nika is listening. Rosa is the one saying \"Remind me to call her.\" to Nika. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Remind me to call her.\": a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_word_pairs_5",
@@ -177215,16 +177876,31 @@
   "en": "It was fun, and she’s really funny.",
   "character": "omid",
   "file": "pat_en_word_pairs_8.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehGXLFF8",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Leila laughing with a balloon and cake slice, Sam still in a party hat, night street"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7360,
   "situation": "Setting: in a cozy family living room. Omid is laughing. Adam is laughing. Omid is the one saying \"It was fun, and she’s really funny.\" to Adam.",
   "cast": [
-   "omid",
-   "adam"
+   "leila",
+   "sam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"It was fun, and she’s really funny.\". Setting: in a cozy family living room. Omid is laughing. Adam is laughing. Omid is the one saying \"It was fun, and she’s really funny.\" to Adam. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"It was fun, and she’s really funny.\": a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_word_pairs_9",
@@ -177237,16 +177913,31 @@
   "en": "I avoid driving at night.",
   "character": "tony",
   "file": "pat_en_word_pairs_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHegzh-5P4",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "at dusk Yusuf rubs his eye and hands Sam the car keys by the car"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7361,
   "situation": "Setting: on a city street, at night. Tony is smiling. Sara is listening. Tony is the one saying \"I avoid driving at night.\" to Sara.",
   "cast": [
-   "tony",
-   "sara"
+   "yusuf",
+   "sam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I avoid driving at night.\". Setting: on a city street, at night. Tony is smiling. Sara is listening. Tony is the one saying \"I avoid driving at night.\" to Sara. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I avoid driving at night.\": a 35-year-old Brazilian man with a full beard and headphones around his neck, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_errands_1",
@@ -177280,16 +177971,31 @@
   "en": "I was charged twice.",
   "character": "sam",
   "file": "pat_en_errands_2.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehhliQHo",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 8,
+   "note": "two receipts and open till read well; roles of Sam and Adam swapped, receipts small"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7363,
   "situation": "Setting: at a bank counter. Sam looks annoyed and angry and is holding a receipt. Nora looks worried and concerned. Sam is the one saying \"I was charged twice.\" to Nora.",
   "cast": [
    "sam",
-   "nora"
+   "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I was charged twice.\". Setting: at a bank counter. Sam looks annoyed and angry and is holding a receipt. Nora looks worried and concerned. Sam is the one saying \"I was charged twice.\" to Nora. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I was charged twice.\": a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_errands_3",
@@ -177302,16 +178008,42 @@
   "en": "I’d like to return these shoes.",
   "character": "marta",
   "file": "pat_en_errands_3.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehYmFTok",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 1,
+   "correctness": 2,
+   "total": 8,
+   "note": "Leila hands back a shoe at the shop counter, Adam with the box; too-small fit not shown"
+  },
+  "redoMediaId": "MAHehYmFTok",
+  "redoReview": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 8,
+   "note": "remake: no bare feet, Leila holds up the new shoe by its box, Adam reaches; small dark mark on her lip"
+  },
+  "redoDone": true,
+  "size": [
+   720,
+   480
+  ],
   "order": 7364,
   "situation": "Setting: in a small grocery shop. Marta is talking. Sam is listening. Marta is the one saying \"I’d like to return these shoes.\" to Sam. A table and a shoe clearly visible.",
   "cast": [
-   "marta",
-   "sam"
+   "leila",
+   "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"I’d like to return these shoes.\". Setting: in a small grocery shop. Marta is talking. Sam is listening. Marta is the one saying \"I’d like to return these shoes.\" to Sam. A table and a shoe clearly visible. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"I’d like to return these shoes.\": a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_errands_4",
@@ -177368,15 +178100,31 @@
   "en": "The washing machine isn’t working.",
   "character": "leila",
   "file": "pat_en_errands_6.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHefdz67Gk",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "washing machine full of soapy water with a puddle, Leila frustrated, Sam with toolbox"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7367,
   "situation": "Setting: in a home kitchen. Leila looks worried and concerned and is holding a phone, talking on a phone. A washing machine clearly visible.",
   "cast": [
-   "leila"
+   "leila",
+   "sam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"The washing machine isn’t working.\". Setting: in a home kitchen. Leila looks worried and concerned and is holding a phone, talking on a phone. A washing machine clearly visible. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"The washing machine isn’t working.\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_errands_7",
@@ -177411,15 +178159,31 @@
   "en": "Is there a form I need to fill out?",
   "character": "ryan",
   "file": "pat_en_errands_8.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehK2L2ls",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Rosa unsure at the town hall counter, Adam slides a form and pen; form lines look a bit like writing"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7369,
   "situation": "Setting: in a doctor's examination room. Ryan is smiling and is holding a pen, writing. A doctor looks thoughtful and unsure. Ryan is the one saying \"Is there a form I need to fill out?\" to a doctor.",
   "cast": [
-   "ryan"
+   "rosa",
+   "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Is there a form I need to fill out?\". Setting: in a doctor's examination room. Ryan is smiling and is holding a pen, writing. A doctor looks thoughtful and unsure. Ryan is the one saying \"Is there a form I need to fill out?\" to a doctor. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Is there a form I need to fill out?\": a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_errands_9",
@@ -177432,16 +178196,32 @@
   "en": "My son is allergic to eggs.",
   "character": "adam",
   "file": "pat_en_errands_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeg6dZo-k",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Leila stops the plate with the fried egg, Timo leans back, Adam the waiter; small marks"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7370,
   "situation": "Setting: in a doctor's examination room. Adam looks unwell and pale and is coughing into a fist. Timo looks worried and concerned. Adam is the one saying \"My son is allergic to eggs.\" to Timo. A table and an egg clearly visible.",
   "cast": [
-   "adam",
-   "timo"
+   "leila",
+   "timo",
+   "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"My son is allergic to eggs.\". Setting: in a doctor's examination room. Adam looks unwell and pale and is coughing into a fist. Timo looks worried and concerned. Adam is the one saying \"My son is allergic to eggs.\" to Timo. A table and an egg clearly visible. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"My son is allergic to eggs.\": a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_workplace_1",
@@ -177500,16 +178280,31 @@
   "en": "Does Thursday work for you?",
   "character": "nora",
   "file": "pat_en_workplace_3.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeiMhIwNU",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Sam points at blank calendar square, Adam sticks yellow note, thumbs up"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7373,
   "situation": "Setting: in an office. Nora is smiling. Sam looks thoughtful and unsure. Nora is the one saying \"Does Thursday work for you?\" to Sam.",
   "cast": [
-   "nora",
-   "sam"
+   "sam",
+   "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Does Thursday work for you?\". Setting: in an office. Nora is smiling. Sam looks thoughtful and unsure. Nora is the one saying \"Does Thursday work for you?\" to Sam. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Does Thursday work for you?\": a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_workplace_4",
@@ -177591,16 +178386,31 @@
   "en": "Why did you leave your last job?",
   "character": "sofia",
   "file": "pat_en_workplace_7.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHehMhknYU",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Omid in a suit with a folder listens, Adam explains with open hands; Adam in hoodie"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7377,
   "situation": "Setting: in an office. Sofia is smiling. Luca looks thoughtful and unsure. Sofia is the one saying \"Why did you leave your last job?\" to Luca.",
   "cast": [
-   "sofia",
-   "luca"
+   "omid",
+   "adam"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"Why did you leave your last job?\". Setting: in an office. Sofia is smiling. Luca looks thoughtful and unsure. Sofia is the one saying \"Why did you leave your last job?\" to Luca. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"Why did you leave your last job?\": a 26-year-old Ukrainian woman architect with wavy brown hair, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_workplace_8",
@@ -177681,16 +178491,32 @@
   "en": "She is always late.",
   "character": "sam",
   "file": "pat_en_adverbs_2.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeg3wGhFE",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Sam with tickets and crossed arms at the cinema, Leila points at Zara running late; Zara looks young"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7381,
   "situation": "Setting: in a cozy family living room. Sam is smiling and is running. Yusuf is listening. Sam is the one saying \"She is always late.\" to Yusuf.",
   "cast": [
    "sam",
-   "yusuf"
+   "leila",
+   "zara"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"She is always late.\". Setting: in a cozy family living room. Sam is smiling and is running. Yusuf is listening. Sam is the one saying \"She is always late.\" to Yusuf. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"She is always late.\": a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_adverbs_3",
@@ -177772,15 +178598,31 @@
   "en": "It’s too expensive to buy.",
   "character": "rosa",
   "file": "pat_en_adverbs_6.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "done",
+  "canvaMediaId": "MAHeh218xMQ",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 9,
+   "note": "giant TV, shocked Yusuf, Rosa points to small TV; price tag not clear"
+  },
+  "size": [
+   720,
+   480
+  ],
   "order": 7385,
   "situation": "Setting: in a small grocery shop. Rosa is smiling. A cashier is listening. Rosa is the one saying \"It’s too expensive to buy.\" to a cashier.",
   "cast": [
+   "yusuf",
    "rosa"
   ],
   "genericSituation": false,
-  "prompt": "Card illustration for the phrase \"It’s too expensive to buy.\". Setting: in a small grocery shop. Rosa is smiling. A cashier is listening. Rosa is the one saying \"It’s too expensive to buy.\" to a cashier. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles."
+  "prompt": "Card illustration for the sentence \"It’s too expensive to buy.\": a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "conceptId": "pat_en_adverbs_7",
