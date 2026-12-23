@@ -39314,5 +39314,189 @@
    "ja": "なるほど。アシスタントから始められますか？",
    "ko": "알겠습니다. 보조로 시작해도 될까요?"
   }
+ },
+ "pat_en_adverbs_6": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in an electronics shop an old man turns the price tag of a giant TV and is shocked, so his wife points to a small TV instead",
+  "moment": "In an electronics shop: Yusuf stands in front of an enormous wall-sized television and turns over its small blank dangling price tag, his eyes wide and his other hand on his cheek in shock; Rosa beside him pats his arm and points to a much smaller television on a low shelf",
+  "show": [
+   "electronics shop",
+   "an enormous wall-sized television",
+   "Yusuf turning its small blank price tag, shocked",
+   "Rosa patting his arm and pointing to a small television on a low shelf"
+  ],
+  "hook": "the tiny price tag on the giant television",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Then let's look at a smaller one.",
+  "reply_show": "Rosa points to the small television on the low shelf",
+  "reply_tr": {
+   "nl": "Laten we dan naar een kleinere kijken.",
+   "de": "Dann schauen wir uns einen kleineren an.",
+   "fr": "Alors regardons-en une plus petite.",
+   "es": "Entonces miremos uno más pequeño.",
+   "it": "Allora guardiamone uno più piccolo.",
+   "pt": "Então vamos ver uma mais pequena.",
+   "tr": "O zaman daha küçüğüne bakalım.",
+   "pl": "To popatrzmy na mniejszy.",
+   "uk": "Тоді подивімося менший.",
+   "ar": "إذن لننظر إلى واحد أصغر.",
+   "fa": "پس بیا یه کوچیک‌ترش رو ببینیم.",
+   "hi": "तो चलो कोई छोटा देखते हैं।",
+   "zh": "那我们看个小一点的吧。",
+   "ja": "じゃあ、もっと小さいのを見ましょう。",
+   "ko": "그럼 더 작은 걸 봐요."
+  }
+ },
+ "pat_en_have_been_9": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at the end of a restaurant dinner a man takes out his wallet, but the waiter tells him the bill has already been paid, and his brother-in-law grins",
+  "moment": "At a restaurant table after dinner with empty plates: Sam holds out his open wallet toward the waiter Adam in a black apron; Adam gently raises his palm to refuse and nods toward Omid across the table; Omid grins proudly and slips his own wallet back into his pocket",
+  "show": [
+   "restaurant table with empty plates",
+   "Sam holding out his open wallet",
+   "Adam the waiter in a black apron raising his palm and nodding toward Omid",
+   "Omid grinning, putting his wallet back in his pocket"
+  ],
+  "hook": "Omid slipping his wallet away with a proud grin while Sam still holds his out",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam",
+   "omid"
+  ],
+  "reply": "Really? Omid, thank you!",
+  "reply_show": "Sam turns to Omid, surprised, with his hand on his chest",
+  "reply_tr": {
+   "nl": "Echt? Omid, dank je!",
+   "de": "Wirklich? Omid, danke!",
+   "fr": "Vraiment ? Omid, merci !",
+   "es": "¿En serio? ¡Omid, gracias!",
+   "it": "Davvero? Omid, grazie!",
+   "pt": "A sério? Omid, obrigado!",
+   "tr": "Gerçekten mi? Omid, teşekkürler!",
+   "pl": "Naprawdę? Omid, dziękuję!",
+   "uk": "Справді? Оміде, дякую!",
+   "ar": "حقاً؟ شكراً يا أوميد!",
+   "fa": "جدی؟ امید، مرسی!",
+   "hi": "सच में? ओमिद, शुक्रिया!",
+   "zh": "真的吗？奥米德，谢谢你！",
+   "ja": "本当？オミード、ありがとう！",
+   "ko": "정말요? 오미드, 고마워요!"
+  }
+ },
+ "pat_en_stand_up_4": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office a woman tries to hand her big dog's leash to a busy colleague, and he refuses because walking her dog is not part of his job",
+  "moment": "In an open office: Leila holds out the leash of a big shaggy happy dog toward Sam, who sits at his desk with a laptop; Sam leans back in his chair and raises both palms to refuse, eyebrows up; the dog wags its tail and looks up at Sam hopefully",
+  "show": [
+   "open office desk with a laptop",
+   "Leila holding out a dog leash",
+   "a big shaggy happy dog",
+   "Sam leaning back with both palms raised, refusing"
+  ],
+  "hook": "the dog leash held out to a man at his work desk",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "You're right, I'll ask someone else.",
+  "reply_show": "Leila pulls the leash back with an embarrassed smile",
+  "reply_tr": {
+   "nl": "Je hebt gelijk, ik vraag het iemand anders.",
+   "de": "Du hast recht, ich frage jemand anderen.",
+   "fr": "Tu as raison, je vais demander à quelqu'un d'autre.",
+   "es": "Tienes razón, se lo pediré a otra persona.",
+   "it": "Hai ragione, chiederò a qualcun altro.",
+   "pt": "Tens razão, vou pedir a outra pessoa.",
+   "tr": "Haklısın, başka birine sorarım.",
+   "pl": "Masz rację, poproszę kogoś innego.",
+   "uk": "Ти маєш рацію, попрошу когось іншого.",
+   "ar": "معك حق، سأطلب من شخص آخر.",
+   "fa": "حق با توئه، از یکی دیگه می‌خوام.",
+   "hi": "तुम सही हो, मैं किसी और से कहूँगी।",
+   "zh": "你说得对，我去找别人。",
+   "ja": "そうですね、ほかの人に頼みます。",
+   "ko": "맞아요, 다른 사람한테 부탁할게요."
+  }
+ },
+ "pat_en_compound_adj_2": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at the airport gate a mother tells her little daughter the flight will be very long, and the girl gets ready with a neck pillow and a thick book",
+  "moment": "At an airport gate with a big window and a plane outside: Leila crouches in front of Mia and spreads her arms very wide to show how long the trip is; Mia hugs a neck pillow and a very thick book to her chest and nods seriously",
+  "show": [
+   "airport gate with a big window and a plane outside",
+   "Leila crouching, arms spread very wide",
+   "Mia hugging a neck pillow and a very thick book, nodding"
+  ],
+  "hook": "Leila's arms spread wide and Mia's very thick book",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "mia"
+  ],
+  "reply": "Then I'll bring my book and my pillow.",
+  "reply_show": "Mia hugs her neck pillow and thick book and nods",
+  "reply_tr": {
+   "nl": "Dan neem ik mijn boek en mijn kussen mee.",
+   "de": "Dann nehme ich mein Buch und mein Kissen mit.",
+   "fr": "Alors j'emporte mon livre et mon coussin.",
+   "es": "Entonces llevo mi libro y mi almohada.",
+   "it": "Allora porto il mio libro e il mio cuscino.",
+   "pt": "Então levo o meu livro e a minha almofada.",
+   "tr": "O zaman kitabımı ve yastığımı alırım.",
+   "pl": "To wezmę książkę i poduszkę.",
+   "uk": "Тоді я візьму книжку й подушку.",
+   "ar": "إذن سآخذ كتابي ووسادتي.",
+   "fa": "پس کتاب و بالشم رو میارم.",
+   "hi": "तो मैं अपनी किताब और तकिया ले चलूँगी।",
+   "zh": "那我带上我的书和枕头。",
+   "ja": "じゃあ、本とまくらを持っていくね。",
+   "ko": "그럼 책이랑 베개 가져갈게요."
+  }
  }
 }
