@@ -39498,5 +39498,167 @@
    "ja": "じゃあ、本とまくらを持っていくね。",
    "ko": "그럼 책이랑 베개 가져갈게요."
   }
+ },
+ "pat_en_prepositions_5": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "late at night a young woman lies on her bed in pyjamas, laughing on the phone with her friend",
+  "moment": "In a cosy bedroom at night: a dark window with a crescent moon and stars; a small bedside lamp glows warm; Nika in pyjamas lies on her bed on her stomach, legs up behind her, holding a phone to her ear and laughing out loud",
+  "show": [
+   "dark window with a crescent moon and stars",
+   "warm bedside lamp",
+   "Nika in pyjamas on her bed, laughing, phone at her ear"
+  ],
+  "hook": "the moon in the dark window while she laughs on the phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "pat_en_compound_adj_4": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a grandfather sits in his armchair with big headphones, eyes closed and completely relaxed, and his wife asks to listen too",
+  "moment": "In a sunny living room: Yusuf sinks deep into a soft armchair with his feet on a footstool, big headphones over his ears, eyes closed and a peaceful smile; a cat sleeps on his lap; Rosa leans over the back of the armchair and holds out her hand for the headphones, curious",
+  "show": [
+   "sunny living room",
+   "Yusuf in a soft armchair, feet up, big headphones, eyes closed, peaceful",
+   "a cat asleep on his lap",
+   "Rosa leaning over the chair, holding out her hand for the headphones"
+  ],
+  "hook": "the big headphones and Yusuf's peaceful closed eyes",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Can I listen too?",
+  "reply_show": "Rosa holds out her hand for the headphones",
+  "reply_tr": {
+   "nl": "Mag ik ook luisteren?",
+   "de": "Darf ich auch zuhören?",
+   "fr": "Je peux écouter aussi ?",
+   "es": "¿Puedo escuchar yo también?",
+   "it": "Posso ascoltare anch'io?",
+   "pt": "Posso ouvir também?",
+   "tr": "Ben de dinleyebilir miyim?",
+   "pl": "Mogę też posłuchać?",
+   "uk": "Можна мені теж послухати?",
+   "ar": "هل يمكنني أن أستمع أيضاً؟",
+   "fa": "منم می‌تونم گوش بدم؟",
+   "hi": "क्या मैं भी सुन सकती हूँ?",
+   "zh": "我也能听听吗？",
+   "ja": "私も聴いていい？",
+   "ko": "나도 들어 봐도 돼요?"
+  }
+ },
+ "pat_en_connectors_5": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a couple views a bright flat they love, but the woman winces at the price sheet in her hand",
+  "moment": "In a bright empty flat with a big window over the city and a small balcony with plants: Zara, a grown-up woman as tall as Omid, stands in the middle smiling at the sunny window, but holds a small blank paper sheet in one hand and winces at it; Omid beside her rubs his chin and nods thoughtfully",
+  "show": [
+   "bright empty flat with a big window over the city",
+   "small balcony with plants",
+   "Zara, grown-up woman as tall as Omid, wincing at a small blank paper in her hand",
+   "Omid rubbing his chin, nodding"
+  ],
+  "hook": "the lovely sunny flat and the wince at the little paper",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Me too. Let's ask for a lower price.",
+  "reply_show": "Omid rubs his chin and nods thoughtfully",
+  "reply_tr": {
+   "nl": "Ik ook. Laten we om een lagere prijs vragen.",
+   "de": "Ich auch. Fragen wir nach einem niedrigeren Preis.",
+   "fr": "Moi aussi. Demandons un prix plus bas.",
+   "es": "Yo también. Pidamos un precio más bajo.",
+   "it": "Anche a me. Chiediamo un prezzo più basso.",
+   "pt": "Eu também. Vamos pedir um preço mais baixo.",
+   "tr": "Ben de. Daha düşük bir fiyat isteyelim.",
+   "pl": "Ja też. Poprośmy o niższą cenę.",
+   "uk": "Мені теж. Попросімо нижчу ціну.",
+   "ar": "وأنا أيضاً. لنطلب سعراً أقل.",
+   "fa": "منم همین‌طور. بیا قیمت پایین‌تری بخوایم.",
+   "hi": "मुझे भी। चलो कम कीमत माँगते हैं।",
+   "zh": "我也是。我们去问问能不能便宜点。",
+   "ja": "僕もだよ。値下げを頼んでみよう。",
+   "ko": "나도 그래. 가격을 좀 깎아 달라고 하자."
+  }
+ },
+ "pat_en_workplace_3": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "two colleagues plan a meeting at a wall calendar; one points at a day and the other agrees and sticks a note on it",
+  "moment": "In an office beside a large wall calendar made of plain empty squares: Sam points at one square in the middle of the week and looks at Adam with raised eyebrows, asking; Adam gives a thumbs up and presses a bright yellow sticky note onto that same square",
+  "show": [
+   "office wall with a large calendar of plain empty squares",
+   "Sam pointing at one square, asking",
+   "Adam giving a thumbs up and pressing a yellow sticky note onto that square"
+  ],
+  "hook": "the yellow sticky note landing on the square Sam points at",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Yes, Thursday is fine.",
+  "reply_show": "Adam gives a thumbs up and sticks a yellow note on the square",
+  "reply_tr": {
+   "nl": "Ja, donderdag is goed.",
+   "de": "Ja, Donnerstag passt.",
+   "fr": "Oui, jeudi me va.",
+   "es": "Sí, el jueves me va bien.",
+   "it": "Sì, giovedì va bene.",
+   "pt": "Sim, quinta-feira está bem.",
+   "tr": "Evet, perşembe olur.",
+   "pl": "Tak, czwartek pasuje.",
+   "uk": "Так, четвер підходить.",
+   "ar": "نعم، الخميس مناسب.",
+   "fa": "آره، پنج‌شنبه خوبه.",
+   "hi": "हाँ, गुरुवार ठीक है।",
+   "zh": "可以，星期四没问题。",
+   "ja": "はい、木曜日で大丈夫です。",
+   "ko": "네, 목요일 괜찮아요."
+  }
  }
 }
