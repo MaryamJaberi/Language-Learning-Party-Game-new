@@ -40940,5 +40940,195 @@
    "ja": "もっといいのを探そう。",
    "ko": "더 좋은 걸 찾아보자."
   }
+ },
+ "c_i_hate_to_bother_you_but_the_music_is_quite_loud": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "late at night a tired neighbour in a bathrobe knocks on the door of a noisy party, and the young host apologises and turns the speaker down",
+  "moment": "At an apartment door at night: Leila in a bathrobe and slippers, with tired eyes, stands in the hallway holding her hands over her ears; Adam opens the door with an apologetic grimace while behind him a big speaker and dancing party guests fill the bright room; his hand reaches back toward the speaker's volume knob",
+  "show": [
+   "apartment door at night",
+   "Leila in a bathrobe and slippers, hands over her ears, tired",
+   "Adam at the open door, apologetic, reaching back to the speaker knob",
+   "a big speaker and dancing party guests behind him"
+  ],
+  "hook": "the bathrobe at the door of the bright party",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Sorry! I'll turn it down.",
+  "reply_show": "Adam reaches back and turns the speaker's knob down",
+  "reply_tr": {
+   "nl": "Sorry! Ik zet hem zachter.",
+   "de": "Entschuldigung! Ich mache leiser.",
+   "fr": "Désolé ! Je baisse le son.",
+   "es": "¡Perdón! Lo bajo.",
+   "it": "Scusi! Abbasso subito.",
+   "pt": "Desculpe! Vou baixar.",
+   "tr": "Pardon! Sesini kısıyorum.",
+   "pl": "Przepraszam! Ściszę.",
+   "uk": "Вибачте! Зроблю тихіше.",
+   "ar": "آسف! سأخفض الصوت.",
+   "fa": "ببخشید! صداش رو کم می‌کنم.",
+   "hi": "माफ़ कीजिए! मैं आवाज़ कम कर देता हूँ।",
+   "zh": "对不起！我把声音调小。",
+   "ja": "すみません！音を小さくします。",
+   "ko": "죄송해요! 소리 줄일게요."
+  }
+ },
+ "c_ill_go_with_them_in_the_ambulance": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "an old man is carried into an ambulance on a stretcher, and his daughter holds his hand and climbs in with him",
+  "moment": "At the open back doors of a plain white ambulance with no writing on it: Yusuf lies on a stretcher being slid inside by a paramedic in a green uniform; Zara, a grown-up woman, holds Yusuf's hand and steps up into the ambulance after him with a worried, determined face; the paramedic nods to her",
+  "show": [
+   "open back doors of a plain white ambulance, no writing",
+   "Yusuf on a stretcher",
+   "a paramedic in a green uniform sliding the stretcher in, nodding",
+   "Zara holding Yusuf's hand, stepping into the ambulance, worried"
+  ],
+  "hook": "Zara's hand holding her father's as she climbs in",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "zara"
+  ]
+ },
+ "c_do_you_do_student_discounts": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "at a cinema ticket desk a student holds up her student card hopefully, and the cashier smiles and nods",
+  "moment": "At a cinema ticket desk with a big bowl of popcorn on the counter: Nika leans forward and holds up a small blank student card with her photo on it, smiling hopefully; Omid behind the desk looks at the card, smiles and gives a nod",
+  "show": [
+   "cinema ticket desk with a bowl of popcorn",
+   "Nika holding up a small blank student card with her photo, hopeful",
+   "Omid behind the desk, smiling and nodding at the card"
+  ],
+  "hook": "the student card held up at the ticket desk",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ],
+  "reply": "Yes, just show me your student card.",
+  "reply_show": "Omid smiles and nods at her student card",
+  "reply_tr": {
+   "nl": "Ja, laat me je studentenkaart maar zien.",
+   "de": "Ja, zeig mir einfach deinen Studentenausweis.",
+   "fr": "Oui, montre-moi ta carte d'étudiant.",
+   "es": "Sí, enséñame tu carné de estudiante.",
+   "it": "Sì, mostrami il tesserino universitario.",
+   "pt": "Sim, mostra-me o teu cartão de estudante.",
+   "tr": "Evet, öğrenci kartını göstermen yeterli.",
+   "pl": "Tak, pokaż tylko legitymację.",
+   "uk": "Так, просто покажи студентський квиток.",
+   "ar": "نعم، أريني بطاقة الطالب فقط.",
+   "fa": "آره، فقط کارت دانشجویی‌ات رو نشون بده.",
+   "hi": "हाँ, बस अपना स्टूडेंट कार्ड दिखाओ।",
+   "zh": "有的，出示一下学生证就行。",
+   "ja": "はい、学生証を見せてください。",
+   "ko": "네, 학생증만 보여 주세요."
+  }
+ },
+ "c_ill_sleep_better_tonight": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "after a locksmith fits a strong new lock on her front door, an old woman holds the shiny new keys and smiles with relief",
+  "moment": "At a front door: Adam the locksmith in a tool belt kneels and tightens the last screw of a big shiny new lock with a screwdriver; an old broken lock lies on the doormat; Rosa stands beside him holding a ring of shiny new keys to her chest, eyes closed, smiling with relief",
+  "show": [
+   "front door with a big shiny new lock",
+   "an old broken lock on the doormat",
+   "Adam the locksmith with a tool belt and screwdriver",
+   "Rosa holding shiny new keys to her chest, relieved"
+  ],
+  "hook": "the shiny new keys held to her chest",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "rosa"
+  ]
+ },
+ "c_same_time_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "two friends finish a morning jog in the park, out of breath and sweaty, and one asks to meet again tomorrow while the other gives a thumbs up",
+  "moment": "At the park gate in the early morning sun, with a jogging path behind them: Sam in running clothes leans on his knees, sweaty and out of breath, and looks up at Omid with raised eyebrows; Omid, also sweaty in a running shirt, wipes his forehead with a towel and gives a big thumbs up",
+  "show": [
+   "park gate with a jogging path, early morning sun",
+   "Sam in running clothes, hands on knees, out of breath, asking",
+   "Omid in a running shirt wiping his forehead with a towel, thumbs up"
+  ],
+  "hook": "the thumbs up after the sweaty run",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Yes, see you here!",
+  "reply_show": "Omid wipes his forehead and gives a big thumbs up",
+  "reply_tr": {
+   "nl": "Ja, tot hier!",
+   "de": "Ja, bis dann hier!",
+   "fr": "Oui, on se retrouve ici !",
+   "es": "¡Sí, nos vemos aquí!",
+   "it": "Sì, ci vediamo qui!",
+   "pt": "Sim, vemo-nos aqui!",
+   "tr": "Evet, burada görüşürüz!",
+   "pl": "Tak, do zobaczenia tutaj!",
+   "uk": "Так, побачимося тут!",
+   "ar": "نعم، أراك هنا!",
+   "fa": "آره، همین‌جا می‌بینمت!",
+   "hi": "हाँ, यहीं मिलते हैं!",
+   "zh": "好，这里见！",
+   "ja": "うん、ここで会おう！",
+   "ko": "좋아, 여기서 봐!"
+  }
  }
 }
