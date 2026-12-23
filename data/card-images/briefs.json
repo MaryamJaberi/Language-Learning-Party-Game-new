@@ -39961,5 +39961,235 @@
    "ja": "ありがとう、サムおじさん！",
    "ko": "고마워요, 샘 삼촌!"
   }
+ },
+ "pat_en_polite_9": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "on the stairs of their building an old woman meets her neighbour with her arm in a cast and puts her hand on her heart in sympathy",
+  "moment": "On the stairway of an apartment building: Leila stands on a step with her right arm in a white plaster cast and a blue sling, holding a light shopping bag in her other hand; Rosa coming down the stairs stops, puts her hand on her heart and tilts her head with a sad, caring face",
+  "show": [
+   "apartment stairway",
+   "Leila with her arm in a white cast and blue sling, holding a shopping bag",
+   "Rosa with her hand on her heart, caring and sad"
+  ],
+  "hook": "the white cast in the blue sling and Rosa's hand on her heart",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "rosa"
+  ],
+  "reply": "Thanks, it's getting better.",
+  "reply_show": "Leila smiles and lifts her cast a little",
+  "reply_tr": {
+   "nl": "Dank je, het wordt al beter.",
+   "de": "Danke, es wird schon besser.",
+   "fr": "Merci, ça va mieux.",
+   "es": "Gracias, ya está mejorando.",
+   "it": "Grazie, sta migliorando.",
+   "pt": "Obrigada, está a melhorar.",
+   "tr": "Teşekkürler, iyileşiyor.",
+   "pl": "Dzięki, jest już lepiej.",
+   "uk": "Дякую, вже краще.",
+   "ar": "شكراً، إنها تتحسن.",
+   "fa": "مرسی، داره بهتر می‌شه.",
+   "hi": "शुक्रिया, अब बेहतर हो रहा है।",
+   "zh": "谢谢，已经好多了。",
+   "ja": "ありがとう、だんだん良くなってるの。",
+   "ko": "고마워요, 점점 나아지고 있어요."
+  }
+ },
+ "pat_en_quantity_8": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a host offers his visiting brother-in-law coffee from a steaming pot, and the guest holds out his cup",
+  "moment": "In a cosy living room: Omid stands by the sofa holding a steaming coffee pot and tilts it toward Sam with raised eyebrows; Sam, sitting on the sofa, holds out an empty cup with both hands and a big smile; a small plate of cookies sits on the low table",
+  "show": [
+   "cosy living room",
+   "Omid holding a steaming coffee pot, offering",
+   "Sam on the sofa holding out an empty cup, smiling",
+   "a small plate of cookies on the low table"
+  ],
+  "hook": "the steaming coffee pot tilted toward the held-out empty cup",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ],
+  "reply": "Yes, please, with a little milk.",
+  "reply_show": "Sam holds out his empty cup with a big smile",
+  "reply_tr": {
+   "nl": "Ja, graag, met een beetje melk.",
+   "de": "Ja, gern, mit etwas Milch.",
+   "fr": "Oui, volontiers, avec un peu de lait.",
+   "es": "Sí, por favor, con un poco de leche.",
+   "it": "Sì, grazie, con un po' di latte.",
+   "pt": "Sim, por favor, com um pouco de leite.",
+   "tr": "Evet, lütfen, biraz sütlü.",
+   "pl": "Tak, poproszę, z odrobiną mleka.",
+   "uk": "Так, будь ласка, з трохи молока.",
+   "ar": "نعم، من فضلك، مع قليل من الحليب.",
+   "fa": "آره، لطفاً، با یه کم شیر.",
+   "hi": "हाँ, थोड़े दूध के साथ, प्लीज़।",
+   "zh": "好的，请加一点牛奶。",
+   "ja": "うん、お願い。ミルクを少し入れて。",
+   "ko": "네, 우유 조금 넣어서 주세요."
+  }
+ },
+ "pat_en_collocations_6": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a man rushes late into a meeting, out of breath, and behind him the window shows a long traffic jam on the road",
+  "moment": "In a meeting room with a big window: outside, a long line of cars stands bumper to bumper on the road below; Sam bursts in through the door, out of breath, sweaty, holding his car keys up with an apologetic face; Leila at the meeting table smiles kindly and points to an empty chair",
+  "show": [
+   "meeting room with a big window",
+   "a long traffic jam of cars bumper to bumper outside",
+   "Sam bursting in, out of breath, holding car keys, apologetic",
+   "Leila at the table smiling and pointing to an empty chair"
+  ],
+  "hook": "the long traffic jam in the window behind the out-of-breath latecomer",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "No problem, have a seat.",
+  "reply_show": "Leila smiles kindly and points to the empty chair",
+  "reply_tr": {
+   "nl": "Geen probleem, ga zitten.",
+   "de": "Kein Problem, setz dich.",
+   "fr": "Pas de souci, assieds-toi.",
+   "es": "No pasa nada, siéntate.",
+   "it": "Nessun problema, siediti.",
+   "pt": "Não há problema, senta-te.",
+   "tr": "Sorun değil, otur.",
+   "pl": "Nie ma sprawy, siadaj.",
+   "uk": "Нічого страшного, сідай.",
+   "ar": "لا مشكلة، تفضل بالجلوس.",
+   "fa": "اشکالی نداره، بشین.",
+   "hi": "कोई बात नहीं, बैठिए।",
+   "zh": "没关系，请坐。",
+   "ja": "大丈夫、座って。",
+   "ko": "괜찮아요, 앉으세요."
+  }
+ },
+ "pat_en_articles_5": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "early in the morning a cafe owner is still setting up when her husband points to a long queue of people waiting outside in the rain",
+  "moment": "Inside a small cafe before opening, chairs still upside down on some tables: Omid stands at the big front window and points out at a long queue of people with umbrellas waiting in the rain; Zara behind the counter looks up in surprise, then hurries toward the door holding a key",
+  "show": [
+   "small cafe before opening, chairs upside down on tables",
+   "big front window",
+   "a long queue of people with umbrellas outside in the rain",
+   "Omid pointing at the queue",
+   "Zara hurrying to the door with a key, surprised"
+  ],
+  "hook": "the long queue of umbrellas outside the closed cafe window",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Then let's open the door!",
+  "reply_show": "Zara hurries to the door with the key",
+  "reply_tr": {
+   "nl": "Laten we dan de deur openen!",
+   "de": "Dann machen wir die Tür auf!",
+   "fr": "Alors ouvrons la porte !",
+   "es": "¡Entonces abramos la puerta!",
+   "it": "Allora apriamo la porta!",
+   "pt": "Então vamos abrir a porta!",
+   "tr": "O zaman kapıyı açalım!",
+   "pl": "To otwórzmy drzwi!",
+   "uk": "Тоді відчиняймо двері!",
+   "ar": "إذن لنفتح الباب!",
+   "fa": "پس بیا در رو باز کنیم!",
+   "hi": "तो चलो दरवाज़ा खोलते हैं!",
+   "zh": "那我们开门吧！",
+   "ja": "じゃあ、ドアを開けよう！",
+   "ko": "그럼 문 열어요!"
+  }
+ },
+ "pat_en_collocations_1": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a waiter brings a student a whole fish, but she ordered pizza; he realises his mistake and she laughs it off",
+  "moment": "At a restaurant table: Adam the waiter in a black apron holds a plate with a whole grilled fish and freezes, eyes wide, as he notices the pizza on the next table's plate; Nika at the table points at the pizza and laughs, waving her hand kindly",
+  "show": [
+   "restaurant table",
+   "Adam the waiter holding a plate with a whole grilled fish, eyes wide",
+   "a pizza on the next table",
+   "Nika pointing at the pizza, laughing and waving kindly"
+  ],
+  "hook": "the whole fish arriving for the girl who points at a pizza",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "No problem, it happens!",
+  "reply_show": "Nika laughs and waves her hand kindly",
+  "reply_tr": {
+   "nl": "Geen probleem, dat gebeurt!",
+   "de": "Kein Problem, das passiert!",
+   "fr": "Pas de souci, ça arrive !",
+   "es": "¡No pasa nada, puede pasar!",
+   "it": "Nessun problema, capita!",
+   "pt": "Não faz mal, acontece!",
+   "tr": "Sorun değil, olur böyle şeyler!",
+   "pl": "Nic się nie stało, zdarza się!",
+   "uk": "Нічого страшного, буває!",
+   "ar": "لا مشكلة، هذا يحدث!",
+   "fa": "اشکالی نداره، پیش میاد!",
+   "hi": "कोई बात नहीं, ऐसा होता है!",
+   "zh": "没关系，这种事难免！",
+   "ja": "大丈夫、よくあることですよ！",
+   "ko": "괜찮아요, 그럴 수 있죠!"
+  }
  }
 }
