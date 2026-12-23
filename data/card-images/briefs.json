@@ -39457,14 +39457,15 @@
  "pat_en_compound_adj_2": {
   "kind": "scene",
   "cat": "CAT_TRANSPORT",
-  "idea": "at the airport gate a mother tells her little daughter the flight will be very long, and the girl gets ready with a neck pillow and a thick book",
-  "moment": "At an airport gate with a big window and a plane outside: Leila crouches in front of Mia and spreads her arms very wide to show how long the trip is; Mia hugs a neck pillow and a very thick book to her chest and nods seriously",
+  "idea": "the evening before a long flight a mother tells her little daughter the flight will be very long, so the girl packs a huge backpack full of things to do on the plane",
+  "moment": "In a child's bedroom the evening before a trip: two small blank plane tickets and a toy aeroplane lie on the bed; Leila sits on the bed and spreads her arms very wide to show how long the flight is; Mia stuffs a huge overflowing backpack with a thick book, colouring pencils, a teddy bear, snacks and a neck pillow, nodding seriously",
   "show": [
-   "airport gate with a big window and a plane outside",
-   "Leila crouching, arms spread very wide",
-   "Mia hugging a neck pillow and a very thick book, nodding"
+   "child's bedroom",
+   "two small blank plane tickets and a toy aeroplane on the bed",
+   "Leila on the bed, arms spread very wide",
+   "Mia stuffing a huge overflowing backpack with a book, pencils, teddy, snacks and a neck pillow"
   ],
-  "hook": "Leila's arms spread wide and Mia's very thick book",
+  "hook": "the huge overflowing backpack packed for one long flight",
   "avoid": [
    "text",
    "numbers",
@@ -39480,7 +39481,7 @@
    "mia"
   ],
   "reply": "Then I'll bring my book and my pillow.",
-  "reply_show": "Mia hugs her neck pillow and thick book and nods",
+  "reply_show": "Mia stuffs her book and pillow into the overflowing backpack",
   "reply_tr": {
    "nl": "Dan neem ik mijn boek en mijn kussen mee.",
    "de": "Dann nehme ich mein Buch und mein Kissen mit.",
@@ -39497,7 +39498,8 @@
    "zh": "那我带上我的书和枕头。",
    "ja": "じゃあ、本とまくらを持っていくね。",
    "ko": "그럼 책이랑 베개 가져갈게요."
-  }
+  },
+  "redoOf": "pat_en_compound_adj_2"
  },
  "pat_en_prepositions_5": {
   "kind": "scene",
@@ -39660,5 +39662,169 @@
    "ja": "はい、木曜日で大丈夫です。",
    "ko": "네, 목요일 괜찮아요."
   }
+ },
+ "pat_en_stand_up_7": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "in her cafe a woman calmly but firmly stops a customer who is shouting at her, and he lowers his hand, ashamed",
+  "moment": "At the counter of a small cafe: a customer, Adam, leans over the counter with his finger pointed and mouth wide open, shouting, a spilled coffee cup in front of him; Zara behind the counter stands straight with one palm raised firmly toward him and a calm, serious face",
+  "show": [
+   "small cafe counter",
+   "a spilled coffee cup",
+   "Adam leaning over the counter, pointing and shouting",
+   "Zara standing straight with one palm raised firmly, calm and serious"
+  ],
+  "hook": "Zara's firm raised palm against the shouting customer",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "reply": "Sorry, I was out of line.",
+  "reply_show": "Adam lowers his pointing hand and looks down, ashamed",
+  "reply_tr": {
+   "nl": "Sorry, dat was niet netjes van me.",
+   "de": "Entschuldigung, das war daneben.",
+   "fr": "Pardon, j'ai dépassé les bornes.",
+   "es": "Perdón, me he pasado.",
+   "it": "Scusi, ho esagerato.",
+   "pt": "Desculpe, passei dos limites.",
+   "tr": "Özür dilerim, haddimi aştım.",
+   "pl": "Przepraszam, przesadziłem.",
+   "uk": "Вибачте, я перейшов межу.",
+   "ar": "آسف، لقد تجاوزت حدودي.",
+   "fa": "ببخشید، زیاده‌روی کردم.",
+   "hi": "माफ़ कीजिए, मैंने हद पार कर दी।",
+   "zh": "对不起，我太过分了。",
+   "ja": "すみません、言い過ぎました。",
+   "ko": "죄송해요, 제가 지나쳤어요."
+  }
+ },
+ "pat_en_connectors_1": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a bike shop the seller shows a student two bikes and points to the plain, cheaper one as the better deal",
+  "moment": "In a bike shop: two bikes stand side by side, one shiny racing bike with a big blank price tag and one plain sturdy city bike with a small blank price tag; Omid the seller in a work apron rests his hand on the plain city bike and nods; Nika looks from the big tag to the small tag and grabs the handlebars of the plain bike",
+  "show": [
+   "bike shop",
+   "a shiny racing bike with a big blank price tag",
+   "a plain sturdy city bike with a small blank price tag",
+   "Omid with his hand on the plain bike, nodding",
+   "Nika grabbing the plain bike's handlebars"
+  ],
+  "hook": "the big tag on the fancy bike next to the small tag on the plain one",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "nika"
+  ],
+  "reply": "Then I'll take this one.",
+  "reply_show": "Nika grabs the handlebars of the plain city bike",
+  "reply_tr": {
+   "nl": "Dan neem ik deze.",
+   "de": "Dann nehme ich das hier.",
+   "fr": "Alors je prends celui-ci.",
+   "es": "Entonces me llevo esta.",
+   "it": "Allora prendo questa.",
+   "pt": "Então levo esta.",
+   "tr": "O zaman bunu alıyorum.",
+   "pl": "To biorę ten.",
+   "uk": "Тоді я візьму цей.",
+   "ar": "إذن سآخذ هذه.",
+   "fa": "پس همین رو برمی‌دارم.",
+   "hi": "तो मैं यह वाली लूँगी।",
+   "zh": "那我就要这辆。",
+   "ja": "じゃあ、これにします。",
+   "ko": "그럼 이걸로 할게요."
+  }
+ },
+ "pat_en_be_get_5": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "roadworks have torn up the street in front of a cafe; the worried owner points at it, and the road worker promises they will finish on time",
+  "moment": "On a city street: the pavement in front of Zara's small cafe is dug up with orange barriers, a pile of bricks and a small digger; Zara stands in the cafe doorway pointing worriedly at the hole that blocks her door; Adam the road worker in a yellow hard hat and orange vest puts his hand on his chest and nods with a confident promise",
+  "show": [
+   "dug-up pavement with orange barriers, bricks and a small digger",
+   "small cafe whose door is blocked",
+   "Zara in the doorway pointing worriedly at the hole",
+   "Adam in a yellow hard hat and orange vest, hand on chest, promising"
+  ],
+  "hook": "the hole blocking the cafe door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "reply": "Good, because my customers can't get in!",
+  "reply_show": "Zara points at the dug-up pavement blocking her cafe door",
+  "reply_tr": {
+   "nl": "Goed, want mijn klanten kunnen er niet in!",
+   "de": "Gut, denn meine Kunden kommen nicht rein!",
+   "fr": "Tant mieux, mes clients ne peuvent pas entrer !",
+   "es": "¡Bien, porque mis clientes no pueden entrar!",
+   "it": "Bene, perché i miei clienti non riescono a entrare!",
+   "pt": "Ainda bem, porque os meus clientes não conseguem entrar!",
+   "tr": "İyi, çünkü müşterilerim içeri giremiyor!",
+   "pl": "Dobrze, bo moi klienci nie mogą wejść!",
+   "uk": "Добре, бо мої клієнти не можуть зайти!",
+   "ar": "جيد، لأن زبائني لا يستطيعون الدخول!",
+   "fa": "خوبه، چون مشتری‌هام نمی‌تونن بیان تو!",
+   "hi": "अच्छा है, क्योंकि मेरे ग्राहक अंदर नहीं आ पा रहे!",
+   "zh": "那就好，我的客人都进不来了！",
+   "ja": "よかった、お客さんが入れないんです！",
+   "ko": "다행이네요, 손님들이 못 들어오거든요!"
+  }
+ },
+ "pat_en_frames_5": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a woman on the phone promises a client she will send the file right away and is already typing fast on her laptop",
+  "moment": "At a work desk: Leila holds her phone between her ear and shoulder and types fast on an open laptop with both hands, nodding and smiling into the phone; a paper document lies next to the laptop, ready",
+  "show": [
+   "work desk with an open laptop",
+   "Leila with the phone between ear and shoulder, typing fast with both hands",
+   "a paper document next to the laptop"
+  ],
+  "hook": "the phone squeezed on her shoulder while both hands type",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
  }
 }
