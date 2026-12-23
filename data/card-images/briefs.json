@@ -41554,5 +41554,200 @@
    "ja": "うん、あなたの年の頃にね。人生最高の旅だったわ！",
    "ko": "응, 네 나이 때. 내 인생 최고의 여행이었어!"
   }
+ },
+ "c_that_came_as_a_surprise": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a man walks into his dark living room and the lights come on to reveal friends shouting surprise with balloons and a cake; he freezes with his hands on his cheeks",
+  "moment": "In a living room just lit up: Sam stands in the doorway with his keys still in one hand and both hands flying to his cheeks, mouth wide open in shock; in front of him Leila, Omid and Nika jump up from behind the sofa with arms raised, balloons and paper streamers in the air, a cake with candles on the table",
+  "show": [
+   "living room suddenly lit",
+   "Sam in the doorway, keys in hand, hands on cheeks, shocked",
+   "Leila, Omid and Nika jumping up from behind the sofa, arms raised",
+   "balloons, streamers and a cake with candles"
+  ],
+  "hook": "Sam's hands on his cheeks as the friends jump up",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "omid",
+   "nika"
+  ]
+ },
+ "c_call_me_if_anything_comes_up": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "parents dressed up to go out stand at the front door, and the mother holds her phone up to the young babysitter while the children wave from the sofa",
+  "moment": "At a front door in the evening: Leila in a smart dress and coat holds up her phone toward Rona, the 14-year-old babysitter, and taps it with one finger with a caring, serious look; Sam in a jacket waits by the open door; behind Rona, Timo and Mia in pyjamas wave from the sofa",
+  "show": [
+   "front door in the evening",
+   "Leila dressed up, holding up her phone and tapping it, caring look",
+   "Rona the teenage babysitter nodding",
+   "Sam in a jacket by the open door",
+   "Timo and Mia in pyjamas waving from the sofa"
+  ],
+  "hook": "the phone held up and tapped at the door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "rona",
+   "sam"
+  ],
+  "reply": "Don't worry, have a nice evening!",
+  "reply_show": "Rona nods and gives a reassuring thumbs up",
+  "reply_tr": {
+   "nl": "Maak je geen zorgen, fijne avond!",
+   "de": "Keine Sorge, schönen Abend!",
+   "fr": "Ne vous inquiétez pas, bonne soirée !",
+   "es": "No se preocupen, ¡que pasen buena noche!",
+   "it": "Non preoccupatevi, buona serata!",
+   "pt": "Não se preocupem, boa noite!",
+   "tr": "Merak etmeyin, iyi akşamlar!",
+   "pl": "Spokojnie, miłego wieczoru!",
+   "uk": "Не хвилюйтеся, гарного вечора!",
+   "ar": "لا تقلقوا، أمسية سعيدة!",
+   "fa": "نگران نباشید، شب خوبی داشته باشید!",
+   "hi": "चिंता मत कीजिए, शाम अच्छी बीते!",
+   "zh": "别担心，晚上玩得开心！",
+   "ja": "心配しないで、楽しんできてね！",
+   "ko": "걱정 마세요, 좋은 저녁 보내세요!"
+  }
+ },
+ "c_i_prefer_reading_on_paper": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "on a train a young man offers his grandfather a tablet, but the grandfather smiles, waves it off and happily opens a thick paper book",
+  "moment": "On a train seat by a window: Adam holds out a slim tablet toward Yusuf with a helpful smile; Yusuf gently pushes it back with one hand and with the other lovingly opens a thick old paperback book on his lap, smiling contentedly",
+  "show": [
+   "train seats by a window",
+   "Adam holding out a slim tablet with a blank screen",
+   "Yusuf gently pushing the tablet back",
+   "Yusuf opening a thick paper book on his lap, content"
+  ],
+  "hook": "the pushed-away tablet next to the thick paper book",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "yusuf"
+  ],
+  "reply": "Fair enough, books smell better anyway!",
+  "reply_show": "Adam laughs and pulls the tablet back",
+  "reply_tr": {
+   "nl": "Prima, boeken ruiken toch lekkerder!",
+   "de": "Na gut, Bücher riechen sowieso besser!",
+   "fr": "D'accord, les livres sentent meilleur de toute façon !",
+   "es": "Vale, ¡los libros huelen mejor de todos modos!",
+   "it": "Giusto, i libri profumano meglio comunque!",
+   "pt": "Justo, os livros cheiram melhor de qualquer forma!",
+   "tr": "Haklısın, kitaplar zaten daha güzel kokuyor!",
+   "pl": "Racja, książki i tak ładniej pachną!",
+   "uk": "Справедливо, книжки й так краще пахнуть!",
+   "ar": "معك حق، الكتب رائحتها أجمل على أي حال!",
+   "fa": "حق داری، بوی کتاب که بهتره!",
+   "hi": "ठीक है, किताबों की खुशबू वैसे भी अच्छी होती है!",
+   "zh": "也是，反正书的味道更好闻！",
+   "ja": "確かに、本の方がいい匂いだしね！",
+   "ko": "그렇죠, 책 냄새가 더 좋긴 해요!"
+  }
+ },
+ "c_dont_wait_until_it_gets_worse": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man with a swollen ankle limps around the kitchen pretending to be fine, and his worried wife holds out his coat and car keys to go to the doctor now",
+  "moment": "In a kitchen: Sam limps on one foot, his ankle wrapped in a bag of frozen peas and clearly swollen and red, with a forced 'I'm fine' smile; Leila stands in front of him with a firm worried face, holding out his coat in one hand and the car keys in the other toward the door",
+  "show": [
+   "kitchen",
+   "Sam limping, swollen red ankle wrapped in a bag of frozen peas, forced smile",
+   "Leila holding out his coat and the car keys, firm and worried",
+   "the door behind Leila"
+  ],
+  "hook": "the coat and car keys held out toward the swollen ankle",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_im_afraid_i_cant_make_it_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a student in bed with a fever, tissues and a thermometer, calls her friend on the phone and sadly declines tomorrow's plan; the friend at home sighs and nods kindly",
+  "moment": "Split into two halves by a soft line: on the left, Nika lies in bed with a red nose, a thermometer in her mouth, a box of tissues and a hot drink beside her, holding a phone to her ear with a sad apologetic face; on the right, Rona at home holds her phone, and two cinema tickets shapes with no writing lie on her table, she nods kindly",
+  "show": [
+   "left: Nika in bed with a red nose, thermometer, tissues, phone at ear, sad",
+   "right: Rona holding her phone, nodding kindly",
+   "two blank cinema ticket shapes on Rona's table"
+  ],
+  "hook": "the thermometer and tissues next to the phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ],
+  "reply": "Oh no, get well soon! We'll go another time.",
+  "reply_show": "Rona nods kindly and pushes the two tickets aside",
+  "reply_tr": {
+   "nl": "O nee, beterschap! We gaan een andere keer.",
+   "de": "Oh nein, gute Besserung! Wir gehen ein andermal.",
+   "fr": "Oh non, remets-toi vite ! On ira une autre fois.",
+   "es": "¡Ay, no! ¡Que te mejores! Iremos otro día.",
+   "it": "Oh no, guarisci presto! Andremo un'altra volta.",
+   "pt": "Ah não, as melhoras! Vamos outro dia.",
+   "tr": "Olamaz, geçmiş olsun! Başka zaman gideriz.",
+   "pl": "O nie, zdrowiej szybko! Pójdziemy innym razem.",
+   "uk": "О ні, одужуй! Підемо іншим разом.",
+   "ar": "يا للأسف، سلامتك! سنذهب في وقت آخر.",
+   "fa": "ای وای، زود خوب شی! یه وقت دیگه می‌ریم.",
+   "hi": "अरे नहीं, जल्दी ठीक हो जाओ! किसी और दिन चलेंगे।",
+   "zh": "哎呀，早日康复！我们改天再去。",
+   "ja": "えー、お大事に！また今度行こう。",
+   "ko": "아이고, 얼른 나아! 다음에 가자."
+  }
  }
 }
