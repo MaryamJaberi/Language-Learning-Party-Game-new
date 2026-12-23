@@ -60168,6 +60168,10 @@
    "total": 10,
    "note": "after jog at park gate, towel and thumbs up"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Nika looks thoughtful and unsure. Tony is the one saying \"Same time tomorrow?\" to Nika.",
   "cast": [
    "sam",
@@ -60175,11 +60179,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2348,
@@ -60838,15 +60838,17 @@
   "en": "Sorry, I cut you off",
   "character": "adam",
   "file": "c_sorry_i_cut_you_off.webp",
-  "prompt": "Card illustration for the phrase \"Sorry, I cut you off\". Setting: in a cozy family living room. Yusuf looks sad. Rosa is listening. Yusuf is the one saying \"Sorry, I cut you off\" to Rosa. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Sorry, I cut you off\". What a learner must understand from the picture alone: two friends at a cafe table start talking at the same moment; one stops, puts a hand on his chest apologetically and gestures to the other to go first. The moment: At a small cafe table with two teacups: Sam and Nika both have their mouths open and a hand raised mid-gesture at the same moment; Sam stops, places one hand on his chest with an apologetic face and opens his other palm toward Nika, offering her to speak first; Nika smiles. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small cafe table with two teacups, Sam with a hand on his chest, apologetic, other palm open toward Nika, Nika smiling, about to speak, hand raised. The detail that makes it stick: Sam's open palm offering Nika the turn. Two people talk: the first person says \"Sorry, I cut you off\" and the second person answers \"No problem, you go first!\". Show the answer through action and objects, never as words: Nika smiles and waves her hand toward Sam to say go on. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Yusuf looks sad. Rosa is listening. Yusuf is the one saying \"Sorry, I cut you off\" to Rosa.",
   "cast": [
-   "yusuf",
-   "rosa"
+   "sam",
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2376,
@@ -61765,6 +61767,10 @@
    "total": 8,
    "note": "coffee machine chat, dragon poster, Leila delighted; TV hand shape weak"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Timo is smiling. Zara looks thoughtful and unsure. Timo is the one saying \"Have you seen that series everyone's talking about?\" to Zara.",
   "cast": [
    "adam",
@@ -61772,11 +61778,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2414,
@@ -62856,6 +62858,10 @@
    "total": 9,
    "note": "new lock fitted, broken lock on mat, Rosa relieved; keys small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a bedroom, at night. Mia is smiling. Timo is listening. Mia is the one saying \"I'll sleep better tonight\" to Timo.",
   "cast": [
    "adam",
@@ -62863,11 +62869,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2452,
@@ -64883,6 +64885,10 @@
    "total": 9,
    "note": "stretcher into ambulance, Zara holds his hand"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Ryan is talking. A doctor is listening. Ryan is the one saying \"I'll go with them in the ambulance\" to a doctor.",
   "cast": [
    "yusuf",
@@ -64890,11 +64896,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2525,
@@ -64930,15 +64932,18 @@
   "en": "I'll wait outside so they can find us",
   "character": "yusuf",
   "file": "c_ill_wait_outside_so_they_can_find_us.webp",
-  "prompt": "Card illustration for the phrase \"I'll wait outside so they can find us\". Setting: in a green park. Marta is talking. Timo is listening. Marta is the one saying \"I'll wait outside so they can find us\" to Timo. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll wait outside so they can find us\". What a learner must understand from the picture alone: at night a man stands on the pavement outside a hard-to-find restaurant and waves his arm high toward friends who are looking around lost across the street. The moment: On a city street at night outside a small restaurant hidden down a few steps, with a warm lit doorway: Omid stands on the pavement waving one arm high; across the street Sam and Leila look around with puzzled faces, Sam holding up a phone with a map pin shape on it. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small restaurant hidden down a few steps, warm lit doorway, Omid on the pavement waving his arm high, Sam and Leila across the street looking around, puzzled, Sam's phone showing only a map pin shape. The detail that makes it stick: Omid's high waving arm guiding the lost friends. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Marta is talking. Timo is listening. Marta is the one saying \"I'll wait outside so they can find us\" to Timo.",
   "cast": [
-   "marta",
-   "timo"
+   "omid",
+   "sam",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2527,
@@ -67617,15 +67622,16 @@
   "en": "I'm about to leave; can I call you later?",
   "character": "adam",
   "file": "c_im_about_to_leave_can_i_call_you_later.webp",
-  "prompt": "Card illustration for the phrase \"I'm about to leave; can I call you later?\". Setting: in a cozy family living room. Omid is holding a phone, talking on a phone. Rosa looks thoughtful and unsure. Omid is the one saying \"I'm about to leave; can I call you later?\" to Rosa. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'm about to leave; can I call you later?\". What a learner must understand from the picture alone: a woman is on the phone while rushing out of her flat with her coat half on and keys in her teeth, so she asks to call back later. The moment: In a flat hallway by the open front door: Leila holds a phone to her ear with her shoulder while pulling one arm into her coat; her handbag hangs off her elbow and her keys dangle from her other hand; her body is already half out of the door, leaning toward the stairs, with a hurried, apologetic face. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: flat hallway with the front door open, Leila holding a phone with her shoulder, coat half on, handbag on her elbow, keys in her hand, her body half out of the door, hurried. The detail that makes it stick: the coat half on and one foot out the door while on the phone. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Omid is holding a phone, talking on a phone. Rosa looks thoughtful and unsure. Omid is the one saying \"I'm about to leave; can I call you later?\" to Rosa.",
   "cast": [
-   "omid",
-   "rosa"
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2626,
@@ -70314,6 +70320,10 @@
    "total": 10,
    "note": "card machine waved away, banknote and coins on tray"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Luca is holding some money. Nora is listening. Luca is the one saying \"I'll pay in cash this time\" to Nora.",
   "cast": [
    "omid",
@@ -70321,11 +70331,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2728,
@@ -70845,15 +70851,17 @@
   "en": "Have you heard about the strike tomorrow?",
   "character": "nika",
   "file": "c_have_you_heard_about_the_strike_tomorrow.webp",
-  "prompt": "Card illustration for the question \"Have you heard about the strike tomorrow?\": a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Have you heard about the strike tomorrow?\". What a learner must understand from the picture alone: on a train platform one commuter shows another a newspaper photo of empty trains with crossed arms workers, and the other slaps his forehead in dismay. The moment: On a train platform in the morning: Omid holds open a newspaper with a big photo of railway workers standing with crossed arms in front of a parked train; Sam leans in to look and slaps his forehead with a dismayed face; a plain yellow train waits behind them. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: train platform in the morning, plain yellow train, Omid holding an open newspaper with a photo of workers with crossed arms by a train, Sam slapping his forehead, dismayed. The detail that makes it stick: the newspaper photo of workers with crossed arms by the train. Two people talk: the first person says \"Have you heard about the strike tomorrow?\" and the second person answers \"Oh no! I'll have to cycle to work.\". Show the answer through action and objects, never as words: Sam slaps his forehead in dismay. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Sam is smiling. Omid looks thoughtful and unsure. Sam is the one saying \"Have you heard about the strike tomorrow?\" to Omid.",
   "cast": [
-   "sam",
-   "omid"
+   "omid",
+   "sam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2749,
@@ -74072,6 +74080,10 @@
    "total": 10,
    "note": "bathrobe at bright party door, hands on ears"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling. Yusuf is listening. Sam is the one saying \"I hate to bother you, but the music is quite loud\" to Yusuf. A guitar clearly visible.",
   "cast": [
    "leila",
@@ -74079,11 +74091,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2882,
@@ -74942,6 +74950,10 @@
    "total": 10,
    "note": "card held up, popcorn desk, Omid nods"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a classroom. Rona is smiling. A teacher looks thoughtful and unsure. Rona is the one saying \"Do you do student discounts?\" to a teacher.",
   "cast": [
    "nika",
@@ -74949,11 +74961,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2916,
@@ -75083,6 +75091,10 @@
    "total": 9,
    "note": "bakery, Rosa holds stamped card from wallet; card small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Sam is holding a card. A cashier looks thoughtful and unsure. Sam is the one saying \"Have you got a loyalty card?\" to a cashier.",
   "cast": [
    "omid",
@@ -75090,11 +75102,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2921,
@@ -75573,15 +75581,17 @@
   "en": "Could I pay in instalments?",
   "character": "eva",
   "file": "c_could_i_pay_in_instalments.webp",
-  "prompt": "Card illustration for the phrase \"Could I pay in instalments?\". Setting: in a small grocery shop. Luca is holding some money. Rosa looks thoughtful and unsure. Luca is the one saying \"Could I pay in instalments?\" to Rosa. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could I pay in instalments?\". What a learner must understand from the picture alone: in a furniture shop a young man loves a big sofa but asks to pay in parts, and the shop assistant nods and lays out a few small equal piles of coins on the counter. The moment: In a furniture shop with a big comfy blue sofa: Adam sits on the sofa stroking its arm lovingly, then turns to Zara, a grown-up woman shop assistant standing at a small counter; Zara smiles and lays out four small equal piles of coins in a row on the counter to show paying bit by bit. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: furniture shop with a big comfy blue sofa, Adam on the sofa, stroking its arm, asking hopefully, Zara as a grown-up shop assistant at a small counter, four small equal piles of coins in a row on the counter. The detail that makes it stick: the four equal piles of coins in a row. Two people talk: the first person says \"Could I pay in instalments?\" and the second person answers \"Yes, you can pay a little each month.\". Show the answer through action and objects, never as words: Zara smiles and lays out four small equal piles of coins in a row. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Luca is holding some money. Rosa looks thoughtful and unsure. Luca is the one saying \"Could I pay in instalments?\" to Rosa.",
   "cast": [
-   "luca",
-   "rosa"
+   "adam",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2941,

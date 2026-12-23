@@ -41249,5 +41249,195 @@
    "omid",
    "sam"
   ]
+ },
+ "c_im_about_to_leave_can_i_call_you_later": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a woman is on the phone while rushing out of her flat with her coat half on and keys in her teeth, so she asks to call back later",
+  "moment": "In a flat hallway by the open front door: Leila holds a phone to her ear with her shoulder while pulling one arm into her coat; her handbag hangs off her elbow and her keys dangle from her other hand; her body is already half out of the door, leaning toward the stairs, with a hurried, apologetic face",
+  "show": [
+   "flat hallway with the front door open",
+   "Leila holding a phone with her shoulder, coat half on",
+   "handbag on her elbow, keys in her hand",
+   "her body half out of the door, hurried"
+  ],
+  "hook": "the coat half on and one foot out the door while on the phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_ill_wait_outside_so_they_can_find_us": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at night a man stands on the pavement outside a hard-to-find restaurant and waves his arm high toward friends who are looking around lost across the street",
+  "moment": "On a city street at night outside a small restaurant hidden down a few steps, with a warm lit doorway: Omid stands on the pavement waving one arm high; across the street Sam and Leila look around with puzzled faces, Sam holding up a phone with a map pin shape on it",
+  "show": [
+   "small restaurant hidden down a few steps, warm lit doorway",
+   "Omid on the pavement waving his arm high",
+   "Sam and Leila across the street looking around, puzzled",
+   "Sam's phone showing only a map pin shape"
+  ],
+  "hook": "Omid's high waving arm guiding the lost friends",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "sam",
+   "leila"
+  ]
+ },
+ "c_could_i_pay_in_instalments": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a furniture shop a young man loves a big sofa but asks to pay in parts, and the shop assistant nods and lays out a few small equal piles of coins on the counter",
+  "moment": "In a furniture shop with a big comfy blue sofa: Adam sits on the sofa stroking its arm lovingly, then turns to Zara, a grown-up woman shop assistant standing at a small counter; Zara smiles and lays out four small equal piles of coins in a row on the counter to show paying bit by bit",
+  "show": [
+   "furniture shop with a big comfy blue sofa",
+   "Adam on the sofa, stroking its arm, asking hopefully",
+   "Zara as a grown-up shop assistant at a small counter",
+   "four small equal piles of coins in a row on the counter"
+  ],
+  "hook": "the four equal piles of coins in a row",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Yes, you can pay a little each month.",
+  "reply_show": "Zara smiles and lays out four small equal piles of coins in a row",
+  "reply_tr": {
+   "nl": "Ja, je kunt elke maand een beetje betalen.",
+   "de": "Ja, Sie können jeden Monat einen Teil zahlen.",
+   "fr": "Oui, vous pouvez payer un peu chaque mois.",
+   "es": "Sí, puede pagar un poco cada mes.",
+   "it": "Sì, può pagare un po' ogni mese.",
+   "pt": "Sim, pode pagar um pouco por mês.",
+   "tr": "Evet, her ay biraz ödeyebilirsiniz.",
+   "pl": "Tak, może pan płacić trochę co miesiąc.",
+   "uk": "Так, можете платити потроху щомісяця.",
+   "ar": "نعم، يمكنك أن تدفع جزءًا كل شهر.",
+   "fa": "بله، می‌تونید هر ماه یه مقدار بپردازید.",
+   "hi": "हाँ, आप हर महीने थोड़ा-थोड़ा दे सकते हैं।",
+   "zh": "可以，您可以每个月付一点。",
+   "ja": "はい、毎月少しずつお支払いいただけます。",
+   "ko": "네, 매달 조금씩 내셔도 돼요."
+  }
+ },
+ "c_sorry_i_cut_you_off": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two friends at a cafe table start talking at the same moment; one stops, puts a hand on his chest apologetically and gestures to the other to go first",
+  "moment": "At a small cafe table with two teacups: Sam and Nika both have their mouths open and a hand raised mid-gesture at the same moment; Sam stops, places one hand on his chest with an apologetic face and opens his other palm toward Nika, offering her to speak first; Nika smiles",
+  "show": [
+   "small cafe table with two teacups",
+   "Sam with a hand on his chest, apologetic, other palm open toward Nika",
+   "Nika smiling, about to speak, hand raised"
+  ],
+  "hook": "Sam's open palm offering Nika the turn",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "nika"
+  ],
+  "reply": "No problem, you go first!",
+  "reply_show": "Nika smiles and waves her hand toward Sam to say go on",
+  "reply_tr": {
+   "nl": "Geen probleem, ga jij maar eerst!",
+   "de": "Kein Problem, du zuerst!",
+   "fr": "Pas de souci, vas-y d'abord !",
+   "es": "¡No pasa nada, tú primero!",
+   "it": "Nessun problema, prima tu!",
+   "pt": "Não faz mal, fala tu primeiro!",
+   "tr": "Sorun değil, önce sen!",
+   "pl": "Nie ma sprawy, ty pierwszy!",
+   "uk": "Нічого, ти перший!",
+   "ar": "لا مشكلة، تفضّل أنت أولًا!",
+   "fa": "اشکالی نداره، اول تو بگو!",
+   "hi": "कोई बात नहीं, पहले आप बोलिए!",
+   "zh": "没关系，你先说！",
+   "ja": "大丈夫、先にどうぞ！",
+   "ko": "괜찮아요, 먼저 말씀하세요!"
+  }
+ },
+ "c_have_you_heard_about_the_strike_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a train platform one commuter shows another a newspaper photo of empty trains with crossed arms workers, and the other slaps his forehead in dismay",
+  "moment": "On a train platform in the morning: Omid holds open a newspaper with a big photo of railway workers standing with crossed arms in front of a parked train; Sam leans in to look and slaps his forehead with a dismayed face; a plain yellow train waits behind them",
+  "show": [
+   "train platform in the morning, plain yellow train",
+   "Omid holding an open newspaper with a photo of workers with crossed arms by a train",
+   "Sam slapping his forehead, dismayed"
+  ],
+  "hook": "the newspaper photo of workers with crossed arms by the train",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ],
+  "reply": "Oh no! I'll have to cycle to work.",
+  "reply_show": "Sam slaps his forehead in dismay",
+  "reply_tr": {
+   "nl": "O nee! Dan moet ik naar mijn werk fietsen.",
+   "de": "Oh nein! Dann muss ich mit dem Rad zur Arbeit.",
+   "fr": "Oh non ! Je vais devoir aller au travail à vélo.",
+   "es": "¡Ay, no! Tendré que ir en bici al trabajo.",
+   "it": "Oh no! Dovrò andare al lavoro in bici.",
+   "pt": "Ah não! Vou ter de ir de bicicleta para o trabalho.",
+   "tr": "Olamaz! İşe bisikletle gitmem gerekecek.",
+   "pl": "O nie! Będę musiał jechać do pracy rowerem.",
+   "uk": "О ні! Доведеться їхати на роботу велосипедом.",
+   "ar": "يا إلهي! سأضطر للذهاب إلى العمل بالدراجة.",
+   "fa": "ای وای! باید با دوچرخه برم سر کار.",
+   "hi": "अरे नहीं! मुझे साइकिल से दफ़्तर जाना पड़ेगा।",
+   "zh": "哦不！我得骑车去上班了。",
+   "ja": "えー！自転車で会社に行かなきゃ。",
+   "ko": "아, 안 돼! 자전거로 출근해야겠네."
+  }
  }
 }
