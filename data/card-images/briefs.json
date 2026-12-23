@@ -41869,5 +41869,196 @@
    "ja": "いいね、どうせ電車の方が快適だし。",
    "ko": "좋은 생각이야, 기차가 더 좋기도 하고."
   }
+ },
+ "c_can_it_be_done_while_i_wait": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a small key-cutting and shoe-repair shop a woman hands over a broken shoe heel and points to a chair, asking to wait; the repairman nods and picks up his hammer",
+  "moment": "In a tiny shoe-repair shop with shoes and keys hanging on the wall: Leila hands a high-heeled shoe with its broken heel over the counter, then points to a little waiting chair beside her; Omid the repairman in a leather apron nods and already lifts a small hammer, the heel in his other hand",
+  "show": [
+   "tiny shoe-repair shop with shoes and keys on the wall",
+   "Leila handing over a shoe with a broken heel, pointing to a waiting chair",
+   "a small waiting chair",
+   "Omid in a leather apron nodding, lifting a small hammer"
+  ],
+  "hook": "the broken heel handed over next to the waiting chair",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "reply": "Sure, take a seat. It'll only take a few minutes.",
+  "reply_show": "Omid nods and lifts his small hammer to fix the heel",
+  "reply_tr": {
+   "nl": "Natuurlijk, ga zitten. Het duurt maar een paar minuten.",
+   "de": "Klar, setzen Sie sich. Es dauert nur ein paar Minuten.",
+   "fr": "Bien sûr, asseyez-vous. Ça ne prendra que quelques minutes.",
+   "es": "Claro, siéntese. Solo tardará unos minutos.",
+   "it": "Certo, si accomodi. Ci vorranno solo pochi minuti.",
+   "pt": "Claro, sente-se. Só demora uns minutos.",
+   "tr": "Tabii, oturun. Sadece birkaç dakika sürer.",
+   "pl": "Oczywiście, proszę usiąść. To zajmie tylko kilka minut.",
+   "uk": "Звісно, сідайте. Це займе лише кілька хвилин.",
+   "ar": "طبعًا، تفضلي بالجلوس. سيستغرق الأمر بضع دقائق فقط.",
+   "fa": "حتماً، بفرمایید بنشینید. فقط چند دقیقه طول می‌کشه.",
+   "hi": "ज़रूर, बैठिए। बस कुछ मिनट लगेंगे।",
+   "zh": "当然，请坐。几分钟就好。",
+   "ja": "もちろん、お掛けください。数分で終わります。",
+   "ko": "물론이죠, 앉으세요. 몇 분이면 돼요."
+  }
+ },
+ "c_even_if_its_expensive_its_worth_it": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a shop a man hesitates over a sturdy, expensive winter coat while his old cheap coat is torn at the seams; his wife nods firmly that it is worth it",
+  "moment": "In a clothing shop: Sam stands in front of a mirror trying on a thick, warm, well-made winter coat, holding a small fat stack of banknotes in one hand with a hesitant face; his old thin coat, torn at the elbow and with a broken zip, hangs over his arm; Leila beside him nods firmly with a confident smile",
+  "show": [
+   "clothing shop with a mirror",
+   "Sam in a thick quality winter coat, hesitant, holding a stack of banknotes",
+   "his old thin coat with a torn elbow and broken zip over his arm",
+   "Leila nodding firmly beside him"
+  ],
+  "hook": "the torn old coat next to the sturdy new one",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_if_i_were_you_id_wait_a_bit": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a boy reaches eagerly for a cake straight out of the oven, still steaming, and his grandmother gently holds his wrist and shakes her head",
+  "moment": "In a kitchen: a round cake fresh from the oven sits on a cooling rack, clouds of steam rising from it; Ryan, 14, reaches for it with a knife, eager; Rosa in oven gloves gently holds his wrist and shakes her head with a knowing smile",
+  "show": [
+   "kitchen with a cake on a cooling rack, steaming hot",
+   "Ryan reaching for the cake with a knife, eager",
+   "Rosa in oven gloves holding his wrist, knowing smile"
+  ],
+  "hook": "the steam rising from the cake as Rosa holds his wrist",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "ryan",
+   "rosa"
+  ],
+  "reply": "Fine, I'll wait till it cools down.",
+  "reply_show": "Ryan sighs and puts the knife down",
+  "reply_tr": {
+   "nl": "Oké, ik wacht tot hij is afgekoeld.",
+   "de": "Okay, ich warte, bis er abgekühlt ist.",
+   "fr": "D'accord, j'attends qu'il refroidisse.",
+   "es": "Vale, esperaré a que se enfríe.",
+   "it": "Va bene, aspetto che si raffreddi.",
+   "pt": "Está bem, espero que arrefeça.",
+   "tr": "Tamam, soğuyana kadar beklerim.",
+   "pl": "Dobra, poczekam, aż ostygnie.",
+   "uk": "Гаразд, почекаю, поки охолоне.",
+   "ar": "حسنًا، سأنتظر حتى يبرد.",
+   "fa": "باشه، صبر می‌کنم تا سرد شه.",
+   "hi": "ठीक है, ठंडा होने तक रुकता हूँ।",
+   "zh": "好吧，我等它凉了再吃。",
+   "ja": "わかった、冷めるまで待つよ。",
+   "ko": "알았어요, 식을 때까지 기다릴게요."
+  }
+ },
+ "c_were_celebrating_so_well_have_a_bottle_of_something": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a couple at a restaurant table shows the waiter an engagement ring, and the waiter happily brings a bottle of sparkling juice and two glasses",
+  "moment": "At a restaurant table with a candle: Adam and Nika, a young couple, hold up her hand to show a sparkling engagement ring, both beaming; Omid the waiter arrives with a big smile carrying a bottle of sparkling apple juice in an ice bucket and two tall glasses on a tray",
+  "show": [
+   "restaurant table with a candle",
+   "Adam and Nika beaming, showing her engagement ring",
+   "Omid the waiter with a bottle of sparkling apple juice in an ice bucket and two tall glasses"
+  ],
+  "hook": "the engagement ring and the bottle arriving",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika",
+   "omid"
+  ],
+  "reply": "Congratulations! I'll bring our best one.",
+  "reply_show": "Omid arrives smiling with the bottle in an ice bucket and two glasses",
+  "reply_tr": {
+   "nl": "Gefeliciteerd! Ik breng onze beste.",
+   "de": "Herzlichen Glückwunsch! Ich bringe unsere beste.",
+   "fr": "Félicitations ! Je vous apporte notre meilleure.",
+   "es": "¡Enhorabuena! Les traigo la mejor.",
+   "it": "Congratulazioni! Vi porto la nostra migliore.",
+   "pt": "Parabéns! Trago a nossa melhor.",
+   "tr": "Tebrikler! En iyisini getiriyorum.",
+   "pl": "Gratulacje! Przyniosę naszą najlepszą.",
+   "uk": "Вітаю! Принесу нашу найкращу.",
+   "ar": "مبروك! سأحضر لكما أفضل ما لدينا.",
+   "fa": "تبریک می‌گم! بهترینش رو میارم.",
+   "hi": "बधाई हो! मैं हमारी सबसे अच्छी वाली लाता हूँ।",
+   "zh": "恭喜！我给你们拿最好的。",
+   "ja": "おめでとうございます！一番いいのをお持ちします。",
+   "ko": "축하드려요! 제일 좋은 걸로 가져올게요."
+  }
+ },
+ "c_ill_wait_while_you_look_into_it": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a shop counter a customer holds up a shoe box for the wrong size, and the shop assistant hurries into the stockroom behind to look while the customer waits calmly",
+  "moment": "In a shoe shop: Yusuf leans on the counter, calmly holding an open shoe box with one shoe that is clearly far too small for his foot; behind the counter Zara, a grown-up woman shop assistant, has pushed open a stockroom door and peers in at tall shelves stacked with shoe boxes, one hand up to say just a moment",
+  "show": [
+   "shoe shop counter",
+   "Yusuf leaning calmly, holding an open box with a shoe far too small",
+   "Zara as a grown-up shop assistant opening a stockroom door",
+   "tall shelves stacked with shoe boxes"
+  ],
+  "hook": "Yusuf leaning calmly while Zara peers into the stockroom",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "zara"
+  ]
  }
 }
