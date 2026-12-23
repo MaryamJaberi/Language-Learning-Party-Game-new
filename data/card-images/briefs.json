@@ -39712,16 +39712,14 @@
  "pat_en_connectors_1": {
   "kind": "scene",
   "cat": "CAT_SHOPPING",
-  "idea": "in a bike shop the seller shows a student two bikes and points to the plain, cheaper one as the better deal",
-  "moment": "In a bike shop: two bikes stand side by side, one shiny racing bike with a big blank price tag and one plain sturdy city bike with a small blank price tag; Omid the seller in a work apron rests his hand on the plain city bike and nods; Nika looks from the big tag to the small tag and grabs the handlebars of the plain bike",
+  "idea": "in a bike shop a student with only a few coins looks sadly at a shiny racing bike, and the seller pats a plain sturdy bike as the better deal",
+  "moment": "In a bike shop: Nika holds her open wallet with only three small coins in it and looks sadly at a shiny expensive racing bike; next to it Omid the seller in a work apron pats the saddle of a plain sturdy city bike and smiles encouragingly at her",
   "show": [
    "bike shop",
-   "a shiny racing bike with a big blank price tag",
-   "a plain sturdy city bike with a small blank price tag",
-   "Omid with his hand on the plain bike, nodding",
-   "Nika grabbing the plain bike's handlebars"
+   "Nika holding an open wallet with only a few coins, looking sadly at a shiny racing bike",
+   "Omid in a work apron patting the saddle of a plain sturdy city bike, smiling"
   ],
-  "hook": "the big tag on the fancy bike next to the small tag on the plain one",
+  "hook": "the nearly empty wallet next to the shiny racing bike",
   "avoid": [
    "text",
    "numbers",
@@ -39737,7 +39735,7 @@
    "nika"
   ],
   "reply": "Then I'll take this one.",
-  "reply_show": "Nika grabs the handlebars of the plain city bike",
+  "reply_show": "Nika turns toward the plain city bike Omid pats",
   "reply_tr": {
    "nl": "Dan neem ik deze.",
    "de": "Dann nehme ich das hier.",
@@ -39826,5 +39824,142 @@
   "cast": [
    "leila"
   ]
+ },
+ "pat_en_polite_2": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "two old men chat at a tram stop, but a tram rattles past so loudly that one cups his ear because he did not hear",
+  "moment": "At a busy tram stop on a sunny day: a long tram rushes past right behind them, blowing their scarves; Omid says something with a big smile and points up at the sunny sky; Yusuf leans toward him, cupping one hand behind his ear with a puzzled frown",
+  "show": [
+   "tram stop on a sunny day",
+   "a long tram rushing past behind them, blowing their scarves",
+   "Omid smiling and pointing at the sunny sky",
+   "Yusuf leaning in, hand cupped behind his ear, puzzled"
+  ],
+  "hook": "the hand cupped behind the ear while the tram rushes past",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "yusuf"
+  ],
+  "reply": "I said, lovely weather today!",
+  "reply_show": "Omid leans in closer and points up at the sunny sky",
+  "reply_tr": {
+   "nl": "Ik zei: heerlijk weer vandaag!",
+   "de": "Ich sagte: Schönes Wetter heute!",
+   "fr": "Je disais : il fait beau aujourd'hui !",
+   "es": "¡Decía que hoy hace un tiempo precioso!",
+   "it": "Dicevo: che bel tempo oggi!",
+   "pt": "Eu disse: está um tempo lindo hoje!",
+   "tr": "Bugün hava çok güzel dedim!",
+   "pl": "Mówiłem: piękna dziś pogoda!",
+   "uk": "Я кажу: гарна сьогодні погода!",
+   "ar": "قلت: الطقس جميل اليوم!",
+   "fa": "گفتم: امروز چه هوای خوبیه!",
+   "hi": "मैंने कहा, आज मौसम बहुत अच्छा है!",
+   "zh": "我说，今天天气真好！",
+   "ja": "今日はいい天気だねって言ったんだよ！",
+   "ko": "오늘 날씨 참 좋다고 했어요!"
+  }
+ },
+ "pat_en_modals_9": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two friends have been studying for hours in the library; one rubs his hungry stomach and points to a food truck outside, and the other happily closes her laptop",
+  "moment": "At a library table by a big window: books and an open laptop spread out; Adam stands up rubbing his stomach with one hand and points out of the window at a colourful food truck with the other; Nika happily closes her laptop and grabs her bag",
+  "show": [
+   "library table by a big window with books and a laptop",
+   "a colourful food truck outside the window",
+   "Adam rubbing his stomach and pointing at the food truck",
+   "Nika closing her laptop and grabbing her bag, happy"
+  ],
+  "hook": "the food truck in the window and the hand on the hungry stomach",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Yes, I'm starving!",
+  "reply_show": "Nika closes her laptop and grabs her bag",
+  "reply_tr": {
+   "nl": "Ja, ik rammel van de honger!",
+   "de": "Ja, ich sterbe vor Hunger!",
+   "fr": "Oui, je meurs de faim !",
+   "es": "¡Sí, me muero de hambre!",
+   "it": "Sì, sto morendo di fame!",
+   "pt": "Sim, estou cheia de fome!",
+   "tr": "Evet, açlıktan ölüyorum!",
+   "pl": "Tak, umieram z głodu!",
+   "uk": "Так, я страшенно голодна!",
+   "ar": "نعم، أنا جائعة جداً!",
+   "fa": "آره، دارم از گرسنگی می‌میرم!",
+   "hi": "हाँ, मुझे बहुत भूख लगी है!",
+   "zh": "好啊，我饿死了！",
+   "ja": "うん、お腹ぺこぺこ！",
+   "ko": "응, 배고파 죽겠어!"
+  }
+ },
+ "pat_en_idioms_8": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a nervous teenager is about to give a class presentation, and his uncle gives him a fist bump to cheer him on",
+  "moment": "In a school corridor outside an open classroom door: Ryan, 14, holds a few small blank cards and bites his lip nervously, glancing at the classroom; his uncle Sam bends a little and gives him a fist bump with a big encouraging grin",
+  "show": [
+   "school corridor with an open classroom door",
+   "Ryan holding small blank cards, biting his lip nervously",
+   "Sam giving Ryan a fist bump with an encouraging grin"
+  ],
+  "hook": "the fist bump in front of the open classroom door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "ryan"
+  ],
+  "reply": "Thanks, Uncle Sam!",
+  "reply_show": "Ryan returns the fist bump and stands up straighter",
+  "reply_tr": {
+   "nl": "Bedankt, oom Sam!",
+   "de": "Danke, Onkel Sam!",
+   "fr": "Merci, tonton Sam !",
+   "es": "¡Gracias, tío Sam!",
+   "it": "Grazie, zio Sam!",
+   "pt": "Obrigado, tio Sam!",
+   "tr": "Teşekkürler, Sam amca!",
+   "pl": "Dzięki, wujku Samie!",
+   "uk": "Дякую, дядьку Семе!",
+   "ar": "شكراً يا عمي سام!",
+   "fa": "مرسی عمو سام!",
+   "hi": "शुक्रिया, सैम चाचा!",
+   "zh": "谢谢你，萨姆叔叔！",
+   "ja": "ありがとう、サムおじさん！",
+   "ko": "고마워요, 샘 삼촌!"
+  }
  }
 }
