@@ -38489,5 +38489,144 @@
    "ja": "本当？写真お願いしよう！",
    "ko": "정말? 사진 부탁하자!"
   }
+ },
+ "pat_en_stand_up_8": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "in a youth football match a girl on the grass says the other player tripped her on purpose, and the referee shows him a yellow card",
+  "moment": "On a green football pitch during a youth match: Rona sits on the grass holding her knee, pointing angrily at Ryan, whose foot is still stuck out where he tripped her, a guilty look on his face; Omid as the referee in a black shirt with a whistle on a cord runs up and holds a blank yellow card high in the air toward Ryan",
+  "show": [
+   "green football pitch",
+   "Rona on the grass holding her knee, pointing angrily",
+   "Ryan with his foot still stuck out, guilty",
+   "Omid the referee in black holding up a blank yellow card",
+   "football nearby"
+  ],
+  "hook": "the foot still stuck out where she tripped",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rona",
+   "ryan",
+   "omid"
+  ],
+  "reply": "Yellow card!",
+  "reply_show": "Omid holds the yellow card high toward Ryan",
+  "reply_tr": {
+   "nl": "Gele kaart!",
+   "de": "Gelbe Karte!",
+   "fr": "Carton jaune !",
+   "es": "¡Tarjeta amarilla!",
+   "it": "Cartellino giallo!",
+   "pt": "Cartão amarelo!",
+   "tr": "Sarı kart!",
+   "pl": "Żółta kartka!",
+   "uk": "Жовта картка!",
+   "ar": "بطاقة صفراء!",
+   "fa": "کارت زرد!",
+   "hi": "पीला कार्ड!",
+   "zh": "黄牌！",
+   "ja": "イエローカード！",
+   "ko": "옐로카드!"
+  }
+ },
+ "pat_en_connectors_9": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "in a long traffic jam on the motorway a man at the wheel sighs that the trip depends on traffic, and his wife hands him a snack",
+  "moment": "Inside a car on a motorway, seen through the windscreen: in front of them a long line of cars with red brake lights stretches to the horizon, nothing moving; Sam at the steering wheel rests his chin on his hand and sighs; Leila in the passenger seat calmly opens a bag of crisps and holds it out to him with a patient smile",
+  "show": [
+   "motorway with a long line of stopped cars and red brake lights",
+   "Sam at the wheel sighing, chin on his hand",
+   "Leila in the passenger seat offering a bag of crisps"
+  ],
+  "hook": "the endless line of red brake lights ahead",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Then let's have a snack while we wait.",
+  "reply_show": "Leila holds out the open bag of crisps to Sam",
+  "reply_tr": {
+   "nl": "Laten we dan iets eten terwijl we wachten.",
+   "de": "Dann essen wir eben was, während wir warten.",
+   "fr": "Alors grignotons en attendant.",
+   "es": "Entonces piquemos algo mientras esperamos.",
+   "it": "Allora mangiamo qualcosa mentre aspettiamo.",
+   "pt": "Então vamos petiscar enquanto esperamos.",
+   "tr": "O zaman beklerken bir şeyler atıştıralım.",
+   "pl": "To przekąśmy coś, czekając.",
+   "uk": "Тоді перекусімо, поки чекаємо.",
+   "ar": "إذن لنأكل شيئاً خفيفاً بينما ننتظر.",
+   "fa": "پس تا وقتی منتظریم یه چیزی بخوریم.",
+   "hi": "तो इंतज़ार करते हुए कुछ खा लेते हैं।",
+   "zh": "那我们边等边吃点零食吧。",
+   "ja": "じゃあ待つ間におやつ食べよう。",
+   "ko": "그럼 기다리는 동안 간식 먹자."
+  }
+ },
+ "pat_en_common_mistakes_6": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at a neighbourhood get-together a man shows a neighbour an old photo of himself as an engineer in a hard hat at a big bridge, and she is impressed",
+  "moment": "In a small community centre with a table of tea cups and biscuits: Sam holds out an old printed photograph in which a younger Sam in a white hard hat and safety vest stands proudly in front of a big half-built bridge; Zara, a grown-up woman as tall as Sam, holding a cup of tea, leans in to look at the photo with raised eyebrows and an impressed open mouth",
+  "show": [
+   "community centre with tea cups and biscuits",
+   "Sam holding out an old photo",
+   "inside the photo: younger Sam in a white hard hat in front of a half-built bridge",
+   "Zara with a tea cup leaning in, impressed"
+  ],
+  "hook": "the photo of the hard hat in front of the big bridge",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "zara"
+  ],
+  "reply": "Wow, what did you build?",
+  "reply_show": "Zara leans in, impressed, to look at the photo",
+  "reply_tr": {
+   "nl": "Wauw, wat heb je gebouwd?",
+   "de": "Wow, was hast du gebaut?",
+   "fr": "Waouh, qu'est-ce que tu as construit ?",
+   "es": "¡Vaya! ¿Qué construías?",
+   "it": "Wow, cosa hai costruito?",
+   "pt": "Uau, o que construíste?",
+   "tr": "Vay, ne inşa ettin?",
+   "pl": "Wow, co budowałeś?",
+   "uk": "Ого, а що ти будував?",
+   "ar": "واو، ماذا بنيت؟",
+   "fa": "وای، چی ساختی؟",
+   "hi": "वाह, तुमने क्या बनाया?",
+   "zh": "哇，你建过什么？",
+   "ja": "すごい、何を作ったの？",
+   "ko": "와, 뭘 지었어?"
+  }
  }
 }
