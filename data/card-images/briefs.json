@@ -40819,5 +40819,126 @@
    "ja": "あなたには特別価格で！",
    "ko": "특별히 싸게 드릴게요!"
   }
+ },
+ "pat_en_connectors_8": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "in a garage a mechanic shows the owner how badly broken his old car is, and the owner winces at a very long bill",
+  "moment": "In a car repair garage: an old rusty car with its bonnet open, a little smoke rising from the engine, one flat tyre and a dented door, steering wheel on the left; Omid the mechanic in blue overalls points at the smoking engine; Sam holds up a very long blank paper bill that hangs down to the floor and winces",
+  "show": [
+   "car repair garage",
+   "old rusty car with the bonnet open, smoke from the engine, a flat tyre and a dented door",
+   "Omid in blue overalls pointing at the engine",
+   "Sam holding a very long blank bill reaching the floor, wincing"
+  ],
+  "hook": "the bill so long it reaches the floor",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ],
+  "reply": "Maybe it's time for a new car.",
+  "reply_show": "Omid pats the old car and nods sadly",
+  "reply_tr": {
+   "nl": "Misschien is het tijd voor een nieuwe auto.",
+   "de": "Vielleicht ist es Zeit für ein neues Auto.",
+   "fr": "C'est peut-être le moment d'acheter une nouvelle voiture.",
+   "es": "Quizá sea hora de un coche nuevo.",
+   "it": "Forse è ora di una macchina nuova.",
+   "pt": "Talvez seja altura de um carro novo.",
+   "tr": "Belki de yeni bir araba zamanı gelmiştir.",
+   "pl": "Może czas na nowy samochód.",
+   "uk": "Може, час купити нову машину.",
+   "ar": "ربما حان وقت سيارة جديدة.",
+   "fa": "شاید وقتشه یه ماشین نو بخری.",
+   "hi": "शायद नई गाड़ी का समय आ गया है।",
+   "zh": "也许该换辆新车了。",
+   "ja": "そろそろ新しい車にする時かもね。",
+   "ko": "이제 새 차를 살 때인가 봐요."
+  }
+ },
+ "pat_en_prepositions_6": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a tired family arrive at Rotterdam station late at night with their suitcases under a dark sky",
+  "moment": "Outside Rotterdam Central station late at night under a dark sky with a moon and stars, the white Erasmus bridge glowing in the distance: Sam pulls two suitcases and yawns; Leila carries a sleeping Mia on her shoulder; the street is quiet and empty with glowing streetlights",
+  "show": [
+   "outside a big station at night",
+   "dark sky with a moon and stars",
+   "white cable bridge glowing in the distance",
+   "Sam pulling two suitcases, yawning",
+   "Leila carrying sleeping Mia on her shoulder",
+   "quiet empty street with streetlights"
+  ],
+  "hook": "the sleeping child and the moon over the empty station square",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "mia"
+  ]
+ },
+ "pat_en_connectors_2": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a market stall a woman opens a very cheap umbrella and one spoke bends at once, so her husband points to a sturdier one",
+  "moment": "At an outdoor market stall with a rack of umbrellas: Leila holds open a cheap thin umbrella, one of its spokes already bent and the fabric flopping down, and frowns doubtfully at it; Sam beside her points to a thick sturdy umbrella hanging on the rack",
+  "show": [
+   "outdoor market stall with a rack of umbrellas",
+   "Leila holding a cheap umbrella with one bent spoke and flopping fabric, doubtful",
+   "Sam pointing to a thick sturdy umbrella on the rack"
+  ],
+  "hook": "the bent spoke of the cheap umbrella",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Let's look for a better one.",
+  "reply_show": "Sam points to a sturdy umbrella on the rack",
+  "reply_tr": {
+   "nl": "Laten we een betere zoeken.",
+   "de": "Lass uns einen besseren suchen.",
+   "fr": "Cherchons-en un meilleur.",
+   "es": "Busquemos uno mejor.",
+   "it": "Cerchiamone uno migliore.",
+   "pt": "Vamos procurar um melhor.",
+   "tr": "Daha iyisini arayalım.",
+   "pl": "Poszukajmy lepszego.",
+   "uk": "Пошукаймо кращу.",
+   "ar": "لنبحث عن واحدة أفضل.",
+   "fa": "بیا یه بهترش رو پیدا کنیم.",
+   "hi": "चलो, कोई बेहतर ढूँढते हैं।",
+   "zh": "我们找个好一点的吧。",
+   "ja": "もっといいのを探そう。",
+   "ko": "더 좋은 걸 찾아보자."
+  }
  }
 }
