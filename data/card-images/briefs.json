@@ -41439,5 +41439,120 @@
    "ja": "えー！自転車で会社に行かなきゃ。",
    "ko": "아, 안 돼! 자전거로 출근해야겠네."
   }
+ },
+ "c_ill_pay_you_back_on_payday": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a lunch counter a young man finds his wallet empty, his friend hands him a banknote, and he promises to pay it back",
+  "moment": "At a sandwich shop counter: Adam holds his open wallet upside down, completely empty, with an embarrassed grin; Sam beside him holds out a paper banknote toward him with a relaxed smile; on the counter wait two wrapped sandwiches",
+  "show": [
+   "sandwich shop counter with two wrapped sandwiches",
+   "Adam holding his empty wallet upside down, embarrassed",
+   "Sam holding out a banknote to Adam, relaxed"
+  ],
+  "hook": "the upside-down empty wallet next to the offered banknote",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "sam"
+  ],
+  "reply": "No rush, whenever you can.",
+  "reply_show": "Sam holds out the banknote with a relaxed smile",
+  "reply_tr": {
+   "nl": "Geen haast, wanneer het je uitkomt.",
+   "de": "Keine Eile, wann immer du kannst.",
+   "fr": "Rien ne presse, quand tu peux.",
+   "es": "Sin prisa, cuando puedas.",
+   "it": "Nessuna fretta, quando puoi.",
+   "pt": "Sem pressa, quando puderes.",
+   "tr": "Acelesi yok, ne zaman istersen.",
+   "pl": "Bez pośpiechu, kiedy będziesz mógł.",
+   "uk": "Не поспішай, коли зможеш.",
+   "ar": "لا داعي للعجلة، متى استطعت.",
+   "fa": "عجله‌ای نیست، هر وقت تونستی.",
+   "hi": "कोई जल्दी नहीं, जब हो सके।",
+   "zh": "不急，你方便的时候再说。",
+   "ja": "急がなくていいよ、いつでも。",
+   "ko": "급할 거 없어, 될 때 줘."
+  }
+ },
+ "c_on_second_thoughts_id_rather_stay_in": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman opens the front door to go out, sees a cold storm of wind and rain, and turns back toward her cosy sofa, taking her coat off",
+  "moment": "At the open front door of a home in the evening: outside, heavy rain blows sideways and a bare tree bends in the wind; Leila, wearing a coat and holding an umbrella, has turned back from the doorway and is already slipping one arm out of her coat, looking over at a cosy sofa with a blanket and a steaming mug by a warm lamp",
+  "show": [
+   "open front door with heavy sideways rain and a bending tree outside",
+   "Leila turning back, slipping off her coat, umbrella in hand",
+   "a cosy sofa with a blanket and a steaming mug by a warm lamp"
+  ],
+  "hook": "the coat coming off while the storm rages at the open door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_have_you_ever_been_abroad_on_your_own": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a student with a big new backpack asks an older woman about travelling alone, and the woman proudly shows a photo of herself alone with a backpack in the mountains",
+  "moment": "On a park bench: Nika sits with a huge brand-new travel backpack at her feet and asks with curious, slightly nervous eyes; Rosa beside her proudly holds up an old printed photo of her younger self alone with a backpack in front of snowy mountains, smiling",
+  "show": [
+   "park bench",
+   "Nika with a huge new travel backpack at her feet, curious",
+   "Rosa holding up an old photo of her younger self alone with a backpack in snowy mountains, proud"
+  ],
+  "hook": "the old photo of young Rosa alone in the mountains",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ],
+  "reply": "Yes, when I was your age. It was the best trip of my life!",
+  "reply_show": "Rosa proudly holds up the old photo of her younger self alone in the mountains",
+  "reply_tr": {
+   "nl": "Ja, toen ik zo oud was als jij. Het was de mooiste reis van mijn leven!",
+   "de": "Ja, als ich in deinem Alter war. Es war die beste Reise meines Lebens!",
+   "fr": "Oui, à ton âge. C'était le plus beau voyage de ma vie !",
+   "es": "Sí, cuando tenía tu edad. ¡Fue el mejor viaje de mi vida!",
+   "it": "Sì, alla tua età. È stato il viaggio più bello della mia vita!",
+   "pt": "Sim, quando tinha a tua idade. Foi a melhor viagem da minha vida!",
+   "tr": "Evet, senin yaşındayken. Hayatımın en güzel yolculuğuydu!",
+   "pl": "Tak, w twoim wieku. To była najlepsza podróż mojego życia!",
+   "uk": "Так, коли була твого віку. Це була найкраща подорож у моєму житті!",
+   "ar": "نعم، عندما كنت في عمرك. كانت أجمل رحلة في حياتي!",
+   "fa": "آره، هم‌سن تو بودم. بهترین سفر عمرم بود!",
+   "hi": "हाँ, जब मैं तुम्हारी उम्र की थी। वह मेरी ज़िंदगी की सबसे अच्छी यात्रा थी!",
+   "zh": "去过，在你这个年纪。那是我这辈子最棒的旅行！",
+   "ja": "うん、あなたの年の頃にね。人生最高の旅だったわ！",
+   "ko": "응, 네 나이 때. 내 인생 최고의 여행이었어!"
+  }
  }
 }
