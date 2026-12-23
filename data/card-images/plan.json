@@ -172378,8 +172378,17 @@
   "en": "I have been home since yesterday.",
   "character": "leila",
   "file": "pat_en_have_been_1.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHegTijPsY",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Omid in pyjamas and scarf at the door, sofa with blanket behind, Adam brings soup and oranges"
+  },
   "order": 7157,
   "situation": "Setting: in a cozy family living room. Leila is talking. Timo is listening. Leila is the one saying \"I have been home since yesterday.\" to Timo.",
   "cast": [
@@ -172558,8 +172567,17 @@
   "en": "I have been chosen as the manager.",
   "character": "adam",
   "file": "pat_en_have_been_8.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHegWbeJAA",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "Adam with a box and plant by a glass office, Leila shakes his hand, colleagues clap"
+  },
   "order": 7164,
   "situation": "Setting: in an office. Adam is smiling. Sofia is listening. Adam is the one saying \"I have been chosen as the manager.\" to Sofia.",
   "cast": [
@@ -172806,8 +172824,17 @@
   "en": "He’s a well-known chef.",
   "character": "leila",
   "file": "pat_en_compound_adj_9.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHegToUEYY",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "chef in tall white hat comes out with a dish, diners raise phones, Zara and Leila excited; crowded"
+  },
   "order": 7175,
   "situation": "Setting: in a cozy family living room. Leila is talking. A chef is listening. Leila is the one saying \"He’s a well-known chef.\" to a chef.",
   "cast": [
@@ -173488,8 +173515,17 @@
   "en": "Bring my phone when you come.",
   "character": "timo",
   "file": "pat_en_get_bring_take_2.webp",
-  "status": "todo",
-  "canvaMediaId": null,
+  "status": "made",
+  "canvaMediaId": "MAHegeJ-mc4",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Leila in the garden points through the kitchen window, Sam with snack tray and her phone"
+  },
   "order": 7201,
   "situation": "Setting: in a cozy family living room. Timo is smiling and is holding a phone, talking on a phone. Sam is listening. Timo is the one saying \"Bring my phone when you come.\" to Sam.",
   "cast": [
@@ -174411,6 +174447,16 @@
    "correctness": 1,
    "total": 8,
    "note": "dog stares up at the cake, Sam puts a cake on the fridge; two cakes drawn"
+  },
+  "redoMediaId": "MAHegXtIVVQ",
+  "redoReview": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 2,
+   "total": 10,
+   "note": "remake: one cake only, Sam slides it onto the fridge, dog looks up, Leila points"
   },
   "size": [
    720,
