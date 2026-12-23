@@ -40308,5 +40308,213 @@
   "cast": [
    "nika"
   ]
+ },
+ "pat_en_articles_7": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at a station kiosk a man takes a sip of coffee and pulls a disgusted face, and his wife laughs and points to a nice cafe across the street",
+  "moment": "At a small station kiosk: Sam holds a paper coffee cup, has just taken a sip and pulls a disgusted face with his tongue out; Leila beside him laughs and points across the street to a cosy little cafe with plants in the window",
+  "show": [
+   "small station kiosk",
+   "Sam with a paper coffee cup, disgusted face, tongue out",
+   "Leila laughing, pointing across the street",
+   "a cosy little cafe with plants in the window across the street"
+  ],
+  "hook": "the disgusted face over the paper coffee cup",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Let's go to Zara's cafe instead.",
+  "reply_show": "Leila laughs and points to the cosy cafe across the street",
+  "reply_tr": {
+   "nl": "Laten we dan naar het café van Zara gaan.",
+   "de": "Gehen wir lieber in Zaras Café.",
+   "fr": "Allons plutôt au café de Zara.",
+   "es": "Mejor vamos al café de Zara.",
+   "it": "Andiamo al bar di Zara, piuttosto.",
+   "pt": "Vamos antes ao café da Zara.",
+   "tr": "Hadi onun yerine Zara'nın kafesine gidelim.",
+   "pl": "Chodźmy lepiej do kawiarni Zary.",
+   "uk": "Ходімо краще до кав'ярні Зари.",
+   "ar": "لنذهب إلى مقهى زارا بدلاً من ذلك.",
+   "fa": "بیا به‌جاش بریم کافهٔ زارا.",
+   "hi": "चलो, इसके बजाय ज़ारा के कैफ़े चलते हैं।",
+   "zh": "我们还是去扎拉的咖啡馆吧。",
+   "ja": "代わりにザラのカフェに行こうよ。",
+   "ko": "차라리 자라네 카페로 가자."
+  }
+ },
+ "pat_en_articles_4": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "an old couple watch the TV news showing a big storm and flooded streets; he shakes his head sadly and she takes his hand",
+  "moment": "In a living room in the evening: on the TV screen, a picture of a big storm with dark clouds, bent trees and a flooded street, with no writing on the screen; Yusuf on the sofa shakes his head sadly with his hand on his forehead; Rosa beside him puts her hand on his and looks worried at the screen",
+  "show": [
+   "living room in the evening",
+   "TV showing a big storm, bent trees and a flooded street, no writing",
+   "Yusuf shaking his head sadly, hand on forehead",
+   "Rosa holding his hand, worried"
+  ],
+  "hook": "the flooded street on the TV screen",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Oh no, I hope everyone is safe.",
+  "reply_show": "Rosa holds Yusuf's hand and looks worried at the screen",
+  "reply_tr": {
+   "nl": "O nee, ik hoop dat iedereen veilig is.",
+   "de": "Oh nein, hoffentlich sind alle in Sicherheit.",
+   "fr": "Oh non, j'espère que tout le monde va bien.",
+   "es": "Ay, no, espero que todos estén a salvo.",
+   "it": "Oh no, spero che stiano tutti bene.",
+   "pt": "Ai não, espero que estejam todos bem.",
+   "tr": "Eyvah, umarım herkes güvendedir.",
+   "pl": "O nie, mam nadzieję, że wszyscy są bezpieczni.",
+   "uk": "Ой ні, сподіваюся, всі в безпеці.",
+   "ar": "يا إلهي، أتمنى أن يكون الجميع بخير.",
+   "fa": "وای نه، امیدوارم همه سالم باشن.",
+   "hi": "अरे नहीं, उम्मीद है सब सुरक्षित हैं।",
+   "zh": "天哪，希望大家都平安。",
+   "ja": "まあ、みんな無事だといいけど。",
+   "ko": "어머, 다들 무사하면 좋겠어요."
+  }
+ },
+ "pat_en_negotiation_12": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a furniture shop an eager salesman praises a sofa, but the customer smiles politely and steps back to look at other shops first",
+  "moment": "In a furniture shop: Adam the eager salesman in a shirt and lanyard spreads both arms proudly over a big yellow sofa; Leila smiles politely, takes a small step back toward the shop door with her handbag on her shoulder and raises one hand gently",
+  "show": [
+   "furniture shop with a big yellow sofa",
+   "Adam the eager salesman with arms spread over the sofa",
+   "Leila smiling politely, stepping back toward the door, one hand raised gently"
+  ],
+  "hook": "the polite step back from the eager salesman",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "Of course, take your time.",
+  "reply_show": "Adam nods and holds the shop door open for her",
+  "reply_tr": {
+   "nl": "Natuurlijk, neem de tijd.",
+   "de": "Natürlich, lassen Sie sich Zeit.",
+   "fr": "Bien sûr, prenez votre temps.",
+   "es": "Claro, tómese su tiempo.",
+   "it": "Certo, si prenda il suo tempo.",
+   "pt": "Claro, não tem pressa.",
+   "tr": "Tabii, acele etmeyin.",
+   "pl": "Oczywiście, proszę się nie spieszyć.",
+   "uk": "Звісно, не поспішайте.",
+   "ar": "بالطبع، خذي وقتك.",
+   "fa": "حتماً، عجله نکنید.",
+   "hi": "ज़रूर, आराम से देखिए।",
+   "zh": "当然，您慢慢看。",
+   "ja": "もちろんです、ごゆっくり。",
+   "ko": "물론이죠, 천천히 보세요."
+  }
+ },
+ "pat_en_have_been_10": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a young man rushes into a meeting room with his laptop and coffee, but the room is empty and a colleague at the door shrugs and tells him the meeting is cancelled",
+  "moment": "At the door of an empty meeting room with all chairs neatly pushed in: Adam hurries in out of breath, laptop under his arm and a coffee cup in his hand; Leila leaning in the doorway shrugs with both palms up and a small smile",
+  "show": [
+   "empty meeting room with all chairs pushed in",
+   "Adam hurrying in with a laptop and a coffee cup, out of breath",
+   "Leila in the doorway shrugging with palms up"
+  ],
+  "hook": "the completely empty meeting room",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "Great, more time for coffee!",
+  "reply_show": "Adam relaxes, smiles and lifts his coffee cup",
+  "reply_tr": {
+   "nl": "Mooi, meer tijd voor koffie!",
+   "de": "Super, mehr Zeit für Kaffee!",
+   "fr": "Super, plus de temps pour le café !",
+   "es": "¡Genial, más tiempo para el café!",
+   "it": "Ottimo, più tempo per il caffè!",
+   "pt": "Ótimo, mais tempo para o café!",
+   "tr": "Harika, kahveye daha çok vakit!",
+   "pl": "Super, więcej czasu na kawę!",
+   "uk": "Чудово, більше часу на каву!",
+   "ar": "رائع، وقت أكثر للقهوة!",
+   "fa": "عالیه، وقت بیشتر برای قهوه!",
+   "hi": "बढ़िया, कॉफ़ी के लिए ज़्यादा समय!",
+   "zh": "太好了，有更多时间喝咖啡了！",
+   "ja": "やった、コーヒーの時間が増えた！",
+   "ko": "잘됐다, 커피 마실 시간이 더 생겼네!"
+  }
+ },
+ "pat_en_prepositions_9": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a man sits inside a train talking on the phone, and through the window we see his wife standing on the station platform talking on her phone",
+  "moment": "Inside a train carriage by the window: Sam sits in his seat holding a phone to his ear and points out of the window; outside on the station platform, Leila stands with a phone at her ear and waves at him",
+  "show": [
+   "inside a train carriage by the window",
+   "Sam in his seat, phone at his ear, pointing out of the window",
+   "Leila outside on the platform, phone at her ear, waving"
+  ],
+  "hook": "the train window between the man on the train and the woman on the platform",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
