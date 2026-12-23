@@ -40404,14 +40404,14 @@
  "pat_en_negotiation_12": {
   "kind": "scene",
   "cat": "CAT_SHOPPING",
-  "idea": "in a furniture shop an eager salesman praises a sofa, but the customer smiles politely and steps back to look at other shops first",
-  "moment": "In a furniture shop: Adam the eager salesman in a shirt and lanyard spreads both arms proudly over a big yellow sofa; Leila smiles politely, takes a small step back toward the shop door with her handbag on her shoulder and raises one hand gently",
+  "idea": "a woman leaving a furniture shop holds three flyers from different shops and looks along a street of furniture shops to compare before buying",
+  "moment": "On a shopping street lined with three furniture shops side by side, each window showing a different sofa: Leila stands on the pavement holding three small shop flyers with sofa pictures fanned out in her hand, looking thoughtfully from one shop window to the next; in the doorway of the first shop Adam the salesman with a lanyard nods and holds the door open",
   "show": [
-   "furniture shop with a big yellow sofa",
-   "Adam the eager salesman with arms spread over the sofa",
-   "Leila smiling politely, stepping back toward the door, one hand raised gently"
+   "shopping street with three furniture shops side by side, each window showing a different sofa",
+   "Leila holding three small flyers with sofa pictures fanned out, looking from window to window",
+   "Adam the salesman in the first shop's doorway, nodding, holding the door open"
   ],
-  "hook": "the polite step back from the eager salesman",
+  "hook": "three flyers fanned out in her hand in front of three shop windows",
   "avoid": [
    "text",
    "numbers",
@@ -40427,7 +40427,7 @@
    "leila"
   ],
   "reply": "Of course, take your time.",
-  "reply_show": "Adam nods and holds the shop door open for her",
+  "reply_show": "Adam nods and holds the shop door open",
   "reply_tr": {
    "nl": "Natuurlijk, neem de tijd.",
    "de": "Natürlich, lassen Sie sich Zeit.",
@@ -40444,7 +40444,8 @@
    "zh": "当然，您慢慢看。",
    "ja": "もちろんです、ごゆっくり。",
    "ko": "물론이죠, 천천히 보세요."
-  }
+  },
+  "redoOf": "pat_en_negotiation_12"
  },
  "pat_en_have_been_10": {
   "kind": "scene",
@@ -40652,6 +40653,171 @@
    "zh": "你可以在星期五之前交。",
    "ja": "金曜日までです。",
    "ko": "금요일까지예요."
+  }
+ },
+ "pat_en_frames_7": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man in bed with a bad cold calls to move a dinner date, pointing from the circled day on his calendar to a later day",
+  "moment": "In a bedroom: Sam sits in bed under a blanket with a red nose, a box of tissues and a thermometer on the bedside table; he holds a phone to his ear with an apologetic face and with his other hand points from a red-circled square on a plain wall calendar to an empty square further along",
+  "show": [
+   "bedroom",
+   "Sam in bed with a red nose, phone at his ear, apologetic",
+   "tissues and a thermometer on the bedside table",
+   "a plain wall calendar with one red-circled square, Sam pointing to a later square"
+  ],
+  "hook": "the finger moving from the circled day to a later day while he is sick in bed",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "pat_en_negotiation_1": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "in a car showroom a man stands between two cars, one plugged into a charger, unable to choose, and the salesman holds out both keys",
+  "moment": "In a bright car showroom: two small family cars stand side by side, one blue with a charging cable plugged into it and one yellow with both a fuel cap and a charging port, steering wheels on the left; Sam stands between them with his hand on his chin, looking from one to the other; Adam the salesman holds out two car keys, one in each hand, and smiles",
+  "show": [
+   "bright car showroom",
+   "a blue car with a charging cable plugged in",
+   "a yellow car with a fuel cap and a charging port",
+   "Sam between them, hand on chin, undecided",
+   "Adam holding out two car keys, one in each hand"
+  ],
+  "hook": "Sam's hand on his chin between the two cars",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ],
+  "reply": "Why not test-drive both?",
+  "reply_show": "Adam holds out two car keys, one in each hand",
+  "reply_tr": {
+   "nl": "Waarom maakt u niet met allebei een proefrit?",
+   "de": "Warum machen Sie nicht mit beiden eine Probefahrt?",
+   "fr": "Pourquoi ne pas essayer les deux ?",
+   "es": "¿Por qué no prueba los dos?",
+   "it": "Perché non le prova tutte e due?",
+   "pt": "Porque não experimenta os dois?",
+   "tr": "Neden ikisini de denemiyorsunuz?",
+   "pl": "Może przejedzie się pan obydwoma?",
+   "uk": "Чому б не протестувати обидві?",
+   "ar": "لماذا لا تجرب القيادة في كلتيهما؟",
+   "fa": "چرا هر دو رو امتحان نمی‌کنید؟",
+   "hi": "क्यों न दोनों की टेस्ट ड्राइव कर लें?",
+   "zh": "为什么不两辆都试驾一下呢？",
+   "ja": "両方試乗してみてはいかがですか？",
+   "ko": "둘 다 시승해 보시는 건 어때요?"
+  }
+ },
+ "pat_en_prepositions_4": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "an old couple look out of their window at new neighbours moving in, and the wife points out that the new neighbour's husband is a doctor",
+  "moment": "At a living room window: Rosa points out of the window at a new neighbour couple carrying a box into the house next door, the husband wearing a white doctor's coat with a stethoscope around his neck; Yusuf beside her peers out with interest and taps his own chest with a pleased smile",
+  "show": [
+   "living room window",
+   "Rosa pointing out of the window",
+   "a new neighbour couple carrying a box next door, the husband in a white doctor's coat with a stethoscope",
+   "Yusuf peering out, tapping his chest, pleased"
+  ],
+  "hook": "the stethoscope on the new neighbour carrying a moving box",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Good, a doctor next door!",
+  "reply_show": "Yusuf taps his chest with a pleased smile",
+  "reply_tr": {
+   "nl": "Mooi, een dokter naast de deur!",
+   "de": "Gut, ein Arzt nebenan!",
+   "fr": "Super, un médecin à côté !",
+   "es": "¡Qué bien, un médico al lado!",
+   "it": "Bene, un medico qui accanto!",
+   "pt": "Ótimo, um médico ao lado!",
+   "tr": "Güzel, yan tarafta bir doktor!",
+   "pl": "Świetnie, lekarz za ścianą!",
+   "uk": "Чудово, лікар по сусідству!",
+   "ar": "جيد، طبيب بجوارنا!",
+   "fa": "چه خوب، یه دکتر همسایه‌مونه!",
+   "hi": "बढ़िया, पड़ोस में डॉक्टर!",
+   "zh": "太好了，隔壁就有医生！",
+   "ja": "いいね、お隣にお医者さんだ！",
+   "ko": "잘됐네, 옆집에 의사가 있다니!"
+  }
+ },
+ "pat_en_prepositions_1": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a flower stall an old man holds a huge bouquet of roses and raises an eyebrow at the seller, his hand on his wallet",
+  "moment": "At a market flower stall full of buckets of flowers: Yusuf holds up a huge bouquet of red roses in one hand and puts his other hand on the wallet in his vest pocket, looking at the seller Adam with one eyebrow raised; Adam in a green apron smiles warmly and reaches for wrapping paper",
+  "show": [
+   "market flower stall with buckets of flowers",
+   "Yusuf holding a huge bouquet of red roses, eyebrow raised",
+   "Yusuf's hand on the wallet in his vest pocket",
+   "Adam in a green apron smiling, reaching for wrapping paper"
+  ],
+  "hook": "the hand on the wallet while holding the huge bouquet",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "adam"
+  ],
+  "reply": "For you, a special price!",
+  "reply_show": "Adam smiles warmly and reaches for wrapping paper",
+  "reply_tr": {
+   "nl": "Voor u een speciale prijs!",
+   "de": "Für Sie ein Sonderpreis!",
+   "fr": "Pour vous, un prix spécial !",
+   "es": "¡Para usted, un precio especial!",
+   "it": "Per lei, un prezzo speciale!",
+   "pt": "Para si, um preço especial!",
+   "tr": "Size özel fiyat!",
+   "pl": "Dla pana specjalna cena!",
+   "uk": "Для вас — особлива ціна!",
+   "ar": "لك سعر خاص!",
+   "fa": "برای شما، قیمت ویژه!",
+   "hi": "आपके लिए खास दाम!",
+   "zh": "给您特价！",
+   "ja": "あなたには特別価格で！",
+   "ko": "특별히 싸게 드릴게요!"
   }
  }
 }
