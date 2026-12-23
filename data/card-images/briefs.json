@@ -38157,5 +38157,147 @@
    "ja": "まっすぐ、あのドアからです。",
    "ko": "쭉 가셔서 저 문으로 나가세요."
   }
+ },
+ "pat_en_tenses_9": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "on a train platform a young woman about to board promises to phone when she arrives, and her grandmother waves her off",
+  "moment": "On a train platform next to a waiting train with its doors open: Nika with a backpack and a small rolling suitcase stands at the open train door, one foot on the step, and holds her phone up to her ear in a little pretend-call gesture toward her grandmother; Rosa on the platform holds a folded handkerchief and waves goodbye with a warm, slightly teary smile",
+  "show": [
+   "train platform",
+   "train with open doors",
+   "Nika with backpack and small suitcase at the train door",
+   "Nika's phone held to her ear as a pretend call gesture",
+   "Rosa waving goodbye with a handkerchief"
+  ],
+  "hook": "the pretend phone call gesture at the train door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ],
+  "reply": "Have a safe trip, sweetheart!",
+  "reply_show": "Rosa waves goodbye with her handkerchief",
+  "reply_tr": {
+   "nl": "Goede reis, lieverd!",
+   "de": "Gute Reise, mein Schatz!",
+   "fr": "Bon voyage, ma chérie !",
+   "es": "¡Buen viaje, cariño!",
+   "it": "Buon viaggio, tesoro!",
+   "pt": "Boa viagem, querida!",
+   "tr": "İyi yolculuklar, canım!",
+   "pl": "Szerokiej drogi, kochanie!",
+   "uk": "Щасливої дороги, люба!",
+   "ar": "رحلة سعيدة يا حبيبتي!",
+   "fa": "سفر به سلامت عزیزم!",
+   "hi": "सुरक्षित यात्रा करना, बेटी!",
+   "zh": "一路平安，宝贝！",
+   "ja": "気をつけて行ってらっしゃい！",
+   "ko": "조심히 다녀와, 얘야!"
+  }
+ },
+ "pat_en_common_mistakes_5": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a tired family drags their suitcases into a hotel lobby late at night under the moon, and the sleepy receptionist hands them the room key",
+  "moment": "At a small hotel reception late at night, dark windows with a bright moon and stars outside: Sam and Leila drag suitcases in, yawning, Sam carrying sleeping Timo on his shoulder; Adam the night receptionist behind the desk, in a dim pool of lamp light, rubs his eye sleepily and holds out a room key on a big wooden key ring",
+  "show": [
+   "small hotel reception at night",
+   "dark window with the moon and stars",
+   "Sam and Leila with suitcases, yawning",
+   "Timo asleep on Sam's shoulder",
+   "Adam the sleepy receptionist holding out a room key"
+  ],
+  "hook": "the moon in the window and the sleeping child on the shoulder",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo",
+   "adam"
+  ],
+  "reply": "Welcome! Here's your key.",
+  "reply_show": "Adam holds out the room key on a wooden key ring",
+  "reply_tr": {
+   "nl": "Welkom! Hier is uw sleutel.",
+   "de": "Willkommen! Hier ist Ihr Schlüssel.",
+   "fr": "Bienvenue ! Voici votre clé.",
+   "es": "¡Bienvenidos! Aquí tienen la llave.",
+   "it": "Benvenuti! Ecco la vostra chiave.",
+   "pt": "Bem-vindos! Aqui está a chave.",
+   "tr": "Hoş geldiniz! Anahtarınız burada.",
+   "pl": "Witamy! Oto klucz.",
+   "uk": "Ласкаво просимо! Ось ваш ключ.",
+   "ar": "أهلاً بكم! هذا مفتاحكم.",
+   "fa": "خوش اومدید! اینم کلیدتون.",
+   "hi": "स्वागत है! यह रही आपकी चाबी।",
+   "zh": "欢迎！这是你们的钥匙。",
+   "ja": "ようこそ！こちらが鍵です。",
+   "ko": "어서 오세요! 열쇠 여기 있습니다."
+  }
+ },
+ "pat_en_tenses_2": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a bored boy presses his face to a rain-streaked window looking at a flooded garden after days of rain, and his grandfather brings out a board game",
+  "moment": "In a living room by a big window streaked with rain; outside the garden is soaked, with big puddles, a drooping football goal and a muddy ball: Timo sits on the window seat, chin on his hands, face close to the glass, bored and sad; Yusuf walks up behind him holding a board game box with a playful wink",
+  "show": [
+   "big window streaked with rain",
+   "soaked garden with big puddles and a muddy football",
+   "Timo bored at the window, chin on his hands",
+   "Yusuf bringing a board game box"
+  ],
+  "hook": "the flooded garden with the muddy ball after days of rain",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "timo",
+   "yusuf"
+  ],
+  "reply": "Then let's play a game inside.",
+  "reply_show": "Yusuf holds up a board game box with a wink",
+  "reply_tr": {
+   "nl": "Laten we dan binnen een spelletje doen.",
+   "de": "Dann spielen wir drinnen ein Spiel.",
+   "fr": "Alors jouons à un jeu à l'intérieur.",
+   "es": "Entonces juguemos a algo dentro.",
+   "it": "Allora giochiamo a qualcosa dentro.",
+   "pt": "Então vamos jogar um jogo cá dentro.",
+   "tr": "O zaman içeride oyun oynayalım.",
+   "pl": "To zagrajmy w coś w domu.",
+   "uk": "Тоді пограймо в гру вдома.",
+   "ar": "إذن لنلعب لعبة في الداخل.",
+   "fa": "پس بیا تو خونه بازی کنیم.",
+   "hi": "तो चलो अंदर कोई खेल खेलते हैं।",
+   "zh": "那我们在家里玩游戏吧。",
+   "ja": "じゃあ家の中でゲームしよう。",
+   "ko": "그럼 안에서 게임하자."
+  }
  }
 }
