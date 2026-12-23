@@ -38859,5 +38859,140 @@
    "ja": "大丈夫、僕が運転するよ。",
    "ko": "괜찮아요, 제가 운전할게요."
   }
+ },
+ "pat_en_workplace_7": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in a job interview the interviewer asks a young man why he left his last job, and he explains with an open honest gesture",
+  "moment": "In a small bright meeting room with a table and two chairs: Omid as the interviewer in a suit jacket sits behind the table with a blank folder and a pen, leaning forward with a curious raised eyebrow; Adam across from him in a neat shirt sits upright, a little nervous, and opens both hands in an honest explaining gesture",
+  "show": [
+   "small meeting room with a table",
+   "Omid in a suit jacket with a blank folder, leaning forward, curious",
+   "Adam in a neat shirt, a little nervous, explaining with open hands"
+  ],
+  "hook": "the interviewer's curious lean across the table",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "I wanted a new challenge.",
+  "reply_show": "Adam opens both hands in an honest explaining gesture",
+  "reply_tr": {
+   "nl": "Ik wilde een nieuwe uitdaging.",
+   "de": "Ich wollte eine neue Herausforderung.",
+   "fr": "Je voulais un nouveau défi.",
+   "es": "Quería un nuevo reto.",
+   "it": "Volevo una nuova sfida.",
+   "pt": "Queria um novo desafio.",
+   "tr": "Yeni bir meydan okuma istedim.",
+   "pl": "Chciałem nowego wyzwania.",
+   "uk": "Я хотів нового виклику.",
+   "ar": "أردت تحدياً جديداً.",
+   "fa": "دنبال یه چالش تازه بودم.",
+   "hi": "मुझे एक नई चुनौती चाहिए थी।",
+   "zh": "我想要新的挑战。",
+   "ja": "新しい挑戦がしたかったんです。",
+   "ko": "새로운 도전을 원했어요."
+  }
+ },
+ "pat_en_word_pairs_8": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "walking home after a birthday party a woman tells her husband it was fun and the host is really funny, still laughing",
+  "moment": "On a street at night under a street lamp, walking home: Leila holds a small party balloon on a string and a slice of cake wrapped in a napkin, laughing so hard she wipes a tear from her eye; Sam beside her, wearing a paper party hat still on his head, grins and nods",
+  "show": [
+   "street at night under a street lamp",
+   "Leila laughing, wiping a tear, holding a balloon and a wrapped slice of cake",
+   "Sam grinning with a paper party hat still on his head"
+  ],
+  "hook": "the party hat still on his head on the way home",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Yes, I haven't laughed so much in ages!",
+  "reply_show": "Sam grins and nods, the party hat still on",
+  "reply_tr": {
+   "nl": "Ja, ik heb in tijden niet zo gelachen!",
+   "de": "Ja, ich habe ewig nicht so viel gelacht!",
+   "fr": "Oui, je n'avais pas autant ri depuis longtemps !",
+   "es": "¡Sí, hacía siglos que no me reía tanto!",
+   "it": "Sì, non ridevo così da secoli!",
+   "pt": "Sim, há séculos que não me ria tanto!",
+   "tr": "Evet, uzun zamandır bu kadar gülmemiştim!",
+   "pl": "Tak, dawno się tak nie śmiałem!",
+   "uk": "Так, я давно так не сміявся!",
+   "ar": "نعم، لم أضحك هكذا منذ زمن!",
+   "fa": "آره، خیلی وقت بود این‌قدر نخندیده بودم!",
+   "hi": "हाँ, मैं बहुत दिनों बाद इतना हँसा!",
+   "zh": "是啊，好久没笑得这么开心了！",
+   "ja": "うん、こんなに笑ったのは久しぶりだよ！",
+   "ko": "응, 이렇게 웃은 건 정말 오랜만이야!"
+  }
+ },
+ "pat_en_errands_8": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at the town hall counter an old woman asks if she has to fill in a form, and the clerk slides a blank form and a pen across to her",
+  "moment": "At a counter in a town hall service desk with plain walls: Rosa stands at the counter holding her handbag and an envelope, leaning in with a questioning tilt of her head; Adam the clerk behind the counter slides a blank sheet of paper with only empty boxes and lines, no writing, and a pen across the counter to her with a helpful smile",
+  "show": [
+   "town hall service counter",
+   "Rosa with her handbag and an envelope, questioning",
+   "Adam the clerk sliding a blank form with empty boxes and a pen across the counter"
+  ],
+  "hook": "the blank form and pen slid across the counter",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ],
+  "reply": "Yes, please fill in this one.",
+  "reply_show": "Adam slides the blank form and pen to Rosa",
+  "reply_tr": {
+   "nl": "Ja, vult u deze maar in.",
+   "de": "Ja, bitte füllen Sie dieses aus.",
+   "fr": "Oui, remplissez celui-ci, s'il vous plaît.",
+   "es": "Sí, rellene este, por favor.",
+   "it": "Sì, compili questo, per favore.",
+   "pt": "Sim, preencha este, por favor.",
+   "tr": "Evet, lütfen bunu doldurun.",
+   "pl": "Tak, proszę wypełnić ten.",
+   "uk": "Так, заповніть, будь ласка, цей.",
+   "ar": "نعم، املئي هذا من فضلك.",
+   "fa": "بله، لطفاً این رو پر کنید.",
+   "hi": "हाँ, कृपया यह वाला भरिए।",
+   "zh": "是的，请填写这张。",
+   "ja": "はい、こちらにご記入ください。",
+   "ko": "네, 이걸 작성해 주세요."
+  }
  }
 }
