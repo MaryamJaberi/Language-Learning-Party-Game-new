@@ -41749,5 +41749,125 @@
    "ja": "えー、お大事に！また今度行こう。",
    "ko": "아이고, 얼른 나아! 다음에 가자."
   }
+ },
+ "c_lets_not_rush_into_anything": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "at a car dealer a man is about to sign for a shiny new car straight away, and his wife gently puts her hand on his pen to stop him",
+  "moment": "In a car showroom beside a shiny new red car with the steering wheel on the left: Sam leans over a small desk, pen already touching a blank form, eager and excited; Leila calmly places her hand over his hand and the pen, shaking her head slightly with a gentle smile; a salesman, Omid, waits behind the desk",
+  "show": [
+   "car showroom with a shiny red car, steering wheel on the left",
+   "Sam leaning over a desk, pen on a blank form, eager",
+   "Leila's hand over his hand and pen, gentle head shake",
+   "Omid as the salesman waiting behind the desk"
+  ],
+  "hook": "Leila's hand stopping the pen",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "omid"
+  ]
+ },
+ "c_its_the_location_that_makes_it_expensive": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in a tiny, almost empty flat a surprised viewer looks at the small room, and the estate agent proudly opens the window to a stunning canal view",
+  "moment": "In a very small bare flat with one tiny bed: Adam looks around with raised eyebrows at the cramped room; Zara, a grown-up woman estate agent in a blazer, swings open the big window to show a beautiful Amsterdam canal with boats, bridges and old gabled houses right outside, smiling proudly",
+  "show": [
+   "very small bare flat with one tiny bed",
+   "Adam looking around with raised eyebrows, unsure",
+   "Zara as a grown-up estate agent in a blazer opening a big window",
+   "beautiful canal view with boats, a bridge and gabled houses"
+  ],
+  "hook": "the tiny room next to the stunning canal view",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "I see, you're paying for the view.",
+  "reply_show": "Adam turns from the tiny room to the window and nods slowly",
+  "reply_tr": {
+   "nl": "Ik snap het, je betaalt voor het uitzicht.",
+   "de": "Verstehe, man zahlt für die Aussicht.",
+   "fr": "Je vois, on paie la vue.",
+   "es": "Ya veo, se paga la vista.",
+   "it": "Capisco, si paga la vista.",
+   "pt": "Percebo, paga-se a vista.",
+   "tr": "Anlıyorum, manzaraya para ödüyorsun.",
+   "pl": "Rozumiem, płaci się za widok.",
+   "uk": "Зрозуміло, платиш за краєвид.",
+   "ar": "فهمت، أنت تدفع ثمن المنظر.",
+   "fa": "فهمیدم، پول منظره رو می‌دی.",
+   "hi": "समझ गया, पैसे नज़ारे के हैं।",
+   "zh": "明白了，你付的是风景的钱。",
+   "ja": "なるほど、眺めにお金を払うんですね。",
+   "ko": "알겠어요, 전망값이군요."
+  }
+ },
+ "c_im_trying_to_cut_down_on_flying": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a friend shows a picture of a plane for a trip, but the woman shakes her head kindly and points to a train instead",
+  "moment": "At a kitchen table with a big paper map of Europe with no writing spread out: Omid holds up a toy-sized model plane, excited; Leila gently pushes the plane aside and instead places a small model train on the map, smiling and pointing at a green tree beside her window",
+  "show": [
+   "kitchen table with a big blank map of Europe",
+   "Omid holding a small model plane, excited",
+   "Leila pushing the plane aside and placing a small model train on the map",
+   "a green tree outside the window"
+  ],
+  "hook": "the model plane pushed aside for the model train",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "Good idea, the train is nicer anyway.",
+  "reply_show": "Omid puts the plane down and nods at the train",
+  "reply_tr": {
+   "nl": "Goed idee, de trein is toch fijner.",
+   "de": "Gute Idee, der Zug ist sowieso schöner.",
+   "fr": "Bonne idée, le train est plus agréable de toute façon.",
+   "es": "Buena idea, el tren es más agradable de todos modos.",
+   "it": "Buona idea, il treno è comunque più piacevole.",
+   "pt": "Boa ideia, o comboio é mais agradável de qualquer forma.",
+   "tr": "İyi fikir, tren zaten daha güzel.",
+   "pl": "Dobry pomysł, pociąg i tak jest przyjemniejszy.",
+   "uk": "Гарна ідея, поїзд і так приємніший.",
+   "ar": "فكرة جيدة، القطار أجمل على أي حال.",
+   "fa": "فکر خوبیه، قطار که قشنگ‌تره.",
+   "hi": "अच्छा विचार है, ट्रेन वैसे भी बेहतर है।",
+   "zh": "好主意，反正火车更舒服。",
+   "ja": "いいね、どうせ電車の方が快適だし。",
+   "ko": "좋은 생각이야, 기차가 더 좋기도 하고."
+  }
  }
 }
