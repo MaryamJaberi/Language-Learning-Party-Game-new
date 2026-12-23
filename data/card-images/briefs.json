@@ -38628,5 +38628,236 @@
    "ja": "すごい、何を作ったの？",
    "ko": "와, 뭘 지었어?"
   }
+ },
+ "pat_en_word_pairs_2": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "in a lecture hall a student's pen has run dry and she asks the classmate next to her to lend her one, and he hands her a spare",
+  "moment": "In a university lecture hall with rows of desks: Nika shakes her dry pen over her blank notebook with a frustrated face, a few broken scribble marks that do not work; Adam, her classmate beside her, already holds out a spare blue pen from his open pencil case with a friendly smile",
+  "show": [
+   "university lecture hall with rows of desks",
+   "Nika shaking a dry pen over a blank notebook, frustrated",
+   "Adam holding out a spare pen from his pencil case"
+  ],
+  "hook": "the dry pen being shaken over the empty notebook",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Sure, here you go.",
+  "reply_show": "Adam hands Nika a spare blue pen",
+  "reply_tr": {
+   "nl": "Tuurlijk, alsjeblieft.",
+   "de": "Klar, bitte schön.",
+   "fr": "Bien sûr, tiens.",
+   "es": "Claro, toma.",
+   "it": "Certo, tieni.",
+   "pt": "Claro, toma.",
+   "tr": "Tabii, buyur.",
+   "pl": "Jasne, proszę.",
+   "uk": "Звісно, тримай.",
+   "ar": "بالتأكيد، تفضلي.",
+   "fa": "حتماً، بفرما.",
+   "hi": "ज़रूर, यह लो।",
+   "zh": "当然，给你。",
+   "ja": "いいよ、はい。",
+   "ko": "그럼, 여기."
+  }
+ },
+ "pat_en_errands_3": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a shoe shop counter a woman returns a pair of shoes that are much too small, and the shop assistant takes the box back",
+  "moment": "At the counter of a shoe shop with shelves of shoes behind: Leila puts an open shoe box on the counter and holds up one shoe next to her foot to show it is far too small, her toes clearly longer than the shoe; Adam the shop assistant behind the counter nods understandingly and reaches for the box",
+  "show": [
+   "shoe shop counter with shelves of shoes",
+   "open shoe box on the counter",
+   "Leila holding a shoe next to her foot, clearly too small",
+   "Adam the shop assistant reaching for the box"
+  ],
+  "hook": "the shoe held next to a foot that is much longer",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Of course, do you have the receipt?",
+  "reply_show": "Adam reaches for the shoe box with an open hand",
+  "reply_tr": {
+   "nl": "Natuurlijk, heeft u de bon?",
+   "de": "Natürlich, haben Sie den Kassenbon?",
+   "fr": "Bien sûr, vous avez le ticket ?",
+   "es": "Claro, ¿tiene el tique?",
+   "it": "Certo, ha lo scontrino?",
+   "pt": "Claro, tem o talão?",
+   "tr": "Tabii, fişiniz var mı?",
+   "pl": "Oczywiście, ma pani paragon?",
+   "uk": "Звісно, у вас є чек?",
+   "ar": "بالطبع، هل معك الإيصال؟",
+   "fa": "حتماً، رسیدش رو دارید؟",
+   "hi": "ज़रूर, क्या आपके पास रसीद है?",
+   "zh": "当然，您有收据吗？",
+   "ja": "かしこまりました、レシートはお持ちですか？",
+   "ko": "물론이죠, 영수증 있으세요?"
+  }
+ },
+ "pat_en_errands_9": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant a mother stops the waiter from serving her son a dish with egg on it because he is allergic, and the waiter offers another dish",
+  "moment": "At a restaurant table: Adam the waiter is about to set down a plate with a fried egg on top in front of Timo; Leila quickly raises her hand flat between the plate and Timo with a serious, worried face; Timo looks at the egg and leans back",
+  "show": [
+   "restaurant table",
+   "Adam the waiter holding a plate with a fried egg on top",
+   "Leila raising her hand to stop the plate, worried",
+   "Timo leaning back from the egg"
+  ],
+  "hook": "the mother's hand stopping the plate with the fried egg",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "timo",
+   "adam"
+  ],
+  "reply": "No problem, I'll bring one without egg.",
+  "reply_show": "Adam pulls the plate back with an apologetic nod",
+  "reply_tr": {
+   "nl": "Geen probleem, ik breng er een zonder ei.",
+   "de": "Kein Problem, ich bringe eins ohne Ei.",
+   "fr": "Pas de problème, j'en apporte un sans œuf.",
+   "es": "No pasa nada, le traigo uno sin huevo.",
+   "it": "Nessun problema, ne porto uno senza uovo.",
+   "pt": "Sem problema, trago um sem ovo.",
+   "tr": "Sorun değil, yumurtasız getiririm.",
+   "pl": "Nie ma problemu, przyniosę bez jajka.",
+   "uk": "Без проблем, принесу без яйця.",
+   "ar": "لا مشكلة، سأحضر واحداً بدون بيض.",
+   "fa": "مشکلی نیست، یکی بدون تخم‌مرغ میارم.",
+   "hi": "कोई बात नहीं, मैं बिना अंडे वाला लाता हूँ।",
+   "zh": "没问题，我给您换一份不加蛋的。",
+   "ja": "大丈夫です、卵なしのものをお持ちします。",
+   "ko": "괜찮습니다, 달걀 없는 걸로 가져올게요."
+  }
+ },
+ "pat_en_adverbs_2": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "outside a cinema a man and woman wait with three tickets for a friend who is always late, and she finally comes running",
+  "moment": "In front of a cinema entrance in the evening, the other moviegoers already gone inside: Sam stands with crossed arms tapping his foot, holding three blank cinema tickets, and rolls his eyes; Leila next to him laughs and points down the street, where Zara, a grown-up woman as tall as Leila, comes running toward them, out of breath, her coat flapping",
+  "show": [
+   "cinema entrance in the evening, almost empty",
+   "Sam with crossed arms holding three blank tickets, rolling his eyes",
+   "Leila laughing and pointing down the street",
+   "Zara running toward them, out of breath"
+  ],
+  "hook": "the three tickets and the friend running late again",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "zara"
+  ],
+  "reply": "Look, here she comes!",
+  "reply_show": "Leila points at Zara running toward them",
+  "reply_tr": {
+   "nl": "Kijk, daar komt ze!",
+   "de": "Schau, da kommt sie!",
+   "fr": "Regarde, la voilà !",
+   "es": "¡Mira, ahí viene!",
+   "it": "Guarda, eccola!",
+   "pt": "Olha, lá vem ela!",
+   "tr": "Bak, işte geliyor!",
+   "pl": "Patrz, idzie!",
+   "uk": "Дивись, ось вона!",
+   "ar": "انظر، ها هي قادمة!",
+   "fa": "نگاه کن، داره میاد!",
+   "hi": "देखो, वह आ रही है!",
+   "zh": "看，她来了！",
+   "ja": "ほら、来たよ！",
+   "ko": "봐, 저기 온다!"
+  }
+ },
+ "pat_en_word_pairs_9": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "in the evening an old man hands his car keys to his grandson-in-law because he avoids driving in the dark",
+  "moment": "In a driveway at dusk, the sky dark blue with the first stars, a car parked with its headlights off: Yusuf squints at the dark road, rubs his eyes, and holds out his car keys; Sam, already in his coat, takes the keys and opens the driver's door on the left side of the car",
+  "show": [
+   "driveway at dusk with a dark blue sky and first stars",
+   "parked car with headlights off",
+   "Yusuf squinting and holding out his car keys",
+   "Sam taking the keys and opening the driver's door on the left"
+  ],
+  "hook": "the keys handed over as night falls",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "sam"
+  ],
+  "reply": "No problem, I'll drive.",
+  "reply_show": "Sam takes the keys and opens the driver's door",
+  "reply_tr": {
+   "nl": "Geen probleem, ik rijd wel.",
+   "de": "Kein Problem, ich fahre.",
+   "fr": "Pas de souci, je conduis.",
+   "es": "No hay problema, conduzco yo.",
+   "it": "Nessun problema, guido io.",
+   "pt": "Não há problema, eu conduzo.",
+   "tr": "Sorun değil, ben sürerim.",
+   "pl": "Nie ma sprawy, ja poprowadzę.",
+   "uk": "Без проблем, я поведу.",
+   "ar": "لا مشكلة، سأقود أنا.",
+   "fa": "مشکلی نیست، من رانندگی می‌کنم.",
+   "hi": "कोई बात नहीं, मैं चला लूँगा।",
+   "zh": "没问题，我来开。",
+   "ja": "大丈夫、僕が運転するよ。",
+   "ko": "괜찮아요, 제가 운전할게요."
+  }
  }
 }
