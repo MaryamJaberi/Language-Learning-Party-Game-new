@@ -40191,5 +40191,122 @@
    "ja": "大丈夫、よくあることですよ！",
    "ko": "괜찮아요, 그럴 수 있죠!"
   }
+ },
+ "pat_en_modals_3": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "after a long moving day a woman has fallen asleep sitting among moving boxes, and two relatives tiptoe in and whisper",
+  "moment": "In a new living room full of stacked cardboard moving boxes: Leila has fallen asleep sitting on the floor against a box, still holding a roll of packing tape, her head tilted; Zara, a grown-up woman as tall as Sam, holds a finger to her lips; Sam beside her gently lays a blanket over Leila",
+  "show": [
+   "living room full of stacked moving boxes",
+   "Leila asleep against a box, still holding packing tape",
+   "Zara, grown-up woman as tall as Sam, finger to her lips",
+   "Sam gently laying a blanket over Leila"
+  ],
+  "hook": "the roll of tape still in the sleeping hand among the boxes",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara",
+   "sam"
+  ],
+  "reply": "Shh, let her sleep.",
+  "reply_show": "Sam gently lays a blanket over Leila",
+  "reply_tr": {
+   "nl": "Sst, laat haar slapen.",
+   "de": "Pst, lass sie schlafen.",
+   "fr": "Chut, laisse-la dormir.",
+   "es": "Shh, déjala dormir.",
+   "it": "Shh, lasciala dormire.",
+   "pt": "Chiu, deixa-a dormir.",
+   "tr": "Şşş, bırak uyusun.",
+   "pl": "Ciii, niech śpi.",
+   "uk": "Тсс, хай спить.",
+   "ar": "صه، دعها تنام.",
+   "fa": "هیس، بذار بخوابه.",
+   "hi": "श्श, उसे सोने दो।",
+   "zh": "嘘，让她睡吧。",
+   "ja": "しーっ、寝かせてあげよう。",
+   "ko": "쉿, 자게 둬."
+  }
+ },
+ "pat_en_conditionals_8": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at the bottom of the station stairs an old woman with a heavy suitcase politely asks a young man for help, and he lifts it for her",
+  "moment": "At the foot of a long stone staircase in a train station: Rosa stands beside a big heavy suitcase, one hand on its handle, looking up the steep stairs and then politely at Adam with a hopeful smile; Adam stops, smiles and bends to grab the suitcase handle with both hands",
+  "show": [
+   "train station with a long steep staircase",
+   "Rosa beside a big heavy suitcase, looking hopeful",
+   "Adam bending to grab the suitcase handle with both hands, smiling"
+  ],
+  "hook": "the heavy suitcase at the bottom of the long staircase",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ],
+  "reply": "Of course! Let me carry it.",
+  "reply_show": "Adam bends and grabs the suitcase handle with both hands",
+  "reply_tr": {
+   "nl": "Natuurlijk! Ik draag hem wel.",
+   "de": "Natürlich! Ich trage ihn.",
+   "fr": "Bien sûr ! Je vais la porter.",
+   "es": "¡Claro! Déjeme llevarla.",
+   "it": "Certo! La porto io.",
+   "pt": "Claro! Deixe-me levá-la.",
+   "tr": "Tabii! Ben taşıyayım.",
+   "pl": "Oczywiście! Zaniosę ją.",
+   "uk": "Звісно! Давайте я понесу.",
+   "ar": "بالطبع! دعيني أحملها.",
+   "fa": "حتماً! بدید من بیارمش.",
+   "hi": "ज़रूर! मैं उठा लेता हूँ।",
+   "zh": "当然！我来帮您提。",
+   "ja": "もちろんです！運びますよ。",
+   "ko": "그럼요! 제가 들어 드릴게요."
+  }
+ },
+ "pat_en_quantity_7": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a woman who travels a lot is heading out again with her well-worn suitcase past a wall full of her travel photos",
+  "moment": "In a hallway: a whole wall is covered with framed photos of Nika smiling in front of a windmill, a pyramid, snowy mountains, a palm beach and a big bridge; Nika, with a backpack on and a well-worn suitcase covered in colourful plain stickers, opens the front door and waves goodbye cheerfully",
+  "show": [
+   "hallway wall covered with framed photos of Nika at a windmill, a pyramid, snowy mountains, a beach and a bridge",
+   "Nika with a backpack and a well-worn suitcase with plain colourful stickers",
+   "Nika opening the front door, waving goodbye"
+  ],
+  "hook": "the wall full of travel photos behind her as she leaves again",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
  }
 }
