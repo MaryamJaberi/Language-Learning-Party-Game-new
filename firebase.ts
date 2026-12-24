@@ -7,8 +7,6 @@ import {
   GoogleAuthProvider, 
   signOut, 
   onAuthStateChanged,
-  deleteUser,
-  reauthenticateWithPopup,
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
   sendPasswordResetEmail,
@@ -20,7 +18,6 @@ import {
   doc, 
   setDoc, 
   getDoc, 
-  deleteDoc,
   collection, 
   getDocs, 
   query, 
@@ -316,77 +313,3 @@ export const fetchSettingsFromCloud = async (userId: string): Promise<GameSettin
   }
 };
 
-// Permanently delete user account and cloud data (Google Play Policy Compliance)
-export const deleteUserAccountAndData = async (userId?: string): Promise<boolean> => {
-  try {
-    const currentUser = auth.currentUser;
-    const uid = userId || currentUser?.uid;
-    if (!uid) return true;
-
-    // 1. Delete user subcollections (matches, weak_cards, mistakes) before revoking Auth
-    const subcollections = ['matches', 'weak_cards', 'mistakes'];
-    for (const sub of subcollections) {
-      try {
-        const snap = await getDocs(collection(db, 'users', uid, sub));
-        await Promise.all(snap.docs.map(docSnap => deleteDoc(doc(db, 'users', uid, sub, docSnap.id))));
-      } catch (subErr) {
-        console.warn(`Cleanup notice for ${sub}:`, subErr);
-      }
-    }
-
-    // 2. Delete user profile document
-    try {
-      await deleteDoc(doc(db, 'users', uid));
-    } catch (docErr) {
-      console.warn('User profile doc cleanup notice:', docErr);
-    }
-
-    // 3. Delete the Firebase Auth User (re-authenticate via Google popup if session is stale)
-    if (currentUser && currentUser.uid === uid) {
-      try {
-        await deleteUser(currentUser);
-      } catch (authErr: any) {
-        if (authErr?.code === 'auth/requires-recent-login') {
-          const isGoogle = currentUser.providerData?.some(p => p.providerId === 'google.com');
-          if (isGoogle) {
-            await reauthenticateWithPopup(currentUser, googleProvider);
-            await deleteUser(currentUser);
-          } else {
-            throw authErr;
-          }
-        } else {
-          throw authErr;
-        }
-      }
-    }
-
-    // 4. Clear all local storage records (both current dor_* and legacy dour_* keys)
-    try {
-      const keysToClear = [
-        'dor_history',
-        'dor_game_history',
-        'dor_personal_records',
-        'dor_settings',
-        'dor_weak_cards',
-        'dor_mistakes_bank',
-        'dor_seen_cards',
-        'dor_local_leaderboard',
-        'dor_device_id',
-        'dor_leitner_state',
-        'dor_training_wheels_config_v1',
-        'dour_local_profile',
-        'dour_match_history',
-        'dour_personal_records',
-        'dour_game_settings'
-      ];
-      keysToClear.forEach(k => localStorage.removeItem(k));
-    } catch (e) {
-      console.warn('Local storage clear notice:', e);
-    }
-
-    return true;
-  } catch (error) {
-    console.error('Error deleting account and data:', error);
-    throw error;
-  }
-};

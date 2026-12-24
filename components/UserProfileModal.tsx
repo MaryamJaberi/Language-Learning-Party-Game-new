@@ -7,7 +7,6 @@ import {
   signInWithGoogle, 
   logOut, 
   fetchUserMatchHistory, 
-  deleteUserAccountAndData,
   isMobileDevice,
   isSamsungBrowser,
   isStandalonePWA,
@@ -16,6 +15,7 @@ import {
   saveLocalPlayerProfile,
   LocalPlayerProfile 
 } from '../firebase';
+import { deleteUserAccountAndData } from '../accountDeletion';
 import { AvatarPickerModal } from './AvatarPickerModal';
 import { ContentStorageSettings } from './ContentStorageSettings';
 import { AppearanceSettingsPanel } from './AppearanceSettingsPanel';
@@ -288,13 +288,18 @@ export const UserProfileModal: React.FC<Props> = ({
     sound.playClick();
     setIsDeletingAccount(true);
     try {
-      await deleteUserAccountAndData(currentUser?.uid);
+      const { leftovers } = await deleteUserAccountAndData(currentUser?.uid);
       if (onAuthChange) onAuthChange(null);
       setCloudHistory([]);
       setDeleteConfirmOpen(false);
-      setDeleteSuccessMsg(tx(isRTL, 'حساب کاربری و کلیه داده‌های شما با موفقیت حذف گردید.', 'Your account and data were permanently deleted.'));
+      setDeleteSuccessMsg(
+        leftovers.length === 0
+          ? tx(isRTL, 'حساب کاربری و کلیه داده‌های شما با موفقیت حذف گردید.', 'Your account and data were permanently deleted.')
+          : tx(isRTL, 'حساب شما حذف شد، ولی بخشی از داده‌های عمومی (امتیاز، دورهمی یا اتاق) پاک نشد. از صفحهٔ حریم خصوصی درخواست حذف آن را بفرستید.', 'Your account was deleted, but some public data (scores, meetups or rooms) could not be removed. Please request its deletion from the privacy page.')
+      );
       sound.playSuccess();
-      setTimeout(() => setDeleteSuccessMsg(null), 4000);
+      // Reload so nothing still held in memory is written back to this device
+      setTimeout(() => window.location.reload(), leftovers.length === 0 ? 4000 : 9000);
     } catch (err) {
       console.error('Delete account error:', err);
       setDeleteSuccessMsg(tx(isRTL, 'خطا در حذف حساب. لطفاً یک‌بار خارج شده، دوباره وارد شوید و مجدداً تلاش کنید.', 'Failed to delete account. Please re-authenticate and try again.'));

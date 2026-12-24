@@ -9,10 +9,9 @@ import {
   query, 
   where, 
   getDocs,
-  serverTimestamp,
   arrayUnion
 } from 'firebase/firestore';
-import { db, auth } from './firebase';
+import { getRoomDb, getRoomSession } from './roomIdentity';
 import { 
   OnlineRoomState, 
   OnlinePlayer, 
@@ -70,7 +69,12 @@ export const createOnlineRoom = async (
   customVoiceLink?: string,
   isPublicMatchmaking: boolean = false
 ): Promise<{ roomId: string; roomCode: string; playerId: number }> => {
-  const roomCode = generateRoomCode();
+  const { db, uid } = await getRoomSession();
+  // Never reuse a code that already belongs to another room
+  let roomCode = generateRoomCode();
+  for (let i = 0; i < 5 && (await getDoc(doc(db, 'rooms', `room_${roomCode.toLowerCase()}`))).exists(); i++) {
+    roomCode = generateRoomCode();
+  }
   const roomId = `room_${roomCode.toLowerCase()}`;
   const deviceId = getDeviceId();
 
@@ -106,7 +110,7 @@ export const createOnlineRoom = async (
     initialTeams.push({ id: 3, color: TeamColor.Yellow, timeRemaining: settings.roundDuration * 1000, isEliminated: false, playerIds: [], score: 0, comboStreak: 0 });
   }
 
-  const currentUid = auth.currentUser?.uid || deviceId;
+  const currentUid = uid || deviceId;
   const roomState: OnlineRoomState = {
     id: roomId,
     code: roomCode,
@@ -146,6 +150,7 @@ export const joinOnlineRoom = async (
   roomCodeInput: string,
   playerNameInput: string
 ): Promise<{ roomId: string; room: OnlineRoomState; playerId: number }> => {
+  const { db, uid } = await getRoomSession();
   const codeClean = roomCodeInput.trim().toUpperCase();
   const roomId = `room_${codeClean.toLowerCase()}`;
   const deviceId = getDeviceId();
@@ -223,6 +228,7 @@ export const joinOnlineRoom = async (
   await updateDoc(roomRef, {
     players: updatedPlayers,
     teams: updatedTeams,
+    participantUids: arrayUnion(uid || deviceId),
     updatedAt: new Date().toISOString()
   });
 
@@ -237,6 +243,7 @@ export const updatePlayerNameInRoom = async (
   playerId: number,
   newName: string
 ): Promise<void> => {
+  const { db } = await getRoomSession();
   const cleanName = newName.trim();
   if (!cleanName) return;
   const roomRef = doc(db, 'rooms', roomId);
@@ -260,7 +267,7 @@ export const subscribeToRoom = (
   onUpdate: (room: OnlineRoomState | null) => void,
   onError?: (err: Error) => void
 ) => {
-  const roomRef = doc(db, 'rooms', roomId);
+  const roomRef = doc(getRoomDb(), 'rooms', roomId);
   return onSnapshot(
     roomRef,
     (snapshot) => {
@@ -285,6 +292,7 @@ export const switchPlayerTeam = async (
   playerId: number, 
   newTeamId: number
 ) => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const snap = await getDoc(roomRef);
   if (!snap.exists()) return;
@@ -315,6 +323,7 @@ export const switchPlayerTeam = async (
  * Host starts the online game
  */
 export const startOnlineGame = async (roomId: string) => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const snap = await getDoc(roomRef);
   if (!snap.exists()) return;
@@ -334,7 +343,10 @@ export const startOnlineGame = async (roomId: string) => {
     roomNative,
     room.settings.cardGameMode || 'mixed'
   );
-  const pool = mixPatternCardsIntoSession(roomTargets, roomNative, roomLevel, regularRoomPool);
+  // Firestore rejects undefined, and optional card fields are often undefined
+  const pool: LanguageCard[] = JSON.parse(
+    JSON.stringify(mixPatternCardsIntoSession(roomTargets, roomNative, roomLevel, regularRoomPool))
+  );
 
   const firstCard = pool.length > 0 ? pool[0] : null;
 
@@ -374,6 +386,7 @@ export const recordOnlineCardAction = async (
   answeringTeamColor: TeamColor,
   timeSpentSeconds: number
 ) => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const snap = await getDoc(roomRef);
   if (!snap.exists()) return;
@@ -426,6 +439,7 @@ export const advanceOnlineTurn = async (
   nextRound: number,
   isGameOver: boolean = false
 ) => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const snap = await getDoc(roomRef);
   if (!snap.exists()) return;
@@ -466,6 +480,7 @@ export const sendReactionToRoom = async (
   sender: string,
   emoji: string
 ) => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const reaction: RoomReaction = {
     id: Math.random().toString(36).substring(2, 9),
@@ -488,6 +503,7 @@ export const syncRoomTimer = async (
   roundTimer: number,
   teams: Team[]
 ) => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   await updateDoc(roomRef, {
     roundTimer,
@@ -514,6 +530,7 @@ export const createOnlineDuelRoom = async (
   sabotageEnabled: boolean = true,
   isPublicMatchmaking: boolean = false
 ): Promise<OnlineDuelRoom> => {
+  const { db, uid } = await getRoomSession();
   const roomId = 'duel_' + Math.random().toString(36).substring(2, 9);
   const roomCode = generateRoomCode();
   const hostId = getDeviceId();
@@ -521,6 +538,8 @@ export const createOnlineDuelRoom = async (
   const duelRoom: OnlineDuelRoom = {
     roomId,
     roomCode,
+    hostUid: uid || hostId,
+    participantUids: [uid || hostId],
     status: 'waiting',
     targetLanguage,
     nativeLanguage,
@@ -559,6 +578,7 @@ export const joinOnlineDuelRoom = async (
   guestName: string,
   guestAvatar: string
 ): Promise<{ room: OnlineDuelRoom; myPlayerRole: 'p1' | 'p2' } | { error: string }> => {
+  const { db, uid } = await getRoomSession();
   const cleanCode = roomCode.trim().toUpperCase();
   const q = query(collection(db, 'rooms'), where('roomCode', '==', cleanCode));
   const snap = await getDocs(q);
@@ -603,6 +623,7 @@ export const joinOnlineDuelRoom = async (
   await updateDoc(doc(db, 'rooms', room.roomId), {
     player2,
     status: 'playing',
+    participantUids: arrayUnion(uid || myId),
     updatedAt: new Date().toISOString()
   });
 
@@ -618,6 +639,7 @@ export const submitOnlineDuelAnswer = async (
   isCorrect: boolean,
   reactionMs: number
 ) => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const snap = await getDoc(roomRef);
   if (!snap.exists()) return;
@@ -705,6 +727,7 @@ export const triggerOnlineDuelSabotage = async (
   roomId: string,
   byPlayerRole: 'p1' | 'p2'
 ) => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const snap = await getDoc(roomRef);
   if (!snap.exists()) return;
@@ -743,6 +766,7 @@ export const triggerOnlineDuelSabotage = async (
  * Rematch an online duel
  */
 export const rematchOnlineDuel = async (roomId: string) => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const snap = await getDoc(roomRef);
   if (!snap.exists()) return;
@@ -774,7 +798,7 @@ export const subscribeToOnlineDuelRoom = (
   onUpdate: (room: OnlineDuelRoom | null) => void,
   onError?: (err: Error) => void
 ) => {
-  const roomRef = doc(db, 'rooms', roomId);
+  const roomRef = doc(getRoomDb(), 'rooms', roomId);
   return onSnapshot(
     roomRef,
     (snapshot) => {
@@ -807,6 +831,7 @@ export const findOnlineDuelMatch = async (
   winningScore: number = 5,
   cards?: LanguageCard[]
 ): Promise<{ room: OnlineDuelRoom; myPlayerRole: 'p1' | 'p2'; isNewRoom: boolean }> => {
+  const { db } = await getRoomSession();
   const myId = getDeviceId();
 
   try {
@@ -824,11 +849,17 @@ export const findOnlineDuelMatch = async (
         data.player1 && 
         !data.player2 && 
         data.player1.id !== myId &&
+        data.participantUids?.length &&
         (data.isPublicMatchmaking !== false)
       ) {
-        const joinResult = await joinOnlineDuelRoom(data.roomCode, playerName, playerAvatar);
-        if (!('error' in joinResult)) {
-          return { room: joinResult.room, myPlayerRole: 'p2', isNewRoom: false };
+        try {
+          const joinResult = await joinOnlineDuelRoom(data.roomCode, playerName, playerAvatar);
+          if (!('error' in joinResult)) {
+            return { room: joinResult.room, myPlayerRole: 'p2', isNewRoom: false };
+          }
+        } catch (joinErr) {
+          // Someone else took the seat or the room is stale: try the next one
+          console.warn('Duel room could not be joined:', joinErr);
         }
       }
     }
@@ -868,6 +899,7 @@ export const findOnlineMultiplayerMatch = async (
   playerName: string,
   settings: GameSettings
 ): Promise<{ roomId: string; room: OnlineRoomState; playerId: number; isHost: boolean }> => {
+  const { db } = await getRoomSession();
   const myId = getDeviceId();
   const maxPlayers = settings.playerCount || 4;
 
@@ -883,13 +915,19 @@ export const findOnlineMultiplayerMatch = async (
       if (
         data.id && 
         Array.isArray(data.players) && 
+        data.participantUids?.length &&
         data.players.length < (data.settings?.playerCount || maxPlayers) &&
         (data.isPublicMatchmaking !== false)
       ) {
         const alreadyIn = data.players.some(p => p.deviceId === myId);
         if (!alreadyIn) {
-          const joinRes = await joinOnlineRoom(data.code, playerName);
-          return { roomId: joinRes.roomId, room: joinRes.room, playerId: joinRes.playerId, isHost: false };
+          try {
+            const joinRes = await joinOnlineRoom(data.code, playerName);
+            return { roomId: joinRes.roomId, room: joinRes.room, playerId: joinRes.playerId, isHost: false };
+          } catch (joinErr) {
+            // Someone else took the seat or the room is stale: try the next one
+            console.warn('Party room could not be joined:', joinErr);
+          }
         } else {
           const existingPlayer = data.players.find(p => p.deviceId === myId);
           return { roomId: data.id, room: data, playerId: existingPlayer?.id || 0, isHost: data.hostId === myId };
@@ -931,6 +969,7 @@ export const spawnDuelAiChallenger = async (
   roomId: string,
   aiName: string = 'رقیب هوشمند (AI)'
 ): Promise<void> => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const snap = await getDoc(roomRef);
   if (!snap.exists()) return;
@@ -961,6 +1000,7 @@ export const addAiTeammatesToPartyRoom = async (
   roomId: string,
   targetCount: number = 4
 ): Promise<void> => {
+  const { db } = await getRoomSession();
   const roomRef = doc(db, 'rooms', roomId);
   const snap = await getDoc(roomRef);
   if (!snap.exists()) return;

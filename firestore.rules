@@ -1,8 +1,14 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    function isSignedIn() {
+    // Any Firebase identity, including the anonymous one that guests get for online rooms
+    function hasIdentity() {
       return request.auth != null;
+    }
+
+    // A real account (Google or email). Anonymous room identities do not count.
+    function isSignedIn() {
+      return hasIdentity() && request.auth.token.firebase.sign_in_provider != 'anonymous';
     }
 
     // Admin authorization: checks verified email or dedicated custom claim
@@ -79,20 +85,68 @@ service cloud.firestore {
         request.resource.data.score is number &&
         request.resource.data.score >= 0 &&
         request.resource.data.score <= 100000;
-      allow update, delete: if isAdmin();
+      allow update: if isAdmin();
+      // Players can remove their own scores (account deletion)
+      allow delete: if isAdmin() || (isSignedIn() && resource.data.uid == request.auth.uid);
     }
 
     // Multiplayer game rooms (Party & 1v1 Online Duel):
-    // Allows both guest and authenticated players with validated status
+    // - Anyone can read (room discovery by code and quick match)
+    // - Guests take part with an anonymous Firebase identity (roomIdentity.ts)
+    // - Only members (participantUids) can change a room; others can only join as a new player
+    // - Nobody can change who owns the room, or remove another member
     match /rooms/{roomId} {
       function isValidRoom() {
         return request.resource.data.status in ['lobby', 'waiting', 'playing', 'round_ended', 'game_over', 'finished'];
       }
 
+      function changedKeys() {
+        return request.resource.data.diff(resource.data).affectedKeys();
+      }
+
+      function isMember() {
+        return hasIdentity() && request.auth.uid in resource.data.get('participantUids', []);
+      }
+
+      function isMemberUpdate() {
+        return isMember() && !changedKeys().hasAny([
+          'id', 'code', 'roomId', 'roomCode', 'hostId', 'hostUid', 'participantUids', 'createdAt'
+        ]);
+      }
+
+      function addsOnlySelf() {
+        return hasIdentity() && !isMember() &&
+          resource.data.participantUids.size() < 32 &&
+          request.resource.data.participantUids == resource.data.participantUids.concat([request.auth.uid]);
+      }
+
+      // Party: append exactly one player and keep everyone who is already there
+      function isPartyJoin() {
+        return addsOnlySelf() &&
+          resource.data.status != 'game_over' &&
+          changedKeys().hasOnly(['players', 'teams', 'participantUids', 'updatedAt']) &&
+          request.resource.data.players.size() == resource.data.players.size() + 1 &&
+          request.resource.data.players[0:resource.data.players.size()] == resource.data.players &&
+          request.resource.data.teams.size() == resource.data.teams.size();
+      }
+
+      // Duel: take the empty second seat of a waiting room
+      function isDuelJoin() {
+        return addsOnlySelf() &&
+          resource.data.status == 'waiting' &&
+          resource.data.get('player2', null) == null &&
+          request.resource.data.status == 'playing' &&
+          changedKeys().hasOnly(['player2', 'status', 'participantUids', 'updatedAt']);
+      }
+
       allow read: if true;
-      allow create: if isValidRoom();
-      allow update: if isValidRoom();
-      allow delete: if isAdmin() || (request.auth != null && resource.data.hostUid == request.auth.uid);
+      allow create: if hasIdentity() &&
+        isValidRoom() &&
+        roomId in [request.resource.data.get('id', ''), request.resource.data.get('roomId', '')] &&
+        request.resource.data.hostUid == request.auth.uid &&
+        request.resource.data.participantUids == [request.auth.uid];
+      allow update: if isValidRoom() && (isAdmin() || isMemberUpdate() || isPartyJoin() || isDuelJoin());
+      allow delete: if isAdmin() || (hasIdentity() && resource.data.hostUid == request.auth.uid);
     }
 
     // Matchmaking queue for quick match finding
