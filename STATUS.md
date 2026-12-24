@@ -89,5 +89,5 @@ The three failures are all in `tests/cardDatabaseIntegrity.test.ts` and have one
 ## Live Link
 
 - Web: https://maryamjaberi.github.io/Language-Learning-Party-Game/ (canonical). The site repo builds and publishes it; this repo publishes only a redirect from the old `-new` address ([`redirect/README.md`](redirect/README.md)).
-- Android: the beta is on Google Play. The latest AAB and APK are in this repo's GitHub Releases (`dor-zaban.aab`, `dor-zaban.apk`).
+- Android: the Play Console app `com.solonovate.dour` is this game (confirmed by Maryam on 2026-12-24), not Dour (Tik-Tak). The beta is on Google Play. The latest AAB and APK are in this repo's GitHub Releases (`dor-zaban.aab`, `dor-zaban.apk`).
 - AI Studio: `language-app-dour.ai.studio`, `language-learning-party-game.ai.studio` (from the brief).

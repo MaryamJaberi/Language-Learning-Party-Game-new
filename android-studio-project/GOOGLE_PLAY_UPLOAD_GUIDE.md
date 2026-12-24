@@ -1,5 +1,7 @@
 # راهنمای گرفتن نسخهٔ گوگل پلی «دور: زبان»
 
+شناسهٔ برنامه در Play Console: `com.solonovate.dour`. این شناسه مال همین بازی است، نه «دور» (تیک‌تاک).
+
 ## روش جدید (خودکار، بدون AI Studio)
 
 اپ اندروید فقط یک پوستهٔ سبک است که سایت بازی را باز می‌کند (کمتر از ۱ مگابایت).
@@ -41,6 +43,6 @@ Play Console → اپ → **Test and release → App integrity → App signing �
 
 1. https://play.google.com/console → **Create app** (نام: `دور: زبان`، نوع: Game، رایگان)
 2. Privacy policy: https://maryamjaberi.github.io/Language-Learning-Party-Game/privacy.html (نشانی قدیمی `/privacy/` هم به همین صفحه می‌رود). اگر رفتار اپ با داده‌ها عوض شد، این صفحه و فرم Data safety در کنسول را با هم به‌روز کنید.
-3. متن فروشگاه: `google_play_metadata/STORE_LISTING_FA.txt` و `STORE_LISTING_EN.txt`
+3. متن فروشگاه: `google_play_metadata/STORE_LISTING_EN.txt` به‌عنوان زبان پیش‌فرض و `STORE_LISTING_FA.txt` به‌عنوان ترجمهٔ فارسی (فقط فارسی‌زبان‌ها آن را می‌بینند)
 4. آیکون: `google_play_metadata/app_icon_512x512.png`
 5. Releases → Internal testing → Create new release → AAB را آپلود کنید (یا بگذارید گردش‌کار خودش بفرستد).
