@@ -42488,5 +42488,179 @@
    "omid",
    "leila"
   ]
+ },
+ "c_they_put_me_on_a_waiting_list": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a woman sits back on a kitchen chair, phone in hand after a call, with a long paper queue of little people drawn on a calendar page, sighing; her friend pats her shoulder",
+  "moment": "In a kitchen: Leila has just put down her phone on the table and slumps back with a long sigh, rubbing her sore shoulder with her other hand; on the table lies a small blank appointment card; Zara, a grown-up woman, sits beside her and pats her arm sympathetically; on the wall calendar many empty blank weeks stretch out, all crossed by one long arrow",
+  "show": [
+   "kitchen table with a phone and a small blank appointment card",
+   "Leila slumped back, sighing, rubbing her sore shoulder",
+   "Zara as a grown-up woman patting her arm sympathetically",
+   "wall calendar with many blank weeks crossed by one long arrow"
+  ],
+  "hook": "the long arrow across the many blank weeks of the calendar",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Oh no, how long do you have to wait?",
+  "reply_show": "Zara pats her arm sympathetically",
+  "reply_tr": {
+   "nl": "O nee, hoe lang moet je wachten?",
+   "de": "Oh nein, wie lange musst du warten?",
+   "fr": "Oh non, tu dois attendre combien de temps ?",
+   "es": "¡Vaya! ¿Cuánto tiempo tienes que esperar?",
+   "it": "Oh no, quanto devi aspettare?",
+   "pt": "Ah não, quanto tempo tens de esperar?",
+   "tr": "Olamaz, ne kadar beklemen gerekiyor?",
+   "pl": "O nie, jak długo musisz czekać?",
+   "uk": "О ні, скільки тобі чекати?",
+   "ar": "يا للأسف، كم عليك أن تنتظري؟",
+   "fa": "ای وای، چقدر باید صبر کنی؟",
+   "hi": "अरे नहीं, कितना इंतज़ार करना होगा?",
+   "zh": "哎呀，你要等多久？",
+   "ja": "えー、どのくらい待つの？",
+   "ko": "저런, 얼마나 기다려야 해?"
+  }
+ },
+ "c_i_stayed_home_so_that_i_could_finish_the_report": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "through a window a man works hard at his laptop at home while outside his friends cycle off happily to the beach; he waves them off and keeps typing",
+  "moment": "In a home study by an open window on a sunny day: Sam sits at a desk with his laptop open, a tall stack of papers and a cold cup of coffee beside him, typing with focus; outside the window Omid and Nika cycle past with beach towels and a ball, waving at him; Sam gives a small wave back without leaving his chair",
+  "show": [
+   "home study by an open sunny window",
+   "Sam typing at his laptop with a tall stack of papers, focused",
+   "outside, Omid and Nika cycling past with beach towels and a ball, waving",
+   "Sam giving a small wave from his chair"
+  ],
+  "hook": "the stack of papers inside while friends cycle off to the beach",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "omid",
+   "nika"
+  ]
+ },
+ "c_in_spite_of_the_delay_we_arrived_on_time": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a family bursts out of a taxi and runs up the steps of a wedding hall just as the doors are closing, out of breath but just in time",
+  "moment": "In front of a wedding hall decorated with white flowers: Sam and Leila in smart clothes run up the steps out of breath, Leila holding up her dress and a wrapped present, Sam fixing his tie; behind them a taxi with its door still open; at the top of the steps Omid, holding the big door, smiles and waves them in just before closing it",
+  "show": [
+   "wedding hall steps with white flowers",
+   "Sam and Leila in smart clothes running up, out of breath, with a wrapped present",
+   "a taxi behind them with its door open",
+   "Omid at the top holding the door, waving them in"
+  ],
+  "hook": "the door held open just in time",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "omid"
+  ]
+ },
+ "c_if_i_were_richer_id_travel_more": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a young man stares dreamily at a travel poster of tropical islands, empty pockets turned out, while a thought cloud shows him relaxing on a beach",
+  "moment": "At a bus stop on a grey rainy day: Adam stands in a wet hoodie with both trouser pockets turned out and empty, gazing at a big wall poster that shows only a turquoise sea, palm trees and a white beach; a soft thought cloud above his head shows himself in sunglasses lying in a hammock between two palms",
+  "show": [
+   "bus stop on a grey rainy day",
+   "Adam in a wet hoodie, pockets turned out empty, dreamy",
+   "big wall poster of a turquoise sea and palm trees, no writing",
+   "thought cloud of Adam in a hammock on a beach"
+  ],
+  "hook": "the empty pockets under the tropical dream cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_what_would_you_do_if_you_lost_your_passport": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at an airport café a nervous young traveller pats her empty pockets in panic, imagining a lost passport, while an experienced older traveller calmly holds up a printed copy and points to a phone with a map pin",
+  "moment": "At an airport café table with a big window showing planes: Nika, with a backpack, pats her coat pockets with wide worried eyes; Rosa across the table calmly holds up a photocopy of a passport page with only a face photo shape and points with her other hand to a phone showing a map pin, a knowing smile on her face",
+  "show": [
+   "airport café table, planes through the window",
+   "Nika with a backpack patting her pockets, worried",
+   "Rosa calmly holding up a passport photocopy with only a face photo shape",
+   "Rosa pointing to a phone showing only a map pin"
+  ],
+  "hook": "Rosa's calm passport copy against Nika's panicked pocket-patting",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ],
+  "reply": "I'd go straight to the embassy with a copy.",
+  "reply_show": "Rosa calmly holds up the passport copy and points to the map pin",
+  "reply_tr": {
+   "nl": "Ik zou meteen met een kopie naar de ambassade gaan.",
+   "de": "Ich würde sofort mit einer Kopie zur Botschaft gehen.",
+   "fr": "J'irais directement à l'ambassade avec une copie.",
+   "es": "Iría directamente a la embajada con una copia.",
+   "it": "Andrei subito all'ambasciata con una copia.",
+   "pt": "Ia logo à embaixada com uma cópia.",
+   "tr": "Bir fotokopiyle doğrudan elçiliğe giderdim.",
+   "pl": "Poszłabym od razu do ambasady z kopią.",
+   "uk": "Я б одразу пішла до посольства з копією.",
+   "ar": "سأذهب مباشرة إلى السفارة ومعي نسخة.",
+   "fa": "با یه کپی مستقیم می‌رفتم سفارت.",
+   "hi": "मैं सीधे एक कॉपी लेकर दूतावास जाती।",
+   "zh": "我会带着复印件直接去大使馆。",
+   "ja": "コピーを持ってすぐ大使館に行くわ。",
+   "ko": "복사본을 들고 바로 대사관에 갈 거야."
+  }
  }
 }
