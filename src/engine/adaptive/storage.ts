@@ -223,3 +223,26 @@ export async function resetPlayerProgress(playerId: string, targetLang?: string)
     }
   } catch {}
 }
+
+/**
+ * Remove every player's adaptive data from this device (account deletion)
+ */
+export async function clearAllAdaptiveData(): Promise<void> {
+  if (typeof localStorage !== 'undefined') {
+    Object.keys(localStorage)
+      .filter(key => key.startsWith(LOCAL_PREFIX))
+      .forEach(key => localStorage.removeItem(key));
+  }
+
+  const idb = await openDatabase();
+  if (!idb) return;
+  await new Promise<void>((resolve, reject) => {
+    const tx = idb.transaction([STORE_PLAYERS, STORE_STATS], 'readwrite');
+    tx.objectStore(STORE_PLAYERS).clear();
+    tx.objectStore(STORE_STATS).clear();
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+    tx.onabort = () => reject(tx.error);
+  });
+  idb.close();
+}

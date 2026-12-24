@@ -9,8 +9,10 @@
 - بازی گروهی ۴، ۶ یا ۸ نفره با یک گوشی، و حالت تک‌نفره و دوئل
 - 38 زبان در فهرست زبان‌ها (۱۷ زبان با بانک تمرین کامل)، با سطح‌بندی CEFR (از A0 تا C2، با سطح‌های میانی مثل A1+)
 - کارت چالش و شمارندهٔ زنجیرهٔ پاسخ درست (فقط نمایشی، بدون امتیاز اضافه)
+- آزمون تعیین سطح، مأموریت‌های روزانه و دیکشنری تصویری
+- اتاق گروهی و دوئل آنلاین
 - مرور واژه‌های اشتباه با جعبهٔ لایتنر و موتور سختیِ تطبیقی
-- کار بدون اینترنت (PWA) و بستهٔ اندروید
+- کار بدون اینترنت پس از اولین اجرا (PWA) و بستهٔ اندروید
 
 ## اجرا
 
@@ -20,12 +22,12 @@ npm run dev      # اجرای محلی
 npm run build    # ساخت نسخهٔ نهایی
 ```
 
-مربی هوش مصنوعی و جدول امتیاز به سرور و کلید نیاز دارند؛ نسخهٔ گیت‌هاب بدون آن‌ها هم بازی می‌شود.
+مربی هوش مصنوعی به سرور و کلید نیاز دارد؛ نسخهٔ گیت‌هاب بدون آن هم بازی می‌شود.
 
 ## تست‌ها
 
 ```bash
-npm test             # ۵۵ فایل تست واحد و مسیر کاربر (vitest)
+npm test             # ۶۴ فایل تست واحد و مسیر کاربر (vitest)
 npm run test:rules   # قاعده‌های پایگاه‌داده؛ شبیه‌ساز Firestore باید روشن باشد
 ```
 
@@ -44,6 +46,12 @@ npm run test:rules   # قاعده‌های پایگاه‌داده؛ شبیه‌
 | [docs/STATE_MACHINES.md](docs/STATE_MACHINES.md) | نقشهٔ ماشین‌های حالت (ناوبری و جریان بازی) |
 | [docs/claude-code-prompt.md](docs/claude-code-prompt.md) | پرامپت شروع برای Claude Code |
 | [AGENTS.md](AGENTS.md) | قاعده‌های همهٔ ابزارهای هوش مصنوعی |
+| [CHANGELOG.md](CHANGELOG.md) | تغییرهای هر نسخه (انگلیسی) |
+| [ARCHITECTURE_NOTES.md](ARCHITECTURE_NOTES.md) | معماری محتوا، تصویر، ضدتکرار و به‌روزرسانی اجباری (انگلیسی) |
+| [content-drop/README.md](content-drop/README.md) | افزودن کارت و تصویر بدون تغییر کد (انگلیسی) |
+| [redirect/README.md](redirect/README.md) | هدایت نشانی قدیمی `-new` (انگلیسی) |
+| [PARTNERS.md](PARTNERS.md) | نقش‌های همکاری: بازبین بومی و میزبان آزمایش بازی |
+| [public/privacy.html](public/privacy.html) | سیاست حریم خصوصی منتشرشده |
 | [i18n/README.md](i18n/README.md) | چندزبانگی رابط |
 | [android-studio-project/GOOGLE_PLAY_UPLOAD_GUIDE.md](android-studio-project/GOOGLE_PLAY_UPLOAD_GUIDE.md) | ساخت و انتشار نسخهٔ گوگل‌پلی |
 | [data/card-images/README.md](data/card-images/README.md) · [scripts/card-images/README.md](scripts/card-images/README.md) · [assets-src/canva-base/README.md](assets-src/canva-base/README.md) | تصاویر کارت با Canva |

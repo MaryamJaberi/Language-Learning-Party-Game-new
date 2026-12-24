@@ -322,6 +322,8 @@ export interface OnlineDuelPlayer {
 export interface OnlineDuelRoom {
   roomId: string;
   roomCode: string;
+  hostUid?: string;
+  participantUids?: string[];
   status: 'waiting' | 'playing' | 'finished';
   targetLanguage: Language;
   nativeLanguage: Language;
