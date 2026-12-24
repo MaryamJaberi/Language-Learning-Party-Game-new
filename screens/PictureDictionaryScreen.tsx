@@ -537,6 +537,18 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                             OPINION: 'دیدگاه',
                             FINANCE: 'مالی',
                             ACADEMIC: 'دانشگاهی',
+                            SERVICE: 'خدمات',
+                            'FOOD & DRINK': 'غذا و نوشیدنی',
+                            SCHOOL: 'مدرسه',
+                            DRINKS: 'نوشیدنی‌ها',
+                            ADJECTIVES: 'صفت‌ها',
+                            VERBS: 'فعل‌ها',
+                            'SMALL TALK': 'گپ‌وگفت',
+                            DIRECTIONS: 'آدرس و مسیر',
+                            DAILY: 'روزمره',
+                            SPORT: 'ورزش',
+                            GENERAL: 'عمومی',
+                            TRAVELING: 'سفر',
                           };
                           const cleanFallback = card.topic.replace(/^CAT_/, '').replace(/^(A1|A2|B1|B2|C1|C2)/i, '').trim();
                           const label = isRTL ? (TOPIC_FA[rawTopic] || cleanFallback || 'عمومی') : (cleanFallback || card.topic);
