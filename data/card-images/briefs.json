@@ -44344,5 +44344,105 @@
    "ja": "いいよ、でも盤には誰も触らないこと。",
    "ko": "좋아, 근데 아무도 판 건드리지 마."
   }
+ },
+ "c_the_recipe_says_serves_four_the_appetite_says_otherwise": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a dad has cooked a family-size pot of pasta for four, but two hungry teenagers have already emptied it and hold out their plates for more",
+  "moment": "At a kitchen table: Omid holds a big cooking pot tipped toward the viewer to show it is completely empty inside; an open cookbook beside the stove shows a picture of four small plates; Ryan and Rona, with sauce on their cheeks, eagerly hold out their empty plates for seconds; Omid looks into the empty pot with a surprised laugh",
+  "show": [
+   "Omid holding a big empty cooking pot tipped to show it is empty",
+   "open cookbook with a picture of four small plates",
+   "Ryan and Rona holding out empty plates for more, sauce on their cheeks"
+  ],
+  "hook": "the empty family pot and the teenagers' plates held out for more",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "ryan",
+   "rona"
+  ]
+ },
+ "c_ill_put_a_reminder_on_the_fridge_so_nobody_forgets_sports_ki": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a mother sticks a note with a drawing of a football shirt and boots on the fridge door, while her son's sports bag lies forgotten by the door",
+  "moment": "In a kitchen in the morning: Leila presses a yellow sticky note with only a simple drawing of a football shirt and boots onto the fridge door with a magnet; Timo, putting on his school backpack, looks at the note and then guiltily at his sports bag with boots sticking out, lying forgotten by the front door",
+  "show": [
+   "Leila sticking a yellow note with a drawing of a football shirt and boots on the fridge",
+   "magnet holding the note",
+   "Timo with a school backpack looking at the note",
+   "sports bag with football boots sticking out, lying by the front door"
+  ],
+  "hook": "the drawn football boots on the fridge note matching the forgotten sports bag",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "timo"
+  ]
+ },
+ "c_id_rather_get_a_second_opinion_before_i_decide": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "after a doctor shows an X-ray and suggests an operation, a patient hesitates and holds the X-ray, wanting to show it to another doctor first",
+  "moment": "In a doctor's office: a doctor in a white coat points at a knee X-ray on a light box and holds out a pen toward Sam; Sam, sitting with his hand on his knee, raises his palm politely to say wait and holds his own copy of the X-ray close to his chest; Leila beside him nods and points toward the door, where a second doctor's office with a medical cross is visible down the corridor",
+  "show": [
+   "doctor in a white coat pointing at a knee X-ray on a light box and offering a pen",
+   "Sam hesitating with palm raised, holding his X-ray copy",
+   "Leila nodding and pointing to the door",
+   "corridor with another doctor's door with a medical cross"
+  ],
+  "hook": "the offered pen refused and the X-ray held close for another doctor",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Good idea, I'll come with you.",
+  "reply_show": "Leila nods and points toward the other doctor's door",
+  "reply_tr": {
+   "nl": "Goed idee, ik ga met je mee.",
+   "de": "Gute Idee, ich komme mit.",
+   "fr": "Bonne idée, je viens avec toi.",
+   "es": "Buena idea, te acompaño.",
+   "it": "Buona idea, vengo con te.",
+   "pt": "Boa ideia, eu vou contigo.",
+   "tr": "İyi fikir, seninle gelirim.",
+   "pl": "Dobry pomysł, pójdę z tobą.",
+   "uk": "Гарна ідея, я піду з тобою.",
+   "ar": "فكرة جيدة، سأذهب معك.",
+   "fa": "فکر خوبیه، باهات میام.",
+   "hi": "अच्छा विचार है, मैं तुम्हारे साथ चलूँगी।",
+   "zh": "好主意，我陪你去。",
+   "ja": "いい考えね、一緒に行くよ。",
+   "ko": "좋은 생각이야, 같이 갈게."
+  }
  }
 }
