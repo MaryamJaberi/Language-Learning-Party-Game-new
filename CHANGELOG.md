@@ -24,6 +24,15 @@ All notable changes to this project are documented in this file.
 ### Fixed
 - Blank screen after a deploy, Safari problems and online-duel errors.
 - Corrupted synthetic cards.
+- Privacy: meetups no longer use part of the email address as a public name.
+- The Android back gesture no longer discards a running party game (home offers to resume it), and it closes the placement test and leaderboard.
+- The match ends properly when the cards run out; the clock no longer starts while the phone is locked.
+- The running game is saved every 2 seconds instead of 20 times a second.
+- Leitner: mixed-language cards are asked and spoken in their own language, and a box full of mastered cards accepts new ones.
+- Mistake review uses one language pair per session; expired streaks are no longer shown as alive; finished duels count for the daily quest.
+- Beginner sessions no longer show an alphabet word twice.
+- Online rooms: a double tap no longer scores twice. Cloud match history keeps the real language and round count.
+- `data/curatedDeckDatabase.json` regenerated, so `npm test` no longer changes it.
 
 ## [1.2.0] - 2026-12-17
 

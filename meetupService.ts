@@ -412,14 +412,11 @@ export function getGoogleMapsApiKey(): string {
   }
 }
 
-function sanitizeDisplayName(user: User): string {
+/** Meetup names are public: never derive one from the account's email address. */
+export function getPublicDisplayName(user: Pick<User, 'displayName'>): string {
   const raw = (user.displayName || '').trim();
-  if (raw) return raw.slice(0, 80);
-  if (user.email) {
-    const prefix = user.email.split('@')[0]?.trim();
-    if (prefix) return prefix.slice(0, 80);
-  }
-  return 'Player';
+  // Someone may have typed an email address as their name
+  return raw && !raw.includes('@') ? raw.slice(0, 80) : 'Player';
 }
 
 export function subscribeToMeetups(
@@ -475,7 +472,7 @@ export function subscribeToMeetups(
 }
 
 export async function createMeetup(input: CreateMeetupInput, user: User): Promise<string> {
-  const displayName = sanitizeDisplayName(user);
+  const displayName = getPublicDisplayName(user);
   const nowIso = new Date().toISOString();
 
   const payload: Record<string, unknown> = {
@@ -551,7 +548,7 @@ export async function joinMeetup(meetup: Meetup, user: User): Promise<void> {
   const path = `meetups/${meetup.id}`;
   if (meetup.participants.includes(user.uid)) return;
   const nextUids = [...meetup.participants, user.uid];
-  const displayName = sanitizeDisplayName(user);
+  const displayName = getPublicDisplayName(user);
 
   try {
     const docRef = doc(db, 'meetups', meetup.id);

@@ -2,6 +2,7 @@ import { Language, CEFRLevel, LanguageCard, LeitnerCardItem, LeitnerState } from
 import { CURATED_LANGUAGE_CARDS } from './cardsData';
 import { buildSessionCardPool } from './cardsData';
 import { getUniqueCardsForSession } from './contentEngine';
+import { tx } from './i18n/runtime';
 import { logAidAnswer, isHoldoutCard } from './src/engine/trainingWheels/measurement';
 
 const STORAGE_LEITNER = 'dor_leitner_box_state';
@@ -179,6 +180,22 @@ export function saveLeitnerState(state: LeitnerState): void {
 }
 
 /**
+ * Keep the box within MAX_LEITNER_CARDS. Mastered cards leave first (oldest first), otherwise a
+ * box full of mastered cards would never accept a new one. totalCardsMastered keeps the count.
+ */
+function makeRoomInBox(cards: LeitnerCardItem[], incoming: number): LeitnerCardItem[] {
+  let excess = cards.length + incoming - MAX_LEITNER_CARDS;
+  if (excess <= 0) return cards;
+  return cards.filter(c => {
+    if (excess > 0 && c.boxIndex >= LEITNER_INTERVALS.length) {
+      excess--;
+      return false;
+    }
+    return true;
+  });
+}
+
+/**
  * Enroll new course cards into Leitner Box
  */
 export function enrollCardsInLeitner(
@@ -218,7 +235,7 @@ export function enrollCardsInLeitner(
   const existingIds = new Set(state.cards.map(c => c.cardId));
   const filtered = newLeitnerItems.filter(c => !existingIds.has(c.cardId));
 
-  state.cards = [...state.cards, ...filtered].slice(0, MAX_LEITNER_CARDS);
+  state.cards = [...makeRoomInBox(state.cards, filtered.length), ...filtered].slice(0, MAX_LEITNER_CARDS);
   saveLeitnerState(state);
   return state;
 }
@@ -256,7 +273,8 @@ export function getDueLeitnerCards(state: LeitnerState): Array<{
 
     const target = item.card.targetText;
     const trans = item.card.translation;
-    const useFa = state.nativeLanguage === 'fa';
+    // Cards enrolled from party games carry their own languages; the box defaults may differ
+    const useFa = (item.card.nativeLanguage || state.nativeLanguage) === 'fa';
 
     switch (gameType) {
       case 'speed_recall':
@@ -351,7 +369,14 @@ export function enrollMissedCardsInLeitner(missedCards: LanguageCard[]): void {
   const state = getLeitnerState();
   const today = getTodayDateString();
   const existingMap = new Map<string, LeitnerCardItem>();
-  state.cards.forEach(c => existingMap.set(c.card?.id || c.cardId || c.id, c));
+  const missedIds = new Set(missedCards.map(c => c.id));
+  const boxIds = new Set(state.cards.map(c => c.card?.id || c.cardId || c.id));
+  const incoming = [...missedIds].filter(id => !boxIds.has(id)).length;
+  // A mastered card that was just missed goes back to box 1, so it must not be evicted here
+  const isMissed = (c: LeitnerCardItem) => missedIds.has(c.card?.id || c.cardId || c.id);
+  const missedInBox = state.cards.filter(isMissed);
+  const others = state.cards.filter(c => !isMissed(c));
+  [...missedInBox, ...makeRoomInBox(others, incoming + missedInBox.length)].forEach(c => existingMap.set(c.card?.id || c.cardId || c.id, c));
 
   for (const card of missedCards) {
     const id = card.id;
@@ -361,7 +386,7 @@ export function enrollMissedCardsInLeitner(missedCards: LanguageCard[]): void {
       existing.nextReviewDate = today;
       existing.mistakeCount = (existing.mistakeCount || 0) + 1;
     } else {
-      if (existingMap.size >= MAX_LEITNER_CARDS) break;
+      if (existingMap.size >= MAX_LEITNER_CARDS) continue;
       existingMap.set(id, {
         id,
         cardId: id,
@@ -415,8 +440,8 @@ export function scheduleLocalReminderNotification(): void {
 
   try {
     // Immediate welcome reminder confirmation
-    new Notification('جعبه لایتنر فعال شد! 🔔', {
-      body: 'هر روز کارت‌های جدید لایتنر آماده مرور هستند تا دوره‌ات نسوزه!',
+    new Notification(tx(false, 'جعبه لایتنر فعال شد! 🔔', 'Leitner box is on! 🔔'), {
+      body: tx(false, 'هر روز کارت‌های جدید لایتنر آماده مرور هستند تا دوره‌ات نسوزه!', 'Your cards are ready to review every day, so your cycle stays alive.'),
       icon: '/icons/icon-192.png',
       badge: '/icons/icon-192.png'
     });
