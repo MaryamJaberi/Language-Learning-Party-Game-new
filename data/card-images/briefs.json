@@ -44444,5 +44444,179 @@
    "ja": "いい考えね、一緒に行くよ。",
    "ko": "좋은 생각이야, 같이 갈게."
   }
+ },
+ "c_ill_bleed_the_radiators_this_weekend_before_it_gets_cold": {
+  "kind": "action",
+  "cat": "CAT_HOME",
+  "idea": "an older man kneels by a cold radiator with a small radiator key, letting the trapped air out into a cloth before winter",
+  "moment": "In a living room on an autumn day, leaves falling outside the window: Yusuf kneels beside a white wall radiator, turning a small radiator key in the valve at its top corner; a little puff of air and a few drops of water come out into a folded cloth he holds underneath; a woolly jumper hangs ready on the chair behind him",
+  "show": [
+   "Yusuf kneeling by a white wall radiator",
+   "small radiator key turning in the valve at the top corner",
+   "puff of air and drops of water caught in a cloth",
+   "autumn leaves falling outside the window",
+   "woolly jumper on a chair"
+  ],
+  "hook": "the puff of trapped air hissing out of the radiator valve into the cloth",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "c_ill_skip_the_extra_shot_i_have_to_sleep_tonight": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a cafe counter in the evening a customer waves away the second espresso shot the barista is about to add, miming sleep with her hands",
+  "moment": "At a cafe counter in the evening, dark window behind: Zara, a grown-up woman barista in an apron, holds a small espresso cup over a big coffee mug, about to pour a second shot in; Leila, smiling, holds up one hand to stop her and with the other rests her cheek on her folded hands like a pillow, miming sleep; a crescent moon shows in the dark window",
+  "show": [
+   "cafe counter, dark window with a crescent moon",
+   "Zara as a grown-up woman in an apron holding an espresso cup over a mug",
+   "Leila raising a hand to stop her",
+   "Leila miming sleep with her cheek on folded hands"
+  ],
+  "hook": "the second espresso shot stopped in the air and the sleep gesture",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "leila"
+  ],
+  "reply": "One without the extra shot, then.",
+  "reply_show": "Zara pulls the espresso cup back and nods",
+  "reply_tr": {
+   "nl": "Eentje zonder extra shot dan.",
+   "de": "Dann einen ohne Extra-Shot.",
+   "fr": "Alors un sans shot en plus.",
+   "es": "Entonces uno sin el chupito extra.",
+   "it": "Allora uno senza shot in più.",
+   "pt": "Então um sem o shot extra.",
+   "tr": "O zaman ekstra shot'sız bir tane.",
+   "pl": "To jeden bez dodatkowego shota.",
+   "uk": "Тоді одну без додаткового шоту.",
+   "ar": "إذن واحدة بدون الجرعة الإضافية.",
+   "fa": "پس یکی بدون شات اضافه.",
+   "hi": "तो फिर एक बिना एक्स्ट्रा शॉट के।",
+   "zh": "那就来一杯不加份的。",
+   "ja": "じゃあ、エクストラショットなしで一つね。",
+   "ko": "그럼 샷 추가 없이 하나요."
+  }
+ },
+ "c_the_clinic_lost_my_records_again": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at a clinic reception an older woman stares at an empty patient folder while the receptionist searches a drawer and shrugs, for the second time",
+  "moment": "At a clinic reception desk with a green medical cross on the wall: the receptionist holds open an empty patient folder with nothing inside and shrugs apologetically, a filing drawer pulled open and messy beside her; Rosa, an older woman with a handbag, leans on the counter with her hand on her forehead in tired disbelief; a second empty folder already lies on the counter in front of her",
+  "show": [
+   "clinic reception desk with a green medical cross on the wall",
+   "receptionist holding an empty open folder and shrugging",
+   "messy open filing drawer",
+   "Rosa with hand on forehead in tired disbelief",
+   "a second empty folder already on the counter"
+  ],
+  "hook": "the two empty patient folders on the counter",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa"
+  ]
+ },
+ "c_ill_pay_by_card_if_they_take_contactless": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a market stall a young man holds up his bank card and points at the card reader with the wireless symbol, asking if he can tap",
+  "moment": "At an outdoor market fruit stall: Adam holds a bag of apples in one hand and lifts his bank card in the other, eyebrows raised in a question, pointing at a small card reader on the counter that shows only the curved wireless contactless symbol; Omid, the stall keeper, holds the reader toward him and smiles; a few coins lie in a tray beside it",
+  "show": [
+   "outdoor market fruit stall",
+   "Adam holding apples and lifting his bank card, questioning",
+   "small card reader showing only the curved wireless symbol",
+   "Omid holding the reader out and smiling",
+   "coins in a tray"
+  ],
+  "hook": "the card held next to the reader with the wireless symbol",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ],
+  "reply": "Of course, just tap here.",
+  "reply_show": "Omid holds the card reader out toward Adam's card",
+  "reply_tr": {
+   "nl": "Natuurlijk, houd hem hier maar tegen.",
+   "de": "Klar, einfach hier hinhalten.",
+   "fr": "Bien sûr, posez-la juste ici.",
+   "es": "Claro, acérquela aquí.",
+   "it": "Certo, appoggi qui.",
+   "pt": "Claro, é só aproximar aqui.",
+   "tr": "Tabii, buraya dokundurun yeter.",
+   "pl": "Oczywiście, wystarczy przyłożyć tutaj.",
+   "uk": "Звісно, просто прикладіть сюди.",
+   "ar": "طبعًا، فقط المسها هنا.",
+   "fa": "حتماً، فقط اینجا بزنید.",
+   "hi": "बिल्कुल, बस यहाँ टैप कीजिए।",
+   "zh": "当然，在这里碰一下就行。",
+   "ja": "もちろん、ここにタッチしてください。",
+   "ko": "물론이죠, 여기 대기만 하세요."
+  }
+ },
+ "c_are_they_rotating_the_squad_or_just_hiding_injuries": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "two fans watching a match on TV see the star players sitting on the bench with ice packs and bandages, and wonder why they are not playing",
+  "moment": "In a living room: Sam and Adam sit on a sofa in football scarves; on the TV screen the team's bench is shown, where three players in team shirts sit with ice packs on their knees and a bandaged ankle, trying to hide them under towels; Adam leans forward squinting suspiciously at the screen, Sam scratches his chin",
+  "show": [
+   "living room sofa with Sam and Adam in football scarves",
+   "TV screen showing the team bench",
+   "three players on the bench with ice packs and a bandaged ankle half hidden under towels",
+   "Adam squinting suspiciously, Sam scratching his chin"
+  ],
+  "hook": "the ice packs peeking out from under the towels on the bench",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ]
  }
 }

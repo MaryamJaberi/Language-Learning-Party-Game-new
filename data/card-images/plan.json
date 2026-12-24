@@ -89531,6 +89531,10 @@
    "total": 9,
    "note": "handshake over messy board, white napkin flag, moon window"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Omid is holding a phone, talking on a phone. Mia is listening. Omid is the one saying \"Let's call a truce and revisit this tomorrow\" to Mia.",
   "cast": [
    "rona",
@@ -89538,11 +89542,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3484,
@@ -90421,6 +90421,10 @@
    "total": 9,
    "note": "Leila sticks drawn shirt note on fridge, Timo looks guilty, sports bag by door"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a home kitchen. Rosa is talking. Timo is listening. Rosa is the one saying \"I'll put a reminder on the fridge so nobody forgets sports kit.\" to Timo. A fridge clearly visible.",
   "cast": [
    "leila",
@@ -90428,11 +90432,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3520,
@@ -93152,15 +93152,17 @@
   "en": "I'll skip the extra shot; I have to sleep tonight",
   "character": "nika",
   "file": "c_ill_skip_the_extra_shot_i_have_to_sleep_tonight.webp",
-  "prompt": "Card illustration for the phrase \"I'll skip the extra shot; I have to sleep tonight\". Setting: in a bedroom, at night. Timo is smiling. Ryan is listening. Timo is the one saying \"I'll skip the extra shot; I have to sleep tonight\" to Ryan. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll skip the extra shot; I have to sleep tonight\". What a learner must understand from the picture alone: at a cafe counter in the evening a customer waves away the second espresso shot the barista is about to add, miming sleep with her hands. The moment: At a cafe counter in the evening, dark window behind: Zara, a grown-up woman barista in an apron, holds a small espresso cup over a big coffee mug, about to pour a second shot in; Leila, smiling, holds up one hand to stop her and with the other rests her cheek on her folded hands like a pillow, miming sleep; a crescent moon shows in the dark window. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: cafe counter, dark window with a crescent moon, Zara as a grown-up woman in an apron holding an espresso cup over a mug, Leila raising a hand to stop her, Leila miming sleep with her cheek on folded hands. The detail that makes it stick: the second espresso shot stopped in the air and the sleep gesture. Two people talk: the first person says \"I'll skip the extra shot; I have to sleep tonight\" and the second person answers \"One without the extra shot, then.\". Show the answer through action and objects, never as words: Zara pulls the espresso cup back and nods. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a bedroom, at night. Timo is smiling. Ryan is listening. Timo is the one saying \"I'll skip the extra shot; I have to sleep tonight\" to Ryan.",
   "cast": [
-   "timo",
-   "ryan"
+   "zara",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3634,
@@ -94458,6 +94460,10 @@
    "total": 8,
    "note": "doctor offers pen at X-ray, Sam holds his X-ray, palm up; Leila points to other door with cross"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Yusuf looks thoughtful and unsure and is with a hand on the chin. Adam is listening. Yusuf is the one saying \"I'd rather get a second opinion before I decide\" to Adam.",
   "cast": [
    "sam",
@@ -94465,11 +94471,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3688,
@@ -94888,14 +94890,16 @@
   "en": "The clinic lost my records again",
   "character": "leila",
   "file": "c_the_clinic_lost_my_records_again.webp",
-  "prompt": "Card illustration for the phrase \"The clinic lost my records again\". Setting: in a doctor's examination room. Adam is smiling. A doctor is listening. Adam is the one saying \"The clinic lost my records again\" to a doctor. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The clinic lost my records again\". What a learner must understand from the picture alone: at a clinic reception an older woman stares at an empty patient folder while the receptionist searches a drawer and shrugs, for the second time. The moment: At a clinic reception desk with a green medical cross on the wall: the receptionist holds open an empty patient folder with nothing inside and shrugs apologetically, a filing drawer pulled open and messy beside her; Rosa, an older woman with a handbag, leans on the counter with her hand on her forehead in tired disbelief; a second empty folder already lies on the counter in front of her. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: clinic reception desk with a green medical cross on the wall, receptionist holding an empty open folder and shrugging, messy open filing drawer, Rosa with hand on forehead in tired disbelief, a second empty folder already on the counter. The detail that makes it stick: the two empty patient folders on the counter. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Adam is smiling. A doctor is listening. Adam is the one saying \"The clinic lost my records again\" to a doctor.",
   "cast": [
-   "adam"
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3707,
@@ -95207,6 +95211,10 @@
    "total": 9,
    "note": "Leila with scarf says stop to scary phone, points to medical cross card"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Leila is talking. A doctor is listening. Leila is the one saying \"I don't want to self-diagnose off the internet\" to a doctor.",
   "cast": [
    "leila",
@@ -95214,11 +95222,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3721,
@@ -97172,15 +97176,16 @@
   "en": "I'll bleed the radiators this weekend before it gets cold",
   "character": "sam",
   "file": "c_ill_bleed_the_radiators_this_weekend_before_it_gets_cold.webp",
-  "prompt": "Card illustration for the phrase \"I'll bleed the radiators this weekend before it gets cold\". Setting: in a cozy family living room. Zara is smiling. Tony is listening. Zara is the one saying \"I'll bleed the radiators this weekend before it gets cold\" to Tony. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll bleed the radiators this weekend before it gets cold\". What a learner must understand from the picture alone: an older man kneels by a cold radiator with a small radiator key, letting the trapped air out into a cloth before winter. The moment: In a living room on an autumn day, leaves falling outside the window: Yusuf kneels beside a white wall radiator, turning a small radiator key in the valve at its top corner; a little puff of air and a few drops of water come out into a folded cloth he holds underneath; a woolly jumper hangs ready on the chair behind him. Action picture: one person frozen in the middle of the action, the object of the action clearly visible, full body, simple background. Movement lines are allowed; sound marks are not. Must be visible: Yusuf kneeling by a white wall radiator, small radiator key turning in the valve at the top corner, puff of air and drops of water caught in a cloth, autumn leaves falling outside the window, woolly jumper on a chair. The detail that makes it stick: the puff of trapped air hissing out of the radiator valve into the cloth. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Zara is smiling. Tony is listening. Zara is the one saying \"I'll bleed the radiators this weekend before it gets cold\" to Tony.",
   "cast": [
-   "zara",
-   "tony"
+   "yusuf"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "square"
  },
  {
   "order": 3804,
@@ -102435,15 +102440,17 @@
   "en": "I'll pay by card if they take contactless",
   "character": "eva",
   "file": "c_ill_pay_by_card_if_they_take_contactless.webp",
-  "prompt": "Card illustration for the phrase \"I'll pay by card if they take contactless\". Setting: at a bank counter. Kim is smiling and is holding some money. Nora is listening. Kim is the one saying \"I'll pay by card if they take contactless\" to Nora. Kim is a 60-year-old polite Korean man with neat grey hair and a beige cardigan. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll pay by card if they take contactless\". What a learner must understand from the picture alone: at a market stall a young man holds up his bank card and points at the card reader with the wireless symbol, asking if he can tap. The moment: At an outdoor market fruit stall: Adam holds a bag of apples in one hand and lifts his bank card in the other, eyebrows raised in a question, pointing at a small card reader on the counter that shows only the curved wireless contactless symbol; Omid, the stall keeper, holds the reader toward him and smiles; a few coins lie in a tray beside it. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: outdoor market fruit stall, Adam holding apples and lifting his bank card, questioning, small card reader showing only the curved wireless symbol, Omid holding the reader out and smiling, coins in a tray. The detail that makes it stick: the card held next to the reader with the wireless symbol. Two people talk: the first person says \"I'll pay by card if they take contactless\" and the second person answers \"Of course, just tap here.\". Show the answer through action and objects, never as words: Omid holds the card reader out toward Adam's card. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a bank counter. Kim is smiling and is holding some money. Nora is listening. Kim is the one saying \"I'll pay by card if they take contactless\" to Nora.",
   "cast": [
-   "kim",
-   "nora"
+   "adam",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4035,
@@ -108241,6 +108248,10 @@
    "total": 9,
    "note": "Leila leads Timo in pyjamas with book, Sam on sofa, bowl and school bag behind"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Adam is listening. Yusuf is the one saying \"I'll do bedtime if you handle the morning tomorrow\" to Adam.",
   "cast": [
    "leila",
@@ -108249,11 +108260,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4288,
@@ -112385,15 +112392,17 @@
   "en": "Are they rotating the squad or just hiding injuries?",
   "character": "omid",
   "file": "c_are_they_rotating_the_squad_or_just_hiding_injuries.webp",
-  "prompt": "Card illustration for the phrase \"Are they rotating the squad or just hiding injuries?\". Setting: in a green park. Sara is smiling. Marta looks thoughtful and unsure. Sara is the one saying \"Are they rotating the squad or just hiding injuries?\" to Marta. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Are they rotating the squad or just hiding injuries?\". What a learner must understand from the picture alone: two fans watching a match on TV see the star players sitting on the bench with ice packs and bandages, and wonder why they are not playing. The moment: In a living room: Sam and Adam sit on a sofa in football scarves; on the TV screen the team's bench is shown, where three players in team shirts sit with ice packs on their knees and a bandaged ankle, trying to hide them under towels; Adam leans forward squinting suspiciously at the screen, Sam scratches his chin. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: living room sofa with Sam and Adam in football scarves, TV screen showing the team bench, three players on the bench with ice packs and a bandaged ankle half hidden under towels, Adam squinting suspiciously, Sam scratching his chin. The detail that makes it stick: the ice packs peeking out from under the towels on the bench. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Sara is smiling. Marta looks thoughtful and unsure. Sara is the one saying \"Are they rotating the squad or just hiding injuries?\" to Marta.",
   "cast": [
-   "sara",
-   "marta"
+   "sam",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4466,
@@ -112463,6 +112472,10 @@
    "total": 8,
    "note": "blue corner cheering, Sam and Adam look over; home stands not clearly glum"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Omid is talking. Eva is listening. Omid is the one saying \"The away fans were in better voice than the home lot\" to Eva.",
   "cast": [
    "sam",
@@ -112470,11 +112483,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4469,
@@ -164224,6 +164233,10 @@
    "total": 8,
    "note": "empty pot, cookbook with four plates, teens hold out plates; Omid drawn with glasses"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a home kitchen. Zara is smiling. Leila is listening. Zara is the one saying \"The recipe says serves four; the appetite says otherwise.\" to Leila.",
   "cast": [
    "omid",
@@ -164232,11 +164245,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 6738,
@@ -164262,17 +164271,17 @@
    "total": 8,
    "note": "tower of power strips full, Omid with charger scratches head"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Sam is listening. Zara is the one saying \"The flat is fully furnished; the sockets are fully occupied.\" to Sam.",
   "cast": [
    "omid"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 6739,
