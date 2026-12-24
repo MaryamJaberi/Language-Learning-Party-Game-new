@@ -2,6 +2,29 @@
 
 All notable changes to this project are documented in this file.
 
+## [Unreleased] - after 2026-12-17
+
+`package.json` is still 1.2.0. The Android shell has its own numbers (latest: `android-v1.2.20`, 2026-12-18).
+
+### Added
+- Adaptive placement test per target language, shown once and skippable.
+- Daily quests, streak freezes and local Android reminders.
+- A0 alphabet deck, Leitner introduction tour, larger-text and accessibility options.
+
+### Changed
+- Home screen puts solo practice first; dictionary has a level filter and a more compact layout.
+- Separate normal and slow audio.
+- New web versions are applied immediately (PWA).
+- Card images: 1,262 concepts have a Canva image (2026-12-24).
+- Documents, privacy policy and store texts brought in line with the code (2026-12-24).
+
+### Removed
+- Background music (1.1.4 had only switched it off by default).
+
+### Fixed
+- Blank screen after a deploy, Safari problems and online-duel errors.
+- Corrupted synthetic cards.
+
 ## [1.2.0] - 2026-12-17
 
 ### Added — Behavioral Design, Retention & Agent System
