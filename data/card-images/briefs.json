@@ -43817,15 +43817,15 @@
  "c_could_you_pick_up_more_batteries_when_you_pass_the_supermark": {
   "kind": "scene",
   "cat": "CAT_SHOPPING",
-  "idea": "a boy holds up a toy car that has stopped with an open empty battery slot, and his mother at the door, leaving with a shopping bag, nods",
-  "moment": "In a hallway by the front door: Timo holds up a remote-control toy car with its battery cover open and the battery slot empty, two dead batteries in his other palm; Leila stands at the open door with her coat on and an empty shopping bag on her arm, turning back and nodding with a smile",
+  "idea": "a boy holds up his toy robot that has slumped over with a big red empty-battery symbol glowing on its chest, and his mother at the door, leaving with a shopping bag, nods",
+  "moment": "In a hallway by the front door: Timo holds up his toy robot toward the viewer; the robot hangs limp with droopy arms and closed eyes, and on its chest glows a big battery symbol that is empty except for a thin red sliver; Leila stands at the open door with her coat on and an empty shopping bag on her arm, turning back and nodding with a smile",
   "show": [
    "hallway by the open front door",
-   "Timo holding a toy car with an open, empty battery slot",
-   "two dead batteries in Timo's palm",
+   "Timo holding up a limp toy robot",
+   "big empty red battery symbol glowing on the robot's chest",
    "Leila in a coat with an empty shopping bag, nodding"
   ],
-  "hook": "the empty battery slot in the toy car",
+  "hook": "the big empty red battery symbol on the limp robot",
   "avoid": [
    "text",
    "numbers",
