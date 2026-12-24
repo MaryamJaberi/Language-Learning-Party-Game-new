@@ -42662,5 +42662,122 @@
    "ja": "コピーを持ってすぐ大使館に行くわ。",
    "ko": "복사본을 들고 바로 대사관에 갈 거야."
   }
+ },
+ "c_weve_just_signed_a_oneyear_lease": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a young couple stands in the doorway of an empty flat, holding up new keys with joy, while a neighbour on the landing smiles and offers a welcome plant",
+  "moment": "On the landing of an apartment building: Adam and Nika stand in the open doorway of their empty new flat, moving boxes stacked behind them; Adam holds up a shiny ring of new keys and Nika claps with joy; on the landing Rosa, the old neighbour, smiles warmly and holds out a small potted plant as a welcome gift",
+  "show": [
+   "apartment landing, open door to an empty flat with moving boxes",
+   "Adam holding up shiny new keys, Nika clapping with joy",
+   "Rosa the neighbour holding out a small potted plant, smiling"
+  ],
+  "hook": "the shiny new keys held up in the doorway",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika",
+   "rosa"
+  ],
+  "reply": "Welcome to the building! Let me know if you need anything.",
+  "reply_show": "Rosa smiles and holds out a small potted plant",
+  "reply_tr": {
+   "nl": "Welkom in het gebouw! Laat het weten als jullie iets nodig hebben.",
+   "de": "Willkommen im Haus! Sagt Bescheid, wenn ihr etwas braucht.",
+   "fr": "Bienvenue dans l'immeuble ! Dites-moi si vous avez besoin de quoi que ce soit.",
+   "es": "¡Bienvenidos al edificio! Avisadme si necesitáis algo.",
+   "it": "Benvenuti nel palazzo! Fatemi sapere se vi serve qualcosa.",
+   "pt": "Bem-vindos ao prédio! Digam se precisarem de alguma coisa.",
+   "tr": "Binaya hoş geldiniz! Bir şeye ihtiyacınız olursa söyleyin.",
+   "pl": "Witajcie w budynku! Dajcie znać, jeśli czegoś potrzebujecie.",
+   "uk": "Ласкаво просимо до будинку! Кажіть, якщо щось потрібно.",
+   "ar": "مرحبًا بكما في المبنى! أخبراني إن احتجتما أي شيء.",
+   "fa": "به ساختمون خوش اومدید! اگه چیزی لازم داشتید بگید.",
+   "hi": "इमारत में आपका स्वागत है! कुछ चाहिए तो बताइए।",
+   "zh": "欢迎搬进来！需要什么就告诉我。",
+   "ja": "ようこそ！何かあったら言ってね。",
+   "ko": "이사 오신 걸 환영해요! 필요한 거 있으면 말해요."
+  }
+ },
+ "c_ive_taken_out_travel_insurance_this_time": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a woman packing a suitcase holds up a thick insurance folder with a shield picture, while on the wall a photo shows her last trip with a plaster cast on her leg",
+  "moment": "In a bedroom: an open suitcase lies on the bed half packed with clothes and sunglasses; Leila holds up a thick blue folder with only a big shield picture on its cover, with a relieved, confident smile; on the wall behind her hangs a framed photo of herself on a ski holiday with a white plaster cast on her leg and crutches",
+  "show": [
+   "open suitcase half packed on the bed",
+   "Leila holding up a blue folder with a big shield picture, relieved",
+   "framed photo on the wall of Leila on crutches with a leg cast in the snow"
+  ],
+  "hook": "the shield folder next to the photo of the leg cast",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_i_dont_usually_follow_the_news_that_closely": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "on a park bench one man eagerly shows a newspaper with a big dramatic headline photo, while his friend shrugs with a crossword puzzle and a pencil",
+  "moment": "On a park bench under a tree: Omid holds open a newspaper with a big dramatic photo of crowds and flashing lights, leaning toward his friend with wide excited eyes; Yusuf next to him shrugs with an easy smile, holding a folded newspaper turned to a crossword grid with only empty squares and a pencil behind his ear, pigeons at his feet",
+  "show": [
+   "park bench under a tree",
+   "Omid with an open newspaper showing a dramatic crowd photo, excited",
+   "Yusuf shrugging with a crossword grid of empty squares and a pencil",
+   "pigeons at Yusuf's feet"
+  ],
+  "hook": "Yusuf's empty crossword next to Omid's dramatic news photo",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "yusuf"
+  ],
+  "reply": "Really? But this story is everywhere!",
+  "reply_show": "Omid taps the dramatic news photo, surprised",
+  "reply_tr": {
+   "nl": "Echt? Maar dit verhaal is overal!",
+   "de": "Echt? Aber die Geschichte ist überall!",
+   "fr": "Vraiment ? Mais on en parle partout !",
+   "es": "¿En serio? ¡Pero esta noticia está en todas partes!",
+   "it": "Davvero? Ma questa notizia è ovunque!",
+   "pt": "A sério? Mas esta notícia está em todo o lado!",
+   "tr": "Gerçekten mi? Ama bu haber her yerde!",
+   "pl": "Naprawdę? Przecież wszyscy o tym mówią!",
+   "uk": "Справді? Але ця новина всюди!",
+   "ar": "حقًا؟ لكن هذا الخبر في كل مكان!",
+   "fa": "جدی؟ ولی این خبر همه‌جا هست!",
+   "hi": "सच में? पर यह ख़बर तो हर जगह है!",
+   "zh": "真的吗？可这事到处都在报！",
+   "ja": "本当？でもこの話、どこでもやってるよ！",
+   "ko": "정말? 이 얘기 어디서나 나오는데!"
+  }
  }
 }
