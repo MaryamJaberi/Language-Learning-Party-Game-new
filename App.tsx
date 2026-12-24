@@ -316,7 +316,8 @@ const App: React.FC = () => {
     const savedHistory = localStorage.getItem('dor_history');
     if (savedHistory) {
       try {
-        setHistory(JSON.parse(savedHistory));
+        const parsedHistory = JSON.parse(savedHistory);
+        if (Array.isArray(parsedHistory)) setHistory(parsedHistory);
       } catch (e) {
         // Fallback
       }
@@ -441,23 +442,27 @@ const App: React.FC = () => {
   /**
    * Card Selection from shuffled session pool
    */
-  const getNextWord = useCallback(() => {
-    setPoolPointer(currentPtr => {
-      if (currentPtr >= sessionCardPool.length) {
-        setIsPoolExhausted(true);
-        setGameStatus(GameStatus.WordExhaustion);
-        return currentPtr;
-      }
+  const poolPointerRef = useRef(poolPointer);
+  poolPointerRef.current = poolPointer;
+  const getNextWord = useCallback((): boolean => {
+    const currentPtr = poolPointerRef.current;
+    if (currentPtr >= sessionCardPool.length) {
+      // No cards left: finish the match. Callers must not set another status after `false`.
+      setIsPoolExhausted(true);
+      setGameStatus(prev => prev === GameStatus.WinnerScreen ? prev : GameStatus.GameEnded);
+      return false;
+    }
 
-      const card = sessionCardPool[currentPtr];
-      if (card) {
-        setCurrentCard(card);
-        recordCardsSeen([card.id]);
-      }
-      
-      setSwapCooldown(20000);
-      return currentPtr + 1;
-    });
+    const card = sessionCardPool[currentPtr];
+    if (card) {
+      setCurrentCard(card);
+      recordCardsSeen([card.id]);
+    }
+
+    setSwapCooldown(20000);
+    poolPointerRef.current = currentPtr + 1;
+    setPoolPointer(currentPtr + 1);
+    return true;
   }, [sessionCardPool]);
 
   /**
@@ -561,7 +566,7 @@ const App: React.FC = () => {
   };
 
   const handleResume = () => {
-    getNextWord();
+    if (!getNextWord()) return;
     setGameStatus(prev => prev === GameStatus.WinnerScreen || prev === GameStatus.GameEnded ? prev : GameStatus.ActiveTurn);
   };
 
@@ -635,29 +640,43 @@ const App: React.FC = () => {
     return () => document.removeEventListener('visibilitychange', handleVisibilityChange);
   }, [gameStatus]);
 
-  // Session Persistence: save active game state to localStorage for refresh recovery
-  useEffect(() => {
-    if (currentScreen === 'GAME' && (gameStatus === GameStatus.ActiveTurn || gameStatus === GameStatus.Paused || gameStatus === GameStatus.BetweenRounds)) {
-      try {
-        const sessionPayload = {
-          timestamp: Date.now(),
-          settings,
-          teams,
-          players,
-          currentRound,
-          activePlayerIndex,
-          roundTimer,
-          sessionCardPool,
-          poolPointer,
-          currentCard,
-          playedCards
-        };
-        localStorage.setItem('dour_active_session', JSON.stringify(sessionPayload));
-      } catch (e) {
-        // ignore
-      }
+  // Session Persistence: save active game state to localStorage for refresh recovery.
+  // The payload holds the whole card pool, so it is written on real events and every 2s while
+  // the clock runs, not on each 50ms timer tick.
+  const persistActiveSessionRef = useRef<() => void>(() => {});
+  persistActiveSessionRef.current = () => {
+    try {
+      localStorage.setItem('dour_active_session', JSON.stringify({
+        timestamp: Date.now(),
+        settings,
+        teams,
+        players,
+        currentRound,
+        activePlayerIndex,
+        roundTimer,
+        sessionCardPool,
+        poolPointer,
+        currentCard,
+        playedCards
+      }));
+    } catch (e) {
+      // ignore
     }
-  }, [currentScreen, gameStatus, teams, players, currentRound, activePlayerIndex, roundTimer, sessionCardPool, poolPointer, currentCard, playedCards, settings]);
+  };
+  const isRestorableGame = currentScreen === 'GAME' && [
+    GameStatus.ActiveTurn, GameStatus.Paused, GameStatus.BetweenRounds, GameStatus.PassPhone, GameStatus.RoundEnded
+  ].includes(gameStatus);
+  useEffect(() => {
+    if (!isRestorableGame) return;
+    const save = () => persistActiveSessionRef.current();
+    save();
+    window.addEventListener('pagehide', save);
+    const interval = gameStatus === GameStatus.ActiveTurn ? window.setInterval(save, 2000) : null;
+    return () => {
+      window.removeEventListener('pagehide', save);
+      if (interval !== null) clearInterval(interval);
+    };
+  }, [isRestorableGame, gameStatus, players, currentRound, activePlayerIndex, sessionCardPool, poolPointer, currentCard, playedCards, settings]);
 
   const handleResumeActiveSession = () => {
     try {
@@ -695,9 +714,13 @@ const App: React.FC = () => {
     handleDiscardActiveSession();
     const updated = [entry, ...history];
     setHistory(updated);
-    localStorage.setItem('dor_history', JSON.stringify(updated));
+    try {
+      localStorage.setItem('dor_history', JSON.stringify(updated));
+    } catch (e) {
+      console.warn('Failed to save match history on this device:', e);
+    }
     if (auth.currentUser) {
-      saveMatchToCloud(auth.currentUser.uid, entry).catch(console.error);
+      saveMatchToCloud(auth.currentUser.uid, entry, settings).catch(console.error);
     }
   };
 
@@ -1049,7 +1072,10 @@ const App: React.FC = () => {
     const isSubView =
       currentScreen !== 'INTRO' ||
       isSingleSetupOpen ||
-      isDuelSetupOpen;
+      isDuelSetupOpen ||
+      isLeaderboardOpen ||
+      isPlacementOpen ||
+      isBlitzOpen;
     if (isSubView && window.history.state?.dourScreen !== currentScreen) {
       try {
         window.history.pushState({ dourScreen: currentScreen }, '');
@@ -1057,7 +1083,7 @@ const App: React.FC = () => {
         // ignore history errors in sandboxed iframes
       }
     }
-  }, [currentScreen, isSingleSetupOpen, isDuelSetupOpen]);
+  }, [currentScreen, isSingleSetupOpen, isDuelSetupOpen, isLeaderboardOpen, isPlacementOpen, isBlitzOpen]);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
@@ -1065,7 +1091,16 @@ const App: React.FC = () => {
       if (isSingleSetupOpen) { setIsSingleSetupOpen(false); return; }
       if (isDuelSetupOpen) { setIsDuelSetupOpen(false); return; }
       if (isLeaderboardOpen) { setIsLeaderboardOpen(false); return; }
+      if (isPlacementOpen) { setIsPlacementOpen(false); return; }
+      if (isBlitzOpen) { setIsBlitzOpen(false); return; }
       if (currentScreen === 'HELP') { closeHelp(); return; }
+      if (isRestorableGame) {
+        // An accidental back gesture must not lose a running party game: home offers "resume"
+        persistActiveSessionRef.current();
+        setGameStatus(GameStatus.Setup);
+        setCurrentScreen('INTRO');
+        return;
+      }
       if (['GAME', 'SINGLE_PLAYER', 'DUEL_GAME', 'ONLINE_GAME', 'ONLINE_DUEL'].includes(currentScreen)) {
         handleExitToHome();
         return;
@@ -1076,7 +1111,7 @@ const App: React.FC = () => {
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
-  }, [currentScreen, isSingleSetupOpen, isDuelSetupOpen, isLeaderboardOpen]);
+  }, [currentScreen, isSingleSetupOpen, isDuelSetupOpen, isLeaderboardOpen, isPlacementOpen, isBlitzOpen, isRestorableGame]);
 
   return (
     <main 
@@ -1450,6 +1485,7 @@ const App: React.FC = () => {
         }}
         onOpenPlacementTest={() => {
           setIsSingleSetupOpen(false);
+          setPlacementPostAction('practice');
           setPlacementIsFirstTime(false);
           setIsPlacementOpen(true);
         }}

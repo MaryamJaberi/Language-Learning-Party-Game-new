@@ -71,7 +71,8 @@ interface Props {
   currentCard: LanguageCard | null;
   setCurrentCard?: (c: LanguageCard | null) => void;
   swapCooldown: number;
-  onGetNextWord: () => void;
+  /** Returns false when the card pool is empty (the match then ends). */
+  onGetNextWord: () => boolean | void;
   onResume: () => void;
   isPoolExhausted: boolean;
   onFinish: (entry: GameHistoryEntry) => void;
@@ -219,12 +220,13 @@ const GameplayScreen: React.FC<Props> = ({
 
     setActivePlayerIndex(nextIndex);
     triggerTurnFlash(nextIndex);
-    onGetNextWord();
+    if (onGetNextWord() === false) return;
 
     if (settings.passPhoneScreenEnabled) {
       setGameStatus(GameStatus.PassPhone);
     } else {
-      setGameStatus(GameStatus.ActiveTurn);
+      // Phone locked or app switched while the answer was shown: do not start the clock unseen
+      setGameStatus(document.hidden ? GameStatus.Paused : GameStatus.ActiveTurn);
     }
 
     if (snapshot) {
@@ -497,7 +499,7 @@ const GameplayScreen: React.FC<Props> = ({
 
     setActivePlayerIndex(nextIndex);
     triggerTurnFlash(nextIndex);
-    onGetNextWord();
+    if (onGetNextWord() === false) return;
 
     if (settings.passPhoneScreenEnabled) {
       setGameStatus(GameStatus.PassPhone);
@@ -570,7 +572,7 @@ const GameplayScreen: React.FC<Props> = ({
 
     setActivePlayerIndex(nextIndex);
     triggerTurnFlash(nextIndex);
-    onGetNextWord();
+    if (onGetNextWord() === false) return;
 
     if (settings.passPhoneScreenEnabled) {
       setGameStatus(GameStatus.PassPhone);
@@ -1153,7 +1155,7 @@ const GameplayScreen: React.FC<Props> = ({
                   setTeams(prev => prev.map(t => ({ ...t, timeRemaining: settings.roundDuration * 1000, isEliminated: false })));
                   const nextStartingPlayer = (activePlayerIndex + 1) % players.length;
                   setActivePlayerIndex(nextStartingPlayer);
-                  onGetNextWord();
+                  if (onGetNextWord() === false) return;
                   setGameStatus(GameStatus.ActiveTurn);
                 } else {
                   setGameStatus(GameStatus.GameEnded);

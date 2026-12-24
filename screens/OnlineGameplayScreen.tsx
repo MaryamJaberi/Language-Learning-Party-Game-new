@@ -138,9 +138,18 @@ export const OnlineGameplayScreen: React.FC<Props> = ({
     };
   }, [isHost, room.status, room.isTimerRunning, activePlayer?.teamId, room.players.length, room.settings.roundsCount]);
 
+  // One answer per card: a second tap before the next card arrives must not score again
+  const answeredCardRef = useRef<number | null>(null);
+  const claimCard = () => {
+    const cardNo = room.playedCards?.length || 0;
+    if (answeredCardRef.current === cardNo) return false;
+    answeredCardRef.current = cardNo;
+    return true;
+  };
+
   // Handle Correct Answer
   const handleCorrect = async () => {
-    if (!room.currentCard) return;
+    if (!room.currentCard || !claimCard()) return;
     sound.playCorrect();
     await recordOnlineCardAction(
       room.id,
@@ -149,12 +158,15 @@ export const OnlineGameplayScreen: React.FC<Props> = ({
       activePlayer.name,
       activeTeam.color,
       5
-    );
+    ).catch((e) => {
+      answeredCardRef.current = null; // not saved: let the player tap again
+      console.warn('Online answer was not saved:', e);
+    });
   };
 
   // Handle Pass / Skip
   const handlePass = async () => {
-    if (!room.currentCard) return;
+    if (!room.currentCard || !claimCard()) return;
     sound.playPass();
     await recordOnlineCardAction(
       room.id,
@@ -163,7 +175,10 @@ export const OnlineGameplayScreen: React.FC<Props> = ({
       activePlayer.name,
       activeTeam.color,
       5
-    );
+    ).catch((e) => {
+      answeredCardRef.current = null; // not saved: let the player tap again
+      console.warn('Online answer was not saved:', e);
+    });
   };
 
   // Send Reaction

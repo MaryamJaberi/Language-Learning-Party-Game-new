@@ -532,7 +532,11 @@ export function getUniqueCardsForSession(
   if (cefrLevel === 'Pre-A1' || cefrLevel === 'A0') {
     const alphaCount = Math.min(4, Math.max(2, Math.floor(requestedCount / 2)));
     const alphaCards = getA0AlphabetCards(targetLanguage, nativeLanguage, alphaCount);
-    const remaining = shuffled.slice(0, Math.max(0, requestedCount - alphaCards.length));
+    // An alphabet card can teach the same word as a normal card (e.g. «Brot»): show it once
+    const alphaTexts = new Set(alphaCards.map(textKey));
+    const remaining = shuffled
+      .filter(c => !alphaTexts.has(textKey(c)))
+      .slice(0, Math.max(0, requestedCount - alphaCards.length));
     return tagPedagogicalRatio([...alphaCards, ...remaining], cefrLevel);
   }
 

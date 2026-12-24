@@ -39,7 +39,7 @@ Rules that are easy to break:
 
 `Setup → SeatingConfirm → ActiveTurn ⇄ Paused`, `ActiveTurn → RoundEnded → ActiveTurn`,
 `ActiveTurn → PassPhone → ActiveTurn` (only when `passPhoneScreenEnabled` is on),
-`ActiveTurn → WordExhaustion`, and finally `GameEnded / WinnerScreen` (terminal: resume never leaves them).
+running out of cards goes straight to `GameEnded` (`WordExhaustion` is never set), and finally `GameEnded / WinnerScreen` (terminal: resume never leaves them).
 
 `currentScreen` and `gameStatus` are two variables describing one thing and must be set together:
 
@@ -56,7 +56,7 @@ Always change both in the same handler (`startConfirmedGame`, `handleExitGame`, 
 
 `isSingleSetupOpen`, `isDuelSetupOpen`, `isLeaderboardOpen`, `isPlacementOpen` and `isBlitzOpen` are separate booleans that are only
 meaningful on INTRO. Nothing prevents two being true at once; open one, close the others.
-The Android back button does not close the last two, and no button opens Blitz at the moment.
+The Android back button closes all of them. No button opens Blitz (removed on purpose on 2026-12-21).
 
 ## 4. Online room — `onlineRoomService.ts`, `types.ts`
 

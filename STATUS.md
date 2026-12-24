@@ -25,7 +25,7 @@ Sources: [`README.md`](README.md), [`docs/project-brief.fa.md`](docs/project-bri
 - **Interface translation**: core UI keys exist for all 18 interface languages. In-code strings (about 1,060) are complete in fa and en and about 80% translated in nl, ar and de; the rest of those, and all other languages, fall back to English ([`i18n/README.md`](i18n/README.md)).
 - **Offline and Android**: works offline as a PWA (`vite-plugin-pwa` in `vite.config.ts`). The Android app is a thin shell that opens the website. GitHub Actions builds and signs the AAB/APK (`.github/workflows/android-release.yml`, which numbers versions `1.2.<run>`; the 1.1.4 / 10014 in `build.gradle` are only local defaults). Latest release: `android-v1.2.20` (2026-12-18). See [`android-studio-project/GOOGLE_PLAY_UPLOAD_GUIDE.md`](android-studio-project/GOOGLE_PLAY_UPLOAD_GUIDE.md).
 - **Server features** (`server.ts`, Express): AI coach, venue suggestions and text-to-speech through Gemini (server-side `GEMINI_API_KEY`). These need a running server and key; the GitHub Pages build is playable without them. The leaderboard uses Firestore directly.
-- **Tests**: 64 test files (vitest). No workflow runs them on pull requests yet (issue #73). Firestore rules tests (`npm run test:rules`) need the emulator.
+- **Tests**: 69 test files (vitest). No workflow runs them on pull requests yet (issue #73). Firestore rules tests (`npm run test:rules`) need the emulator.
 
 ## What Is Half-Done
 
@@ -51,14 +51,17 @@ Sources: [`README.md`](README.md), [`docs/project-brief.fa.md`](docs/project-bri
 
 ### Tests
 
-Run of 2026-12-24 on `8597173`: **584 passed, 3 failed, 10 skipped** (64 files; the skipped ones are the Firestore rules tests, which need the emulator). Type check and build pass. On 2026-11-18 it was 207 passed and 25 failed.
+Run of 2026-12-24 with the bug fixes of that evening: 606 passed, 1 failed, 13 skipped (69 files; the skipped ones are the Firestore rules tests, which need the emulator). The failure (a beginner session could show the same word twice) was a real, intermittent bug; it is fixed and the affected test files then passed (67 of 67). Type check and build pass. `data/curatedDeckDatabase.json` was regenerated, so `npm test` no longer changes it.
 
-The three failures are all in `tests/cardDatabaseIntegrity.test.ts` and have one cause: the committed `data/curatedDeckDatabase.json` is older than its import script `scripts/importDatabase.ts` (for example, Arabic texts still use Persian letters). The decks that players load (`public/data/decks/`) do not have the Arabic-letter problem. After the script runs, all five tests in that file pass. `tests/idempotency.test.ts` runs the script during `npm test`, which rewrites that data file on disk. So the result depends on which file runs first: a second run the same day, from a clean checkout, was fully green (587 passed, 10 skipped). The rewritten file should not be committed by accident. Fix: regenerate the file and commit it in its own PR.
+### Known, not fixed
+
+- **Weak cards after sign-in**: the list on the device is moved to the account and then cleared; practice reads only the device list, so signed-in players get fewer repeats of missed words from it (Leitner and mistake review are not affected).
+- **Old meetups** keep the public name they were saved with; new ones never use the email address.
 
 ### Found while reviewing the documents (2026-12-24)
 
 - **Privacy**: the meetup pin, full in-app account deletion and member-only online rooms are in the code. They need Anonymous sign-in enabled in Firebase and `firestore.rules` published (Maryam).
-- **Unreachable screens**: `LANGUAGE_SELECT`, `CATEGORIES`, `PLAYERS` and the 60-second Blitz duel exist in the code, but nothing in the interface opens them (see [`docs/STATE_MACHINES.md`](docs/STATE_MACHINES.md)).
+- **Unused code, not a bug**: `LANGUAGE_SELECT`, `CATEGORIES`, `PLAYERS` and the 60-second Blitz duel (its button was removed on purpose on 2026-12-21) exist in the code, but nothing in the interface opens them (see [`docs/STATE_MACHINES.md`](docs/STATE_MACHINES.md)).
 
 ## Security Notes
 

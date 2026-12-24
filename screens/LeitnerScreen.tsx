@@ -125,13 +125,17 @@ export const LeitnerScreen: React.FC<Props> = ({
     ? (isReverseDue ? currentDueItem.item.card.translation : currentDueItem.item.card.targetText)
     : '';
 
+  // The box can mix languages (missed party cards), so always speak and quiz in the card's own language
+  const cardLanguage = currentDueItem?.item?.card?.targetLanguage || leitnerState.targetLanguage;
+
   // Generate 4 challenging reflex options for the active card
   const reflexChoices = useMemo(() => {
     if (!currentDueItem?.item?.card) return [];
-    const pool = leitnerState.cards.map(c => c.card);
-    const choiceLang = isReverseDue ? leitnerState.nativeLanguage : leitnerState.targetLanguage;
+    const card = currentDueItem.item.card;
+    const pool = leitnerState.cards.map(c => c.card).filter(c => c.targetLanguage === card.targetLanguage);
+    const choiceLang = isReverseDue ? (card.nativeLanguage || leitnerState.nativeLanguage) : cardLanguage;
     return generateChallengingReflexOptions(currentDueItem.item.card, pool, choiceLang, expectedLeitnerAnswer);
-  }, [currentDueItem?.item?.cardId, isReverseDue, expectedLeitnerAnswer, leitnerState.targetLanguage, leitnerState.nativeLanguage, leitnerState.cards]);
+  }, [currentDueItem?.item?.cardId, isReverseDue, expectedLeitnerAnswer, cardLanguage, leitnerState.nativeLanguage, leitnerState.cards]);
 
   // Compartment card counts (5 Boxes: 1, 2, 4, 8, 16 days)
   const boxCounts = useMemo(() => {
@@ -220,9 +224,9 @@ export const LeitnerScreen: React.FC<Props> = ({
         sound.playClick();
         setIsFlipped(f => !f);
       } else if (e.key.toLowerCase() === 's') {
-        sound.speakSlow(currentDueItem.item.card.targetText, leitnerState.targetLanguage);
+        sound.speakSlow(currentDueItem.item.card.targetText, cardLanguage);
       } else if (e.key.toLowerCase() === 'v') {
-        sound.speakNative(currentDueItem.item.card.targetText, leitnerState.targetLanguage);
+        sound.speakNative(currentDueItem.item.card.targetText, cardLanguage);
       } else if (e.key === '1' && reflexChoices[0]) {
         const isCorrect = reflexChoices[0].trim().toLowerCase() === expectedLeitnerAnswer.trim().toLowerCase();
         handleAnswer(isCorrect, reflexChoices[0]);
@@ -240,7 +244,7 @@ export const LeitnerScreen: React.FC<Props> = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [reviewResult, currentDueItem, reflexChoices, expectedLeitnerAnswer, leitnerState.targetLanguage, showExitModal, showNotificationModal, showTourModal]);
+  }, [reviewResult, currentDueItem, reflexChoices, expectedLeitnerAnswer, cardLanguage, showExitModal, showNotificationModal, showTourModal]);
 
   return (
     <div 
@@ -452,13 +456,13 @@ export const LeitnerScreen: React.FC<Props> = ({
                   <span>{isFlipped ? (tx(isRTL, 'صورت سؤال', 'Question')) : (tx(isRTL, 'پشت کارت', 'Flip'))}</span>
                 </button>
 
-                {sound.isVoiceSupportedSync(leitnerState.targetLanguage) && (
+                {sound.isVoiceSupportedSync(cardLanguage) && (
                   <>
                     <button
                       type="button"
                       onClick={() => {
                         sound.playClick();
-                        sound.speakNative(currentDueItem.item.card.targetText, leitnerState.targetLanguage);
+                        sound.speakNative(currentDueItem.item.card.targetText, cardLanguage);
                       }}
                       className="py-2 px-3.5 bg-[var(--bg)] hover:bg-[var(--line)] rounded-full text-sm font-bold text-[var(--ink)] inline-flex items-center gap-1.5 border border-[var(--line)] transition-colors cursor-pointer"
                       title={tx(isRTL, 'پخش تلفظ صوتی [کلید V]', 'Audio pronunciation [Key V]')}
@@ -471,7 +475,7 @@ export const LeitnerScreen: React.FC<Props> = ({
                       type="button"
                       onClick={() => {
                         sound.playClick();
-                        sound.speakSlow(currentDueItem.item.card.targetText, leitnerState.targetLanguage);
+                        sound.speakSlow(currentDueItem.item.card.targetText, cardLanguage);
                       }}
                       className="py-2 px-3.5 bg-[var(--bg)] hover:bg-[var(--line)] rounded-full text-sm font-bold text-[var(--ink)] inline-flex items-center gap-1.5 border border-[var(--line)] transition-colors cursor-pointer"
                       title={tx(isRTL, 'پخش آهسته و شمرده برای تفکیک هجاها [کلید S]', 'Slow audio 0.55x [Key S]')}
