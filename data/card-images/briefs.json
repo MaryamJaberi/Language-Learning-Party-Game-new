@@ -42179,5 +42179,196 @@
    "adam",
    "leila"
   ]
+ },
+ "c_weve_got_a_leak_under_the_sink": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a woman kneels at an open kitchen cabinet where water drips from a pipe into a bucket and a puddle spreads, and she calls her husband, who rushes in with a toolbox",
+  "moment": "In a kitchen: the cabinet under the sink is open and a pipe drips water into an overflowing bucket, a puddle spreading across the floor; Leila kneels beside it on a towel, turning to call out with a worried face; Sam hurries in through the doorway carrying a red toolbox and a big wrench",
+  "show": [
+   "open cabinet under the kitchen sink with a dripping pipe",
+   "an overflowing bucket and a spreading puddle",
+   "Leila kneeling on a towel, calling out, worried",
+   "Sam hurrying in with a red toolbox and a wrench"
+  ],
+  "hook": "the dripping pipe over the overflowing bucket",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Don't worry, I'll turn off the water.",
+  "reply_show": "Sam hurries in with his toolbox and wrench",
+  "reply_tr": {
+   "nl": "Geen zorgen, ik draai het water dicht.",
+   "de": "Keine Sorge, ich drehe das Wasser ab.",
+   "fr": "Pas de panique, je coupe l'eau.",
+   "es": "Tranquila, cierro el agua.",
+   "it": "Tranquilla, chiudo l'acqua.",
+   "pt": "Calma, eu fecho a água.",
+   "tr": "Merak etme, suyu kapatıyorum.",
+   "pl": "Spokojnie, zakręcę wodę.",
+   "uk": "Не хвилюйся, я перекрию воду.",
+   "ar": "لا تقلقي، سأغلق الماء.",
+   "fa": "نگران نباش، آب رو می‌بندم.",
+   "hi": "चिंता मत करो, मैं पानी बंद करता हूँ।",
+   "zh": "别担心，我去关水。",
+   "ja": "大丈夫、水を止めるよ。",
+   "ko": "걱정 마, 물 잠글게."
+  }
+ },
+ "c_the_neighbourhood_is_quite_lively_at_night": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at night a street of small bars and food stalls is full of people laughing, eating and cycling past under strings of lights, seen from a flat window where a woman watches with a smile",
+  "moment": "A narrow city street at night lit by strings of warm lights: people sit at outdoor cafe tables laughing, a food stall steams, friends cycle past, a street musician plays a guitar; above, from an open first-floor window, Nika leans on the sill with a mug, smiling down at the busy scene",
+  "show": [
+   "narrow street at night with strings of warm lights",
+   "people laughing at outdoor tables, a steaming food stall",
+   "cyclists passing, a street guitarist",
+   "Nika leaning out of an upstairs window with a mug, smiling"
+  ],
+  "hook": "the busy lit street at night under Nika's window",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_i_havent_been_sleeping_well_lately": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "in the morning a man with dark circles under his eyes slumps at the breakfast table, pouring coffee into an already full cup, and his wife looks at him with concern",
+  "moment": "At a breakfast table in morning light: Adam slumps in his chair with heavy dark circles under his eyes and messy hair, pouring coffee into a cup that is already overflowing onto the saucer; across from him Zara, a grown-up woman, puts down her toast and looks at him with a concerned frown",
+  "show": [
+   "breakfast table in morning light",
+   "Adam slumped, dark circles under his eyes, messy hair",
+   "coffee overflowing from his cup onto the saucer",
+   "Zara as a grown-up woman across the table, concerned"
+  ],
+  "hook": "the dark circles and the overflowing coffee cup",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "You should try going to bed earlier.",
+  "reply_show": "Zara puts down her toast and looks at him with concern",
+  "reply_tr": {
+   "nl": "Je zou eens vroeger naar bed moeten gaan.",
+   "de": "Du solltest früher ins Bett gehen.",
+   "fr": "Tu devrais essayer de te coucher plus tôt.",
+   "es": "Deberías intentar acostarte antes.",
+   "it": "Dovresti provare ad andare a letto prima.",
+   "pt": "Devias tentar deitar-te mais cedo.",
+   "tr": "Daha erken yatmayı denemelisin.",
+   "pl": "Spróbuj chodzić spać wcześniej.",
+   "uk": "Спробуй лягати раніше.",
+   "ar": "يجب أن تحاول النوم مبكرًا.",
+   "fa": "باید سعی کنی زودتر بخوابی.",
+   "hi": "तुम्हें जल्दी सोने की कोशिश करनी चाहिए।",
+   "zh": "你应该试着早点睡。",
+   "ja": "もっと早く寝てみたら？",
+   "ko": "좀 더 일찍 자 봐."
+  }
+ },
+ "c_we_lost_touch_after_school": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two old school friends recognise each other by chance on a busy street after many years and stop in surprise, one holding up an old class photo on her phone",
+  "moment": "On a busy shopping street: Leila and Zara, two grown-up women, have just stopped face to face in surprise, mouths open, arms starting to reach out for a hug; Leila holds up her phone showing only a simple picture of two young schoolgirls in uniforms side by side; shoppers pass around them",
+  "show": [
+   "busy shopping street",
+   "Leila and Zara face to face, surprised, arms reaching for a hug",
+   "Leila's phone showing a picture of two young schoolgirls side by side",
+   "passing shoppers"
+  ],
+  "hook": "the old picture of the two schoolgirls on the phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "I know! It's been twenty years!",
+  "reply_show": "Zara reaches out for a hug, surprised and happy",
+  "reply_tr": {
+   "nl": "Ja hè! Het is twintig jaar geleden!",
+   "de": "Ja, echt! Das ist zwanzig Jahre her!",
+   "fr": "Je sais ! Ça fait vingt ans !",
+   "es": "¡Ya lo sé! ¡Han pasado veinte años!",
+   "it": "Lo so! Sono passati vent'anni!",
+   "pt": "Pois é! Já passaram vinte anos!",
+   "tr": "Biliyorum! Yirmi yıl oldu!",
+   "pl": "No właśnie! Minęło dwadzieścia lat!",
+   "uk": "Так! Минуло двадцять років!",
+   "ar": "أعرف! مرّت عشرون سنة!",
+   "fa": "آره! بیست سال گذشته!",
+   "hi": "हाँ! बीस साल हो गए!",
+   "zh": "是啊！都二十年了！",
+   "ja": "ほんとね！20年ぶりよ！",
+   "ko": "그러게! 20년 만이야!"
+  }
+ },
+ "c_ill_pay_at_the_till": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at the end of a meal in a cafe a man gets up and walks with his wallet toward the counter with the till, waving off the waiter's card machine at the table",
+  "moment": "In a small cafe: Yusuf has stood up from his table with empty plates and walks toward the counter where a plain cash register waits, wallet in hand, pointing toward it with a friendly smile; Omid the waiter, holding a card machine near the table, nods and turns to follow him",
+  "show": [
+   "small cafe table with empty plates",
+   "Yusuf walking toward the counter, wallet in hand, pointing at the cash register",
+   "a plain cash register on the counter",
+   "Omid the waiter holding a card machine, nodding"
+  ],
+  "hook": "Yusuf pointing his wallet toward the cash register",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "omid"
+  ]
  }
 }

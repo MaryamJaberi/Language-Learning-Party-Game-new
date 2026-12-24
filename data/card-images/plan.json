@@ -59895,6 +59895,10 @@
    "total": 8,
    "note": "meeting ends, folder closed, Adam stretches, laptop closed; Zara in apron"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling and is with a hand on the chin. Yusuf is listening. Sam is the one saying \"I think we're done here\" to Yusuf.",
   "cast": [
    "zara",
@@ -59903,11 +59907,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2336,
@@ -61370,6 +61370,10 @@
    "total": 9,
    "note": "Yusuf waits with shoe box, Zara searches stockroom shelves"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling. Timo is listening. Sam is the one saying \"I'll wait while you look into it\" to Timo.",
   "cast": [
    "yusuf",
@@ -61377,11 +61381,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2395,
@@ -61656,6 +61656,10 @@
    "total": 9,
    "note": "new coat at mirror, old coat over arm, banknotes, Leila thumbs up"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Eva is talking. A cashier is listening. Eva is the one saying \"Even if it's expensive, it's worth it\" to a cashier.",
   "cast": [
    "sam",
@@ -61663,11 +61667,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2407,
@@ -61716,6 +61716,10 @@
    "total": 8,
    "note": "Ryan with knife at fresh cake, Rosa in oven gloves stops him; steam faint"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Omid is talking. Tony is listening. Omid is the one saying \"If I were you, I'd wait a bit\" to Tony.",
   "cast": [
    "ryan",
@@ -61723,11 +61727,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2409,
@@ -67714,6 +67714,10 @@
    "total": 9,
    "note": "couple shows ring, Omid brings bottle in ice bucket and two glasses"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Adam is with both arms raised. Nika is listening. Adam is the one saying \"We're celebrating, so we'll have a bottle of something\" to Nika.",
   "cast": [
    "adam",
@@ -67722,11 +67726,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2622,
@@ -69192,15 +69192,16 @@
   "en": "The neighbourhood is quite lively at night",
   "character": "sofia",
   "file": "c_the_neighbourhood_is_quite_lively_at_night.webp",
-  "prompt": "Card illustration for the sentence \"The neighbourhood is quite lively at night\": a 26-year-old Ukrainian woman architect with wavy brown hair, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The neighbourhood is quite lively at night\". What a learner must understand from the picture alone: at night a street of small bars and food stalls is full of people laughing, eating and cycling past under strings of lights, seen from a flat window where a woman watches with a smile. The moment: A narrow city street at night lit by strings of warm lights: people sit at outdoor cafe tables laughing, a food stall steams, friends cycle past, a street musician plays a guitar; above, from an open first-floor window, Nika leans on the sill with a mug, smiling down at the busy scene. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: narrow street at night with strings of warm lights, people laughing at outdoor tables, a steaming food stall, cyclists passing, a street guitarist, Nika leaning out of an upstairs window with a mug, smiling. The detail that makes it stick: the busy lit street at night under Nika's window. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room, at night. Zara is smiling. Yusuf is listening. Zara is the one saying \"The neighbourhood is quite lively at night\" to Yusuf.",
   "cast": [
-   "zara",
-   "yusuf"
+   "nika"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2674,
@@ -69297,15 +69298,17 @@
   "en": "We've got a leak under the sink",
   "character": "leila",
   "file": "c_weve_got_a_leak_under_the_sink.webp",
-  "prompt": "Card illustration for the sentence \"We've got a leak under the sink\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"We've got a leak under the sink\". What a learner must understand from the picture alone: a woman kneels at an open kitchen cabinet where water drips from a pipe into a bucket and a puddle spreads, and she calls her husband, who rushes in with a toolbox. The moment: In a kitchen: the cabinet under the sink is open and a pipe drips water into an overflowing bucket, a puddle spreading across the floor; Leila kneels beside it on a towel, turning to call out with a worried face; Sam hurries in through the doorway carrying a red toolbox and a big wrench. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: open cabinet under the kitchen sink with a dripping pipe, an overflowing bucket and a spreading puddle, Leila kneeling on a towel, calling out, worried, Sam hurrying in with a red toolbox and a wrench. The detail that makes it stick: the dripping pipe over the overflowing bucket. Two people talk: the first person says \"We've got a leak under the sink\" and the second person answers \"Don't worry, I'll turn off the water.\". Show the answer through action and objects, never as words: Sam hurries in with his toolbox and wrench. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Omid is talking. Tony is listening. Omid is the one saying \"We've got a leak under the sink\" to Tony.",
   "cast": [
-   "omid",
-   "tony"
+   "leila",
+   "sam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2678,
@@ -73432,6 +73435,10 @@
    "total": 9,
    "note": "office kitchen, Sam shows old hard-hat photo, Adam dreamy"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Sam looks thoughtful and unsure. Tony is the one saying \"Have you ever tried working abroad?\" to Sam.",
   "cast": [
    "adam",
@@ -73439,11 +73446,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2844,
@@ -73589,15 +73592,17 @@
   "en": "I haven't been sleeping well lately",
   "character": "leila",
   "file": "c_i_havent_been_sleeping_well_lately.webp",
-  "prompt": "Card illustration for the sentence \"I haven't been sleeping well lately\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I haven't been sleeping well lately\". What a learner must understand from the picture alone: in the morning a man with dark circles under his eyes slumps at the breakfast table, pouring coffee into an already full cup, and his wife looks at him with concern. The moment: At a breakfast table in morning light: Adam slumps in his chair with heavy dark circles under his eyes and messy hair, pouring coffee into a cup that is already overflowing onto the saucer; across from him Zara, a grown-up woman, puts down her toast and looks at him with a concerned frown. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: breakfast table in morning light, Adam slumped, dark circles under his eyes, messy hair, coffee overflowing from his cup onto the saucer, Zara as a grown-up woman across the table, concerned. The detail that makes it stick: the dark circles and the overflowing coffee cup. Two people talk: the first person says \"I haven't been sleeping well lately\" and the second person answers \"You should try going to bed earlier.\". Show the answer through action and objects, never as words: Zara puts down her toast and looks at him with concern. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Sam is smiling. Yusuf is listening. Sam is the one saying \"I haven't been sleeping well lately\" to Yusuf.",
   "cast": [
-   "sam",
-   "yusuf"
+   "adam",
+   "zara"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2849,
@@ -73818,15 +73823,17 @@
   "en": "We lost touch after school",
   "character": "nora",
   "file": "c_we_lost_touch_after_school.webp",
-  "prompt": "Card illustration for the phrase \"We lost touch after school\". Setting: in a classroom. Timo is talking. Nika is listening. Timo is the one saying \"We lost touch after school\" to Nika. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"We lost touch after school\". What a learner must understand from the picture alone: two old school friends recognise each other by chance on a busy street after many years and stop in surprise, one holding up an old class photo on her phone. The moment: On a busy shopping street: Leila and Zara, two grown-up women, have just stopped face to face in surprise, mouths open, arms starting to reach out for a hug; Leila holds up her phone showing only a simple picture of two young schoolgirls in uniforms side by side; shoppers pass around them. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: busy shopping street, Leila and Zara face to face, surprised, arms reaching for a hug, Leila's phone showing a picture of two young schoolgirls side by side, passing shoppers. The detail that makes it stick: the old picture of the two schoolgirls on the phone. Two people talk: the first person says \"We lost touch after school\" and the second person answers \"I know! It's been twenty years!\". Show the answer through action and objects, never as words: Zara reaches out for a hug, surprised and happy. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a classroom. Timo is talking. Nika is listening. Timo is the one saying \"We lost touch after school\" to Nika.",
   "cast": [
-   "timo",
-   "nika"
+   "leila",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2859,
@@ -74589,6 +74596,10 @@
    "total": 9,
    "note": "repair shop, Leila hands broken heel, waiting chair, Omid with hammer"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila is talking. Rosa looks thoughtful and unsure. Leila is the one saying \"Can it be done while I wait?\" to Rosa.",
   "cast": [
    "leila",
@@ -74596,11 +74607,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2890,
@@ -74958,15 +74965,17 @@
   "en": "I'll pay at the till",
   "character": "leila",
   "file": "c_ill_pay_at_the_till.webp",
-  "prompt": "Card illustration for the phrase \"I'll pay at the till\". Setting: in a cozy family living room. Zara is smiling and is holding some money. Timo is listening. Zara is the one saying \"I'll pay at the till\" to Timo. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll pay at the till\". What a learner must understand from the picture alone: at the end of a meal in a cafe a man gets up and walks with his wallet toward the counter with the till, waving off the waiter's card machine at the table. The moment: In a small cafe: Yusuf has stood up from his table with empty plates and walks toward the counter where a plain cash register waits, wallet in hand, pointing toward it with a friendly smile; Omid the waiter, holding a card machine near the table, nods and turns to follow him. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small cafe table with empty plates, Yusuf walking toward the counter, wallet in hand, pointing at the cash register, a plain cash register on the counter, Omid the waiter holding a card machine, nodding. The detail that makes it stick: Yusuf pointing his wallet toward the cash register. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Zara is smiling and is holding some money. Timo is listening. Zara is the one saying \"I'll pay at the till\" to Timo.",
   "cast": [
-   "zara",
-   "timo"
+   "yusuf",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2904,
@@ -75222,6 +75231,10 @@
    "total": 9,
    "note": "wax-sealed envelope, orange sticker, receipt at post counter"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Zara looks thoughtful and unsure. Tony is the one saying \"Could you send it recorded delivery?\" to Zara.",
   "cast": [
    "rosa",
@@ -75229,11 +75242,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2914,
