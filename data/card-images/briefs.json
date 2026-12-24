@@ -43516,5 +43516,104 @@
   "cast": [
    "yusuf"
   ]
+ },
+ "c_theyre_listing_it_as_furnished_when_its_three_chairs_and_a_m": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "two flat-hunters step into an almost empty room that has only three mismatched chairs and a bare mattress on the floor, and look at each other in disbelief",
+  "moment": "In the doorway of a big bare empty flat with plain walls: Adam and Nika stand just inside, staring at the room, which holds only three mismatched wooden chairs in a row and one bare mattress on the floor; Adam holds up his phone toward Nika, showing a picture of a cosy fully furnished living room with a sofa and lamps, and raises his eyebrows; Nika covers her mouth, trying not to laugh",
+  "show": [
+   "big bare empty flat",
+   "only three mismatched chairs and one bare mattress on the floor",
+   "Adam holding up his phone with a picture of a cosy furnished living room",
+   "Nika covering her mouth, trying not to laugh"
+  ],
+  "hook": "the cosy furnished picture on the phone next to the three chairs and mattress",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ]
+ },
+ "c_i_work_from_home_two_days_a_week": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a man works on his laptop at the kitchen table in slippers with a mug, while on the wall calendar two days of every week are marked with little house stickers",
+  "moment": "At a sunny kitchen table: Sam in a comfortable jumper and slippers works on his laptop, a mug of tea beside him and a cat curled on the next chair; on the wall behind him a big simple calendar grid with no writing, where in every row the same two squares carry a little house sticker and the other squares carry a little office-building sticker",
+  "show": [
+   "sunny kitchen table",
+   "Sam in a jumper and slippers on his laptop with a mug",
+   "cat curled on the next chair",
+   "wall calendar grid without writing: two house stickers per row, the rest office-building stickers"
+  ],
+  "hook": "the two little house stickers in every row of the calendar",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_the_landlord_keeps_putting_off_the_repairs": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a grandmother holds a bucket under a leaking ceiling while on the phone, with several older buckets around the room, showing the leak has been waiting a long time",
+  "moment": "In a living room: water drips from a brown stain in the ceiling into a bucket that Rosa holds, phone pressed to her ear and a tired annoyed face; around the room several more buckets and pots stand under other drips, one already overflowing, and a tall stack of the same unopened repair-request envelopes lies on the side table; Yusuf holds an umbrella over the armchair",
+  "show": [
+   "living room with a stained, dripping ceiling",
+   "Rosa holding a bucket under the drip, phone at her ear, annoyed",
+   "several more buckets and pots under drips, one overflowing",
+   "Yusuf holding an umbrella over the armchair"
+  ],
+  "hook": "the many buckets showing how long the leak has waited",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Then we should call the rental office ourselves.",
+  "reply_show": "Yusuf nods firmly and points at the phone in Rosa's hand",
+  "reply_tr": {
+   "nl": "Dan moeten we zelf het verhuurkantoor bellen.",
+   "de": "Dann sollten wir selbst bei der Hausverwaltung anrufen.",
+   "fr": "Alors on devrait appeler nous-mêmes l'agence.",
+   "es": "Entonces deberíamos llamar nosotros a la inmobiliaria.",
+   "it": "Allora dovremmo chiamare noi l'agenzia.",
+   "pt": "Então devíamos ligar nós mesmos para a imobiliária.",
+   "tr": "O zaman emlak ofisini kendimiz aramalıyız.",
+   "pl": "To powinniśmy sami zadzwonić do biura najmu.",
+   "uk": "Тоді треба самим подзвонити в агенцію.",
+   "ar": "إذن يجب أن نتصل بمكتب الإيجار بأنفسنا.",
+   "fa": "پس خودمون باید به دفتر املاک زنگ بزنیم.",
+   "hi": "तो हमें खुद ही किराया दफ़्तर को फ़ोन करना चाहिए।",
+   "zh": "那我们得自己给租房公司打电话。",
+   "ja": "じゃあ自分たちで管理会社に電話しよう。",
+   "ko": "그럼 우리가 직접 임대 사무소에 전화하자."
+  }
  }
 }
