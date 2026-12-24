@@ -42060,5 +42060,124 @@
    "yusuf",
    "zara"
   ]
+ },
+ "c_could_you_send_it_recorded_delivery": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a post office counter a woman hands over an important envelope sealed with a red wax seal, and the clerk sticks a special tracking sticker on it and hands her a small receipt",
+  "moment": "At a post office counter with parcels stacked behind: Rosa holds out a thick envelope closed with a red wax seal, holding it carefully with both hands, a serious look; Omid the clerk in a uniform shirt presses a bright orange blank sticker onto a corner of the envelope and holds out a small blank receipt to her",
+  "show": [
+   "post office counter with parcels behind",
+   "Rosa holding out a thick envelope with a red wax seal, careful",
+   "Omid the clerk pressing a bright orange blank sticker on it",
+   "a small blank receipt held out"
+  ],
+  "hook": "the orange sticker and the receipt for the precious envelope",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "reply": "Of course. Here's your receipt so you can track it.",
+  "reply_show": "Omid presses the orange sticker on and hands her a small receipt",
+  "reply_tr": {
+   "nl": "Natuurlijk. Hier is uw bewijs, zo kunt u het volgen.",
+   "de": "Natürlich. Hier ist Ihr Beleg zur Sendungsverfolgung.",
+   "fr": "Bien sûr. Voici votre reçu pour le suivre.",
+   "es": "Claro. Aquí tiene el resguardo para seguirlo.",
+   "it": "Certo. Ecco la ricevuta per seguirlo.",
+   "pt": "Claro. Aqui está o recibo para o acompanhar.",
+   "tr": "Tabii. Takip edebilmeniz için makbuzunuz burada.",
+   "pl": "Oczywiście. Oto potwierdzenie, by śledzić przesyłkę.",
+   "uk": "Звісно. Ось квитанція, щоб відстежувати.",
+   "ar": "بالطبع. هذا الإيصال لتتبّعه.",
+   "fa": "حتماً. این رسیدتونه تا بتونید پیگیریش کنید.",
+   "hi": "ज़रूर। यह रसीद लीजिए, इससे आप इसे ट्रैक कर सकेंगी।",
+   "zh": "当然。这是您的回执，可以查询物流。",
+   "ja": "かしこまりました。追跡用の控えです。",
+   "ko": "물론이죠. 추적하실 수 있게 영수증 드릴게요."
+  }
+ },
+ "c_have_you_ever_tried_working_abroad": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an office kitchen a young colleague asks an older one about working abroad, and the older one proudly shows an old photo of himself in a hard hat on a building site in a hot desert country",
+  "moment": "In an office kitchen by a coffee machine: Adam leans on the counter with a curious, dreamy look, holding a mug; Sam beside him proudly holds up an old printed photo of his younger self in a hard hat on a building site under palm trees and a hot sun, smiling at the memory",
+  "show": [
+   "office kitchen with a coffee machine",
+   "Adam with a mug, curious and dreamy",
+   "Sam holding up an old photo of his younger self in a hard hat on a building site under palm trees"
+  ],
+  "hook": "the old photo of young Sam in a hard hat under palm trees",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "sam"
+  ],
+  "reply": "Yes, I worked in Dubai for two years.",
+  "reply_show": "Sam proudly holds up the old photo of himself on the building site",
+  "reply_tr": {
+   "nl": "Ja, ik heb twee jaar in Dubai gewerkt.",
+   "de": "Ja, ich habe zwei Jahre in Dubai gearbeitet.",
+   "fr": "Oui, j'ai travaillé deux ans à Dubaï.",
+   "es": "Sí, trabajé dos años en Dubái.",
+   "it": "Sì, ho lavorato due anni a Dubai.",
+   "pt": "Sim, trabalhei dois anos no Dubai.",
+   "tr": "Evet, iki yıl Dubai'de çalıştım.",
+   "pl": "Tak, pracowałem dwa lata w Dubaju.",
+   "uk": "Так, я два роки працював у Дубаї.",
+   "ar": "نعم، عملت في دبي لمدة سنتين.",
+   "fa": "آره، دو سال توی دبی کار کردم.",
+   "hi": "हाँ, मैंने दो साल दुबई में काम किया।",
+   "zh": "试过，我在迪拜工作了两年。",
+   "ja": "うん、ドバイで2年働いたよ。",
+   "ko": "응, 두바이에서 2년 일했어."
+  }
+ },
+ "c_i_think_were_done_here": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "at the end of a long meeting the boss closes her folder and stands up while the tired colleagues stretch and start to pack up",
+  "moment": "In a small meeting room with empty coffee cups and scattered blank papers on the table: Zara, a grown-up woman, stands up at the head of the table, closing a thick folder with a satisfied nod; around her Adam stretches his arms high with relief and Leila closes her laptop, pushing her chair back",
+  "show": [
+   "meeting room table with empty coffee cups and blank papers",
+   "Zara standing at the head of the table, closing a thick folder, satisfied",
+   "Adam stretching his arms high with relief",
+   "Leila closing her laptop, pushing her chair back"
+  ],
+  "hook": "the folder closing as everyone stretches and packs up",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam",
+   "leila"
+  ]
  }
 }
