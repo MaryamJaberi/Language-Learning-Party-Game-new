@@ -57,15 +57,13 @@ The three failures are all in `tests/cardDatabaseIntegrity.test.ts` and have one
 
 ### Found while reviewing the documents (2026-12-24)
 
-- **Meetup pin**: a new meetup's map pin can start at the creator's own location (`components/MeetupMapModal.tsx`, `openCreateForm`), although the map screen says the exact location is never saved. `public/privacy.html` now warns about it; the code still needs the fix.
-- **Account deletion is partial**: the in-app button removes the sign-in account, profile, matches, weak cards and mistakes, but not the history of seen cards, leaderboard entries, meetups or online rooms. On the device it leaves Leitner, streak and seen-card data (wrong or missing storage keys) (`firebase.ts`, `deleteUserAccountAndData`).
-- **Online rooms**: `firestore.rules` checks only that a room's status is valid, not who changes it (see [`SECURITY.md`](SECURITY.md)).
+- **Privacy follow-up**: the starting point of the meetup pin, the scope of in-app account deletion and the online-room rules are being improved in a separate pull request. `public/privacy.html` describes the current behaviour for players.
 - **Unreachable screens**: `LANGUAGE_SELECT`, `CATEGORIES`, `PLAYERS` and the 60-second Blitz duel exist in the code, but nothing in the interface opens them (see [`docs/STATE_MACHINES.md`](docs/STATE_MACHINES.md)).
 
 ## Security Notes
 
 - Rules: [`SECURITY.md`](SECURITY.md). No keys go into the repo (`.env` is in `.gitignore`). `.env.example` only holds empty placeholders (`VITE_GOOGLE_MAPS_API_KEY`, `GEMINI_API_KEY`).
-- `firebase-applet-config.json` contains the Firebase **web** API key and project IDs. `SECURITY.md` says these are public identifiers on purpose. Data is protected by `firestore.rules`: profile data is owner-only; the leaderboard, rooms and meetups are readable by everyone. Known gaps are listed in `SECURITY.md`.
+- `firebase-applet-config.json` contains the Firebase **web** API key and project IDs. `SECURITY.md` says these are public identifiers on purpose. Data is protected by `firestore.rules`: profile data is owner-only; the leaderboard, rooms and meetups are readable by everyone.
 - A scan on 2026-12-04 found no Android keystore, `key.properties`, `.env` or private key tracked in the repo.
 - Pending (Maryam): a request to reset the upload key in Play Console.
 - Per `AGENTS.md`, the AI Studio mirror repo's history contains an old signing key. That is why its history is never merged here.
