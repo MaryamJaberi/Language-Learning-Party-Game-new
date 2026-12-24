@@ -43342,5 +43342,179 @@
    "yusuf",
    "rosa"
   ]
+ },
+ "c_the_sauce_is_a_bit_sharp_for_the_kids_ask_for_mild": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at a family restaurant table a little girl tastes the red sauce and fans her open mouth, and her mother leans to the father to ask the waiter for a milder one",
+  "moment": "At a family restaurant table: Mia, a little girl, has just tasted a spoon of bright red sauce and fans her open mouth with her hand, eyes squeezed and cheeks pink; next to her Leila leans toward Sam and points at the red sauce bowl, while Sam lifts his hand to call the waiter in the background",
+  "show": [
+   "family restaurant table with a bowl of bright red sauce",
+   "Mia fanning her open mouth after tasting it",
+   "Leila leaning to Sam, pointing at the sauce bowl",
+   "Sam lifting a hand to call the waiter"
+  ],
+  "hook": "Mia fanning her mouth next to the red sauce bowl",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "mia",
+   "leila",
+   "sam"
+  ],
+  "reply": "Good idea, I'll ask the waiter now.",
+  "reply_show": "Sam nods and raises his hand toward the waiter",
+  "reply_tr": {
+   "nl": "Goed idee, ik vraag het nu aan de ober.",
+   "de": "Gute Idee, ich frage gleich den Kellner.",
+   "fr": "Bonne idée, je demande tout de suite au serveur.",
+   "es": "Buena idea, ahora se lo pido al camarero.",
+   "it": "Buona idea, lo chiedo subito al cameriere.",
+   "pt": "Boa ideia, vou pedir já ao empregado.",
+   "tr": "İyi fikir, hemen garsona soracağım.",
+   "pl": "Dobry pomysł, zaraz zapytam kelnera.",
+   "uk": "Гарна ідея, зараз попрошу офіціанта.",
+   "ar": "فكرة جيدة، سأطلب من النادل الآن.",
+   "fa": "فکر خوبیه، الان از گارسون می‌خوام.",
+   "hi": "अच्छा विचार है, मैं अभी वेटर से कहता हूँ।",
+   "zh": "好主意，我现在就跟服务员说。",
+   "ja": "いいね、今店員さんに頼むよ。",
+   "ko": "좋은 생각이야, 지금 웨이터한테 말할게."
+  }
+ },
+ "c_is_there_a_leftluggage_office": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a tired traveller drags a heavy suitcase and a backpack out of a train and asks a station worker, who points to a counter with shelves full of stored suitcases",
+  "moment": "In a Dutch train station hall: Adam drags a huge heavy suitcase with a big backpack on his shoulders, sweating, and asks Omid, a station worker in a blue uniform cap; Omid points to a counter nearby with tall shelves behind it full of neatly stored suitcases and bags",
+  "show": [
+   "Dutch train station hall",
+   "Adam with a huge heavy suitcase and big backpack, sweating",
+   "Omid as a station worker in a blue uniform cap, pointing",
+   "nearby counter with tall shelves of stored suitcases and bags"
+  ],
+  "hook": "the shelves full of stored suitcases behind the counter",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ],
+  "reply": "Yes, it's just over there, next to the café.",
+  "reply_show": "Omid points to the counter with the shelves of stored bags",
+  "reply_tr": {
+   "nl": "Ja, het is daar, naast het café.",
+   "de": "Ja, gleich da drüben, neben dem Café.",
+   "fr": "Oui, c'est juste là-bas, à côté du café.",
+   "es": "Sí, está justo allí, al lado de la cafetería.",
+   "it": "Sì, è proprio lì, accanto al bar.",
+   "pt": "Sim, é ali mesmo, ao lado do café.",
+   "tr": "Evet, hemen şurada, kafenin yanında.",
+   "pl": "Tak, jest tuż obok, przy kawiarni.",
+   "uk": "Так, ось там, біля кав'ярні.",
+   "ar": "نعم، إنه هناك بجانب المقهى.",
+   "fa": "بله، همون‌جاست، کنار کافه.",
+   "hi": "हाँ, बस वहाँ, कैफ़े के बगल में।",
+   "zh": "有，就在那边，咖啡馆旁边。",
+   "ja": "はい、すぐそこ、カフェの隣です。",
+   "ko": "네, 바로 저기 카페 옆에 있어요."
+  }
+ },
+ "c_ill_book_the_court_for_an_hour_from_six": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "two friends with badminton rackets stand at an empty indoor court as the evening sky darkens outside, one tapping a booking on her phone while the other gives a thumbs up",
+  "moment": "At the edge of an empty indoor badminton court with an evening orange sky in the high windows: Nika in sports clothes holds her racket under her arm and taps her phone, which shows only a little court drawing with a green tick; Rona, a 14-year-old girl in a football jersey holding a shuttlecock and racket, gives an excited thumbs up",
+  "show": [
+   "empty indoor badminton court",
+   "evening orange sky in high windows",
+   "Nika with racket under arm tapping a phone with a court drawing and green tick",
+   "Rona, 14, with shuttlecock and racket, thumbs up"
+  ],
+  "hook": "the green tick on the little court drawing on the phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "rona"
+  ]
+ },
+ "c_the_recycling_bins_are_overflowing_because_collections_slipp": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "on a Dutch street the big recycling containers are stuffed and surrounded by piles of bags and cardboard, and a grandmother with a bag of bottles stares, unable to put hers in",
+  "moment": "On a Dutch brick street: two big underground-style recycling containers are stuffed so full that their lids won't close, with piles of bags, bottles and flattened cardboard heaped around them on the pavement; Rosa stands holding her own bag of bottles, hands on hip, shaking her head at the mess; a seagull pecks at a bag",
+  "show": [
+   "Dutch brick street",
+   "two recycling containers stuffed, lids not closing",
+   "piles of bags, bottles and cardboard on the pavement",
+   "Rosa holding her bag of bottles, shaking her head",
+   "a seagull pecking at a bag"
+  ],
+  "hook": "the lids that won't close over the overflowing bins",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa"
+  ]
+ },
+ "c_ill_defrost_the_freezer_this_weekend_before_it_ices_over": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a man opens the freezer and finds it so thick with ice that the drawer can't close and a frozen pizza is stuck inside the ice",
+  "moment": "In a home kitchen: Yusuf opens the small freezer door and finds thick white ice covering every wall inside, a frozen pizza box stuck half-buried in the ice and a drawer that can't close; he holds a plastic scraper and a towel and frowns with determination; a bowl of warm water steams on the floor in front",
+  "show": [
+   "home kitchen",
+   "open freezer with thick white ice on every wall",
+   "pizza box stuck in the ice, drawer that can't close",
+   "Yusuf holding a scraper and towel, determined frown",
+   "bowl of steaming warm water on the floor"
+  ],
+  "hook": "the pizza box frozen into the thick ice",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
  }
 }

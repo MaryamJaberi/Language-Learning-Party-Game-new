@@ -76361,6 +76361,10 @@
    "total": 9,
    "note": "retry 2: luxury sofa behind rope, two coins in wallet, Adam shows plain sofa; try 1 had no luxury cue"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Sam is smiling and is holding some money. Marta is listening. Sam is the one saying \"It's a bit out of my price range\" to Marta.",
   "cast": [
    "nika",
@@ -76368,11 +76372,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2946,
@@ -80067,6 +80067,10 @@
    "total": 8,
    "note": "ticket desk seat map, train behind; window seat detail small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is sitting. Eva is listening. Omid is the one saying \"I need a window seat if possible\" to Eva.",
   "cast": [
    "rosa",
@@ -80074,11 +80078,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3084,
@@ -80799,15 +80799,17 @@
   "en": "Is there a left-luggage office?",
   "character": "sofia",
   "file": "c_is_there_a_leftluggage_office.webp",
-  "prompt": "Card illustration for the phrase \"Is there a left-luggage office?\". Setting: in an airport terminal. Sofia is smiling. Eva looks thoughtful and unsure. Sofia is the one saying \"Is there a left-luggage office?\" to Eva. A suitcase clearly visible. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Is there a left-luggage office?\". What a learner must understand from the picture alone: a tired traveller drags a heavy suitcase and a backpack out of a train and asks a station worker, who points to a counter with shelves full of stored suitcases. The moment: In a Dutch train station hall: Adam drags a huge heavy suitcase with a big backpack on his shoulders, sweating, and asks Omid, a station worker in a blue uniform cap; Omid points to a counter nearby with tall shelves behind it full of neatly stored suitcases and bags. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Dutch train station hall, Adam with a huge heavy suitcase and big backpack, sweating, Omid as a station worker in a blue uniform cap, pointing, nearby counter with tall shelves of stored suitcases and bags. The detail that makes it stick: the shelves full of stored suitcases behind the counter. Two people talk: the first person says \"Is there a left-luggage office?\" and the second person answers \"Yes, it's just over there, next to the café.\". Show the answer through action and objects, never as words: Omid points to the counter with the shelves of stored bags. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an airport terminal. Sofia is smiling. Eva looks thoughtful and unsure. Sofia is the one saying \"Is there a left-luggage office?\" to Eva. A suitcase clearly visible.",
   "cast": [
-   "sofia",
-   "eva"
+   "adam",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3111,
@@ -91738,15 +91740,16 @@
   "en": "The recycling bins are overflowing because collections slipped",
   "character": "eva",
   "file": "c_the_recycling_bins_are_overflowing_because_collections_slipp.webp",
-  "prompt": "Card illustration for the phrase \"The recycling bins are overflowing because collections slipped\". Setting: in a green park. Eva is talking. Rona is listening. Eva is the one saying \"The recycling bins are overflowing because collections slipped\" to Rona. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The recycling bins are overflowing because collections slipped\". What a learner must understand from the picture alone: on a Dutch street the big recycling containers are stuffed and surrounded by piles of bags and cardboard, and a grandmother with a bag of bottles stares, unable to put hers in. The moment: On a Dutch brick street: two big underground-style recycling containers are stuffed so full that their lids won't close, with piles of bags, bottles and flattened cardboard heaped around them on the pavement; Rosa stands holding her own bag of bottles, hands on hip, shaking her head at the mess; a seagull pecks at a bag. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Dutch brick street, two recycling containers stuffed, lids not closing, piles of bags, bottles and cardboard on the pavement, Rosa holding her bag of bottles, shaking her head, a seagull pecking at a bag. The detail that makes it stick: the lids that won't close over the overflowing bins. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Eva is talking. Rona is listening. Eva is the one saying \"The recycling bins are overflowing because collections slipped\" to Rona.",
   "cast": [
-   "eva",
-   "rona"
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3582,
@@ -93416,15 +93419,18 @@
   "en": "The sauce is a bit sharp for the kids; ask for mild",
   "character": "dani",
   "file": "c_the_sauce_is_a_bit_sharp_for_the_kids_ask_for_mild.webp",
-  "prompt": "Card illustration for the phrase \"The sauce is a bit sharp for the kids; ask for mild\". Setting: at a restaurant table. Nika is smiling. Timo is listening. Nika is the one saying \"The sauce is a bit sharp for the kids; ask for mild\" to Timo. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The sauce is a bit sharp for the kids; ask for mild\". What a learner must understand from the picture alone: at a family restaurant table a little girl tastes the red sauce and fans her open mouth, and her mother leans to the father to ask the waiter for a milder one. The moment: At a family restaurant table: Mia, a little girl, has just tasted a spoon of bright red sauce and fans her open mouth with her hand, eyes squeezed and cheeks pink; next to her Leila leans toward Sam and points at the red sauce bowl, while Sam lifts his hand to call the waiter in the background. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: family restaurant table with a bowl of bright red sauce, Mia fanning her open mouth after tasting it, Leila leaning to Sam, pointing at the sauce bowl, Sam lifting a hand to call the waiter. The detail that makes it stick: Mia fanning her mouth next to the red sauce bowl. Two people talk: the first person says \"The sauce is a bit sharp for the kids; ask for mild\" and the second person answers \"Good idea, I'll ask the waiter now.\". Show the answer through action and objects, never as words: Sam nods and raises his hand toward the waiter. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Nika is smiling. Timo is listening. Nika is the one saying \"The sauce is a bit sharp for the kids; ask for mild\" to Timo.",
   "cast": [
-   "nika",
-   "timo"
+   "mia",
+   "leila",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3651,
@@ -93662,6 +93668,10 @@
    "total": 9,
    "note": "chillies on noodles, water ready, Zara pinch gesture"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Eva is talking. A waiter looks thoughtful and unsure. Eva is the one saying \"Is this dish actually spicy or just advertised as such?\" to a waiter.",
   "cast": [
    "sam",
@@ -93669,11 +93679,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3661,
@@ -95775,6 +95781,10 @@
    "total": 9,
    "note": "overflowing glass under tap, tired mum points, Ryan guilty"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room, at night. Yusuf is smiling. Leila is listening. Yusuf is the one saying \"Could you turn the tap off properly? It was dripping all night\" to Leila.",
   "cast": [
    "leila",
@@ -95782,11 +95792,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3756,
@@ -95925,15 +95931,16 @@
   "en": "I'll defrost the freezer this weekend before it ices over",
   "character": "kim",
   "file": "c_ill_defrost_the_freezer_this_weekend_before_it_ices_over.webp",
-  "prompt": "Card illustration for the sentence \"I'll defrost the freezer this weekend before it ices over\": a 60-year-old polite Korean man with neat grey hair and a beige cardigan, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll defrost the freezer this weekend before it ices over\". What a learner must understand from the picture alone: a man opens the freezer and finds it so thick with ice that the drawer can't close and a frozen pizza is stuck inside the ice. The moment: In a home kitchen: Yusuf opens the small freezer door and finds thick white ice covering every wall inside, a frozen pizza box stuck half-buried in the ice and a drawer that can't close; he holds a plastic scraper and a towel and frowns with determination; a bowl of warm water steams on the floor in front. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: home kitchen, open freezer with thick white ice on every wall, pizza box stuck in the ice, drawer that can't close, Yusuf holding a scraper and towel, determined frown, bowl of steaming warm water on the floor. The detail that makes it stick: the pizza box frozen into the thick ice. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Sam is smiling. Tony is listening. Sam is the one saying \"I'll defrost the freezer this weekend before it ices over\" to Tony.",
   "cast": [
-   "sam",
-   "tony"
+   "yusuf"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3762,
@@ -96072,6 +96079,10 @@
    "total": 8,
    "note": "split door, Leila with baby on phone, Zara shushing with phone; baby not clearly asleep"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Marta is talking. Rona is listening. Marta is the one saying \"I'll text when I'm outside rather than ring the bell\" to Rona.",
   "cast": [
    "leila",
@@ -96079,11 +96090,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3768,
@@ -98665,17 +98672,17 @@
    "total": 9,
    "note": "long queue to far counter, Sam peers from the end"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cafe. Sara is smiling and is holding some coffee. Nika is listening. Sara is the one saying \"Never have I queued this long for a coffee\" to Nika.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3882,
@@ -111547,15 +111554,17 @@
   "en": "I'll book the court for an hour from six",
   "character": "rona",
   "file": "c_ill_book_the_court_for_an_hour_from_six.webp",
-  "prompt": "Card illustration for the phrase \"I'll book the court for an hour from six\". Setting: in a green park. Timo is smiling and is holding a book. Marta is listening. Timo is the one saying \"I'll book the court for an hour from six\" to Marta. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll book the court for an hour from six\". What a learner must understand from the picture alone: two friends with badminton rackets stand at an empty indoor court as the evening sky darkens outside, one tapping a booking on her phone while the other gives a thumbs up. The moment: At the edge of an empty indoor badminton court with an evening orange sky in the high windows: Nika in sports clothes holds her racket under her arm and taps her phone, which shows only a little court drawing with a green tick; Rona, a 14-year-old girl in a football jersey holding a shuttlecock and racket, gives an excited thumbs up. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: empty indoor badminton court, evening orange sky in high windows, Nika with racket under arm tapping a phone with a court drawing and green tick, Rona, 14, with shuttlecock and racket, thumbs up. The detail that makes it stick: the green tick on the little court drawing on the phone. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Timo is smiling and is holding a book. Marta is listening. Timo is the one saying \"I'll book the court for an hour from six\" to Marta.",
   "cast": [
-   "timo",
-   "marta"
+   "nika",
+   "rona"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4447,
@@ -112670,17 +112679,17 @@
    "total": 8,
    "note": "night, yawning, plugging phone in; red battery small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling. Yusuf is listening. Adam is the one saying \"I'll charge it overnight; the battery dies by mid-afternoon\" to Yusuf.",
   "cast": [
    "adam"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4494,
@@ -113999,6 +114008,10 @@
    "total": 9,
    "note": "lonely suitcase on bench, Rosa pulls Yusuf back worried"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Tony is talking. Eva is listening. Tony is the one saying \"Don't leave your bag unattended even for a minute\" to Eva. A bag clearly visible.",
   "cast": [
    "yusuf",
@@ -114006,11 +114019,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4552,
