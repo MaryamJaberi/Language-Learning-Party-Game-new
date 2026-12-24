@@ -43914,5 +43914,163 @@
    "nika",
    "rona"
   ]
+ },
+ "c_ill_go_for_the_set_menu_its_better_value": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at a restaurant a man points at a board with three little dish pictures grouped together as a deal, while next to it single dishes look pricier with more coins, and the waitress nods",
+  "moment": "In a cosy restaurant: Omid at his table points at a small chalkboard on an easel showing three little drawn dishes, a soup, a main plate and a dessert, joined in one frame with a small pile of three coins under them, beside separate single dish drawings each with a bigger pile of coins; Zara, a grown-up waitress with a notepad, smiles and nods",
+  "show": [
+   "cosy restaurant",
+   "small chalkboard with three drawn dishes in one frame and a small coin pile",
+   "single dish drawings beside it with bigger coin piles",
+   "Omid pointing at the three-dish deal",
+   "Zara as a grown-up waitress with a notepad, nodding"
+  ],
+  "hook": "the small coin pile under the three-dish frame",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Good choice, it comes with soup and dessert.",
+  "reply_show": "Zara nods and writes on her notepad",
+  "reply_tr": {
+   "nl": "Goede keuze, er zit soep en een toetje bij.",
+   "de": "Gute Wahl, Suppe und Nachtisch sind dabei.",
+   "fr": "Bon choix, il y a une soupe et un dessert.",
+   "es": "Buena elección, incluye sopa y postre.",
+   "it": "Ottima scelta, comprende zuppa e dolce.",
+   "pt": "Boa escolha, inclui sopa e sobremesa.",
+   "tr": "İyi seçim, çorba ve tatlı dahil.",
+   "pl": "Dobry wybór, w zestawie jest zupa i deser.",
+   "uk": "Гарний вибір, туди входять суп і десерт.",
+   "ar": "اختيار جيد، يأتي معه حساء وحلوى.",
+   "fa": "انتخاب خوبیه، سوپ و دسر هم داره.",
+   "hi": "अच्छा चुनाव, इसके साथ सूप और मिठाई है।",
+   "zh": "好选择，配汤和甜点。",
+   "ja": "いいですね、スープとデザート付きです。",
+   "ko": "좋은 선택이에요, 수프와 디저트가 포함돼요."
+  }
+ },
+ "c_the_machine_ate_the_ticket_ill_speak_to_the_attendant": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a car park exit barrier a man's ticket has been swallowed by the machine that shows a sad face, and he waves to an attendant walking over",
+  "moment": "At a car park exit barrier: a small blue car with the steering wheel on the left waits at the closed barrier; Sam leans out of the driver window, his hand still at the empty ticket slot of the pay machine whose little screen shows only a sad frowning face; he turns and waves to an attendant in a hi-vis vest walking over from a small booth",
+  "show": [
+   "car park exit with a closed barrier",
+   "small blue car with the steering wheel on the left",
+   "Sam leaning out, hand at the empty ticket slot",
+   "pay machine screen with only a sad face",
+   "attendant in a hi-vis vest walking over from a booth"
+  ],
+  "hook": "the sad face on the machine that swallowed the ticket",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_the_rental_car_was_held_together_with_hope": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a family on holiday stands beside a battered rental car with a taped-on bumper, a door of a different colour and a puff of smoke, and laughs in disbelief",
+  "moment": "On a sunny holiday road with hills: Sam, Leila and Timo stand beside a battered little rental car whose front bumper is held on with silver tape and a rope, one door a different colour, a hubcap missing and a puff of grey smoke coming from the bonnet; Leila holds the car key between two fingers, laughing in disbelief, Timo pinches his nose at the smoke",
+  "show": [
+   "sunny holiday road with hills",
+   "battered rental car: bumper with silver tape and rope, odd-coloured door, missing hubcap",
+   "puff of grey smoke from the bonnet",
+   "Leila holding the key, laughing in disbelief",
+   "Timo pinching his nose, Sam beside"
+  ],
+  "hook": "the bumper held on with tape and rope",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo"
+  ]
+ },
+ "c_the_salad_is_healthy_the_dressing_has_other_ideas": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a woman proudly holds a fresh green salad, then a friend pours on a huge thick creamy dressing that drowns it",
+  "moment": "At a kitchen counter: Nika proudly holds out a bowl of fresh green salad with tomatoes and cucumber; next to her Adam cheerfully tips a giant bottle of thick white creamy dressing over it, and the dressing pours down in a huge thick wave, burying the leaves; Nika's proud smile turns into a shocked open mouth",
+  "show": [
+   "kitchen counter",
+   "bowl of fresh green salad with tomatoes and cucumber",
+   "Adam tipping a giant bottle of thick white dressing over it",
+   "huge thick wave of dressing burying the leaves",
+   "Nika's shocked open mouth"
+  ],
+  "hook": "the huge wave of dressing drowning the healthy salad",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ]
+ },
+ "c_when_i_was_a_child_we_used_to_go_camping_every_summer": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "a grandmother shows her grandson an old photo album, and above them a soft cloud-shaped memory shows her as a little girl with her family around a tent and a campfire",
+  "moment": "On a sofa: Rosa holds an open photo album on her lap and points at a faded photo, smiling fondly; Timo leans in with wide curious eyes; above them floats a soft dreamy cloud-shaped memory showing a little girl with silver-free dark hair in a bun, her parents and a small tent by a lake, a campfire and marshmallows on sticks, all in sepia tones",
+  "show": [
+   "sofa with an open photo album",
+   "Rosa pointing at a faded photo, smiling",
+   "Timo leaning in, curious",
+   "soft sepia memory cloud above: little girl, parents, tent by a lake, campfire, marshmallows"
+  ],
+  "hook": "the sepia memory cloud of the childhood camping trip",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "timo"
+  ]
  }
 }
