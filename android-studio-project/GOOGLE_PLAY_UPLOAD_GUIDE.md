@@ -40,7 +40,7 @@ Play Console → اپ → **Test and release → App integrity → App signing �
 ## مراحل اولیهٔ Play Console (یک بار)
 
 1. https://play.google.com/console → **Create app** (نام: `دور: زبان`، نوع: Game، رایگان)
-2. Privacy policy: صفحهٔ `privacy.html` سایت
+2. Privacy policy: https://maryamjaberi.github.io/Language-Learning-Party-Game/privacy.html (نشانی قدیمی `/privacy/` هم به همین صفحه می‌رود). اگر رفتار اپ با داده‌ها عوض شد، این صفحه و فرم Data safety در کنسول را با هم به‌روز کنید.
 3. متن فروشگاه: `google_play_metadata/STORE_LISTING_FA.txt` و `STORE_LISTING_EN.txt`
 4. آیکون: `google_play_metadata/app_icon_512x512.png`
 5. Releases → Internal testing → Create new release → AAB را آپلود کنید (یا بگذارید گردش‌کار خودش بفرستد).

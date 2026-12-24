@@ -199,7 +199,7 @@
       <div class="meta">
         <strong>Package ID:</strong> <code>com.solonovate.dour</code> &bull; 
         <strong>Developer:</strong> Solonovate &bull; 
-        <strong>Last Updated:</strong> October 2026
+        <strong>Last Updated:</strong> 24 December 2026
       </div>
       <p style="font-size: 13.5px; margin-bottom: 0;">
         This Privacy Policy outlines how DOŪR collects, uses, and safeguards information when you use our mobile application and related web services.
@@ -229,7 +229,7 @@
         DOŪR offers single-player speech pronunciation challenges. To enable this, the app requests access to your microphone only when you start a speaking challenge:
       </p>
       <ul>
-        <li>Microphone input is processed in real-time using your browser's Web Speech API (or, when optional cloud AI transcription is enabled on our backend, transmitted securely over HTTPS solely to transcribe and evaluate your spoken phrase).</li>
+        <li>Microphone input is processed in real time by your browser's Web Speech API. Depending on the browser, its maker (for example Google) may process the audio on its own servers. Where the optional AI Coach is enabled, audio is sent over HTTPS to the Google Gemini API solely to transcribe and evaluate your spoken phrase.</li>
         <li><strong>No audio recordings or voice files are permanently stored, retained, or sold on our servers.</strong></li>
         <li>Microphone permission is strictly optional; all other game modes work completely without microphone access.</li>
       </ul>
@@ -246,9 +246,10 @@
 
       <h3>C. Gameplay, Learning Progress &amp; Optional Location / Meetups / Notifications</h3>
       <ul>
-        <li><strong>Gameplay &amp; Progress:</strong> Game history records (team scores, rounds played, Leitner spaced-repetition progress, and weak cards) are saved locally on your device (LocalStorage) and, if signed in, backed up to Google Cloud Firestore.</li>
-        <li><strong>Optional Location &amp; Language Meetups:</strong> If you use the Language Meetups map feature, you may optionally grant browser geolocation permission to center the map near you, or browse/create public meetup venues using Google Maps &amp; Places APIs. When you create or join a meetup, your chosen display name and venue details are stored in Firestore so other participants can see the event.</li>
-        <li><strong>Optional Notifications:</strong> If you enable daily Leitner study reminders, the app requests browser notification permission to show local study reminders on your device.</li>
+        <li><strong>Gameplay &amp; Progress:</strong> Game history, scores, weak cards, mistakes, settings, personal records and the history of cards you have seen are saved on your device (LocalStorage) and, if you are signed in, backed up to Google Cloud Firestore. Leitner box progress stays on your device.</li>
+        <li><strong>Public information:</strong> The name and score you submit to the leaderboard, the names in online rooms, and the names, venue and map pin of meetups can be read by anyone. If your account has no display name, meetups show the part of your email address before the "@", so set a display name first.</li>
+        <li><strong>Optional Location &amp; Language Meetups:</strong> If you use the Language Meetups map feature, you may optionally grant browser geolocation permission to center the map near you, or browse/create public meetup venues using Google Maps &amp; Places APIs. When you create or join a meetup, your display name and the venue details, including the coordinates of the map pin, are stored in Firestore and are public. If you allowed location access, the pin of a new meetup can start at your own position: before saving, check that it is on the public venue and not on your home.</li>
+        <li><strong>Optional Notifications:</strong> If you enable reminders, the app asks for notification permission and shows local reminders on your device (Leitner review, daily word and streak).</li>
       </ul>
 
       <h2>3. How We Use Information</h2>
@@ -273,25 +274,45 @@
           <strong>Google Play Services:</strong> 
           Facilitates secure app distribution and update management on Android devices.
         </li>
+        <li>
+          <strong>Google Maps &amp; Places:</strong> 
+          Show the meetup map and search for venues.
+        </li>
+        <li>
+          <strong>Google Gemini API:</strong> 
+          Processes the text and voice you send to the AI Coach, and venue searches (including your location, if you allowed it), only where these optional features are enabled.
+        </li>
+        <li>
+          <strong>Your browser's speech service:</strong> 
+          Recognises speech in speaking challenges.
+        </li>
+        <li>
+          <strong>Google Fonts and the Tailwind CSS CDN:</strong> 
+          Deliver fonts and styles when the app loads, and receive your IP address as part of that request.
+        </li>
+        <li>
+          <strong>Voice-call services (Jitsi, Google Meet or Discord):</strong> 
+          Used only if you open the voice link of an online room; their own privacy policies apply.
+        </li>
       </ul>
 
       <h2 id="delete-account">5. Data Retention & Account Deletion (Google Play Compliance)</h2>
       <p>
-        You have complete control over your personal data. We provide two easy methods to permanently delete your account and all associated cloud data:
+        You can delete your account and cloud data in two ways:
       </p>
 
       <div class="highlight-box">
         <strong>Method 1: Direct In-App Deletion</strong><br />
         1. Open the <strong>DOŪR</strong> app on your device.<br />
         2. Tap your <strong>Profile Icon</strong> in the top header.<br />
-        3. Navigate to the <strong>Data & Privacy</strong> tab.<br />
-        4. Tap the red button: <strong>"Delete Account & Cloud Data"</strong> and confirm.<br />
-        <em>All your match histories, user credentials, and cloud records are permanently erased immediately.</em>
+        3. Open the <strong>Privacy</strong> tab.<br />
+        4. Tap the red button: <strong>"Delete Account & All Data"</strong> and confirm.<br />
+        <em>This deletes your sign-in account, profile, match history, weak cards and mistakes. Leaderboard entries, meetups and meetup reports, online-room records and the history of cards you have seen are not removed by this button: to have them deleted, use Method 2. Some data on this device, such as Leitner progress, streaks and seen cards, also stays until you clear the app's storage.</em>
       </div>
 
       <div class="highlight-box">
         <strong>Method 2: Web Deletion Request</strong><br />
-        If you no longer have the app installed, you can submit an account deletion request by emailing us at <a href="mailto:m.jaberi1212@gmail.com?subject=DOUR%20Account%20Deletion%20Request">m.jaberi1212@gmail.com</a> with the subject <code>"DOŪR Account Deletion Request"</code> from your registered Google email address. We will permanently delete all records within 48 hours.
+        If you no longer have the app installed, or want every record removed, email us at <a href="mailto:m.jaberi1212@gmail.com?subject=DOUR%20Account%20Deletion%20Request">m.jaberi1212@gmail.com</a> with the subject <code>"DOŪR Account Deletion Request"</code> from the email address of your account. We will permanently delete all your records, including those the in-app button does not remove, within 48 hours.
       </div>
 
       <ul>
@@ -309,7 +330,7 @@
       </p>
       <ul>
         <li>All network transmissions are strictly encrypted using HTTPS / TLS with valid SSL certificates.</li>
-        <li>Cloud database access is protected by granular Firebase Security Rules that verify user ownership prior to reading or writing records.</li>
+        <li>Firebase Security Rules limit your private profile data (matches, weak cards, mistakes, settings) to your own account and the app administrator. The leaderboard, online rooms and meetups are public by design.</li>
       </ul>
 
       <h2>8. Policy Updates</h2>
@@ -346,7 +367,7 @@
         در بخش چالش صوتی تک‌نفره، اپلیکیشن تنها در زمان شروع تمرین گفتاری برای سنجش تلفظ صحیح درخواست دسترسی به میکروفون می‌کند:
       </p>
       <ul>
-        <li>پردازش گفتار به‌صورت زنده از طریق سرویس تشخیص گفتار مرورگر (Web Speech API) انجام می‌شود و در صورت فعال بودن سرویس هوش مصنوعی ابری، صوت صرفاً برای تبدیل گفتار به متن و ارزیابی تلفظ از طریق ارتباط امن HTTPS پردازش می‌گردد.</li>
+        <li>پردازش گفتار به‌صورت زنده با سرویس تشخیص گفتار مرورگر (Web Speech API) انجام می‌شود. بسته به مرورگر، سازندهٔ آن (مثلاً گوگل) ممکن است صدا را روی سرورهای خودش پردازش کند. اگر مربی هوش مصنوعی فعال باشد، صدا با ارتباط امن HTTPS به Google Gemini فرستاده می‌شود، فقط برای تبدیل گفتار به متن و ارزیابی تلفظ.</li>
         <li><strong>هیچ‌گونه فایل صوتی یا صدای ضبط‌شده به‌صورت دائمی در سرورهای ما ذخیره یا فروخته نمی‌شود.</strong></li>
         <li>این دسترسی کاملاً اختیاری است و سایر بخش‌های بازی بدون نیاز به میکروفون کار می‌کنند.</li>
       </ul>
@@ -363,9 +384,10 @@
 
       <h3>ج) داده‌های مسابقه، مکان اختیاری دورهمی‌ها و اعلان‌ها</h3>
       <ul>
-        <li><strong>داده‌های بازی و یادگیری:</strong> تاریخچه بازی‌ها، امتیاز تیم‌ها، پیشرفت جعبه لایتنر و کارت‌های ضعیف در حافظه محلی گوشی (LocalStorage) و در صورت ورود به حساب، در دیتابیس امن گوگل فایربیس ذخیره می‌شوند.</li>
-        <li><strong>موقعیت مکانی و نقشه دورهمی‌ها (اختیاری):</strong> در بخش دورهمی‌های زبان‌آموزی، می‌توانید به صورت اختیاری اجازه دسترسی به مکان تقریبی را برای نمایش نقشه اطراف خود بدهید یا با کمک سرویس Google Maps/Places دورهمی‌های عمومی را ببینید یا ثبت کنید. هنگام ثبت یا عضویت در یک دورهمی، نام نمایشی و مشخصات مکان دورهمی در فایربیس ذخیره می‌شود.</li>
-        <li><strong>اعلان‌های یادآوری (اختیاری):</strong> در صورت فعال‌سازی یادآور روزانه جعبه لایتنر، مجوز اعلان برای ارسال یادآوری محلی روی دستگاه شما درخواست می‌شود.</li>
+        <li><strong>داده‌های بازی و یادگیری:</strong> تاریخچهٔ بازی‌ها، امتیازها، کارت‌های ضعیف، اشتباه‌ها، تنظیمات، رکوردهای شخصی و تاریخچهٔ کارت‌های دیده‌شده در حافظهٔ گوشی (LocalStorage) و در صورت ورود به حساب، در گوگل فایربیس ذخیره می‌شوند. پیشرفت جعبهٔ لایتنر فقط روی دستگاه شما می‌ماند.</li>
+        <li><strong>اطلاعات عمومی:</strong> نام و امتیازی که در جدول امتیازها ثبت می‌کنید، نام‌های اتاق آنلاین، و نام‌ها، محل و پینِ نقشهٔ دورهمی‌ها برای همه قابل دیدن است. اگر حسابتان نام نمایشی نداشته باشد، در دورهمی بخش پیش از @ ایمیل شما نمایش داده می‌شود؛ پس اول نام نمایشی بگذارید.</li>
+        <li><strong>موقعیت مکانی و نقشه دورهمی‌ها (اختیاری):</strong> در بخش دورهمی‌های زبان‌آموزی، می‌توانید به صورت اختیاری اجازه دسترسی به مکان تقریبی را برای نمایش نقشه اطراف خود بدهید یا با کمک سرویس Google Maps/Places دورهمی‌های عمومی را ببینید یا ثبت کنید. هنگام ثبت یا عضویت در یک دورهمی، نام نمایشی و مشخصات محل، از جمله مختصات پین نقشه، در فایربیس ذخیره می‌شود و عمومی است. اگر اجازهٔ دسترسی به مکان داده باشید، پین دورهمی تازه ممکن است از جای خود شما شروع شود: پیش از ذخیره مطمئن شوید پین روی مکان عمومی است، نه خانهٔ شما.</li>
+        <li><strong>اعلان‌های یادآوری (اختیاری):</strong> اگر یادآورها را روشن کنید، اپ مجوز اعلان می‌خواهد و یادآوری محلی روی دستگاه نشان می‌دهد (مرور لایتنر، واژهٔ روز و زنجیرهٔ روزانه).</li>
       </ul>
 
       <h2>۳. نحوه استفاده از داده‌ها</h2>
@@ -373,6 +395,7 @@
         <li>اجرای هماهنگ مسابقات گروهی، اتاق‌های آنلاین و چالش‌های تک‌نفره.</li>
         <li>ارائه کارنامه عملکرد و نمایش رتبه‌بندی کاربران.</li>
         <li>حفظ کلمات یادگرفته‌شده و تنظیم دسته‌بندی موضوعی کارت‌ها بر اساس انتخاب شما.</li>
+        <li>پیدا کردن خطاها، جلوگیری از سوءاستفاده و پایدار نگه داشتن سرویس.</li>
       </ul>
 
       <h2>۴. سرویس‌های ثالث مورد استفاده</h2>
@@ -384,25 +407,30 @@
         <li>
           <strong>خدمات گوگل‌پلی (Google Play Services):</strong> جهت مدیریت به‌روزرسانی‌های نرم‌افزاری در دستگاه‌های اندروید.
         </li>
+        <li><strong>Google Maps و Places:</strong> نمایش نقشهٔ دورهمی‌ها و جست‌وجوی محل.</li>
+        <li><strong>Google Gemini:</strong> پردازش متن و صدایی که به مربی هوش مصنوعی می‌فرستید، و جست‌وجوی محل (همراه با موقعیت شما، اگر اجازه داده باشید)، فقط جایی که این امکان‌های اختیاری فعال باشند.</li>
+        <li><strong>سرویس گفتار مرورگر شما:</strong> تشخیص گفتار در چالش‌های صوتی.</li>
+        <li><strong>Google Fonts و Tailwind CSS CDN:</strong> رساندن قلم‌ها و ظاهر برنامه هنگام باز شدن؛ نشانی IP شما را همراه همان درخواست دریافت می‌کنند.</li>
+        <li><strong>سرویس‌های تماس صوتی (Jitsi، Google Meet یا Discord):</strong> فقط اگر لینک صوتی اتاق آنلاین را باز کنید؛ قاعده‌های حریم خصوصی خودشان را دارند.</li>
       </ul>
 
       <h2 id="delete-account-fa">۵. حق حذف و مدیریت داده‌ها (مطابق الزامات گوگل‌پلی)</h2>
       <p>
-        شما کنترل کاملی بر اطلاعات خود دارید و در هر زمان به دو روش ساده می‌توانید حساب کاربری و تمام داده‌های ابری خود را به طور دائم پاک کنید:
+        در هر زمان به دو روش می‌توانید حساب کاربری و داده‌های ابری خود را پاک کنید:
       </p>
 
       <div class="highlight-box">
         <strong>روش اول: حذف مستقیم از داخل اپلیکیشن</strong><br />
         ۱. اپلیکیشن <strong>دور (DOŪR)</strong> را باز کنید.<br />
         ۲. از هدر بالای صفحه آیکون <strong>پروفایل</strong> را لمس کنید.<br />
-        ۳. تب <strong>داده‌ها و حریم خصوصی</strong> را انتخاب کنید.<br />
-        ۴. دکمه قرمز رنگ <strong>«حذف دائمی حساب کاربری و سوابق ابری»</strong> را لمس کرده و تایید کنید.<br />
-        <em>تمامی تاریخچه مسابقات، امتیازات و مشخصات کاربری بلافاصله و برای همیشه از دیتابیس پاک خواهند شد.</em>
+        ۳. تب <strong>حریم خصوصی</strong> را انتخاب کنید.<br />
+        ۴. دکمه قرمز رنگ <strong>«درخواست حذف دائمی حساب»</strong> را لمس کرده و تایید کنید.<br />
+        <em>این کار حساب ورود، پروفایل، تاریخچهٔ مسابقه‌ها، کارت‌های ضعیف و اشتباه‌ها را پاک می‌کند. ثبت‌های جدول امتیاز، دورهمی‌ها و گزارش‌هایشان، اتاق‌های آنلاین و تاریخچهٔ کارت‌های دیده‌شده با این دکمه پاک نمی‌شوند؛ برای حذف آن‌ها از روش دوم استفاده کنید. بخشی از داده‌های روی همین دستگاه، مثل پیشرفت لایتنر، زنجیرهٔ روزانه و کارت‌های دیده‌شده، هم تا پاک کردن حافظهٔ برنامه می‌ماند.</em>
       </div>
 
       <div class="highlight-box">
         <strong>روش دوم: درخواست حذف از طریق وب یا ایمیل</strong><br />
-        در صورتی که اپلیکیشن را از روی دستگاه خود پاک کرده‌اید، می‌توانید با ارسال یک ایمیل از همان آدرس جیمیل ثبت‌شده به <a href="mailto:m.jaberi1212@gmail.com?subject=%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8%20%D8%AF%D9%88%D8%B1">m.jaberi1212@gmail.com</a> با موضوع «درخواست حذف حساب کاربری دور»، تقاضای پاکسازی داده‌های خود را ثبت نمایید تا ظرف ۴۸ ساعت تمامی اطلاعات شما برای همیشه حذف شوند.
+        اگر اپلیکیشن را پاک کرده‌اید یا می‌خواهید همهٔ سوابق حذف شود، می‌توانید با ارسال یک ایمیل از همان نشانی ایمیل حسابتان به <a href="mailto:m.jaberi1212@gmail.com?subject=%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8%20%D8%AF%D9%88%D8%B1">m.jaberi1212@gmail.com</a> با موضوع «درخواست حذف حساب کاربری دور»، تقاضای پاکسازی داده‌های خود را ثبت نمایید تا ظرف ۴۸ ساعت تمامی اطلاعات شما برای همیشه حذف شوند.
       </div>
 
       <ul>
@@ -411,15 +439,20 @@
 
       <h2>۶. حریم خصوصی کودکان</h2>
       <p>
-        بازی دور محتوایی آموزنده و خانوادگی دارد. ما به طور آگاهانه هیچ‌گونه اطلاعات هویتی از کودکان زیر ۱۳ سال جمع‌آوری نمی‌کنیم و با استانداردهای بین‌المللی COPPA و GDPR-K انطباق داریم.
+        بازی دور محتوایی آموزنده و خانوادگی دارد. ما آگاهانه از کودکان زیر ۱۳ سال بدون رضایت قابل‌تأیید والدین اطلاعات شخصی جمع نمی‌کنیم و اگر متوجه چنین موردی شویم، آن را بی‌درنگ حذف می‌کنیم.
       </p>
 
       <h2>۷. امنیت اطلاعات</h2>
       <p>
-        تمامی ارتباطات شبکه از طریق پروتکل رمزنگاری‌شده HTTPS و گواهی معتبر SSL انجام می‌شود و دسترسی به پایگاه داده توسط قوانین امنیتی فایربیس (Security Rules) به شدت محافظت می‌گردد.
+        تمامی ارتباطات شبکه از طریق پروتکل رمزنگاری‌شده HTTPS و گواهی معتبر SSL انجام می‌شود و قوانین امنیتی فایربیس (Security Rules) داده‌های خصوصی پروفایل (مسابقه‌ها، کارت‌های ضعیف، اشتباه‌ها و تنظیمات) را به حساب خود شما و مدیر برنامه محدود می‌کند. جدول امتیاز، اتاق‌های آنلاین و دورهمی‌ها عمداً عمومی‌اند.
       </p>
 
-      <h2>۸. تماس با ما</h2>
+      <h2>۸. به‌روزرسانی این سیاست</h2>
+      <p>
+        هر تغییری در همین صفحه و با تاریخ تازه منتشر می‌شود.
+      </p>
+
+      <h2>۹. تماس با ما</h2>
       <p>
         برای هرگونه سوال، پیشنهاد یا درخواست حذف داده‌ها می‌توانید با ما در ارتباط باشید:
       </p>

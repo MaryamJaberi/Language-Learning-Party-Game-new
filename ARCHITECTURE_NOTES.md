@@ -1,13 +1,14 @@
 # Architecture Notes — Dour: Language (دور: زبان)
 
-> **Audit Date:** 2026-12-04  
+> **Audit Date:** 2026-12-04 · **Reviewed:** 2026-12-24  
+> **Status:** sections 1 and 4 describe the state *before* the change. The code for section 5 is now in place (`src/engine/antiRepetition.ts`, `src/services/remoteContentService.ts`, `src/services/versionCheckService.ts`, `components/UpdateGate.tsx`, `scripts/publish-content.mjs`). Not checked: whether the live Firestore documents and Storage files exist; the repo has no `storage.rules`.  
 > **Scope:** Content storage, image pipeline, Android build architecture, repetition root-cause analysis, and server-driven content + forced update architecture.
 
 ---
 
 ## 1. Where Content Currently Lives (Pre-Migration Audit)
 
-Game content is currently split across **two layers**, both of which require a GitHub commit and rebuild to update:
+At the time of the audit, game content was split across **two layers**, both of which require a GitHub commit and rebuild to update:
 
 ### A. Hardcoded TypeScript Bundles (compiled into the JS app bundle)
 - `cardsData.ts` — `CURATED_LANGUAGE_CARDS`, `CURATED_EN_TRANSLATIONS`, and `generateSyntheticCardsForLanguage()`.
@@ -19,10 +20,10 @@ Game content is currently split across **two layers**, both of which require a G
 - Raw/master databases in `data/`:
   - `data/curatedDatabase.json` (~40 MB)
   - `data/curatedDeckDatabase.json` (~17.5 MB)
-- Slimmed per-language runtime decks in `public/data/decks/` (and mirrored in `data/decks/` for Vitest):
+- Slimmed per-language runtime decks in `public/data/decks/` (6,910 cards, slimmed by `scripts/slimDecks.ts` from the full 8,918 in `data/decks/`):
   - `meta.json` (card IDs, `conceptId`, CEFR level including sub-levels like `A1+`, topic, type)
-  - `{lang}.json` (38 language files with text, article, note, alternatives)
-- Loaded lazily at runtime by `phraseBank.ts` → `contentStore.ts` (`fetchContentJSON`), which fetches from `getContentBaseUrl()` (relative `./` on web, or `https://maryamjaberi.github.io/Language-Learning-Party-Game-new/` when running from `file://`).
+  - `{lang}.json` (19 language files with text, article, note, alternatives)
+- Loaded lazily at runtime by `phraseBank.ts` → `contentStore.ts` (`fetchContentJSON`), which fetches from `getContentBaseUrl()` (relative `./` on web, or `https://maryamjaberi.github.io/Language-Learning-Party-Game/` when running from `file://`).
 - Cached in browser Cache Storage (`dour-content-v1`) with simple stale-while-revalidate, **but without any content version manifest** — so clients cannot detect new releases deterministically on app open.
 
 ---
@@ -42,14 +43,16 @@ Game content is currently split across **two layers**, both of which require a G
 
 - The Android app (`android-studio-project/`) is a **lightweight native Android WebView wrapper** (not Capacitor and not a classic TWA).
 - `android-studio-project/app/src/main/java/com/solonovate/dour/MainActivity.java`:
-  - Loads `BuildConfig.APP_URL` (default `https://maryamjaberi.github.io/Language-Learning-Party-Game-new/`) inside a native `WebView`.
-  - Exposes a native `AndroidTTSBridge` (`@JavascriptInterface`) for Android `TextToSpeech`.
-  - Has **zero** external AndroidX/Capacitor dependencies (`app/build.gradle`, `compileSdk 36`, `targetSdk 36`, `minSdk 24`, `versionCode 10014`, `versionName "1.1.4"`).
-- **Implication:** Because Android loads the live web app inside WebView, **server-driven content updates work immediately on Android without a Play Store rebuild**. A new Android AAB build is only required when native Java/Gradle/manifest code changes or when `min_version` forces users to upgrade.
+  - Loads `BuildConfig.APP_URL` (default `https://maryamjaberi.github.io/Language-Learning-Party-Game/`) inside a native `WebView`.
+  - Exposes a native `AndroidTTSBridge` (`@JavascriptInterface`) for Android `TextToSpeech` and an `AndroidNotificationBridge` for local reminders.
+  - Has **zero** external AndroidX/Capacitor dependencies (`app/build.gradle`, `compileSdk 36`, `targetSdk 36`, `minSdk 24`, `versionCode 10014` and `versionName "1.1.4"` as local defaults; CI sets `10100 + run` and `1.2.<run>`).
+- **Implication:** Because Android loads the live web app inside WebView, **server-driven content updates work immediately on Android without a Play Store rebuild**. A new Android AAB build is only required when native Java/Gradle/manifest code changes. `min_version` is compared with the web version in `package.json`, not with the Android `versionName`, so a new web build clears the update gate, not a new AAB.
 
 ---
 
 ## 4. Root Cause of Card Repetition (Audit Findings)
+
+_State before `antiRepetition.ts`. Party and single-player modes are now covered; on 2026-12-24 no call that marks cards as seen was found in `screens/DuelScreen.tsx`, so the Duel part of point 6 may still be open._
 
 1. **Multiplayer ignored seen-history completely:** `buildSessionCardPool()` in `cardsData.ts` (used by Team Party mode) never consulted `dor_seen_cards` and shuffled with biased `.sort(() => Math.random() - 0.5)`.
 2. **Flat Set with no recency or frequency:** `contentEngine.ts` stored `dor_seen_cards` as a flat `string[]` with no timestamps and no view counts.
@@ -75,7 +78,7 @@ Game content is currently split across **two layers**, both of which require a G
    - **Across games:** weighted random sampling (Fisher-Yates + inverse-frequency & recency decay weights) strongly favors unseen and least-seen cards while preserving a natural random feel.
    - **On pool exhaustion:** automatically starts a new cycle ordered from **least-recently-seen** cards first, strictly respecting CEFR levels (including sub-levels like `A1+`, `A2+`, `B1+`, `B2+`, `C1+`) and all game filters.
 2. **Server-Driven Versioned Content (`src/services/remoteContentService.ts` + `contentStore.ts`):**
-   - Firestore `settings/content_manifest` stores `{ content_version, updated_at, storage_base_url, decks, images_manifest_url, images_base_url }`.
+   - Firestore `settings/content_manifest` stores `{ content_version, updated_at, content_base_url, images_base_url, decks_version, images_version, extra_cards_enabled }`.
    - Optional Firestore `cards/` collection allows instant hotfix/new cards without re-uploading whole decks.
    - On every app open, the client checks `content_version` against the locally cached version (`dour_content_version`). If newer, it invalidates stale cached decks/manifests and downloads the updated content into Cache Storage / IndexedDB-backed cache so offline play continues uninterrupted.
    - **Claude + Canva Pipeline (`scripts/publish-content.mjs` + `content-drop/`):** Drop new card JSONs into `content-drop/cards/` and Canva `.webp`/`.png` images into `content-drop/images/`, then run `npm run content:publish` to validate, update manifests, upload to Firebase Storage, and bump `content_version` in Firestore — zero code changes, zero GitHub deploy, zero Android build.
