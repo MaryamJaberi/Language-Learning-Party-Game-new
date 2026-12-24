@@ -457,8 +457,11 @@ export function getUniqueCardsForSession(
     }
   }
 
-  // 4.3 Include at most 1 fresh hard card of the requested level for pedagogical challenge
-  const hardCandidates = pool.filter(c => matchesCefrLevel(c.cefrLevel, cefrLevel) && c.difficulty === 'hard' && !recentExclude.has(c.id) && !chosenIds.has(c.id));
+  // 4.3 Include at most 1 hard card of the requested level for pedagogical challenge (prefer fresh/unseen)
+  const freshHardCandidates = pool.filter(c => matchesCefrLevel(c.cefrLevel, cefrLevel) && c.difficulty === 'hard' && !recentExclude.has(c.id) && !chosenIds.has(c.id));
+  const hardCandidates = freshHardCandidates.length > 0
+    ? freshHardCandidates
+    : pool.filter(c => matchesCefrLevel(c.cefrLevel, cefrLevel) && c.difficulty === 'hard' && !chosenIds.has(c.id));
   if (hardCandidates.length > 0 && finalSelection.length < requestedCount) {
     const pickedHard = selectCardsAntiRepetition(hardCandidates, 1, {
       history,
