@@ -43615,5 +43615,203 @@
    "ja": "じゃあ自分たちで管理会社に電話しよう。",
    "ko": "그럼 우리가 직접 임대 사무소에 전화하자."
   }
+ },
+ "c_could_you_mark_the_package_as_leave_with_neighbour": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a woman about to leave for work points from her doorstep to the next-door house where a friendly neighbour waves, while a delivery man with a parcel nods",
+  "moment": "On a row of Dutch brick front doors: Leila in her coat with a work bag stands at her own door and points to the next door, where Rosa the neighbour leans out smiling and waving; Adam the delivery man in a delivery jacket holds a big cardboard parcel and nods, turning toward Rosa's door",
+  "show": [
+   "row of Dutch brick front doors",
+   "Leila in a coat with work bag, pointing to the next door",
+   "Rosa leaning out of the next door, waving",
+   "Adam the delivery man holding a big parcel, turning toward Rosa"
+  ],
+  "hook": "Leila's pointing hand from her door to the neighbour's door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "rosa",
+   "adam"
+  ],
+  "reply": "Sure, I'll leave it next door with her.",
+  "reply_show": "Adam nods and carries the parcel toward Rosa's door",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik geef het aan de buurvrouw.",
+   "de": "Klar, ich gebe es bei der Nachbarin ab.",
+   "fr": "Bien sûr, je le laisse chez la voisine.",
+   "es": "Claro, se lo dejo a la vecina.",
+   "it": "Certo, lo lascio alla vicina.",
+   "pt": "Claro, deixo com a vizinha.",
+   "tr": "Tabii, komşuya bırakırım.",
+   "pl": "Jasne, zostawię u sąsiadki.",
+   "uk": "Звісно, залишу в сусідки.",
+   "ar": "بالتأكيد، سأتركه عند الجارة.",
+   "fa": "حتماً، می‌دم دست همسایه.",
+   "hi": "ज़रूर, मैं पड़ोसन को दे दूँगा।",
+   "zh": "好的，我交给隔壁邻居。",
+   "ja": "わかりました、お隣さんに預けます。",
+   "ko": "네, 옆집 분께 맡길게요."
+  }
+ },
+ "c_were_staying_in_tonight_the_kids_are_exhausted": {
+  "kind": "scene",
+  "cat": "CAT_FAMILY",
+  "idea": "in the evening the kids have fallen asleep on the sofa in their coats and shoes, and the parents, ready to go out, quietly take off their coats",
+  "moment": "In a living room in the evening with the dark window: Timo and Mia have fallen fast asleep on the sofa still wearing their coats and shoes, Mia hugging a teddy; Sam and Leila stand by the door dressed to go out, and Leila quietly hangs her coat back on the hook while Sam smiles and puts down the car keys",
+  "show": [
+   "living room in the evening, dark window",
+   "Timo and Mia asleep on the sofa in coats and shoes, teddy",
+   "Leila hanging her coat back on the hook",
+   "Sam smiling, putting down the car keys"
+  ],
+  "hook": "the kids asleep in their coats on the sofa",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "timo",
+   "mia",
+   "sam",
+   "leila"
+  ]
+ },
+ "c_we_paid_for_the_view_and_received_the_scaffolding_that_block": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a couple opens the curtains of their hotel room and sees only scaffolding and a builder outside the window, while a tiny bit of sea peeks through",
+  "moment": "In a hotel room: Zara, a grown-up woman, and Omid have just pulled the curtains wide open; right outside the window stands metal scaffolding with planks and a builder in a hard hat waving at them, and only a tiny sliver of blue sea and a sailboat peek through a gap; Zara's mouth falls open, Omid facepalms",
+  "show": [
+   "hotel room with curtains pulled wide open",
+   "metal scaffolding right outside the window, a builder in a hard hat waving",
+   "tiny sliver of blue sea and a sailboat through a gap",
+   "Zara as a grown-up woman, mouth open; Omid facepalming"
+  ],
+  "hook": "the scaffolding filling the window with only a sliver of sea",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ]
+ },
+ "c_the_intercom_isnt_working_call_me_when_youre_downstairs": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a young woman taps a dead intercom panel by her flat door, then holds up her phone to her friend over a video call to say call me when you're downstairs",
+  "moment": "Inside a flat by the front door: Nika presses the button of a wall intercom handset that hangs loose with its wire unplugged and a little broken spark; with her other hand she holds up her phone on a video call with Adam, who is outside in the street with a bag, and she points at her phone with a raised eyebrow",
+  "show": [
+   "flat hallway by the front door",
+   "wall intercom handset hanging loose, wire unplugged, little spark",
+   "Nika holding up her phone on a video call",
+   "Adam on the phone screen, outside in the street with a bag"
+  ],
+  "hook": "the broken intercom next to the phone she points at",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Okay, I'll ring you as soon as I'm at the door.",
+  "reply_show": "Adam on the screen nods and gives a thumbs up",
+  "reply_tr": {
+   "nl": "Oké, ik bel je zodra ik bij de deur ben.",
+   "de": "Okay, ich rufe dich an, sobald ich an der Tür bin.",
+   "fr": "D'accord, je t'appelle dès que je suis à la porte.",
+   "es": "Vale, te llamo en cuanto esté en la puerta.",
+   "it": "Va bene, ti chiamo appena sono alla porta.",
+   "pt": "Está bem, ligo-te assim que chegar à porta.",
+   "tr": "Tamam, kapıya gelince seni ararım.",
+   "pl": "Dobra, zadzwonię, jak będę pod drzwiami.",
+   "uk": "Гаразд, подзвоню, щойно буду біля дверей.",
+   "ar": "حسنًا، سأتصل بك فور وصولي إلى الباب.",
+   "fa": "باشه، دم در که رسیدم زنگ می‌زنم.",
+   "hi": "ठीक है, दरवाज़े पर पहुँचते ही फ़ोन करूँगा।",
+   "zh": "好，我一到门口就给你打电话。",
+   "ja": "わかった、ドアに着いたらすぐ電話する。",
+   "ko": "알았어, 문 앞에 도착하면 바로 전화할게."
+  }
+ },
+ "c_ill_introduce_you_to_a_few_people": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a garden party a woman gently guides a shy newcomer by the shoulder toward a small friendly group who turn and wave hello",
+  "moment": "At a sunny garden party with string lights: Leila puts a friendly hand on the shoulder of shy Nika, who holds a drink with both hands, and with her other hand gestures toward a small group of three smiling guests, Omid, Rosa and Adam, who turn toward them and wave hello",
+  "show": [
+   "sunny garden party with string lights",
+   "Leila's hand on shy Nika's shoulder, guiding her",
+   "Nika holding a drink with both hands, shy",
+   "Omid, Rosa and Adam turning and waving hello"
+  ],
+  "hook": "Leila's hand guiding Nika toward the waving group",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "nika",
+   "omid",
+   "rosa",
+   "adam"
+  ],
+  "reply": "Thanks, I don't know anyone here yet.",
+  "reply_show": "Nika smiles shyly and gives a small wave to the group",
+  "reply_tr": {
+   "nl": "Bedankt, ik ken hier nog niemand.",
+   "de": "Danke, ich kenne hier noch niemanden.",
+   "fr": "Merci, je ne connais encore personne ici.",
+   "es": "Gracias, todavía no conozco a nadie aquí.",
+   "it": "Grazie, qui non conosco ancora nessuno.",
+   "pt": "Obrigada, ainda não conheço ninguém aqui.",
+   "tr": "Teşekkürler, burada henüz kimseyi tanımıyorum.",
+   "pl": "Dzięki, jeszcze nikogo tu nie znam.",
+   "uk": "Дякую, я тут ще нікого не знаю.",
+   "ar": "شكرًا، لا أعرف أحدًا هنا بعد.",
+   "fa": "مرسی، هنوز این‌جا کسی رو نمی‌شناسم.",
+   "hi": "धन्यवाद, मैं यहाँ अभी किसी को नहीं जानती।",
+   "zh": "谢谢，我在这儿还谁都不认识。",
+   "ja": "ありがとう、ここではまだ誰も知らないの。",
+   "ko": "고마워, 여기 아직 아는 사람이 없어."
+  }
  }
 }
