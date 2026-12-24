@@ -14,7 +14,45 @@ import {
 import { getCachedRemoteExtraCards } from './src/services/remoteContentService';
 import { SUPPORTED_LANGUAGES } from './constants';
 import { db, auth } from './firebase';
-import { getA0AlphabetCards } from './utils/a0AlphabetDeck';
+import { getA0AlphabetCards, getVariedA0SessionCards } from './utils/a0AlphabetDeck';
+
+const RECENTLY_SERVED_STORAGE_KEY = 'dor_recently_served_v1';
+const MAX_RECENTLY_SERVED = 140;
+let recentlyServedCache: string[] | null = null;
+
+function getRecentlyServedIds(): Set<string> {
+  if (!recentlyServedCache) {
+    try {
+      const raw = typeof sessionStorage !== 'undefined' ? sessionStorage.getItem(RECENTLY_SERVED_STORAGE_KEY) : null;
+      const parsed = raw ? JSON.parse(raw) : [];
+      recentlyServedCache = Array.isArray(parsed) ? parsed.filter((x) => typeof x === 'string') : [];
+    } catch {
+      recentlyServedCache = [];
+    }
+  }
+  return new Set(recentlyServedCache);
+}
+
+function recordRecentlyServedIds(ids: string[]): void {
+  if (!ids.length) return;
+  const current = recentlyServedCache ? [...recentlyServedCache] : Array.from(getRecentlyServedIds());
+  const set = new Set(current);
+  for (const id of ids) {
+    if (!id) continue;
+    if (set.has(id)) {
+      const idx = current.indexOf(id);
+      if (idx >= 0) current.splice(idx, 1);
+    }
+    current.push(id);
+    set.add(id);
+  }
+  recentlyServedCache = current.slice(-MAX_RECENTLY_SERVED);
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.setItem(RECENTLY_SERVED_STORAGE_KEY, JSON.stringify(recentlyServedCache));
+    }
+  } catch { /* ignore storage errors */ }
+}
 import { 
   collection, 
   addDoc, 
@@ -375,22 +413,29 @@ export function getUniqueCardsForSession(
     }
   });
 
-  // 4. Anti-repetition selection (respects seen history, recency, and least-recently-seen cycles)
+  // 4. Anti-repetition selection (respects seen history, recently-served buffer, and least-recently-seen cycles)
   const history = getSeenHistory();
+  const recentlyServed = getRecentlyServedIds();
   let finalSelection: LanguageCard[] = [];
   const chosenIds = new Set<string>();
 
-  // 4.1 If requested, inject weak cards that need review
+  // Build effective exclusion set: avoid repeating cards served in the last few sessions
+  // whenever the pool has enough fresh cards to satisfy the request.
+  const freshPool = pool.filter((c) => !recentlyServed.has(c.id));
+  const useFreshExclusion = freshPool.length >= requestedCount;
+  const recentExclude = useFreshExclusion ? recentlyServed : new Set<string>();
+
+  // 4.1 If requested, inject rotated weak cards (max 20% = 1-2 cards, shuffled so they never lock!)
   if (includeWeakCards) {
-    const weakItems = getSavedWeakCards().filter(item => {
+    const weakItems = fisherYatesShuffle(getSavedWeakCards().filter(item => {
       const matchTarget = item.card.targetLanguage === targetLanguage || (targetLanguage === 'en' && item.card.targetLanguage === 'en-US');
       const matchNative = item.card.nativeLanguage === nativeLanguage;
       if (!isFaNative && (/[\u0600-\u06FF]/.test(item.card.translation || '') || /[\u0600-\u06FF]/.test(item.card.prompt || ''))) {
         return false;
       }
-      return matchTarget && matchNative && isWithinLevel(item.card.cefrLevel, cefrLevel);
-    });
-    const weakCardsToInject = weakItems.slice(0, Math.max(1, Math.floor(requestedCount * 0.3))).map(w => w.card);
+      return matchTarget && matchNative && isWithinLevel(item.card.cefrLevel, cefrLevel) && !recentExclude.has(item.card.id);
+    }));
+    const weakCardsToInject = weakItems.slice(0, Math.min(2, Math.max(1, Math.floor(requestedCount * 0.2)))).map(w => w.card);
     weakCardsToInject.forEach(wc => {
       if (!chosenIds.has(wc.id)) {
         chosenIds.add(wc.id);
@@ -399,14 +444,10 @@ export function getUniqueCardsForSession(
     });
   }
 
-  // 4.2 Prioritize creative cards using anti-repetition weighting (prefers unseen/least-seen)
-  const creativeCandidates = pool.filter(c => c.isCreative);
+  // 4.2 Include at most 1 fresh creative card (never let the tiny 5-card creative pool hijack every session!)
+  const creativeCandidates = pool.filter(c => c.isCreative && !recentExclude.has(c.id) && !chosenIds.has(c.id));
   if (creativeCandidates.length > 0 && finalSelection.length < requestedCount) {
-    const targetCreativeCount = Math.min(
-      requestedCount - finalSelection.length,
-      Math.max(1, Math.min(3, Math.floor(requestedCount * 0.3)))
-    );
-    const pickedCreative = selectCardsAntiRepetition(creativeCandidates, targetCreativeCount, {
+    const pickedCreative = selectCardsAntiRepetition(creativeCandidates, 1, {
       history,
       excludeIds: chosenIds,
     });
@@ -416,14 +457,10 @@ export function getUniqueCardsForSession(
     }
   }
 
-  // 4.3 Include hard cards of the requested level for challenge card pedagogical ratio (anti-repetition weighted)
-  const hardCandidates = pool.filter(c => matchesCefrLevel(c.cefrLevel, cefrLevel) && c.difficulty === 'hard');
+  // 4.3 Include at most 1 fresh hard card of the requested level for pedagogical challenge
+  const hardCandidates = pool.filter(c => matchesCefrLevel(c.cefrLevel, cefrLevel) && c.difficulty === 'hard' && !recentExclude.has(c.id) && !chosenIds.has(c.id));
   if (hardCandidates.length > 0 && finalSelection.length < requestedCount) {
-    const targetHardCount = Math.min(
-      requestedCount - finalSelection.length,
-      Math.max(1, Math.min(3, Math.floor(requestedCount * 0.25)))
-    );
-    const pickedHard = selectCardsAntiRepetition(hardCandidates, targetHardCount, {
+    const pickedHard = selectCardsAntiRepetition(hardCandidates, 1, {
       history,
       excludeIds: chosenIds,
     });
@@ -433,11 +470,37 @@ export function getUniqueCardsForSession(
     }
   }
 
-  // 5. Fill remaining slots via anti-repetition engine:
+  // 4.4 Pedagogical Theme Interleaving ("یه نکته توی چند تا سؤال"):
+  //     Pick 1 focus topic with >= 3 unseen cards and include 2-3 DISTINCT cards sharing that theme
+  //     so one communicative concept is reinforced across varied sentences instead of random noise.
+  const activePool = useFreshExclusion ? freshPool : pool;
+  if (finalSelection.length + 2 < requestedCount && activePool.length >= 6) {
+    const byTopic = new Map<string, LanguageCard[]>();
+    for (const c of activePool) {
+      if (chosenIds.has(c.id) || !c.topic) continue;
+      const list = byTopic.get(c.topic) || [];
+      list.push(c);
+      byTopic.set(c.topic, list);
+    }
+    const richTopics = fisherYatesShuffle(Array.from(byTopic.values()).filter((list) => list.length >= 3));
+    if (richTopics.length > 0) {
+      const themeCount = Math.min(3, Math.max(2, requestedCount - finalSelection.length - 4));
+      const pickedTheme = selectCardsAntiRepetition(richTopics[0], themeCount, {
+        history,
+        excludeIds: chosenIds,
+      });
+      for (const tc of pickedTheme) {
+        chosenIds.add(tc.id);
+        finalSelection.push(tc);
+      }
+    }
+  }
+
+  // 5. Fill remaining slots via anti-repetition engine from the full level-locked fresh pool:
   //    Unseen first -> cooled-down weighted toward least-seen -> new cycle from least-recently-seen
   if (finalSelection.length < requestedCount) {
     const remainingCount = requestedCount - finalSelection.length;
-    const pickedMain = selectCardsAntiRepetition(pool, remainingCount, {
+    const pickedMain = selectCardsAntiRepetition(activePool, remainingCount, {
       history,
       excludeIds: chosenIds,
     });
@@ -525,21 +588,31 @@ export function getUniqueCardsForSession(
     }
   }
 
-  // Shuffle final selection and apply 70/30 Pedagogical Ratio
-  const shuffled = safeSelection.sort(() => Math.random() - 0.5);
+  // True Fisher-Yates shuffle of final selection
+  const shuffled = fisherYatesShuffle(safeSelection);
 
-  // For A0 / Pre-A1 absolute beginners, start the session with foundational Alphabet & Sounds cards
+  // For A0 / Pre-A1 absolute beginners, build varied phonics cards (multi-word/multi-sound per letter,
+  // interleaved & anti-repeated so learners never get stuck on "A -> Apple" every session!)
   if (cefrLevel === 'Pre-A1' || cefrLevel === 'A0') {
-    const alphaCount = Math.min(4, Math.max(2, Math.floor(requestedCount / 2)));
-    const alphaCards = getA0AlphabetCards(targetLanguage, nativeLanguage, alphaCount);
+    const alphaCount = Math.min(6, Math.max(3, Math.floor(requestedCount * 0.6)));
+    const alphaCards = getVariedA0SessionCards(
+      targetLanguage,
+      nativeLanguage,
+      alphaCount,
+      history,
+      recentlyServed
+    );
     // An alphabet card can teach the same word as a normal card (e.g. «Brot»): show it once
     const alphaTexts = new Set(alphaCards.map(textKey));
     const remaining = shuffled
       .filter(c => !alphaTexts.has(textKey(c)))
       .slice(0, Math.max(0, requestedCount - alphaCards.length));
-    return tagPedagogicalRatio([...alphaCards, ...remaining], cefrLevel);
+    const combined = [...alphaCards, ...remaining];
+    recordRecentlyServedIds(combined.map((c) => c.id));
+    return tagPedagogicalRatio(combined, cefrLevel);
   }
 
+  recordRecentlyServedIds(shuffled.map((c) => c.id));
   return tagPedagogicalRatio(shuffled, cefrLevel);
 }
 

@@ -105,21 +105,68 @@ const ALPHABET_BY_LANG: Record<string, AlphabetEntry[]> = {
 };
 
 /**
- * Generates foundational A0 (Pre-A1) Alphabet & Sounds starter cards for a target language.
- * Includes Persian phonetic pronunciation for Persian learners (vital for 60+ absolute beginners)
- * and curated same-letter foils so learners genuinely read the word rather than guessing by initial letter.
+ * Extra phonics variations for the SAME letters — teaches learners how one letter
+ * (like English A, C, E, G, I, O, U) can have different sounds across fresh words
+ * so A0 sessions NEVER get stuck repeating "A -> Apple" every time!
  */
-export function getA0AlphabetCards(
-  targetLanguage: Language,
-  nativeLanguage: Language,
-  limit = 26
-): LanguageCard[] {
-  const baseLang = String(targetLanguage || 'en').split('-')[0].toLowerCase();
-  const entries = ALPHABET_BY_LANG[baseLang] || ALPHABET_BY_LANG.en;
-  const useFa = String(nativeLanguage || '').startsWith('fa');
+const A0_PHONICS_VARIATIONS: Record<string, AlphabetEntry[]> = {
+  en: [
+    // Letter A: short /æ/ (Apple, Ant), long /eɪ/ (Cake, Apricot), broad /ɑː/ (Arm)
+    { letter: 'A a', soundFa: 'صدای اِی کشیده (مثل کِیک)', soundEn: 'Long A /eɪ/', exampleWord: 'Cake', foils: ['Coat', 'Cup', 'Cold'], meaningFa: 'کیک', meaningEn: 'Cake', pronunciation: 'keɪk', pronunciationFa: 'کِیک', emoji: '🎂' },
+    { letter: 'A a', soundFa: 'صدای آ بلند (مثل آرم)', soundEn: 'Broad A /ɑː/', exampleWord: 'Arm', foils: ['Ant', 'Art', 'Ask'], meaningFa: 'بازو', meaningEn: 'Arm', pronunciation: 'ɑːrm', pronunciationFa: 'آرم', emoji: '💪' },
+    { letter: 'A a', soundFa: 'صدای اَ کوتاه (مثل اَنت)', soundEn: 'Short A /æ/', exampleWord: 'Ant', foils: ['Arm', 'Art', 'Air'], meaningFa: 'مورچه', meaningEn: 'Ant', pronunciation: 'ænt', pronunciationFa: 'اَنت', emoji: '🐜' },
+    // Letter C: hard /k/ (Coffee, Cat) vs soft /s/ before i/e (City)
+    { letter: 'C c', soundFa: 'صدای س نرم (پیش از i / e)', soundEn: 'Soft C /s/ before i/e', exampleWord: 'City', foils: ['Cat', 'Cup', 'Car'], meaningFa: 'شهر', meaningEn: 'City', pronunciation: 'sɪ-ti', pronunciationFa: 'سیتی', emoji: '🏙️' },
+    { letter: 'C c', soundFa: 'صدای ک سخت', soundEn: 'Hard C /k/', exampleWord: 'Cat', foils: ['Cap', 'Car', 'Cup'], meaningFa: 'گربه', meaningEn: 'Cat', pronunciation: 'kæt', pronunciationFa: 'کَت', emoji: '🐱' },
+    // Letter E: short /e/ (Egg, Elephant) vs long /iː/ (Evening)
+    { letter: 'E e', soundFa: 'صدای ای کشیده', soundEn: 'Long E /iː/', exampleWord: 'Evening', foils: ['Egg', 'Exit', 'East'], meaningFa: 'عصر / سر شب', meaningEn: 'Evening', pronunciation: 'iːv-nɪŋ', pronunciationFa: 'ایونینگ', emoji: '🌆' },
+    { letter: 'E e', soundFa: 'صدای اِ کوتاه', soundEn: 'Short E /e/', exampleWord: 'Elephant', foils: ['Elbow', 'Engine', 'Entry'], meaningFa: 'فیل', meaningEn: 'Elephant', pronunciation: 'el-ɪ-fənt', pronunciationFa: 'اِلِفِنت', emoji: '🐘' },
+    // Letter G: hard /g/ (Glass) vs soft /dʒ/ before i/e (Giraffe)
+    { letter: 'G g', soundFa: 'صدای ج نرم (پیش از i / e)', soundEn: 'Soft G /dʒ/ before i/e', exampleWord: 'Giraffe', foils: ['Garden', 'Glass', 'Green'], meaningFa: 'زرافه', meaningEn: 'Giraffe', pronunciation: 'dʒɪ-ræf', pronunciationFa: 'جیراف', emoji: '🦒' },
+    { letter: 'G g', soundFa: 'صدای گ سخت', soundEn: 'Hard G /g/', exampleWord: 'Garden', foils: ['Glass', 'Grape', 'Gate'], meaningFa: 'باغ / باغچه', meaningEn: 'Garden', pronunciation: 'ɡɑːr-dən', pronunciationFa: 'گاردِن', emoji: '🌻' },
+    // Letter I: long /aɪ/ (Ice, Island) vs short /ɪ/ (Ink)
+    { letter: 'I i', soundFa: 'صدای ای کوتاه', soundEn: 'Short I /ɪ/', exampleWord: 'Ink', foils: ['Ice', 'Iron', 'Idea'], meaningFa: 'جوهر', meaningEn: 'Ink', pronunciation: 'ɪŋk', pronunciationFa: 'اینک', emoji: '🖋️' },
+    { letter: 'I i', soundFa: 'صدای آی کشیده', soundEn: 'Long I /aɪ/', exampleWord: 'Island', foils: ['Ink', 'Insect', 'Inside'], meaningFa: 'جزیره', meaningEn: 'Island', pronunciation: 'aɪ-lənd', pronunciationFa: 'آیلَند', emoji: '🏝️' },
+    // Letter O: long /oʊ/ (Open) vs short /ɒ/ (Orange, Office)
+    { letter: 'O o', soundFa: 'صدای اُ کوتاه', soundEn: 'Short O /ɒ/', exampleWord: 'Orange', foils: ['Open', 'Ocean', 'Onion'], meaningFa: 'پرتقال', meaningEn: 'Orange', pronunciation: 'ɒr-ɪndʒ', pronunciationFa: 'اُرِنج', emoji: '🍊' },
+    { letter: 'O o', soundFa: 'صدای اُ کوتاه', soundEn: 'Short O /ɒ/', exampleWord: 'Office', foils: ['Open', 'Olive', 'Oven'], meaningFa: 'دفتر کار', meaningEn: 'Office', pronunciation: 'ɒf-ɪs', pronunciationFa: 'آفیس', emoji: '🏢' },
+    // Letter U: short /ʌ/ (Umbrella) vs long /juː/ (University)
+    { letter: 'U u', soundFa: 'صدای یو کشیده', soundEn: 'Long U /juː/', exampleWord: 'University', foils: ['Umbrella', 'Uncle', 'Under'], meaningFa: 'دانشگاه', meaningEn: 'University', pronunciation: 'juː-nɪ-vɜːr-sə-ti', pronunciationFa: 'یونیوِرسیتی', emoji: '🎓' },
+    // Fresh second words for high-frequency consonants
+    { letter: 'B b', soundFa: 'صدای ب', soundEn: 'Sound /b/', exampleWord: 'Bread', foils: ['Book', 'Bridge', 'Bowl'], meaningFa: 'نان', meaningEn: 'Bread', pronunciation: 'bred', pronunciationFa: 'بِرِد', emoji: '🍞' },
+    { letter: 'D d', soundFa: 'صدای د', soundEn: 'Sound /d/', exampleWord: 'Door', foils: ['Doctor', 'Desk', 'Dinner'], meaningFa: 'در', meaningEn: 'Door', pronunciation: 'dɔːr', pronunciationFa: 'دور', emoji: '🚪' },
+    { letter: 'F f', soundFa: 'صدای ف', soundEn: 'Sound /f/', exampleWord: 'Flower', foils: ['Family', 'Friend', 'Fruit'], meaningFa: 'گل', meaningEn: 'Flower', pronunciation: 'flaʊ-ər', pronunciationFa: 'فلاوِر', emoji: '🌸' },
+    { letter: 'H h', soundFa: 'صدای ه', soundEn: 'Sound /h/', exampleWord: 'House', foils: ['Hello', 'Hotel', 'Heart'], meaningFa: 'خانه', meaningEn: 'House', pronunciation: 'haʊs', pronunciationFa: 'هاوس', emoji: '🏠' },
+    { letter: 'M m', soundFa: 'صدای م', soundEn: 'Sound /m/', exampleWord: 'Moon', foils: ['Milk', 'Market', 'Morning'], meaningFa: 'ماه', meaningEn: 'Moon', pronunciation: 'muːn', pronunciationFa: 'مون', emoji: '🌙' },
+    { letter: 'P p', soundFa: 'صدای پ', soundEn: 'Sound /p/', exampleWord: 'Park', foils: ['Please', 'Plate', 'Phone'], meaningFa: 'پارک', meaningEn: 'Park', pronunciation: 'pɑːrk', pronunciationFa: 'پارک', emoji: '🌳' },
+    { letter: 'R r', soundFa: 'صدای ر (نرم)', soundEn: 'Sound /r/', exampleWord: 'Rice', foils: ['Rain', 'Room', 'Road'], meaningFa: 'برنج', meaningEn: 'Rice', pronunciation: 'raɪs', pronunciationFa: 'رایس', emoji: '🍚' },
+    { letter: 'S s', soundFa: 'صدای س', soundEn: 'Sound /s/', exampleWord: 'Sugar', foils: ['Sun', 'Salt', 'Soup'], meaningFa: 'شکر', meaningEn: 'Sugar', pronunciation: 'ʃʊ-ɡər', pronunciationFa: 'شوگِر', emoji: '🧂' },
+    { letter: 'T t', soundFa: 'صدای ت', soundEn: 'Sound /t/', exampleWord: 'Table', foils: ['Tea', 'Ticket', 'Time'], meaningFa: 'میز', meaningEn: 'Table', pronunciation: 'teɪ-bəl', pronunciationFa: 'تِیبِل', emoji: '🪑' },
+    { letter: 'W w', soundFa: 'صدای و (لب گرد)', soundEn: 'Sound /w/', exampleWord: 'Window', foils: ['Water', 'Winter', 'Warm'], meaningFa: 'پنجره', meaningEn: 'Window', pronunciation: 'wɪn-doʊ', pronunciationFa: 'ویندو', emoji: '🪟' },
+  ],
+  nl: [
+    { letter: 'A a', soundFa: 'صدای آ بلند', soundEn: 'Long /aː/', exampleWord: 'Avond', foils: ['Appel', 'Auto', 'Arm'], meaningFa: 'عصر / شب', meaningEn: 'Evening', pronunciation: 'aa-vont', pronunciationFa: 'آوُنت', emoji: '🌆' },
+    { letter: 'B b', soundFa: 'صدای ب', soundEn: 'Sound /b/', exampleWord: 'Boek', foils: ['Brood', 'Bord', 'Brug'], meaningFa: 'کتاب', meaningEn: 'Book', pronunciation: 'book', pronunciationFa: 'بوک', emoji: '📖' },
+    { letter: 'H h', soundFa: 'صدای ه', soundEn: 'Sound /h/', exampleWord: 'Hond', foils: ['Huis', 'Hand', 'Hoed'], meaningFa: 'سگ', meaningEn: 'Dog', pronunciation: 'hont', pronunciationFa: 'هونت', emoji: '🐶' },
+    { letter: 'K k', soundFa: 'صدای ک', soundEn: 'Sound /k/', exampleWord: 'Koffie', foils: ['Kat', 'Kaas', 'Kamer'], meaningFa: 'قهوه', meaningEn: 'Coffee', pronunciation: 'ko-fee', pronunciationFa: 'کُفی', emoji: '☕' },
+  ],
+  de: [
+    { letter: 'A a', soundFa: 'صدای آ', soundEn: 'Sound /a/', exampleWord: 'Abend', foils: ['Apfel', 'Auto', 'Arm'], meaningFa: 'عصر / شب', meaningEn: 'Evening', pronunciation: 'aa-bent', pronunciationFa: 'آبِنت', emoji: '🌆' },
+    { letter: 'B b', soundFa: 'صدای ب', soundEn: 'Sound /b/', exampleWord: 'Buch', foils: ['Brot', 'Bett', 'Bahn'], meaningFa: 'کتاب', meaningEn: 'Book', pronunciation: 'bookh', pronunciationFa: 'بوخ', emoji: '📖' },
+    { letter: 'H h', soundFa: 'صدای ه', soundEn: 'Sound /h/', exampleWord: 'Hund', foils: ['Haus', 'Hand', 'Hut'], meaningFa: 'سگ', meaningEn: 'Dog', pronunciation: 'hoont', pronunciationFa: 'هونت', emoji: '🐶' },
+    { letter: 'K k', soundFa: 'صدای ک', soundEn: 'Sound /k/', exampleWord: 'Kaffee', foils: ['Katze', 'Käse', 'Küche'], meaningFa: 'قهوه', meaningEn: 'Coffee', pronunciation: 'ka-fee', pronunciationFa: 'کافه', emoji: '☕' },
+  ],
+};
 
-  return entries.slice(0, limit).map((item, idx) => ({
-    id: `a0_alpha_${baseLang}_${idx}`,
+function toA0Card(
+  item: AlphabetEntry,
+  id: string,
+  targetLanguage: Language,
+  nativeLanguage: Language
+): LanguageCard {
+  const useFa = String(nativeLanguage || '').startsWith('fa');
+  return {
+    id,
     targetText: item.exampleWord,
     targetLanguage,
     nativeLanguage,
@@ -131,8 +178,7 @@ export function getA0AlphabetCards(
       : `Letter "${item.letter}" (${item.soundEn}) — Example: ${item.meaningEn}`,
     pronunciation: useFa && item.pronunciationFa ? item.pronunciationFa : item.pronunciation,
     hint: item.emoji,
-    topic: 'Alphabet & Sounds',
-    category: 'CAT_EVERYDAY',
+    topic: `Alphabet · ${item.letter}`,
     cefrLevel: 'Pre-A1',
     contentType: 'Vocabulary',
     learningMode: 'Translate',
@@ -142,5 +188,112 @@ export function getA0AlphabetCards(
     grammarPoint: useFa
       ? `تلفظ ساده: «${item.pronunciationFa || item.pronunciation}» — حرف ${item.letter} (${item.soundFa})`
       : `Alphabet & Sound: ${item.letter} (${item.soundEn})`,
+  };
+}
+
+/**
+ * Generates foundational A0 (Pre-A1) Alphabet & Sounds starter cards for a target language
+ * (ordered A-Z for Picture Dictionary display).
+ */
+export function getA0AlphabetCards(
+  targetLanguage: Language,
+  nativeLanguage: Language,
+  limit = 26
+): LanguageCard[] {
+  const baseLang = String(targetLanguage || 'en').split('-')[0].toLowerCase();
+  const entries = ALPHABET_BY_LANG[baseLang] || ALPHABET_BY_LANG.en;
+  return entries
+    .slice(0, limit)
+    .map((item, idx) => toA0Card(item, `a0_alpha_${baseLang}_${idx}`, targetLanguage, nativeLanguage));
+}
+
+/**
+ * Pedagogical varied-retrieval A0 session picker:
+ * - Never repeats "A -> Apple" every session!
+ * - Respects seenHistory & recentlyServedIds (unseen / least-recently-seen first)
+ * - Deliberately pairs 2 DIFFERENT words/sounds for a focus letter (e.g. A -> Apple /æ/ AND Cake /eɪ/)
+ *   spaced apart in the session so one phonics concept is reinforced across varied examples.
+ */
+export function getVariedA0SessionCards(
+  targetLanguage: Language,
+  nativeLanguage: Language,
+  count: number,
+  seenHistory: Record<string, { count: number; lastSeenAt: number }> = {},
+  recentlyServedIds: Set<string> = new Set()
+): LanguageCard[] {
+  const baseLang = String(targetLanguage || 'en').split('-')[0].toLowerCase();
+  const primary = (ALPHABET_BY_LANG[baseLang] || ALPHABET_BY_LANG.en).map((item, idx) => ({
+    item,
+    card: toA0Card(item, `a0_alpha_${baseLang}_${idx}`, targetLanguage, nativeLanguage),
   }));
+  const variations = (A0_PHONICS_VARIATIONS[baseLang] || []).map((item, idx) => ({
+    item,
+    card: toA0Card(item, `a0_var_${baseLang}_${idx}`, targetLanguage, nativeLanguage),
+  }));
+  const all = [...primary, ...variations];
+
+  // Fisher-Yates shuffle before sorting by freshness so ties are genuinely random
+  for (let i = all.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [all[i], all[j]] = [all[j], all[i]];
+  }
+
+  // Sort: not-recently-served first, then unseen first, then oldest lastSeenAt
+  all.sort((a, b) => {
+    const aRecent = recentlyServedIds.has(a.card.id) ? 1 : 0;
+    const bRecent = recentlyServedIds.has(b.card.id) ? 1 : 0;
+    if (aRecent !== bRecent) return aRecent - bRecent;
+    const aRec = seenHistory[a.card.id];
+    const bRec = seenHistory[b.card.id];
+    const aSeen = aRec ? aRec.count : 0;
+    const bSeen = bRec ? bRec.count : 0;
+    if (aSeen !== bSeen) return aSeen - bSeen;
+    return (aRec?.lastSeenAt || 0) - (bRec?.lastSeenAt || 0);
+  });
+
+  const picked: LanguageCard[] = [];
+  const usedIds = new Set<string>();
+  const usedWords = new Set<string>();
+
+  // Step 1: Pick 1 focus letter that has >= 2 distinct words/sounds available (varied phonics reinforcement!)
+  if (count >= 3) {
+    const byLetter = new Map<string, typeof all>();
+    for (const entry of all) {
+      const list = byLetter.get(entry.item.letter) || [];
+      list.push(entry);
+      byLetter.set(entry.item.letter, list);
+    }
+    const multiLetters = Array.from(byLetter.values()).filter((list) => list.length >= 2);
+    if (multiLetters.length > 0) {
+      // Pick the freshest multi-word letter group (already sorted by freshness)
+      const focusGroup = multiLetters[0];
+      for (const entry of focusGroup.slice(0, 2)) {
+        const wKey = entry.card.targetText.toLowerCase();
+        if (!usedIds.has(entry.card.id) && !usedWords.has(wKey)) {
+          picked.push(entry.card);
+          usedIds.add(entry.card.id);
+          usedWords.add(wKey);
+        }
+      }
+    }
+  }
+
+  // Step 2: Fill remaining slots with fresh unseen/least-seen letters (different words)
+  for (const entry of all) {
+    if (picked.length >= count) break;
+    const wKey = entry.card.targetText.toLowerCase();
+    if (usedIds.has(entry.card.id) || usedWords.has(wKey)) continue;
+    picked.push(entry.card);
+    usedIds.add(entry.card.id);
+    usedWords.add(wKey);
+  }
+
+  // Interleave so the 2 words of the focus letter are spaced apart (e.g. slot 0 and slot 2/3, not back-to-back!)
+  if (picked.length >= 3) {
+    const second = picked.splice(1, 1)[0];
+    const insertAt = Math.min(picked.length, Math.max(2, Math.floor(picked.length * 0.7)));
+    picked.splice(insertAt, 0, second);
+  }
+
+  return picked;
 }
