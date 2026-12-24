@@ -44618,5 +44618,105 @@
    "sam",
    "adam"
   ]
+ },
+ "c_the_referee_bottled_every_big_call": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at a football match a player is clearly tripped in the penalty area, but the referee turns away and waves play on, avoiding the decision",
+  "moment": "On a football pitch near the goal: a player in a blue shirt lies on the grass inside the penalty box, clearly tripped by a defender's outstretched leg; just beside them the referee in black holds his whistle down at his side, turns his head away, and waves his hand to play on with a nervous look; behind the goal, Rona and Ryan in the stands throw up their arms in outrage",
+  "show": [
+   "blue player tripped on the grass inside the penalty box",
+   "defender's outstretched leg",
+   "referee in black turning his head away, waving play on, whistle unused",
+   "Rona and Ryan in the stands with arms thrown up"
+  ],
+  "hook": "the referee looking away from the obvious foul with his whistle down",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rona",
+   "ryan"
+  ]
+ },
+ "c_if_the_boiler_goes_again_im_calling_environmental_health": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a tenant wrapped in a blanket glares at a broken boiler with a cold blue flame symbol, holding the phone ready to complain to the authorities",
+  "moment": "In a cold flat with frost on the window: Omid, wrapped in a thick blanket with a woolly hat, stands in front of a wall boiler whose little light shows a big blue snowflake symbol and a red cross; a cold radiator beside it; he holds his phone up, his thumb hovering over the green call button, with a determined frown; his breath shows as a small white cloud",
+  "show": [
+   "wall boiler with a blue snowflake symbol and red cross on its light",
+   "frost on the window, cold radiator",
+   "Omid in a blanket and woolly hat, breath visible",
+   "phone held up with thumb over the green call button, determined frown"
+  ],
+  "hook": "the frosty breath and the thumb ready on the call button",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_dont_mention_the_surprise_she_doesnt_know_yet": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a young woman hides a birthday cake behind her back and whispers to a friend to keep quiet, while the birthday woman walks in unaware",
+  "moment": "In a living room: Nika hides a birthday cake with candles behind her back and holds a finger to her lips, turning to Adam, who stands with a wrapped present half hidden under his hoodie; in the doorway behind them Leila walks in carrying shopping bags, smiling and unaware",
+  "show": [
+   "Nika hiding a birthday cake with candles behind her back",
+   "Nika with a finger to her lips toward Adam",
+   "Adam hiding a wrapped present under his hoodie",
+   "Leila in the doorway with shopping bags, unaware"
+  ],
+  "hook": "the cake hidden behind the back and the finger on the lips",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam",
+   "leila"
+  ],
+  "reply": "My lips are sealed.",
+  "reply_show": "Adam zips his lips shut with his fingers",
+  "reply_tr": {
+   "nl": "Ik zwijg als het graf.",
+   "de": "Meine Lippen sind versiegelt.",
+   "fr": "Motus et bouche cousue.",
+   "es": "Soy una tumba.",
+   "it": "Acqua in bocca.",
+   "pt": "Boca fechada.",
+   "tr": "Ağzım sıkıdır.",
+   "pl": "Będę milczał jak grób.",
+   "uk": "Я мовчатиму як риба.",
+   "ar": "سرّك في بئر.",
+   "fa": "لبم دوخته است.",
+   "hi": "मेरे होंठ सिले हैं।",
+   "zh": "我守口如瓶。",
+   "ja": "口は堅いよ。",
+   "ko": "입 꾹 다물게."
+  }
  }
 }
