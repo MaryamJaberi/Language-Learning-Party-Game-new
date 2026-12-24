@@ -44172,5 +44172,177 @@
    "sam",
    "leila"
   ]
+ },
+ "c_the_flat_is_fully_furnished_the_sockets_are_fully_occupied": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a new tenant looks at the only wall socket in a furnished flat, already crowded with a tower of power strips and plugs, holding his own charger with nowhere to plug it",
+  "moment": "In a small furnished living room with a sofa, lamp, TV and fridge: Omid stands holding his phone charger and stares at the single wall socket, from which a stacked tower of three power strips sprouts, every hole filled with plugs and cables running to the lamp, TV, fridge and kettle; he raises his eyebrows in disbelief",
+  "show": [
+   "furnished living room with sofa, lamp, TV and fridge",
+   "one wall socket with a tower of stacked power strips, every hole filled",
+   "cables running to all the appliances",
+   "Omid holding his charger with no free hole, eyebrows raised"
+  ],
+  "hook": "the overloaded tower of power strips with not one free hole",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_ill_do_bedtime_if_you_handle_the_morning_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "two tired parents split the childcare: one takes the child up to bed tonight, the other agrees to get up for breakfast tomorrow",
+  "moment": "In the evening at home: Leila, holding a picture book, takes sleepy Timo in pyjamas by the hand toward the stairs; Sam, slumped on the sofa, looks up and nods; on the kitchen counter behind him a cereal box, bowl and the child's school bag are already set out for the morning",
+  "show": [
+   "Leila with a picture book leading sleepy Timo in pyjamas to the stairs",
+   "Sam on the sofa nodding",
+   "cereal box, bowl and school bag set out on the kitchen counter",
+   "evening light, dark window"
+  ],
+  "hook": "bedtime in front, the breakfast things waiting behind",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "timo",
+   "sam"
+  ],
+  "reply": "Deal, but I'm not making pancakes.",
+  "reply_show": "Sam nods and points at the cereal box",
+  "reply_tr": {
+   "nl": "Afgesproken, maar ik bak geen pannenkoeken.",
+   "de": "Abgemacht, aber ich mache keine Pfannkuchen.",
+   "fr": "D'accord, mais je ne fais pas de crêpes.",
+   "es": "Trato hecho, pero no hago tortitas.",
+   "it": "Affare fatto, ma niente pancake.",
+   "pt": "Combinado, mas não faço panquecas.",
+   "tr": "Anlaştık, ama pankek yapmıyorum.",
+   "pl": "Umowa, ale nie robię naleśników.",
+   "uk": "Домовились, але млинців не буде.",
+   "ar": "اتفقنا، لكنني لن أعدّ الفطائر.",
+   "fa": "قبول، ولی پنکیک درست نمی‌کنم.",
+   "hi": "ठीक है, पर मैं पैनकेक नहीं बनाऊँगा।",
+   "zh": "成交，不过我可不做煎饼。",
+   "ja": "いいよ、でもパンケーキは作らないからね。",
+   "ko": "좋아, 근데 팬케이크는 안 만들 거야."
+  }
+ },
+ "c_the_away_fans_were_in_better_voice_than_the_home_lot": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "in a football stadium a small corner of away fans in blue sings and jumps with scarves up, while the big home stands in yellow sit quiet and glum",
+  "moment": "In a football stadium seen from the stands: in one small corner a packed group of away fans in lapis blue shirts jump with blue scarves held high and mouths wide open singing; the large home stands in yellow around them sit still, arms crossed, looking bored; in the foreground Sam and Adam, in yellow home scarves, glance over at the loud blue corner with raised eyebrows",
+  "show": [
+   "stadium stands with a green pitch below",
+   "small corner of away fans in blue jumping with scarves up, singing",
+   "large quiet home stands in yellow, arms crossed",
+   "Sam and Adam in yellow scarves looking over at the blue corner"
+  ],
+  "hook": "the tiny loud blue corner against the big silent yellow stands",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "adam"
+  ]
+ },
+ "c_i_dont_want_to_selfdiagnose_off_the_internet": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a woman with a sore throat pushes away her friend's phone full of scary medical pictures and holds up her doctor appointment card instead",
+  "moment": "On a sofa at home: Leila, with a scarf around her neck and a tissue, holds up her hand to stop Zara, a grown-up woman, who leans in showing a phone whose screen shows only frightening pictures: a skull, a virus blob and a red warning triangle; Leila points instead to a small card with a green medical cross on the table beside her",
+  "show": [
+   "Leila on a sofa with a scarf and tissue, hand raised to say stop",
+   "Zara as a grown-up woman leaning in with a phone showing a skull, a virus blob and a red warning triangle",
+   "small card with a green medical cross on the table"
+  ],
+  "hook": "the scary pictures on the phone pushed away for the doctor's cross",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ]
+ },
+ "c_lets_call_a_truce_and_revisit_this_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "two teenagers who have argued over a board game for ages, the pieces scattered, and one finally holds out a hand to stop for tonight",
+  "moment": "Late in the evening at a kitchen table: a board game with pieces knocked over and scattered; Rona, arms crossed, sits across from Ryan, who yawns and holds out his open hand across the board for a handshake, waving a white napkin in his other hand like a little flag; the window behind is dark with a moon",
+  "show": [
+   "kitchen table with a board game, pieces knocked over",
+   "Rona with arms crossed",
+   "Ryan yawning, holding out his hand for a handshake and waving a white napkin",
+   "dark window with a moon"
+  ],
+  "hook": "the white napkin flag over the messy board",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rona",
+   "ryan"
+  ],
+  "reply": "Fine, but nobody touches the board.",
+  "reply_show": "Rona uncrosses her arms and shakes his hand, pointing at the board",
+  "reply_tr": {
+   "nl": "Goed, maar niemand komt aan het bord.",
+   "de": "Gut, aber keiner fasst das Brett an.",
+   "fr": "D'accord, mais personne ne touche au plateau.",
+   "es": "Vale, pero nadie toca el tablero.",
+   "it": "Va bene, ma nessuno tocca il tabellone.",
+   "pt": "Está bem, mas ninguém mexe no tabuleiro.",
+   "tr": "Tamam, ama kimse tahtaya dokunmuyor.",
+   "pl": "Dobra, ale nikt nie rusza planszy.",
+   "uk": "Гаразд, але дошку ніхто не чіпає.",
+   "ar": "حسنًا، لكن لا أحد يلمس اللوحة.",
+   "fa": "باشه، ولی هیچ‌کس به صفحه دست نمی‌زنه.",
+   "hi": "ठीक है, पर बोर्ड को कोई नहीं छुएगा।",
+   "zh": "好吧，但谁也不许碰棋盘。",
+   "ja": "いいよ、でも盤には誰も触らないこと。",
+   "ko": "좋아, 근데 아무도 판 건드리지 마."
+  }
  }
 }
