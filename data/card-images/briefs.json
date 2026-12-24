@@ -43243,5 +43243,104 @@
    "leila",
    "zara"
   ]
+ },
+ "c_is_this_dish_actually_spicy_or_just_advertised_as_such": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant a man suspiciously eyes a plate decorated with three red chilli peppers, holding a glass of water ready, and asks the waitress",
+  "moment": "At a restaurant table: in front of Sam sits a plate of noodles with three big red chilli peppers laid on top like decoration; Sam leans back, eyebrows raised suspiciously, holding a full glass of water ready in one hand and pointing at the chillies with his fork; Zara, a grown-up woman, the waitress with a notepad, laughs and waves her hand reassuringly",
+  "show": [
+   "restaurant table",
+   "plate of noodles with three big red chillies on top",
+   "Sam leaning back suspiciously, water glass ready, pointing with fork",
+   "Zara as a grown-up waitress laughing, waving reassuringly"
+  ],
+  "hook": "the three big chillies and the water glass held ready",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "zara"
+  ],
+  "reply": "Don't worry, it's only a little bit hot.",
+  "reply_show": "Zara laughs and makes a tiny pinch gesture with her fingers",
+  "reply_tr": {
+   "nl": "Maak je geen zorgen, het is maar een klein beetje pittig.",
+   "de": "Keine Sorge, es ist nur ein kleines bisschen scharf.",
+   "fr": "Ne vous inquiétez pas, c'est juste un tout petit peu piquant.",
+   "es": "No se preocupe, solo pica un poquito.",
+   "it": "Non si preoccupi, è solo un pochino piccante.",
+   "pt": "Não se preocupe, é só um bocadinho picante.",
+   "tr": "Merak etmeyin, sadece birazcık acı.",
+   "pl": "Spokojnie, jest tylko odrobinę ostre.",
+   "uk": "Не хвилюйтеся, воно лише трошки гостре.",
+   "ar": "لا تقلق، إنه حار قليلًا فقط.",
+   "fa": "نگران نباشید، فقط یه کوچولو تنده.",
+   "hi": "चिंता मत कीजिए, बस थोड़ा सा तीखा है।",
+   "zh": "别担心，只有一点点辣。",
+   "ja": "ご心配なく、ほんの少し辛いだけです。",
+   "ko": "걱정 마세요, 아주 조금만 매워요."
+  }
+ },
+ "c_ill_charge_it_overnight_the_battery_dies_by_midafternoon": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at bedtime a young man plugs his phone into a charger on the bedside table, the phone showing an almost empty red battery shape",
+  "moment": "In a dark bedroom at night with the moon in the window: Adam in pyjamas sits on the edge of his bed and plugs his phone into a charger cable on the bedside table; the phone screen shows only a big battery shape with a tiny red sliver left; he yawns",
+  "show": [
+   "dark bedroom with the moon in the window",
+   "Adam in pyjamas on the bed edge",
+   "phone plugged into a charger on the bedside table",
+   "phone screen with a big battery shape, only a tiny red sliver"
+  ],
+  "hook": "the nearly empty red battery shape on the phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_dont_leave_your_bag_unattended_even_for_a_minute": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a busy train station a grandfather walks off toward a coffee kiosk leaving his suitcase alone on a bench, and his wife hurries after him pointing back at the bag",
+  "moment": "In a busy train station hall: a lone brown suitcase stands by itself on a bench; a few steps away Yusuf walks toward a coffee kiosk, and Rosa grabs his sleeve and points sharply back at the abandoned suitcase with a worried frown; in the background crowds hurry past",
+  "show": [
+   "busy train station hall with hurrying crowds",
+   "lone brown suitcase on a bench",
+   "Yusuf walking toward a coffee kiosk",
+   "Rosa grabbing his sleeve, pointing back at the suitcase, worried"
+  ],
+  "hook": "the lonely suitcase left on the bench",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
  }
 }
