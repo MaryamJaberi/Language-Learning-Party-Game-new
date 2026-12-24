@@ -92,10 +92,37 @@ describe.skipIf(!hasEmulator)('Firestore Security Rules Unit Tests (Emulator)', 
       })
     );
 
+    // Overwrite with a valid status -> still FAILS
+    await assertFails(
+      attackerDb.doc('rooms/room_active').update({
+        status: 'game_over'
+      })
+    );
+
+    // Without any identity -> FAILS
+    await assertFails(
+      testEnv.unauthenticatedContext().firestore().doc('rooms/room_active').update({
+        status: 'game_over'
+      })
+    );
+
+    // Adding only their own uid, without joining as a player -> FAILS
+    await assertFails(
+      attackerDb.doc('rooms/room_active').update({
+        participantUids: ['host_100', 'player_200', 'attacker_999']
+      })
+    );
+
     // Delete room -> FAILS
     await assertFails(
       attackerDb.doc('rooms/room_active').delete()
     );
+
+    // A member cannot take over the room or remove another member -> FAILS
+    const memberDb = testEnv.authenticatedContext('player_200').firestore();
+    await assertFails(memberDb.doc('rooms/room_active').update({ hostUid: 'player_200' }));
+    await assertFails(memberDb.doc('rooms/room_active').update({ participantUids: ['player_200'] }));
+    await assertSucceeds(memberDb.doc('rooms/room_active').update({ status: 'playing', currentRound: 2 }));
 
     // Host updating room -> SUCCEEDS
     const hostContext = testEnv.authenticatedContext('host_100');
@@ -104,6 +131,48 @@ describe.skipIf(!hasEmulator)('Firestore Security Rules Unit Tests (Emulator)', 
         status: 'round_ended'
       })
     );
+  });
+
+  test('rooms: guests with an anonymous identity can create, join and play', async () => {
+    const guest = (uid: string) =>
+      testEnv.authenticatedContext(uid, { firebase: { sign_in_provider: 'anonymous', identities: {} } }).firestore();
+    const host = guest('guest_host');
+    const friend = guest('guest_friend');
+    const third = guest('guest_third');
+
+    const party = {
+      id: 'room_ab234', code: 'AB234', hostId: 'dev_1', hostUid: 'guest_host', participantUids: ['guest_host'],
+      status: 'lobby', players: [{ id: 0, name: 'A' }], teams: [{ id: 0 }, { id: 1 }]
+    };
+    await assertFails(testEnv.unauthenticatedContext().firestore().doc('rooms/room_ab234').set(party));
+    await assertFails(friend.doc('rooms/room_ab234').set(party));
+    await assertFails(host.doc('rooms/room_other').set(party));
+    await assertSucceeds(host.doc('rooms/room_ab234').set(party));
+
+    const joined = { players: [...party.players, { id: 1, name: 'B' }], participantUids: ['guest_host', 'guest_friend'] };
+    // Joining must not replace existing players, touch other fields or add someone else
+    await assertFails(friend.doc('rooms/room_ab234').update({ ...joined, players: [{ id: 0, name: 'X' }, { id: 1, name: 'B' }] }));
+    await assertFails(friend.doc('rooms/room_ab234').update({ ...joined, status: 'game_over' }));
+    await assertFails(friend.doc('rooms/room_ab234').update({ ...joined, participantUids: ['guest_host', 'guest_third'] }));
+    await assertSucceeds(friend.doc('rooms/room_ab234').update(joined));
+    await assertSucceeds(friend.doc('rooms/room_ab234').update({ status: 'playing' }));
+    await assertFails(third.doc('rooms/room_ab234').update({ status: 'game_over' }));
+
+    const duel = {
+      roomId: 'duel_x', roomCode: 'CD567', hostUid: 'guest_host', participantUids: ['guest_host'],
+      status: 'waiting', player1: { id: 'dev_1', score: 0 }
+    };
+    await assertSucceeds(host.doc('rooms/duel_x').set(duel));
+    const seat = { player2: { id: 'dev_2', score: 0 }, status: 'playing', participantUids: ['guest_host', 'guest_friend'] };
+    await assertFails(friend.doc('rooms/duel_x').update({ ...seat, player1: { id: 'dev_2', score: 9 } }));
+    await assertSucceeds(friend.doc('rooms/duel_x').update(seat));
+    await assertFails(third.doc('rooms/duel_x').update({ ...seat, participantUids: ['guest_host', 'guest_friend', 'guest_third'] }));
+    await assertSucceeds(friend.doc('rooms/duel_x').update({ 'player2.score': 1 }));
+    await assertSucceeds(host.doc('rooms/duel_x').delete());
+
+    // The anonymous identity is not an account anywhere else
+    await assertFails(host.doc('leaderboard/g1').set({ uid: 'guest_host', score: 10 }));
+    await assertFails(host.doc('users/guest_host').set({ uid: 'guest_host' }));
   });
 
   // 3. Rooms read access
@@ -156,6 +225,12 @@ describe.skipIf(!hasEmulator)('Firestore Security Rules Unit Tests (Emulator)', 
     await assertFails(user.doc('leaderboard/entry1').set({ uid: 'other_user', score: 100 }));
     await assertFails(user.doc('leaderboard/entry1').set({ uid: 'player_555', score: -1 }));
     await assertSucceeds(user.doc('leaderboard/entry1').set({ uid: 'player_555', score: 450 }));
+
+    // Only the owner can remove an entry (account deletion); nobody can edit it
+    const other = testEnv.authenticatedContext('player_666').firestore();
+    await assertFails(user.doc('leaderboard/entry1').update({ score: 99999 }));
+    await assertFails(other.doc('leaderboard/entry1').delete());
+    await assertSucceeds(user.doc('leaderboard/entry1').delete());
   });
 
   // 5. Matchmaking queue security

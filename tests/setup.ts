@@ -114,6 +114,9 @@ vi.mock('firebase/auth', () => ({
   getRedirectResult: vi.fn().mockResolvedValue({ user: null }),
   signOut: vi.fn().mockResolvedValue(undefined),
   deleteUser: vi.fn().mockResolvedValue(undefined),
+  reauthenticateWithPopup: vi.fn().mockResolvedValue(undefined),
+  // مثل پروژه‌ای که ورود ناشناس در آن فعال نیست
+  signInAnonymously: vi.fn().mockRejectedValue({ code: 'auth/operation-not-allowed' }),
   createUserWithEmailAndPassword: vi.fn().mockResolvedValue({ user: { uid: 'email_u1', email: 'test@example.com' } }),
   signInWithEmailAndPassword: vi.fn().mockResolvedValue({ user: { uid: 'email_u1', email: 'test@example.com' } }),
   sendPasswordResetEmail: vi.fn().mockResolvedValue(undefined),
@@ -142,6 +145,8 @@ vi.mock('firebase/firestore', () => ({
   }),
   query: vi.fn((...args) => args),
   where: vi.fn(),
+  arrayUnion: vi.fn((...values) => ({ arrayUnion: values })),
+  deleteField: vi.fn(() => 'DELETE_FIELD'),
   orderBy: vi.fn(),
   limit: vi.fn(),
   serverTimestamp: vi.fn(),

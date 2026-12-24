@@ -121,6 +121,9 @@ function evaluateFirestoreRule(req: RequestContext): { allowed: boolean; reason:
     }
     if (req.method === 'update' || req.method === 'delete') {
       if (isAdmin) return { allowed: true, reason: 'Admin moderation' };
+      if (req.method === 'delete' && isSignedIn && req.resourceData?.uid === req.auth?.uid) {
+        return { allowed: true, reason: 'Owner removes own score' };
+      }
       return { allowed: false, reason: 'Leaderboard moderation admin only' };
     }
   }
@@ -129,26 +132,33 @@ function evaluateFirestoreRule(req: RequestContext): { allowed: boolean; reason:
   if (collection === 'rooms') {
     if (req.method === 'read') return { allowed: true, reason: 'Public room discovery' };
 
+    const uid = req.auth?.uid;
+    const validStatus = (data: any) =>
+      ['lobby', 'waiting', 'playing', 'round_ended', 'game_over', 'finished'].includes(data?.status);
+
     if (req.method === 'create') {
-      if (!isSignedIn) return { allowed: false, reason: 'Creating room requires signed-in user' };
-      if (!req.requestData?.id || !req.requestData?.code || !req.requestData?.status) {
-        return { allowed: false, reason: 'Room create requires valid id, code, and status fields' };
+      if (!isSignedIn) return { allowed: false, reason: 'Creating room requires a Firebase identity' };
+      const data = req.requestData;
+      const ownsRoom = data?.hostUid === uid && data?.participantUids?.length === 1 && data.participantUids[0] === uid;
+      if (!validStatus(data) || ![data?.id, data?.roomId].includes(docId) || !ownsRoom) {
+        return { allowed: false, reason: 'Room create requires matching id, valid status and the creator as only member' };
       }
       return { allowed: true, reason: 'Valid room created' };
     }
 
+    // requestData holds only the changed fields. Joining is covered by the emulator tests.
     if (req.method === 'update') {
+      if (!validStatus({ ...req.resourceData, ...req.requestData })) {
+        return { allowed: false, reason: 'Invalid room status' };
+      }
       if (isAdmin) return { allowed: true, reason: 'Admin room update' };
-      const currentHost = req.resourceData?.hostUid || req.resourceData?.hostId;
-      const isHost = isSignedIn && currentHost === req.auth?.uid;
-      const isParticipant = isSignedIn && (
-        isHost ||
-        (Array.isArray(req.resourceData?.participantUids) && req.resourceData.participantUids.includes(req.auth?.uid)) ||
-        (Array.isArray(req.resourceData?.players) && req.resourceData.players.includes(req.auth?.uid)) ||
-        (Array.isArray(req.requestData?.participantUids) && req.requestData.participantUids.includes(req.auth?.uid))
-      );
-      if (isParticipant) return { allowed: true, reason: 'Room participant update allowed' };
-      return { allowed: false, reason: 'Non-member cannot overwrite room' };
+      const isMember = isSignedIn && (req.resourceData?.participantUids || []).includes(uid);
+      if (!isMember) return { allowed: false, reason: 'Non-member cannot overwrite room' };
+      const fixed = ['id', 'code', 'roomId', 'roomCode', 'hostId', 'hostUid', 'participantUids', 'createdAt'];
+      if (Object.keys(req.requestData || {}).some(k => fixed.includes(k))) {
+        return { allowed: false, reason: 'Room ownership and membership cannot be changed' };
+      }
+      return { allowed: true, reason: 'Room participant update allowed' };
     }
 
     if (req.method === 'delete') {
@@ -265,7 +275,7 @@ describe('Firestore Security Rules Comprehensive Matrix Audit', () => {
       auth: regularUserAuth,
       path: 'rooms/room_test',
       method: 'create',
-      requestData: { id: 'room_test', code: 'AB123', status: 'lobby' }
+      requestData: { id: 'room_test', code: 'AB123', status: 'lobby', hostUid: 'user_456', participantUids: ['user_456'] }
     }).allowed).toBe(true);
 
     // Room existing document state where host is user_456 and participants are [user_456, user_789]
@@ -282,7 +292,7 @@ describe('Firestore Security Rules Comprehensive Matrix Audit', () => {
       path: 'rooms/room_test',
       method: 'update',
       resourceData: existingRoom,
-      requestData: { status: 'hijacked' }
+      requestData: { status: 'game_over' }
     });
     expect(nonMemberOverwrite.allowed).toBe(false);
     expect(nonMemberOverwrite.reason).toContain('Non-member cannot overwrite room');
@@ -295,6 +305,15 @@ describe('Firestore Security Rules Comprehensive Matrix Audit', () => {
       resourceData: existingRoom,
       requestData: { currentCardIndex: 2 }
     }).allowed).toBe(true);
+
+    // Participant taking over the room -> BLOCKED!
+    expect(evaluateFirestoreRule({
+      auth: { uid: 'user_789', email: 'friend@gmail.com', email_verified: true },
+      path: 'rooms/room_test',
+      method: 'update',
+      resourceData: existingRoom,
+      requestData: { hostUid: 'user_789' }
+    }).allowed).toBe(false);
 
     // Non-member attempting to delete room -> BLOCKED!
     expect(evaluateFirestoreRule({
@@ -314,7 +333,7 @@ describe('Firestore Security Rules Comprehensive Matrix Audit', () => {
   });
 
   // 6. Leaderboard collection: score type/range & uid validation
-  test('Leaderboard: anyone can read; create requires signed-in, uid match, score in [0, 100000]; update/delete admin only', () => {
+  test('Leaderboard: anyone can read; create requires signed-in, uid match, score in [0, 100000]; update admin only; delete admin or owner', () => {
     expect(evaluateFirestoreRule({ auth: anonymousAuth, path: 'leaderboard/lead_1', method: 'read' }).allowed).toBe(true);
 
     // Anon submit score -> denied
@@ -356,7 +375,11 @@ describe('Firestore Security Rules Comprehensive Matrix Audit', () => {
       requestData: { uid: 'user_456', score: 250 }
     }).allowed).toBe(true);
 
-    // Regular user attempting update or delete on leaderboard -> denied
+    // Owner removes own score -> allowed
+    expect(evaluateFirestoreRule({ auth: regularUserAuth, path: 'leaderboard/lead_1', method: 'delete', resourceData: { uid: 'user_456' } }).allowed).toBe(true);
+    expect(evaluateFirestoreRule({ auth: nonMemberAuth, path: 'leaderboard/lead_1', method: 'delete', resourceData: { uid: 'user_456' } }).allowed).toBe(false);
+
+    // Regular user attempting update, or delete of an entry that is not theirs -> denied
     expect(evaluateFirestoreRule({ auth: regularUserAuth, path: 'leaderboard/lead_1', method: 'update' }).allowed).toBe(false);
     expect(evaluateFirestoreRule({ auth: regularUserAuth, path: 'leaderboard/lead_1', method: 'delete' }).allowed).toBe(false);
 

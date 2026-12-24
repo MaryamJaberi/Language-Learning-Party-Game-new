@@ -1,4 +1,4 @@
-import { describe, test, expect, vi, beforeEach } from 'vitest';
+import { describe, test, expect, vi, beforeEach, afterEach } from 'vitest';
 import React from 'react';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
 import {
@@ -12,7 +12,11 @@ import {
 // Mock @vis.gl/react-google-maps so map rendering works cleanly in jsdom
 vi.mock('@vis.gl/react-google-maps', () => ({
   APIProvider: ({ children }: any) => <div data-testid="mock-google-maps-provider">{children}</div>,
-  Map: ({ children }: any) => <div data-testid="mock-google-map">{children}</div>,
+  Map: ({ children, onClick }: any) => (
+    <div data-testid="mock-google-map" onClick={() => onClick?.({ detail: { latLng: { lat: 1.5, lng: 2.5 } } })}>
+      {children}
+    </div>
+  ),
   AdvancedMarker: ({ children }: any) => <div data-testid="mock-marker">{children}</div>,
   Pin: () => <div data-testid="mock-pin" />,
   InfoWindow: ({ children }: any) => <div data-testid="mock-infowindow">{children}</div>,
@@ -49,6 +53,8 @@ const mockSubscribeToMeetups = vi.fn((onUpdate: (items: Meetup[]) => void) => {
   return () => {};
 });
 
+const mockCreateMeetup = vi.fn(async (_input: any, _user: any) => 'new-meetup');
+const mockMapsApiKey = vi.fn(() => '');
 const mockCheckBackendServerAvailable = vi.fn(async () => false);
 
 vi.mock('../meetupService', async (importOriginal) => {
@@ -56,11 +62,14 @@ vi.mock('../meetupService', async (importOriginal) => {
   return {
     ...actual,
     subscribeToMeetups: (...args: any[]) => (mockSubscribeToMeetups as any)(...args),
+    getGoogleMapsApiKey: () => mockMapsApiKey(),
+    createMeetup: (...args: any[]) => (mockCreateMeetup as any)(...args),
     checkBackendServerAvailable: () => mockCheckBackendServerAvailable(),
   };
 });
 
 import { MeetupMapModal } from '../components/MeetupMapModal';
+import { onAuthStateChanged } from 'firebase/auth';
 import SetupScreen from '../screens/SetupScreen';
 import { DEFAULT_SETTINGS } from '../constants';
 
@@ -205,6 +214,56 @@ describe('Public Nearby Meetups & Safety/Privacy Guards', () => {
     expect(await screen.findByText(/Nearby Public Meetups/i)).toBeInTheDocument();
     expect(await screen.findByTestId('ai-venue-suggest-btn')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Report meetup/i })).toBeInTheDocument();
+  });
+
+  describe('the pin of a new meetup', () => {
+    const HOME = { latitude: 48.123456, longitude: 11.654321 };
+
+    const createMeetupIn = async (city: string, beforeSubmit: () => void = () => {}) => {
+      vi.mocked(onAuthStateChanged).mockImplementation(((_auth: any, cb: any) => {
+        cb({ uid: 'me', displayName: 'Me' });
+        return () => {};
+      }) as any);
+      vi.stubGlobal('navigator', {
+        ...window.navigator,
+        userAgent: 'test',
+        geolocation: { getCurrentPosition: (ok: any) => ok({ coords: HOME }) },
+      });
+      render(<MeetupMapModal isOpen={true} onClose={vi.fn()} language="en" isRTL={false} />);
+      fireEvent.click(await screen.findByTitle(/Only with your permission/i));
+      fireEvent.click(await screen.findByText('Create Public Meetup'));
+      const form = screen.getByText('Publish Public Meetup').closest('form')!;
+      fireEvent.change(screen.getByPlaceholderText(/OBA Public Library/i), { target: { value: 'City Library' } });
+      fireEvent.change(screen.getByPlaceholderText('e.g. Amsterdam'), { target: { value: city } });
+      fireEvent.click(screen.getByRole('checkbox'));
+      beforeSubmit();
+      fireEvent.submit(form);
+      await waitFor(() => expect(mockCreateMeetup).toHaveBeenCalled());
+      return mockCreateMeetup.mock.calls[0][0];
+    };
+
+    afterEach(() => {
+      vi.unstubAllGlobals();
+      vi.mocked(onAuthStateChanged).mockImplementation(((_auth: any, cb: any) => {
+        cb(null);
+        return () => {};
+      }) as any);
+    });
+
+    test('is never the user location: unknown city has no pin', async () => {
+      expect(await createMeetupIn('Smallville')).toMatchObject({ lat: null, lng: null });
+    });
+
+    test('is the city center for a known city', async () => {
+      expect(await createMeetupIn('Rotterdam')).toMatchObject({ lat: 51.9244, lng: 4.4777 });
+    });
+
+    test('is exactly where the user clicks on the map', async () => {
+      mockMapsApiKey.mockReturnValue('test-key');
+      const saved = await createMeetupIn('Rotterdam', () => fireEvent.click(screen.getByTestId('mock-google-map')));
+      mockMapsApiKey.mockReturnValue('');
+      expect(saved).toMatchObject({ lat: 1.5, lng: 2.5 });
+    });
   });
 
   test('SetupScreen renders Nearby Meetups tab next to Online Room for everyone and opens MeetupMapModal', async () => {

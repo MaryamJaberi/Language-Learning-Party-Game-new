@@ -328,6 +328,8 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
   const [formArea, setFormArea] = useState('');
   const [formLat, setFormLat] = useState<number | null>(DEFAULT_MAP_CENTER.lat);
   const [formLng, setFormLng] = useState<number | null>(DEFAULT_MAP_CENTER.lng);
+  // True only when the user picked the pin (map click or venue suggestion)
+  const [formPinChosen, setFormPinChosen] = useState(false);
   const [formPlaceId, setFormPlaceId] = useState<string | null>(null);
   const [formTargetLang, setFormTargetLang] = useState<Language>(defaultTargetLanguage);
   const [formCefrLevel, setFormCefrLevel] = useState<CEFRLevel>(defaultCefrLevel);
@@ -512,8 +514,9 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
     setAiVenueError(null);
     try {
       const targetCity = cityInput.trim() || (tx(isRTL, 'تهران', 'Amsterdam'));
+      // About 1 km precision is enough to find nearby venues
       const latLng = localUserCoords
-        ? { latitude: localUserCoords.lat, longitude: localUserCoords.lng }
+        ? { latitude: Number(localUserCoords.lat.toFixed(2)), longitude: Number(localUserCoords.lng.toFixed(2)) }
         : undefined;
       const result = await searchVenuesWithMaps(targetCity, latLng, undefined, ((language as string) || 'en'));
       setAiVenueResults(result);
@@ -564,8 +567,10 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
     setFormCity(cityDefault);
     setFormArea('');
     const matchedCity = findCityCoordinates(cityDefault);
-    setFormLat(matchedCity?.lat ?? localUserCoords?.lat ?? DEFAULT_MAP_CENTER.lat);
-    setFormLng(matchedCity?.lng ?? localUserCoords?.lng ?? DEFAULT_MAP_CENTER.lng);
+    // Meetups are public, so the pin never starts at the user's own location
+    setFormLat(matchedCity?.lat ?? null);
+    setFormLng(matchedCity?.lng ?? null);
+    setFormPinChosen(false);
     setFormPlaceId(null);
     setFormTargetLang(defaultTargetLanguage);
     setFormCefrLevel(defaultCefrLevel);
@@ -587,8 +592,9 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
     setFormVenueType(meetup.venueType);
     setFormCity(meetup.city);
     setFormArea(meetup.area);
-    setFormLat(meetup.lat ?? DEFAULT_MAP_CENTER.lat);
-    setFormLng(meetup.lng ?? DEFAULT_MAP_CENTER.lng);
+    setFormLat(meetup.lat ?? null);
+    setFormLng(meetup.lng ?? null);
+    setFormPinChosen(false);
     setFormPlaceId(meetup.placeId ?? null);
     setFormTargetLang(meetup.targetLanguage);
     setFormCefrLevel(meetup.cefrLevel);
@@ -611,13 +617,14 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
     );
     if (!user) return;
 
-    // Resolve city center coordinates if user didn't pick a pin explicitly
+    // Without an explicitly chosen pin, use the city center (or no pin at all for an unknown city)
     let resolvedLat = formLat;
     let resolvedLng = formLng;
-    const cityMatch = findCityCoordinates(formCity);
-    if (cityMatch && resolvedLat === DEFAULT_MAP_CENTER.lat && resolvedLng === DEFAULT_MAP_CENTER.lng) {
-      resolvedLat = cityMatch.lat;
-      resolvedLng = cityMatch.lng;
+    const keepsSavedPin = editingMeetup !== null && editingMeetup.city === formCity;
+    if (!formPinChosen && !keepsSavedPin) {
+      const cityMatch = findCityCoordinates(formCity);
+      resolvedLat = cityMatch?.lat ?? null;
+      resolvedLng = cityMatch?.lng ?? null;
     }
 
     if (editingMeetup) {
@@ -788,6 +795,7 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
     if (latLng && typeof latLng.lat === 'number' && typeof latLng.lng === 'number') {
       setFormLat(latLng.lat);
       setFormLng(latLng.lng);
+      setFormPinChosen(true);
     }
   };
 
@@ -1384,6 +1392,7 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
                         setFormVenueName(s.name);
                         setFormLat(s.lat);
                         setFormLng(s.lng);
+                        setFormPinChosen(true);
                         setFormPlaceId(s.placeId || null);
                         setCameraTarget({ lat: s.lat, lng: s.lng, zoom: 15, nonce: Date.now() });
                         setVenueSuggestions([]);
