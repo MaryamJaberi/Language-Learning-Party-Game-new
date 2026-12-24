@@ -42370,5 +42370,123 @@
    "yusuf",
    "omid"
   ]
+ },
+ "c_the_landlord_is_coming_round_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "in a messy student flat one flatmate hurries to tidy up, holding a vacuum cleaner and a rubbish bag, while the other on the sofa looks up in alarm",
+  "moment": "In a messy student living room with pizza boxes, clothes on chairs and a stack of dirty dishes: Nika rushes in holding a vacuum cleaner in one hand and a full rubbish bag in the other, urgent and wide-eyed; Adam, slouched on the sofa with a game controller, sits up in alarm",
+  "show": [
+   "messy student living room: pizza boxes, clothes on chairs, dirty dishes",
+   "Nika rushing in with a vacuum cleaner and a full rubbish bag, urgent",
+   "Adam on the sofa with a game controller, sitting up in alarm"
+  ],
+  "hook": "the vacuum cleaner and rubbish bag in the messy room",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Oh no! We'd better clean up tonight.",
+  "reply_show": "Adam drops the controller and jumps up from the sofa",
+  "reply_tr": {
+   "nl": "O nee! We moeten vanavond maar opruimen.",
+   "de": "Oh nein! Wir sollten heute Abend aufräumen.",
+   "fr": "Oh non ! On ferait mieux de ranger ce soir.",
+   "es": "¡Ay, no! Mejor limpiamos esta noche.",
+   "it": "Oh no! Meglio pulire stasera.",
+   "pt": "Ah não! É melhor arrumarmos hoje à noite.",
+   "tr": "Olamaz! Bu gece toparlasak iyi olur.",
+   "pl": "O nie! Lepiej posprzątajmy dziś wieczorem.",
+   "uk": "О ні! Краще приберімо сьогодні ввечері.",
+   "ar": "يا للهول! من الأفضل أن ننظف الليلة.",
+   "fa": "ای وای! بهتره امشب تمیزکاری کنیم.",
+   "hi": "अरे नहीं! हमें आज रात ही सफ़ाई कर लेनी चाहिए।",
+   "zh": "糟了！我们今晚最好收拾一下。",
+   "ja": "やばい！今夜片付けよう。",
+   "ko": "이런! 오늘 밤에 치우는 게 좋겠다."
+  }
+ },
+ "c_i_cant_afford_to_eat_out_every_week": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a friend invites a young man to a restaurant again, but he shows his nearly empty wallet and lifts a lunch box of home-cooked food instead",
+  "moment": "Outside a cosy restaurant with warm windows: Omid points cheerfully toward the restaurant door, inviting; Adam holds open his nearly empty wallet with one lonely coin in it and with his other hand lifts a plastic lunch box full of home-cooked rice and vegetables, with an apologetic smile",
+  "show": [
+   "outside a cosy restaurant with warm windows",
+   "Omid pointing at the restaurant door, inviting",
+   "Adam holding an almost empty wallet with one coin",
+   "Adam lifting a lunch box of home-cooked rice and vegetables, apologetic"
+  ],
+  "hook": "the one coin in the wallet next to the home-made lunch box",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "No problem, let's cook at my place then.",
+  "reply_show": "Omid smiles and points away from the restaurant toward home",
+  "reply_tr": {
+   "nl": "Geen probleem, dan koken we bij mij.",
+   "de": "Kein Problem, dann kochen wir bei mir.",
+   "fr": "Pas de problème, on cuisine chez moi alors.",
+   "es": "No pasa nada, cocinemos en mi casa entonces.",
+   "it": "Nessun problema, cuciniamo da me allora.",
+   "pt": "Não faz mal, cozinhamos em minha casa então.",
+   "tr": "Sorun değil, o zaman bende yemek yapalım.",
+   "pl": "Nie ma sprawy, ugotujmy u mnie.",
+   "uk": "Без проблем, тоді приготуємо в мене.",
+   "ar": "لا مشكلة، لنطبخ عندي إذن.",
+   "fa": "اشکالی نداره، پس بیا خونهٔ من آشپزی کنیم.",
+   "hi": "कोई बात नहीं, तो मेरे घर पर खाना बनाते हैं।",
+   "zh": "没关系，那就去我家做饭吧。",
+   "ja": "大丈夫、じゃあうちで作ろう。",
+   "ko": "괜찮아, 그럼 우리 집에서 해 먹자."
+  }
+ },
+ "c_the_office_is_cleaned_every_evening": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in an empty office at night, with dark windows showing city lights, a cleaner pushes a cleaning cart and vacuums between the empty desks",
+  "moment": "In an open-plan office at night, the windows dark with city lights outside: rows of empty desks with chairs pushed in and screens off; Omid the cleaner in a work uniform pushes a cart with a mop, bucket and spray bottles and vacuums the carpet between the desks; one last worker, Leila, waves goodbye from the lift doors with her coat on",
+  "show": [
+   "open-plan office at night, dark windows with city lights",
+   "empty desks, screens off",
+   "Omid in a work uniform with a cleaning cart, vacuuming",
+   "Leila waving goodbye at the lift with her coat on"
+  ],
+  "hook": "the cleaning cart between the empty desks under the night windows",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ]
  }
 }
