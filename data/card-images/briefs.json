@@ -42951,5 +42951,125 @@
    "omid",
    "yusuf"
   ]
+ },
+ "c_dont_start_without_me_im_two_streets_away": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a young man hurries along the street on the phone, while at home his friends sit around a board game, waiting with the box still closed",
+  "moment": "Split by a simple wall line: on the left Adam rushes along a Dutch brick street holding his phone to his ear, a paper bag of snacks under his arm; on the right, in a cosy living room, Nika and Rona sit at a table with an unopened board game box and dice untouched, Nika holding her phone to her ear and nodding patiently",
+  "show": [
+   "Adam rushing along a brick street, phone at his ear, snack bag under his arm",
+   "cosy living room table with a closed board game box and untouched dice",
+   "Nika on the phone, nodding patiently",
+   "Rona waiting beside her, chin on hand"
+  ],
+  "hook": "the closed game box waiting while Adam hurries",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika",
+   "rona"
+  ],
+  "reply": "Okay, we'll wait, but hurry up!",
+  "reply_show": "Nika nods into the phone and puts her hand flat on the closed game box",
+  "reply_tr": {
+   "nl": "Oké, we wachten, maar schiet op!",
+   "de": "Okay, wir warten, aber beeil dich!",
+   "fr": "D'accord, on t'attend, mais dépêche-toi !",
+   "es": "Vale, te esperamos, ¡pero date prisa!",
+   "it": "Va bene, ti aspettiamo, ma sbrigati!",
+   "pt": "Está bem, a gente espera, mas anda depressa!",
+   "tr": "Tamam, bekliyoruz ama acele et!",
+   "pl": "Dobra, poczekamy, ale się pospiesz!",
+   "uk": "Гаразд, чекаємо, але поспіши!",
+   "ar": "حسنًا، سننتظر، لكن أسرع!",
+   "fa": "باشه، صبر می‌کنیم، ولی زود بیا!",
+   "hi": "ठीक है, हम रुकते हैं, पर जल्दी आओ!",
+   "zh": "好，我们等你，但快点！",
+   "ja": "わかった、待ってるけど急いでね！",
+   "ko": "알았어, 기다릴게, 근데 서둘러!"
+  }
+ },
+ "c_ill_take_the_recycling_down_when_i_go_for_bread": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a grandfather heading out with an empty bread bag also picks up a stack of flattened cardboard and a bag of bottles by the front door",
+  "moment": "At the front door of a flat: Yusuf in his flat cap and coat holds an empty cloth bread bag in one hand and with the other lifts a bundle of flattened cardboard boxes and a clear bag of empty glass bottles waiting by the door; through the open door a stairwell leads down; Rosa in the hallway gives a grateful thumbs up",
+  "show": [
+   "front door of a flat open to a stairwell",
+   "Yusuf in coat and flat cap with an empty cloth bread bag",
+   "a bundle of flattened cardboard and a bag of empty glass bottles he lifts",
+   "Rosa in the hallway giving a thumbs up"
+  ],
+  "hook": "the empty bread bag in one hand and the recycling in the other",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
+ },
+ "c_dont_buy_snacks_inside_theyre_cheaper_across_the_road": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "outside a cinema a woman stops her friend from going to the expensive snack counter and points across the road to a small supermarket with cheap snacks",
+  "moment": "In front of a cinema with a glowing entrance and a popcorn counter visible inside: Leila holds Zara, a grown-up woman, gently by the arm as Zara heads for the counter, and points across the street to a small corner supermarket with crisps and drinks in its window; in Zara's open hand only one coin",
+  "show": [
+   "cinema entrance with a popcorn counter inside",
+   "Leila holding Zara's arm, pointing across the street",
+   "small corner supermarket across the road with snacks in the window",
+   "Zara as a grown-up woman with one coin in her open hand"
+  ],
+  "hook": "Leila's pointing hand toward the cheap shop across the road",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Good idea, let's go quickly before the film starts.",
+  "reply_show": "Zara smiles and turns toward the corner shop across the road",
+  "reply_tr": {
+   "nl": "Goed idee, laten we snel gaan voordat de film begint.",
+   "de": "Gute Idee, lass uns schnell gehen, bevor der Film anfängt.",
+   "fr": "Bonne idée, allons-y vite avant que le film commence.",
+   "es": "Buena idea, vamos rápido antes de que empiece la película.",
+   "it": "Buona idea, andiamo veloci prima che inizi il film.",
+   "pt": "Boa ideia, vamos rápido antes que o filme comece.",
+   "tr": "İyi fikir, film başlamadan çabucak gidelim.",
+   "pl": "Dobry pomysł, chodźmy szybko, zanim zacznie się film.",
+   "uk": "Гарна ідея, ходімо швидко, поки фільм не почався.",
+   "ar": "فكرة جيدة، لنذهب بسرعة قبل أن يبدأ الفيلم.",
+   "fa": "فکر خوبیه، تا فیلم شروع نشده زود بریم.",
+   "hi": "अच्छा विचार है, फ़िल्म शुरू होने से पहले जल्दी चलते हैं।",
+   "zh": "好主意，趁电影开始前快去吧。",
+   "ja": "いいね、映画が始まる前に急いで行こう。",
+   "ko": "좋은 생각이야, 영화 시작하기 전에 빨리 가자."
+  }
  }
 }
