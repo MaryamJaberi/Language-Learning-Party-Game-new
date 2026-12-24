@@ -43071,5 +43071,177 @@
    "ja": "いいね、映画が始まる前に急いで行こう。",
    "ko": "좋은 생각이야, 영화 시작하기 전에 빨리 가자."
   }
+ },
+ "c_i_need_a_window_seat_if_possible": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a train ticket desk a grandmother points at a little drawing of a seat next to a window, and the clerk nods",
+  "moment": "At a train station ticket desk: Rosa leans toward the counter and points at a seat map on the counter showing rows of little seat shapes, her finger on a seat beside a window shape with a tiny sun and hills; behind her through the big station window a train waits; Omid the clerk behind the counter nods and taps that seat",
+  "show": [
+   "train station ticket desk",
+   "Rosa pointing at a seat map, finger on the window seat",
+   "little seat shapes with a window shape and tiny sun and hills",
+   "Omid the clerk nodding, tapping the same seat"
+  ],
+  "hook": "the finger on the window seat with the tiny sun and hills",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "reply": "Of course, I've got one left by the window.",
+  "reply_show": "Omid nods and taps the window seat on the map",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik heb er nog één bij het raam.",
+   "de": "Natürlich, ich habe noch einen am Fenster.",
+   "fr": "Bien sûr, il m'en reste une côté fenêtre.",
+   "es": "Claro, me queda uno junto a la ventana.",
+   "it": "Certo, me ne resta uno vicino al finestrino.",
+   "pt": "Claro, ainda tenho um à janela.",
+   "tr": "Tabii, cam kenarında bir tane kaldı.",
+   "pl": "Oczywiście, zostało mi jedno przy oknie.",
+   "uk": "Звісно, у мене лишилося одне біля вікна.",
+   "ar": "بالطبع، بقي لدي مقعد بجانب النافذة.",
+   "fa": "حتماً، یک صندلی کنار پنجره مانده.",
+   "hi": "ज़रूर, खिड़की के पास एक सीट बची है।",
+   "zh": "当然，靠窗还剩一个座位。",
+   "ja": "もちろんです、窓側が一席残っています。",
+   "ko": "물론이죠, 창가 자리 하나 남았어요."
+  }
+ },
+ "c_could_you_turn_the_tap_off_properly_it_was_dripping_all_nigh": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the morning a tired mother points at the kitchen tap still dripping into a glass that is now full, while her teenage son looks guilty",
+  "moment": "In a morning kitchen with pale light: a kitchen tap is still dripping, one big drop falling into a glass in the sink that has filled right to the brim and overflowed; Leila in a dressing gown with tired eyes and dark circles points at it; Ryan, a 14-year-old boy, scratches his head guiltily and reaches for the tap handle",
+  "show": [
+   "morning kitchen, pale light",
+   "tap dripping into an overflowing glass in the sink",
+   "Leila in a dressing gown, tired eyes, pointing",
+   "Ryan, 14, scratching his head, reaching for the tap"
+  ],
+  "hook": "the overflowing glass under the dripping tap",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "ryan"
+  ]
+ },
+ "c_its_a_bit_out_of_my_price_range": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a furniture shop a young woman looks at a huge velvet sofa and then into her almost empty wallet, while the seller shows her a smaller simple sofa",
+  "moment": "In a furniture shop: Nika stands before a big luxurious velvet sofa with golden legs, holding open her small wallet with only two coins inside and pulling an apologetic face; Adam the seller smiles and gestures toward a smaller simple sofa nearby",
+  "show": [
+   "furniture shop",
+   "big luxurious velvet sofa with golden legs",
+   "Nika holding an open wallet with only two coins, apologetic face",
+   "Adam the seller gesturing toward a smaller simple sofa"
+  ],
+  "hook": "the two coins in the open wallet in front of the luxury sofa",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "No problem, this one is much cheaper and just as comfy.",
+  "reply_show": "Adam smiles and gestures at the smaller simple sofa",
+  "reply_tr": {
+   "nl": "Geen probleem, deze is veel goedkoper en net zo lekker.",
+   "de": "Kein Problem, das hier ist viel günstiger und genauso bequem.",
+   "fr": "Pas de souci, celui-ci est bien moins cher et tout aussi confortable.",
+   "es": "No pasa nada, este es mucho más barato e igual de cómodo.",
+   "it": "Nessun problema, questo costa molto meno ed è altrettanto comodo.",
+   "pt": "Sem problema, este é muito mais barato e igualmente confortável.",
+   "tr": "Sorun değil, bu çok daha ucuz ve en az onun kadar rahat.",
+   "pl": "Nie ma sprawy, ta jest dużo tańsza i równie wygodna.",
+   "uk": "Не проблема, цей набагато дешевший і так само зручний.",
+   "ar": "لا مشكلة، هذه أرخص بكثير ومريحة بالقدر نفسه.",
+   "fa": "اشکالی نداره، این خیلی ارزون‌تره و همون‌قدر راحته.",
+   "hi": "कोई बात नहीं, यह बहुत सस्ता है और उतना ही आरामदायक।",
+   "zh": "没关系，这个便宜多了，也一样舒服。",
+   "ja": "大丈夫ですよ、こちらはずっと安くて同じくらい快適です。",
+   "ko": "괜찮아요, 이건 훨씬 싸고 똑같이 편해요."
+  }
+ },
+ "c_never_have_i_queued_this_long_for_a_coffee": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "a man at the very end of a long winding queue in a trendy coffee bar leans out to see the far-away counter, sighing",
+  "moment": "In a trendy coffee bar: a very long queue of customers snakes back and forth across the room to the door; at the very end, just inside the door, Sam leans sideways to peer at the tiny far-away counter where a single barista works slowly, his shoulders slumped and his cheeks puffed in a sigh",
+  "show": [
+   "trendy coffee bar",
+   "very long queue snaking across the room",
+   "Sam at the very end by the door, leaning out to look",
+   "tiny far-away counter with one slow barista"
+  ],
+  "hook": "the snaking queue between Sam and the far-away counter",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_ill_text_when_im_outside_rather_than_ring_the_bell": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a mother holding a sleeping baby talks on the phone, while outside her door a friend quietly types on her phone with her finger far from the doorbell",
+  "moment": "Split by the front door wall: inside, Leila gently rocks a sleeping baby on her shoulder, the baby's eyes closed; outside on the doorstep, Zara, a grown-up woman, stands quietly typing on her phone, deliberately keeping her other hand away from the doorbell button with a finger to her lips",
+  "show": [
+   "front door wall splitting inside and outside",
+   "Leila inside rocking a sleeping baby",
+   "Zara as a grown-up woman on the doorstep typing on her phone",
+   "Zara's finger to her lips, hand away from the doorbell"
+  ],
+  "hook": "the finger to the lips next to the untouched doorbell",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ]
  }
 }
