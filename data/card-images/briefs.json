@@ -44072,5 +44072,105 @@
    "rosa",
    "timo"
   ]
+ },
+ "c_we_missed_the_last_metro_and_had_to_splurge_on_a_taxi": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "late at night two friends run down metro stairs just as the last train's lights disappear into the tunnel, and then one waves down a taxi with a wallet in hand",
+  "moment": "At night at a metro entrance: in the dark tunnel below the stairs the red tail lights of the last metro vanish; on the pavement above, Adam and Nika, out of breath, stand under a street lamp; Adam raises his arm to wave down a yellow taxi pulling up, while Nika peeks into her open wallet and winces",
+  "show": [
+   "night street with a metro entrance",
+   "red tail lights of the last metro vanishing in the tunnel",
+   "Adam waving down a yellow taxi",
+   "Nika peeking into her open wallet, wincing"
+  ],
+  "hook": "the vanishing red tail lights and the waiting taxi",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ]
+ },
+ "c_ill_need_a_power_adapter_for_this_country": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "in a hotel room a traveller tries to push her phone charger plug into a wall socket of a totally different shape, and her friend digs a plug adapter out of a suitcase",
+  "moment": "In a hotel room with an open suitcase on the bed: Leila crouches by the wall holding her phone charger plug with two round pins up to a wall socket with three flat rectangular holes, the shapes clearly not matching, and frowns; her phone lies on the floor with an almost empty battery symbol; Zara, a grown-up woman, holds up a chunky white travel plug adapter from the suitcase with a triumphant smile",
+  "show": [
+   "hotel room with an open suitcase on the bed",
+   "Leila holding a round-pin plug to a socket with three flat holes, not matching",
+   "phone on the floor with an almost empty battery symbol",
+   "Zara as a grown-up woman holding up a white travel adapter"
+  ],
+  "hook": "the round pins that don't fit the flat-holed socket",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Don't worry, I packed an extra one.",
+  "reply_show": "Zara holds up the travel adapter from the suitcase",
+  "reply_tr": {
+   "nl": "Geen zorgen, ik heb er een extra ingepakt.",
+   "de": "Keine Sorge, ich habe einen extra eingepackt.",
+   "fr": "Pas de souci, j'en ai pris un en plus.",
+   "es": "Tranquila, metí uno de más.",
+   "it": "Tranquilla, ne ho messo uno in più.",
+   "pt": "Não te preocupes, trouxe um a mais.",
+   "tr": "Merak etme, fazladan bir tane koydum.",
+   "pl": "Spokojnie, spakowałam jeden zapasowy.",
+   "uk": "Не хвилюйся, я взяла ще один.",
+   "ar": "لا تقلقي، وضعت واحدًا إضافيًا.",
+   "fa": "نگران نباش، یکی اضافه آوردم.",
+   "hi": "चिंता मत करो, मैंने एक और रखा है।",
+   "zh": "别担心，我多带了一个。",
+   "ja": "大丈夫、予備を持ってきたよ。",
+   "ko": "걱정 마, 하나 더 챙겨 왔어."
+  }
+ },
+ "c_barely_had_we_sat_down_when_the_fire_alarm_went": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant a couple has just sat down with full plates in front of them when the red fire alarm on the wall flashes and everyone gets up to leave",
+  "moment": "In a restaurant: Sam and Leila sit at a table with two steaming full plates just served, forks still raised; on the wall above them a red round fire alarm bell flashes with bright red light rays; around them other diners stand up and walk toward the exit, a waiter waves people out; Sam and Leila look at their untouched food in dismay",
+  "show": [
+   "restaurant table with two steaming full plates just served",
+   "Sam and Leila with forks raised, dismayed",
+   "red fire alarm bell on the wall flashing red light rays",
+   "other diners getting up and walking to the exit, a waiter waving them out"
+  ],
+  "hook": "the flashing red alarm above the untouched steaming plates",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
