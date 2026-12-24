@@ -42779,5 +42779,177 @@
    "ja": "本当？でもこの話、どこでもやってるよ！",
    "ko": "정말? 이 얘기 어디서나 나오는데!"
   }
+ },
+ "c_is_the_rent_inclusive_of_bills": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "during a flat viewing a young woman points at the radiator, the lamp and the tap one after another, and the landlord nods and makes a sweeping all-included gesture",
+  "moment": "In a bright furnished flat during a viewing: Nika points at a warm radiator with soft heat waves, while above it small glowing outlines of a light bulb, a water drop and a flame hover like little icons; Omid the landlord, holding a key ring, nods and spreads both arms wide in a sweeping all-included gesture",
+  "show": [
+   "bright furnished flat",
+   "Nika pointing at a warm radiator, asking",
+   "small glowing outlines of a light bulb, a water drop and a flame",
+   "Omid the landlord with a key ring, nodding with arms spread wide"
+  ],
+  "hook": "the bulb, drop and flame icons over the radiator",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ],
+  "reply": "Yes, water, gas and electricity are all included.",
+  "reply_show": "Omid nods and spreads his arms wide over the icons",
+  "reply_tr": {
+   "nl": "Ja, water, gas en elektriciteit zijn allemaal inbegrepen.",
+   "de": "Ja, Wasser, Gas und Strom sind alle inklusive.",
+   "fr": "Oui, l'eau, le gaz et l'électricité sont compris.",
+   "es": "Sí, el agua, el gas y la luz están incluidos.",
+   "it": "Sì, acqua, gas e luce sono tutti inclusi.",
+   "pt": "Sim, água, gás e luz estão todos incluídos.",
+   "tr": "Evet, su, doğalgaz ve elektrik dahil.",
+   "pl": "Tak, woda, gaz i prąd są wliczone.",
+   "uk": "Так, вода, газ і світло включені.",
+   "ar": "نعم، الماء والغاز والكهرباء كلها مشمولة.",
+   "fa": "بله، آب و گاز و برق همه حساب شده.",
+   "hi": "हाँ, पानी, गैस और बिजली सब शामिल है।",
+   "zh": "是的，水、燃气和电费都包含在内。",
+   "ja": "はい、水道・ガス・電気すべて込みです。",
+   "ko": "네, 수도, 가스, 전기 다 포함이에요."
+  }
+ },
+ "c_ive_gone_over_my_budget_this_month": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a woman arrives home loaded with shopping bags and shoe boxes, then sees her piggy bank tipped over and empty on the table, and claps a hand to her forehead",
+  "moment": "In a living room: Leila stands just inside the door with her arms full of shopping bags and stacked shoe boxes; on the table in front of her a pink piggy bank lies tipped on its side, open and completely empty, one coin rolling away; Leila claps one hand to her forehead with a guilty grimace",
+  "show": [
+   "living room by the front door",
+   "Leila with arms full of shopping bags and shoe boxes",
+   "an empty pink piggy bank tipped over on the table, one coin rolling away",
+   "Leila's hand on her forehead, guilty grimace"
+  ],
+  "hook": "the empty tipped-over piggy bank next to the pile of bags",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_she_said_she_would_be_late": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at a restaurant table set for two a man sits alone looking at a phone message bubble with a running-person icon, while the waiter points at the empty chair and he waves calmly",
+  "moment": "At a cosy restaurant table laid for two with a candle: Sam sits alone, holding up his phone showing only a little icon of a running woman and a snail; the empty chair opposite him; Omid the waiter stands beside the table holding a notepad and gestures questioningly toward the empty chair; Sam gives a calm, patient wave",
+  "show": [
+   "restaurant table for two with a candle, one chair empty",
+   "Sam alone, holding his phone with only a running-woman and snail icon",
+   "Omid the waiter gesturing at the empty chair",
+   "Sam waving calmly, patient"
+  ],
+  "hook": "the empty chair and the running-woman icon on the phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "No problem, would you like something to drink while you wait?",
+  "reply_show": "Omid nods and holds up his notepad, ready to take a drink order",
+  "reply_tr": {
+   "nl": "Geen probleem, wilt u iets drinken terwijl u wacht?",
+   "de": "Kein Problem, möchten Sie etwas trinken, während Sie warten?",
+   "fr": "Pas de souci, voulez-vous boire quelque chose en attendant ?",
+   "es": "No hay problema, ¿quiere tomar algo mientras espera?",
+   "it": "Nessun problema, desidera bere qualcosa mentre aspetta?",
+   "pt": "Não faz mal, quer beber alguma coisa enquanto espera?",
+   "tr": "Sorun değil, beklerken bir şey içmek ister misiniz?",
+   "pl": "Nie ma problemu, napije się pan czegoś w oczekiwaniu?",
+   "uk": "Без проблем, бажаєте щось випити, поки чекаєте?",
+   "ar": "لا مشكلة، هل تريد شيئًا تشربه وأنت تنتظر؟",
+   "fa": "مشکلی نیست، تا منتظرید چیزی میل دارید بنوشید؟",
+   "hi": "कोई बात नहीं, इंतज़ार करते हुए कुछ पीना चाहेंगे?",
+   "zh": "没问题，等的时候想喝点什么吗？",
+   "ja": "かしこまりました、お待ちの間に何かお飲みになりますか？",
+   "ko": "괜찮습니다, 기다리시는 동안 음료 드릴까요?"
+  }
+ },
+ "c_call_me_when_its_ready": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a bike repair shop a woman leaves her bike with a flat tyre and mimes a phone call with her hand, and the mechanic gives a thumbs up",
+  "moment": "In a small bike repair shop with tools and tyres on the wall: Zara, a grown-up woman, hands over her bicycle with a completely flat front tyre and holds her other hand to her ear in a phone-call gesture, thumb and little finger out; Adam the mechanic in an apron grips the handlebars and gives a cheerful thumbs up",
+  "show": [
+   "small bike repair shop with tools and tyres on the wall",
+   "a bicycle with a flat front tyre",
+   "Zara as a grown-up woman making a phone-call hand gesture",
+   "Adam the mechanic in an apron holding the bike, thumbs up"
+  ],
+  "hook": "the phone-call hand gesture over the flat tyre",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ]
+ },
+ "c_ill_wait_in_the_waiting_area": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "at a car garage a mechanic lifts a car on a ramp, and the owner points to a cosy waiting corner with chairs and a coffee machine behind a glass wall",
+  "moment": "In a car garage: a small blue car with the steering wheel on the left is raised on a lift; Omid the mechanic in overalls looks up at it with a wrench; Yusuf in his flat cap points with his thumb toward a cosy waiting corner behind a glass wall with comfortable chairs, a coffee machine and a pile of magazines with only pictures, smiling",
+  "show": [
+   "car garage with a small blue car on a lift, steering wheel on the left",
+   "Omid the mechanic in overalls with a wrench",
+   "Yusuf pointing his thumb toward the waiting corner",
+   "waiting corner behind glass: chairs, coffee machine, picture magazines"
+  ],
+  "hook": "the cosy waiting corner behind glass next to the lifted car",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "yusuf"
+  ]
  }
 }
