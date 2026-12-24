@@ -13,16 +13,17 @@ import {
   PLACEMENT_LADDER,
   PLACEMENT_MAX_STEPS,
   PlacementAttempt,
+  PlacementMode,
   PlacementEvaluationResult,
   computeCalibratedPlacementLevel,
   evaluatePlacementSession,
   selectNextAdaptiveRung,
-  shouldStopPlacementEarly,
   normalizePlacementAnswer,
   evaluateClozeInput,
   buildSmartCloze,
   pickSmartNativeDistractors,
 } from '../src/engine/placementEngine';
+import { getDiagnosticItemsForLang, DiagnosticPlacementItem } from '../src/data/placementBank';
 import {
   X,
   Sparkles,
@@ -75,9 +76,19 @@ export function markPlacementCompleted(targetLang: string, level: CEFRLevel): vo
 }
 
 interface PlacementQuestion {
-  card: LanguageCard;
-  mode: 'reading_choice' | 'listening_choice' | 'cloze_typing';
-  options: string[]; // Native-language options for reading/listening choice
+  id: string;
+  card?: LanguageCard;
+  mode: PlacementMode;
+  /** True when question comes from our hand-crafted Cambridge/CEFR diagnostic bank */
+  isDiagnostic?: boolean;
+  passage?: string;
+  promptText: string;
+  audioText?: string;
+  options: string[];
+  correctAnswer: string;
+  optionsAreTargetLang?: boolean;
+  explainFa?: string;
+  explainEn?: string;
   clozeSentence?: string;
   clozeAnswer?: string;
   level: CEFRLevel;
@@ -123,6 +134,8 @@ export const PlacementTestModal: React.FC<Props> = ({
   const [selectedOpt, setSelectedOpt] = useState<string | null>(null);
   const [typedAnswer, setTypedAnswer] = useState('');
   const [clozeResult, setClozeResult] = useState<'correct' | 'typo_ok' | 'wrong' | null>(null);
+  const [pendingNextAttempts, setPendingNextAttempts] = useState<PlacementAttempt[] | null>(null);
+  const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [finalLevel, setFinalLevel] = useState<CEFRLevel>('A1');
   const [evaluationReport, setEvaluationReport] = useState<PlacementEvaluationResult | null>(null);
   const advanceTimerRef = useRef<number | null>(null);
@@ -158,6 +171,8 @@ export const PlacementTestModal: React.FC<Props> = ({
     setSelectedOpt(null);
     setTypedAnswer('');
     setClozeResult(null);
+    setPendingNextAttempts(null);
+    setIsPlayingAudio(false);
     setFinalLevel('A1');
     setEvaluationReport(null);
   }, [isOpen, targetLanguage]);
@@ -172,19 +187,75 @@ export const PlacementTestModal: React.FC<Props> = ({
     return () => window.removeEventListener('keydown', onKey);
   }, [isOpen, onClose]);
 
+  const shuffleArray = <T,>(arr: T[]): T[] => {
+    const out = [...arr];
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+  };
+
+  const toDiagnosticQuestion = (item: DiagnosticPlacementItem): PlacementQuestion => {
+    const correctAnswer = item.options[item.correctIndex];
+    const mode: PlacementMode = item.skill === 'listening' ? 'listening_choice' : item.skill;
+    return {
+      id: item.id,
+      mode,
+      isDiagnostic: true,
+      passage: item.passage,
+      promptText: item.prompt,
+      audioText: item.audioText || item.prompt,
+      options: shuffleArray([...item.options]),
+      correctAnswer,
+      optionsAreTargetLang: true,
+      explainFa: item.explainFa,
+      explainEn: item.explainEn,
+      level: item.level,
+    };
+  };
+
   const buildQuestionForRung = (
     rungIndex: number,
     nextStepIndex: number,
     excludeIds: string[]
   ): PlacementQuestion => {
     const requestedLevel = PLACEMENT_LADDER[Math.max(0, Math.min(PLACEMENT_LADDER.length - 1, rungIndex))];
+
+    // 1. Prefer our hand-crafted Cambridge/CEFR diagnostic bank (zero keyword giveaways, real grammar/vocab/reading/listening!)
+    const diagAll = getDiagnosticItemsForLang(targetLanguage);
+    if (diagAll.length > 0) {
+      const voiceOk = sound.isVoiceSupportedSync(targetLanguage);
+      const usable = diagAll.filter((d) => !excludeIds.includes(d.id) && (d.skill !== 'listening' || voiceOk));
+      const sameLevel = usable.filter((d) => d.level === requestedLevel);
+      const wantListening = (nextStepIndex === 3 || nextStepIndex === 7) && voiceOk;
+      let chosen: DiagnosticPlacementItem | undefined;
+      if (sameLevel.length > 0) {
+        const preferred = wantListening
+          ? sameLevel.filter((d) => d.skill === 'listening')
+          : sameLevel.filter((d) => d.skill !== 'listening');
+        const bucket = preferred.length > 0 ? preferred : sameLevel;
+        chosen = bucket[Math.floor(Math.random() * bucket.length)];
+      } else if (usable.length > 0) {
+        const sorted = [...usable].sort(
+          (a, b) =>
+            Math.abs(PLACEMENT_LADDER.indexOf(a.level) - rungIndex) -
+            Math.abs(PLACEMENT_LADDER.indexOf(b.level) - rungIndex)
+        );
+        chosen = sorted[0];
+      }
+      if (chosen) {
+        return toDiagnosticQuestion(chosen);
+      }
+    }
+
+    // 2. Fallback for languages not yet in the diagnostic bank: use curated deck
     let actualLevel: CEFRLevel = requestedLevel;
     let pool = getUniqueCardsForSession(targetLanguage, nativeLanguage, requestedLevel, [], 24, false);
     if ((!pool || pool.length < 4) && (requestedLevel === 'Pre-A1' || requestedLevel === 'A0')) {
       pool = getA0AlphabetCards(targetLanguage, nativeLanguage, 12);
       actualLevel = 'Pre-A1';
     } else if (!pool || pool.length < 4) {
-      // Never score A0 alphabet or lower-rung fallback cards as a B1/B2/C1 win
       const fallbackLevel = PLACEMENT_LADDER[Math.max(1, rungIndex - 1)];
       pool = getUniqueCardsForSession(targetLanguage, nativeLanguage, fallbackLevel, [], 24, false);
       actualLevel = fallbackLevel;
@@ -193,7 +264,6 @@ export const PlacementTestModal: React.FC<Props> = ({
         actualLevel = 'Pre-A1';
       }
     }
-    // Prefer real sentences/phrases at A2+ rather than single cognates
     const fresh = pool.filter(c => !excludeIds.includes(c.id));
     const candidates = fresh.length > 0 ? fresh : pool;
     const preferred = rungIndex >= 2
@@ -202,11 +272,7 @@ export const PlacementTestModal: React.FC<Props> = ({
     const activeList = preferred.length > 0 ? preferred : candidates;
     const card = activeList[Math.floor(Math.random() * Math.min(activeList.length, 6))] || activeList[0];
 
-    // Mix 3 genuine skills:
-    // - Steps 3 & 6 (idx 2, 5): Audio-only Listening Comprehension (if voice is supported)
-    // - Steps 5 & 8 (idx 4, 7) at A2+: Active Cloze Typing (produce missing word)
-    // - Other steps: Reading Comprehension (Target phrase -> choose exact Native meaning)
-    let mode: PlacementQuestion['mode'] = 'reading_choice';
+    let mode: PlacementMode = 'reading_choice';
     let clozeSentence: string | undefined;
     let clozeAnswer: string | undefined;
 
@@ -222,15 +288,38 @@ export const PlacementTestModal: React.FC<Props> = ({
     }
 
     const options = pickCloseNativeDistractors(card, pool);
-    return { card, mode, options, clozeSentence, clozeAnswer, level: actualLevel };
+    return {
+      id: card.id,
+      card,
+      mode,
+      isDiagnostic: false,
+      promptText: card.targetText,
+      audioText: card.targetText,
+      options,
+      correctAnswer: card.translation,
+      optionsAreTargetLang: false,
+      clozeSentence,
+      clozeAnswer,
+      level: actualLevel,
+    };
+  };
+
+  const playQuestionAudio = (slow: boolean = false) => {
+    const text = question?.audioText || question?.promptText || '';
+    if (!text) return;
+    setIsPlayingAudio(true);
+    if (slow) sound.speakSlow(text, targetLanguage);
+    else sound.speakNative(text, targetLanguage);
+    window.setTimeout(() => setIsPlayingAudio(false), slow ? 2800 : 1900);
   };
 
   // Auto-play audio once when entering a listening_choice step
   useEffect(() => {
     if (phase === 'quiz' && question?.mode === 'listening_choice') {
-      sound.speakNative(question.card.targetText, targetLanguage);
+      playQuestionAudio(false);
     }
-  }, [phase, question?.card?.id, question?.mode, targetLanguage]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase, question?.id, question?.mode, targetLanguage]);
 
   const handleBeginTest = async () => {
     sound.playClick();
@@ -242,12 +331,12 @@ export const PlacementTestModal: React.FC<Props> = ({
       if (pending) await pending;
       if (sessionTokenRef.current !== myToken) return;
       const q = buildQuestionForRung(1, 0, []);
-      if (!q?.card) {
+      if (!q?.id) {
         setPhase('intro');
         return;
       }
       setQuestion(q);
-      setUsedIds([q.card.id]);
+      setUsedIds([q.id]);
       setStepIndex(0);
       setLadderIdx(1);
       setStreakAtRung(0);
@@ -255,6 +344,7 @@ export const PlacementTestModal: React.FC<Props> = ({
       setSelectedOpt(null);
       setTypedAnswer('');
       setClozeResult(null);
+      setPendingNextAttempts(null);
       setEvaluationReport(null);
       stepStartRef.current = Date.now();
       setPhase('quiz');
@@ -269,6 +359,33 @@ export const PlacementTestModal: React.FC<Props> = ({
     markPlacementCompleted(targetLanguage, 'Pre-A1');
     setFinalLevel('Pre-A1');
     onComplete('Pre-A1', true);
+  };
+
+  const proceedToNextStep = (overrideAttempts?: PlacementAttempt[]) => {
+    const activeAttempts = overrideAttempts || pendingNextAttempts || attempts;
+    clearAdvanceTimer();
+    if (activeAttempts.length >= TOTAL_STEPS) {
+      const report = evaluatePlacementSession(activeAttempts);
+      markPlacementCompleted(targetLanguage, report.recommendedLevel);
+      setFinalLevel(report.recommendedLevel);
+      setEvaluationReport(report);
+      setPendingNextAttempts(null);
+      setPhase('result');
+      sound.playSuccess();
+      return;
+    }
+    const nextLadder = selectNextAdaptiveRung(activeAttempts);
+    const nextStep = activeAttempts.length;
+    const nextQ = buildQuestionForRung(nextLadder, nextStep, usedIds);
+    setLadderIdx(nextLadder);
+    setStepIndex(nextStep);
+    setUsedIds(prev => [...prev, nextQ.id]);
+    setQuestion(nextQ);
+    setSelectedOpt(null);
+    setTypedAnswer('');
+    setClozeResult(null);
+    setPendingNextAttempts(null);
+    stepStartRef.current = Date.now();
   };
 
   const advanceAfterOutcome = (isCorrect: boolean, opts?: { wasSkipped?: boolean; wasTypoNearMiss?: boolean }) => {
@@ -289,37 +406,8 @@ export const PlacementTestModal: React.FC<Props> = ({
       },
     ];
     setAttempts(nextAttempts);
-
-    // 4PL Bayesian IRT adaptive next-rung selection
-    const nextLadder = selectNextAdaptiveRung(nextAttempts);
-    const nextRungStreak = isCorrect ? streakAtRung + 1 : 0;
-    const myToken = sessionTokenRef.current;
-
-    clearAdvanceTimer();
-    advanceTimerRef.current = window.setTimeout(() => {
-      advanceTimerRef.current = null;
-      if (sessionTokenRef.current !== myToken) return;
-      if (shouldStopPlacementEarly(nextAttempts)) {
-        const report = evaluatePlacementSession(nextAttempts);
-        markPlacementCompleted(targetLanguage, report.recommendedLevel);
-        setFinalLevel(report.recommendedLevel);
-        setEvaluationReport(report);
-        setPhase('result');
-        sound.playSuccess();
-      } else {
-        const nextStep = stepIndex + 1;
-        const nextQ = buildQuestionForRung(nextLadder, nextStep, usedIds);
-        setLadderIdx(nextLadder);
-        setStreakAtRung(nextRungStreak);
-        setStepIndex(nextStep);
-        setUsedIds(prev => [...prev, nextQ.card.id]);
-        setQuestion(nextQ);
-        setSelectedOpt(null);
-        setTypedAnswer('');
-        setClozeResult(null);
-        stepStartRef.current = Date.now();
-      }
-    }, 680);
+    setStreakAtRung(isCorrect ? streakAtRung + 1 : 0);
+    setPendingNextAttempts(nextAttempts);
   };
 
   const handleChoiceAnswer = (choice: string | null) => {
@@ -327,7 +415,7 @@ export const PlacementTestModal: React.FC<Props> = ({
     const wasSkipped = choice === null;
     const isCorrect =
       !wasSkipped &&
-      normalizeAnswer(choice) === normalizeAnswer(question.card.translation);
+      normalizeAnswer(choice) === normalizeAnswer(question.correctAnswer);
     setSelectedOpt(choice ?? '__SKIP__');
     advanceAfterOutcome(isCorrect, { wasSkipped });
   };
@@ -511,9 +599,13 @@ export const PlacementTestModal: React.FC<Props> = ({
                     <span className="px-2 py-0.5 rounded-full bg-[var(--bg)] border border-[var(--line)] text-[10px] font-extrabold text-[var(--mute)]">
                       {question.mode === 'listening_choice'
                         ? tx(isRTL, '🎧 شنیداری', '🎧 Listening')
-                        : question.mode === 'cloze_typing'
-                          ? tx(isRTL, '✍️ کامل‌کردن جمله', '✍️ Active Recall')
-                          : tx(isRTL, '📖 درک مطلب', '📖 Reading')}
+                        : question.mode === 'grammar'
+                          ? tx(isRTL, '📝 گرامر و ساختار', '📝 Grammar')
+                          : question.mode === 'vocab'
+                            ? tx(isRTL, '📚 واژگان در بافت', '📚 Vocabulary')
+                            : question.mode === 'cloze_typing'
+                              ? tx(isRTL, '✍️ کامل‌کردن جمله', '✍️ Active Recall')
+                              : tx(isRTL, '📖 درک مطلب', '📖 Reading')}
                     </span>
                     <span className="px-2 py-0.5 rounded-full bg-[var(--lapis-soft)] text-[var(--lapis-on-soft)] font-black">
                       {isRTL ? (RUNG_SHORT_FA[question.level] || question.level) : <bdi dir="ltr">{question.level === 'Pre-A1' ? 'A0' : question.level}</bdi>}
@@ -531,24 +623,36 @@ export const PlacementTestModal: React.FC<Props> = ({
               {/* Prompt Card */}
               {question.mode === 'listening_choice' ? (
                 <div className="p-4 rounded-2xl bg-[var(--bg)] border border-[var(--line)] text-center space-y-2.5">
-                  <div className="w-12 h-12 mx-auto rounded-full bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center">
+                  <div className={`w-12 h-12 mx-auto rounded-full flex items-center justify-center transition-all ${
+                    isPlayingAudio
+                      ? 'bg-[var(--turq)] text-white scale-105 animate-pulse shadow-md'
+                      : 'bg-[var(--lapis-soft)] text-[var(--lapis)]'
+                  }`}>
                     <Headphones size={22} />
                   </div>
-                  <div className="text-xs font-extrabold text-[var(--ink)]">
-                    {tx(isRTL, 'گوش بده و معنی درست جمله را انتخاب کن:', 'Listen carefully and choose the exact meaning:')}
+                  <div className="text-xs font-bold text-[var(--mute)]">
+                    {tx(isRTL, 'گوش بده و به سؤال زیر پاسخ بده:', 'Listen carefully and answer:')}
                   </div>
+                  {question.isDiagnostic && (
+                    <div
+                      className="text-sm sm:text-base font-black text-[var(--ink)] leading-snug"
+                      dir={isRtlLang(targetLanguage) ? 'rtl' : 'ltr'}
+                    >
+                      {question.promptText}
+                    </div>
+                  )}
                   <div className="flex items-center justify-center gap-2">
                     <button
                       type="button"
-                      onClick={() => sound.speakNative(question.card.targetText, targetLanguage)}
+                      onClick={() => playQuestionAudio(false)}
                       className="min-h-[38px] px-3.5 py-1.5 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] text-xs font-black flex items-center gap-1.5 cursor-pointer active:scale-95"
                     >
                       <Volume2 size={14} />
-                      <span>{tx(isRTL, 'پخش صدا', 'Play Audio')}</span>
+                      <span>{isPlayingAudio ? tx(isRTL, 'در حال پخش...', 'Playing...') : tx(isRTL, 'پخش صدا', 'Play Audio')}</span>
                     </button>
                     <button
                       type="button"
-                      onClick={() => sound.speakSlow(question.card.targetText, targetLanguage)}
+                      onClick={() => playQuestionAudio(true)}
                       className="min-h-[38px] px-3 py-1.5 rounded-xl bg-[var(--panel)] border border-[var(--turq)]/40 text-[var(--ink)] text-xs font-black flex items-center gap-1.5 cursor-pointer active:scale-95"
                     >
                       <Volume1 size={14} className="text-[var(--turq)]" />
@@ -568,38 +672,36 @@ export const PlacementTestModal: React.FC<Props> = ({
                   >
                     {question.clozeSentence}
                   </div>
-                  <div className="text-xs font-bold text-[var(--mute)]" dir={isRtlLang(nativeLanguage) ? 'rtl' : 'ltr'}>
-                    {question.card.translation}
-                  </div>
+                  {question.card?.translation && (
+                    <div className="text-xs font-bold text-[var(--mute)]" dir={isRtlLang(nativeLanguage) ? 'rtl' : 'ltr'}>
+                      {question.card.translation}
+                    </div>
+                  )}
                 </div>
               ) : (
-                <div className="p-4 rounded-2xl bg-[var(--bg)] border border-[var(--line)] text-center space-y-2">
+                <div className="p-4 rounded-2xl bg-[var(--bg)] border border-[var(--line)] text-center space-y-2.5">
+                  {question.passage && (
+                    <div
+                      className="p-3 rounded-xl bg-[var(--panel)] border border-[var(--line)] text-sm font-bold text-[var(--ink)] leading-relaxed text-start"
+                      dir={isRtlLang(targetLanguage) ? 'rtl' : 'ltr'}
+                    >
+                      {question.passage}
+                    </div>
+                  )}
                   <div className="text-[11px] font-bold text-[var(--mute)]">
-                    {tx(isRTL, 'معنی دقیق این عبارت کدام است؟', 'What is the exact meaning of this phrase?')}
+                    {question.mode === 'grammar'
+                      ? tx(isRTL, 'گزینهٔ صحیح دستوری را انتخاب کن:', 'Choose the grammatically correct option:')
+                      : question.mode === 'vocab'
+                        ? tx(isRTL, 'کدام واژه جمله را درست کامل می‌کند؟', 'Choose the best word to complete the sentence:')
+                        : question.passage
+                          ? tx(isRTL, 'بر اساس متن بالا، پاسخ درست کدام است؟', 'Based on the passage, choose the best answer:')
+                          : tx(isRTL, 'معنی دقیق این عبارت کدام است؟', 'What is the exact meaning of this phrase?')}
                   </div>
                   <div
-                    className="text-lg sm:text-xl font-black text-[var(--ink)] leading-snug"
+                    className="text-base sm:text-lg font-black text-[var(--ink)] leading-snug"
                     dir={isRtlLang(targetLanguage) ? 'rtl' : 'ltr'}
                   >
-                    {question.card.targetText}
-                  </div>
-                  <div className="flex items-center justify-center gap-2 pt-0.5">
-                    <button
-                      type="button"
-                      onClick={() => sound.speakNative(question.card.targetText, targetLanguage)}
-                      className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[var(--panel)] border border-[var(--line)] text-[11px] font-bold text-[var(--lapis-on-soft)] cursor-pointer active:scale-95"
-                    >
-                      <Volume2 size={13} />
-                      <span>{tx(isRTL, 'پخش صدا', 'Play')}</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => sound.speakSlow(question.card.targetText, targetLanguage)}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--panel)] border border-[var(--line)] text-[11px] font-bold text-[var(--turq)] cursor-pointer active:scale-95"
-                    >
-                      <Volume1 size={13} />
-                      <span>{tx(isRTL, 'شمرده', 'Slow')}</span>
-                    </button>
+                    {question.promptText}
                   </div>
                 </div>
               )}
@@ -636,40 +738,64 @@ export const PlacementTestModal: React.FC<Props> = ({
                       </span>
                     </div>
                   )}
-                  <button
-                    type="button"
-                    disabled={clozeResult !== null || !typedAnswer.trim()}
-                    onClick={() => handleClozeSubmit(false)}
-                    className="w-full min-h-[44px] rounded-xl bg-[var(--lapis)] disabled:opacity-50 text-[var(--on-lapis)] text-sm font-black cursor-pointer"
-                  >
-                    {tx(isRTL, 'بررسی پاسخ', 'Check Answer')}
-                  </button>
-                  <button
-                    type="button"
-                    disabled={clozeResult !== null}
-                    onClick={() => handleClozeSubmit(true)}
-                    className="w-full py-2 text-xs font-bold text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center gap-1 cursor-pointer"
-                  >
-                    <HelpCircle size={13} />
-                    <span>{tx(isRTL, 'نمی‌دانم (رد کردن)', "I don't know (Skip)")}</span>
-                  </button>
+                  {pendingNextAttempts !== null ? (
+                    <button
+                      type="button"
+                      data-testid="placement-next-btn"
+                      onClick={() => {
+                        sound.playClick();
+                        proceedToNextStep();
+                      }}
+                      className="w-full min-h-[46px] px-4 py-2.5 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] text-sm font-black flex items-center justify-center gap-2 shadow-md cursor-pointer"
+                    >
+                      <span>
+                        {pendingNextAttempts.length >= TOTAL_STEPS
+                          ? tx(isRTL, 'مشاهده نتیجهٔ نهایی', 'See Final Result')
+                          : tx(isRTL, 'سؤال بعدی', 'Next Question')}
+                      </span>
+                      {isRTL ? <ArrowLeft size={16} /> : <ArrowRight size={16} />}
+                    </button>
+                  ) : (
+                    <>
+                      <button
+                        type="button"
+                        disabled={clozeResult !== null || !typedAnswer.trim()}
+                        onClick={() => handleClozeSubmit(false)}
+                        className="w-full min-h-[44px] rounded-xl bg-[var(--lapis)] disabled:opacity-50 text-[var(--on-lapis)] text-sm font-black cursor-pointer"
+                      >
+                        {tx(isRTL, 'بررسی پاسخ', 'Check Answer')}
+                      </button>
+                      <button
+                        type="button"
+                        disabled={clozeResult !== null}
+                        onClick={() => handleClozeSubmit(true)}
+                        className="w-full py-2 text-xs font-bold text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center gap-1 cursor-pointer"
+                      >
+                        <HelpCircle size={13} />
+                        <span>{tx(isRTL, 'نمی‌دانم (رد کردن)', "I don't know (Skip)")}</span>
+                      </button>
+                    </>
+                  )}
                 </div>
               ) : (
                 <>
                   <div className="grid grid-cols-1 gap-2">
                     {question.options.map((opt, idx) => {
-                      const isRight = normalizeAnswer(opt) === normalizeAnswer(question.card.translation);
+                      const isRight = normalizeAnswer(opt) === normalizeAnswer(question.correctAnswer);
                       const isPicked = selectedOpt === opt;
                       const showRight = selectedOpt !== null && isRight;
                       const showWrong = isPicked && !isRight;
+                      const optDir = question.optionsAreTargetLang
+                        ? (isRtlLang(targetLanguage) ? 'rtl' : 'ltr')
+                        : (isRtlLang(nativeLanguage) ? 'rtl' : 'ltr');
                       return (
                         <button
                           key={`pl-opt-${idx}`}
                           type="button"
                           disabled={selectedOpt !== null}
                           onClick={() => handleChoiceAnswer(opt)}
-                          dir={isRtlLang(nativeLanguage) ? 'rtl' : 'ltr'}
-                          className={`min-h-[46px] px-3.5 py-2.5 rounded-xl border-2 text-xs sm:text-sm font-extrabold flex items-center justify-between gap-2 text-start transition-all cursor-pointer active:scale-98 ${
+                          dir={optDir}
+                          className={`min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 text-sm font-extrabold flex items-center justify-between gap-2 text-start transition-all cursor-pointer active:scale-98 ${
                             showRight
                               ? 'bg-emerald-500 border-emerald-500 text-white'
                               : showWrong
@@ -685,15 +811,41 @@ export const PlacementTestModal: React.FC<Props> = ({
                     })}
                   </div>
 
-                  <button
-                    type="button"
-                    disabled={selectedOpt !== null}
-                    onClick={() => handleChoiceAnswer(null)}
-                    className="w-full py-2 text-xs font-bold text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center gap-1 cursor-pointer"
-                  >
-                    <HelpCircle size={13} />
-                    <span>{tx(isRTL, 'نمی‌دانم (رد کردن)', "I don't know (Skip)")}</span>
-                  </button>
+                  {pendingNextAttempts !== null ? (
+                    <div className="space-y-2 pt-1 animate-fade-in">
+                      {(question.explainFa || question.explainEn) && (
+                        <div className="p-3 rounded-xl bg-[var(--bg)] border border-[var(--line)] text-xs font-bold text-[var(--ink)] leading-relaxed text-start">
+                          💡 {isRTL ? (question.explainFa || question.explainEn) : (question.explainEn || question.explainFa)}
+                        </div>
+                      )}
+                      <button
+                        type="button"
+                        data-testid="placement-next-btn"
+                        onClick={() => {
+                          sound.playClick();
+                          proceedToNextStep();
+                        }}
+                        className="w-full min-h-[46px] px-4 py-2.5 rounded-xl bg-[var(--lapis)] hover:brightness-105 text-[var(--on-lapis)] text-sm font-black flex items-center justify-center gap-2 shadow-md cursor-pointer active:scale-98"
+                      >
+                        <span>
+                          {pendingNextAttempts.length >= TOTAL_STEPS
+                            ? tx(isRTL, 'مشاهده نتیجهٔ نهایی', 'See Final Result')
+                            : tx(isRTL, 'سؤال بعدی', 'Next Question')}
+                        </span>
+                        {isRTL ? <ArrowLeft size={16} /> : <ArrowRight size={16} />}
+                      </button>
+                    </div>
+                  ) : (
+                    <button
+                      type="button"
+                      disabled={selectedOpt !== null}
+                      onClick={() => handleChoiceAnswer(null)}
+                      className="w-full py-2.5 text-xs sm:text-sm font-bold text-[var(--mute)] hover:text-[var(--ink)] flex items-center justify-center gap-1.5 cursor-pointer"
+                    >
+                      <HelpCircle size={14} />
+                      <span>{tx(isRTL, 'نمی‌دانم (رد کردن)', "I don't know (Skip)")}</span>
+                    </button>
+                  )}
                 </>
               )}
             </div>
