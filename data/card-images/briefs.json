@@ -44718,5 +44718,158 @@
    "ja": "口は堅いよ。",
    "ko": "입 꾹 다물게."
   }
+ },
+ "c_the_hotel_has_a_gym": {
+  "kind": "place",
+  "cat": "CAT_TRAVEL",
+  "idea": "two older hotel guests with their suitcase peek through a glass door into a bright little hotel gym with a treadmill and dumbbells",
+  "moment": "In a hotel corridor: Yusuf and Rosa, still holding their room key card and wheeling a suitcase, stop at a glass door and peek in; behind the glass a bright small gym with a treadmill, an exercise bike and a rack of dumbbells; Yusuf flexes one arm jokingly, Rosa laughs",
+  "show": [
+   "hotel corridor with a suitcase and key card",
+   "glass door into a small bright gym",
+   "treadmill, exercise bike and rack of dumbbells",
+   "Yusuf flexing his arm jokingly, Rosa laughing"
+  ],
+  "hook": "the gym machines seen through the hotel glass door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
+ },
+ "c_could_we_have_a_late_checkout": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at a hotel reception a sleepy guest with a packed suitcase asks to keep the room longer, and the receptionist points toward the sun high in the sky",
+  "moment": "At a hotel reception desk in the morning: Leila in a dressing gown over her clothes, hair messy, leans on the counter with a half-packed suitcase and puts her palms together in a polite pleading gesture; the receptionist in a blue uniform smiles and points out of the big window at the sun high up in the sky, then holds up a room key card",
+  "show": [
+   "hotel reception desk",
+   "Leila in a dressing gown with messy hair and a half-packed suitcase, palms together pleading",
+   "receptionist smiling, pointing at the sun high in the window",
+   "room key card held up"
+  ],
+  "hook": "the pleading palms and the suitcase only half packed",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ],
+  "reply": "We can do noon, but not later.",
+  "reply_show": "the receptionist points to the sun high in the sky and hands back the key card",
+  "reply_tr": {
+   "nl": "Tot twaalf uur kan, maar niet later.",
+   "de": "Bis zwölf Uhr geht, aber nicht später.",
+   "fr": "Jusqu'à midi, c'est possible, mais pas plus tard.",
+   "es": "Hasta el mediodía sí, pero no más tarde.",
+   "it": "Fino a mezzogiorno sì, ma non oltre.",
+   "pt": "Até ao meio-dia é possível, mas não mais tarde.",
+   "tr": "Öğlene kadar olur, daha geç olmaz.",
+   "pl": "Do południa można, ale nie później.",
+   "uk": "До полудня можна, але не пізніше.",
+   "ar": "حتى الظهر ممكن، لكن ليس أكثر.",
+   "fa": "تا ظهر می‌شود، ولی دیرتر نه.",
+   "hi": "दोपहर तक हो सकता है, उसके बाद नहीं।",
+   "zh": "可以到中午，但不能再晚了。",
+   "ja": "お昼までなら大丈夫ですが、それ以上は無理です。",
+   "ko": "정오까지는 되지만 그 이후는 안 돼요."
+  }
+ },
+ "c_the_outage_took_half_the_city_offline": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at night from a balcony, a young man sees one half of the city skyline glowing with lit windows and the other half completely dark",
+  "moment": "At night on a city balcony: Adam holds a mug and stares out at the skyline, which is split down the middle: on the left, buildings with warm yellow lit windows and street lamps; on the right, the same kind of buildings totally dark with no lights at all, only the moon above; his phone in his other hand shows a crossed-out wifi symbol",
+  "show": [
+   "Adam on a balcony at night with a mug",
+   "left half of the skyline with lit yellow windows and street lamps",
+   "right half of the skyline completely dark",
+   "phone with a crossed-out wifi symbol"
+  ],
+  "hook": "the skyline split into a lit half and a dark half",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_id_skip_dessert_im_already_flagging": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at the end of a long dinner a tired woman yawns and waves away the dessert trolley the waiter rolls up",
+  "moment": "In a restaurant late in the evening, empty plates on the table: a waiter rolls up a dessert trolley with a chocolate cake, a fruit tart and ice cream; Rosa, slumped in her chair with heavy eyelids, yawns behind one hand and with the other gently waves the trolley away; Yusuf beside her looks longingly at the cake",
+  "show": [
+   "restaurant table with empty plates",
+   "waiter with a dessert trolley: chocolate cake, fruit tart, ice cream",
+   "Rosa slumped and yawning, waving the trolley away",
+   "Yusuf looking longingly at the cake"
+  ],
+  "hook": "the yawn in front of the dessert trolley",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ]
+ },
+ "c_ill_throw_in_delivery_if_that_helps_close_it": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a furniture shop a couple hesitates over a big sofa, and the salesman sweetens the deal by pointing to a delivery van outside",
+  "moment": "In a furniture shop: Sam and Leila stand beside a big turquoise sofa, Sam scratching his head looking at its size and then at their small car through the shop window; Omid, the salesman, smiles broadly, holds out his hand for a handshake and points with the other hand to a delivery van parked outside with a sofa symbol on its side",
+  "show": [
+   "big turquoise sofa in a furniture shop",
+   "Sam scratching his head, glancing at their small car outside",
+   "Leila beside him",
+   "Omid holding out his hand for a handshake, pointing to a delivery van outside with a sofa symbol"
+  ],
+  "hook": "the tiny car versus the delivery van the salesman points to",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "omid"
+  ]
  }
 }
