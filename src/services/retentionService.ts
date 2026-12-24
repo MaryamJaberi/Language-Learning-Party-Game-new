@@ -161,12 +161,20 @@ function dayDiff(fromIso: string, toIso: string): number {
   return Math.round((b - a) / (24 * 60 * 60 * 1000));
 }
 
+/** The streak that is still alive today: 0 once the last play is too old (one freeze covers one missed day). */
+export function getActiveStreak(profile: RetentionProfile, now: Date = new Date()): number {
+  if (!profile.lastPlayedDate) return 0;
+  const gap = dayDiff(profile.lastPlayedDate, getTodayIsoDate(now));
+  if (gap <= 1 || (gap === 2 && profile.streakFreezes > 0)) return profile.dailyStreak;
+  return 0;
+}
+
 function createDailyQuests(today: string): DailyQuestState {
   return {
     date: today,
     chestClaimed: false,
     quests: [
-      { id: 'play_blitz', titleFa: '۱ راند فوری یا دوئل بازی کن', titleEn: 'Play 1 quick round or blitz', target: 1, progress: 0 },
+      { id: 'play_blitz', titleFa: '۱ راند فوری یا دوئل بازی کن', titleEn: 'Play 1 quick round or duel', target: 1, progress: 0 },
       { id: 'review_words', titleFa: '۵ واژه یا جمله تمرین کن', titleEn: 'Practice 5 words or phrases', target: 5, progress: 0 },
       { id: 'accuracy_streak', titleFa: 'دقت ۷۰٪+ در یک دست بگیر', titleEn: 'Score 70%+ accuracy in a round', target: 1, progress: 0 },
     ],
@@ -540,10 +548,11 @@ export function getLifecyclePrompt(profile: RetentionProfile, isRTL: boolean, no
       : 'Start your first language round in under 15 seconds!';
   }
 
-  if (profile.dailyStreak > 0 && profile.lastPlayedDate && profile.lastPlayedDate !== today) {
+  const activeStreak = getActiveStreak(profile, now);
+  if (activeStreak > 0 && profile.lastPlayedDate !== today) {
     return isRTL
-      ? `استریک ${profile.dailyStreak} روزه‌ات را امروز حفظ کن — فقط یک راند کوتاه!`
-      : `Keep your ${profile.dailyStreak}-day streak alive with one quick round!`;
+      ? `استریک ${activeStreak} روزه‌ات را امروز حفظ کن — فقط یک راند کوتاه!`
+      : `Keep your ${activeStreak}-day streak alive with one quick round!`;
   }
 
   if (profile.hardWordIds.length > 0) {
@@ -692,11 +701,11 @@ export function syncAndroidNotifications(
     const payload = {
       hours: pref.hours.slice(0, pref.wordsPerDay),
       streakRescueHour: pref.streakRescueHour,
-      streak: profile.dailyStreak,
+      streak: getActiveStreak(profile),
       rescueTitle: isRTL ? '🔥 استریکت در خطره!' : '🔥 Keep your streak alive!',
       rescueBody: isRTL
-        ? `فقط یک راند ۶۰ ثانیه‌ای بزن تا استریک ${Math.max(1, profile.dailyStreak)} روزه‌ات نسوزه!`
-        : `Play one 60-second blitz round to protect your ${Math.max(1, profile.dailyStreak)}-day streak!`,
+        ? `فقط یک راند کوتاه بزن تا استریک ${Math.max(1, getActiveStreak(profile))} روزه‌ات نسوزه!`
+        : `Play one quick round to protect your ${Math.max(1, getActiveStreak(profile))}-day streak!`,
       words: words.slice(0, 12),
     };
     return Boolean(bridge.scheduleDailyReminders?.(JSON.stringify(payload)));

@@ -1341,6 +1341,9 @@ export const UserProfileModal: React.FC<Props> = ({
                       <p className="text-xs font-bold text-rose-700">
                         {tx(isRTL, 'آیا کاملاً مطمئن هستید؟ این عمل غیرقابل بازگشت است و تمام رکوردهای ابری شما پاک خواهند شد.', 'Are you sure? This action is permanent and cannot be undone.')}
                       </p>
+                      <p className="text-xs text-rose-600/90 dark:text-rose-400/80 leading-relaxed">
+                        {tx(isRTL, 'اگر با همین حساب «دور» (تیک‌تاک) یا «میز خدا» (مافیا) هم بازی می‌کنید، اول داده‌هایتان را آنجا حذف کنید؛ حساب ورود این بازی‌ها یکی است.', 'If you also play Dour (Tik-Tak) or Miz Khoda (Mafia) with this account, delete your data there first: these games share one sign-in.')}
+                      </p>
                       <div className="flex gap-2">
                         <button
                           type="button"

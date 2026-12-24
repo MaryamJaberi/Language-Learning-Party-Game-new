@@ -264,7 +264,11 @@ export function buildMistakeReviewSession(): { cards: LanguageCard[]; targetLang
   const primaryLang = mistakes[0].card.targetLanguage || 'en';
   const nativeLang = mistakes[0].card.nativeLanguage || 'en';
 
-  for (const m of mistakes.slice(0, 10)) {
+  // One session has one language pair: mixing them would speak and check answers in the wrong language
+  const sameLanguage = mistakes.filter(m =>
+    (m.card.targetLanguage || 'en') === primaryLang && (m.card.nativeLanguage || 'en') === nativeLang);
+
+  for (const m of sameLanguage.slice(0, 10)) {
     sessionCards.push(m.card);
     const similar = generateSimilarQuestions(m.card, 2);
     sessionCards.push(...similar);

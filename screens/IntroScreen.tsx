@@ -24,6 +24,7 @@ import { SoundHeaderButton } from '../components/SoundHeaderButton';
 import ArcadeBackground from '../components/ArcadeBackground';
 import {
   claimDailyChest,
+  getActiveStreak,
   getLeagueMeta,
   getLifecyclePrompt,
   getRetentionProfile,
@@ -666,7 +667,7 @@ const IntroScreen: React.FC<Props> = ({
                   >
                     <CuteStreakStarIcon size={22} />
                     <div className="text-start leading-tight">
-                      <div className="text-xs font-black text-[var(--ink)]">{retProfile.dailyStreak}</div>
+                      <div className="text-xs font-black text-[var(--ink)]">{getActiveStreak(retProfile)}</div>
                       <div className="text-[9.5px] font-bold text-[var(--mute)]">{tx(isRTL, 'روز', 'days')}</div>
                     </div>
                   </div>

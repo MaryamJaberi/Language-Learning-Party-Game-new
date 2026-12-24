@@ -31,6 +31,7 @@ import { sound } from '../soundManager';
 import { FlagIcon } from '../components/FlagIcon';
 import { generateChallengingReflexOptions } from '../utils/testQuestionEngine';
 import { recordMistake } from '../mistakeReviewService';
+import { recordCompletedRound } from '../src/services/retentionService';
 import { isRtlLang, toPersianDigits } from '../ui';
 import ExitConfirmModal from '../components/ExitConfirmModal';
 import { tx, txt, uiDigits } from '../i18n/runtime';
@@ -110,6 +111,11 @@ export const OnlineDuelScreen: React.FC<Props> = ({
 
     return () => unsub();
   }, [room.roomId, room.cardIndex, room.roundWinner, room.matchWinner, room.sabotageTarget, myRole, onExit]);
+
+  // A finished duel counts for the daily quest and streak
+  useEffect(() => {
+    if (room.matchWinner) recordCompletedRound({ score: 0, mode: 'duel' });
+  }, [room.matchWinner]);
 
   const myPlayer = myRole === 'p1' ? room.player1 : room.player2;
   const oppPlayer = myRole === 'p1' ? room.player2 : room.player1;

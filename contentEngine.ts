@@ -602,7 +602,11 @@ export function getUniqueCardsForSession(
       history,
       recentlyServed
     );
-    const remaining = shuffled.slice(0, Math.max(0, requestedCount - alphaCards.length));
+    // An alphabet card can teach the same word as a normal card (e.g. «Brot»): show it once
+    const alphaTexts = new Set(alphaCards.map(textKey));
+    const remaining = shuffled
+      .filter(c => !alphaTexts.has(textKey(c)))
+      .slice(0, Math.max(0, requestedCount - alphaCards.length));
     const combined = [...alphaCards, ...remaining];
     recordRecentlyServedIds(combined.map((c) => c.id));
     return tagPedagogicalRatio(combined, cefrLevel);

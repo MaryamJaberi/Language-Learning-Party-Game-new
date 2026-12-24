@@ -28,6 +28,7 @@ import { FlagIcon } from '../components/FlagIcon';
 import { PixelAvatar } from '../components/PixelAvatars';
 import { generateChallengingReflexOptions } from '../utils/testQuestionEngine';
 import { recordMistake } from '../mistakeReviewService';
+import { recordCompletedRound } from '../src/services/retentionService';
 import { tUI, toPersianDigits, isRtlLang } from '../ui';
 import ExitConfirmModal from '../components/ExitConfirmModal';
 import { scoreCard, CEFR_B, CEFR, CardIndicator } from '../src/engine/adaptive/dor-adaptive-engine';
@@ -215,6 +216,11 @@ export const DuelScreen: React.FC<Props> = ({
       if (roundTimerRef.current) clearTimeout(roundTimerRef.current);
     };
   }, []);
+
+  // A finished duel counts for the daily quest and streak (no words are credited: two people play)
+  useEffect(() => {
+    if (matchWinner) recordCompletedRound({ score: 0, mode: 'duel' });
+  }, [matchWinner]);
 
   // Rematch
   const handleRematch = () => {

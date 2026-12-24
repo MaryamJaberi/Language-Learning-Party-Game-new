@@ -247,7 +247,7 @@
       <h3>C. Gameplay, Learning Progress &amp; Optional Location / Meetups / Notifications</h3>
       <ul>
         <li><strong>Gameplay &amp; Progress:</strong> Game history, scores, weak cards, mistakes, settings, personal records and the history of cards you have seen are saved on your device (LocalStorage) and, if you are signed in, backed up to Google Cloud Firestore. Leitner box progress stays on your device.</li>
-        <li><strong>Public information:</strong> The name and score you submit to the leaderboard, the names in online rooms, and the names, venue and map pin of meetups can be read by anyone. If your account has no display name, meetups show the part of your email address before the "@", so set a display name first. Online rooms use a random anonymous Firebase ID that is not linked to your account.</li>
+        <li><strong>Public information:</strong> The name and score you submit to the leaderboard, the names in online rooms, and the names, venue and map pin of meetups can be read by anyone. If your account has no display name, meetups show "Player" instead; your email address is never shown. Meetups created or joined before this change may still show the part of your email address before the "@": leave and rejoin, or delete the meetup, to replace it. Online rooms use a random anonymous Firebase ID that is not linked to your account.</li>
         <li><strong>Optional Location &amp; Language Meetups:</strong> If you use the Language Meetups map feature, you may optionally grant browser geolocation permission to center the map near you, or browse/create public meetup venues using Google Maps &amp; Places APIs. When you create or join a meetup, your display name and the venue details, including the coordinates of the map pin, are stored in Firestore and are public. The pin starts at the city center, never at your own position; you can move it to the public venue.</li>
         <li><strong>Optional Notifications:</strong> If you enable reminders, the app asks for notification permission and shows local reminders on your device (Leitner review, daily word and streak).</li>
       </ul>
@@ -307,7 +307,7 @@
         2. Tap your <strong>Profile Icon</strong> in the top header.<br />
         3. Open the <strong>Privacy</strong> tab.<br />
         4. Tap the red button: <strong>"Delete Account & All Data"</strong> and confirm.<br />
-        <em>This deletes your sign-in account, profile, match history, weak cards, mistakes, seen-card history, leaderboard entries, meetups you created, online rooms you hosted, and your learning data on this device. You also leave the meetups you had joined. If something cannot be removed, the app tells you. Not removed by this button: meetup reports you sent, and the name you typed in rooms hosted by others. To have these deleted, use Method 2.</em>
+        <em>This deletes your sign-in account, profile, match history, weak cards, mistakes, seen-card history, leaderboard entries, meetups you created, online rooms you hosted, and your learning data on this device. You also leave the meetups you had joined. If something cannot be removed, the app tells you. Not removed by this button: meetup reports you sent, and the name you typed in rooms hosted by others. To have these deleted, use Method 2. The same sign-in account is shared with our other games, Dour (Tik-Tak) and Miz Khoda (Mafia). Deleting it does not delete data saved in those games, so delete that first from inside each game, or ask us by email.</em>
       </div>
 
       <div class="highlight-box">
@@ -385,7 +385,7 @@
       <h3>ج) داده‌های مسابقه، مکان اختیاری دورهمی‌ها و اعلان‌ها</h3>
       <ul>
         <li><strong>داده‌های بازی و یادگیری:</strong> تاریخچهٔ بازی‌ها، امتیازها، کارت‌های ضعیف، اشتباه‌ها، تنظیمات، رکوردهای شخصی و تاریخچهٔ کارت‌های دیده‌شده در حافظهٔ گوشی (LocalStorage) و در صورت ورود به حساب، در گوگل فایربیس ذخیره می‌شوند. پیشرفت جعبهٔ لایتنر فقط روی دستگاه شما می‌ماند.</li>
-        <li><strong>اطلاعات عمومی:</strong> نام و امتیازی که در جدول امتیازها ثبت می‌کنید، نام‌های اتاق آنلاین، و نام‌ها، محل و پینِ نقشهٔ دورهمی‌ها برای همه قابل دیدن است. اگر حسابتان نام نمایشی نداشته باشد، در دورهمی بخش پیش از @ ایمیل شما نمایش داده می‌شود؛ پس اول نام نمایشی بگذارید. اتاق‌های آنلاین از یک شناسهٔ ناشناس و تصادفی فایربیس استفاده می‌کنند که به حساب شما وصل نیست.</li>
+        <li><strong>اطلاعات عمومی:</strong> نام و امتیازی که در جدول امتیازها ثبت می‌کنید، نام‌های اتاق آنلاین، و نام‌ها، محل و پینِ نقشهٔ دورهمی‌ها برای همه قابل دیدن است. اگر حسابتان نام نمایشی نداشته باشد، در دورهمی به‌جای آن «Player» نمایش داده می‌شود و ایمیل شما هرگز نشان داده نمی‌شود. در دورهمی‌هایی که پیش از این تغییر ساخته یا به آن‌ها پیوسته‌اید شاید هنوز بخش پیش از @ ایمیلتان دیده شود؛ برای عوض کردنش از دورهمی خارج و دوباره عضو شوید یا دورهمی را حذف کنید. اتاق‌های آنلاین از یک شناسهٔ ناشناس و تصادفی فایربیس استفاده می‌کنند که به حساب شما وصل نیست.</li>
         <li><strong>موقعیت مکانی و نقشه دورهمی‌ها (اختیاری):</strong> در بخش دورهمی‌های زبان‌آموزی، می‌توانید به صورت اختیاری اجازه دسترسی به مکان تقریبی را برای نمایش نقشه اطراف خود بدهید یا با کمک سرویس Google Maps/Places دورهمی‌های عمومی را ببینید یا ثبت کنید. هنگام ثبت یا عضویت در یک دورهمی، نام نمایشی و مشخصات محل، از جمله مختصات پین نقشه، در فایربیس ذخیره می‌شود و عمومی است. پین از مرکز شهر شروع می‌شود، نه از جای خود شما، و می‌توانید آن را روی مکان عمومی بگذارید.</li>
         <li><strong>اعلان‌های یادآوری (اختیاری):</strong> اگر یادآورها را روشن کنید، اپ مجوز اعلان می‌خواهد و یادآوری محلی روی دستگاه نشان می‌دهد (مرور لایتنر، واژهٔ روز و زنجیرهٔ روزانه).</li>
       </ul>
@@ -425,7 +425,7 @@
         ۲. از هدر بالای صفحه آیکون <strong>پروفایل</strong> را لمس کنید.<br />
         ۳. تب <strong>حریم خصوصی</strong> را انتخاب کنید.<br />
         ۴. دکمه قرمز رنگ <strong>«درخواست حذف دائمی حساب»</strong> را لمس کرده و تایید کنید.<br />
-        <em>این کار حساب ورود، پروفایل، تاریخچهٔ مسابقه‌ها، کارت‌های ضعیف، اشتباه‌ها، تاریخچهٔ کارت‌های دیده‌شده، ثبت‌های جدول امتیاز، دورهمی‌هایی که ساخته‌اید، اتاق‌هایی که میزبانشان بوده‌اید و داده‌های یادگیری روی همین دستگاه را پاک می‌کند و شما را از دورهمی‌هایی که عضوشان بوده‌اید بیرون می‌آورد. اگر چیزی پاک نشود، برنامه به شما می‌گوید. گزارش‌هایی که دربارهٔ دورهمی‌ها فرستاده‌اید و نامی که در اتاق دیگران نوشته‌اید با این دکمه پاک نمی‌شوند؛ برای حذف آن‌ها از روش دوم استفاده کنید.</em>
+        <em>این کار حساب ورود، پروفایل، تاریخچهٔ مسابقه‌ها، کارت‌های ضعیف، اشتباه‌ها، تاریخچهٔ کارت‌های دیده‌شده، ثبت‌های جدول امتیاز، دورهمی‌هایی که ساخته‌اید، اتاق‌هایی که میزبانشان بوده‌اید و داده‌های یادگیری روی همین دستگاه را پاک می‌کند و شما را از دورهمی‌هایی که عضوشان بوده‌اید بیرون می‌آورد. اگر چیزی پاک نشود، برنامه به شما می‌گوید. گزارش‌هایی که دربارهٔ دورهمی‌ها فرستاده‌اید و نامی که در اتاق دیگران نوشته‌اید با این دکمه پاک نمی‌شوند؛ برای حذف آن‌ها از روش دوم استفاده کنید. همین حساب ورود در بازی‌های دیگر ما، «دور» (تیک‌تاک) و «میز خدا» (مافیا)، هم به کار می‌رود. حذف آن داده‌های ذخیره‌شده در آن بازی‌ها را پاک نمی‌کند؛ پس اول آن‌ها را از داخل خود هر بازی حذف کنید یا با ایمیل از ما بخواهید.</em>
       </div>
 
       <div class="highlight-box">
