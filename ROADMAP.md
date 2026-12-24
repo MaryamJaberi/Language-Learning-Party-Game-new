@@ -65,10 +65,11 @@ gantt
 - 38 languages listed, 17 practice-ready (checked by tests/languageCoverage.test.ts)
 - 8,918 card entries across CEFR levels A0–C2 incl. in-between levels; fa, nl and en decks each cover all 8,918
 - Training-wheel frameworks for nl, de, en, fa (gender colours, fading, "why?")
-- Party, single, duel and online-room modes; Leitner and mistake review; adaptive difficulty engine
-- 245 Canva card images shipped (of 2,737 planned)
+- Party, single, duel and online-room modes; Leitner and mistake review; adaptive difficulty engine; placement test, daily quests and picture dictionary
+- 1,262 concepts have a Canva card image (of 2,738 planned; 2026-12-24)
 - PWA offline build and signed Android shell built by GitHub Actions; beta on Google Play
-- Tests: 207 passed / 25 failed on the last recorded run
+- One live address since PR #99 (merged 2026-12-08); the old -new address redirects
+- Tests: 584 passed / 3 failed / 10 skipped (2026-12-24; was 207 / 25 on 2026-11-18)
 
 ### Next (unblocked)
 
@@ -79,7 +80,6 @@ gantt
 ### Blockers / waiting on Maryam
 
 - Play Console upload-key reset request (owner)
-- Decision on how GitHub Pages will serve /Language-Learning-Party-Game/ (this repo publishes to the -new path)
 - Native speakers to review fa, nl and en evening-deck translations
 - Persian-speaking learners for playtest sessions
 - `M4.1` [Finish the Play Console upload-key reset](https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/issues/85)

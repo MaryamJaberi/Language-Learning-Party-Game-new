@@ -18,13 +18,13 @@ opens the canonical address, so no new Android release is needed.
 `repository_dispatch` event (`event_type: sync-project`) to
 `MaryamJaberi/MaryamJaberi.github.io` on every push to `main`.
 
-To activate it once for this repo (and any other project repo):
+If the secret is missing, the job only prints a notice and the site is still updated by its scheduled sync. To activate it for this repo (and any other project repo):
 
 1. Create a Fine-Grained Personal Access Token in GitHub with **Contents: Read & write**
    (or classic `repo` scope) on `MaryamJaberi/MaryamJaberi.github.io`.
 2. Add it as an Actions secret named `SITE_SYNC_TOKEN` in this repo
    (**Settings → Secrets and variables → Actions → New repository secret**).
-3. Add `.github/workflows/auto-sync.yml` in `MaryamJaberi/MaryamJaberi.github.io`:
+3. Done: `.github/workflows/auto-sync.yml` already exists in `MaryamJaberi/MaryamJaberi.github.io`. For another site repo it looks like this:
 
 ```yaml
 name: Auto-sync projects
