@@ -43813,5 +43813,106 @@
    "ja": "ありがとう、ここではまだ誰も知らないの。",
    "ko": "고마워, 여기 아직 아는 사람이 없어."
   }
+ },
+ "c_could_you_pick_up_more_batteries_when_you_pass_the_supermark": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "a boy holds up a toy car that has stopped with an open empty battery slot, and his mother at the door, leaving with a shopping bag, nods",
+  "moment": "In a hallway by the front door: Timo holds up a remote-control toy car with its battery cover open and the battery slot empty, two dead batteries in his other palm; Leila stands at the open door with her coat on and an empty shopping bag on her arm, turning back and nodding with a smile",
+  "show": [
+   "hallway by the open front door",
+   "Timo holding a toy car with an open, empty battery slot",
+   "two dead batteries in Timo's palm",
+   "Leila in a coat with an empty shopping bag, nodding"
+  ],
+  "hook": "the empty battery slot in the toy car",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "timo",
+   "leila"
+  ],
+  "reply": "Sure, I'll get a big pack.",
+  "reply_show": "Leila nods and pats her shopping bag",
+  "reply_tr": {
+   "nl": "Tuurlijk, ik neem een groot pak mee.",
+   "de": "Klar, ich hole eine große Packung.",
+   "fr": "Bien sûr, j'en prends un grand paquet.",
+   "es": "Claro, compro un paquete grande.",
+   "it": "Certo, prendo una confezione grande.",
+   "pt": "Claro, trago um pacote grande.",
+   "tr": "Tabii, büyük bir paket alırım.",
+   "pl": "Jasne, kupię duże opakowanie.",
+   "uk": "Звісно, візьму велику пачку.",
+   "ar": "بالتأكيد، سأشتري علبة كبيرة.",
+   "fa": "حتماً، یه بستهٔ بزرگ می‌گیرم.",
+   "hi": "ज़रूर, मैं बड़ा पैकेट ले आऊँगी।",
+   "zh": "好的，我买一大包。",
+   "ja": "いいよ、大きいパックを買ってくるね。",
+   "ko": "그래, 큰 걸로 한 팩 사 올게."
+  }
+ },
+ "c_dont_cook_for_me_ill_eat_on_the_way_home": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "split scene: at home a woman is about to start cooking, while on a city street her husband on the phone holds up a wrapped falafel sandwich",
+  "moment": "Split in two: on the left, at home in the kitchen, Leila holds a pan over the stove with her phone to her ear, an empty plate waiting; on the right, on an evening city street, Sam with his work bag holds his phone to his ear and with the other hand happily holds up a big wrapped falafel sandwich from a snack bar behind him",
+  "show": [
+   "left: kitchen, Leila with a pan over the stove, phone at ear, empty plate",
+   "right: evening city street, Sam with work bag on the phone",
+   "Sam holding up a big wrapped falafel sandwich",
+   "small snack bar behind Sam"
+  ],
+  "hook": "the wrapped sandwich Sam holds up while Leila holds the empty pan",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ]
+ },
+ "c_i_completely_forgot_we_had_arranged_that": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a man in pyjamas and slippers opens the door to find two friends dressed up for an outing with tickets and a picnic basket, and claps his hand to his forehead",
+  "moment": "At an open front door in the morning: Adam stands in pyjamas, messy bed hair and slippers, holding a mug of coffee, and claps his free hand to his forehead in shock; on the doorstep Nika and Rona stand dressed for a day out, with backpacks, sun hats and a picnic basket, Nika holding up three blank tickets with a big expectant smile",
+  "show": [
+   "open front door in the morning",
+   "Adam in pyjamas and slippers, messy hair, mug, hand on forehead",
+   "Nika and Rona on the doorstep with backpacks, sun hats and a picnic basket",
+   "Nika holding up three blank tickets"
+  ],
+  "hook": "Adam's pyjamas against his friends' picnic gear and tickets",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika",
+   "rona"
+  ]
  }
 }
