@@ -57,7 +57,7 @@ The three failures are all in `tests/cardDatabaseIntegrity.test.ts` and have one
 
 ### Found while reviewing the documents (2026-12-24)
 
-- **Privacy follow-up**: the starting point of the meetup pin, the scope of in-app account deletion and the online-room rules are being improved in a separate pull request. `public/privacy.html` describes the current behaviour for players.
+- **Privacy**: the meetup pin, full in-app account deletion and member-only online rooms are in the code. They need Anonymous sign-in enabled in Firebase and `firestore.rules` published (Maryam).
 - **Unreachable screens**: `LANGUAGE_SELECT`, `CATEGORIES`, `PLAYERS` and the 60-second Blitz duel exist in the code, but nothing in the interface opens them (see [`docs/STATE_MACHINES.md`](docs/STATE_MACHINES.md)).
 
 ## Security Notes
