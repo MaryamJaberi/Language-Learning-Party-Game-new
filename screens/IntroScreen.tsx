@@ -349,10 +349,10 @@ const IntroScreen: React.FC<Props> = ({
 
             {isThemeMenuOpen && (
               <>
-                <div className="fixed inset-0 z-40" onClick={() => setIsThemeMenuOpen(false)} />
+                <div className="fixed inset-0 z-[115] bg-black/25 backdrop-blur-[1px]" onClick={() => setIsThemeMenuOpen(false)} />
                 <div
                   data-testid="a11y-theme-menu"
-                  className="fixed top-16 inset-x-3 sm:inset-x-auto sm:absolute sm:top-12 sm:end-0 z-50 sm:w-72 max-w-[calc(100vw-1.5rem)] bg-[var(--panel)] border border-[var(--line)] rounded-2xl shadow-2xl p-3 text-start space-y-2.5 animate-fade-in"
+                  className="fixed top-16 left-1/2 -translate-x-1/2 z-[120] w-[calc(100vw-1.5rem)] max-w-sm bg-[var(--panel)] border border-[var(--line)] rounded-2xl shadow-2xl p-3.5 text-start space-y-2.5 animate-fade-in"
                 >
                   <div className="flex items-center justify-between pb-2 border-b border-[var(--line)]">
                     <span className="text-xs font-black text-[var(--ink)]">
