@@ -46751,5 +46751,105 @@
    "yusuf",
    "ryan"
   ]
+ },
+ "c_ill_set_a_reminder_for_the_second_dose_tonight": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at the kitchen table in the morning a woman has just taken one pill and sets a phone alarm with a moon symbol for the second one",
+  "moment": "At a kitchen table in the morning sun: Rosa has just swallowed a pill with a glass of water; in front of her is a small pill box with two compartments, one with a sun symbol now empty and one with a moon symbol still holding a pill; she taps her phone, whose screen shows a bell and a moon symbol",
+  "show": [
+   "kitchen table in morning sun",
+   "Rosa holding a glass of water, just taken a pill",
+   "pill box with an empty sun compartment and a full moon compartment",
+   "phone screen with a bell and a moon symbol"
+  ],
+  "hook": "the empty sun side and the full moon side of the pill box",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa"
+  ]
+ },
+ "c_no_sooner_had_we_sat_down_than_the_fire_alarm_went_off": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant a couple has just sat down with full plates when the ceiling alarm flashes red and everyone stands up to leave",
+  "moment": "In a restaurant: Sam and Leila have just sat down, napkins still being unfolded and steaming plates freshly placed in front of them; above them a red light on the ceiling alarm flashes with bold flash lines; all around, other diners stand up from their chairs and walk towards the exit, and a waiter waves everyone out; Sam and Leila look up open-mouthed, forks in mid-air",
+  "show": [
+   "restaurant with steaming plates just served",
+   "Sam and Leila just seated, napkins half unfolded, forks in mid-air",
+   "red flashing ceiling alarm with flash lines",
+   "other diners standing up and walking to the exit",
+   "waiter waving everyone out"
+  ],
+  "hook": "the steaming plates untouched as the red light flashes",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_theyre_calling_me_in_for_a_second_interview": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a young man in a shirt and tie answers a phone call and jumps with joy, holding up two fingers to his friend on the sofa",
+  "moment": "In a small flat living room: Adam in a smart shirt and tie, his hoodie thrown over a chair, holds his phone to his ear and with his other hand holds up two fingers, beaming; on the sofa Nika looks up from her laptop and claps; on the coffee table lies a folder with blank sheets and a tie still in its box",
+  "show": [
+   "small living room",
+   "Adam in a smart shirt and tie on the phone, beaming, holding up two fingers",
+   "hoodie thrown over a chair",
+   "Nika on the sofa clapping",
+   "folder with blank sheets on the coffee table"
+  ],
+  "hook": "two fingers held up during the phone call",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "That's brilliant, they must really like you!",
+  "reply_show": "Nika claps and jumps up from the sofa",
+  "reply_tr": {
+   "nl": "Geweldig, ze vinden je vast heel goed!",
+   "de": "Großartig, sie mögen dich bestimmt sehr!",
+   "fr": "Génial, ils doivent vraiment t'apprécier !",
+   "es": "¡Genial, seguro que les has encantado!",
+   "it": "Fantastico, devi piacergli proprio!",
+   "pt": "Que ótimo, devem gostar mesmo de ti!",
+   "tr": "Harika, seni gerçekten beğenmiş olmalılar!",
+   "pl": "Super, musisz im się naprawdę podobać!",
+   "uk": "Чудово, ти їм точно сподобався!",
+   "ar": "رائع، لا بد أنهم أعجبوا بك كثيرًا!",
+   "fa": "عالی است، حتماً خیلی ازت خوششان آمده!",
+   "hi": "शानदार, उन्हें तुम सच में पसंद आए होगे!",
+   "zh": "太棒了，他们肯定很喜欢你！",
+   "ja": "すごい、きっと気に入られたんだね！",
+   "ko": "대박, 너를 정말 마음에 들어 했나 봐!"
+  }
  }
 }
