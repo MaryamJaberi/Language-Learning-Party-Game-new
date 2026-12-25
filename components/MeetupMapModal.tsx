@@ -975,31 +975,17 @@ export const MeetupMapModal: React.FC<MeetupMapModalProps> = ({
               </button>
             </form>
 
-            {/* Quick City Chips (Single-row horizontal scroll to keep header calm) */}
-            <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none pb-0.5 flex-nowrap">
-              {CITY_COORDINATES.slice(0, 7).map((c) => {
-                const label = tx(isRTL, c.nameFa, c.nameEn);
-                return (
-                  <button
-                    key={c.nameEn}
-                    type="button"
-                    onClick={() => handleQuickCity(label, c.lat, c.lng)}
-                    className="px-2.5 py-1.5 rounded-xl bg-[var(--bg)] hover:bg-[var(--lapis)]/10 border border-[var(--line)] text-[11px] font-semibold text-[var(--ink)] cursor-pointer transition-colors shrink-0 whitespace-nowrap"
-                  >
-                    {label}
-                  </button>
-                );
-              })}
-              {cityInput && (
+            {cityInput && (
+              <div className="flex items-center justify-end">
                 <button
                   type="button"
                   onClick={() => setCityInput('')}
-                  className="px-2.5 py-1.5 rounded-xl text-[11px] font-bold text-rose-600 hover:bg-rose-500/10 cursor-pointer shrink-0 whitespace-nowrap"
+                  className="px-2.5 py-1 rounded-xl text-[11px] font-bold text-rose-600 hover:bg-rose-500/10 cursor-pointer shrink-0 whitespace-nowrap"
                 >
-                  {tx(isRTL, 'پاک کردن', 'Clear')}
+                  {tx(isRTL, 'پاک کردن جستجو', 'Clear search')}
                 </button>
-              )}
-            </div>
+              </div>
+            )}
 
             {locationHint && (
               <p className="text-[11px] font-semibold text-[var(--mute)] bg-[var(--bg)] px-3 py-1.5 rounded-xl border border-[var(--line)]">
