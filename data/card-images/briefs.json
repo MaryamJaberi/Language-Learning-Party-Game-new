@@ -46011,5 +46011,179 @@
    "sam",
    "leila"
   ]
+ },
+ "c_dont_wait_for_me_at_reception_go_up_and_start_the_warmup": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at a sports centre reception a man stuck filling in a form waves his friend on towards the stairs up to the gym where others are already stretching",
+  "moment": "In a sports centre lobby: Sam in sportswear stands at the reception desk, bent over a long blank form with a pen while the receptionist waits; with his free hand he waves Omid, also in sportswear with a gym bag, towards the staircase; at the top of the stairs, through a glass wall, people on mats are already stretching their arms; Omid nods and starts jogging up the stairs",
+  "show": [
+   "sports centre reception desk",
+   "Sam in sportswear stuck filling in a long blank form, waving his friend on",
+   "Omid in sportswear with a gym bag jogging up the stairs",
+   "glass wall at the top with people stretching on mats"
+  ],
+  "hook": "one friend held back by a form, the other jogging up to the stretching class",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Okay, I'll save you a mat.",
+  "reply_show": "Omid points up at a free mat next to his own as he climbs",
+  "reply_tr": {
+   "nl": "Oké, ik hou een matje voor je vrij.",
+   "de": "Okay, ich halte dir eine Matte frei.",
+   "fr": "D'accord, je te garde un tapis.",
+   "es": "Vale, te guardo una esterilla.",
+   "it": "Va bene, ti tengo un tappetino.",
+   "pt": "Está bem, guardo-te um tapete.",
+   "tr": "Tamam, sana bir mat ayırırım.",
+   "pl": "Dobra, zajmę ci matę.",
+   "uk": "Гаразд, я займу тобі килимок.",
+   "ar": "حسنًا، سأحجز لك بساطًا.",
+   "fa": "باشه، یک تشک برایت نگه می‌دارم.",
+   "hi": "ठीक है, मैं तुम्हारे लिए एक मैट रख लूँगा।",
+   "zh": "好的，我给你占个垫子。",
+   "ja": "わかった、マットを取っておくよ。",
+   "ko": "알았어, 매트 하나 맡아 둘게."
+  }
+ },
+ "c_could_you_send_a_reminder_the_night_before": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at a clinic desk a forgetful grandfather taps his phone and asks the receptionist to send him a reminder, while his wrist has a string tied round his finger as a memory aid",
+  "moment": "At a doctor's clinic reception: Yusuf leans on the counter holding up his phone towards Leila, the receptionist, and taps his temple with one finger with a sheepish smile; a small red string is tied around his other finger as a memory aid; Leila smiles and types on her computer, and a small bell icon lights up on Yusuf's phone screen",
+  "show": [
+   "clinic reception counter",
+   "Yusuf holding up his phone, tapping his temple with a sheepish smile",
+   "red string tied around his finger",
+   "Leila as receptionist typing and smiling",
+   "small bell icon lighting up on Yusuf's phone"
+  ],
+  "hook": "the string on his finger and the bell on his phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "leila"
+  ],
+  "reply": "Of course, you'll get a text the evening before.",
+  "reply_show": "a small bell symbol lights up on Yusuf's phone and he smiles with relief",
+  "reply_tr": {
+   "nl": "Natuurlijk, u krijgt de avond ervoor een sms.",
+   "de": "Natürlich, Sie bekommen am Vorabend eine SMS.",
+   "fr": "Bien sûr, vous recevrez un SMS la veille au soir.",
+   "es": "Claro, recibirá un mensaje la noche anterior.",
+   "it": "Certo, riceverà un SMS la sera prima.",
+   "pt": "Claro, vai receber uma mensagem na véspera à noite.",
+   "tr": "Tabii, bir akşam önce mesaj alacaksınız.",
+   "pl": "Oczywiście, dostanie pan SMS-a wieczorem dzień wcześniej.",
+   "uk": "Звісно, ви отримаєте повідомлення напередодні ввечері.",
+   "ar": "طبعًا، ستصلك رسالة في المساء السابق.",
+   "fa": "حتماً، شبِ قبلش یک پیامک برایتان می‌آید.",
+   "hi": "ज़रूर, आपको एक शाम पहले संदेश आ जाएगा।",
+   "zh": "当然，前一天晚上会给您发短信。",
+   "ja": "もちろんです、前の晩にメッセージが届きます。",
+   "ko": "물론이죠, 전날 저녁에 문자가 갈 거예요."
+  }
+ },
+ "c_if_it_werent_so_expensive_id_buy_it": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a shop a woman holds a beautiful coat up against herself with longing, then looks at the small pile of coins in her open hand that is not nearly enough",
+  "moment": "In a clothing shop: Zara as a grown-up woman holds a beautiful saffron coat up against herself in front of a mirror, eyes dreamy; in her other open hand lie only three small coins; on the counter beside the mirror stands a tall stack of many coins next to the coat's hanger, showing how much it costs; she sighs with a sad little smile",
+  "show": [
+   "clothing shop mirror",
+   "Zara as a grown-up woman holding a beautiful saffron coat against herself, dreamy",
+   "only three small coins in her open hand",
+   "a tall stack of many coins on the counter next to the hanger",
+   "her sad little smile"
+  ],
+  "hook": "three coins in her hand against the tall stack the coat costs",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_the_connection_dropped_as_soon_as_we_left_the_station": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "on a train just leaving a station a young passenger's video call freezes into a spinning wheel while the platform slides away behind the window",
+  "moment": "Inside a train just pulling out of a station: Nika holds up her phone for a video call; on the screen the face of Rosa is frozen mid-word with a spinning loading circle over it and the signal bars empty; Nika stares at the phone with a frustrated frown; through the window the platform and station roof are sliding away behind, and ahead is a dark tunnel entrance",
+  "show": [
+   "train interior pulling out of a station",
+   "Nika frowning at her phone",
+   "phone screen with a frozen face and a spinning loading circle and empty signal bars",
+   "station platform sliding away behind the window",
+   "dark tunnel entrance ahead"
+  ],
+  "hook": "the frozen face with the spinning circle as the station slides away",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "rosa"
+  ]
+ },
+ "c_ill_print_two_copies_so_we_each_have_one": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "at an office printer a man holds up two identical freshly printed documents and hands one to his colleague",
+  "moment": "Next to an office printer: two identical sheets of paper with only grey lines have just come out; Adam holds one up in each hand, showing they are the same, and hands one to Leila, who reaches out to take it with a pen ready in her other hand; on the table between them lies a single folder",
+  "show": [
+   "office printer with two identical sheets just printed",
+   "Adam holding up two identical documents with grey lines",
+   "Leila reaching to take one, pen in hand",
+   "single folder on the table"
+  ],
+  "hook": "two identical sheets, one in each hand",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ]
  }
 }

@@ -56738,6 +56738,10 @@
    "total": 9,
    "note": "Rosa holds out a banknote by a parking meter, Yusuf counts coins from cash box, apples"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Sam is smiling. A cashier looks thoughtful and unsure. Sam is the one saying \"Could you break a twenty-dollar bill for me?\" to a cashier. A table and a receipt clearly visible.",
   "cast": [
    "rosa",
@@ -56745,11 +56749,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2221,
@@ -74826,15 +74826,16 @@
   "en": "If it weren't so expensive, I'd buy it",
   "character": "nika",
   "file": "c_if_it_werent_so_expensive_id_buy_it.webp",
-  "prompt": "Card illustration for the phrase \"If it weren't so expensive, I'd buy it\". Setting: in a small grocery shop. Rosa is talking. Eva is listening. Rosa is the one saying \"If it weren't so expensive, I'd buy it\" to Eva. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"If it weren't so expensive, I'd buy it\". What a learner must understand from the picture alone: in a shop a woman holds a beautiful coat up against herself with longing, then looks at the small pile of coins in her open hand that is not nearly enough. The moment: In a clothing shop: Zara as a grown-up woman holds a beautiful saffron coat up against herself in front of a mirror, eyes dreamy; in her other open hand lie only three small coins; on the counter beside the mirror stands a tall stack of many coins next to the coat's hanger, showing how much it costs; she sighs with a sad little smile. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: clothing shop mirror, Zara as a grown-up woman holding a beautiful saffron coat against herself, dreamy, only three small coins in her open hand, a tall stack of many coins on the counter next to the hanger, her sad little smile. The detail that makes it stick: three coins in her hand against the tall stack the coat costs. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Rosa is talking. Eva is listening. Rosa is the one saying \"If it weren't so expensive, I'd buy it\" to Eva.",
   "cast": [
-   "rosa",
-   "eva"
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2887,
@@ -77115,6 +77116,10 @@
    "total": 8,
    "note": "Omid on phone points at corner with lamp post and flower stall, Sam waves from across the street"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a city street. Kim is talking. Omid is listening. Kim is the one saying \"I'll wait on the corner\" to Omid.",
   "cast": [
    "omid",
@@ -77122,11 +77127,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2972,
@@ -81015,17 +81016,17 @@
    "total": 8,
    "note": "retry 1: Nika on top bunk with pillow over ears, snorer, torch talker, backpack, quiet hotel through window; purse small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Luca is talking. Eva is listening. Luca is the one saying \"The hostel was cheaper than the hotel but noisier\" to Eva.",
   "cast": [
    "nika"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3112,
@@ -84852,15 +84853,17 @@
   "en": "I'll print two copies so we each have one",
   "character": "sam",
   "file": "c_ill_print_two_copies_so_we_each_have_one.webp",
-  "prompt": "Card illustration for the phrase \"I'll print two copies so we each have one\". Setting: in an office. Sofia is smiling. Nora is listening. Sofia is the one saying \"I'll print two copies so we each have one\" to Nora. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll print two copies so we each have one\". What a learner must understand from the picture alone: at an office printer a man holds up two identical freshly printed documents and hands one to his colleague. The moment: Next to an office printer: two identical sheets of paper with only grey lines have just come out; Adam holds one up in each hand, showing they are the same, and hands one to Leila, who reaches out to take it with a pen ready in her other hand; on the table between them lies a single folder. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: office printer with two identical sheets just printed, Adam holding up two identical documents with grey lines, Leila reaching to take one, pen in hand, single folder on the table. The detail that makes it stick: two identical sheets, one in each hand. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Sofia is smiling. Nora is listening. Sofia is the one saying \"I'll print two copies so we each have one\" to Nora.",
   "cast": [
-   "sofia",
-   "nora"
+   "adam",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3274,
@@ -86178,15 +86181,17 @@
   "en": "Could you send a reminder the night before?",
   "character": "yusuf",
   "file": "c_could_you_send_a_reminder_the_night_before.webp",
-  "prompt": "Card illustration for the question \"Could you send a reminder the night before?\": a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could you send a reminder the night before?\". What a learner must understand from the picture alone: at a clinic desk a forgetful grandfather taps his phone and asks the receptionist to send him a reminder, while his wrist has a string tied round his finger as a memory aid. The moment: At a doctor's clinic reception: Yusuf leans on the counter holding up his phone towards Leila, the receptionist, and taps his temple with one finger with a sheepish smile; a small red string is tied around his other finger as a memory aid; Leila smiles and types on her computer, and a small bell icon lights up on Yusuf's phone screen. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: clinic reception counter, Yusuf holding up his phone, tapping his temple with a sheepish smile, red string tied around his finger, Leila as receptionist typing and smiling, small bell icon lighting up on Yusuf's phone. The detail that makes it stick: the string on his finger and the bell on his phone. Two people talk: the first person says \"Could you send a reminder the night before?\" and the second person answers \"Of course, you'll get a text the evening before.\". Show the answer through action and objects, never as words: a small bell symbol lights up on Yusuf's phone and he smiles with relief. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room, at night. Timo is smiling. Leila looks thoughtful and unsure. Timo is the one saying \"Could you send a reminder the night before?\" to Leila.",
   "cast": [
-   "timo",
+   "yusuf",
    "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3332,
@@ -95157,6 +95162,10 @@
    "total": 8,
    "note": "brief rewritten after 2 tries showed Omid twice; Leila points to empty chair, single Omid on phone pulling coat on; swollen cheek faint"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Adam is smiling. Rosa is listening. Adam is the one saying \"The dentist had a cancellation at four if you can make it\" to Rosa.",
   "cast": [
    "leila",
@@ -95164,11 +95173,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3708,
@@ -110526,6 +110531,10 @@
    "total": 9,
    "note": "Leila under blanket with tea and fuzzy socks, Zara in party dress with gift waves at door"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room, at night. Timo is smiling. Rosa is listening. Timo is the one saying \"I need a night in; I'll skip the thing on Friday\" to Rosa.",
   "cast": [
    "leila",
@@ -110533,11 +110542,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4367,
@@ -112259,15 +112264,17 @@
   "en": "Don't wait for me at reception; go up and start the warm-up",
   "character": "rona",
   "file": "c_dont_wait_for_me_at_reception_go_up_and_start_the_warmup.webp",
-  "prompt": "Card illustration for the phrase \"Don't wait for me at reception; go up and start the warm-up\". Setting: in a green park. Eva is talking. Sara is listening. Eva is the one saying \"Don't wait for me at reception; go up and start the warm-up\" to Sara. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Don't wait for me at reception; go up and start the warm-up\". What a learner must understand from the picture alone: at a sports centre reception a man stuck filling in a form waves his friend on towards the stairs up to the gym where others are already stretching. The moment: In a sports centre lobby: Sam in sportswear stands at the reception desk, bent over a long blank form with a pen while the receptionist waits; with his free hand he waves Omid, also in sportswear with a gym bag, towards the staircase; at the top of the stairs, through a glass wall, people on mats are already stretching their arms; Omid nods and starts jogging up the stairs. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: sports centre reception desk, Sam in sportswear stuck filling in a long blank form, waving his friend on, Omid in sportswear with a gym bag jogging up the stairs, glass wall at the top with people stretching on mats. The detail that makes it stick: one friend held back by a form, the other jogging up to the stretching class. Two people talk: the first person says \"Don't wait for me at reception; go up and start the warm-up\" and the second person answers \"Okay, I'll save you a mat.\". Show the answer through action and objects, never as words: Omid points up at a free mat next to his own as he climbs. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Eva is talking. Sara is listening. Eva is the one saying \"Don't wait for me at reception; go up and start the warm-up\" to Sara.",
   "cast": [
-   "eva",
-   "sara"
+   "sam",
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4443,
@@ -115326,6 +115333,10 @@
    "total": 9,
    "note": "Nika shows phone with airplane symbol, Ryan buckled, attendant checks belts, runway window"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is smiling and is holding a phone, talking on a phone. Eva is listening. Omid is the one saying \"I'll keep my phone on airplane mode until we land\" to Eva.",
   "cast": [
    "nika",
@@ -115333,11 +115344,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4567,
@@ -115587,6 +115594,10 @@
    "total": 9,
    "note": "sweaty Sam with three bursting suitcases raises hand, Leila with small backpack on station stairs"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Marta is smiling. Tony is listening. Marta is the one saying \"I'll travel light next time, I swear\" to Tony.",
   "cast": [
    "sam",
@@ -115594,11 +115605,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4578,
@@ -115851,15 +115858,17 @@
   "en": "The connection dropped as soon as we left the station",
   "character": "sofia",
   "file": "c_the_connection_dropped_as_soon_as_we_left_the_station.webp",
-  "prompt": "Card illustration for the phrase \"The connection dropped as soon as we left the station\". Setting: on a train station platform. Marta is talking. Eva is listening. Marta is the one saying \"The connection dropped as soon as we left the station\" to Eva. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The connection dropped as soon as we left the station\". What a learner must understand from the picture alone: on a train just leaving a station a young passenger's video call freezes into a spinning wheel while the platform slides away behind the window. The moment: Inside a train just pulling out of a station: Nika holds up her phone for a video call; on the screen the face of Rosa is frozen mid-word with a spinning loading circle over it and the signal bars empty; Nika stares at the phone with a frustrated frown; through the window the platform and station roof are sliding away behind, and ahead is a dark tunnel entrance. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: train interior pulling out of a station, Nika frowning at her phone, phone screen with a frozen face and a spinning loading circle and empty signal bars, station platform sliding away behind the window, dark tunnel entrance ahead. The detail that makes it stick: the frozen face with the spinning circle as the station slides away. Do not show: text, numbers, letters, signs with writing, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Marta is talking. Eva is listening. Marta is the one saying \"The connection dropped as soon as we left the station\" to Eva.",
   "cast": [
-   "marta",
-   "eva"
+   "nika",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4589,
@@ -116161,6 +116170,10 @@
    "total": 9,
    "note": "startled Sam and Leila with sandwich look up at speaker, crowd runs with suitcases outside"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is smiling. Sofia is listening. Eva is the one saying \"The platform change was announced after we'd sat down\" to Sofia.",
   "cast": [
    "sam",
@@ -116168,11 +116181,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4601,
