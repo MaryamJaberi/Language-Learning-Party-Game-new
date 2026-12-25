@@ -45222,5 +45222,156 @@
    "sam",
    "leila"
   ]
+ },
+ "c_as_soon_as_i_get_home_ill_call_you": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "two friends say goodbye at a busy noisy street corner; one mimes a phone call with her hand and points toward home",
+  "moment": "At a busy, noisy city street corner in the evening, with traffic and a tram passing: Nika, walking away backwards, holds her thumb and little finger to her ear like a phone and points with her other hand down the street toward a row of houses; Leila, standing at the tram stop, smiles and gives a thumbs up",
+  "show": [
+   "busy evening street corner with traffic and a passing tram",
+   "Nika walking away backwards miming a phone call with her hand",
+   "Nika pointing toward a row of houses down the street",
+   "Leila at the tram stop smiling with a thumbs up"
+  ],
+  "hook": "the hand-phone gesture pointing toward home",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "leila"
+  ],
+  "reply": "Okay, talk to you later!",
+  "reply_show": "Leila gives a thumbs up and waves",
+  "reply_tr": {
+   "nl": "Oké, tot straks!",
+   "de": "Okay, bis später!",
+   "fr": "D'accord, à tout à l'heure !",
+   "es": "Vale, ¡hablamos luego!",
+   "it": "Va bene, ci sentiamo dopo!",
+   "pt": "Está bem, falamos depois!",
+   "tr": "Tamam, sonra konuşuruz!",
+   "pl": "Dobra, pogadamy później!",
+   "uk": "Гаразд, поговоримо пізніше!",
+   "ar": "حسنًا، نتكلم لاحقًا!",
+   "fa": "باشه، بعداً حرف می‌زنیم!",
+   "hi": "ठीक है, बाद में बात करते हैं!",
+   "zh": "好的，回头聊！",
+   "ja": "わかった、また後でね！",
+   "ko": "알았어, 이따 얘기해!"
+  }
+ },
+ "c_they_rerouted_us_without_saying_why_or_for_how_long": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a city bus suddenly turns off its usual road onto a strange side street, and the confused passengers look out the windows",
+  "moment": "Inside a city bus seen from the passenger seats: through the front windscreen the usual main road is blocked by red-and-white barriers and orange cones, and the bus is turning onto a narrow unfamiliar side street; Yusuf and Rosa in the front seats lean toward the window, Yusuf with his palms up in a puzzled shrug, Rosa looking back at the main road; the driver keeps his eyes on the road and says nothing",
+  "show": [
+   "bus interior seen from the seats",
+   "main road blocked by red-and-white barriers and orange cones through the windscreen",
+   "bus turning onto a narrow side street",
+   "Yusuf shrugging with palms up, Rosa looking back",
+   "silent driver"
+  ],
+  "hook": "the blocked road and the bus turning into an unknown street",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
+ },
+ "c_ill_put_a_note_under_their_door_before_i_complain_upstairs": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a woman in a stairwell slides a folded note under the upstairs neighbours' door, with loud stomping coming from inside",
+  "moment": "In an apartment stairwell: Leila crouches at the upstairs neighbours' front door and gently slides a folded note with only a small drawn smiling face and a sleeping moon on it under the door; above the door frame, small movement lines show the ceiling shaking from loud stomping inside; behind her on the stairs, Sam waits with his arms folded, ready to knock",
+  "show": [
+   "apartment stairwell and the neighbours' front door",
+   "Leila crouching and sliding a folded note with a drawn smiley and moon under the door",
+   "movement lines showing the door frame shaking from stomping",
+   "Sam on the stairs with arms folded, ready to knock"
+  ],
+  "hook": "the polite note slid under the door before the knock",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ]
+ },
+ "c_the_notification_noise_is_frying_my_focus": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a young man trying to work at a laptop is surrounded by a phone, watch and tablet all lighting up with notification icons, and he presses his hands to his temples",
+  "moment": "At a desk: Adam sits in front of an open laptop with a blank document, pressing both hands to his temples with a frazzled face; around him his phone, smartwatch and a tablet all light up at once, each showing only red dot badges and bell icons, little movement lines around them as they buzz",
+  "show": [
+   "Adam at a desk with an open laptop, hands pressed to his temples",
+   "phone, smartwatch and tablet all lighting up with red dot badges and bell icons",
+   "movement lines of buzzing around the devices"
+  ],
+  "hook": "every device buzzing with red dots around one frazzled worker",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_the_luggage_still_hasnt_shown_up_on_the_carousel": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at an airport baggage carousel everyone else has collected their suitcases and left, and one traveller still stands watching the empty belt go round",
+  "moment": "At an airport baggage hall: the carousel belt goes round completely empty except for one lonely odd cardboard box; the other travellers walk away toward the exit pulling their suitcases; Omid stands alone at the belt with his hands on his hips, leaning forward, staring at the rubber flaps where bags come out",
+  "show": [
+   "airport baggage carousel with an empty belt and one odd box",
+   "other travellers walking away with their suitcases",
+   "Omid alone at the belt, hands on hips, staring at the flaps"
+  ],
+  "hook": "the empty belt going round while everyone else leaves with their bags",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
  }
 }
