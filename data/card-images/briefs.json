@@ -48183,5 +48183,133 @@
    "ja": "隣のローザに預けよう。",
    "ko": "옆집 로사한테 맡기자."
   }
+ },
+ "c_shes_the_kind_of_person_who_remembers_birthdays_and_never_me": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "early in the morning a grandmother quietly leaves a small wrapped present and a homemade cake on a neighbour's doorstep and tiptoes away without ringing",
+  "moment": "On a quiet street early in the morning: Rosa tiptoes away from a neighbour's front door, one finger on her lips, having just placed a small wrapped present and a homemade cake with a single candle on the doormat without ringing the bell; from the window of the house opposite Leila and Sam watch her with warm, touched smiles",
+  "show": [
+   "neighbour's front door early in the morning",
+   "small wrapped present and a homemade cake with one candle on the doormat",
+   "Rosa tiptoeing away with one finger on her lips",
+   "Leila and Sam at the window opposite, warm touched smiles"
+  ],
+  "hook": "the gift left on the doormat and the finger on her lips as she tiptoes away",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "leila",
+   "sam"
+  ]
+ },
+ "c_the_reservation_system_doublebooked_us": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at a small restaurant table for two, two couples arrive at the same moment and each hold up a phone showing the same booking",
+  "moment": "At the only free table for two in a busy restaurant: Leila and Sam on one side and Omid and Zara as a grown-up woman on the other side have reached the table at the same moment; both couples hold up their phones showing the same plain booking screen with a check mark, looking at each other in awkward surprise; a flustered waiter between them scratches his head",
+  "show": [
+   "one small table for two in a busy restaurant",
+   "Leila and Sam on one side holding up a phone with a check mark",
+   "Omid and Zara as a grown-up woman on the other side holding up a phone with the same check mark",
+   "flustered waiter scratching his head between them"
+  ],
+  "hook": "two phones with the same check mark held up over one table for two",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "omid",
+   "zara"
+  ]
+ },
+ "c_they_bumped_me_off_the_flight_without_warning": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at an airport gate a young man with a boarding pass stands at the closed rope while through the window his plane pushes back without him",
+  "moment": "At an empty airport gate: Adam stands at the closed barrier rope holding up his boarding pass, mouth open in disbelief, his backpack slipping off one shoulder; the gate agent behind the desk shrugs apologetically; through the big window behind them the plane is already pushing back from the gate",
+  "show": [
+   "empty airport gate with a closed barrier rope",
+   "Adam holding up his boarding pass, mouth open in disbelief, backpack slipping",
+   "gate agent behind the desk shrugging apologetically",
+   "plane pushing back through the big window"
+  ],
+  "hook": "the boarding pass held up while the plane leaves without him",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_i_think_someone_has_been_using_my_card": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "on the sofa a woman stares in shock at her phone showing icons of purchases she never made, her bank card in her other hand",
+  "moment": "In a living room: Leila sits on the sofa holding her bank card in one hand and her phone in the other; the phone shows a list of small pictures of things she never bought, a jet ski, a huge TV and a pile of trainers; her eyes are wide with shock; Sam leans over her shoulder, frowning, already reaching for his own phone",
+  "show": [
+   "living room sofa",
+   "Leila holding her bank card and her phone, eyes wide with shock",
+   "phone showing small pictures of a jet ski, a huge TV and a pile of trainers",
+   "Sam leaning over her shoulder, frowning, reaching for his phone"
+  ],
+  "hook": "the strange purchases on the phone next to the card in her hand",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Call the bank and block it right now.",
+  "reply_show": "Sam hands her his phone already ringing, pointing at the card",
+  "reply_tr": {
+   "nl": "Bel de bank en laat hem nu meteen blokkeren.",
+   "de": "Ruf die Bank an und lass sie sofort sperren.",
+   "fr": "Appelle la banque et fais-la bloquer tout de suite.",
+   "es": "Llama al banco y bloquéala ahora mismo.",
+   "it": "Chiama la banca e bloccala subito.",
+   "pt": "Liga para o banco e bloqueia-o já.",
+   "tr": "Hemen bankayı ara ve kartı kapattır.",
+   "pl": "Zadzwoń do banku i zablokuj ją od razu.",
+   "uk": "Подзвони в банк і заблокуй її негайно.",
+   "ar": "اتصلي بالبنك وأوقفيها الآن.",
+   "fa": "همین الان به بانک زنگ بزن و مسدودش کن.",
+   "hi": "बैंक को फ़ोन करो और अभी इसे ब्लॉक करवाओ।",
+   "zh": "马上给银行打电话把卡冻结。",
+   "ja": "今すぐ銀行に電話して止めてもらって。",
+   "ko": "지금 바로 은행에 전화해서 정지시켜."
+  }
  }
 }
