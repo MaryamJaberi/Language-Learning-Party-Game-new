@@ -45917,11 +45917,11 @@
   "kind": "scene",
   "cat": "CAT_HEALTH",
   "idea": "a dental receptionist on the phone points to the one empty dentist chair, offering a freed-up appointment to a man holding his swollen cheek",
-  "moment": "Split scene: on the left, at a dental clinic front desk, Leila as the receptionist holds a phone to her ear and points to an open treatment room behind her where the dentist chair stands empty with the lamp on; on the right, at his kitchen table at home, Omid holds his swollen cheek with an ice pack in one hand and his phone to his ear, eyebrows raised in hope",
+  "moment": "Split scene with a thin vertical divider: on the left, at a dental clinic front desk, Leila as the receptionist holds a phone to her ear and points to an open treatment room behind her where the dentist chair stands empty with the lamp on; on the right, only ONE Omid, standing in his hallway at home, holds an ice pack to his swollen cheek and his phone to his ear, already pulling his coat on over one arm with a relieved smile",
   "show": [
    "dental clinic front desk",
    "Leila as a receptionist on the phone, pointing to an empty dentist chair with its lamp on",
-   "Omid at home holding an ice pack to a swollen cheek, phone at his ear, hopeful"
+   "a single Omid in his hallway, ice pack on swollen cheek, phone at ear, pulling on his coat, relieved"
   ],
   "hook": "the empty dentist chair waiting for the man with the swollen cheek",
   "avoid": [
@@ -45939,7 +45939,7 @@
    "omid"
   ],
   "reply": "Yes, please! I'm leaving right now.",
-  "reply_show": "Omid jumps up from the table, grabbing his coat and keys",
+  "reply_show": "the same single Omid is already pulling his coat on, keys in hand",
   "reply_tr": {
    "nl": "Ja, graag! Ik ga nu meteen.",
    "de": "Ja, bitte! Ich mache mich sofort auf den Weg.",
