@@ -47317,5 +47317,142 @@
    "sam",
    "leila"
   ]
+ },
+ "c_the_match_was_closer_than_the_score_suggests": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "after a youth football match the losing goalkeeper sits exhausted and muddy, the ball just past his fingertips in a replay on a parent's phone, while his coach-dad encourages him",
+  "moment": "On a muddy football pitch right after the final whistle: Ryan, a 14-year-old goalkeeper in gloves, sits on the grass covered in mud, exhausted; next to him the ball rests against the post where it just missed by a hair; Sam crouches beside him with an encouraging hand on his shoulder and holds up his thumb and finger almost touching, showing how close it was",
+  "show": [
+   "muddy football pitch after the match",
+   "Ryan as a 14-year-old goalkeeper in gloves, muddy and exhausted on the grass",
+   "ball resting against the goalpost",
+   "Sam crouching, hand on Ryan's shoulder, thumb and finger almost touching"
+  ],
+  "hook": "the thumb and finger almost touching, the ball against the post",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "scoreboards",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "ryan"
+  ],
+  "reply": "Thanks. We'll get them next time.",
+  "reply_show": "Ryan looks up with a small, determined smile and bumps fists with Sam",
+  "reply_tr": {
+   "nl": "Bedankt. Volgende keer pakken we ze.",
+   "de": "Danke. Nächstes Mal kriegen wir sie.",
+   "fr": "Merci. On les aura la prochaine fois.",
+   "es": "Gracias. La próxima vez les ganamos.",
+   "it": "Grazie. La prossima volta li battiamo.",
+   "pt": "Obrigado. Da próxima vez ganhamos-lhes.",
+   "tr": "Sağ ol. Bir dahaki sefere onları yeneriz.",
+   "pl": "Dzięki. Następnym razem ich pokonamy.",
+   "uk": "Дякую. Наступного разу ми їх переможемо.",
+   "ar": "شكرًا. سنهزمهم في المرة القادمة.",
+   "fa": "ممنون. دفعهٔ بعد شکستشان می‌دهیم.",
+   "hi": "शुक्रिया। अगली बार हम उन्हें हरा देंगे।",
+   "zh": "谢谢。下次我们一定赢他们。",
+   "ja": "ありがとう。次は勝つよ。",
+   "ko": "고마워요. 다음엔 꼭 이길 거예요."
+  }
+ },
+ "c_i_need_an_appointment_sooner_if_possible": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at a doctor's reception a man holding his swollen bandaged wrist leans in, pleading, while the receptionist scrolls a calendar that is far away",
+  "moment": "At a GP practice reception desk: Omid holds his swollen, bandaged wrist close to his chest, wincing, and leans towards the desk with a pleading look; Leila as the receptionist behind the desk looks at a paper wall calendar where her finger points far ahead to a page weeks away, and her face turns sympathetic as she reaches for the phone to find an earlier slot",
+  "show": [
+   "GP practice reception desk",
+   "Omid holding his swollen bandaged wrist to his chest, wincing, leaning in, pleading",
+   "Leila as receptionist pointing far ahead on a plain wall calendar with empty squares",
+   "Leila reaching for the phone with a sympathetic face"
+  ],
+  "hook": "the swollen wrist against the finger pointing weeks ahead",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "Let me check for a cancellation today.",
+  "reply_show": "Leila lifts the phone receiver with a kind nod",
+  "reply_tr": {
+   "nl": "Ik kijk even of er vandaag iemand heeft afgezegd.",
+   "de": "Ich schaue mal, ob heute jemand abgesagt hat.",
+   "fr": "Je vérifie s'il y a une annulation aujourd'hui.",
+   "es": "Déjeme ver si hay alguna cancelación hoy.",
+   "it": "Controllo se oggi c'è una disdetta.",
+   "pt": "Deixe-me ver se há algum cancelamento hoje.",
+   "tr": "Bugün iptal olan var mı bir bakayım.",
+   "pl": "Sprawdzę, czy ktoś dziś nie odwołał wizyty.",
+   "uk": "Дайте перевірю, чи немає сьогодні скасувань.",
+   "ar": "دعني أتحقق إن كان هناك إلغاء اليوم.",
+   "fa": "بگذارید ببینم امروز کسی وقتش را لغو کرده یا نه.",
+   "hi": "मैं देखती हूँ कि आज कोई अपॉइंटमेंट रद्द हुआ है या नहीं।",
+   "zh": "我查一下今天有没有人取消预约。",
+   "ja": "今日キャンセルが出ていないか確認しますね。",
+   "ko": "오늘 취소된 예약이 있는지 확인해 볼게요."
+  }
+ },
+ "c_i_start_on_monday": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a young man proudly holds up a new work lanyard to a neighbour over the garden fence, and the neighbour congratulates him",
+  "moment": "Over a low garden fence on a sunny weekend: Adam proudly holds up a brand-new blank work badge on a lanyard and a neatly ironed shirt on a hanger, beaming; next door Zara as a grown-up woman, watering her plants, stops and opens her arms in a happy congratulating gesture",
+  "show": [
+   "low garden fence on a sunny day",
+   "Adam holding up a new blank badge on a lanyard and an ironed shirt on a hanger, beaming",
+   "Zara as a grown-up woman with a watering can, arms open in congratulation"
+  ],
+  "hook": "the new badge and ironed shirt held up proudly",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Congratulations! Good luck with the new job!",
+  "reply_show": "Zara gives a big thumbs up, the watering can still in her other hand",
+  "reply_tr": {
+   "nl": "Gefeliciteerd! Veel succes met je nieuwe baan!",
+   "de": "Glückwunsch! Viel Erfolg im neuen Job!",
+   "fr": "Félicitations ! Bonne chance pour le nouveau travail !",
+   "es": "¡Enhorabuena! ¡Suerte con el nuevo trabajo!",
+   "it": "Congratulazioni! In bocca al lupo per il nuovo lavoro!",
+   "pt": "Parabéns! Boa sorte no novo emprego!",
+   "tr": "Tebrikler! Yeni işinde bol şans!",
+   "pl": "Gratulacje! Powodzenia w nowej pracy!",
+   "uk": "Вітаю! Успіхів на новій роботі!",
+   "ar": "مبروك! بالتوفيق في العمل الجديد!",
+   "fa": "تبریک! در کار تازه موفق باشی!",
+   "hi": "बधाई हो! नई नौकरी के लिए शुभकामनाएँ!",
+   "zh": "恭喜！新工作顺利！",
+   "ja": "おめでとう！新しい仕事、頑張ってね！",
+   "ko": "축하해요! 새 직장에서 행운을 빌어요!"
+  }
  }
 }
