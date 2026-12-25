@@ -46334,14 +46334,14 @@
   "kind": "scene",
   "cat": "CAT_SOCIAL",
   "idea": "at a party a woman gently guides a shy newcomer by the elbow towards a friendly group, her open palm presenting him",
-  "moment": "At a cheerful house party: Zara as a grown-up woman puts one hand lightly on the elbow of a shy Adam, who holds a drink with both hands, and with her other open palm presents him to a small smiling group of Nika and Omid, who turn towards him; Adam gives a small shy wave",
+  "moment": "Close-up of three people at a house party: Zara as a grown-up woman stands in the middle with one hand on the back of shy Adam on the left and her other hand on the back of smiling Nika on the right, gently bringing them face to face; Adam and Nika, who have clearly never met, are reaching out to shake hands for the first time, Adam looking shy, Nika welcoming; Zara beams between them",
   "show": [
-   "cheerful house party",
-   "Zara as a grown-up woman guiding shy Adam by the elbow, open palm presenting him",
-   "Adam holding a drink with both hands, giving a small shy wave",
-   "Nika and Omid turning towards him with welcoming smiles"
+   "Zara as a grown-up woman in the middle, one hand on each person's back, bringing them together",
+   "shy Adam on the left and smiling Nika on the right reaching out to shake hands for the first time",
+   "Zara beaming between them",
+   "party lights in the plain background"
   ],
-  "hook": "the open palm presenting the shy newcomer to the group",
+  "hook": "Zara's two hands bringing two strangers into their first handshake",
   "avoid": [
    "text",
    "numbers",
@@ -46355,11 +46355,10 @@
   "cast": [
    "zara",
    "adam",
-   "nika",
-   "omid"
+   "nika"
   ],
   "reply": "Thanks, I don't know anyone here yet.",
-  "reply_show": "Adam smiles with relief as Zara leads him over",
+  "reply_show": "Adam smiles with relief as he shakes Nika's hand",
   "reply_tr": {
    "nl": "Dank je, ik ken hier nog niemand.",
    "de": "Danke, ich kenne hier noch niemanden.",
@@ -46455,6 +46454,127 @@
   "cast": [
    "omid",
    "sam"
+  ]
+ },
+ "c_the_hairdresser_can_do_friday_at_four_if_that_still_works": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at home a woman with messy overgrown hair holds up a phone showing a scissors symbol to her husband, who checks the family wall calendar marked only with pictures",
+  "moment": "In a home kitchen: Leila, her hair clearly messy and overgrown, holds up her phone showing only a scissors symbol to Sam; Sam stands at the fridge looking at a family picture calendar with small drawings in the squares, a football in one square and an empty square next to it, and points at the empty square with a nod",
+  "show": [
+   "Leila with messy overgrown hair holding up a phone with a scissors symbol",
+   "Sam at the fridge pointing at an empty square on a picture calendar",
+   "calendar squares with small drawings only, one empty"
+  ],
+  "hook": "the scissors on the phone and the empty calendar square",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Yes, Friday's free, book it.",
+  "reply_show": "Sam taps the empty calendar square and gives a thumbs up",
+  "reply_tr": {
+   "nl": "Ja, vrijdag is vrij, boek maar.",
+   "de": "Ja, Freitag ist frei, buch es.",
+   "fr": "Oui, vendredi c'est libre, réserve.",
+   "es": "Sí, el viernes está libre, resérvalo.",
+   "it": "Sì, venerdì è libero, prenota.",
+   "pt": "Sim, sexta está livre, marca.",
+   "tr": "Evet, cuma boş, randevuyu al.",
+   "pl": "Tak, piątek jest wolny, rezerwuj.",
+   "uk": "Так, п'ятниця вільна, записуйся.",
+   "ar": "نعم، الجمعة فارغ، احجزي.",
+   "fa": "آره، جمعه خالی است، رزرو کن.",
+   "hi": "हाँ, शुक्रवार खाली है, बुक कर लो।",
+   "zh": "可以，周五有空，订吧。",
+   "ja": "うん、金曜は空いてるよ、予約して。",
+   "ko": "응, 금요일 비어 있어, 예약해."
+  }
+ },
+ "c_going_dutch_ieder_betaalt_voor_zich": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at the end of a café meal four friends each hold out their own bank card to the waiter at the same time",
+  "moment": "At a café table after a meal, with empty plates and cups: Nika, Adam, Omid and Zara as a grown-up woman each hold out their own bank card towards the waiter at the same moment, laughing; the waiter, Sam in an apron, holds a card machine and smiles, ready to take them one by one",
+  "show": [
+   "café table with empty plates and cups",
+   "four friends each holding out their own bank card at once",
+   "Sam as a waiter in an apron holding a card machine, smiling"
+  ],
+  "hook": "four cards held out at once, one each",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam",
+   "omid",
+   "zara",
+   "sam"
+  ],
+  "reply": "Fine by me, one by one then.",
+  "reply_show": "the waiter taps the first card on his machine with a smile",
+  "reply_tr": {
+   "nl": "Prima, dan één voor één.",
+   "de": "Gern, dann einzeln.",
+   "fr": "Pas de souci, un par un alors.",
+   "es": "Vale, entonces uno por uno.",
+   "it": "Va bene, allora uno alla volta.",
+   "pt": "Por mim tudo bem, um de cada vez.",
+   "tr": "Bana uyar, o zaman tek tek.",
+   "pl": "Nie ma sprawy, to po kolei.",
+   "uk": "Без проблем, тоді по черзі.",
+   "ar": "لا مانع، واحدًا تلو الآخر إذن.",
+   "fa": "مشکلی نیست، پس یکی‌یکی.",
+   "hi": "ठीक है, तो एक-एक करके।",
+   "zh": "没问题，那就一个一个来。",
+   "ja": "いいですよ、じゃあお一人ずつ。",
+   "ko": "좋아요, 그럼 한 분씩요."
+  }
+ },
+ "c_id_like_a_refund_not_a_replacement": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a shop's returns desk a man pushes back the new boxed kettle the clerk offers and holds out his open hand for his money",
+  "moment": "At a shop returns desk: a broken kettle with its lid hanging off sits on the counter; the clerk, Leila, slides a brand-new boxed kettle towards Adam with a hopeful smile; Adam firmly pushes the new box back with one hand and holds out his other open palm, where she has a few coins ready in a little tray beside the till",
+  "show": [
+   "returns desk with a broken kettle, lid hanging off",
+   "Leila as the clerk sliding a new boxed kettle forward",
+   "Adam pushing the new box back with one hand",
+   "Adam's other hand open palm up",
+   "small tray of coins beside the till"
+  ],
+  "hook": "pushing back the new box and holding out an open palm",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "leila"
   ]
  }
 }
