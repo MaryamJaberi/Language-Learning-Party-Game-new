@@ -47147,5 +47147,175 @@
    "ja": "もちろんです、四回の月払いにできますよ。",
    "ko": "물론이죠, 네 달 할부로 나눌 수 있어요."
   }
+ },
+ "c_ive_been_meaning_to_call_you_for_ages": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a woman finally phones an old friend, a dusty old photo of the two of them on her shelf, while the friend answers with a delighted face",
+  "moment": "Split scene with a thin vertical divider: on the left, Zara as a grown-up woman sits on her sofa holding the phone to her ear with a guilty, happy smile, beside her on the shelf a framed photo of her and Rosa young, with a little dust and a cobweb on its corner; on the right, Rosa in her kitchen answers her phone, her face lighting up with delight, hand on her heart",
+  "show": [
+   "Zara as a grown-up woman on the sofa with phone, guilty happy smile",
+   "framed photo of Zara and Rosa young with dust and a small cobweb",
+   "Rosa in her kitchen answering the phone, delighted, hand on heart"
+  ],
+  "hook": "the dusty old photo and the delighted face on the other end",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "rosa"
+  ],
+  "reply": "Oh, what a lovely surprise! I've missed you.",
+  "reply_show": "Rosa presses her hand to her heart and beams",
+  "reply_tr": {
+   "nl": "O, wat een leuke verrassing! Ik heb je gemist.",
+   "de": "Oh, was für eine schöne Überraschung! Ich habe dich vermisst.",
+   "fr": "Oh, quelle belle surprise ! Tu m'as manqué.",
+   "es": "¡Ay, qué sorpresa tan bonita! Te he echado de menos.",
+   "it": "Oh, che bella sorpresa! Mi sei mancata.",
+   "pt": "Ah, que surpresa tão boa! Tive saudades tuas.",
+   "tr": "Ah, ne güzel bir sürpriz! Seni özledim.",
+   "pl": "Och, jaka miła niespodzianka! Tęskniłam za tobą.",
+   "uk": "Ой, яка приємна несподіванка! Я сумувала за тобою.",
+   "ar": "يا لها من مفاجأة جميلة! اشتقت إليك.",
+   "fa": "وای، چه غافلگیری قشنگی! دلم برایت تنگ شده بود.",
+   "hi": "अरे, क्या प्यारा सरप्राइज़ है! मुझे तुम्हारी याद आई।",
+   "zh": "哎呀，真是惊喜！我好想你。",
+   "ja": "まあ、うれしい驚き！会いたかったわ。",
+   "ko": "어머, 정말 반가운 깜짝 전화네! 보고 싶었어."
+  }
+ },
+ "c_dont_be_late_next_time": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "outside a cinema a woman holding two tickets taps her wrist while her friend arrives running and out of breath",
+  "moment": "Outside a cinema in the evening: Nika stands by the entrance holding two tickets, arms crossed, tapping her bare wrist with one finger and giving a half-annoyed, half-smiling look; Adam arrives running, out of breath, hair messy, one hand raised in apology; through the glass doors the lobby is already empty",
+  "show": [
+   "cinema entrance in the evening",
+   "Nika holding two tickets, tapping her bare wrist, half-annoyed half-smiling",
+   "Adam running up out of breath, hand raised in apology",
+   "empty lobby behind the glass doors"
+  ],
+  "hook": "the finger tapping the wrist as he runs up",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Sorry, sorry, I promise I'll be early next time.",
+  "reply_show": "Adam puts his hand on his heart as if promising, still panting",
+  "reply_tr": {
+   "nl": "Sorry, sorry, ik beloof dat ik de volgende keer vroeg ben.",
+   "de": "Tut mir leid, ich verspreche, nächstes Mal bin ich früh da.",
+   "fr": "Désolé, désolé, je promets d'être en avance la prochaine fois.",
+   "es": "Perdón, perdón, te prometo que la próxima vez llego pronto.",
+   "it": "Scusa, scusa, prometto che la prossima volta arrivo in anticipo.",
+   "pt": "Desculpa, desculpa, prometo chegar cedo da próxima vez.",
+   "tr": "Pardon, pardon, söz veriyorum bir dahaki sefere erken gelirim.",
+   "pl": "Przepraszam, przepraszam, obiecuję, że następnym razem będę wcześniej.",
+   "uk": "Вибач, вибач, обіцяю наступного разу прийти раніше.",
+   "ar": "آسف، آسف، أعدك أن آتي مبكرًا في المرة القادمة.",
+   "fa": "ببخشید، ببخشید، قول می‌دهم دفعهٔ بعد زودتر بیایم.",
+   "hi": "माफ़ करना, माफ़ करना, वादा करता हूँ अगली बार जल्दी आऊँगा।",
+   "zh": "对不起对不起，我保证下次早点到。",
+   "ja": "ごめん、ごめん、次は早く来るって約束する。",
+   "ko": "미안, 미안, 다음엔 꼭 일찍 올게."
+  }
+ },
+ "c_the_landlord_still_hasnt_fixed_the_leak_we_reported_last_mon": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in a flat a bucket under a dripping ceiling is full to the brim, a row of older buckets beside it, while a woman looks at her phone with an unanswered message",
+  "moment": "In a flat living room: water drips from a brown stain on the ceiling into a bucket on the floor that is full to the brim; beside it stand two more buckets and a pile of wet towels, showing it has gone on for a long time; Leila holds her phone showing only one sent message bubble with no reply, and looks up at the ceiling with a fed-up frown; Omid empties another bucket at the sink",
+  "show": [
+   "brown water stain on the ceiling dripping",
+   "bucket full to the brim on the floor",
+   "two more buckets and a pile of wet towels beside it",
+   "Leila holding a phone with one sent bubble and no reply, fed-up frown",
+   "Omid emptying another bucket at the sink"
+  ],
+  "hook": "the overflowing bucket and the message with no reply",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ]
+ },
+ "c_im_trying_to_put_some_money_aside_each_month": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a young woman drops a few coins into a jar on her shelf, and a row of earlier jars shows the savings growing a little each month",
+  "moment": "At a bedroom shelf: Nika drops a few coins into a glass jar with a determined little smile; on the shelf beside it stands a neat row of identical glass jars, each one a little fuller than the last, rising like steps from left to right; on her desk lies a picture postcard of a sunny beach she is saving for",
+  "show": [
+   "bedroom shelf",
+   "Nika dropping a few coins into a glass jar, determined smile",
+   "row of identical jars each a little fuller, rising like steps",
+   "picture postcard of a sunny beach on the desk"
+  ],
+  "hook": "the row of jars rising like steps",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_ill_travel_offseason_next_time_to_dodge_the_crowds": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a tourist squeezed in a packed summer crowd at a famous fountain holds up a phone photo of the same square empty under autumn leaves",
+  "moment": "At a famous city square with a fountain in hot summer: Sam is squeezed in a packed crowd of tourists with sun hats, selfie sticks and umbrellas, sweating, barely able to see the fountain; he holds up his phone showing a picture of the same square completely empty under falling autumn leaves; Leila next to him nods firmly, fanning herself",
+  "show": [
+   "famous square with a fountain in hot summer",
+   "Sam squeezed in a packed crowd of tourists with sun hats and selfie sticks, sweating",
+   "phone showing the same square empty under autumn leaves",
+   "Leila fanning herself, nodding firmly"
+  ],
+  "hook": "the packed summer square against the empty autumn photo",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
