@@ -98,6 +98,18 @@ public class MainActivity extends Activity {
                             return;
                         }
                     }
+                    if ("myket".equals(BuildConfig.STORE_CHANNEL)) {
+                        try {
+                            Intent intent = new Intent(Intent.ACTION_VIEW);
+                            intent.setData(Uri.parse("myket://comment?id=" + pkg));
+                            intent.setPackage("ir.mservices.market");
+                            startActivity(intent);
+                            return;
+                        } catch (Exception ignored) {
+                            openExternally(Uri.parse("https://myket.ir/app/" + pkg));
+                            return;
+                        }
+                    }
                     openExternally(Uri.parse("https://play.google.com/store/apps/details?id=" + pkg));
                 }
             });
