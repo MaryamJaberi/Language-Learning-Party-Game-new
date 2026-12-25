@@ -45639,5 +45639,106 @@
   "cast": [
    "leila"
   ]
+ },
+ "c_ill_take_the_receipt_in_case_i_need_to_exchange_it": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a clothes shop till a customer holds up a sweater against herself doubtfully and reaches for the long paper receipt the cashier hands over",
+  "moment": "At a clothes shop till: Leila holds a folded striped sweater against herself and tilts her head, unsure about the size; with her other hand she takes a long blank paper receipt that the smiling cashier, Zara as a grown-up woman, holds out to her; on the shelf behind are the same sweaters in other sizes, from small to large",
+  "show": [
+   "clothes shop till",
+   "Leila holding a striped sweater against herself, unsure",
+   "Zara as a grown-up woman cashier handing over a long blank paper receipt",
+   "shelf behind with the same sweater in smaller and larger sizes"
+  ],
+  "hook": "the receipt taken while she doubts the size",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Of course, I'll pop it in the bag.",
+  "reply_show": "Zara folds the receipt and tucks it into the shopping bag",
+  "reply_tr": {
+   "nl": "Natuurlijk, ik doe hem in de tas.",
+   "de": "Natürlich, ich lege ihn in die Tüte.",
+   "fr": "Bien sûr, je le mets dans le sac.",
+   "es": "Claro, se lo meto en la bolsa.",
+   "it": "Certo, lo metto nella borsa.",
+   "pt": "Claro, ponho-o no saco.",
+   "tr": "Tabii, poşetin içine koyuyorum.",
+   "pl": "Oczywiście, włożę go do torby.",
+   "uk": "Звісно, покладу його в пакет.",
+   "ar": "طبعًا، سأضعه في الكيس.",
+   "fa": "حتماً، می‌گذارمش توی کیسه.",
+   "hi": "ज़रूर, मैं इसे थैले में रख देती हूँ।",
+   "zh": "当然，我放进袋子里。",
+   "ja": "もちろん、袋に入れておきますね。",
+   "ko": "물론이죠, 봉투에 넣어 드릴게요."
+  }
+ },
+ "c_ill_leave_the_key_with_the_neighbour_if_youre_back_after_ten": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the evening a man hands his house key to the friendly old neighbour next door, while his son's dark house window shows nobody home yet",
+  "moment": "In the evening on two neighbouring doorsteps: Omid hands a house key on a keyring to Yusuf, the older neighbour in slippers at the next door; Omid points to his own front door, whose windows are dark; above, the night sky with a moon; Yusuf nods and puts the key into his vest pocket",
+  "show": [
+   "two neighbouring front doors in the evening",
+   "Omid handing a house key on a keyring to Yusuf",
+   "Yusuf in slippers nodding, putting the key in his vest pocket",
+   "Omid's house with dark windows",
+   "night sky with a moon"
+  ],
+  "hook": "the key passing between two doorsteps at night",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "yusuf"
+  ]
+ },
+ "c_the_smoke_alarm_needs_a_new_battery_it_beeped_twice_last_nig": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a sleepy man in pyjamas stands on a chair under a ceiling smoke alarm with a blinking red light, holding a new battery",
+  "moment": "In a hallway in the morning: Sam in pyjamas with messy hair and dark circles under his eyes stands on a kitchen chair, reaching up to a round white smoke alarm on the ceiling whose small red light blinks with little flash lines; in his other hand he holds a new battery; the old battery lies on the floor; Leila in a dressing gown holds the chair steady and yawns",
+  "show": [
+   "round white smoke alarm on the ceiling with a blinking red light",
+   "Sam in pyjamas on a chair with dark circles, holding a new battery",
+   "old battery on the floor",
+   "Leila in a dressing gown holding the chair, yawning"
+  ],
+  "hook": "the blinking red light and the tired faces after a broken night",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
