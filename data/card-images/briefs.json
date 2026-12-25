@@ -48015,5 +48015,173 @@
   "cast": [
    "nika"
   ]
+ },
+ "c_dont_finish_that_bottle_we_still_have_to_drive": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a friends' dinner a man reaches to pour the last of the wine, and his wife covers his glass with her hand and jingles the car keys",
+  "moment": "At a dinner table at friends' house in the evening: Omid, smiling, tips the nearly empty wine bottle towards his glass; Zara as a grown-up woman sitting next to him gently puts her palm flat over the top of his glass and with the other hand holds up and jingles the car keys, raising her eyebrows with a teasing smile; through the window their car is parked outside in the dark",
+  "show": [
+   "dinner table in the evening",
+   "Omid tipping a nearly empty wine bottle towards his glass",
+   "Zara as a grown-up woman with her palm flat over his glass",
+   "car keys held up in Zara's other hand",
+   "car parked outside the window in the dark"
+  ],
+  "hook": "the palm over the glass and the car keys held up",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Fair enough, water for me then.",
+  "reply_show": "Omid puts the bottle down with a laugh and reaches for the water jug",
+  "reply_tr": {
+   "nl": "Terecht, dan water voor mij.",
+   "de": "Stimmt, dann Wasser für mich.",
+   "fr": "D'accord, de l'eau pour moi alors.",
+   "es": "Tienes razón, agua para mí entonces.",
+   "it": "Giusto, allora acqua per me.",
+   "pt": "Tens razão, água para mim então.",
+   "tr": "Haklısın, bana su o zaman.",
+   "pl": "Racja, to dla mnie woda.",
+   "uk": "Справедливо, тоді мені води.",
+   "ar": "معك حق، ماء لي إذن.",
+   "fa": "حق با توست، پس برای من آب.",
+   "hi": "ठीक है, तो मेरे लिए पानी।",
+   "zh": "好吧，那我喝水。",
+   "ja": "そうだね、じゃあ水にするよ。",
+   "ko": "그래, 그럼 난 물로 할게."
+  }
+ },
+ "c_ill_skip_the_starter_im_not_that_hungry": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant an old woman closes the menu, pats her tummy and waves away the starter, while the waiter nods and writes",
+  "moment": "At a cosy restaurant table: a waiter in an apron (Adam) stands with a small notepad and points his pen towards a passing tray of little starter bowls; Rosa, sitting at the table with a half-eaten bread basket in front of her, closes her menu, pats her tummy with one hand and politely raises the other palm with a small smile to say no thanks",
+  "show": [
+   "cosy restaurant table",
+   "Adam as a waiter in an apron with a notepad, pointing his pen at a tray of small starter bowls",
+   "Rosa closing her menu, patting her tummy, palm raised politely",
+   "half-eaten bread basket in front of her"
+  ],
+  "hook": "the hand patting her tummy next to the half-eaten bread basket",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ],
+  "reply": "No problem, just the main course then.",
+  "reply_show": "Adam nods and crosses something out on his notepad with a friendly smile",
+  "reply_tr": {
+   "nl": "Geen probleem, dan alleen het hoofdgerecht.",
+   "de": "Kein Problem, dann nur das Hauptgericht.",
+   "fr": "Pas de problème, juste le plat principal alors.",
+   "es": "No hay problema, solo el plato principal entonces.",
+   "it": "Nessun problema, solo il secondo allora.",
+   "pt": "Sem problema, só o prato principal então.",
+   "tr": "Sorun değil, o zaman sadece ana yemek.",
+   "pl": "Nie ma problemu, w takim razie tylko danie główne.",
+   "uk": "Без проблем, тоді лише основну страву.",
+   "ar": "لا مشكلة، الطبق الرئيسي فقط إذن.",
+   "fa": "مشکلی نیست، پس فقط غذای اصلی.",
+   "hi": "कोई बात नहीं, तो सिर्फ़ मेन कोर्स।",
+   "zh": "没问题，那就只要主菜。",
+   "ja": "かしこまりました、ではメインだけですね。",
+   "ko": "알겠습니다, 그럼 메인 요리만 드릴게요."
+  }
+ },
+ "c_the_away_support_carried_the_team_more_than_the_pitch_did": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "in a half-empty rainy stadium one corner of travelling fans in matching scarves stands and cheers, while the tired players on a muddy pitch turn towards them and lift their arms",
+  "moment": "In a rainy football stadium: the home stands are half empty and grey; in one packed corner the travelling fans stand in matching blue-and-yellow scarves, arms up and cheering, among them Sam and Ryan, a 14-year-old boy, shouting with joy; on the waterlogged muddy pitch below, two tired, mud-covered players in blue-and-yellow turn towards that corner and raise their arms in thanks",
+  "show": [
+   "rainy stadium with half-empty grey home stands",
+   "one packed corner of fans in matching blue-and-yellow scarves cheering",
+   "Sam and Ryan as a 14-year-old boy among them, shouting with joy",
+   "muddy waterlogged pitch",
+   "two tired muddy players turning to the fans, arms raised in thanks"
+  ],
+  "hook": "the one bright packed corner the muddy players turn to",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "scoreboards",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "ryan"
+  ]
+ },
+ "c_could_you_leave_a_spare_key_with_someone_we_both_trust": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at the front door with suitcases a couple holds up a spare key, and one nods towards the grandmother next door watering her plants",
+  "moment": "At the front door of a house, suitcases packed beside them: Leila holds up a single spare key between two fingers and looks at Sam with a questioning face; Sam, holding a suitcase handle, smiles and points with his thumb over the low hedge, where Rosa is watering her plants in the next garden and waves cheerfully",
+  "show": [
+   "front door with packed suitcases",
+   "Leila holding up a single spare key, questioning look",
+   "Sam with a suitcase, pointing with his thumb over the hedge",
+   "Rosa in the next garden with a watering can, waving cheerfully"
+  ],
+  "hook": "the spare key held up and the thumb pointing at the trusted neighbour",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam",
+   "rosa"
+  ],
+  "reply": "Let's give it to Rosa next door.",
+  "reply_show": "Sam's thumb points over the hedge at Rosa, who waves back",
+  "reply_tr": {
+   "nl": "Laten we hem aan Rosa van hiernaast geven.",
+   "de": "Geben wir ihn Rosa von nebenan.",
+   "fr": "Donnons-la à Rosa, la voisine.",
+   "es": "Démosela a Rosa, la vecina.",
+   "it": "Diamola a Rosa, la vicina.",
+   "pt": "Vamos dá-la à Rosa, a vizinha.",
+   "tr": "Yan komşu Rosa'ya verelim.",
+   "pl": "Dajmy go Rosie z sąsiedztwa.",
+   "uk": "Давай віддамо його Розі по сусідству.",
+   "ar": "لنعطه لروزا جارتنا.",
+   "fa": "بدهیمش به رزا، همسایهٔ بغلی.",
+   "hi": "चलो इसे पड़ोस वाली रोज़ा को दे देते हैं।",
+   "zh": "交给隔壁的罗莎吧。",
+   "ja": "隣のローザに預けよう。",
+   "ko": "옆집 로사한테 맡기자."
+  }
  }
 }

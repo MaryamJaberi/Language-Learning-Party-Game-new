@@ -77059,6 +77059,10 @@
    "total": 9,
    "note": "blue jacket in grey crowd, both on phone waving"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Tony is listening. Yusuf is the one saying \"I'll be the one in the blue jacket\" to Tony. A jacket clearly visible.",
   "cast": [
    "adam",
@@ -77066,11 +77070,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2965,
@@ -82725,6 +82725,10 @@
    "total": 9,
    "note": "bunting, chairs up inside, Zara at door, Yusuf tips cap"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Adam is smiling. Nora is listening. Adam is the one saying \"We're closed on public holidays\" to Nora.",
   "cast": [
    "yusuf",
@@ -82732,11 +82736,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3172,
@@ -87676,17 +87676,17 @@
    "total": 9,
    "note": "cold tea, finished jigsaw, phone, sunset"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Nika is talking. Omid is listening. Nika is the one saying \"Don't leave me on hold without saying how long\" to Omid.",
   "cast": [
    "omid"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3385,
@@ -92156,17 +92156,17 @@
    "total": 9,
    "note": "keys on hook, bag, bakery across street, car parked"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Eva is talking. Sara is listening. Eva is the one saying \"I'll walk that short trip instead of starting the car\" to Sara. A car clearly visible.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3574,
@@ -93707,14 +93707,17 @@
   "en": "I'll skip the starter; I'm not that hungry",
   "character": "nika",
   "file": "c_ill_skip_the_starter_im_not_that_hungry.webp",
-  "prompt": "Card illustration for the phrase \"I'll skip the starter; I'm not that hungry\". Setting: at a restaurant table. Nika looks sad. A waiter is smiling. Nika is the one saying \"I'll skip the starter; I'm not that hungry\" to a waiter. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll skip the starter; I'm not that hungry\". What a learner must understand from the picture alone: in a restaurant an old woman closes the menu, pats her tummy and waves away the starter, while the waiter nods and writes. The moment: At a cosy restaurant table: a waiter in an apron (Adam) stands with a small notepad and points his pen towards a passing tray of little starter bowls; Rosa, sitting at the table with a half-eaten bread basket in front of her, closes her menu, pats her tummy with one hand and politely raises the other palm with a small smile to say no thanks. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: cosy restaurant table, Adam as a waiter in an apron with a notepad, pointing his pen at a tray of small starter bowls, Rosa closing her menu, patting her tummy, palm raised politely, half-eaten bread basket in front of her. The detail that makes it stick: the hand patting her tummy next to the half-eaten bread basket. Two people talk: the first person says \"I'll skip the starter; I'm not that hungry\" and the second person answers \"No problem, just the main course then.\". Show the answer through action and objects, never as words: Adam nods and crosses something out on his notepad with a friendly smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a restaurant table. Nika looks sad. A waiter is smiling. Nika is the one saying \"I'll skip the starter; I'm not that hungry\" to a waiter.",
   "cast": [
-   "nika"
+   "rosa",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3635,
@@ -94891,17 +94894,17 @@
    "total": 8,
    "note": "phone, finger on plain calendar, small stickers, study books"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Rosa is smiling. A doctor looks thoughtful and unsure. Rosa is the one saying \"Could you move my appointment to later in the week?\" to a doctor.",
   "cast": [
    "nika"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3682,
@@ -96643,15 +96646,18 @@
   "en": "Could you leave a spare key with someone we both trust?",
   "character": "kim",
   "file": "c_could_you_leave_a_spare_key_with_someone_we_both_trust.webp",
-  "prompt": "Card illustration for the phrase \"Could you leave a spare key with someone we both trust?\". Setting: in a cozy family living room. Leila is talking. Rosa looks thoughtful and unsure. Leila is the one saying \"Could you leave a spare key with someone we both trust?\" to Rosa. A key clearly visible. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could you leave a spare key with someone we both trust?\". What a learner must understand from the picture alone: at the front door with suitcases a couple holds up a spare key, and one nods towards the grandmother next door watering her plants. The moment: At the front door of a house, suitcases packed beside them: Leila holds up a single spare key between two fingers and looks at Sam with a questioning face; Sam, holding a suitcase handle, smiles and points with his thumb over the low hedge, where Rosa is watering her plants in the next garden and waves cheerfully. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: front door with packed suitcases, Leila holding up a single spare key, questioning look, Sam with a suitcase, pointing with his thumb over the hedge, Rosa in the next garden with a watering can, waving cheerfully. The detail that makes it stick: the spare key held up and the thumb pointing at the trusted neighbour. Two people talk: the first person says \"Could you leave a spare key with someone we both trust?\" and the second person answers \"Let's give it to Rosa next door.\". Show the answer through action and objects, never as words: Sam's thumb points over the hedge at Rosa, who waves back. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Leila is talking. Rosa looks thoughtful and unsure. Leila is the one saying \"Could you leave a spare key with someone we both trust?\" to Rosa.",
   "cast": [
    "leila",
+   "sam",
    "rosa"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3753,
@@ -99842,17 +99848,17 @@
    "total": 10,
    "note": "bags on both shoulders, stuffed bin, queue behind"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an airport terminal. Tony is talking. Eva is listening. Tony is the one saying \"Never again will I fly with that amount of hand luggage\" to Eva. A suitcase clearly visible.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3881,
@@ -113812,15 +113818,17 @@
   "en": "The away support carried the team more than the pitch did",
   "character": "omid",
   "file": "c_the_away_support_carried_the_team_more_than_the_pitch_did.webp",
-  "prompt": "Card illustration for the phrase \"The away support carried the team more than the pitch did\". Setting: in a green park. Timo is smiling. Rona is listening. Timo is the one saying \"The away support carried the team more than the pitch did\" to Rona. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Rona is a 14-year-old Afghan-Iranian girl with a high ponytail and a football jersey. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The away support carried the team more than the pitch did\". What a learner must understand from the picture alone: in a half-empty rainy stadium one corner of travelling fans in matching scarves stands and cheers, while the tired players on a muddy pitch turn towards them and lift their arms. The moment: In a rainy football stadium: the home stands are half empty and grey; in one packed corner the travelling fans stand in matching blue-and-yellow scarves, arms up and cheering, among them Sam and Ryan, a 14-year-old boy, shouting with joy; on the waterlogged muddy pitch below, two tired, mud-covered players in blue-and-yellow turn towards that corner and raise their arms in thanks. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: rainy stadium with half-empty grey home stands, one packed corner of fans in matching blue-and-yellow scarves cheering, Sam and Ryan as a 14-year-old boy among them, shouting with joy, muddy waterlogged pitch, two tired muddy players turning to the fans, arms raised in thanks. The detail that makes it stick: the one bright packed corner the muddy players turn to. Do not show: text, numbers, letters, signs with writing, scoreboards, logos, clocks, music notes or sound marks. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Timo is smiling. Rona is listening. Timo is the one saying \"The away support carried the team more than the pitch did\" to Rona.",
   "cast": [
-   "timo",
-   "rona"
+   "sam",
+   "ryan"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4477,
@@ -115615,15 +115623,17 @@
   "en": "Don't finish that bottle; we still have to drive",
   "character": "omid",
   "file": "c_dont_finish_that_bottle_we_still_have_to_drive.webp",
-  "prompt": "Card illustration for the phrase \"Don't finish that bottle; we still have to drive\". Setting: on a city street. Omid is smiling. Luca is listening. Omid is the one saying \"Don't finish that bottle; we still have to drive\" to Luca. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Don't finish that bottle; we still have to drive\". What a learner must understand from the picture alone: at a friends' dinner a man reaches to pour the last of the wine, and his wife covers his glass with her hand and jingles the car keys. The moment: At a dinner table at friends' house in the evening: Omid, smiling, tips the nearly empty wine bottle towards his glass; Zara as a grown-up woman sitting next to him gently puts her palm flat over the top of his glass and with the other hand holds up and jingles the car keys, raising her eyebrows with a teasing smile; through the window their car is parked outside in the dark. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: dinner table in the evening, Omid tipping a nearly empty wine bottle towards his glass, Zara as a grown-up woman with her palm flat over his glass, car keys held up in Zara's other hand, car parked outside the window in the dark. The detail that makes it stick: the palm over the glass and the car keys held up. Two people talk: the first person says \"Don't finish that bottle; we still have to drive\" and the second person answers \"Fair enough, water for me then.\". Show the answer through action and objects, never as words: Omid puts the bottle down with a laugh and reaches for the water jug. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a city street. Omid is smiling. Luca is listening. Omid is the one saying \"Don't finish that bottle; we still have to drive\" to Luca.",
   "cast": [
    "omid",
-   "luca"
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4551,
@@ -116975,6 +116985,10 @@
    "total": 10,
    "note": "glossy phone photo against half-built hotel and empty pool"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is smiling. Omid is listening. Eva is the one saying \"The resort looked nothing like the photos\" to Omid.",
   "cast": [
    "leila",
@@ -116982,11 +116996,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4602,
@@ -156736,6 +156746,10 @@
    "total": 8,
    "note": "retry 1 (first was a plain dinner); worried letter, shh gesture, kids watching"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a bedroom. Nika is talking. Timo looks thoughtful and unsure. Nika is the one saying \"Can we talk about this when the children are in bed, not across the table?\" to Timo.",
   "cast": [
    "sam",
@@ -156745,11 +156759,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 6344,
