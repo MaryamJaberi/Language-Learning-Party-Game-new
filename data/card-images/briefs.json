@@ -47915,5 +47915,105 @@
    "ja": "そうだね。今夜あとで。",
    "ko": "당신 말이 맞아. 이따 밤에."
   }
+ },
+ "c_were_closed_on_public_holidays": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "on a festive holiday morning an old man finds the cafe dark, chairs up on the tables, and the owner opens the door a crack to tell him kindly",
+  "moment": "On a quiet street decorated with festive bunting and flags: Yusuf stands at a cafe door holding an empty shopping bag, looking puzzled; inside the cafe is dark, the chairs are upside down on the tables and the lights are off; Zara as a grown-up woman in a dressing gown has opened the door just a crack and gives an apologetic smile, one hand pointing up at the festive bunting over the street",
+  "show": [
+   "quiet street with festive bunting and flags",
+   "Yusuf at the cafe door with an empty shopping bag, puzzled",
+   "dark cafe inside with chairs upside down on the tables",
+   "Zara as a grown-up woman in a dressing gown opening the door a crack, apologetic smile, pointing at the bunting"
+  ],
+  "hook": "the chairs upside down on the tables under the festive bunting",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "zara"
+  ],
+  "reply": "Oh, of course! I'll come back tomorrow.",
+  "reply_show": "Yusuf laughs at himself and tips his cap",
+  "reply_tr": {
+   "nl": "O, natuurlijk! Ik kom morgen terug.",
+   "de": "Ach, natürlich! Ich komme morgen wieder.",
+   "fr": "Ah, bien sûr ! Je reviendrai demain.",
+   "es": "¡Ah, claro! Vuelvo mañana.",
+   "it": "Ah, certo! Torno domani.",
+   "pt": "Ah, claro! Volto amanhã.",
+   "tr": "Ah, tabii ya! Yarın gelirim.",
+   "pl": "Ach, oczywiście! Wrócę jutro.",
+   "uk": "А, звісно! Прийду завтра.",
+   "ar": "آه، بالطبع! سأعود غدًا.",
+   "fa": "آه، البته! فردا برمی‌گردم.",
+   "hi": "अरे, बिल्कुल! मैं कल आऊँगा।",
+   "zh": "哦，对啊！我明天再来。",
+   "ja": "ああ、そうか！明日また来るよ。",
+   "ko": "아, 그렇지! 내일 다시 올게요."
+  }
+ },
+ "c_never_again_will_i_fly_with_that_amount_of_hand_luggage": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "in a plane aisle a sweating man struggles to push his third bulging bag into a full overhead bin while a queue of passengers waits behind him",
+  "moment": "Inside a plane during boarding: Sam stands in the narrow aisle, red-faced and sweating, a backpack on his back, a bag on each shoulder, pushing a bulging suitcase with both hands into an overhead bin that is already stuffed and won't close; behind him a long queue of passengers waits with tired faces, one tapping her foot",
+  "show": [
+   "narrow plane aisle during boarding",
+   "Sam red-faced and sweating with a backpack and a bag on each shoulder",
+   "bulging suitcase pushed into an overhead bin that won't close",
+   "long queue of tired passengers waiting behind him"
+  ],
+  "hook": "the overhead bin that won't close and the queue behind",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_could_you_move_my_appointment_to_later_in_the_week": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a student on the phone points at her wall calendar where a tooth sticker and an exam book sticker sit on the same day",
+  "moment": "In a student bedroom: Nika holds her phone to her ear with a polite, slightly stressed face; with her other hand she points at a plain paper wall calendar with empty squares, where one single square has both a small tooth sticker and a small book sticker on it, and she slides her finger along to an empty square further along the same row; a pile of study books lies open on her desk",
+  "show": [
+   "student bedroom",
+   "Nika on the phone, polite slightly stressed face",
+   "plain wall calendar with empty squares",
+   "one square with both a tooth sticker and a book sticker",
+   "her finger sliding to an empty square further along the row",
+   "open study books piled on the desk"
+  ],
+  "hook": "the tooth and the book stickers clashing on the same square",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
  }
 }
