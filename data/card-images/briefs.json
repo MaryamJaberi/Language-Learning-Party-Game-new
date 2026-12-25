@@ -46576,5 +46576,1054 @@
    "adam",
    "leila"
   ]
+ },
+ "c_id_cook_more_if_the_kitchen_werent_the_size_of_a_cupboard": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a man in a tiny kitchen can't even open the oven door because he is squeezed in between the counter and the fridge, with a big cookbook he can't open",
+  "moment": "In a tiny Dutch flat kitchen no wider than a cupboard: Omid stands squeezed sideways between the fridge and the counter, elbows tucked in, trying to open the oven door, which bumps into his knees; a big open cookbook with only pictures of a feast is balanced on top of the kettle; pots hang right above his head; he looks at the cramped space with a comic, frustrated face",
+  "show": [
+   "tiny kitchen as narrow as a cupboard",
+   "Omid squeezed sideways between fridge and counter, elbows tucked in",
+   "oven door bumping his knees",
+   "big cookbook with pictures of a feast balanced on the kettle",
+   "pots hanging just above his head"
+  ],
+  "hook": "a whole feast in the cookbook and no room to turn around",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_shes_coming_down_with_something_ill_keep_her_home_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a mother feels her little daughter's warm forehead on the sofa and unpacks the school bag while the father looks on",
+  "moment": "In a living room in the evening: Mia, the 5-year-old, sits wrapped in a blanket on the sofa with flushed pink cheeks, a runny nose and a tissue, looking sleepy; Leila kneels beside her with the back of her hand on Mia's forehead and with the other hand takes the little school backpack off the sofa and puts it aside; Sam stands in the doorway holding a cup of warm tea, nodding",
+  "show": [
+   "Mia as a 5-year-old wrapped in a blanket on the sofa, flushed cheeks, runny nose, tissue",
+   "Leila kneeling with the back of her hand on Mia's forehead",
+   "Leila putting the little school backpack aside",
+   "Sam in the doorway with a cup of tea, nodding"
+  ],
+  "hook": "the hand on the warm forehead and the school bag put aside",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "mia",
+   "sam"
+  ],
+  "reply": "Good idea, I'll call the school in the morning.",
+  "reply_show": "Sam nods and lifts his phone from his pocket",
+  "reply_tr": {
+   "nl": "Goed idee, ik bel morgenochtend de school.",
+   "de": "Gute Idee, ich rufe morgen früh in der Schule an.",
+   "fr": "Bonne idée, j'appellerai l'école demain matin.",
+   "es": "Buena idea, llamo al colegio por la mañana.",
+   "it": "Buona idea, domattina chiamo la scuola.",
+   "pt": "Boa ideia, ligo para a escola de manhã.",
+   "tr": "İyi fikir, sabah okulu ararım.",
+   "pl": "Dobry pomysł, rano zadzwonię do szkoły.",
+   "uk": "Гарна ідея, зранку зателефоную до школи.",
+   "ar": "فكرة جيدة، سأتصل بالمدرسة في الصباح.",
+   "fa": "فکر خوبی است، صبح به مدرسه زنگ می‌زنم.",
+   "hi": "अच्छा विचार है, मैं सुबह स्कूल फ़ोन कर दूँगा।",
+   "zh": "好主意，我明早给学校打电话。",
+   "ja": "いい考えだね、朝に学校に電話するよ。",
+   "ko": "좋은 생각이야, 아침에 학교에 전화할게."
+  }
+ },
+ "c_ill_top_up_the_travel_card_before_we_go": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a station ticket machine a woman holds her travel card against the reader, its little bar filling up, while her friend waits by the gates with her own card ready",
+  "moment": "In a Dutch train station hall: Nika holds her travel card against the round reader of a ticket machine, and on its screen a little empty bar is filling up with turquoise; behind her the entrance gates have a red cross symbol on one and a green tick on another; Adam waits by the gates with his own card ready, looking back at her",
+  "show": [
+   "station ticket machine with a round card reader",
+   "Nika holding her travel card against the reader",
+   "screen with a little bar filling up",
+   "entrance gates with a red cross and a green tick symbol",
+   "Adam waiting by the gates with his card ready"
+  ],
+  "hook": "the empty bar filling up before the gates",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ]
+ },
+ "c_is_this_the_correct_platform": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "on a station platform a grandmother with a suitcase shows a station worker her ticket with a picture of a train and points down at the platform, unsure",
+  "moment": "On a Dutch station platform: Rosa with a rolling suitcase holds out her ticket, which shows only a small picture of a train and a sea wave, to Omid, a station worker in a uniform cap; she points down at the platform with a doubtful frown; a train with a sea wave symbol on its side is arriving at this very platform; Omid points at the arriving train and smiles",
+  "show": [
+   "station platform",
+   "Rosa with a rolling suitcase holding out a ticket showing a train and a sea wave",
+   "Rosa pointing down at the platform, unsure",
+   "Omid as a station worker in a uniform cap",
+   "train with a sea wave symbol arriving at this platform"
+  ],
+  "hook": "the same sea wave on her ticket and on the arriving train",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "reply": "Yes, this is it, and here it comes now.",
+  "reply_show": "Omid points at the arriving train with the same sea wave symbol and smiles",
+  "reply_tr": {
+   "nl": "Ja, hier is het, en daar komt hij al.",
+   "de": "Ja, hier ist es, und da kommt er schon.",
+   "fr": "Oui, c'est bien ici, et le voilà qui arrive.",
+   "es": "Sí, es aquí, y ahí viene ya.",
+   "it": "Sì, è questo, ed eccolo che arriva.",
+   "pt": "Sim, é aqui, e lá vem ele.",
+   "tr": "Evet, burası, işte geliyor.",
+   "pl": "Tak, to ten, o, właśnie nadjeżdża.",
+   "uk": "Так, це тут, і ось він уже їде.",
+   "ar": "نعم، هنا تمامًا، وها هو قادم الآن.",
+   "fa": "بله، همین‌جاست، آن هم دارد می‌آید.",
+   "hi": "हाँ, यही है, और लो, वह आ रही है।",
+   "zh": "对，就是这里，车来了。",
+   "ja": "はい、ここです。ほら、来ましたよ。",
+   "ko": "네, 여기 맞아요. 지금 들어오네요."
+  }
+ },
+ "c_i_still_print_the_important_stuff": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a grandfather at home keeps a thick ring binder of printed papers next to his tablet, while his grandson shows him the same thing on a phone",
+  "moment": "At a home desk: Yusuf proudly pats a thick ring binder full of printed pages with grey lines, a small home printer beside it pushing out one more sheet; his tablet lies face down next to it; Ryan, the 14-year-old grandson, holds up his phone with an amused grin, as if to say it's all on there; Yusuf taps the binder firmly with a twinkle in his eye",
+  "show": [
+   "home desk with a small printer pushing out a sheet",
+   "Yusuf patting a thick ring binder of printed pages with grey lines",
+   "tablet lying face down",
+   "Ryan as a 14-year-old holding up his phone with an amused grin"
+  ],
+  "hook": "the thick printed binder against the phone in the grandson's hand",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "ryan"
+  ]
+ },
+ "c_ill_set_a_reminder_for_the_second_dose_tonight": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at the kitchen table in the morning a woman has just taken one pill and sets a phone alarm with a moon symbol for the second one",
+  "moment": "At a kitchen table in the morning sun: Rosa has just swallowed a pill with a glass of water; in front of her is a small pill box with two compartments, one with a sun symbol now empty and one with a moon symbol still holding a pill; she taps her phone, whose screen shows a bell and a moon symbol",
+  "show": [
+   "kitchen table in morning sun",
+   "Rosa holding a glass of water, just taken a pill",
+   "pill box with an empty sun compartment and a full moon compartment",
+   "phone screen with a bell and a moon symbol"
+  ],
+  "hook": "the empty sun side and the full moon side of the pill box",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa"
+  ]
+ },
+ "c_no_sooner_had_we_sat_down_than_the_fire_alarm_went_off": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a restaurant a couple has just sat down with full plates when the ceiling alarm flashes red and everyone stands up to leave",
+  "moment": "In a restaurant: Sam and Leila have just sat down, napkins still being unfolded and steaming plates freshly placed in front of them; above them a red light on the ceiling alarm flashes with bold flash lines; all around, other diners stand up from their chairs and walk towards the exit, and a waiter waves everyone out; Sam and Leila look up open-mouthed, forks in mid-air",
+  "show": [
+   "restaurant with steaming plates just served",
+   "Sam and Leila just seated, napkins half unfolded, forks in mid-air",
+   "red flashing ceiling alarm with flash lines",
+   "other diners standing up and walking to the exit",
+   "waiter waving everyone out"
+  ],
+  "hook": "the steaming plates untouched as the red light flashes",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_theyre_calling_me_in_for_a_second_interview": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a young man in a shirt and tie answers a phone call and jumps with joy, holding up two fingers to his friend on the sofa",
+  "moment": "In a small flat living room: Adam in a smart shirt and tie, his hoodie thrown over a chair, holds his phone to his ear and with his other hand holds up two fingers, beaming; on the sofa Nika looks up from her laptop and claps; on the coffee table lies a folder with blank sheets and a tie still in its box",
+  "show": [
+   "small living room",
+   "Adam in a smart shirt and tie on the phone, beaming, holding up two fingers",
+   "hoodie thrown over a chair",
+   "Nika on the sofa clapping",
+   "folder with blank sheets on the coffee table"
+  ],
+  "hook": "two fingers held up during the phone call",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "That's brilliant, they must really like you!",
+  "reply_show": "Nika claps and jumps up from the sofa",
+  "reply_tr": {
+   "nl": "Geweldig, ze vinden je vast heel goed!",
+   "de": "Großartig, sie mögen dich bestimmt sehr!",
+   "fr": "Génial, ils doivent vraiment t'apprécier !",
+   "es": "¡Genial, seguro que les has encantado!",
+   "it": "Fantastico, devi piacergli proprio!",
+   "pt": "Que ótimo, devem gostar mesmo de ti!",
+   "tr": "Harika, seni gerçekten beğenmiş olmalılar!",
+   "pl": "Super, musisz im się naprawdę podobać!",
+   "uk": "Чудово, ти їм точно сподобався!",
+   "ar": "رائع، لا بد أنهم أعجبوا بك كثيرًا!",
+   "fa": "عالی است، حتماً خیلی ازت خوششان آمده!",
+   "hi": "शानदार, उन्हें तुम सच में पसंद आए होगे!",
+   "zh": "太棒了，他们肯定很喜欢你！",
+   "ja": "すごい、きっと気に入られたんだね！",
+   "ko": "대박, 너를 정말 마음에 들어 했나 봐!"
+  }
+ },
+ "c_the_neighbours_have_started_drilling_again_at_eight": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the early morning a man in pyjamas at breakfast covers his ears while the wall shakes from the neighbour's drill coming through it",
+  "moment": "In a flat kitchen in the early morning, sunrise in the window: Sam in pyjamas sits at the breakfast table with a coffee cup that wobbles, covering one ear and glaring at the wall; from the other side of the wall a drill bit pokes a little way through the plaster with dust puffing out and bold shake lines; a framed picture on the wall hangs crooked; Leila in a dressing gown rolls her eyes",
+  "show": [
+   "flat kitchen at sunrise",
+   "Sam in pyjamas covering one ear, glaring at the wall",
+   "wobbling coffee cup",
+   "drill bit poking through the wall with dust and shake lines",
+   "crooked framed picture",
+   "Leila in a dressing gown rolling her eyes"
+  ],
+  "hook": "the drill bit coming through the wall at breakfast",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_ill_bring_dessert_if_you_handle_the_main": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "two friends plan a dinner: one points to a cake in a recipe book, the other pats a big cooking pot",
+  "moment": "In a home kitchen: Zara as a grown-up woman holds up an open recipe book showing a picture of a cake and points at herself; across the counter Omid pats a big cooking pot and a chicken on a chopping board, pointing at himself too; between them on the counter are an empty cake tin and a big empty serving dish",
+  "show": [
+   "home kitchen counter",
+   "Zara as a grown-up woman holding a recipe book with a cake picture, pointing at herself",
+   "Omid patting a big cooking pot next to a chicken on a board, pointing at himself",
+   "empty cake tin and empty serving dish between them"
+  ],
+  "hook": "the cake for her and the big pot for him",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Deal, I'll do the chicken.",
+  "reply_show": "Omid shakes her hand over the counter, the pot beside him",
+  "reply_tr": {
+   "nl": "Afgesproken, ik doe de kip.",
+   "de": "Abgemacht, ich mache das Hähnchen.",
+   "fr": "Marché conclu, je m'occupe du poulet.",
+   "es": "Trato hecho, yo hago el pollo.",
+   "it": "Affare fatto, io faccio il pollo.",
+   "pt": "Combinado, eu faço o frango.",
+   "tr": "Anlaştık, tavuğu ben yaparım.",
+   "pl": "Umowa stoi, ja zrobię kurczaka.",
+   "uk": "Домовились, я приготую курку.",
+   "ar": "اتفقنا، سأطبخ الدجاج.",
+   "fa": "قبول، مرغ با من.",
+   "hi": "पक्का, चिकन मैं बनाऊँगा।",
+   "zh": "一言为定，鸡我来做。",
+   "ja": "決まりだね、チキンは僕が作るよ。",
+   "ko": "좋아, 닭 요리는 내가 할게."
+  }
+ },
+ "c_it_was_really_good_to_see_you_again": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at the door at the end of an evening two old friends hug goodbye warmly while one already has her coat on and the taxi waits outside",
+  "moment": "At an open front door at night: Rosa, in her coat with her handbag, gives Leila a warm goodbye hug on the doorstep; behind them on the hall table stand two empty teacups and an open old photo album with pictures of the two of them young; outside a taxi with its headlights on waits at the kerb",
+  "show": [
+   "open front door at night",
+   "Rosa in her coat hugging Leila goodbye on the doorstep",
+   "hall table with two empty teacups and an open photo album of them young",
+   "taxi waiting outside with headlights on"
+  ],
+  "hook": "the old photo album and the goodbye hug",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "leila"
+  ],
+  "reply": "You too, let's not leave it so long next time.",
+  "reply_show": "Leila holds Rosa's hands and smiles warmly at the door",
+  "reply_tr": {
+   "nl": "Jij ook, laten we het de volgende keer niet zo lang laten duren.",
+   "de": "Dich auch, lass uns beim nächsten Mal nicht so lange warten.",
+   "fr": "Toi aussi, ne laissons pas passer autant de temps la prochaine fois.",
+   "es": "A ti también, que la próxima vez no pase tanto tiempo.",
+   "it": "Anche per me, la prossima volta non aspettiamo così tanto.",
+   "pt": "A ti também, da próxima vez não deixemos passar tanto tempo.",
+   "tr": "Ben de, bir dahaki sefere bu kadar uzun süre bırakmayalım.",
+   "pl": "Ciebie też, następnym razem nie czekajmy tak długo.",
+   "uk": "Тебе теж, наступного разу не будемо так довго чекати.",
+   "ar": "وأنا كذلك، لنلتقِ قبل مرور كل هذا الوقت في المرة القادمة.",
+   "fa": "من هم همین‌طور، دفعهٔ بعد این‌قدر طولش ندهیم.",
+   "hi": "मुझे भी, अगली बार इतना लंबा इंतज़ार मत करना।",
+   "zh": "我也是，下次别隔这么久了。",
+   "ja": "私もよ、次はこんなに間をあけないようにしようね。",
+   "ko": "나도, 다음엔 이렇게 오래 걸리지 말자."
+  }
+ },
+ "c_id_rather_play_poorly_than_sit_on_the_bench_all_season": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "on the substitutes' bench a teenage girl in a clean, spotless kit pleads with the coach while her teammates play muddy on the pitch",
+  "moment": "At the side of a muddy football pitch: Rona, the 14-year-old cousin, sits on the substitutes' bench in a completely clean, spotless kit with shiny boots, leaning towards the coach, Omid, with pleading hands pressed together; on the pitch behind them her teammates are covered in mud, running after the ball; Omid rubs his chin, thinking",
+  "show": [
+   "muddy football pitch",
+   "Rona as a 14-year-old on the bench in a spotless clean kit and shiny boots, pleading hands",
+   "Omid as the coach rubbing his chin, thinking",
+   "muddy teammates running after the ball behind them"
+  ],
+  "hook": "the spotless kit on the bench against the muddy players",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rona",
+   "omid"
+  ]
+ },
+ "c_has_the_bloodtest_result_come_through_yet": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a patient with a small plaster on the inside of his arm leans anxiously over the clinic counter while the assistant scrolls her screen",
+  "moment": "At a clinic counter: Yusuf leans over the counter with a small round plaster on the inside of his elbow from a blood test, holding his sleeve up and looking hopeful but anxious; behind the counter Leila as the medical assistant looks at her computer screen, scrolling with the mouse, and starts to nod with a reassuring smile; on the counter stands a small rack of empty test tubes with coloured caps",
+  "show": [
+   "clinic counter",
+   "Yusuf with a small round plaster on the inside of his elbow, sleeve rolled up, anxious and hopeful",
+   "Leila as a medical assistant scrolling on her computer, starting to nod",
+   "small rack of empty test tubes with coloured caps"
+  ],
+  "hook": "the plaster on the arm and the eyes on the screen",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "leila"
+  ],
+  "reply": "Yes, it's just come in, and it all looks fine.",
+  "reply_show": "Leila turns to Yusuf with a big reassuring smile and a thumbs up",
+  "reply_tr": {
+   "nl": "Ja, hij is net binnen, en alles ziet er goed uit.",
+   "de": "Ja, es ist gerade gekommen, und alles sieht gut aus.",
+   "fr": "Oui, il vient d'arriver, et tout a l'air normal.",
+   "es": "Sí, acaba de llegar, y todo está bien.",
+   "it": "Sì, è appena arrivato, ed è tutto a posto.",
+   "pt": "Sim, acabou de chegar, e está tudo bem.",
+   "tr": "Evet, az önce geldi, her şey yolunda görünüyor.",
+   "pl": "Tak, właśnie przyszedł i wszystko wygląda dobrze.",
+   "uk": "Так, щойно надійшов, і все виглядає добре.",
+   "ar": "نعم، وصلت للتو، وكل شيء يبدو جيدًا.",
+   "fa": "بله، همین الان رسید و همه چیز خوب است.",
+   "hi": "हाँ, अभी-अभी आया है, और सब ठीक दिख रहा है।",
+   "zh": "来了，刚出来，一切正常。",
+   "ja": "はい、ちょうど届きました。すべて問題ありませんよ。",
+   "ko": "네, 방금 나왔어요. 다 괜찮네요."
+  }
+ },
+ "c_its_a_lovely_flat_on_paper": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a couple at a flat viewing compares a glossy brochure picture of a bright, spacious room with the dark, cramped room they are actually standing in",
+  "moment": "At a flat viewing: Adam holds up a glossy brochure showing a picture of a huge, sunny room with big windows and plants; behind the brochure, the real room they are standing in is tiny, dark, with a small window facing a brick wall, a damp patch on the ceiling and a bare light bulb; Nika beside him raises one eyebrow sceptically; the estate agent, Omid, smiles too widely in the doorway",
+  "show": [
+   "glossy brochure with a picture of a huge sunny room",
+   "real room tiny and dark with a small window facing a brick wall",
+   "damp patch on the ceiling and bare bulb",
+   "Adam holding up the brochure",
+   "Nika raising one eyebrow",
+   "Omid as estate agent smiling too widely in the doorway"
+  ],
+  "hook": "the sunny brochure picture held up against the dark real room",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika",
+   "omid"
+  ]
+ },
+ "c_my_rent_takes_up_most_of_my_salary": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a young man at his table splits his pay into piles of coins: almost everything goes to a little house-shaped money box, only a few coins are left for food and fun",
+  "moment": "At a kitchen table: Adam pushes a huge pile of coins towards a money box shaped like a little house, which is almost overflowing; next to it there are only two tiny piles of a few coins, one beside a small picture of a shopping basket and one beside a small picture of a cinema ticket; Adam rests his chin on his other hand with a resigned sigh",
+  "show": [
+   "kitchen table",
+   "huge pile of coins pushed towards a house-shaped money box",
+   "two tiny piles of coins beside a shopping basket picture and a cinema ticket picture",
+   "Adam resting his chin on his hand with a resigned sigh"
+  ],
+  "hook": "the huge pile for the house and the tiny piles for everything else",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_can_we_phase_it_rather_than_pay_all_at_once": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a furniture shop a woman asks the salesman whether she can pay for a sofa in parts, splitting a stack of coins into several small piles",
+  "moment": "In a furniture shop next to a big new sofa: Leila sits at the sales desk and with her finger splits one tall stack of coins into four small equal piles in a row; Sam, the salesman, leans in and watches with interest; behind them the sofa stands with a little blank tag hanging from it",
+  "show": [
+   "furniture shop with a big new sofa",
+   "Leila splitting one tall coin stack into four small equal piles",
+   "Sam as salesman leaning in, watching",
+   "blank tag on the sofa"
+  ],
+  "hook": "one tall stack becoming four small piles",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Sure, we can split it into four monthly payments.",
+  "reply_show": "Sam nods and taps each of the four little piles in turn",
+  "reply_tr": {
+   "nl": "Natuurlijk, we kunnen het in vier maandelijkse termijnen verdelen.",
+   "de": "Klar, wir können es in vier Monatsraten aufteilen.",
+   "fr": "Bien sûr, on peut le répartir en quatre mensualités.",
+   "es": "Claro, podemos dividirlo en cuatro pagos mensuales.",
+   "it": "Certo, possiamo dividerlo in quattro rate mensili.",
+   "pt": "Claro, podemos dividir em quatro prestações mensais.",
+   "tr": "Tabii, dört aylık taksite bölebiliriz.",
+   "pl": "Oczywiście, możemy rozłożyć to na cztery miesięczne raty.",
+   "uk": "Звісно, можемо розбити на чотири щомісячні платежі.",
+   "ar": "بالطبع، يمكننا تقسيمه على أربع دفعات شهرية.",
+   "fa": "حتماً، می‌توانیم آن را چهار قسط ماهانه کنیم.",
+   "hi": "ज़रूर, हम इसे चार मासिक किस्तों में बाँट सकते हैं।",
+   "zh": "当然，可以分成四个月付。",
+   "ja": "もちろんです、四回の月払いにできますよ。",
+   "ko": "물론이죠, 네 달 할부로 나눌 수 있어요."
+  }
+ },
+ "c_ive_been_meaning_to_call_you_for_ages": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a woman finally phones an old friend, a dusty old photo of the two of them on her shelf, while the friend answers with a delighted face",
+  "moment": "Split scene with a thin vertical divider: on the left, Zara as a grown-up woman sits on her sofa holding the phone to her ear with a guilty, happy smile, beside her on the shelf a framed photo of her and Rosa young, with a little dust and a cobweb on its corner; on the right, Rosa in her kitchen answers her phone, her face lighting up with delight, hand on her heart",
+  "show": [
+   "Zara as a grown-up woman on the sofa with phone, guilty happy smile",
+   "framed photo of Zara and Rosa young with dust and a small cobweb",
+   "Rosa in her kitchen answering the phone, delighted, hand on heart"
+  ],
+  "hook": "the dusty old photo and the delighted face on the other end",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "rosa"
+  ],
+  "reply": "Oh, what a lovely surprise! I've missed you.",
+  "reply_show": "Rosa presses her hand to her heart and beams",
+  "reply_tr": {
+   "nl": "O, wat een leuke verrassing! Ik heb je gemist.",
+   "de": "Oh, was für eine schöne Überraschung! Ich habe dich vermisst.",
+   "fr": "Oh, quelle belle surprise ! Tu m'as manqué.",
+   "es": "¡Ay, qué sorpresa tan bonita! Te he echado de menos.",
+   "it": "Oh, che bella sorpresa! Mi sei mancata.",
+   "pt": "Ah, que surpresa tão boa! Tive saudades tuas.",
+   "tr": "Ah, ne güzel bir sürpriz! Seni özledim.",
+   "pl": "Och, jaka miła niespodzianka! Tęskniłam za tobą.",
+   "uk": "Ой, яка приємна несподіванка! Я сумувала за тобою.",
+   "ar": "يا لها من مفاجأة جميلة! اشتقت إليك.",
+   "fa": "وای، چه غافلگیری قشنگی! دلم برایت تنگ شده بود.",
+   "hi": "अरे, क्या प्यारा सरप्राइज़ है! मुझे तुम्हारी याद आई।",
+   "zh": "哎呀，真是惊喜！我好想你。",
+   "ja": "まあ、うれしい驚き！会いたかったわ。",
+   "ko": "어머, 정말 반가운 깜짝 전화네! 보고 싶었어."
+  }
+ },
+ "c_dont_be_late_next_time": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "outside a cinema a woman holding two tickets taps her wrist while her friend arrives running and out of breath",
+  "moment": "Outside a cinema in the evening: Nika stands by the entrance holding two tickets, arms crossed, tapping her bare wrist with one finger and giving a half-annoyed, half-smiling look; Adam arrives running, out of breath, hair messy, one hand raised in apology; through the glass doors the lobby is already empty",
+  "show": [
+   "cinema entrance in the evening",
+   "Nika holding two tickets, tapping her bare wrist, half-annoyed half-smiling",
+   "Adam running up out of breath, hand raised in apology",
+   "empty lobby behind the glass doors"
+  ],
+  "hook": "the finger tapping the wrist as he runs up",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Sorry, sorry, I promise I'll be early next time.",
+  "reply_show": "Adam puts his hand on his heart as if promising, still panting",
+  "reply_tr": {
+   "nl": "Sorry, sorry, ik beloof dat ik de volgende keer vroeg ben.",
+   "de": "Tut mir leid, ich verspreche, nächstes Mal bin ich früh da.",
+   "fr": "Désolé, désolé, je promets d'être en avance la prochaine fois.",
+   "es": "Perdón, perdón, te prometo que la próxima vez llego pronto.",
+   "it": "Scusa, scusa, prometto che la prossima volta arrivo in anticipo.",
+   "pt": "Desculpa, desculpa, prometo chegar cedo da próxima vez.",
+   "tr": "Pardon, pardon, söz veriyorum bir dahaki sefere erken gelirim.",
+   "pl": "Przepraszam, przepraszam, obiecuję, że następnym razem będę wcześniej.",
+   "uk": "Вибач, вибач, обіцяю наступного разу прийти раніше.",
+   "ar": "آسف، آسف، أعدك أن آتي مبكرًا في المرة القادمة.",
+   "fa": "ببخشید، ببخشید، قول می‌دهم دفعهٔ بعد زودتر بیایم.",
+   "hi": "माफ़ करना, माफ़ करना, वादा करता हूँ अगली बार जल्दी आऊँगा।",
+   "zh": "对不起对不起，我保证下次早点到。",
+   "ja": "ごめん、ごめん、次は早く来るって約束する。",
+   "ko": "미안, 미안, 다음엔 꼭 일찍 올게."
+  }
+ },
+ "c_the_landlord_still_hasnt_fixed_the_leak_we_reported_last_mon": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in a flat a bucket under a dripping ceiling is full to the brim, a row of older buckets beside it, while a woman looks at her phone with an unanswered message",
+  "moment": "In a flat living room: water drips from a brown stain on the ceiling into a bucket on the floor that is full to the brim; beside it stand two more buckets and a pile of wet towels, showing it has gone on for a long time; Leila holds her phone showing only one sent message bubble with no reply, and looks up at the ceiling with a fed-up frown; Omid empties another bucket at the sink",
+  "show": [
+   "brown water stain on the ceiling dripping",
+   "bucket full to the brim on the floor",
+   "two more buckets and a pile of wet towels beside it",
+   "Leila holding a phone with one sent bubble and no reply, fed-up frown",
+   "Omid emptying another bucket at the sink"
+  ],
+  "hook": "the overflowing bucket and the message with no reply",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ]
+ },
+ "c_im_trying_to_put_some_money_aside_each_month": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a young woman drops a few coins into a jar on her shelf, and a row of earlier jars shows the savings growing a little each month",
+  "moment": "At a bedroom shelf: Nika drops a few coins into a glass jar with a determined little smile; on the shelf beside it stands a neat row of identical glass jars, each one a little fuller than the last, rising like steps from left to right; on her desk lies a picture postcard of a sunny beach she is saving for",
+  "show": [
+   "bedroom shelf",
+   "Nika dropping a few coins into a glass jar, determined smile",
+   "row of identical jars each a little fuller, rising like steps",
+   "picture postcard of a sunny beach on the desk"
+  ],
+  "hook": "the row of jars rising like steps",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_ill_travel_offseason_next_time_to_dodge_the_crowds": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a tourist squeezed in a packed summer crowd at a famous fountain holds up a phone photo of the same square empty under autumn leaves",
+  "moment": "At a famous city square with a fountain in hot summer: Sam is squeezed in a packed crowd of tourists with sun hats, selfie sticks and umbrellas, sweating, barely able to see the fountain; he holds up his phone showing a picture of the same square completely empty under falling autumn leaves; Leila next to him nods firmly, fanning herself",
+  "show": [
+   "famous square with a fountain in hot summer",
+   "Sam squeezed in a packed crowd of tourists with sun hats and selfie sticks, sweating",
+   "phone showing the same square empty under autumn leaves",
+   "Leila fanning herself, nodding firmly"
+  ],
+  "hook": "the packed summer square against the empty autumn photo",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_the_match_was_closer_than_the_score_suggests": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "after a youth football match the losing goalkeeper sits exhausted and muddy by the post, and his dad crouches beside him showing with his fingers how close it was",
+  "moment": "Close-up of only TWO people, each drawn once: on a muddy football pitch right after the final whistle, ONE Ryan, a 14-year-old goalkeeper in gloves, sits on the grass covered in mud, exhausted, his back against the goalpost; the ball lies just beside the post; ONE Sam crouches next to him with an encouraging hand on his shoulder and holds up his thumb and finger almost touching, showing how close it was",
+  "show": [
+   "muddy football pitch after the match",
+   "Ryan as a 14-year-old goalkeeper in gloves, muddy and exhausted on the grass",
+   "ball resting against the goalpost",
+   "Sam crouching, hand on Ryan's shoulder, thumb and finger almost touching"
+  ],
+  "hook": "the thumb and finger almost touching, the ball against the post",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "scoreboards",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "ryan"
+  ],
+  "reply": "Thanks. We'll get them next time.",
+  "reply_show": "Ryan looks up with a small, determined smile and bumps fists with Sam",
+  "reply_tr": {
+   "nl": "Bedankt. Volgende keer pakken we ze.",
+   "de": "Danke. Nächstes Mal kriegen wir sie.",
+   "fr": "Merci. On les aura la prochaine fois.",
+   "es": "Gracias. La próxima vez les ganamos.",
+   "it": "Grazie. La prossima volta li battiamo.",
+   "pt": "Obrigado. Da próxima vez ganhamos-lhes.",
+   "tr": "Sağ ol. Bir dahaki sefere onları yeneriz.",
+   "pl": "Dzięki. Następnym razem ich pokonamy.",
+   "uk": "Дякую. Наступного разу ми їх переможемо.",
+   "ar": "شكرًا. سنهزمهم في المرة القادمة.",
+   "fa": "ممنون. دفعهٔ بعد شکستشان می‌دهیم.",
+   "hi": "शुक्रिया। अगली बार हम उन्हें हरा देंगे।",
+   "zh": "谢谢。下次我们一定赢他们。",
+   "ja": "ありがとう。次は勝つよ。",
+   "ko": "고마워요. 다음엔 꼭 이길 거예요."
+  }
+ },
+ "c_i_need_an_appointment_sooner_if_possible": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at a doctor's reception a man holding his swollen bandaged wrist leans in, pleading, while the receptionist scrolls a calendar that is far away",
+  "moment": "At a GP practice reception desk: Omid holds his swollen, bandaged wrist close to his chest, wincing, and leans towards the desk with a pleading look; Leila as the receptionist behind the desk looks at a paper wall calendar where her finger points far ahead to a page weeks away, and her face turns sympathetic as she reaches for the phone to find an earlier slot",
+  "show": [
+   "GP practice reception desk",
+   "Omid holding his swollen bandaged wrist to his chest, wincing, leaning in, pleading",
+   "Leila as receptionist pointing far ahead on a plain wall calendar with empty squares",
+   "Leila reaching for the phone with a sympathetic face"
+  ],
+  "hook": "the swollen wrist against the finger pointing weeks ahead",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "Let me check for a cancellation today.",
+  "reply_show": "Leila lifts the phone receiver with a kind nod",
+  "reply_tr": {
+   "nl": "Ik kijk even of er vandaag iemand heeft afgezegd.",
+   "de": "Ich schaue mal, ob heute jemand abgesagt hat.",
+   "fr": "Je vérifie s'il y a une annulation aujourd'hui.",
+   "es": "Déjeme ver si hay alguna cancelación hoy.",
+   "it": "Controllo se oggi c'è una disdetta.",
+   "pt": "Deixe-me ver se há algum cancelamento hoje.",
+   "tr": "Bugün iptal olan var mı bir bakayım.",
+   "pl": "Sprawdzę, czy ktoś dziś nie odwołał wizyty.",
+   "uk": "Дайте перевірю, чи немає сьогодні скасувань.",
+   "ar": "دعني أتحقق إن كان هناك إلغاء اليوم.",
+   "fa": "بگذارید ببینم امروز کسی وقتش را لغو کرده یا نه.",
+   "hi": "मैं देखती हूँ कि आज कोई अपॉइंटमेंट रद्द हुआ है या नहीं।",
+   "zh": "我查一下今天有没有人取消预约。",
+   "ja": "今日キャンセルが出ていないか確認しますね。",
+   "ko": "오늘 취소된 예약이 있는지 확인해 볼게요."
+  }
+ },
+ "c_i_start_on_monday": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "a young man proudly holds up a new work lanyard to a neighbour over the garden fence, and the neighbour congratulates him",
+  "moment": "Over a low garden fence on a sunny weekend: Adam proudly holds up a brand-new blank work badge on a lanyard and a neatly ironed shirt on a hanger, beaming; next door Zara as a grown-up woman, watering her plants, stops and opens her arms in a happy congratulating gesture",
+  "show": [
+   "low garden fence on a sunny day",
+   "Adam holding up a new blank badge on a lanyard and an ironed shirt on a hanger, beaming",
+   "Zara as a grown-up woman with a watering can, arms open in congratulation"
+  ],
+  "hook": "the new badge and ironed shirt held up proudly",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Congratulations! Good luck with the new job!",
+  "reply_show": "Zara gives a big thumbs up, the watering can still in her other hand",
+  "reply_tr": {
+   "nl": "Gefeliciteerd! Veel succes met je nieuwe baan!",
+   "de": "Glückwunsch! Viel Erfolg im neuen Job!",
+   "fr": "Félicitations ! Bonne chance pour le nouveau travail !",
+   "es": "¡Enhorabuena! ¡Suerte con el nuevo trabajo!",
+   "it": "Congratulazioni! In bocca al lupo per il nuovo lavoro!",
+   "pt": "Parabéns! Boa sorte no novo emprego!",
+   "tr": "Tebrikler! Yeni işinde bol şans!",
+   "pl": "Gratulacje! Powodzenia w nowej pracy!",
+   "uk": "Вітаю! Успіхів на новій роботі!",
+   "ar": "مبروك! بالتوفيق في العمل الجديد!",
+   "fa": "تبریک! در کار تازه موفق باشی!",
+   "hi": "बधाई हो! नई नौकरी के लिए शुभकामनाएँ!",
+   "zh": "恭喜！新工作顺利！",
+   "ja": "おめでとう！新しい仕事、頑張ってね！",
+   "ko": "축하해요! 새 직장에서 행운을 빌어요!"
+  }
+ },
+ "c_i_completely_forgot_to_mention_that": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "leaving a friend's front door, a woman suddenly stops, slaps her forehead and turns back, while the friend in the doorway looks curious",
+  "moment": "At the front door of a house: Leila has already taken two steps down the garden path with her coat on and bag over her shoulder, but she suddenly stops, slaps her palm to her forehead and turns back with an 'oh no' face, one finger raised; Rosa still stands in the open doorway holding the door, eyebrows raised, leaning forward with curiosity",
+  "show": [
+   "front door and garden path",
+   "Leila in her coat with bag, turning back, palm slapped to forehead, one finger raised",
+   "Rosa in the open doorway, eyebrows raised, leaning forward curiously"
+  ],
+  "hook": "the palm slapped to the forehead while turning back on the path",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "rosa"
+  ],
+  "reply": "Oh? What is it?",
+  "reply_show": "Rosa opens the door wider and cups a hand behind her ear, eager to hear",
+  "reply_tr": {
+   "nl": "O? Wat is het?",
+   "de": "Oh? Was denn?",
+   "fr": "Ah bon ? Qu'est-ce que c'est ?",
+   "es": "¿Ah, sí? ¿Qué es?",
+   "it": "Ah sì? Che cosa?",
+   "pt": "Ah é? O que é?",
+   "tr": "Öyle mi? Ne oldu?",
+   "pl": "Tak? Co takiego?",
+   "uk": "Так? А що саме?",
+   "ar": "أوه؟ ما هو؟",
+   "fa": "جدی؟ چه چیزی؟",
+   "hi": "अच्छा? क्या बात है?",
+   "zh": "哦？什么事？",
+   "ja": "え？何？",
+   "ko": "어? 뭔데?"
+  }
+ },
+ "c_id_rather_see_it_live_than_stream_it_on_the_sofa": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a teenager stands in front of the TV holding up two stadium tickets while his dad slouches on the sofa with the remote",
+  "moment": "In a living room: Sam slouches on the sofa with the TV remote and a bowl of crisps, a football match playing on the TV; Ryan, a 14-year-old boy in a team scarf, steps between him and the TV holding up two plain stadium tickets with a big hopeful grin, and points out of the window towards the stadium lights glowing in the distance",
+  "show": [
+   "living room, football match on the TV",
+   "Sam slouching on the sofa with remote and crisps",
+   "Ryan as a 14-year-old boy in a team scarf holding up two plain tickets, hopeful grin",
+   "stadium lights glowing through the window"
+  ],
+  "hook": "the two tickets held up in front of the TV",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "ryan"
+  ],
+  "reply": "All right, grab your coat, we're going!",
+  "reply_show": "Sam jumps up from the sofa, crisps flying, reaching for his scarf",
+  "reply_tr": {
+   "nl": "Oké, pak je jas, we gaan!",
+   "de": "Na gut, hol deine Jacke, wir gehen!",
+   "fr": "D'accord, prends ton manteau, on y va !",
+   "es": "Vale, coge el abrigo, ¡nos vamos!",
+   "it": "Va bene, prendi il cappotto, andiamo!",
+   "pt": "Está bem, pega no casaco, vamos!",
+   "tr": "Tamam, montunu al, gidiyoruz!",
+   "pl": "No dobra, bierz kurtkę, idziemy!",
+   "uk": "Гаразд, бери куртку, ми йдемо!",
+   "ar": "حسنًا، خذ معطفك، سنذهب!",
+   "fa": "باشه، کاپشنت را بردار، می‌رویم!",
+   "hi": "ठीक है, कोट उठाओ, चलते हैं!",
+   "zh": "好吧，拿上外套，我们走！",
+   "ja": "よし、上着を持って、行こう！",
+   "ko": "좋아, 외투 챙겨, 가자!"
+  }
+ },
+ "c_im_not_comfortable_being_rushed_into_a_procedure": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "in a hospital room an old man in a gown holds up his palm to stop a hurried doctor who pushes a clipboard and pen at him",
+  "moment": "In a hospital consulting room: Yusuf sits on the edge of the bed in a hospital gown, leaning back slightly with a firm, worried face and one palm raised to say stop; a hurried doctor in a white coat (not a family member) leans in, pushing a clipboard with blank lines and a pen towards him while already half-turned towards the door; a wheelchair waits in the doorway",
+  "show": [
+   "hospital consulting room",
+   "Yusuf on the bed edge in a gown, palm raised, firm worried face",
+   "hurried doctor in a white coat pushing a clipboard and pen at him, half-turned to the door",
+   "wheelchair waiting in the doorway"
+  ],
+  "hook": "the raised palm against the clipboard being pushed at him",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "c_ill_write_it_down_so_i_dont_mix_the_dates_up": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in a busy kitchen a mother with the phone at her ear writes on the family wall calendar, while a pile of party invitations sits on the counter",
+  "moment": "In a kitchen: Leila holds her phone between her ear and shoulder and, with a marker, draws a big circle on one square of a plain paper wall calendar with empty squares; under the calendar the counter holds a pile of colourful party invitations and a school letter, and two squares are already circled; Mia, 5, tugs at her sleeve holding up another invitation",
+  "show": [
+   "kitchen wall calendar with plain empty squares",
+   "Leila with phone between ear and shoulder circling a square with a marker",
+   "pile of colourful invitations on the counter",
+   "Mia as a 5-year-old girl holding up another invitation"
+  ],
+  "hook": "the marker circling a square while the phone is wedged at her ear",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "mia"
+  ]
+ },
+ "c_ill_sleep_on_that": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at night a young woman puts an unsigned contract with a capped pen on her bedside table and switches off the lamp, smiling calmly",
+  "moment": "In a bedroom at night: Nika in pyjamas sits in bed and lays a contract with empty signature lines on her bedside table, the pen still capped on top of it; with her other hand she reaches for the lamp switch, yawning with a calm, thoughtful smile; through the window the moon is up",
+  "show": [
+   "bedroom at night with the moon in the window",
+   "Nika in pyjamas in bed, yawning, calm thoughtful smile",
+   "contract with empty signature lines on the bedside table",
+   "capped pen on top of it",
+   "hand on the lamp switch"
+  ],
+  "hook": "the unsigned contract with the capped pen left by the bed",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
  }
 }
