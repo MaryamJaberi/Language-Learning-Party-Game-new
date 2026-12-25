@@ -45470,5 +45470,174 @@
   "cast": [
    "sam"
   ]
+ },
+ "c_ill_drop_you_first_and_then_loop_back_home": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at night a driver stops his car outside a friend's house to let her out first, before driving back the other way to his own home",
+  "moment": "At night on a quiet street: a car with the steering wheel on the left has stopped outside a small house with a lit porch; Nika gets out of the passenger door with her bag and waves; Sam at the wheel smiles and points with his thumb back over his shoulder the way they came, where a dotted path curves back to his distant house with a lit window",
+  "show": [
+   "car with the steering wheel on the left stopped at night outside a house with a lit porch",
+   "Nika getting out of the passenger side with her bag, waving",
+   "Sam at the wheel pointing his thumb back over his shoulder",
+   "dotted path curving back to his distant house"
+  ],
+  "hook": "the dotted path looping back home after the drop-off",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "nika"
+  ],
+  "reply": "Thanks, that's really kind of you.",
+  "reply_show": "Nika waves warmly from the porch",
+  "reply_tr": {
+   "nl": "Bedankt, wat lief van je.",
+   "de": "Danke, das ist echt lieb von dir.",
+   "fr": "Merci, c'est vraiment gentil.",
+   "es": "Gracias, qué amable.",
+   "it": "Grazie, sei davvero gentile.",
+   "pt": "Obrigada, és muito simpático.",
+   "tr": "Teşekkürler, çok naziksin.",
+   "pl": "Dzięki, to bardzo miłe.",
+   "uk": "Дякую, це дуже мило.",
+   "ar": "شكرًا، هذا لطف كبير منك.",
+   "fa": "مرسی، خیلی لطف داری.",
+   "hi": "धन्यवाद, आप बहुत अच्छे हैं।",
+   "zh": "谢谢，你真好。",
+   "ja": "ありがとう、本当に優しいね。",
+   "ko": "고마워, 정말 친절하다."
+  }
+ },
+ "c_we_ended_up_staying_an_extra_night": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at a hotel reception a couple who were about to check out happily hand back their suitcase to the porter and take the key again",
+  "moment": "At a cosy hotel reception in the morning, sunshine and a sea view through the window: Yusuf and Rosa stand at the desk; Rosa takes the room key card back from the smiling receptionist, while Yusuf hands their suitcase back to a porter who carries it toward the lift; both grandparents grin like happy children",
+  "show": [
+   "hotel reception with sunshine and sea view",
+   "Rosa taking the room key card back from the receptionist",
+   "Yusuf handing the suitcase to a porter heading to the lift",
+   "both grinning"
+  ],
+  "hook": "the suitcase going back up while the key card is handed back",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
+ },
+ "c_where_is_the_lost_property_office": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a big train station a traveller with an empty hand where her umbrella was asks a station worker, who points down the hall to a counter with shelves of forgotten umbrellas, bags and toys",
+  "moment": "In a big train station hall: Leila holds up her empty hand and pats her empty shoulder where her bag strap should be, looking worried at a station worker in a uniform cap; the worker points down the hall to a small counter whose shelves behind are crowded with forgotten umbrellas, bags, hats and a teddy bear",
+  "show": [
+   "big train station hall",
+   "Leila patting her empty shoulder, worried",
+   "station worker in uniform cap pointing down the hall",
+   "small counter with shelves full of forgotten umbrellas, bags, hats and a teddy bear"
+  ],
+  "hook": "the shelves of forgotten things at the end of the pointing arm",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ],
+  "reply": "Down the hall, past the ticket machines.",
+  "reply_show": "the worker points down the hall to the counter with the shelves",
+  "reply_tr": {
+   "nl": "Door de hal, voorbij de kaartautomaten.",
+   "de": "Die Halle entlang, hinter den Fahrkartenautomaten.",
+   "fr": "Au bout du hall, après les distributeurs de billets.",
+   "es": "Al fondo del vestíbulo, pasando las máquinas de billetes.",
+   "it": "In fondo all'atrio, dopo le biglietterie automatiche.",
+   "pt": "Ao fundo do átrio, depois das máquinas de bilhetes.",
+   "tr": "Holün sonunda, bilet makinelerini geçince.",
+   "pl": "Na końcu hali, za automatami biletowymi.",
+   "uk": "У кінці зали, за квитковими автоматами.",
+   "ar": "في آخر القاعة، بعد آلات التذاكر.",
+   "fa": "ته سالن، بعد از دستگاه‌های بلیت.",
+   "hi": "हॉल के आख़िर में, टिकट मशीनों के आगे।",
+   "zh": "沿着大厅走，过了售票机就是。",
+   "ja": "ホールの奥、券売機の先です。",
+   "ko": "홀 끝, 매표기 지나서요."
+  }
+ },
+ "c_the_portion_was_generous_for_the_price_which_explained_the_p": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "in a small restaurant a waiter sets down an enormous mountain of a plate in front of a surprised diner who holds only a couple of coins",
+  "moment": "In a small cheerful restaurant: a waiter sets down a giant plate piled high with pasta, meatballs and salad, the pile taller than the diner's head; Adam, sitting with a couple of coins on the table in front of him, leans back with wide eyes and a delighted, slightly worried grin, fork in hand; around him every other table is packed with diners and a queue waits at the door",
+  "show": [
+   "waiter setting down a giant piled-up plate of pasta, meatballs and salad",
+   "Adam leaning back wide-eyed, fork in hand",
+   "a couple of coins on the table",
+   "every table packed and a queue at the door"
+  ],
+  "hook": "the mountain of food in front of the small coins",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_twofactor_authentication_saved_me_this_time": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a woman's phone shows a login warning with a big shield and a red stop hand, and she presses the reject button with relief, while a shadowy hooded figure on her laptop is blocked by a lock",
+  "moment": "At a kitchen table: Leila holds her phone, which shows a big blue shield and a red stop hand with a green tick button and a red cross button; she presses the red cross with a relieved sigh, hand on her chest; on her open laptop screen, a dark hooded figure stands outside a large closed padlock, blocked",
+  "show": [
+   "phone showing a big blue shield with a red stop hand, a green tick and a red cross button",
+   "Leila pressing the red cross, relieved, hand on chest",
+   "laptop screen with a dark hooded figure blocked by a large padlock"
+  ],
+  "hook": "the hooded figure stopped by the padlock while she taps reject",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
  }
 }

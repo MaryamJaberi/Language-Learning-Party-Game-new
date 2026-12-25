@@ -70202,6 +70202,10 @@
    "total": 8,
    "note": "retry 1: Nika hand-phone at ear walking off toward houses, Leila thumbs up at tram stop"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Nika is holding a phone, talking on a phone. Mia is listening. Nika is the one saying \"As soon as I get home, I'll call you\" to Mia.",
   "cast": [
    "nika",
@@ -70209,11 +70213,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2710,
@@ -79189,6 +79189,10 @@
    "total": 8,
    "note": "Nika runs with five fingers up, Adam with two coffees points to cafe tables"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling and is running. Mia is listening. Zara is the one saying \"I'm running five minutes late\" to Mia.",
   "cast": [
    "nika",
@@ -79196,11 +79200,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3049,
@@ -80795,15 +80795,16 @@
   "en": "Where is the lost property office?",
   "character": "omid",
   "file": "c_where_is_the_lost_property_office.webp",
-  "prompt": "Card illustration for the phrase \"Where is the lost property office?\". Setting: in an office. Adam looks thoughtful and unsure and is with a hand on the chin. Sam is smiling and is pointing. Adam is the one saying \"Where is the lost property office?\" to Sam. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Where is the lost property office?\". What a learner must understand from the picture alone: at a big train station a traveller with an empty hand where her umbrella was asks a station worker, who points down the hall to a counter with shelves of forgotten umbrellas, bags and toys. The moment: In a big train station hall: Leila holds up her empty hand and pats her empty shoulder where her bag strap should be, looking worried at a station worker in a uniform cap; the worker points down the hall to a small counter whose shelves behind are crowded with forgotten umbrellas, bags, hats and a teddy bear. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: big train station hall, Leila patting her empty shoulder, worried, station worker in uniform cap pointing down the hall, small counter with shelves full of forgotten umbrellas, bags, hats and a teddy bear. The detail that makes it stick: the shelves of forgotten things at the end of the pointing arm. Two people talk: the first person says \"Where is the lost property office?\" and the second person answers \"Down the hall, past the ticket machines.\". Show the answer through action and objects, never as words: the worker points down the hall to the counter with the shelves. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Adam looks thoughtful and unsure and is with a hand on the chin. Sam is smiling and is pointing. Adam is the one saying \"Where is the lost property office?\" to Sam.",
   "cast": [
-   "adam",
-   "sam"
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3106,
@@ -81002,15 +81003,17 @@
   "en": "We ended up staying an extra night",
   "character": "marta",
   "file": "c_we_ended_up_staying_an_extra_night.webp",
-  "prompt": "Card illustration for the phrase \"We ended up staying an extra night\". Setting: on a train station platform, at night. Tony is talking. Eva is listening. Tony is the one saying \"We ended up staying an extra night\" to Eva. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"We ended up staying an extra night\". What a learner must understand from the picture alone: at a hotel reception a couple who were about to check out happily hand back their suitcase to the porter and take the key again. The moment: At a cosy hotel reception in the morning, sunshine and a sea view through the window: Yusuf and Rosa stand at the desk; Rosa takes the room key card back from the smiling receptionist, while Yusuf hands their suitcase back to a porter who carries it toward the lift; both grandparents grin like happy children. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: hotel reception with sunshine and sea view, Rosa taking the room key card back from the receptionist, Yusuf handing the suitcase to a porter heading to the lift, both grinning. The detail that makes it stick: the suitcase going back up while the key card is handed back. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform, at night. Tony is talking. Eva is listening. Tony is the one saying \"We ended up staying an extra night\" to Eva.",
   "cast": [
-   "tony",
-   "eva"
+   "yusuf",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3114,
@@ -94838,17 +94841,17 @@
    "total": 9,
    "note": "after brief rewrite: Sam last in a long row, physio far away at the door"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Adam is talking. Rosa is listening. Adam is the one saying \"I'm on a waiting list for physiotherapy\" to Rosa.",
   "cast": [
    "sam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3698,
@@ -97473,6 +97476,10 @@
    "total": 9,
    "note": "Leila slides note under shaking door, Sam waits arms folded on stairs"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Mia is talking. Sam is listening. Mia is the one saying \"I'll put a note under their door before I complain upstairs\" to Sam.",
   "cast": [
    "leila",
@@ -97480,11 +97487,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3807,
@@ -113775,15 +113778,16 @@
   "en": "Two-factor authentication saved me this time",
   "character": "tony",
   "file": "c_twofactor_authentication_saved_me_this_time.webp",
-  "prompt": "Card illustration for the phrase \"Two-factor authentication saved me this time\". Setting: in a cozy family living room. Timo is smiling. Leila is listening. Timo is the one saying \"Two-factor authentication saved me this time\" to Leila. A clock clearly visible. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Two-factor authentication saved me this time\". What a learner must understand from the picture alone: a woman's phone shows a login warning with a big shield and a red stop hand, and she presses the reject button with relief, while a shadowy hooded figure on her laptop is blocked by a lock. The moment: At a kitchen table: Leila holds her phone, which shows a big blue shield and a red stop hand with a green tick button and a red cross button; she presses the red cross with a relieved sigh, hand on her chest; on her open laptop screen, a dark hooded figure stands outside a large closed padlock, blocked. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: phone showing a big blue shield with a red stop hand, a green tick and a red cross button, Leila pressing the red cross, relieved, hand on chest, laptop screen with a dark hooded figure blocked by a large padlock. The detail that makes it stick: the hooded figure stopped by the padlock while she taps reject. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Timo is smiling. Leila is listening. Timo is the one saying \"Two-factor authentication saved me this time\" to Leila.",
   "cast": [
-   "timo",
    "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4509,
@@ -113988,17 +113992,17 @@
    "total": 9,
    "note": "Adam holds head, phone watch tablet buzzing with red dots and bell"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sofia is talking. Tony is listening. Sofia is the one saying \"The notification noise is frying my focus\" to Tony.",
   "cast": [
    "adam"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4518,
@@ -114701,17 +114705,17 @@
    "total": 8,
    "note": "Leila puts cabin bag in size frame, agent gestures; no coins"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is smiling. Omid looks thoughtful and unsure. Eva is the one saying \"Does that fare include a cabin bag or is it extra?\" to Omid.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4549,
@@ -115044,15 +115048,17 @@
   "en": "I'll drop you first and then loop back home",
   "character": "tony",
   "file": "c_ill_drop_you_first_and_then_loop_back_home.webp",
-  "prompt": "Card illustration for the phrase \"I'll drop you first and then loop back home\". Setting: on a train station platform. Tony is talking. Sofia is listening. Tony is the one saying \"I'll drop you first and then loop back home\" to Sofia. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll drop you first and then loop back home\". What a learner must understand from the picture alone: at night a driver stops his car outside a friend's house to let her out first, before driving back the other way to his own home. The moment: At night on a quiet street: a car with the steering wheel on the left has stopped outside a small house with a lit porch; Nika gets out of the passenger door with her bag and waves; Sam at the wheel smiles and points with his thumb back over his shoulder the way they came, where a dotted path curves back to his distant house with a lit window. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: car with the steering wheel on the left stopped at night outside a house with a lit porch, Nika getting out of the passenger side with her bag, waving, Sam at the wheel pointing his thumb back over his shoulder, dotted path curving back to his distant house. The detail that makes it stick: the dotted path looping back home after the drop-off. Two people talk: the first person says \"I'll drop you first and then loop back home\" and the second person answers \"Thanks, that's really kind of you.\". Show the answer through action and objects, never as words: Nika waves warmly from the porch. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Tony is talking. Sofia is listening. Tony is the one saying \"I'll drop you first and then loop back home\" to Sofia.",
   "cast": [
-   "tony",
-   "sofia"
+   "sam",
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4563,
@@ -115880,17 +115886,17 @@
    "total": 9,
    "note": "empty belt with one box, Omid hands on hips, others leave with bags"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an airport terminal. Kim is talking. Sofia is listening. Kim is the one saying \"The luggage still hasn't shown up on the carousel\" to Sofia. A suitcase clearly visible.",
   "cast": [
    "omid"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4599,
@@ -116040,6 +116046,10 @@
    "total": 9,
    "note": "barriers block road through windscreen, bus turns, Yusuf shrugs, Rosa puzzled"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Eva is smiling. Omid is listening. Eva is the one saying \"They rerouted us without saying why or for how long\" to Omid.",
   "cast": [
    "yusuf",
@@ -116047,11 +116057,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4605,
@@ -163599,14 +163605,16 @@
   "en": "The portion was generous for the price, which explained the price.",
   "character": "rosa",
   "file": "c_the_portion_was_generous_for_the_price_which_explained_the_p.webp",
-  "prompt": "Card illustration for the phrase \"The portion was generous for the price, which explained the price.\". Setting: in a small grocery shop. Eva is smiling and is holding some money. A cashier is listening. Eva is the one saying \"The portion was generous for the price, which explained the price.\" to a cashier. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The portion was generous for the price, which explained the price.\". What a learner must understand from the picture alone: in a small restaurant a waiter sets down an enormous mountain of a plate in front of a surprised diner who holds only a couple of coins. The moment: In a small cheerful restaurant: a waiter sets down a giant plate piled high with pasta, meatballs and salad, the pile taller than the diner's head; Adam, sitting with a couple of coins on the table in front of him, leans back with wide eyes and a delighted, slightly worried grin, fork in hand; around him every other table is packed with diners and a queue waits at the door. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: waiter setting down a giant piled-up plate of pasta, meatballs and salad, Adam leaning back wide-eyed, fork in hand, a couple of coins on the table, every table packed and a queue at the door. The detail that makes it stick: the mountain of food in front of the small coins. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Eva is smiling and is holding some money. A cashier is listening. Eva is the one saying \"The portion was generous for the price, which explained the price.\" to a cashier.",
   "cast": [
-   "eva"
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 6690,
