@@ -45740,5 +45740,177 @@
    "sam",
    "leila"
   ]
+ },
+ "c_i_need_a_night_in_ill_skip_the_thing_on_friday": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a tired woman on the sofa under a blanket with tea turns down a friend's invitation to go out, showing on her phone a party she will skip",
+  "moment": "In a cosy living room in the evening: Leila is curled up on the sofa under a thick blanket in fuzzy socks, a mug of tea in one hand, looking tired but happy; with the other hand she holds up her phone towards Zara, a grown-up woman standing in the doorway in a party dress and coat, holding a small gift box; the phone screen shows only a picture of a glass and confetti, no writing; Zara shrugs with a kind smile",
+  "show": [
+   "Leila curled up on the sofa under a thick blanket with fuzzy socks and a tea mug",
+   "phone held up with a picture of a glass and confetti",
+   "Zara as a grown-up woman in the doorway in a party dress and coat with a small gift box",
+   "Zara shrugging with a kind smile"
+  ],
+  "hook": "the blanket and tea against the party dress at the door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ],
+  "reply": "Fair enough, I'll tell them you said hi.",
+  "reply_show": "Zara waves goodbye at the door with an understanding smile",
+  "reply_tr": {
+   "nl": "Prima, ik doe ze de groeten van je.",
+   "de": "Verstehe, ich grüße sie von dir.",
+   "fr": "D'accord, je leur dirai bonjour de ta part.",
+   "es": "Vale, les saludo de tu parte.",
+   "it": "Va bene, li saluto da parte tua.",
+   "pt": "Tudo bem, digo-lhes que mandaste cumprimentos.",
+   "tr": "Peki, onlara selamını söylerim.",
+   "pl": "Jasne, pozdrowię ich od ciebie.",
+   "uk": "Гаразд, передам їм від тебе привіт.",
+   "ar": "معك حق، سأبلغهم سلامك.",
+   "fa": "باشه، سلامت را به‌شان می‌رسانم.",
+   "hi": "ठीक है, मैं उन्हें तुम्हारा नमस्ते कह दूँगी।",
+   "zh": "好吧，我替你跟他们问好。",
+   "ja": "わかった、みんなによろしく伝えておくね。",
+   "ko": "알았어, 다들한테 안부 전할게."
+  }
+ },
+ "c_ill_wait_on_the_corner": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "on a busy street a man on the phone points to the street corner where he will stand and wait for his friend",
+  "moment": "On a busy Dutch shopping street: Omid stands on the pavement holding his phone to his ear and points with his other hand to the nearby street corner beside a lamp post and a flower stall; around him people walk past with bags and a cyclist rides by; across the street, far away, Sam is just stepping out of a tram, also holding a phone to his ear and looking around",
+  "show": [
+   "Omid on the phone pointing to a nearby street corner with a lamp post and flower stall",
+   "busy pavement with passers-by and a cyclist",
+   "Sam far across the street stepping off a tram, phone at his ear, looking around"
+  ],
+  "hook": "the finger pointing at the corner while the friend searches the crowd",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ],
+  "reply": "Great, I can see the flower stall from here.",
+  "reply_show": "Sam spots the flower stall and waves, walking towards it",
+  "reply_tr": {
+   "nl": "Top, ik zie de bloemenkraam al.",
+   "de": "Super, ich sehe den Blumenstand schon.",
+   "fr": "Super, je vois le stand de fleurs d'ici.",
+   "es": "Genial, veo el puesto de flores desde aquí.",
+   "it": "Perfetto, vedo il chiosco dei fiori da qui.",
+   "pt": "Ótimo, já vejo a banca de flores daqui.",
+   "tr": "Harika, çiçekçiyi buradan görüyorum.",
+   "pl": "Super, widzę stąd stragan z kwiatami.",
+   "uk": "Чудово, я бачу квітковий кіоск звідси.",
+   "ar": "رائع، أرى كشك الزهور من هنا.",
+   "fa": "عالی، دکهٔ گل را از این‌جا می‌بینم.",
+   "hi": "बढ़िया, मुझे यहाँ से फूलों की दुकान दिख रही है।",
+   "zh": "太好了，我从这儿就能看到花摊。",
+   "ja": "よかった、ここから花屋が見えるよ。",
+   "ko": "좋아, 여기서 꽃 가게가 보여."
+  }
+ },
+ "c_could_you_break_a_twentydollar_bill_for_me": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a market stall a customer holds out one big banknote and points at the small coins she needs, and the vendor opens his cash box",
+  "moment": "At a small outdoor market stall with apples: Rosa holds out one large blank banknote with both hands, and next to her a parking meter stands on the pavement with a coin slot; Yusuf, the vendor in an apron, opens a metal cash box full of small coins and smaller banknotes and starts counting coins into his palm",
+  "show": [
+   "Rosa holding out one large blank banknote",
+   "parking meter with a coin slot next to her",
+   "Yusuf as a market vendor in an apron opening a metal cash box of coins and small notes",
+   "coins being counted into his palm",
+   "crates of apples on the stall"
+  ],
+  "hook": "one big note going in, a handful of coins coming out",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ]
+ },
+ "c_ill_keep_my_phone_on_airplane_mode_until_we_land": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "on a plane before take-off a passenger shows the seat neighbour her phone with only an airplane icon lit, while the flight attendant walks past checking seatbelts",
+  "moment": "Inside a plane cabin before take-off: Nika in a window seat holds up her phone whose screen shows only a large airplane symbol, no other icons; the window beside her shows the runway; Ryan, the 14-year-old cousin in the middle seat, wears his seatbelt and nods, putting his own phone in his pocket; in the aisle a flight attendant walks by checking seatbelts",
+  "show": [
+   "plane cabin seats",
+   "Nika at the window holding up a phone showing only a big airplane symbol",
+   "runway outside the window",
+   "Ryan as a 14-year-old in the middle seat nodding and pocketing his phone",
+   "flight attendant in the aisle checking seatbelts"
+  ],
+  "hook": "the single airplane symbol on the phone screen",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "ryan"
+  ]
+ },
+ "c_the_platform_change_was_announced_after_wed_sat_down": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "two travellers who just sat down comfortably in a train look up in shock at a ceiling speaker and see everyone else hurrying out to the other platform",
+  "moment": "Inside a standing train at a station: Sam and Leila have just sat down, coats off, a sandwich half unwrapped on the little table; they look up startled at a round loudspeaker in the ceiling with small wave lines; through the window everyone else on the platform is running with suitcases across to a different train on the far platform",
+  "show": [
+   "Sam and Leila just seated in a train, coats off, sandwich half unwrapped",
+   "both looking up startled at a ceiling loudspeaker with small wave lines",
+   "through the window people running with suitcases to a train on the far platform"
+  ],
+  "hook": "they are settled while everyone else runs to the other train",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
