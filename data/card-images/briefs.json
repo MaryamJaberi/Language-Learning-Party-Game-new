@@ -44969,5 +44969,159 @@
   "cast": [
    "rosa"
   ]
+ },
+ "c_dont_run_the_dishwasher_after_ten_the_neighbours_complained": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "late at night a woman stops her son from pressing the dishwasher button, pointing at the wall where the neighbour knocked",
+  "moment": "In a kitchen late at night, dark window with a moon: Ryan reaches to press the start button of a loaded dishwasher; Leila gently catches his hand and points to the shared wall, where a framed picture is tilted from the neighbour's knocking and a small crack of light shows under the wall; Ryan pulls a guilty face",
+  "show": [
+   "kitchen at night with a dark window and moon",
+   "Ryan reaching for the dishwasher button",
+   "Leila catching his hand and pointing at the shared wall",
+   "tilted framed picture on the wall from the neighbour's knocking"
+  ],
+  "hook": "the hand stopped at the dishwasher button and the tilted picture on the shared wall",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "ryan"
+  ]
+ },
+ "c_they_said_it_was_viral_and_sent_me_home_with_paracetamol": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a sick man at home on the sofa holds up a small paracetamol box from the doctor and shrugs, unimpressed",
+  "moment": "On a sofa at home: Sam, wrapped in a blanket with a red nose and a thermometer in his mouth, holds up one small white box of paracetamol tablets between two fingers with a flat, unimpressed look; Leila beside him holds a cup of tea and raises her eyebrows; a pile of used tissues on the table",
+  "show": [
+   "Sam on a sofa in a blanket with a red nose and a thermometer",
+   "small white box of paracetamol held up between two fingers",
+   "Leila with a cup of tea, eyebrows raised",
+   "pile of used tissues"
+  ],
+  "hook": "the tiny paracetamol box held up as the only treatment",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_dont_clap_between_movements_wait_until_the_end": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "in a concert hall during a pause in the music, a young man starts to clap while everyone else stays still, and his friend grabs his hands to stop him",
+  "moment": "In a concert hall: on the stage an orchestra pauses with bows lifted and the conductor's baton held still in the air; in the audience Adam has his hands up about to clap, smiling; Nika next to him quickly catches his hands and shakes her head; the rest of the audience sits silent and still, a few people turning to look",
+  "show": [
+   "orchestra on stage paused with bows lifted",
+   "conductor holding the baton still in the air",
+   "Adam about to clap",
+   "Nika catching his hands and shaking her head",
+   "silent audience, a few turning to look"
+  ],
+  "hook": "the clapping hands caught while the baton is still raised",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ]
+ },
+ "c_the_commute_is_eating_into_my_evenings": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a tired man stands squeezed in a crowded train as the sun sets, looking at a photo on his phone of his family already eating dinner without him",
+  "moment": "In a packed train carriage at dusk, orange sunset turning dark in the window: Sam stands squeezed between other commuters, holding the overhead strap, his work bag pressed against him; he looks sadly at his phone, which shows a picture of Leila and Timo at the dinner table with an empty chair",
+  "show": [
+   "packed train carriage at dusk with a dark orange window",
+   "Sam squeezed between commuters holding the strap",
+   "phone showing a picture of Leila and Timo at dinner with an empty chair"
+  ],
+  "hook": "the empty chair at the family dinner on his phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo"
+  ]
+ },
+ "c_does_the_course_fee_cover_the_materials_or_do_we_buy_them": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "at the first lesson of a painting course a student points at a table of paints, brushes and canvases and asks the teacher, holding her open purse",
+  "moment": "In a bright art classroom: a table with tubes of paint, jars of brushes and blank canvases; Rosa holds her open purse with a few coins in one hand and points at the supplies with the other, eyebrows raised in a question; Zara, a grown-up woman teacher in a paint-splashed apron, smiles and pats the paint tubes, then points to the brushes and shakes her head",
+  "show": [
+   "art classroom table with paint tubes, brush jars and blank canvases",
+   "Rosa with an open purse of coins, pointing at the supplies",
+   "Zara as a grown-up woman teacher in a paint-splashed apron patting the paint tubes"
+  ],
+  "hook": "the open purse next to the table of art supplies",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "zara"
+  ],
+  "reply": "The paint is included, but bring your own brushes.",
+  "reply_show": "Zara pats the paint tubes, then points to the brushes and shakes her head",
+  "reply_tr": {
+   "nl": "De verf zit erbij, maar neem je eigen kwasten mee.",
+   "de": "Die Farbe ist dabei, aber bring deine eigenen Pinsel mit.",
+   "fr": "La peinture est comprise, mais apportez vos pinceaux.",
+   "es": "La pintura está incluida, pero trae tus propios pinceles.",
+   "it": "Il colore è incluso, ma porti i suoi pennelli.",
+   "pt": "A tinta está incluída, mas traga os seus pincéis.",
+   "tr": "Boya dahil, ama fırçanızı kendiniz getirin.",
+   "pl": "Farby są w cenie, ale pędzle trzeba przynieść.",
+   "uk": "Фарби входять у вартість, а пензлі приносьте свої.",
+   "ar": "الألوان مشمولة، لكن أحضري فراشيك.",
+   "fa": "رنگ‌ها حساب شده، ولی قلم‌موی خودتان را بیاورید.",
+   "hi": "रंग शामिल हैं, पर ब्रश अपने लाइए।",
+   "zh": "颜料包含在内，但画笔要自己带。",
+   "ja": "絵の具は含まれていますが、筆はご自分で。",
+   "ko": "물감은 포함인데 붓은 직접 가져오세요."
+  }
  }
 }
