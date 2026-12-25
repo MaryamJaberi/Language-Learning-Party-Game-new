@@ -46851,5 +46851,199 @@
    "ja": "すごい、きっと気に入られたんだね！",
    "ko": "대박, 너를 정말 마음에 들어 했나 봐!"
   }
+ },
+ "c_the_neighbours_have_started_drilling_again_at_eight": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the early morning a man in pyjamas at breakfast covers his ears while the wall shakes from the neighbour's drill coming through it",
+  "moment": "In a flat kitchen in the early morning, sunrise in the window: Sam in pyjamas sits at the breakfast table with a coffee cup that wobbles, covering one ear and glaring at the wall; from the other side of the wall a drill bit pokes a little way through the plaster with dust puffing out and bold shake lines; a framed picture on the wall hangs crooked; Leila in a dressing gown rolls her eyes",
+  "show": [
+   "flat kitchen at sunrise",
+   "Sam in pyjamas covering one ear, glaring at the wall",
+   "wobbling coffee cup",
+   "drill bit poking through the wall with dust and shake lines",
+   "crooked framed picture",
+   "Leila in a dressing gown rolling her eyes"
+  ],
+  "hook": "the drill bit coming through the wall at breakfast",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_ill_bring_dessert_if_you_handle_the_main": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "two friends plan a dinner: one points to a cake in a recipe book, the other pats a big cooking pot",
+  "moment": "In a home kitchen: Zara as a grown-up woman holds up an open recipe book showing a picture of a cake and points at herself; across the counter Omid pats a big cooking pot and a chicken on a chopping board, pointing at himself too; between them on the counter are an empty cake tin and a big empty serving dish",
+  "show": [
+   "home kitchen counter",
+   "Zara as a grown-up woman holding a recipe book with a cake picture, pointing at herself",
+   "Omid patting a big cooking pot next to a chicken on a board, pointing at himself",
+   "empty cake tin and empty serving dish between them"
+  ],
+  "hook": "the cake for her and the big pot for him",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "omid"
+  ],
+  "reply": "Deal, I'll do the chicken.",
+  "reply_show": "Omid shakes her hand over the counter, the pot beside him",
+  "reply_tr": {
+   "nl": "Afgesproken, ik doe de kip.",
+   "de": "Abgemacht, ich mache das Hähnchen.",
+   "fr": "Marché conclu, je m'occupe du poulet.",
+   "es": "Trato hecho, yo hago el pollo.",
+   "it": "Affare fatto, io faccio il pollo.",
+   "pt": "Combinado, eu faço o frango.",
+   "tr": "Anlaştık, tavuğu ben yaparım.",
+   "pl": "Umowa stoi, ja zrobię kurczaka.",
+   "uk": "Домовились, я приготую курку.",
+   "ar": "اتفقنا، سأطبخ الدجاج.",
+   "fa": "قبول، مرغ با من.",
+   "hi": "पक्का, चिकन मैं बनाऊँगा।",
+   "zh": "一言为定，鸡我来做。",
+   "ja": "決まりだね、チキンは僕が作るよ。",
+   "ko": "좋아, 닭 요리는 내가 할게."
+  }
+ },
+ "c_it_was_really_good_to_see_you_again": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at the door at the end of an evening two old friends hug goodbye warmly while one already has her coat on and the taxi waits outside",
+  "moment": "At an open front door at night: Rosa, in her coat with her handbag, gives Leila a warm goodbye hug on the doorstep; behind them on the hall table stand two empty teacups and an open old photo album with pictures of the two of them young; outside a taxi with its headlights on waits at the kerb",
+  "show": [
+   "open front door at night",
+   "Rosa in her coat hugging Leila goodbye on the doorstep",
+   "hall table with two empty teacups and an open photo album of them young",
+   "taxi waiting outside with headlights on"
+  ],
+  "hook": "the old photo album and the goodbye hug",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "leila"
+  ],
+  "reply": "You too, let's not leave it so long next time.",
+  "reply_show": "Leila holds Rosa's hands and smiles warmly at the door",
+  "reply_tr": {
+   "nl": "Jij ook, laten we het de volgende keer niet zo lang laten duren.",
+   "de": "Dich auch, lass uns beim nächsten Mal nicht so lange warten.",
+   "fr": "Toi aussi, ne laissons pas passer autant de temps la prochaine fois.",
+   "es": "A ti también, que la próxima vez no pase tanto tiempo.",
+   "it": "Anche per me, la prossima volta non aspettiamo così tanto.",
+   "pt": "A ti também, da próxima vez não deixemos passar tanto tempo.",
+   "tr": "Ben de, bir dahaki sefere bu kadar uzun süre bırakmayalım.",
+   "pl": "Ciebie też, następnym razem nie czekajmy tak długo.",
+   "uk": "Тебе теж, наступного разу не будемо так довго чекати.",
+   "ar": "وأنا كذلك، لنلتقِ قبل مرور كل هذا الوقت في المرة القادمة.",
+   "fa": "من هم همین‌طور، دفعهٔ بعد این‌قدر طولش ندهیم.",
+   "hi": "मुझे भी, अगली बार इतना लंबा इंतज़ार मत करना।",
+   "zh": "我也是，下次别隔这么久了。",
+   "ja": "私もよ、次はこんなに間をあけないようにしようね。",
+   "ko": "나도, 다음엔 이렇게 오래 걸리지 말자."
+  }
+ },
+ "c_id_rather_play_poorly_than_sit_on_the_bench_all_season": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "on the substitutes' bench a teenage girl in a clean, spotless kit pleads with the coach while her teammates play muddy on the pitch",
+  "moment": "At the side of a muddy football pitch: Rona, the 14-year-old cousin, sits on the substitutes' bench in a completely clean, spotless kit with shiny boots, leaning towards the coach, Omid, with pleading hands pressed together; on the pitch behind them her teammates are covered in mud, running after the ball; Omid rubs his chin, thinking",
+  "show": [
+   "muddy football pitch",
+   "Rona as a 14-year-old on the bench in a spotless clean kit and shiny boots, pleading hands",
+   "Omid as the coach rubbing his chin, thinking",
+   "muddy teammates running after the ball behind them"
+  ],
+  "hook": "the spotless kit on the bench against the muddy players",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rona",
+   "omid"
+  ]
+ },
+ "c_has_the_bloodtest_result_come_through_yet": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a patient with a small plaster on the inside of his arm leans anxiously over the clinic counter while the assistant scrolls her screen",
+  "moment": "At a clinic counter: Yusuf leans over the counter with a small round plaster on the inside of his elbow from a blood test, holding his sleeve up and looking hopeful but anxious; behind the counter Leila as the medical assistant looks at her computer screen, scrolling with the mouse, and starts to nod with a reassuring smile; on the counter stands a small rack of empty test tubes with coloured caps",
+  "show": [
+   "clinic counter",
+   "Yusuf with a small round plaster on the inside of his elbow, sleeve rolled up, anxious and hopeful",
+   "Leila as a medical assistant scrolling on her computer, starting to nod",
+   "small rack of empty test tubes with coloured caps"
+  ],
+  "hook": "the plaster on the arm and the eyes on the screen",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "leila"
+  ],
+  "reply": "Yes, it's just come in, and it all looks fine.",
+  "reply_show": "Leila turns to Yusuf with a big reassuring smile and a thumbs up",
+  "reply_tr": {
+   "nl": "Ja, hij is net binnen, en alles ziet er goed uit.",
+   "de": "Ja, es ist gerade gekommen, und alles sieht gut aus.",
+   "fr": "Oui, il vient d'arriver, et tout a l'air normal.",
+   "es": "Sí, acaba de llegar, y todo está bien.",
+   "it": "Sì, è appena arrivato, ed è tutto a posto.",
+   "pt": "Sim, acabou de chegar, e está tudo bem.",
+   "tr": "Evet, az önce geldi, her şey yolunda görünüyor.",
+   "pl": "Tak, właśnie przyszedł i wszystko wygląda dobrze.",
+   "uk": "Так, щойно надійшов, і все виглядає добре.",
+   "ar": "نعم، وصلت للتو، وكل شيء يبدو جيدًا.",
+   "fa": "بله، همین الان رسید و همه چیز خوب است.",
+   "hi": "हाँ, अभी-अभी आया है, और सब ठीक दिख रहा है।",
+   "zh": "来了，刚出来，一切正常。",
+   "ja": "はい、ちょうど届きました。すべて問題ありませんよ。",
+   "ko": "네, 방금 나왔어요. 다 괜찮네요."
+  }
  }
 }
