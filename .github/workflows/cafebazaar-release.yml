@@ -1,0 +1,114 @@
+# ساخت خودکار نسخهٔ اختصاصی کافه‌بازار (cafebazaar.ir) برای «دور: زبان»
+#
+# جدا از نسخهٔ گوگل پلی:
+#   - شناسهٔ بسته (Package ID): com.solonovate.dour.bazaar
+#   - نام فارسی اپ روی گوشی: دور: زبان
+#   - بدون وابستگی به Google Play Services و بدون لینک گوگل پلی
+#   - خروجی اصلی: dor-zaban-bazaar.apk (امضاشده، آمادهٔ آپلود مستقیم در پیشخوان کافه‌بازار)
+#     و همچنین dor-zaban-bazaar.aab
+#
+# رمزها:
+#   اگر رمزهای اختصاصی BAZAAR_KEYSTORE_BASE64 / BAZAAR_KEYSTORE_PASSWORD / BAZAAR_KEY_ALIAS / BAZAAR_KEY_PASSWORD
+#   تنظیم شده باشند از آن‌ها استفاده می‌کند؛ در غیر این صورت به‌طور خودکار از همان کلید انتشار فعلی
+#   (ANDROID_KEYSTORE_BASE64) استفاده می‌کند تا بدون تنظیم اضافی کار کند.
+
+name: Cafe Bazaar release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android-studio-project/**'
+      - '.github/workflows/cafebazaar-release.yml'
+  pull_request:
+    paths:
+      - 'android-studio-project/**'
+      - '.github/workflows/cafebazaar-release.yml'
+  workflow_dispatch:
+    inputs:
+      app_url:
+        description: 'نشانی سایتی که اپ باز می‌کند (خالی = پیش‌فرض کافه‌بازار)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cafebazaar-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-bazaar:
+    if: github.repository == 'MaryamJaberi/Language-Learning-Party-Game-new'
+    runs-on: ubuntu-latest
+    env:
+      APP_URL: ${{ inputs.app_url || '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Version
+        run: |
+          echo "VERSION_CODE=$((10100 + GITHUB_RUN_NUMBER))" >> "$GITHUB_ENV"
+          echo "VERSION_NAME=1.2.$GITHUB_RUN_NUMBER-bazaar" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
+
+      - name: Prepare signing key
+        id: sign
+        env:
+          BAZAAR_KS_B64: ${{ secrets.BAZAAR_KEYSTORE_BASE64 }}
+          PLAY_KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          KS_B64="${BAZAAR_KS_B64:-$PLAY_KS_B64}"
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/bazaar-release.keystore"
+            echo "KEYSTORE_PATH=$RUNNER_TEMP/bazaar-release.keystore" >> "$GITHUB_ENV"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::کلید امضا (BAZAAR_KEYSTORE_BASE64 یا ANDROID_KEYSTORE_BASE64) تنظیم نشده؛ خروجی امضا نمی‌شود."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build Cafe Bazaar APK and AAB
+        working-directory: android-studio-project
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.BAZAAR_KEYSTORE_PASSWORD || secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.BAZAAR_KEY_ALIAS || secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.BAZAAR_KEY_PASSWORD || secrets.KEY_PASSWORD }}
+        run: |
+          [ -z "$APP_URL" ] && unset APP_URL
+          gradle --no-daemon assembleBazaarRelease bundleBazaarRelease
+          mkdir -p "$GITHUB_WORKSPACE/out-bazaar"
+          cp app/build/outputs/apk/bazaar/release/*.apk "$GITHUB_WORKSPACE/out-bazaar/dor-zaban-bazaar.apk"
+          cp app/build/outputs/bundle/bazaarRelease/*.aab "$GITHUB_WORKSPACE/out-bazaar/dor-zaban-bazaar.aab"
+          ls -la "$GITHUB_WORKSPACE/out-bazaar"
+          {
+            echo "### نسخهٔ کافه‌بازار $VERSION_NAME ($VERSION_CODE)"
+            echo "- Package ID: \`com.solonovate.dour.bazaar\`"
+            echo "| فایل | حجم |"
+            echo "|---|---|"
+            for f in "$GITHUB_WORKSPACE"/out-bazaar/*; do echo "| $(basename "$f") | $(du -h "$f" | cut -f1) |"; done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dor-zaban-bazaar-${{ env.VERSION_NAME }}
+          path: out-bazaar/*
+
+      - name: Publish Cafe Bazaar GitHub release
+        if: github.event_name != 'pull_request' && steps.sign.outputs.signed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "bazaar-v$VERSION_NAME" out-bazaar/dor-zaban-bazaar.apk out-bazaar/dor-zaban-bazaar.aab \
+            --title "دور: زبان — نسخه کافه‌بازار $VERSION_NAME" \
+            --notes "نسخه اختصاصی کافه‌بازار (com.solonovate.dour.bazaar) — versionCode $VERSION_CODE — ساخته‌شده از $GITHUB_SHA" \
+            --latest=false

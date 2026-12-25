@@ -133,11 +133,34 @@ class AppErrorBoundary extends Component<ErrorBoundaryProps, { hasError: boolean
   }
 }
 
+function isCafeBazaarStore(): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('store') === 'bazaar') return true;
+    const bridge = (window as any).AndroidStoreBridge;
+    if (bridge && typeof bridge.getStoreChannel === 'function' && bridge.getStoreChannel() === 'bazaar') {
+      return true;
+    }
+  } catch { /* ignore */ }
+  return false;
+}
+
 const App: React.FC = () => {
   const [currentScreen, setCurrentScreen] = useState<ScreenType>('INTRO');
   const [prevScreen, setPrevScreen] = useState<ScreenType>('INTRO');
   const [activeHelpSection, setActiveHelpSection] = useState<string>('intro');
-  const [settings, setSettings] = useState<GameSettings>(DEFAULT_SETTINGS);
+  const [settings, setSettings] = useState<GameSettings>(() => {
+    if (isCafeBazaarStore()) {
+      return {
+        ...DEFAULT_SETTINGS,
+        language: 'fa',
+        nativeLanguage: 'fa',
+        targetLanguages: ['en'],
+      };
+    }
+    return DEFAULT_SETTINGS;
+  });
   // زبان برنامه برای tx()/txt() — پیش از رندر فرزندان، در همین رندر تنظیم می‌شود
   setUiLanguage(settings.language);
   const [history, setHistory] = useState<GameHistoryEntry[]>([]);

@@ -13,9 +13,23 @@ android {
         // در GitHub Actions شمارهٔ نسخه خودکار بالا می‌رود (VERSION_CODE / VERSION_NAME)
         versionCode((System.getenv("VERSION_CODE") ?: "10014") as int)
         versionName(System.getenv("VERSION_NAME") ?: "1.1.4")
+    }
 
-        // نشانی سایتی که اپ باز می‌کند؛ در گردش‌کار قابل تغییر است (APP_URL)
-        buildConfigField "String", "APP_URL", "\"" + (System.getenv("APP_URL") ?: "https://maryamjaberi.github.io/Language-Learning-Party-Game/") + "\""
+    flavorDimensions "store"
+    productFlavors {
+        play {
+            dimension "store"
+            // نسخهٔ گوگل پلی: همان شناسهٔ اصلی com.solonovate.dour
+            buildConfigField "String", "STORE_CHANNEL", "\"play\""
+            buildConfigField "String", "APP_URL", "\"" + (System.getenv("APP_URL") ?: "https://maryamjaberi.github.io/Language-Learning-Party-Game/") + "\""
+        }
+        bazaar {
+            dimension "store"
+            // نسخهٔ جداگانهٔ کافه‌بازار (cafebazaar.ir): شناسهٔ مستقل com.solonovate.dour.bazaar
+            applicationIdSuffix ".bazaar"
+            buildConfigField "String", "STORE_CHANNEL", "\"bazaar\""
+            buildConfigField "String", "APP_URL", "\"" + (System.getenv("APP_URL") ?: "https://maryamjaberi.github.io/Language-Learning-Party-Game/?store=bazaar") + "\""
+        }
     }
 
     buildFeatures {

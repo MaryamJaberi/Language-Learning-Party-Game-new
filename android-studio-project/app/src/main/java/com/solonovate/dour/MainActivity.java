@@ -74,6 +74,36 @@ public class MainActivity extends Activity {
         }
     }
 
+    private class AndroidStoreBridge {
+        @JavascriptInterface
+        public String getStoreChannel() {
+            return BuildConfig.STORE_CHANNEL;
+        }
+
+        @JavascriptInterface
+        public void openStoreReview() {
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    String pkg = getPackageName();
+                    if ("bazaar".equals(BuildConfig.STORE_CHANNEL)) {
+                        try {
+                            Intent intent = new Intent(Intent.ACTION_EDIT);
+                            intent.setData(Uri.parse("bazaar://details?id=" + pkg));
+                            intent.setPackage("com.farsitel.bazaar");
+                            startActivity(intent);
+                            return;
+                        } catch (Exception ignored) {
+                            openExternally(Uri.parse("https://cafebazaar.ir/app/" + pkg));
+                            return;
+                        }
+                    }
+                    openExternally(Uri.parse("https://play.google.com/store/apps/details?id=" + pkg));
+                }
+            });
+        }
+    }
+
     private class AndroidTTSBridge {
         @JavascriptInterface
         public boolean isAvailable() {
@@ -251,9 +281,10 @@ public class MainActivity extends Activity {
         settings.setSupportMultipleWindows(true);
         settings.setCacheMode(WebSettings.LOAD_DEFAULT);
 
-        // Expose native Android TextToSpeech & Local Notification bridges to the web app
+        // Expose native Android TextToSpeech, Local Notification & Store bridges to the web app
         webView.addJavascriptInterface(new AndroidTTSBridge(), "AndroidTTS");
         webView.addJavascriptInterface(new AndroidNotificationBridge(), "AndroidNotificationBridge");
+        webView.addJavascriptInterface(new AndroidStoreBridge(), "AndroidStoreBridge");
 
         // On-demand microphone permission for pronunciation practice (origin-validated)
         webView.setWebChromeClient(new WebChromeClient() {

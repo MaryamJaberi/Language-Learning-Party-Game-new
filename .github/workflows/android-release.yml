@@ -98,10 +98,10 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           [ -z "$APP_URL" ] && unset APP_URL
-          gradle --no-daemon bundleRelease assembleRelease
+          gradle --no-daemon bundlePlayRelease assemblePlayRelease
           mkdir -p "$GITHUB_WORKSPACE/out"
-          cp app/build/outputs/bundle/release/*.aab "$GITHUB_WORKSPACE/out/dor-zaban.aab"
-          cp app/build/outputs/apk/release/*.apk "$GITHUB_WORKSPACE/out/dor-zaban.apk"
+          cp app/build/outputs/bundle/playRelease/*.aab "$GITHUB_WORKSPACE/out/dor-zaban.aab"
+          cp app/build/outputs/apk/play/release/*.apk "$GITHUB_WORKSPACE/out/dor-zaban.apk"
           ls -la "$GITHUB_WORKSPACE/out"
           {
             echo "### نسخهٔ اندروید $VERSION_NAME ($VERSION_CODE)"
