@@ -47625,5 +47625,122 @@
   "cast": [
    "nika"
   ]
+ },
+ "c_the_checkout_is_that_way": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a big shop a lost customer with a full basket looks around, and a shop worker points the way to the tills",
+  "moment": "In the aisle of a large home-goods shop: Rosa holds a full shopping basket and turns around in a maze of tall shelves, looking lost and a little tired; Adam in a shop apron and name badge with no writing stands beside her, smiling helpfully, his arm stretched out pointing down the aisle to where the row of tills and a waiting cashier can be seen at the end",
+  "show": [
+   "aisle of a large shop with tall shelves",
+   "Rosa with a full basket, looking lost",
+   "Adam in a shop apron pointing down the aisle with arm stretched out",
+   "row of tills and a cashier visible at the far end"
+  ],
+  "hook": "the outstretched arm pointing to the tills at the end of the aisle",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ],
+  "reply": "Thank you, I was going round in circles!",
+  "reply_show": "Rosa laughs with relief and pats Adam's arm",
+  "reply_tr": {
+   "nl": "Dank je, ik liep in rondjes!",
+   "de": "Danke, ich bin im Kreis gelaufen!",
+   "fr": "Merci, je tournais en rond !",
+   "es": "¡Gracias, estaba dando vueltas!",
+   "it": "Grazie, stavo girando in tondo!",
+   "pt": "Obrigada, estava a andar às voltas!",
+   "tr": "Teşekkürler, daire çizip duruyordum!",
+   "pl": "Dziękuję, chodziłam w kółko!",
+   "uk": "Дякую, я ходила колами!",
+   "ar": "شكرًا، كنت أدور في حلقة!",
+   "fa": "ممنون، داشتم دور خودم می‌چرخیدم!",
+   "hi": "धन्यवाद, मैं गोल-गोल घूम रही थी!",
+   "zh": "谢谢，我一直在绕圈子！",
+   "ja": "ありがとう、ぐるぐる回ってたの！",
+   "ko": "고마워요, 계속 빙빙 돌고 있었어요!"
+  }
+ },
+ "c_if_this_flareup_continues_ill_need_another_sick_note": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man on the sofa with a hot-water bottle on his aching back calls the doctor, an old sick note already on the table beside him",
+  "moment": "In a living room: Omid lies stiffly on the sofa with a hot-water bottle pressed to his lower back, wincing, his phone at his ear; on the coffee table lie a box of painkillers, a glass of water and an old doctor's note with a plain stamp and blank lines, which he glances at; his work bag sits untouched by the door",
+  "show": [
+   "Omid lying stiffly on the sofa with a hot-water bottle on his lower back, wincing, phone at his ear",
+   "coffee table with painkillers, water and an old doctor's note with a plain stamp and blank lines",
+   "work bag untouched by the door"
+  ],
+  "hook": "the old sick note on the table as he winces with the hot-water bottle",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_we_need_to_talk_about_money_without_it_getting_tense": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at the kitchen table a couple with a pile of bills sits down to talk, one offering a cup of tea and a calm smile to keep it friendly",
+  "moment": "At a kitchen table in the evening: a small pile of envelopes and a plain notebook lie between Sam and Leila; Leila sits down gently and slides a steaming cup of tea towards Sam with a calm, warm smile and an open hand; Sam, who had his arms crossed and shoulders tense, starts to relax",
+  "show": [
+   "kitchen table in the evening",
+   "small pile of envelopes and a plain notebook between them",
+   "Leila sliding a steaming cup of tea to Sam with a warm smile and an open hand",
+   "Sam with arms crossed starting to relax"
+  ],
+  "hook": "the cup of tea slid across the pile of bills",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Okay, deal. Calm and honest.",
+  "reply_show": "Sam uncrosses his arms, takes the cup and nods with a soft smile",
+  "reply_tr": {
+   "nl": "Oké, afgesproken. Rustig en eerlijk.",
+   "de": "Okay, abgemacht. Ruhig und ehrlich.",
+   "fr": "D'accord, marché conclu. Calmes et honnêtes.",
+   "es": "Vale, trato hecho. Con calma y sinceridad.",
+   "it": "Va bene, d'accordo. Calmi e sinceri.",
+   "pt": "Está bem, combinado. Com calma e honestidade.",
+   "tr": "Tamam, anlaştık. Sakin ve dürüst.",
+   "pl": "Dobrze, umowa. Spokojnie i szczerze.",
+   "uk": "Гаразд, домовилися. Спокійно й чесно.",
+   "ar": "حسنًا، اتفقنا. بهدوء وصراحة.",
+   "fa": "باشه، قبول. آرام و صادقانه.",
+   "hi": "ठीक है, पक्का। शांति से और ईमानदारी से।",
+   "zh": "好，说定了。冷静又坦诚。",
+   "ja": "わかった、そうしよう。落ち着いて正直に。",
+   "ko": "좋아, 그러자. 차분하고 솔직하게."
+  }
  }
 }
