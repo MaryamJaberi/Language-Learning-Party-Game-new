@@ -58061,6 +58061,10 @@
    "total": 9,
    "note": "split call, old photo on shelf, Rosa delighted"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Omid is holding a phone, talking on a phone. Sam is listening. Omid is the one saying \"I've been meaning to call you for ages.\" to Sam.",
   "cast": [
    "zara",
@@ -58068,11 +58072,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2271,
@@ -59168,6 +59168,10 @@
    "total": 9,
    "note": "bandaged wrist, finger far ahead on calendar, phone"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Sam is talking. Luca is listening. Sam is the one saying \"I need an appointment sooner if possible\" to Luca.",
   "cast": [
    "omid",
@@ -59175,11 +59179,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2306,
@@ -60702,15 +60702,17 @@
   "en": "I completely forgot to mention that",
   "character": "eva",
   "file": "c_i_completely_forgot_to_mention_that.webp",
-  "prompt": "Card illustration for the phrase \"I completely forgot to mention that\". Setting: in a cozy family living room. Rosa is with a hand on the forehead. Sofia is listening. Rosa is the one saying \"I completely forgot to mention that\" to Sofia. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I completely forgot to mention that\". What a learner must understand from the picture alone: leaving a friend's front door, a woman suddenly stops, slaps her forehead and turns back, while the friend in the doorway looks curious. The moment: At the front door of a house: Leila has already taken two steps down the garden path with her coat on and bag over her shoulder, but she suddenly stops, slaps her palm to her forehead and turns back with an 'oh no' face, one finger raised; Rosa still stands in the open doorway holding the door, eyebrows raised, leaning forward with curiosity. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: front door and garden path, Leila in her coat with bag, turning back, palm slapped to forehead, one finger raised, Rosa in the open doorway, eyebrows raised, leaning forward curiously. The detail that makes it stick: the palm slapped to the forehead while turning back on the path. Two people talk: the first person says \"I completely forgot to mention that\" and the second person answers \"Oh? What is it?\". Show the answer through action and objects, never as words: Rosa opens the door wider and cups a hand behind her ear, eager to hear. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Rosa is with a hand on the forehead. Sofia is listening. Rosa is the one saying \"I completely forgot to mention that\" to Sofia.",
   "cast": [
-   "rosa",
-   "sofia"
+   "leila",
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2366,
@@ -63563,15 +63565,16 @@
   "en": "I'll sleep on that",
   "character": "nora",
   "file": "c_ill_sleep_on_that.webp",
-  "prompt": "Card illustration for the phrase \"I'll sleep on that\". Setting: in a bedroom, at night. Timo is talking. Ryan is listening. Timo is the one saying \"I'll sleep on that\" to Ryan. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll sleep on that\". What a learner must understand from the picture alone: at night a young woman puts an unsigned contract with a capped pen on her bedside table and switches off the lamp, smiling calmly. The moment: In a bedroom at night: Nika in pyjamas sits in bed and lays a contract with empty signature lines on her bedside table, the pen still capped on top of it; with her other hand she reaches for the lamp switch, yawning with a calm, thoughtful smile; through the window the moon is up. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bedroom at night with the moon in the window, Nika in pyjamas in bed, yawning, calm thoughtful smile, contract with empty signature lines on the bedside table, capped pen on top of it, hand on the lamp switch. The detail that makes it stick: the unsigned contract with the capped pen left by the bed. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a bedroom, at night. Timo is talking. Ryan is listening. Timo is the one saying \"I'll sleep on that\" to Ryan.",
   "cast": [
-   "timo",
-   "ryan"
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2470,
@@ -70887,17 +70890,17 @@
    "total": 10,
    "note": "jars rising like steps, beach postcard"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Sam is smiling and is holding some money. Nora is listening. Sam is the one saying \"I'm trying to put some money aside each month\" to Nora.",
   "cast": [
    "nika"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2731,
@@ -79150,6 +79153,10 @@
    "total": 8,
    "note": "cinema entrance, tickets, Adam running with hand raised"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling and is running. Tony is listening. Adam is the one saying \"Don't be late next time\" to Tony.",
   "cast": [
    "nika",
@@ -79157,11 +79164,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3042,
@@ -81941,6 +81944,10 @@
    "total": 10,
    "note": "new badge and ironed shirt over fence, thumbs up"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Luca is talking. Nora is listening. Luca is the one saying \"I start on Monday\" to Nora.",
   "cast": [
    "adam",
@@ -81948,11 +81955,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3143,
@@ -86872,15 +86875,17 @@
   "en": "I'll write it down so I don't mix the dates up",
   "character": "adam",
   "file": "c_ill_write_it_down_so_i_dont_mix_the_dates_up.webp",
-  "prompt": "Card illustration for the phrase \"I'll write it down so I don't mix the dates up\". Setting: in a cozy family living room. Yusuf is smiling and is holding a pen, writing. Leila is listening. Yusuf is the one saying \"I'll write it down so I don't mix the dates up\" to Leila. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll write it down so I don't mix the dates up\". What a learner must understand from the picture alone: in a busy kitchen a mother with the phone at her ear writes on the family wall calendar, while a pile of party invitations sits on the counter. The moment: In a kitchen: Leila holds her phone between her ear and shoulder and, with a marker, draws a big circle on one square of a plain paper wall calendar with empty squares; under the calendar the counter holds a pile of colourful party invitations and a school letter, and two squares are already circled; Mia, 5, tugs at her sleeve holding up another invitation. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: kitchen wall calendar with plain empty squares, Leila with phone between ear and shoulder circling a square with a marker, pile of colourful invitations on the counter, Mia as a 5-year-old girl holding up another invitation. The detail that makes it stick: the marker circling a square while the phone is wedged at her ear. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Yusuf is smiling and is holding a pen, writing. Leila is listening. Yusuf is the one saying \"I'll write it down so I don't mix the dates up\" to Leila.",
   "cast": [
-   "yusuf",
-   "leila"
+   "leila",
+   "mia"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3354,
@@ -89156,15 +89161,17 @@
   "en": "I'd rather see it live than stream it on the sofa",
   "character": "yusuf",
   "file": "c_id_rather_see_it_live_than_stream_it_on_the_sofa.webp",
-  "prompt": "Card illustration for the phrase \"I'd rather see it live than stream it on the sofa\". Setting: in a cozy family living room. Zara is smiling. Rosa is listening. Zara is the one saying \"I'd rather see it live than stream it on the sofa\" to Rosa. A sofa clearly visible. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'd rather see it live than stream it on the sofa\". What a learner must understand from the picture alone: a teenager stands in front of the TV holding up two stadium tickets while his dad slouches on the sofa with the remote. The moment: In a living room: Sam slouches on the sofa with the TV remote and a bowl of crisps, a football match playing on the TV; Ryan, a 14-year-old boy in a team scarf, steps between him and the TV holding up two plain stadium tickets with a big hopeful grin, and points out of the window towards the stadium lights glowing in the distance. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: living room, football match on the TV, Sam slouching on the sofa with remote and crisps, Ryan as a 14-year-old boy in a team scarf holding up two plain tickets, hopeful grin, stadium lights glowing through the window. The detail that makes it stick: the two tickets held up in front of the TV. Two people talk: the first person says \"I'd rather see it live than stream it on the sofa\" and the second person answers \"All right, grab your coat, we're going!\". Show the answer through action and objects, never as words: Sam jumps up from the sofa, crisps flying, reaching for his scarf. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Zara is smiling. Rosa is listening. Zara is the one saying \"I'd rather see it live than stream it on the sofa\" to Rosa. A sofa clearly visible.",
   "cast": [
-   "zara",
-   "rosa"
+   "sam",
+   "ryan"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3453,
@@ -96311,14 +96318,16 @@
   "en": "I'm not comfortable being rushed into a procedure",
   "character": "ryan",
   "file": "c_im_not_comfortable_being_rushed_into_a_procedure.webp",
-  "prompt": "Card illustration for the phrase \"I'm not comfortable being rushed into a procedure\". Setting: in a doctor's examination room. Adam is smiling. A doctor is listening. Adam is the one saying \"I'm not comfortable being rushed into a procedure\" to a doctor. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'm not comfortable being rushed into a procedure\". What a learner must understand from the picture alone: in a hospital room an old man in a gown holds up his palm to stop a hurried doctor who pushes a clipboard and pen at him. The moment: In a hospital consulting room: Yusuf sits on the edge of the bed in a hospital gown, leaning back slightly with a firm, worried face and one palm raised to say stop; a hurried doctor in a white coat (not a family member) leans in, pushing a clipboard with blank lines and a pen towards him while already half-turned towards the door; a wheelchair waits in the doorway. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: hospital consulting room, Yusuf on the bed edge in a gown, palm raised, firm worried face, hurried doctor in a white coat pushing a clipboard and pen at him, half-turned to the door, wheelchair waiting in the doorway. The detail that makes it stick: the raised palm against the clipboard being pushed at him. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Adam is smiling. A doctor is listening. Adam is the one saying \"I'm not comfortable being rushed into a procedure\" to a doctor.",
   "cast": [
-   "adam"
+   "yusuf"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3746,
@@ -98086,6 +98095,10 @@
    "total": 10,
    "note": "overflowing bucket, more buckets, unanswered phone"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Rosa is listening. Yusuf is the one saying \"The landlord still hasn't fixed the leak we reported last month.\" to Rosa.",
   "cast": [
    "leila",
@@ -98093,11 +98106,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3813,
@@ -113198,6 +113207,10 @@
    "total": 8,
    "note": "retry 1 (first drew both people twice); muddy keeper by the post, dad encouraging"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Eva is talking. Rona is listening. Eva is the one saying \"The match was closer than the score suggests\" to Rona.",
   "cast": [
    "sam",
@@ -113205,11 +113218,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4461,
@@ -116149,6 +116158,10 @@
    "total": 9,
    "note": "packed fountain square, phone photo, Leila fanning"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Tony is smiling. Eva is listening. Tony is the one saying \"I'll travel off-season next time to dodge the crowds\" to Eva.",
   "cast": [
    "sam",
@@ -116156,11 +116169,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4579,

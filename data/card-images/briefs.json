@@ -47454,5 +47454,176 @@
    "ja": "おめでとう！新しい仕事、頑張ってね！",
    "ko": "축하해요! 새 직장에서 행운을 빌어요!"
   }
+ },
+ "c_i_completely_forgot_to_mention_that": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "leaving a friend's front door, a woman suddenly stops, slaps her forehead and turns back, while the friend in the doorway looks curious",
+  "moment": "At the front door of a house: Leila has already taken two steps down the garden path with her coat on and bag over her shoulder, but she suddenly stops, slaps her palm to her forehead and turns back with an 'oh no' face, one finger raised; Rosa still stands in the open doorway holding the door, eyebrows raised, leaning forward with curiosity",
+  "show": [
+   "front door and garden path",
+   "Leila in her coat with bag, turning back, palm slapped to forehead, one finger raised",
+   "Rosa in the open doorway, eyebrows raised, leaning forward curiously"
+  ],
+  "hook": "the palm slapped to the forehead while turning back on the path",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "rosa"
+  ],
+  "reply": "Oh? What is it?",
+  "reply_show": "Rosa opens the door wider and cups a hand behind her ear, eager to hear",
+  "reply_tr": {
+   "nl": "O? Wat is het?",
+   "de": "Oh? Was denn?",
+   "fr": "Ah bon ? Qu'est-ce que c'est ?",
+   "es": "¿Ah, sí? ¿Qué es?",
+   "it": "Ah sì? Che cosa?",
+   "pt": "Ah é? O que é?",
+   "tr": "Öyle mi? Ne oldu?",
+   "pl": "Tak? Co takiego?",
+   "uk": "Так? А що саме?",
+   "ar": "أوه؟ ما هو؟",
+   "fa": "جدی؟ چه چیزی؟",
+   "hi": "अच्छा? क्या बात है?",
+   "zh": "哦？什么事？",
+   "ja": "え？何？",
+   "ko": "어? 뭔데?"
+  }
+ },
+ "c_id_rather_see_it_live_than_stream_it_on_the_sofa": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a teenager stands in front of the TV holding up two stadium tickets while his dad slouches on the sofa with the remote",
+  "moment": "In a living room: Sam slouches on the sofa with the TV remote and a bowl of crisps, a football match playing on the TV; Ryan, a 14-year-old boy in a team scarf, steps between him and the TV holding up two plain stadium tickets with a big hopeful grin, and points out of the window towards the stadium lights glowing in the distance",
+  "show": [
+   "living room, football match on the TV",
+   "Sam slouching on the sofa with remote and crisps",
+   "Ryan as a 14-year-old boy in a team scarf holding up two plain tickets, hopeful grin",
+   "stadium lights glowing through the window"
+  ],
+  "hook": "the two tickets held up in front of the TV",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "ryan"
+  ],
+  "reply": "All right, grab your coat, we're going!",
+  "reply_show": "Sam jumps up from the sofa, crisps flying, reaching for his scarf",
+  "reply_tr": {
+   "nl": "Oké, pak je jas, we gaan!",
+   "de": "Na gut, hol deine Jacke, wir gehen!",
+   "fr": "D'accord, prends ton manteau, on y va !",
+   "es": "Vale, coge el abrigo, ¡nos vamos!",
+   "it": "Va bene, prendi il cappotto, andiamo!",
+   "pt": "Está bem, pega no casaco, vamos!",
+   "tr": "Tamam, montunu al, gidiyoruz!",
+   "pl": "No dobra, bierz kurtkę, idziemy!",
+   "uk": "Гаразд, бери куртку, ми йдемо!",
+   "ar": "حسنًا، خذ معطفك، سنذهب!",
+   "fa": "باشه، کاپشنت را بردار، می‌رویم!",
+   "hi": "ठीक है, कोट उठाओ, चलते हैं!",
+   "zh": "好吧，拿上外套，我们走！",
+   "ja": "よし、上着を持って、行こう！",
+   "ko": "좋아, 외투 챙겨, 가자!"
+  }
+ },
+ "c_im_not_comfortable_being_rushed_into_a_procedure": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "in a hospital room an old man in a gown holds up his palm to stop a hurried doctor who pushes a clipboard and pen at him",
+  "moment": "In a hospital consulting room: Yusuf sits on the edge of the bed in a hospital gown, leaning back slightly with a firm, worried face and one palm raised to say stop; a hurried doctor in a white coat (not a family member) leans in, pushing a clipboard with blank lines and a pen towards him while already half-turned towards the door; a wheelchair waits in the doorway",
+  "show": [
+   "hospital consulting room",
+   "Yusuf on the bed edge in a gown, palm raised, firm worried face",
+   "hurried doctor in a white coat pushing a clipboard and pen at him, half-turned to the door",
+   "wheelchair waiting in the doorway"
+  ],
+  "hook": "the raised palm against the clipboard being pushed at him",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "c_ill_write_it_down_so_i_dont_mix_the_dates_up": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in a busy kitchen a mother with the phone at her ear writes on the family wall calendar, while a pile of party invitations sits on the counter",
+  "moment": "In a kitchen: Leila holds her phone between her ear and shoulder and, with a marker, draws a big circle on one square of a plain paper wall calendar with empty squares; under the calendar the counter holds a pile of colourful party invitations and a school letter, and two squares are already circled; Mia, 5, tugs at her sleeve holding up another invitation",
+  "show": [
+   "kitchen wall calendar with plain empty squares",
+   "Leila with phone between ear and shoulder circling a square with a marker",
+   "pile of colourful invitations on the counter",
+   "Mia as a 5-year-old girl holding up another invitation"
+  ],
+  "hook": "the marker circling a square while the phone is wedged at her ear",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "mia"
+  ]
+ },
+ "c_ill_sleep_on_that": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at night a young woman puts an unsigned contract with a capped pen on her bedside table and switches off the lamp, smiling calmly",
+  "moment": "In a bedroom at night: Nika in pyjamas sits in bed and lays a contract with empty signature lines on her bedside table, the pen still capped on top of it; with her other hand she reaches for the lamp switch, yawning with a calm, thoughtful smile; through the window the moon is up",
+  "show": [
+   "bedroom at night with the moon in the window",
+   "Nika in pyjamas in bed, yawning, calm thoughtful smile",
+   "contract with empty signature lines on the bedside table",
+   "capped pen on top of it",
+   "hand on the lamp switch"
+  ],
+  "hook": "the unsigned contract with the capped pen left by the bed",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
  }
 }
