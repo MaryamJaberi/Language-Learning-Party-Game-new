@@ -45123,5 +45123,104 @@
    "ja": "絵の具は含まれていますが、筆はご自分で。",
    "ko": "물감은 포함인데 붓은 직접 가져오세요."
   }
+ },
+ "c_small_world": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "two neighbours from home bump into each other by chance in a crowded square far away on holiday and stop in delighted surprise",
+  "moment": "In a sunny foreign holiday square with palm trees and a fountain, crowds of tourists all around: Sam, wearing a sun hat and holding a map-shaped folded paper with no writing, turns and sees Omid, also in holiday clothes with a camera round his neck; both stop mid-step and point at each other with open mouths and huge smiles",
+  "show": [
+   "sunny foreign square with palm trees, a fountain and many tourists",
+   "Sam in a sun hat",
+   "Omid in holiday clothes with a camera",
+   "both pointing at each other in delighted surprise"
+  ],
+  "hook": "two familiar faces pointing at each other in a crowd of strangers far from home",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "Of all the places to run into you!",
+  "reply_show": "Omid spreads his arms wide toward the square and laughs",
+  "reply_tr": {
+   "nl": "Uitgerekend hier kom ik jou tegen!",
+   "de": "Ausgerechnet hier treffe ich dich!",
+   "fr": "De tous les endroits, c'est ici que je te croise !",
+   "es": "¡De todos los sitios, mira dónde te encuentro!",
+   "it": "Tra tutti i posti, proprio qui ti incontro!",
+   "pt": "De todos os sítios, logo aqui te encontro!",
+   "tr": "Onca yer varken seninle burada karşılaştık!",
+   "pl": "Ze wszystkich miejsc akurat tutaj cię spotykam!",
+   "uk": "Із усіх місць — саме тут тебе зустріти!",
+   "ar": "من بين كل الأماكن، ألتقي بك هنا!",
+   "fa": "از این همه جا، اینجا باید ببینمت!",
+   "hi": "इतनी जगहों में से तुम यहीं मिल गए!",
+   "zh": "这么多地方，偏偏在这儿碰到你！",
+   "ja": "よりによってここで会うなんて！",
+   "ko": "하필 여기서 너를 만나다니!"
+  }
+ },
+ "c_the_flight_was_overbooked_so_they_bumped_me": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at an airport gate a traveller with a boarding pass is stopped at the gate while the plane outside is full, and she watches it leave without her",
+  "moment": "At an airport gate: the gate agent holds out an arm across the entrance to the jet bridge and gives an apologetic look; Leila stands with her suitcase, holding her boarding pass, mouth open in shock; through the big window behind, the plane is visible with every window filled with passenger faces, already pulling away from the gate",
+  "show": [
+   "airport gate and jet bridge entrance",
+   "gate agent holding out an arm to stop her, apologetic",
+   "Leila with suitcase and boarding pass, shocked",
+   "plane outside with every window full of faces, pulling away"
+  ],
+  "hook": "the plane with every window full, leaving while she is held at the gate",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_the_quote_came_in_way_over_what_we_earmarked": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a builder shows a couple how much a new kitchen will cost with a tall stack of coins, far higher than the small jar of savings they set aside",
+  "moment": "In an old kitchen with peeling cupboards: a builder in overalls stacks a very tall tower of gold coins on the counter, reaching up past the cupboards; beside it stands the couple's small glass savings jar with only a few coins in it; Sam and Leila look from the tiny jar up to the towering coin stack with wide eyes",
+  "show": [
+   "old kitchen with peeling cupboards",
+   "builder in overalls stacking a very tall tower of coins",
+   "small glass savings jar with only a few coins",
+   "Sam and Leila looking up at the tower, wide-eyed"
+  ],
+  "hook": "the tiny savings jar next to the towering stack of coins",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
