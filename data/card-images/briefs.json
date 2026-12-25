@@ -46185,5 +46185,103 @@
    "adam",
    "leila"
   ]
+ },
+ "c_shall_we_eat_at_ours_and_go_out_after": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at the front door a friend arrives dressed to go out, and the host gestures back towards a home dining table already laid with a steaming pot",
+  "moment": "At an open front door in the early evening: Nika, dressed to go out with a little handbag, stands on the doorstep; inside, Leila in an apron gestures with a ladle back towards the dining table in the warm kitchen where a steaming pot and two plates are already set; through the window behind the table the lit street with a cinema canopy glows",
+  "show": [
+   "open front door",
+   "Nika dressed to go out with a little handbag on the doorstep",
+   "Leila in an apron gesturing with a ladle towards the dining table",
+   "steaming pot and two plates set on the table",
+   "lit street outside the window with a cinema canopy"
+  ],
+  "hook": "the steaming pot at home first, the lit street after",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "nika"
+  ],
+  "reply": "Perfect, then the film's on me.",
+  "reply_show": "Nika steps in, hanging her handbag on the coat hook with a big smile",
+  "reply_tr": {
+   "nl": "Perfect, dan trakteer ik op de film.",
+   "de": "Perfekt, dann lade ich dich ins Kino ein.",
+   "fr": "Parfait, alors le film, c'est moi qui l'offre.",
+   "es": "Perfecto, entonces el cine lo pago yo.",
+   "it": "Perfetto, allora il cinema lo offro io.",
+   "pt": "Perfeito, então o filme é por minha conta.",
+   "tr": "Harika, o zaman film benden.",
+   "pl": "Super, to w takim razie kino stawiam ja.",
+   "uk": "Чудово, тоді кіно за мій рахунок.",
+   "ar": "ممتاز، إذن الفيلم على حسابي.",
+   "fa": "عالی، پس سینما مهمان من.",
+   "hi": "बढ़िया, तो फ़िल्म मेरी तरफ़ से।",
+   "zh": "太好了，那电影我请。",
+   "ja": "いいね、じゃあ映画は私がおごるよ。",
+   "ko": "좋아, 그럼 영화는 내가 살게."
+  }
+ },
+ "c_ill_text_when_i_leave_so_you_can_time_dinner": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "split scene: a man leaving his office sends a quick message, and at home his wife reads it and turns on the stove under a pot",
+  "moment": "Split scene with a thin vertical divider: on the left, Sam puts on his coat at the office door and taps a message on his phone, the screen showing only a little walking-man symbol; on the right, at home in the kitchen, Leila glances at her phone showing the same walking-man symbol and with her other hand turns the stove knob, a blue flame lighting under a pot of rice",
+  "show": [
+   "Sam at the office door putting on his coat, tapping his phone with a walking-man symbol",
+   "Leila in the home kitchen looking at her phone with the same walking-man symbol",
+   "Leila turning the stove knob, blue flame lighting under a pot"
+  ],
+  "hook": "the same walking-man symbol on both phones and the flame lighting at that moment",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_its_taking_a_toll_on_my_sleep": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "at a doctor's appointment an exhausted young man with dark circles slumps in the chair, and the doctor looks at a sleep chart with a jagged up-and-down line",
+  "moment": "In a doctor's consulting room: Adam slumps in the patient chair with heavy dark circles under his eyes, rubbing one eye, a coffee cup in his hand; across the desk Sam as the doctor in a white coat looks with concern at a monitor showing only a jagged up-and-down line in blue like broken sleep; on the windowsill a small moon-shaped night light",
+  "show": [
+   "doctor's consulting room",
+   "Adam slumped with heavy dark circles, rubbing one eye, coffee cup in hand",
+   "Sam as a doctor in a white coat looking concerned at a monitor",
+   "monitor with a jagged up-and-down blue line"
+  ],
+  "hook": "the dark circles and the jagged line of broken sleep",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "sam"
+  ]
  }
 }
