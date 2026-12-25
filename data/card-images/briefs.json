@@ -45912,5 +45912,104 @@
    "sam",
    "leila"
   ]
+ },
+ "c_the_dentist_had_a_cancellation_at_four_if_you_can_make_it": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a dental receptionist on the phone points to the one empty dentist chair, offering a freed-up appointment to a man holding his swollen cheek",
+  "moment": "Split scene: on the left, at a dental clinic front desk, Leila as the receptionist holds a phone to her ear and points to an open treatment room behind her where the dentist chair stands empty with the lamp on; on the right, at his kitchen table at home, Omid holds his swollen cheek with an ice pack in one hand and his phone to his ear, eyebrows raised in hope",
+  "show": [
+   "dental clinic front desk",
+   "Leila as a receptionist on the phone, pointing to an empty dentist chair with its lamp on",
+   "Omid at home holding an ice pack to a swollen cheek, phone at his ear, hopeful"
+  ],
+  "hook": "the empty dentist chair waiting for the man with the swollen cheek",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "reply": "Yes, please! I'm leaving right now.",
+  "reply_show": "Omid jumps up from the table, grabbing his coat and keys",
+  "reply_tr": {
+   "nl": "Ja, graag! Ik ga nu meteen.",
+   "de": "Ja, bitte! Ich mache mich sofort auf den Weg.",
+   "fr": "Oui, s'il vous plaît ! Je pars tout de suite.",
+   "es": "¡Sí, por favor! Salgo ahora mismo.",
+   "it": "Sì, grazie! Esco subito.",
+   "pt": "Sim, por favor! Vou já a sair.",
+   "tr": "Evet, lütfen! Hemen çıkıyorum.",
+   "pl": "Tak, poproszę! Już wychodzę.",
+   "uk": "Так, будь ласка! Я вже виходжу.",
+   "ar": "نعم، من فضلك! سأخرج الآن.",
+   "fa": "بله، لطفاً! همین الان راه می‌افتم.",
+   "hi": "हाँ, ज़रूर! मैं अभी निकल रहा हूँ।",
+   "zh": "好的，太好了！我马上出发。",
+   "ja": "はい、お願いします！今すぐ出ます。",
+   "ko": "네, 부탁드려요! 지금 바로 출발할게요."
+  }
+ },
+ "c_the_hostel_was_cheaper_than_the_hotel_but_noisier": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "in a crowded hostel dorm at night a young traveller lies awake on a bunk bed, pressing her pillow over her ears while others snore and chat; only a few coins are left in her open purse",
+  "moment": "In a hostel dormitory at night: Nika lies awake on the top bunk, pressing her pillow over her ears with a tired face; below and around her other travellers snore with open mouths, one chats loudly with a torch, one unzips a backpack; her open purse beside her pillow still holds plenty of coins; through the window a calm, quiet hotel building with dark windows stands across the street",
+  "show": [
+   "hostel dorm with bunk beds at night",
+   "Nika awake on the top bunk pressing a pillow over her ears",
+   "other travellers snoring, chatting with a torch, unzipping a backpack",
+   "open purse with plenty of coins by her pillow",
+   "quiet hotel building across the street seen through the window"
+  ],
+  "hook": "the full purse and the pillow pressed over her ears",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_ill_travel_light_next_time_i_swear": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a man struggles up the train station stairs with three huge suitcases while his wife glides past with one small backpack",
+  "moment": "On the stairs of a Dutch train station: Sam, sweating and red-faced, drags three huge overstuffed suitcases up the steps one at a time, a scarf and a shoe sticking out of one; beside him Leila walks up easily with only a small backpack, looking back at him with raised eyebrows; Sam lifts one hand like making a promise",
+  "show": [
+   "train station stairs",
+   "Sam sweating, dragging three huge overstuffed suitcases with a scarf and a shoe sticking out",
+   "Leila walking up easily with only a small backpack, eyebrows raised",
+   "Sam raising one hand as if making a promise"
+  ],
+  "hook": "three bursting suitcases against one small backpack",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
