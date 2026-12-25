@@ -45450,13 +45450,13 @@
   "kind": "scene",
   "cat": "CAT_HEALTH",
   "idea": "a man with a sore knee in a bandage sits in a long row of other patients in a physiotherapy waiting room, far from the door",
-  "moment": "In a physiotherapy clinic waiting room: a long row of chairs with many patients, one with a neck brace, one with a wrist splint, one with crutches; Sam sits at the very end of the row farthest from the treatment room door, his knee bandaged and stretched out, sighing; at the far end, the door shows an exercise ball and a treatment bed inside",
+  "moment": "In a long clinic corridor seen from the side: on the far left a physiotherapist in a white polo shirt stands at an open treatment room door with an exercise ball inside, waving in the first patient; a very long row of chairs stretches to the right with many waiting patients, one with a neck brace, one with a wrist splint, one with crutches; on the very last chair at the far right edge of the picture, Sam sits with his bandaged knee stretched out, leaning his head on his hand and sighing as he looks down the long line toward the distant door",
   "show": [
-   "long row of waiting patients with a neck brace, wrist splint and crutches",
-   "Sam at the very end of the row with a bandaged knee, sighing",
-   "treatment room door far away with an exercise ball and treatment bed inside"
+   "physiotherapist far left at an open door with an exercise ball, waving in the first patient",
+   "very long row of waiting patients with a neck brace, wrist splint and crutches",
+   "Sam on the very last chair at the far right with a bandaged knee, sighing"
   ],
-  "hook": "Sam at the very end of a long row far from the physio door",
+  "hook": "Sam on the last chair at the far right, the physio door far away on the left",
   "avoid": [
    "text",
    "numbers",
