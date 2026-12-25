@@ -45373,5 +45373,102 @@
   "cast": [
    "omid"
   ]
+ },
+ "c_im_running_five_minutes_late": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a young woman hurries along the street with her phone to her ear while her friend already waits outside a cafe",
+  "moment": "On a city pavement: Nika hurries along half running, coat flapping, phone pressed to her ear, holding up one open hand with five fingers spread to show five; at the end of the street, Adam stands outside a cafe with two coffee cups, holding his phone to his ear and nodding with a relaxed smile",
+  "show": [
+   "Nika hurrying along the pavement with her phone to her ear",
+   "Nika holding up one hand with five fingers spread",
+   "Adam waiting outside a cafe with two coffee cups and his phone",
+   "Adam nodding, relaxed"
+  ],
+  "hook": "the five spread fingers held up while she hurries",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "No worries, I'll grab us a table.",
+  "reply_show": "Adam nods and points to a free table inside the cafe",
+  "reply_tr": {
+   "nl": "Geen probleem, ik zoek alvast een tafel.",
+   "de": "Kein Problem, ich suche schon mal einen Tisch.",
+   "fr": "Pas de souci, je nous trouve une table.",
+   "es": "Tranquila, voy cogiendo mesa.",
+   "it": "Tranquilla, intanto prendo un tavolo.",
+   "pt": "Não faz mal, eu arranjo uma mesa.",
+   "tr": "Sorun değil, ben bir masa kaparım.",
+   "pl": "Spoko, zajmę nam stolik.",
+   "uk": "Нічого, я займу нам столик.",
+   "ar": "لا مشكلة، سأحجز لنا طاولة.",
+   "fa": "اشکالی نداره، یک میز می‌گیرم.",
+   "hi": "कोई बात नहीं, मैं टेबल ले लेता हूँ।",
+   "zh": "没事，我先去占个桌。",
+   "ja": "大丈夫、先に席を取っておくね。",
+   "ko": "괜찮아, 자리 잡아 둘게."
+  }
+ },
+ "c_does_that_fare_include_a_cabin_bag_or_is_it_extra": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "at an airline check-in desk a traveller lifts her small wheeled bag toward the metal bag-size frame and asks the agent whether it is free or costs extra",
+  "moment": "At an airport check-in desk: next to the desk stands a metal bag-size frame; Leila lifts her small wheeled cabin bag toward the frame with one hand and holds out her other palm in a questioning gesture; the airline agent behind the desk holds up a few coins in one hand and points to the frame with the other",
+  "show": [
+   "airport check-in desk",
+   "metal bag-size frame next to the desk",
+   "Leila lifting her small cabin bag toward the frame, palm out questioning",
+   "agent holding up a few coins and pointing at the frame"
+  ],
+  "hook": "the cabin bag held up to the metal size frame",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_im_on_a_waiting_list_for_physiotherapy": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man with a sore knee in a bandage sits in a long row of other patients in a physiotherapy waiting room, far from the door",
+  "moment": "In a physiotherapy clinic waiting room: a long row of chairs with many patients, one with a neck brace, one with a wrist splint, one with crutches; Sam sits at the very end of the row farthest from the treatment room door, his knee bandaged and stretched out, sighing; at the far end, the door shows an exercise ball and a treatment bed inside",
+  "show": [
+   "long row of waiting patients with a neck brace, wrist splint and crutches",
+   "Sam at the very end of the row with a bandaged knee, sighing",
+   "treatment room door far away with an exercise ball and treatment bed inside"
+  ],
+  "hook": "Sam at the very end of a long row far from the physio door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
  }
 }
