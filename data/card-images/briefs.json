@@ -47742,5 +47742,179 @@
    "ja": "わかった、そうしよう。落ち着いて正直に。",
    "ko": "좋아, 그러자. 차분하고 솔직하게."
   }
+ },
+ "c_ill_be_the_one_in_the_blue_jacket": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "in a busy station crowd dressed in grey and brown, one young man in a bright blue jacket waves with his phone at his ear while a young woman on her phone spots him",
+  "moment": "In a busy train station hall: a crowd of travellers all in grey, brown and black coats; in the middle Adam stands in a bright blue jacket, the only blue in the crowd, phone at his ear, waving his free arm high; in the front Nika, phone at her ear, scans the crowd on tiptoe and her face lights up as she spots the blue jacket",
+  "show": [
+   "busy station hall with a crowd in grey, brown and black coats",
+   "Adam in a bright blue jacket, the only blue in the crowd, phone at ear, waving high",
+   "Nika in front, phone at ear, on tiptoe, face lighting up as she spots him"
+  ],
+  "hook": "the single bright blue jacket in a grey crowd",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "I see you! I'm coming over.",
+  "reply_show": "Nika waves back and starts walking towards him through the crowd",
+  "reply_tr": {
+   "nl": "Ik zie je! Ik kom eraan.",
+   "de": "Ich sehe dich! Ich komme rüber.",
+   "fr": "Je te vois ! J'arrive.",
+   "es": "¡Te veo! Ya voy.",
+   "it": "Ti vedo! Arrivo.",
+   "pt": "Estou a ver-te! Já vou.",
+   "tr": "Seni görüyorum! Geliyorum.",
+   "pl": "Widzę cię! Już idę.",
+   "uk": "Бачу тебе! Іду до тебе.",
+   "ar": "أراك! أنا قادمة.",
+   "fa": "دیدمت! دارم می‌آیم.",
+   "hi": "मैं तुम्हें देख रही हूँ! आ रही हूँ।",
+   "zh": "我看到你了！我这就过去。",
+   "ja": "見えた！今行くね。",
+   "ko": "보인다! 지금 갈게."
+  }
+ },
+ "c_ill_walk_that_short_trip_instead_of_starting_the_car": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "at the front door a man hangs his car keys back on the hook and picks up a shopping bag, because the bakery is right across the street",
+  "moment": "At the open front door of a house on a sunny morning: Sam, about to go out, hangs his car keys back on the key hook with a decided little smile and grabs a cloth shopping bag instead; outside the car stands parked in the driveway, and just a few steps across the quiet street a small bakery with bread in the window is clearly visible",
+  "show": [
+   "open front door on a sunny morning",
+   "Sam hanging car keys back on a hook, decided smile",
+   "cloth shopping bag in his other hand",
+   "car parked in the driveway",
+   "small bakery with bread in the window just across the street"
+  ],
+  "hook": "the car keys going back on the hook while the bakery is a few steps away",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_the_resort_looked_nothing_like_the_photos": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "a couple with suitcases arrives at a shabby half-built hotel and compares it with a glossy photo of a palm-tree pool on the phone",
+  "moment": "In front of a hotel on arrival: Leila and Omid stand with their suitcases; Leila holds up her phone showing a picture of a sparkling blue pool with palm trees and a white luxury hotel; behind the phone the real hotel is a grey, half-built block with scaffolding, a cement mixer and an empty, cracked pool; Omid's jaw drops and he lets go of his suitcase handle",
+  "show": [
+   "Leila and Omid with suitcases on arrival",
+   "phone showing a sparkling pool with palm trees and a white hotel",
+   "real hotel behind: grey half-built block with scaffolding, cement mixer, empty cracked pool",
+   "Omid with jaw dropped, letting go of his suitcase"
+  ],
+  "hook": "the glossy phone picture held up against the half-built hotel",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ]
+ },
+ "c_dont_leave_me_on_hold_without_saying_how_long": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a man has been on hold so long that his tea has gone cold and he has finished a whole jigsaw puzzle, still holding the phone on speaker",
+  "moment": "At a kitchen table in the afternoon: Omid sits slumped with his chin on his hand, staring at his phone lying on speaker in front of him; around it a cup of tea with no steam and a skin on top, a finished jigsaw puzzle with plain colourful pieces, and a plate with only crumbs left; through the window the sky outside has turned from day to sunset",
+  "show": [
+   "kitchen table",
+   "Omid slumped, chin on hand, staring at the phone lying on speaker",
+   "cold tea cup with no steam",
+   "finished jigsaw puzzle with plain pieces",
+   "plate with only crumbs",
+   "sunset through the window"
+  ],
+  "hook": "the cold tea and finished jigsaw around the phone on speaker",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_can_we_talk_about_this_when_the_children_are_in_bed_not_acro": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at a family dinner a mother leans to her husband with a finger to her lips and her eyes on the two children listening hard",
+  "moment": "At the family dinner table: Sam had just started talking with a worried face over a letter in his hand; Leila leans towards him, puts one finger to her lips and tilts her head towards the children; across the table Timo, 8, and Mia, 5, have stopped eating, forks in the air, eyes wide and ears perked, listening hard",
+  "show": [
+   "family dinner table",
+   "Sam with a worried face holding a letter",
+   "Leila leaning to him, finger to her lips, head tilted to the children",
+   "Timo as an 8-year-old boy and Mia as a 5-year-old girl, forks in the air, eyes wide, listening"
+  ],
+  "hook": "the finger to the lips and the children's forks frozen in the air",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "timo",
+   "mia"
+  ],
+  "reply": "You're right. Later tonight.",
+  "reply_show": "Sam folds the letter away into his pocket and nods to Leila",
+  "reply_tr": {
+   "nl": "Je hebt gelijk. Vanavond later.",
+   "de": "Du hast recht. Später heute Abend.",
+   "fr": "Tu as raison. Plus tard ce soir.",
+   "es": "Tienes razón. Más tarde esta noche.",
+   "it": "Hai ragione. Più tardi stasera.",
+   "pt": "Tens razão. Mais logo à noite.",
+   "tr": "Haklısın. Bu gece sonra.",
+   "pl": "Masz rację. Później wieczorem.",
+   "uk": "Ти маєш рацію. Пізніше ввечері.",
+   "ar": "معك حق. لاحقًا الليلة.",
+   "fa": "حق با توست. امشب، بعداً.",
+   "hi": "तुम सही हो। आज रात बाद में।",
+   "zh": "你说得对。今晚晚点再说。",
+   "ja": "そうだね。今夜あとで。",
+   "ko": "당신 말이 맞아. 이따 밤에."
+  }
  }
 }
