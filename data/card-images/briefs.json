@@ -46576,5 +46576,180 @@
    "adam",
    "leila"
   ]
+ },
+ "c_id_cook_more_if_the_kitchen_werent_the_size_of_a_cupboard": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a man in a tiny kitchen can't even open the oven door because he is squeezed in between the counter and the fridge, with a big cookbook he can't open",
+  "moment": "In a tiny Dutch flat kitchen no wider than a cupboard: Omid stands squeezed sideways between the fridge and the counter, elbows tucked in, trying to open the oven door, which bumps into his knees; a big open cookbook with only pictures of a feast is balanced on top of the kettle; pots hang right above his head; he looks at the cramped space with a comic, frustrated face",
+  "show": [
+   "tiny kitchen as narrow as a cupboard",
+   "Omid squeezed sideways between fridge and counter, elbows tucked in",
+   "oven door bumping his knees",
+   "big cookbook with pictures of a feast balanced on the kettle",
+   "pots hanging just above his head"
+  ],
+  "hook": "a whole feast in the cookbook and no room to turn around",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_shes_coming_down_with_something_ill_keep_her_home_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a mother feels her little daughter's warm forehead on the sofa and unpacks the school bag while the father looks on",
+  "moment": "In a living room in the evening: Mia, the 5-year-old, sits wrapped in a blanket on the sofa with flushed pink cheeks, a runny nose and a tissue, looking sleepy; Leila kneels beside her with the back of her hand on Mia's forehead and with the other hand takes the little school backpack off the sofa and puts it aside; Sam stands in the doorway holding a cup of warm tea, nodding",
+  "show": [
+   "Mia as a 5-year-old wrapped in a blanket on the sofa, flushed cheeks, runny nose, tissue",
+   "Leila kneeling with the back of her hand on Mia's forehead",
+   "Leila putting the little school backpack aside",
+   "Sam in the doorway with a cup of tea, nodding"
+  ],
+  "hook": "the hand on the warm forehead and the school bag put aside",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "mia",
+   "sam"
+  ],
+  "reply": "Good idea, I'll call the school in the morning.",
+  "reply_show": "Sam nods and lifts his phone from his pocket",
+  "reply_tr": {
+   "nl": "Goed idee, ik bel morgenochtend de school.",
+   "de": "Gute Idee, ich rufe morgen früh in der Schule an.",
+   "fr": "Bonne idée, j'appellerai l'école demain matin.",
+   "es": "Buena idea, llamo al colegio por la mañana.",
+   "it": "Buona idea, domattina chiamo la scuola.",
+   "pt": "Boa ideia, ligo para a escola de manhã.",
+   "tr": "İyi fikir, sabah okulu ararım.",
+   "pl": "Dobry pomysł, rano zadzwonię do szkoły.",
+   "uk": "Гарна ідея, зранку зателефоную до школи.",
+   "ar": "فكرة جيدة، سأتصل بالمدرسة في الصباح.",
+   "fa": "فکر خوبی است، صبح به مدرسه زنگ می‌زنم.",
+   "hi": "अच्छा विचार है, मैं सुबह स्कूल फ़ोन कर दूँगा।",
+   "zh": "好主意，我明早给学校打电话。",
+   "ja": "いい考えだね、朝に学校に電話するよ。",
+   "ko": "좋은 생각이야, 아침에 학교에 전화할게."
+  }
+ },
+ "c_ill_top_up_the_travel_card_before_we_go": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "at a station ticket machine a woman holds her travel card against the reader, its little bar filling up, while her friend waits by the gates with her own card ready",
+  "moment": "In a Dutch train station hall: Nika holds her travel card against the round reader of a ticket machine, and on its screen a little empty bar is filling up with turquoise; behind her the entrance gates have a red cross symbol on one and a green tick on another; Adam waits by the gates with his own card ready, looking back at her",
+  "show": [
+   "station ticket machine with a round card reader",
+   "Nika holding her travel card against the reader",
+   "screen with a little bar filling up",
+   "entrance gates with a red cross and a green tick symbol",
+   "Adam waiting by the gates with his card ready"
+  ],
+  "hook": "the empty bar filling up before the gates",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ]
+ },
+ "c_is_this_the_correct_platform": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "on a station platform a grandmother with a suitcase shows a station worker her ticket with a picture of a train and points down at the platform, unsure",
+  "moment": "On a Dutch station platform: Rosa with a rolling suitcase holds out her ticket, which shows only a small picture of a train and a sea wave, to Omid, a station worker in a uniform cap; she points down at the platform with a doubtful frown; a train with a sea wave symbol on its side is arriving at this very platform; Omid points at the arriving train and smiles",
+  "show": [
+   "station platform",
+   "Rosa with a rolling suitcase holding out a ticket showing a train and a sea wave",
+   "Rosa pointing down at the platform, unsure",
+   "Omid as a station worker in a uniform cap",
+   "train with a sea wave symbol arriving at this platform"
+  ],
+  "hook": "the same sea wave on her ticket and on the arriving train",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "omid"
+  ],
+  "reply": "Yes, this is it, and here it comes now.",
+  "reply_show": "Omid points at the arriving train with the same sea wave symbol and smiles",
+  "reply_tr": {
+   "nl": "Ja, hier is het, en daar komt hij al.",
+   "de": "Ja, hier ist es, und da kommt er schon.",
+   "fr": "Oui, c'est bien ici, et le voilà qui arrive.",
+   "es": "Sí, es aquí, y ahí viene ya.",
+   "it": "Sì, è questo, ed eccolo che arriva.",
+   "pt": "Sim, é aqui, e lá vem ele.",
+   "tr": "Evet, burası, işte geliyor.",
+   "pl": "Tak, to ten, o, właśnie nadjeżdża.",
+   "uk": "Так, це тут, і ось він уже їде.",
+   "ar": "نعم، هنا تمامًا، وها هو قادم الآن.",
+   "fa": "بله، همین‌جاست، آن هم دارد می‌آید.",
+   "hi": "हाँ, यही है, और लो, वह आ रही है।",
+   "zh": "对，就是这里，车来了。",
+   "ja": "はい、ここです。ほら、来ましたよ。",
+   "ko": "네, 여기 맞아요. 지금 들어오네요."
+  }
+ },
+ "c_i_still_print_the_important_stuff": {
+  "kind": "scene",
+  "cat": "CAT_TECH",
+  "idea": "a grandfather at home keeps a thick ring binder of printed papers next to his tablet, while his grandson shows him the same thing on a phone",
+  "moment": "At a home desk: Yusuf proudly pats a thick ring binder full of printed pages with grey lines, a small home printer beside it pushing out one more sheet; his tablet lies face down next to it; Ryan, the 14-year-old grandson, holds up his phone with an amused grin, as if to say it's all on there; Yusuf taps the binder firmly with a twinkle in his eye",
+  "show": [
+   "home desk with a small printer pushing out a sheet",
+   "Yusuf patting a thick ring binder of printed pages with grey lines",
+   "tablet lying face down",
+   "Ryan as a 14-year-old holding up his phone with an amused grin"
+  ],
+  "hook": "the thick printed binder against the phone in the grandson's hand",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "ryan"
+  ]
  }
 }
