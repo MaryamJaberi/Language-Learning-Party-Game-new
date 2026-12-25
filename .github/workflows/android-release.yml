@@ -101,7 +101,7 @@ jobs:
           gradle --no-daemon bundlePlayRelease assemblePlayRelease
           mkdir -p "$GITHUB_WORKSPACE/out"
           cp app/build/outputs/bundle/playRelease/*.aab "$GITHUB_WORKSPACE/out/dor-zaban.aab"
-          cp app/build/outputs/apk/playRelease/*.apk "$GITHUB_WORKSPACE/out/dor-zaban.apk"
+          cp app/build/outputs/apk/play/release/*.apk "$GITHUB_WORKSPACE/out/dor-zaban.apk"
           ls -la "$GITHUB_WORKSPACE/out"
           {
             echo "### نسخهٔ اندروید $VERSION_NAME ($VERSION_CODE)"

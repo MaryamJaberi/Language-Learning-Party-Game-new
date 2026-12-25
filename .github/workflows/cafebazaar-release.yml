@@ -87,7 +87,7 @@ jobs:
           [ -z "$APP_URL" ] && unset APP_URL
           gradle --no-daemon assembleBazaarRelease bundleBazaarRelease
           mkdir -p "$GITHUB_WORKSPACE/out-bazaar"
-          cp app/build/outputs/apk/bazaarRelease/*.apk "$GITHUB_WORKSPACE/out-bazaar/dor-zaban-bazaar.apk"
+          cp app/build/outputs/apk/bazaar/release/*.apk "$GITHUB_WORKSPACE/out-bazaar/dor-zaban-bazaar.apk"
           cp app/build/outputs/bundle/bazaarRelease/*.aab "$GITHUB_WORKSPACE/out-bazaar/dor-zaban-bazaar.aab"
           ls -la "$GITHUB_WORKSPACE/out-bazaar"
           {
