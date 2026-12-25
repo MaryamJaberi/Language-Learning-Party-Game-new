@@ -46283,5 +46283,178 @@
    "adam",
    "sam"
   ]
+ },
+ "c_is_this_seat_taken_or_are_you_just_saving_it": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "in a packed café a woman with a cup points at the only free chair, on which a jacket and a bag lie, and asks the man next to it",
+  "moment": "In a packed Dutch café with every table full: Rosa stands holding a cup and saucer and points at the only empty chair, which has a folded jacket and a scarf lying on it; Yusuf, seated at the small table beside it, looks up from his newspaper-free tablet with a guilty little smile and reaches for the jacket; behind them people sit shoulder to shoulder",
+  "show": [
+   "packed café with every table full",
+   "Rosa standing with a cup and saucer, pointing at the only empty chair",
+   "folded jacket and scarf lying on that chair",
+   "Yusuf seated beside it, looking up with a guilty little smile, reaching for the jacket"
+  ],
+  "hook": "the jacket holding the only free chair",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "yusuf"
+  ],
+  "reply": "Oh, sorry, it's free. Have a seat.",
+  "reply_show": "Yusuf lifts the jacket onto his lap and pulls the chair out for her",
+  "reply_tr": {
+   "nl": "O, sorry, hij is vrij. Ga zitten.",
+   "de": "Oh, Entschuldigung, er ist frei. Setzen Sie sich.",
+   "fr": "Oh, pardon, elle est libre. Asseyez-vous.",
+   "es": "Ay, perdón, está libre. Siéntese.",
+   "it": "Oh, scusi, è libera. Si accomodi.",
+   "pt": "Ah, desculpe, está livre. Sente-se.",
+   "tr": "Ah, pardon, boş. Buyurun oturun.",
+   "pl": "Och, przepraszam, wolne. Proszę siadać.",
+   "uk": "Ой, вибачте, вільно. Сідайте.",
+   "ar": "آه، آسف، إنه فارغ. تفضلي بالجلوس.",
+   "fa": "آه، ببخشید، خالی است. بفرمایید بنشینید.",
+   "hi": "अरे, माफ़ कीजिए, खाली है। बैठिए।",
+   "zh": "哦，不好意思，没人。请坐。",
+   "ja": "あ、すみません、空いてます。どうぞ。",
+   "ko": "아, 죄송해요, 비어 있어요. 앉으세요."
+  }
+ },
+ "c_ill_introduce_you": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a party a woman gently guides a shy newcomer by the elbow towards a friendly group, her open palm presenting him",
+  "moment": "At a cheerful house party: Zara as a grown-up woman puts one hand lightly on the elbow of a shy Adam, who holds a drink with both hands, and with her other open palm presents him to a small smiling group of Nika and Omid, who turn towards him; Adam gives a small shy wave",
+  "show": [
+   "cheerful house party",
+   "Zara as a grown-up woman guiding shy Adam by the elbow, open palm presenting him",
+   "Adam holding a drink with both hands, giving a small shy wave",
+   "Nika and Omid turning towards him with welcoming smiles"
+  ],
+  "hook": "the open palm presenting the shy newcomer to the group",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam",
+   "nika",
+   "omid"
+  ],
+  "reply": "Thanks, I don't know anyone here yet.",
+  "reply_show": "Adam smiles with relief as Zara leads him over",
+  "reply_tr": {
+   "nl": "Dank je, ik ken hier nog niemand.",
+   "de": "Danke, ich kenne hier noch niemanden.",
+   "fr": "Merci, je ne connais encore personne ici.",
+   "es": "Gracias, aún no conozco a nadie aquí.",
+   "it": "Grazie, qui non conosco ancora nessuno.",
+   "pt": "Obrigado, ainda não conheço ninguém aqui.",
+   "tr": "Teşekkürler, burada henüz kimseyi tanımıyorum.",
+   "pl": "Dzięki, jeszcze nikogo tu nie znam.",
+   "uk": "Дякую, я ще нікого тут не знаю.",
+   "ar": "شكرًا، لا أعرف أحدًا هنا بعد.",
+   "fa": "ممنون، هنوز این‌جا کسی را نمی‌شناسم.",
+   "hi": "धन्यवाद, मैं यहाँ अभी किसी को नहीं जानता।",
+   "zh": "谢谢，我在这儿还谁都不认识。",
+   "ja": "ありがとう、ここにはまだ知り合いがいないんだ。",
+   "ko": "고마워, 여기 아직 아는 사람이 없어."
+  }
+ },
+ "c_ill_stand_near_the_door_so_i_dont_miss_my_stop": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "on a crowded tram a man stands right by the doors with his hand near the stop button, watching the stops go by through the window",
+  "moment": "Inside a crowded Dutch tram: Sam stands right next to the closed doors, one hand holding the pole and his other finger hovering over the round stop button; he leans to look out of the window where the next tram stop shelter is coming into view; behind him the tram is packed with passengers standing shoulder to shoulder far from the doors",
+  "show": [
+   "crowded tram interior",
+   "Sam standing right beside the doors, finger hovering over the round stop button",
+   "next tram stop shelter coming into view through the window",
+   "packed passengers further back, far from the doors"
+  ],
+  "hook": "his finger ready over the stop button by the doors",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_ill_charge_the_laptop_overnight_so_it_lasts_the_class": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at night a student plugs her laptop into a charger on her desk before bed, with tomorrow's school bag packed beside it",
+  "moment": "In a teenage bedroom at night: Rona, the 14-year-old cousin in pyjamas, plugs a charging cable into her closed laptop on the desk, and a small battery symbol glows on its lid; beside it stands her packed school bag with a pencil case; behind her the bed is turned down and the moon shines through the window",
+  "show": [
+   "teenage bedroom at night",
+   "Rona as a 14-year-old in pyjamas plugging a charger into a closed laptop",
+   "small glowing battery symbol on the laptop",
+   "packed school bag with pencil case beside it",
+   "turned-down bed and moon in the window"
+  ],
+  "hook": "the glowing battery symbol next to the packed school bag",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rona"
+  ]
+ },
+ "c_i_need_a_sick_note_for_work_covering_the_next_three_days": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a pale man with a scarf and thermometer at the doctor's holds out a blank form while the doctor nods and reaches for a pen and stamp",
+  "moment": "In a doctor's consulting room: Omid, pale and sniffling, with a thick scarf round his neck and a thermometer in his mouth, holds out a blank form with an empty signature line across the desk; Sam as the doctor in a white coat nods and reaches for a pen and a rubber stamp; in Omid's lap sits his office lanyard and work bag",
+  "show": [
+   "doctor's consulting room",
+   "pale Omid with a thick scarf and thermometer in his mouth holding out a blank form",
+   "Sam as a doctor in a white coat nodding, reaching for a pen and rubber stamp",
+   "office lanyard and work bag in Omid's lap"
+  ],
+  "hook": "the blank form held out by a sick man with his work bag",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "sam"
+  ]
  }
 }
