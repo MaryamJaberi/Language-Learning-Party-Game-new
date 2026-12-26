@@ -1,0 +1,77 @@
+{
+  "slug": "ep01-de-het-shortcut",
+  "order": 1,
+  "playlistKey": "training_wheels",
+  "cefr": "A1",
+  "style": "paper-collage",
+  "audio": "felt-piano",
+  "palette": {
+    "bg": "#F4EFE6",
+    "primary": "#C85A32",
+    "accent": "#0369A1",
+    "ink": "#1E1B18",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · توی کافهٔ هلند",
+      "dutch": "de koffie · het huis",
+      "dutchBadges": [
+        { "article": "de", "word": "koffie", "kind": "de" },
+        { "article": "het", "word": "huis", "kind": "het" }
+      ],
+      "line": "چرا قهوه «de» می‌گیره، ولی خانه «het»؟",
+      "sub": "به‌جای حفظ‌کردنِ هزارتا کلمه، دو میان‌بُرِ طلایی یاد بگیر!"
+    },
+    {
+      "dur": 9,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · چرخ‌های کمکی",
+      "dutch": "◆ de (۷۵٪)  |  ■ het (۲۵٪)",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "koffie", "kind": "de" },
+        { "article": "■ het", "word": "huis", "kind": "het" }
+      ],
+      "line": "آبی با لوزی ◆ برای \u2066de\u2069\nقرمز با مربع ■ برای \u2066het\u2069",
+      "sub": "مغزت رنگ و شکل را خیلی سریع‌تر از جدولِ گرامر به خاطر می‌سپرد."
+    },
+    {
+      "dur": 10,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · دو میان‌بُرِ بی‌استثنا",
+      "dutch": "de huizen · het kopje",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "huizen (جمع)", "kind": "de" },
+        { "article": "■ het", "word": "kopje (کوچک)", "kind": "het" }
+      ],
+      "line": "همهٔ جمع‌ها همیشه \u2066de\u2069\nهمهٔ «ـje»ها همیشه \u2066het\u2069!",
+      "sub": "خانه‌ها: \u2066de huizen\u2069  ·  فنجان کوچک: \u2066het kopje\u2069"
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutch": "___ fiets (دوچرخه)؟",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "؟", "kind": "de" },
+        { "article": "■ het", "word": "؟", "kind": "het" }
+      ],
+      "line": "برای \u2066fiets\u2069 (دوچرخه) می‌گی \u2066de\u2069 یا \u2066het\u2069؟\nتوی کامنت بنویس! 👇",
+      "sub": "تمرین رایگان با چرخ‌های کمکی در «دور: زبان» · وب و اندروید (به‌زودی اپل)"
+    }
+  ]
+}
