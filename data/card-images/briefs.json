@@ -48726,5 +48726,131 @@
   "cast": [
    "yusuf"
   ]
+ },
+ "c_ill_be_in_all_morning_if_they_try_a_second_delivery": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a man in slippers sits on a chair right by his front door with a coffee and a missed-delivery card, watching the street for the delivery van",
+  "moment": "In the hallway of a house in the morning: Omid in slippers and a dressing gown has pulled a chair right up to the front door and sits there with a mug of coffee, holding a small missed-delivery card with a picture of a parcel and blank lines; he leans to peer out of the little window in the door at the street, where no van has come yet",
+  "show": [
+   "hallway in the morning",
+   "chair pulled up to the front door",
+   "Omid in slippers and dressing gown with a mug of coffee",
+   "small missed-delivery card with a parcel picture and blank lines",
+   "Omid peering out of the little door window at the empty street"
+  ],
+  "hook": "the chair parked by the door and the missed-delivery card",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_could_we_move_the_deadline": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "at work a young man buried under folders points at a flag sticker on the wall calendar and asks his team leader with a pleading face",
+  "moment": "In a small office: Adam sits at a desk piled high with folders and papers, one hand on his head; with his other hand he points at a plain wall calendar with empty squares where a red flag sticker sits on a square very close by, and looks pleadingly at Leila, his team leader, who stands beside the desk with a coffee",
+  "show": [
+   "small office",
+   "Adam at a desk piled with folders, hand on his head",
+   "plain wall calendar with empty squares and a red flag sticker on a near square",
+   "Leila as team leader standing beside the desk with a coffee"
+  ],
+  "hook": "the red flag sticker on the calendar and the pile of folders",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "leila"
+  ],
+  "reply": "All right, you can have one more week.",
+  "reply_show": "Leila smiles, peels off the red flag sticker and moves it further along the calendar",
+  "reply_tr": {
+   "nl": "Goed, je krijgt nog een week.",
+   "de": "Na gut, du bekommst noch eine Woche.",
+   "fr": "D'accord, tu as une semaine de plus.",
+   "es": "Vale, tienes una semana más.",
+   "it": "Va bene, hai un'altra settimana.",
+   "pt": "Está bem, tens mais uma semana.",
+   "tr": "Tamam, bir hafta daha süren var.",
+   "pl": "Dobrze, masz jeszcze tydzień.",
+   "uk": "Гаразд, маєш ще тиждень.",
+   "ar": "حسنًا، لديك أسبوع آخر.",
+   "fa": "باشه، یک هفتهٔ دیگر وقت داری.",
+   "hi": "ठीक है, तुम्हें एक हफ़्ता और मिलता है।",
+   "zh": "好吧，再给你一周。",
+   "ja": "わかった、もう一週間あげる。",
+   "ko": "좋아요, 일주일 더 줄게요."
+  }
+ },
+ "c_id_rather_a_small_venue_than_a_stadium_full_of_phones": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "in a tiny cosy cafe a young woman sits right in front of a guitarist, no phones in sight, while a small poster of a huge stadium crowd holding up glowing phones hangs on the wall",
+  "moment": "In a tiny, cosy cafe in the evening with fairy lights: a guitarist plays on a little stool so close that Nika, sitting in the front row on a cushion, could almost touch the guitar; she listens with her eyes half closed and a happy smile, and the few people around her have no phones in their hands; on the wall hangs a picture of a gigantic stadium where thousands of people hold up glowing phone screens",
+  "show": [
+   "tiny cosy cafe with fairy lights",
+   "guitarist on a little stool very close",
+   "Nika on a cushion in the front row, eyes half closed, happy smile",
+   "few listeners with no phones",
+   "wall picture of a huge stadium crowd holding up glowing phones"
+  ],
+  "hook": "the close little gig next to the picture of the sea of phones",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_i_wont_fly_for_a_meeting_that_could_be_a_call": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a man in slippers at his home desk smiles into a video call, while a packed suitcase and a plane ticket lie pushed aside in the corner",
+  "moment": "At a desk in a sunny home office: Sam in a smart shirt on top and slippers below waves cheerfully into his laptop, where a grid of small faces in a video call smile back; next to him a cup of coffee and a plant; in the corner of the room his packed suitcase stands abandoned with a plane ticket lying on top, pushed aside",
+  "show": [
+   "sunny home office",
+   "Sam in a smart shirt and slippers waving into his laptop",
+   "laptop with a grid of small smiling faces in a video call",
+   "coffee and a plant",
+   "packed suitcase abandoned in the corner with a plane ticket on top"
+  ],
+  "hook": "the abandoned suitcase and ticket while he takes the meeting in slippers",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam"
+  ]
  }
 }
