@@ -48459,5 +48459,148 @@
   "cast": [
    "adam"
   ]
+ },
+ "c_i_was_wondering_whether_you_could_help_me": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at the bottom of steep station stairs an old woman with a heavy suitcase politely stops a young man passing by",
+  "moment": "At the foot of a steep flight of station stairs with no lift: Rosa stands beside a big, heavy suitcase, one hand on its handle, the other hand raised politely towards Adam, who is passing by with a light backpack; she gives him a hopeful, slightly shy smile; he has stopped and turns towards her, listening kindly",
+  "show": [
+   "steep flight of station stairs with no lift",
+   "Rosa beside a big heavy suitcase, one hand raised politely, hopeful shy smile",
+   "Adam with a light backpack stopping and turning to listen kindly"
+  ],
+  "hook": "the heavy suitcase at the bottom of the steep stairs",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "adam"
+  ],
+  "reply": "Of course, let me take that for you.",
+  "reply_show": "Adam grabs the suitcase handle with a smile and lifts it",
+  "reply_tr": {
+   "nl": "Natuurlijk, laat mij die maar dragen.",
+   "de": "Natürlich, lassen Sie mich den tragen.",
+   "fr": "Bien sûr, laissez-moi la porter.",
+   "es": "Claro, déjeme llevarla.",
+   "it": "Certo, lasci che la porti io.",
+   "pt": "Claro, deixe-me levar isso.",
+   "tr": "Tabii, ben taşıyayım.",
+   "pl": "Oczywiście, proszę pozwolić, że to wezmę.",
+   "uk": "Звісно, дайте я понесу.",
+   "ar": "بالطبع، دعيني أحملها عنك.",
+   "fa": "حتماً، بدهید من بیاورمش.",
+   "hi": "ज़रूर, लाइए मैं उठा लेता हूँ।",
+   "zh": "当然，我来帮您拿。",
+   "ja": "もちろん、お持ちしますよ。",
+   "ko": "물론이죠, 제가 들어 드릴게요."
+  }
+ },
+ "c_ill_take_the_set_lunch_if_it_comes_with_a_drink": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "at a cafe counter a man points at a picture board of the set lunch, a soup and sandwich, and raises a questioning eyebrow at the empty space for a drink",
+  "moment": "At a cafe counter at lunchtime: a picture board on the wall shows only pictures of a bowl of soup and a sandwich, with an empty dotted circle beside them; Omid points at the board with one finger and mimes drinking from a cup with his other hand, eyebrows raised in a hopeful question; behind the counter Zara as a grown-up woman in her saffron apron is already reaching for a glass of orange juice",
+  "show": [
+   "cafe counter at lunchtime",
+   "picture board with a soup and a sandwich and an empty dotted circle",
+   "Omid pointing at the board and miming a drink, eyebrows raised",
+   "Zara as a grown-up woman in a saffron apron reaching for a glass of orange juice"
+  ],
+  "hook": "the empty dotted circle beside the soup and sandwich, and the mimed drink",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "It does, juice or coffee, your choice.",
+  "reply_show": "Zara holds up a glass of juice in one hand and a cup of coffee in the other, smiling",
+  "reply_tr": {
+   "nl": "Ja hoor, sap of koffie, jij mag kiezen.",
+   "de": "Ja, Saft oder Kaffee, du hast die Wahl.",
+   "fr": "Oui, jus ou café, au choix.",
+   "es": "Sí, zumo o café, tú eliges.",
+   "it": "Sì, succo o caffè, a scelta.",
+   "pt": "Sim, sumo ou café, à escolha.",
+   "tr": "Evet, meyve suyu ya da kahve, sen seç.",
+   "pl": "Tak, sok albo kawa, do wyboru.",
+   "uk": "Так, сік або кава, на вибір.",
+   "ar": "نعم، عصير أو قهوة، كما تحب.",
+   "fa": "بله، آبمیوه یا قهوه، هر کدام بخواهی.",
+   "hi": "हाँ, जूस या कॉफ़ी, आपकी पसंद।",
+   "zh": "有的，果汁或咖啡，你选。",
+   "ja": "付いてるよ、ジュースかコーヒー、好きな方を。",
+   "ko": "네, 주스나 커피 중에 고르세요."
+  }
+ },
+ "c_theres_a_bidding_war_on_every_decent_flat": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at the door of a small flat for rent a crowd of people all wave envelopes at the estate agent, while a young woman at the back holds up her single envelope in despair",
+  "moment": "In the narrow hallway of a small flat for rent: a crowd of people pushes towards the estate agent at the door, everyone holding up envelopes high and waving them to be chosen; the agent looks overwhelmed; at the very back Nika stands on tiptoe holding up her one envelope, her face falling as she sees the crowd",
+  "show": [
+   "narrow hallway of a small flat for rent",
+   "crowd pushing towards the agent, everyone waving envelopes high",
+   "overwhelmed estate agent at the door",
+   "Nika at the back on tiptoe holding up one envelope, face falling"
+  ],
+  "hook": "the sea of envelopes held up at one small flat",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_if_the_pain_radiates_im_going_in_tonight_not_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "late at night a man sits on the edge of the bed holding his side and wincing, while his wife is already putting on her coat with the car keys in her hand",
+  "moment": "In a bedroom late at night with the moon in the window: Sam sits on the edge of the bed in pyjamas, one hand pressed to his side and the other on his lower back, wincing hard; Leila stands by the door already pulling on her coat, the car keys in her hand and a small bag over her shoulder, looking at him with a worried, decided face",
+  "show": [
+   "bedroom at night with the moon in the window",
+   "Sam on the edge of the bed in pyjamas, hands on his side and lower back, wincing",
+   "Leila by the door pulling on her coat, car keys in hand, small bag, worried decided face"
+  ],
+  "hook": "the coat and car keys ready in the middle of the night",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
