@@ -49423,15 +49423,16 @@
  "c_shall_we_grab_a_coffee_after_and_not_talk_about_work": {
   "kind": "scene",
   "cat": "CAT_SMALLTALK",
-  "idea": "two tired colleagues walk out of a meeting room with laptops under their arms; one closes her laptop firmly and points at a cosy café across the street",
-  "moment": "Close-up of only TWO people leaving an office building's glass door: Leila snaps her laptop shut and tucks it under her arm, smiling, and points with her other hand across the street at a cosy café with steaming cups in the window; Adam beside her, tired, holds a thick folder and starts to smile with relief; each person drawn only once",
+  "idea": "after a long meeting a woman pushes her shut laptop deep into her bag and nods towards the café right next door, while her tired colleague lights up",
+  "moment": "Close-up of only TWO people on the pavement between an office door and the open door of a cosy café right next to it, with a big steaming cup and cake visible on the café counter inside: Leila is pushing her shut laptop deep down into her shoulder bag with one hand and with the other hand gives a big wave towards the open café door; Adam, holding a thick folder, looks at the café and smiles with relief; each person drawn only once",
   "show": [
-   "office building glass door",
-   "Leila snapping her laptop shut and pointing across the street, smiling",
-   "cosy café across the street with steaming cups in the window",
-   "Adam tired with a thick folder, starting to smile with relief"
+   "office door and, right next to it, the open door of a cosy café",
+   "big steaming cup and cake on the café counter visible inside",
+   "Leila pushing her shut laptop deep into her shoulder bag",
+   "Leila waving towards the café door",
+   "Adam with a thick folder smiling with relief at the café"
   ],
-  "hook": "the laptop snapped shut while she points to the café",
+  "hook": "the laptop being pushed away into the bag right next to the open café door",
   "avoid": [
    "text",
    "numbers",
@@ -49447,7 +49448,7 @@
    "adam"
   ],
   "reply": "Yes please, my head is full.",
-  "reply_show": "Adam starts to smile with relief, the same pose as the moment",
+  "reply_show": "Adam smiles with relief at the café, the same pose as the moment",
   "reply_tr": {
    "nl": "Ja graag, mijn hoofd zit vol.",
    "de": "Ja bitte, mein Kopf ist voll.",
