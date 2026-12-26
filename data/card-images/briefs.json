@@ -49142,5 +49142,156 @@
    "ja": "わかった、君は引き出しを見て、僕はメールを確認する。",
    "ko": "좋아, 당신은 서랍 찾아봐, 나는 메일 확인할게."
   }
+ },
+ "c_ill_call_her_parents_so_they_know_well_be_late": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "in the evening a mother in the passenger seat lifts her phone to her ear while the car is stuck in a long line of red brake lights and her daughter's little friend sleeps in the back seat",
+  "moment": "Evening, inside a family car stuck in a traffic jam: Sam holds the steering wheel on the left and looks ahead at a long line of glowing red brake lights; Leila in the passenger seat lifts her phone to her ear and glances back; in the back seat Mia sits awake next to her little friend, a girl with braids who is fast asleep against the window; each person drawn only once",
+  "show": [
+   "inside a family car in the evening, steering wheel on the left",
+   "long line of red brake lights ahead in a traffic jam",
+   "Leila in the passenger seat lifting her phone to her ear and glancing back",
+   "Mia awake in the back seat",
+   "Mia's little friend with braids asleep against the window"
+  ],
+  "hook": "the other family's child asleep in the back while the car sits in a jam",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila",
+   "mia"
+  ]
+ },
+ "c_is_the_pool_lane_swim_only_after_six": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at an indoor pool a boy with goggles on his forehead asks the lifeguard, pointing at the pool where lane ropes are being laid out across the water and children are being called out",
+  "moment": "At an indoor swimming pool: Ryan stands at the pool edge in swim shorts with goggles pushed up on his forehead, pointing at the water and looking questioningly at a friendly lifeguard in a red shirt with a whistle on a cord; behind them a pool worker is unrolling a blue-and-white lane rope across the water, and children with floats are climbing out at the side; each person drawn only once",
+  "show": [
+   "indoor swimming pool",
+   "Ryan in swim shorts with goggles on his forehead, pointing at the water",
+   "friendly lifeguard in a red shirt with a whistle on a cord",
+   "pool worker unrolling a blue-and-white lane rope across the water",
+   "children with floats climbing out at the side"
+  ],
+  "hook": "the lane rope being laid across the pool while the splashing children climb out",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "ryan"
+  ],
+  "reply": "Yes, from then on it's lanes only.",
+  "reply_show": "the lifeguard nods and points at the lane rope being laid",
+  "reply_tr": {
+   "nl": "Ja, vanaf dan zijn er alleen banen.",
+   "de": "Ja, ab dann gibt es nur Bahnen.",
+   "fr": "Oui, à partir de là, c'est uniquement en couloirs.",
+   "es": "Sí, a partir de entonces es solo por calles.",
+   "it": "Sì, da quel momento solo corsie.",
+   "pt": "Sim, a partir daí é só pistas.",
+   "tr": "Evet, o saatten sonra sadece kulvar var.",
+   "pl": "Tak, od tej pory są tylko tory.",
+   "uk": "Так, після цього тільки доріжки.",
+   "ar": "نعم، بعد ذلك تكون الحارات فقط.",
+   "fa": "آره، از اون موقع فقط خط‌های شناست.",
+   "hi": "हाँ, उसके बाद सिर्फ़ लेन ही होती हैं।",
+   "zh": "对，那之后只能分道游。",
+   "ja": "はい、その後はコース泳ぎだけです。",
+   "ko": "네, 그때부터는 레인 수영만 돼요."
+  }
+ },
+ "c_were_shortstaffed_on_friday_can_anyone_swap": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "in a café's back room the owner holds up a spare apron to her staff and points at a row of empty hooks, asking who can come in",
+  "moment": "In the small back room of a café: Zara, the grown-up café owner in a saffron apron, holds up a spare apron in one hand and points with the other at a wall row of hooks where most hooks are empty and only one apron hangs; facing her, Adam and Nika, both in work aprons, look at each other; Adam starts to raise his hand; each person drawn only once",
+  "show": [
+   "small back room of a café",
+   "Zara in a saffron apron holding up a spare apron",
+   "wall row of hooks, mostly empty, only one apron hanging",
+   "Adam and Nika in work aprons facing her",
+   "Adam starting to raise his hand"
+  ],
+  "hook": "the spare apron held up next to the row of empty hooks",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam",
+   "nika"
+  ],
+  "reply": "I can swap with you; I'm free that day.",
+  "reply_show": "Adam raises his hand, the same pose as the moment",
+  "reply_tr": {
+   "nl": "Ik kan met je ruilen; ik ben die dag vrij.",
+   "de": "Ich kann tauschen; ich habe an dem Tag frei.",
+   "fr": "Je peux échanger ; je suis libre ce jour-là.",
+   "es": "Puedo cambiar; ese día estoy libre.",
+   "it": "Posso scambiare; quel giorno sono libero.",
+   "pt": "Posso trocar; estou livre nesse dia.",
+   "tr": "Ben değişebilirim; o gün boşum.",
+   "pl": "Mogę się zamienić; mam wtedy wolne.",
+   "uk": "Я можу помінятися; у мене цей день вільний.",
+   "ar": "يمكنني التبديل؛ أنا متفرغ ذلك اليوم.",
+   "fa": "من می‌تونم عوض کنم؛ اون روز آزادم.",
+   "hi": "मैं बदल सकता हूँ; उस दिन मैं खाली हूँ।",
+   "zh": "我可以换班，那天我有空。",
+   "ja": "僕が代われます。その日は空いています。",
+   "ko": "제가 바꿀 수 있어요. 그날 시간 돼요."
+  }
+ },
+ "c_the_works_start_at_seven_that_is_not_a_reasonable_hour_in_a_": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at dawn a tired mother in a dressing gown holds her crying small daughter at the window while a builder outside on scaffolding starts a big drill right next to it",
+  "moment": "Early dawn, pale pink sky: inside a flat Leila in a dressing gown, with messy hair and tired eyes, holds Mia in pyjamas who is crying and rubbing her eyes; through the window right next to them a builder in a yellow helmet on scaffolding presses a big drill against the wall, dust puffing out; a child's bed with rumpled blanket behind them; each person drawn only once",
+  "show": [
+   "flat at early dawn with pale pink sky",
+   "Leila in a dressing gown with messy hair and tired eyes",
+   "Mia in pyjamas crying and rubbing her eyes in Leila's arms",
+   "builder in a yellow helmet on scaffolding pressing a big drill against the wall right outside the window",
+   "rumpled child's bed behind them"
+  ],
+  "hook": "the drill at the window at dawn and the woken, crying child",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "mia"
+  ]
  }
 }
