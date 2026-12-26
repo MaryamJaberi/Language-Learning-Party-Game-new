@@ -48607,7 +48607,7 @@
   "kind": "scene",
   "cat": "CAT_TRAVEL",
   "idea": "the evening before a flight a woman shows her relaxed husband a phone photo of a huge airport security queue snaking round and round",
-  "moment": "In a living room the evening before a trip, packed suitcases by the door: Omid lounges on the sofa with a cup of tea, totally relaxed; Leila stands beside him holding her phone out to him, showing a picture of an enormous airport security queue snaking back and forth through barriers; her eyebrows are raised meaningfully",
+  "moment": "Each person drawn only once, in one single moment: in a living room the evening before a trip, packed suitcases by the door; Omid lounges on the sofa with a cup of tea; Leila stands next to the sofa holding her phone out right in front of his face, showing a picture of an enormous airport security queue snaking back and forth through barriers, eyebrows raised meaningfully; Omid sits up, startled, his tea tipping",
   "show": [
    "living room with packed suitcases by the door",
    "Omid lounging relaxed on the sofa with tea",
@@ -48629,7 +48629,7 @@
    "omid"
   ],
   "reply": "Good point, we'll leave much earlier.",
-  "reply_show": "Omid puts the tea down at once and gets up, reaching for a suitcase",
+  "reply_show": "Omid sits up straight, startled, nearly spilling his tea",
   "reply_tr": {
    "nl": "Goed punt, we gaan veel eerder weg.",
    "de": "Guter Punkt, wir fahren viel früher los.",
@@ -48652,15 +48652,14 @@
   "kind": "scene",
   "cat": "CAT_TRANSPORT",
   "idea": "a car makes a U-turn on a country road back towards the house, where a forgotten bag still sits on the doorstep",
-  "moment": "On a quiet road just outside the village: a family car with the steering wheel on the left is in the middle of a U-turn; Sam drives with a patient sigh; Leila in the passenger seat covers her face with her hand in embarrassment; in the distance behind them their house is visible, with a big bag still sitting alone on the doorstep",
+  "moment": "Seen from the front garden of a house: a family car with the steering wheel on the left has just turned around and is pulling back up to the house it had left; through the windscreen Sam drives with a patient sigh and Leila in the passenger seat covers her face with one hand, embarrassed; in the foreground, alone on the front doorstep, sits a big bright yellow travel bag that was left behind",
   "show": [
-   "quiet road outside the village",
-   "family car mid U-turn, steering wheel on the left",
+   "big bright yellow travel bag alone on the front doorstep in the foreground",
+   "family car pulling back up to the house, steering wheel on the left",
    "Sam driving with a patient sigh",
-   "Leila covering her face with her hand, embarrassed",
-   "house in the distance with a big bag alone on the doorstep"
+   "Leila covering her face with one hand, embarrassed"
   ],
-  "hook": "the lonely bag on the doorstep as the car turns back",
+  "hook": "the big bag left alone on the doorstep as the car comes back for it",
   "avoid": [
    "text",
    "numbers",
