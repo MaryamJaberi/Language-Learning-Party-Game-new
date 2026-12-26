@@ -30,6 +30,13 @@ android {
             buildConfigField "String", "STORE_CHANNEL", "\"bazaar\""
             buildConfigField "String", "APP_URL", "\"" + (System.getenv("APP_URL") ?: "https://maryamjaberi.github.io/Language-Learning-Party-Game/?store=bazaar") + "\""
         }
+        myket {
+            dimension "store"
+            // نسخهٔ جداگانهٔ مایکت (myket.ir): شناسهٔ مستقل com.solonovate.dour.myket
+            applicationIdSuffix ".myket"
+            buildConfigField "String", "STORE_CHANNEL", "\"myket\""
+            buildConfigField "String", "APP_URL", "\"" + (System.getenv("APP_URL") ?: "https://maryamjaberi.github.io/Language-Learning-Party-Game/?store=myket") + "\""
+        }
     }
 
     buildFeatures {

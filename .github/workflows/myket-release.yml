@@ -1,0 +1,110 @@
+# ساخت خودکار نسخهٔ اختصاصی مایکت (myket.ir) برای «دور: زبان»
+#
+# جدا از نسخهٔ گوگل پلی و کافه‌بازار:
+#   - شناسهٔ بسته (Package ID): com.solonovate.dour.myket
+#   - نام فارسی اپ روی گوشی: دور: زبان
+#   - زبان پیش‌فرض اپ و زبان راهنما: فارسی (fa)
+#   - بدون وابستگی به Google Play Services
+#   - خروجی اصلی: dor-zaban-myket.apk (امضاشده، آمادهٔ آپلود مستقیم در پیشخوان مایکت)
+#     و همچنین dor-zaban-myket.aab
+
+name: Myket release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android-studio-project/**'
+      - '.github/workflows/myket-release.yml'
+  pull_request:
+    paths:
+      - 'android-studio-project/**'
+      - '.github/workflows/myket-release.yml'
+  workflow_dispatch:
+    inputs:
+      app_url:
+        description: 'نشانی سایتی که اپ باز می‌کند (خالی = پیش‌فرض مایکت)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: myket-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-myket:
+    if: github.repository == 'MaryamJaberi/Language-Learning-Party-Game-new'
+    runs-on: ubuntu-latest
+    env:
+      APP_URL: ${{ inputs.app_url || '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Version
+        run: |
+          echo "VERSION_CODE=$((10100 + GITHUB_RUN_NUMBER))" >> "$GITHUB_ENV"
+          echo "VERSION_NAME=1.2.$GITHUB_RUN_NUMBER-myket" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
+
+      - name: Prepare signing key
+        id: sign
+        env:
+          MYKET_KS_B64: ${{ secrets.MYKET_KEYSTORE_BASE64 }}
+          PLAY_KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          KS_B64="${MYKET_KS_B64:-$PLAY_KS_B64}"
+          if [ -n "$KS_B64" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/myket-release.keystore"
+            echo "KEYSTORE_PATH=$RUNNER_TEMP/myket-release.keystore" >> "$GITHUB_ENV"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::کلید امضا (MYKET_KEYSTORE_BASE64 یا ANDROID_KEYSTORE_BASE64) تنظیم نشده؛ خروجی امضا نمی‌شود."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build Myket APK and AAB
+        working-directory: android-studio-project
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.MYKET_KEYSTORE_PASSWORD || secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.MYKET_KEY_ALIAS || secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.MYKET_KEY_PASSWORD || secrets.KEY_PASSWORD }}
+        run: |
+          [ -z "$APP_URL" ] && unset APP_URL
+          gradle --no-daemon assembleMyketRelease bundleMyketRelease
+          mkdir -p "$GITHUB_WORKSPACE/out-myket"
+          cp app/build/outputs/apk/myket/release/*.apk "$GITHUB_WORKSPACE/out-myket/dor-zaban-myket.apk"
+          cp app/build/outputs/bundle/myketRelease/*.aab "$GITHUB_WORKSPACE/out-myket/dor-zaban-myket.aab"
+          ls -la "$GITHUB_WORKSPACE/out-myket"
+          {
+            echo "### نسخهٔ مایکت $VERSION_NAME ($VERSION_CODE)"
+            echo "- Package ID: \`com.solonovate.dour.myket\`"
+            echo "| فایل | حجم |"
+            echo "|---|---|"
+            for f in "$GITHUB_WORKSPACE"/out-myket/*; do echo "| $(basename "$f") | $(du -h "$f" | cut -f1) |"; done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dor-zaban-myket-${{ env.VERSION_NAME }}
+          path: out-myket/*
+
+      - name: Publish Myket GitHub release
+        if: github.event_name != 'pull_request' && steps.sign.outputs.signed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "myket-v$VERSION_NAME" out-myket/dor-zaban-myket.apk out-myket/dor-zaban-myket.aab \
+            --title "دور: زبان — نسخه مایکت $VERSION_NAME" \
+            --notes "نسخه اختصاصی مایکت (com.solonovate.dour.myket) — versionCode $VERSION_CODE — ساخته‌شده از $GITHUB_SHA" \
+            --latest=false
