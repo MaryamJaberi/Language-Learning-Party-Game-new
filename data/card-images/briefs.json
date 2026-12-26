@@ -51337,5 +51337,133 @@
   "cast": [
    "yusuf"
   ]
+ },
+ "c_id_like_an_aisle_seat_please": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at an airport check-in desk a tall man with long legs points at the aisle seat on a simple seat-map card, while the staff member smiles",
+  "moment": "Close-up of only TWO people at an airport check-in desk: Adam, tall with long legs, leans on the counter and points with one finger at the aisle seat on a simple seat-map card that the check-in agent holds out; the card shows only small coloured squares in rows with a gap in the middle, no writing; his long legs are clearly cramped against the counter; each person drawn only once",
+  "show": [
+   "airport check-in desk",
+   "Adam leaning on the counter, tall with long legs",
+   "Adam pointing at the aisle seat on a simple seat-map card of coloured squares, no writing",
+   "check-in agent holding out the card"
+  ],
+  "hook": "his finger on the seat next to the gap in the seat map",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ],
+  "reply": "Of course, row by the exit too?",
+  "reply_show": "the agent smiles and taps a seat by the gap next to a little door symbol",
+  "reply_tr": {
+   "nl": "Natuurlijk, ook bij de nooduitgang?",
+   "de": "Natürlich, auch am Notausgang?",
+   "fr": "Bien sûr, près de la sortie aussi ?",
+   "es": "Claro, ¿también junto a la salida?",
+   "it": "Certo, anche vicino all'uscita?",
+   "pt": "Claro, perto da saída também?",
+   "tr": "Tabii, acil çıkış yanında mı?",
+   "pl": "Oczywiście, może też przy wyjściu?",
+   "uk": "Звісно, біля виходу теж?",
+   "ar": "بالطبع، وبجانب المخرج أيضًا؟",
+   "fa": "حتماً، کنار در خروجی هم باشه؟",
+   "hi": "ज़रूर, निकास के पास भी?",
+   "zh": "当然，要靠近出口的吗？",
+   "ja": "かしこまりました、非常口の近くもいかがですか？",
+   "ko": "물론이죠, 비상구 쪽으로 드릴까요?"
+  }
+ },
+ "c_ill_shop_around_before_i_commit": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in a furniture shop a woman sits testing one sofa but already looks over her shoulder at the next shop across the street, with a shopping bag from a third shop in her hand",
+  "moment": "In a furniture shop by the big front window: Zara sits on the edge of a sofa testing it, but she is already looking over her shoulder through the window at another furniture shop right next door; in her hand she holds a paper bag from yet another shop; a salesperson beside her waits hopefully; each person drawn only once",
+  "show": [
+   "furniture shop with a big front window",
+   "Zara on the edge of a sofa, testing it",
+   "Zara looking over her shoulder at another furniture shop right next door",
+   "paper bag from another shop in her hand",
+   "salesperson waiting hopefully"
+  ],
+  "hook": "testing one sofa while eyeing the shop next door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_were_not_leaving_until_someone_looks_at_the_bill_properly": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a restaurant table an older couple sit with arms folded, a bill longer than the table in front of them for just two plates and a cup, while the manager hurries over",
+  "moment": "At a restaurant table after a meal: Yusuf and Rosa sit firmly with arms folded, determined; in front of them lies a very long paper bill that hangs over the edge of the table, plain lines only, no writing; on the table there are just two empty plates and one small cup, clearly far less than such a long bill; a manager in a suit hurries over looking flustered; each person drawn only once",
+  "show": [
+   "restaurant table after a meal",
+   "Yusuf and Rosa with arms folded, determined",
+   "very long plain bill hanging over the table edge, no writing",
+   "just two empty plates and one small cup",
+   "flustered manager hurrying over"
+  ],
+  "hook": "a bill longer than the table for two plates and a cup",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
+ },
+ "c_if_anything_changes_text_me_i_may_not_pick_up": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a woman leaving for a loud concert, already wearing ear protection around her neck and holding a ticket, mimes typing on a phone to her friend at the door",
+  "moment": "Close-up of only TWO people at a front door in the evening: Nika, dressed for a concert with a festival wristband and foam earplugs in a little case, is stepping out and mimes typing with her thumbs on an invisible phone towards Leila; behind Nika in the street the glow of a busy concert hall is visible; Leila nods holding her phone; no music notes, no sound marks; each person drawn only once",
+  "show": [
+   "front door in the evening",
+   "Nika dressed for a concert with a festival wristband and an earplug case",
+   "Nika miming typing with her thumbs",
+   "glow of a busy concert hall in the street behind",
+   "Leila nodding, holding her phone"
+  ],
+  "hook": "the thumbs-typing gesture on her way to a loud concert",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "leila"
+  ]
  }
 }
