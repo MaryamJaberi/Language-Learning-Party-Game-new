@@ -50830,5 +50830,131 @@
   "cast": [
    "rosa"
   ]
+ },
+ "c_the_kids_eat_at_five_we_should_book_an_early_table": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "in the afternoon a mother on the sofa holds her phone to book a restaurant while beside her two small children already rub their tummies and tug at her sleeve, hungry",
+  "moment": "Close-up in a living room in the afternoon with bright daylight from the window: Leila sits on the sofa holding her phone to her ear, about to book a restaurant; beside her Timo rubs his tummy with a hungry face and Mia tugs at her sleeve pointing at her own open mouth; Sam stands next to the sofa nodding in agreement; no clock anywhere; each person drawn only once",
+  "show": [
+   "living room with bright afternoon daylight",
+   "Leila on the sofa with her phone to her ear",
+   "Timo rubbing his tummy, hungry face",
+   "Mia tugging her sleeve, pointing at her mouth",
+   "Sam standing beside nodding"
+  ],
+  "hook": "the hungry kids tugging at her while it is still bright daylight",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila",
+   "mia"
+  ],
+  "reply": "Good idea, before they get cranky.",
+  "reply_show": "Sam nods with a knowing smile and pats Timo's head",
+  "reply_tr": {
+   "nl": "Goed idee, voordat ze chagrijnig worden.",
+   "de": "Gute Idee, bevor sie quengelig werden.",
+   "fr": "Bonne idée, avant qu'ils deviennent grognons.",
+   "es": "Buena idea, antes de que se pongan pesados.",
+   "it": "Buona idea, prima che diventino nervosi.",
+   "pt": "Boa ideia, antes que fiquem rabugentos.",
+   "tr": "İyi fikir, huysuzlanmadan önce.",
+   "pl": "Dobry pomysł, zanim zaczną marudzić.",
+   "uk": "Гарна ідея, поки вони не почали вередувати.",
+   "ar": "فكرة جيدة، قبل أن يتذمّروا.",
+   "fa": "فکر خوبیه، قبل از این‌که بدقلق بشن.",
+   "hi": "अच्छा विचार है, इससे पहले कि वे चिड़चिड़े हो जाएँ।",
+   "zh": "好主意，趁他们还没闹脾气。",
+   "ja": "いい考えだね、ぐずる前に。",
+   "ko": "좋은 생각이야, 애들이 칭얼대기 전에."
+  }
+ },
+ "c_ive_put_down_a_deposit_on_a_flat": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a young woman excitedly hands a small stack of coins to a letting agent at the door of an empty flat and receives a single key in return",
+  "moment": "In the doorway of a bright empty flat with bare floor and big windows: Nika, beaming with excitement, places a small stack of coins into the open hand of a letting agent in a blazer, who in return holds out a single shiny door key towards her; an empty room with sunlight is visible behind them; each person drawn only once",
+  "show": [
+   "doorway of a bright empty flat with bare floor and big windows",
+   "Nika beaming, placing a small stack of coins in the agent's open hand",
+   "letting agent in a blazer holding out a single shiny key",
+   "sunlit empty room behind"
+  ],
+  "hook": "coins going one way and the key coming the other",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_the_tasting_menu_was_ambitious_but_uneven": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a fancy restaurant a couple face a row of tiny elaborate tasting plates: one tiny dish delights them, the next makes them pull a face",
+  "moment": "At an elegant restaurant table: Omid and Zara sit before a long row of five tiny artistic dishes on big white plates; Omid holds up a fork with a bite and grins with delight at one beautiful dish, while Zara, tasting from the next tiny dish, pulls a puzzled sour face; the dishes look fancy with drops of sauce and tiny towers; each person drawn only once",
+  "show": [
+   "elegant restaurant table",
+   "long row of tiny artistic dishes on big white plates",
+   "Omid grinning with delight at one dish",
+   "Zara pulling a puzzled sour face at the next dish"
+  ],
+  "hook": "one delighted face and one sour face over the same row of fancy plates",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_ill_keep_the_receipt_until_the_refund_shows_up": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a man pins a long paper receipt to the fridge with a magnet, beside a returned parcel box by the door, nodding firmly",
+  "moment": "In a home kitchen: Adam presses a long paper receipt flat onto the fridge door with a round magnet, nodding firmly to himself; at his feet by the door stands a taped-up parcel box ready to be returned; the receipt shows no writing, only plain lines; each person drawn only once",
+  "show": [
+   "home kitchen",
+   "Adam pinning a long plain receipt to the fridge with a round magnet",
+   "Adam nodding firmly",
+   "taped-up parcel box by the door ready to be returned"
+  ],
+  "hook": "the receipt pinned on the fridge next to the returned parcel",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
  }
 }
