@@ -48364,14 +48364,14 @@
   "kind": "scene",
   "cat": "CAT_SHOPPING",
   "idea": "at a flea market stall a seller and a young buyer each hold out a pile of coins and push them to the middle of the table over an old lamp",
-  "moment": "At an outdoor flea market stall: an old brass lamp stands on the table between Omid as the seller and Nika as the buyer; Nika has a small pile of coins in her open palm, Omid points at a tall stack of coins on his side; now Omid, smiling, slides half of his tall stack towards the middle of the table while Nika adds a few more coins to her pile, both leaning in",
+  "moment": "Close-up of an outdoor flea market table, seen from the side: an old brass lamp stands at one end; in the very middle of the table lie three neat piles of coins in a row, a SHORT pile in front of Nika, a TALL pile in front of Omid, and between them a MEDIUM pile exactly halfway; Omid, the seller, smiling, slides coins from his tall pile onto the middle one with one finger, while Nika, the young buyer, slides a few coins from her short pile onto it too, both leaning in over the table",
   "show": [
-   "outdoor flea market stall",
-   "old brass lamp on the table between them",
-   "Nika with a small pile of coins in her palm",
-   "Omid sliding half of a tall coin stack to the middle, smiling"
+   "flea market table with an old brass lamp",
+   "short coin pile on Nika's side, tall coin pile on Omid's side, medium pile exactly in the middle",
+   "Omid sliding coins from his tall pile to the middle",
+   "Nika sliding coins from her short pile to the middle"
   ],
-  "hook": "the two coin piles meeting in the middle of the table",
+  "hook": "the short, middle and tall coin piles, both hands pushing into the middle one",
   "avoid": [
    "text",
    "numbers",
@@ -48387,7 +48387,7 @@
    "nika"
   ],
   "reply": "Deal!",
-  "reply_show": "Nika and Omid shake hands over the lamp, both grinning",
+  "reply_show": "Nika nods with a big grin and taps the middle pile",
   "reply_tr": {
    "nl": "Afgesproken!",
    "de": "Abgemacht!",
