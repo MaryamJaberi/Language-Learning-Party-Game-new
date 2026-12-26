@@ -49397,15 +49397,15 @@
   "kind": "scene",
   "cat": "CAT_CITY",
   "idea": "on a station platform passengers look up at a loudspeaker while the waiting train's driver's cab is visibly empty",
-  "moment": "On a Dutch train station platform: a yellow-and-blue train stands at the platform with its doors closed and its driver's cab clearly empty; Omid and a few other passengers with bags look up at a loudspeaker on a pole with tired, annoyed faces; Omid points at the empty cab; each person drawn only once",
+  "moment": "On a Dutch train station platform, seen from beside the front of the train: the front of a yellow-and-blue train fills one half of the picture, its big windscreen showing a clearly EMPTY driver's seat with nobody in the cab; on the other half Omid and two other passengers with bags stand on the platform with tired, annoyed faces, glancing up at a plain grey loudspeaker on a pole (no lines or marks around it) while Omid points at the empty driver's seat; each person drawn only once",
   "show": [
    "Dutch station platform",
-   "yellow-and-blue train with doors closed",
-   "clearly empty driver's cab at the front of the train",
-   "loudspeaker on a pole",
-   "Omid and a few passengers with bags looking up, annoyed, Omid pointing at the empty cab"
+   "front of a yellow-and-blue train with big windscreen",
+   "clearly empty driver's seat behind the windscreen",
+   "plain grey loudspeaker on a pole with no lines around it",
+   "Omid and two passengers with bags, annoyed, Omid pointing at the empty seat"
   ],
-  "hook": "the train ready to go with nobody in the driver's cab",
+  "hook": "the empty driver's seat behind the windscreen of a train ready to go",
   "avoid": [
    "text",
    "numbers",
