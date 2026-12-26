@@ -51211,5 +51211,131 @@
   "cast": [
    "zara"
   ]
+ },
+ "c_i_asked_for_the_bill_the_waiter_brought_another_round_as_if_": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a bar table a woman makes the 'bill please' writing gesture in the air, but the cheerful waiter arrives with a tray of fresh drinks instead, and her friends laugh",
+  "moment": "At a cosy bar table in the evening: Leila mimes writing a signature in the air with one hand to ask for the bill, looking slightly exasperated; at the same moment a cheerful waiter sets down a tray with a whole new round of full drinks in front of the group; Zara and Omid beside her burst out laughing; each person drawn only once",
+  "show": [
+   "cosy bar table in the evening",
+   "Leila miming a signature in the air, slightly exasperated",
+   "cheerful waiter setting down a tray with a new round of full drinks",
+   "Zara and Omid laughing"
+  ],
+  "hook": "her bill-please gesture answered with a tray of fresh drinks",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "zara"
+  ]
+ },
+ "c_it_depends_how_you_look_at_it": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two friends at a café table look at the same glass of juice filled exactly to the middle: one smiles happily at it, the other frowns",
+  "moment": "Close-up of only TWO people at a café table: between them stands a single tall glass of orange juice filled exactly to the middle; Nika leans in smiling brightly at it with sparkling eyes; Adam leans in from the other side frowning with disappointment at the same glass; each person drawn only once",
+  "show": [
+   "café table",
+   "single tall glass of orange juice filled exactly to the middle",
+   "Nika smiling brightly at it",
+   "Adam frowning at the same glass"
+  ],
+  "hook": "one half-filled glass, one happy face and one frowning face",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Fair enough, half full it is.",
+  "reply_show": "Adam shrugs, smiles and raises the glass in a toast to Nika",
+  "reply_tr": {
+   "nl": "Oké, dan is hij halfvol.",
+   "de": "Na gut, dann ist es halb voll.",
+   "fr": "D'accord, à moitié plein alors.",
+   "es": "Vale, medio lleno entonces.",
+   "it": "Va bene, mezzo pieno allora.",
+   "pt": "Tá bom, meio cheio então.",
+   "tr": "Peki, yarısı dolu o zaman.",
+   "pl": "No dobra, w połowie pełna.",
+   "uk": "Гаразд, тоді наполовину повна.",
+   "ar": "حسنًا، نصفها ممتلئ إذن.",
+   "fa": "باشه، پس نیمه‌پره.",
+   "hi": "ठीक है, तो आधा भरा है।",
+   "zh": "好吧，那就是半满。",
+   "ja": "わかった、じゃあ半分も入ってるってことで。",
+   "ko": "그래, 반이나 찼네."
+  }
+ },
+ "c_the_listing_calls_it_cosy_the_floor_plan_calls_it_honest": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a couple who rented a 'cosy' flat stand squeezed in a tiny room where the bed, table and kitchen corner all touch each other, holding a glossy brochure showing a spacious sunny room",
+  "moment": "In a tiny studio flat: Sam and Leila stand pressed shoulder to shoulder because the bed, a small table and a mini kitchen corner fill the whole room and touch each other; Leila holds up a glossy brochure picture showing a spacious bright sunny room with plants, no writing; both look at the brochure and then around the cramped room with raised eyebrows; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "tiny studio flat where bed, small table and mini kitchen corner touch each other",
+   "Sam and Leila pressed shoulder to shoulder",
+   "glossy brochure picture of a spacious bright sunny room, no writing",
+   "both with raised eyebrows"
+  ],
+  "hook": "the spacious brochure picture held up inside the cramped room",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ]
+ },
+ "c_the_visa_centre_lost_the_original_documents": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a visa-office counter a clerk searches through empty trays and an open empty folder with a sheepish shrug, while the applicant stares in dismay",
+  "moment": "At an office service counter: a clerk in a cardigan holds up an open empty folder and shrugs sheepishly, while behind him a staff member rummages through empty drawers of a filing cabinet; Yusuf on the other side of the counter grips the counter edge with wide dismayed eyes and his mouth open; no writing anywhere; each person drawn only once",
+  "show": [
+   "office service counter",
+   "clerk holding up an open empty folder, shrugging sheepishly",
+   "staff member rummaging through empty filing cabinet drawers",
+   "Yusuf gripping the counter with wide dismayed eyes"
+  ],
+  "hook": "the open empty folder held up with a shrug",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
  }
 }
