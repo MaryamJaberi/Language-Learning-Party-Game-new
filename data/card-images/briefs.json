@@ -48852,5 +48852,152 @@
   "cast": [
    "sam"
   ]
+ },
+ "c_this_is_the_third_time_ive_been_charged_for_the_same_repair": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "an old man at his kitchen sink holds up three identical bills fanned out to the repairman while the same tap is still dripping behind him",
+  "moment": "In a home kitchen: Yusuf stands by the sink with a frustrated face and holds up three identical pale-yellow bills fanned out like playing cards towards a sheepish repairman in blue overalls with a toolbox; behind Yusuf the kitchen tap is still dripping into a bowl; each person drawn only once",
+  "show": [
+   "home kitchen",
+   "Yusuf frustrated, holding three identical pale-yellow bills fanned out like playing cards",
+   "sheepish repairman in blue overalls with a toolbox",
+   "kitchen tap still dripping into a bowl behind Yusuf"
+  ],
+  "hook": "the three identical bills fanned out next to the tap that still drips",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ],
+  "reply": "I'm sorry, I'll fix it for free this time.",
+  "reply_show": "the repairman raises an open palm apologetically, the same pose as the moment",
+  "reply_tr": {
+   "nl": "Het spijt me, deze keer repareer ik het gratis.",
+   "de": "Tut mir leid, diesmal repariere ich es kostenlos.",
+   "fr": "Désolé, cette fois je le répare gratuitement.",
+   "es": "Lo siento, esta vez lo arreglo gratis.",
+   "it": "Mi dispiace, questa volta lo riparo gratis.",
+   "pt": "Desculpe, desta vez arranjo de graça.",
+   "tr": "Özür dilerim, bu sefer ücretsiz tamir edeceğim.",
+   "pl": "Przepraszam, tym razem naprawię to za darmo.",
+   "uk": "Вибачте, цього разу полагоджу безкоштовно.",
+   "ar": "آسف، سأصلحه مجانًا هذه المرة.",
+   "fa": "ببخشید، این دفعه مجانی درستش می‌کنم.",
+   "hi": "माफ़ कीजिए, इस बार मैं इसे मुफ़्त में ठीक कर दूँगा।",
+   "zh": "抱歉，这次我免费帮您修。",
+   "ja": "すみません、今回は無料で直します。",
+   "ko": "죄송합니다, 이번에는 무료로 고쳐 드릴게요."
+  }
+ },
+ "c_ill_wrap_up_by_nine_so_we_can_catch_the_last_bus": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a friends' dinner party a man still talking at the table nods to his wife who is already holding both coats by the door, with a lit bus visible outside the dark window",
+  "moment": "Evening dinner party in a cosy living room: Sam is still seated at the table mid-story with friends, but turns and gives a reassuring nod and a raised hand to Leila, who stands by the front door already holding both their coats; through the dark window behind her a lit city bus waits at a stop; each person drawn only once",
+  "show": [
+   "cosy dinner party in the evening",
+   "Sam seated at the table with friends, turning to give a reassuring nod and raised hand",
+   "Leila by the front door holding two coats",
+   "dark window with a lit city bus at a stop outside"
+  ],
+  "hook": "Leila holding both coats at the door while the lit bus waits outside",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ]
+ },
+ "c_the_printer_at_home_is_cheaper_than_printing_here_page_by_pa": {
+  "kind": "contrast",
+  "cat": "CAT_CITY",
+  "idea": "in a copy shop a young woman frowns at the few coins left in her hand next to a tall stack of freshly printed pages, and her friend gestures homeward",
+  "moment": "Inside a small copy shop: Nika stands at the counter beside a very tall stack of freshly printed blank pages, frowning at the few coins left in her open palm; her friend Ryan beside her points with his thumb over his shoulder towards the door as if to say home; behind the counter a big office copier hums; each person drawn only once",
+  "show": [
+   "small copy shop counter",
+   "very tall stack of freshly printed blank pages",
+   "Nika frowning at a few coins in her open palm",
+   "Ryan pointing with his thumb towards the door",
+   "big office copier behind the counter"
+  ],
+  "hook": "the very tall stack of pages next to only a few coins in her palm",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "ryan"
+  ]
+ },
+ "c_ill_pencil_you_in": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "at a hairdresser's counter the hairdresser writes a customer into a paper appointment book with a pencil, the eraser end visible, while the customer smiles",
+  "moment": "Close-up at a small hairdresser's reception counter: Zara, a grown-up woman and the hairdresser, holds a yellow pencil with a pink eraser on its end over an open paper appointment book with empty lines and lightly sketches a mark in it; Rosa on the other side of the counter smiles hopefully; scissors and combs in a cup nearby; each person drawn only once",
+  "show": [
+   "small hairdresser's reception counter",
+   "Zara as the hairdresser holding a yellow pencil with a pink eraser",
+   "open paper appointment book with empty lines",
+   "Rosa smiling hopefully across the counter",
+   "scissors and combs in a cup"
+  ],
+  "hook": "the pencil with its eraser over the appointment book: written in, but can still be rubbed out",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "rosa"
+  ],
+  "reply": "Lovely, I'll call if anything changes.",
+  "reply_show": "Rosa smiles hopefully across the counter, the same pose as the moment",
+  "reply_tr": {
+   "nl": "Fijn, ik bel als er iets verandert.",
+   "de": "Prima, ich rufe an, falls sich etwas ändert.",
+   "fr": "Parfait, j'appellerai si quelque chose change.",
+   "es": "Genial, llamaré si cambia algo.",
+   "it": "Perfetto, chiamo se cambia qualcosa.",
+   "pt": "Ótimo, ligo se alguma coisa mudar.",
+   "tr": "Harika, bir şey değişirse ararım.",
+   "pl": "Świetnie, zadzwonię, jeśli coś się zmieni.",
+   "uk": "Чудово, я подзвоню, якщо щось зміниться.",
+   "ar": "رائع، سأتصل إذا تغيّر شيء.",
+   "fa": "عالیه، اگه چیزی عوض شد زنگ می‌زنم.",
+   "hi": "बढ़िया, कुछ बदला तो मैं फ़ोन कर दूँगी।",
+   "zh": "太好了，有变化我会打电话。",
+   "ja": "よかった、何か変わったら電話します。",
+   "ko": "좋아요, 바뀌면 전화할게요."
+  }
  }
 }
