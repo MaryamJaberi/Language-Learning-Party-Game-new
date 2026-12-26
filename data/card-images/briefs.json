@@ -48602,5 +48602,130 @@
    "sam",
    "leila"
   ]
+ },
+ "c_we_should_allow_extra_time_for_security": {
+  "kind": "scene",
+  "cat": "CAT_TRAVEL",
+  "idea": "the evening before a flight a woman shows her relaxed husband a phone photo of a huge airport security queue snaking round and round",
+  "moment": "In a living room the evening before a trip, packed suitcases by the door: Omid lounges on the sofa with a cup of tea, totally relaxed; Leila stands beside him holding her phone out to him, showing a picture of an enormous airport security queue snaking back and forth through barriers; her eyebrows are raised meaningfully",
+  "show": [
+   "living room with packed suitcases by the door",
+   "Omid lounging relaxed on the sofa with tea",
+   "Leila holding out her phone, eyebrows raised",
+   "phone picture of a huge security queue snaking through barriers"
+  ],
+  "hook": "the snaking queue on the phone held in front of the relaxed tea-drinker",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "reply": "Good point, we'll leave much earlier.",
+  "reply_show": "Omid puts the tea down at once and gets up, reaching for a suitcase",
+  "reply_tr": {
+   "nl": "Goed punt, we gaan veel eerder weg.",
+   "de": "Guter Punkt, wir fahren viel früher los.",
+   "fr": "Bonne remarque, on partira bien plus tôt.",
+   "es": "Buena idea, saldremos mucho antes.",
+   "it": "Giusto, partiremo molto prima.",
+   "pt": "Bem visto, saímos muito mais cedo.",
+   "tr": "Haklısın, çok daha erken çıkarız.",
+   "pl": "Słusznie, wyjedziemy dużo wcześniej.",
+   "uk": "Слушно, виїдемо набагато раніше.",
+   "ar": "معك حق، سنخرج أبكر بكثير.",
+   "fa": "راست می‌گویی، خیلی زودتر راه می‌افتیم.",
+   "hi": "सही कहा, हम काफ़ी पहले निकलेंगे।",
+   "zh": "有道理，我们早点出发。",
+   "ja": "確かに、ずっと早く出よう。",
+   "ko": "맞아, 훨씬 일찍 나가자."
+  }
+ },
+ "c_if_i_hadnt_forgotten_the_bag_we_wouldnt_be_going_back_now": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a car makes a U-turn on a country road back towards the house, where a forgotten bag still sits on the doorstep",
+  "moment": "On a quiet road just outside the village: a family car with the steering wheel on the left is in the middle of a U-turn; Sam drives with a patient sigh; Leila in the passenger seat covers her face with her hand in embarrassment; in the distance behind them their house is visible, with a big bag still sitting alone on the doorstep",
+  "show": [
+   "quiet road outside the village",
+   "family car mid U-turn, steering wheel on the left",
+   "Sam driving with a patient sigh",
+   "Leila covering her face with her hand, embarrassed",
+   "house in the distance with a big bag alone on the doorstep"
+  ],
+  "hook": "the lonely bag on the doorstep as the car turns back",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_the_course_is_more_coursework_than_i_bargained_for": {
+  "kind": "scene",
+  "cat": "CAT_EDUCATION",
+  "idea": "a student sits buried behind towering stacks of assignments, holding the course brochure that showed a relaxed smiling student",
+  "moment": "At a desk in a student room: Nika peeks out from behind huge, wobbly towers of folders, papers and textbooks that almost reach the ceiling; in her hand she holds the glossy course brochure, whose cover picture shows a relaxed student lying on the grass smiling with one thin book; she looks from the brochure to the towers with a stunned face",
+  "show": [
+   "desk in a student room",
+   "huge wobbly towers of folders, papers and textbooks",
+   "Nika peeking out behind them, stunned",
+   "glossy brochure in her hand with a picture of a relaxed student on the grass with one thin book"
+  ],
+  "hook": "the relaxed brochure picture against the towers of work",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_theyre_pricing_ordinary_people_out_of_the_centre": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "on a city-centre street full of shiny new luxury boutiques an old man carries a moving box out of his small old house",
+  "moment": "On a city-centre street: on both sides gleaming new luxury boutiques with polished windows display a single handbag or a single shoe on a plinth, and stylish people stroll past with designer bags; in the middle the last small old house has a moving van in front, and Yusuf carries a cardboard box out of the door, looking back at the house with a sad face",
+  "show": [
+   "city-centre street with gleaming luxury boutiques, one handbag or shoe on a plinth in each window",
+   "stylish shoppers with designer bags",
+   "the last small old house with a moving van in front",
+   "Yusuf carrying a cardboard box out, looking back sadly"
+  ],
+  "hook": "the one old house emptying between the luxury boutiques",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
  }
 }
