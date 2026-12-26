@@ -49293,5 +49293,131 @@
    "leila",
    "mia"
   ]
+ },
+ "c_can_we_talk_this_through_without_raising_our_voices": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at the kitchen table a husband has jumped up with both arms flung wide mid-shout, and his wife stays seated and calmly presses both palms down in the air towards him",
+  "moment": "Close-up of only TWO people at a kitchen table: Sam has half stood up from his chair, arms flung wide, mouth open mid-shout, his chair tipped back; Leila stays seated, calm, and slowly presses both open palms downward in the air towards him as if turning the volume down; two untouched cups of tea between them; each person drawn only once",
+  "show": [
+   "kitchen table with two untouched cups of tea",
+   "Sam half standing, arms flung wide, mouth open mid-shout, chair tipped back",
+   "Leila seated and calm, pressing both open palms downward in the air"
+  ],
+  "hook": "Leila's two palms pressing down to lower the volume",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ],
+  "reply": "You're right, sorry. Let's sit down.",
+  "reply_show": "Sam is half standing with arms wide, the same pose as the moment",
+  "reply_tr": {
+   "nl": "Je hebt gelijk, sorry. Laten we gaan zitten.",
+   "de": "Du hast recht, tut mir leid. Setzen wir uns.",
+   "fr": "Tu as raison, pardon. Asseyons-nous.",
+   "es": "Tienes razón, perdona. Sentémonos.",
+   "it": "Hai ragione, scusa. Sediamoci.",
+   "pt": "Tens razão, desculpa. Vamos sentar-nos.",
+   "tr": "Haklısın, özür dilerim. Oturalım.",
+   "pl": "Masz rację, przepraszam. Usiądźmy.",
+   "uk": "Ти маєш рацію, вибач. Сядьмо.",
+   "ar": "معك حق، آسف. لنجلس.",
+   "fa": "حق با توئه، ببخشید. بیا بشینیم.",
+   "hi": "तुम सही हो, माफ़ करना। चलो बैठते हैं।",
+   "zh": "你说得对，对不起。我们坐下吧。",
+   "ja": "そうだね、ごめん。座ろう。",
+   "ko": "네 말이 맞아, 미안해. 앉자."
+  }
+ },
+ "c_if_i_werent_so_stubborn_id_have_apologised_already": {
+  "kind": "feeling",
+  "cat": "CAT_SOCIAL",
+  "idea": "a young woman sits on her bed with arms tightly crossed and chin up, but sneaks a guilty sideways glance at a little wrapped apology gift and a bunch of flowers she has not given",
+  "moment": "In a student bedroom: Nika sits on the edge of her bed with her arms tightly crossed and her chin stubbornly raised, but her eyes glance sideways, guilty, at the bedside table where a small wrapped gift with a ribbon and a bunch of flowers lie ready but not given; through the half-open door a friend's back is visible walking away down the hall; each person drawn only once",
+  "show": [
+   "student bedroom",
+   "Nika on the edge of her bed, arms tightly crossed, chin raised",
+   "guilty sideways glance at the bedside table",
+   "small wrapped gift with a ribbon and a bunch of flowers lying ready",
+   "a friend's back walking away down the hall through the half-open door"
+  ],
+  "hook": "the crossed arms and raised chin against the guilty glance at the ungiven gift",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_ill_document_everything_from_now_on": {
+  "kind": "action",
+  "cat": "CAT_HOME",
+  "idea": "a young tenant photographs a big damp mould patch on her bedroom wall with her phone, a bucket catching drips and a folder of collected photos open beside her",
+  "moment": "In a rented bedroom: Nika stands with a determined face, holding her phone up and photographing a big dark damp patch of mould on the wall above the window; a bucket on the floor catches drips from the ceiling; on the bed beside her an open folder already holds several printed photos of the same patch; each person drawn only once",
+  "show": [
+   "rented bedroom",
+   "Nika with a determined face photographing the wall with her phone",
+   "big dark damp mould patch above the window",
+   "bucket on the floor catching drips",
+   "open folder on the bed holding several printed photos of the same patch"
+  ],
+  "hook": "the folder of photos of the same damp patch as she takes one more",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_the_announcement_said_the_delay_was_due_to_staff_shortages": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "on a station platform passengers look up at a loudspeaker while the waiting train's driver's cab is visibly empty",
+  "moment": "On a Dutch train station platform: a yellow-and-blue train stands at the platform with its doors closed and its driver's cab clearly empty; Omid and a few other passengers with bags look up at a loudspeaker on a pole with tired, annoyed faces; Omid points at the empty cab; each person drawn only once",
+  "show": [
+   "Dutch station platform",
+   "yellow-and-blue train with doors closed",
+   "clearly empty driver's cab at the front of the train",
+   "loudspeaker on a pole",
+   "Omid and a few passengers with bags looking up, annoyed, Omid pointing at the empty cab"
+  ],
+  "hook": "the train ready to go with nobody in the driver's cab",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
  }
 }
