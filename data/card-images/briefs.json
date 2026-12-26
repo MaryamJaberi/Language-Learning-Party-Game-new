@@ -49691,5 +49691,130 @@
    "ja": "ありがとう、本当に助かる。",
    "ko": "고마워요, 최고예요."
   }
+ },
+ "c_id_rather_do_it_properly_once_than_twice_in_a_hurry": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a grandfather carefully holds a spirit level against a wall before putting up a shelf, while his impatient grandson already holds the hammer and points at a crooked old shelf that fell down",
+  "moment": "Close-up of only TWO people in a home living room: Yusuf holds a long spirit level against the wall with the bubble in the middle and marks a dot with a pencil, calm and careful; Ryan beside him, impatient, holds a hammer and a nail ready and points at an old crooked shelf lying on the floor with books spilled from it; each person drawn only once",
+  "show": [
+   "home living room wall",
+   "Yusuf holding a long spirit level against the wall, marking a dot with a pencil",
+   "Ryan impatient, holding a hammer and nail",
+   "old crooked shelf on the floor with spilled books"
+  ],
+  "hook": "the careful spirit level next to the fallen crooked shelf",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "ryan"
+  ],
+  "reply": "Fine, but I'm holding the level next time.",
+  "reply_show": "Ryan lowers the hammer with a sigh",
+  "reply_tr": {
+   "nl": "Goed, maar volgende keer houd ik de waterpas vast.",
+   "de": "Na gut, aber nächstes Mal halte ich die Wasserwaage.",
+   "fr": "D'accord, mais la prochaine fois, c'est moi qui tiens le niveau.",
+   "es": "Vale, pero la próxima vez sujeto yo el nivel.",
+   "it": "Va bene, ma la prossima volta la livella la tengo io.",
+   "pt": "Está bem, mas da próxima vez seguro eu o nível.",
+   "tr": "Tamam ama bir dahaki sefere su terazisini ben tutacağım.",
+   "pl": "Dobrze, ale następnym razem ja trzymam poziomicę.",
+   "uk": "Гаразд, але наступного разу рівень триматиму я.",
+   "ar": "حسنًا، لكن في المرة القادمة سأمسك أنا الميزان.",
+   "fa": "باشه، ولی دفعهٔ بعد تراز رو من نگه می‌دارم.",
+   "hi": "ठीक है, पर अगली बार लेवल मैं पकड़ूँगा।",
+   "zh": "好吧，但下次我来拿水平仪。",
+   "ja": "わかった、でも次は僕が水平器を持つ。",
+   "ko": "알았어요, 근데 다음엔 제가 수평계 잡을래요."
+  }
+ },
+ "c_ill_come_back_after_lunch_the_queue_isnt_moving": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in a town hall waiting area a man stands up from the end of a very long queue of chairs, putting on his coat, while nobody at the single open desk moves",
+  "moment": "In a town hall waiting hall: a very long row of people sits on plastic chairs waiting, some asleep, all facing one single open service desk where an official looks at a stack of papers; at the very end of the row Omid stands up, putting on his coat with a resigned shrug and turning towards the exit; each person drawn only once",
+  "show": [
+   "town hall waiting hall",
+   "very long row of people waiting on plastic chairs, some asleep",
+   "one single open service desk with an official and a stack of papers",
+   "Omid at the end of the row standing up, putting on his coat, resigned shrug"
+  ],
+  "hook": "the very long sleepy queue and only one desk open as he gets up to leave",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_ill_skip_dessert_if_it_means_we_split_the_bill_fairly": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a restaurant table friends excitedly point at a dessert trolley full of cakes while a young woman holds up her palm to say no, the bill tray with a few coins already in front of her",
+  "moment": "At a restaurant table with three friends: a waiter rolls up a trolley full of big cakes; two friends point at the cakes excitedly; Nika holds up one open palm towards the trolley with a polite no-thanks smile, and with her other hand slides her few coins onto a small bill tray in the middle of the table; each person drawn only once",
+  "show": [
+   "restaurant table with three friends",
+   "waiter with a trolley full of big cakes",
+   "two friends pointing at the cakes excitedly",
+   "Nika holding up an open palm to the trolley, polite no-thanks smile",
+   "Nika sliding a few coins onto a small bill tray in the middle"
+  ],
+  "hook": "her palm saying no to the cakes while she puts her coins on the shared tray",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_even_if_they_offer_more_money_im_not_going_back": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a young man walks out of an office carrying a box with his plant and mug, while his former boss in the doorway holds out a fat envelope and he shakes his head without stopping",
+  "moment": "In an office corridor: Adam walks towards the exit carrying a cardboard box with his desk plant, mug and a framed photo, shaking his head firmly with a calm face and not stopping; behind him, his former boss in a suit leans out of a doorway holding out a thick envelope of banknotes with a pleading face; each person drawn only once",
+  "show": [
+   "office corridor leading to the exit",
+   "Adam carrying a cardboard box with a plant, mug and framed photo",
+   "Adam shaking his head firmly, not stopping",
+   "former boss in a suit leaning out of a doorway holding out a thick envelope of banknotes, pleading"
+  ],
+  "hook": "the fat envelope held out behind him while he keeps walking with his box",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
  }
 }
