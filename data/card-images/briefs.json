@@ -48311,5 +48311,153 @@
    "ja": "今すぐ銀行に電話して止めてもらって。",
    "ko": "지금 바로 은행에 전화해서 정지시켜."
   }
+ },
+ "c_the_kitchen_closes_in_twenty_minutes": {
+  "kind": "scene",
+  "cat": "CAT_RESTAURANT",
+  "idea": "late in the evening a waiter leans to a couple who have only just sat down, while behind him the cook is already wiping the counter and chairs are up on the other tables",
+  "moment": "In a nearly empty restaurant late in the evening: Sam and Leila have just sat down with closed menus; Adam as the waiter leans towards them with a friendly but urgent face, one hand pointing back over his shoulder at the open kitchen, where a cook is already wiping the counter and switching off a burner; on the other tables the chairs are already turned upside down",
+  "show": [
+   "nearly empty restaurant late in the evening",
+   "Sam and Leila at a table with closed menus",
+   "Adam as the waiter leaning in, pointing back at the kitchen",
+   "cook in the open kitchen wiping the counter and switching off a burner",
+   "chairs upside down on the other tables"
+  ],
+  "hook": "the cook already wiping down while the couple has just sat down",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "sam",
+   "leila"
+  ],
+  "reply": "Then we'll order right away!",
+  "reply_show": "Sam quickly opens the menu and points at a dish, Leila nodding",
+  "reply_tr": {
+   "nl": "Dan bestellen we meteen!",
+   "de": "Dann bestellen wir sofort!",
+   "fr": "Alors on commande tout de suite !",
+   "es": "¡Entonces pedimos ahora mismo!",
+   "it": "Allora ordiniamo subito!",
+   "pt": "Então pedimos já!",
+   "tr": "O zaman hemen sipariş verelim!",
+   "pl": "To zamawiamy od razu!",
+   "uk": "Тоді замовимо одразу!",
+   "ar": "إذن سنطلب الآن فورًا!",
+   "fa": "پس همین الان سفارش می‌دهیم!",
+   "hi": "तो हम अभी ऑर्डर कर देते हैं!",
+   "zh": "那我们马上点菜！",
+   "ja": "じゃあすぐ注文します！",
+   "ko": "그럼 바로 주문할게요!"
+  }
+ },
+ "c_ill_meet_you_halfway_on_the_price": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a flea market stall a seller and a young buyer each hold out a pile of coins and push them to the middle of the table over an old lamp",
+  "moment": "At an outdoor flea market stall: an old brass lamp stands on the table between Omid as the seller and Nika as the buyer; Nika has a small pile of coins in her open palm, Omid points at a tall stack of coins on his side; now Omid, smiling, slides half of his tall stack towards the middle of the table while Nika adds a few more coins to her pile, both leaning in",
+  "show": [
+   "outdoor flea market stall",
+   "old brass lamp on the table between them",
+   "Nika with a small pile of coins in her palm",
+   "Omid sliding half of a tall coin stack to the middle, smiling"
+  ],
+  "hook": "the two coin piles meeting in the middle of the table",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "nika"
+  ],
+  "reply": "Deal!",
+  "reply_show": "Nika and Omid shake hands over the lamp, both grinning",
+  "reply_tr": {
+   "nl": "Afgesproken!",
+   "de": "Abgemacht!",
+   "fr": "Marché conclu !",
+   "es": "¡Trato hecho!",
+   "it": "Affare fatto!",
+   "pt": "Combinado!",
+   "tr": "Anlaştık!",
+   "pl": "Umowa stoi!",
+   "uk": "Домовилися!",
+   "ar": "اتفقنا!",
+   "fa": "قبول!",
+   "hi": "पक्का!",
+   "zh": "成交！",
+   "ja": "決まり！",
+   "ko": "좋아요, 거래 성립!"
+  }
+ },
+ "c_ill_photocopy_both_sides_before_i_hand_the_originals_over": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "at a photocopier a woman turns an important document over to copy the back, while the copy of the front is already coming out",
+  "moment": "At a photocopier in a library corner: Leila lifts the lid and carefully turns an important stamped document over to copy its back side; a fresh copy of the front is already sliding out of the machine into the tray; next to her lies an open folder holding the originals, and an official envelope waits to be filled",
+  "show": [
+   "photocopier in a library corner",
+   "Leila turning a stamped document over under the lifted lid",
+   "fresh copy sliding out into the tray",
+   "open folder with originals",
+   "official envelope waiting"
+  ],
+  "hook": "the document turned over while the first copy slides out",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_i_have_an_interview_on_thursday_morning": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "in the evening a young man practises a firm handshake in front of a mirror, a freshly ironed shirt and tie hanging ready on the door",
+  "moment": "In a small bedroom in the evening: Adam stands in front of a full-length mirror, practising a confident handshake and smile with his reflection; behind him a freshly ironed shirt and a tie hang ready on the wardrobe door, polished shoes stand below, and on the wall a plain calendar with empty squares has a small tie sticker on one square",
+  "show": [
+   "small bedroom in the evening",
+   "Adam practising a handshake and smile in a full-length mirror",
+   "ironed shirt and tie hanging on the wardrobe door",
+   "polished shoes below",
+   "plain calendar with a small tie sticker on one square"
+  ],
+  "hook": "the practised handshake in the mirror next to the waiting shirt and tie",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
  }
 }
