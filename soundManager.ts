@@ -86,7 +86,12 @@ class SoundManager {
       (window as any).__dourOnAppPause = () => this.pauseForBackground();
       (window as any).__dourOnAppResume = () => this.resumeFromBackground();
       (window as any).__dourOnAndroidTtsDone = () => {
-        if (this.activeAndroidTtsTimer !== null) {
+        if (this.activeSlowTimer !== null) {
+      window.clearTimeout(this.activeSlowTimer);
+      this.activeSlowTimer = null;
+    }
+
+    if (this.activeAndroidTtsTimer !== null) {
           window.clearTimeout(this.activeAndroidTtsTimer);
           this.activeAndroidTtsTimer = null;
         }
@@ -1110,6 +1115,11 @@ class SoundManager {
       this.fallbackBlobUrl = null;
     }
 
+    if (this.activeSlowTimer !== null) {
+      window.clearTimeout(this.activeSlowTimer);
+      this.activeSlowTimer = null;
+    }
+
     if (this.activeAndroidTtsTimer !== null) {
       window.clearTimeout(this.activeAndroidTtsTimer);
       this.activeAndroidTtsTimer = null;
@@ -1286,7 +1296,14 @@ class SoundManager {
       const blobUrl = URL.createObjectURL(blob);
       const audio = new Audio(blobUrl);
       const desiredRate = options?.rate ?? 1.0;
-      audio.playbackRate = Math.max(0.45, Math.min(1.5, desiredRate));
+      const clampedRate = Math.max(0.35, Math.min(1.5, desiredRate));
+      audio.defaultPlaybackRate = clampedRate;
+      audio.playbackRate = clampedRate;
+      try {
+        (audio as any).preservesPitch = true;
+        (audio as any).mozPreservesPitch = true;
+        (audio as any).webkitPreservesPitch = true;
+      } catch {}
       audio.volume = (!options?.force && this.isMuted) ? 0 : 1.0;
       this.fallbackAudio = audio;
       this.fallbackBlobUrl = blobUrl;
@@ -1302,6 +1319,7 @@ class SoundManager {
       };
 
       audio.onplay = () => {
+        try { audio.playbackRate = clampedRate; } catch {}
         options?.onStart?.();
       };
       audio.onended = () => {
@@ -1325,13 +1343,16 @@ class SoundManager {
     }
   }
 
+  private activeSlowTimer: number | null = null;
+
   /**
    * Browser Web Speech Synthesis fallback (used when offline or in test environments)
    */
   private speakWithBrowserSynthesis(
     cleanText: string,
     targetBCP: string,
-    options?: { force?: boolean; rate?: number; onStart?: () => void; onEnd?: () => void }
+    options?: { force?: boolean; rate?: number; onStart?: () => void; onEnd?: () => void },
+    seqId?: number
   ): void {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
       options?.onEnd?.();
@@ -1341,15 +1362,94 @@ class SoundManager {
     try {
       const targetPrefix = targetBCP.split('-')[0].toLowerCase();
       const voices = this.cachedVoices.length > 0 ? this.cachedVoices : window.speechSynthesis.getVoices();
-      const matchingVoice = voices && voices.length > 0
-        ? voices.find(v => {
-            const vLang = v.lang.toLowerCase().replace('_', '-');
+      const desiredRate = Math.max(0.35, Math.min(1.8, options?.rate ?? 1.0));
+      const isSlowMode = desiredRate < 0.78;
+
+      const langMatches = voices && voices.length > 0
+        ? voices.filter(v => {
+            const vLang = (v.lang || '').toLowerCase().replace('_', '-');
             return vLang === targetBCP.toLowerCase() || vLang.startsWith(targetPrefix);
           })
-        : null;
+        : [];
+
+      // Chrome's remote Google voices (localService === false) often ignore utterance.rate < 0.8.
+      // For slow/articulated playback, prefer a local OS voice so rate changes are genuinely audible!
+      const matchingVoice =
+        (isSlowMode ? langMatches.find(v => v.localService === true) : null) ||
+        langMatches.find(v => (v.lang || '').toLowerCase().replace('_', '-') === targetBCP.toLowerCase()) ||
+        langMatches[0] ||
+        null;
 
       if (window.speechSynthesis.paused) {
         window.speechSynthesis.resume();
+      }
+
+      const currentSeq = seqId ?? this.ttsSpeakSeq;
+      const words = cleanText.split(/\s+/).filter(Boolean);
+
+      // In Slow ("شمرده") mode for multi-word phrases/sentences, speak in articulated 1-2 word chunks
+      // with brief pauses so it is unmistakably slow & clear even on voices that compress utterance.rate.
+      if (isSlowMode && words.length >= 2) {
+        const chunks: string[] = [];
+        const chunkSize = words.length <= 4 ? 1 : 2;
+        for (let i = 0; i < words.length; i += chunkSize) {
+          chunks.push(words.slice(i, i + chunkSize).join(' '));
+        }
+
+        let idx = 0;
+        let started = false;
+        let finished = false;
+        const finishAll = () => {
+          if (!finished) {
+            finished = true;
+            this.activeUtterance = null;
+            options?.onEnd?.();
+          }
+        };
+
+        const speakNextChunk = () => {
+          if (currentSeq !== this.ttsSpeakSeq) return;
+          if (idx >= chunks.length) {
+            finishAll();
+            return;
+          }
+          const chunk = chunks[idx++];
+          const u = new SpeechSynthesisUtterance(chunk);
+          this.activeUtterance = u;
+          u.lang = targetBCP;
+          u.rate = desiredRate;
+          u.pitch = 1.0;
+          u.volume = (!options?.force && this.isMuted) ? 0 : 1.0;
+          if (matchingVoice) u.voice = matchingVoice;
+
+          let chunkDone = false;
+          const onChunkDone = () => {
+            if (chunkDone || currentSeq !== this.ttsSpeakSeq) return;
+            chunkDone = true;
+            if (idx >= chunks.length) {
+              finishAll();
+            } else {
+              this.activeSlowTimer = window.setTimeout(() => {
+                this.activeSlowTimer = null;
+                speakNextChunk();
+              }, 220);
+            }
+          };
+
+          u.onstart = () => {
+            if (!started) {
+              started = true;
+              options?.onStart?.();
+            }
+          };
+          u.onend = onChunkDone;
+          u.onerror = onChunkDone;
+
+          window.speechSynthesis.speak(u);
+        };
+
+        speakNextChunk();
+        return;
       }
 
       const utterance = new SpeechSynthesisUtterance(cleanText);
@@ -1357,7 +1457,7 @@ class SoundManager {
       (window as any).__lastUtterance = utterance;
 
       utterance.lang = targetBCP;
-      utterance.rate = Math.max(0.4, Math.min(1.8, options?.rate ?? 1.0));
+      utterance.rate = desiredRate;
       utterance.pitch = 1.0;
       utterance.volume = (!options?.force && this.isMuted) ? 0 : 1.0;
 
@@ -1521,7 +1621,7 @@ class SoundManager {
       try {
         const u = new SpeechSynthesisUtterance(cleanText);
         u.lang = targetBCP;
-        u.rate = Math.max(0.4, Math.min(1.8, options?.rate ?? 1.0));
+        u.rate = Math.max(0.35, Math.min(1.8, options?.rate ?? 1.0));
         (window as any).__lastUtterance = u;
       } catch {}
     }
@@ -1532,13 +1632,13 @@ class SoundManager {
       const available = typeof androidTts.isAvailable === 'function' ? androidTts.isAvailable() : true;
       if (available) {
         try {
-          const rate = Math.max(0.4, Math.min(1.8, options?.rate ?? 1.0));
+          const rate = Math.max(0.35, Math.min(1.8, options?.rate ?? 1.0));
           const started = androidTts.speak(cleanText, targetBCP, rate);
           if (started) {
             options?.onStart?.();
             if (options?.onEnd) {
               this.activeAndroidTtsOnEnd = options.onEnd;
-              const estMs = Math.max(1500, Math.min(12000, Math.round((cleanText.length * 110) / Math.max(0.5, rate))));
+              const estMs = Math.max(1500, Math.min(12000, Math.round((cleanText.length * 110) / Math.max(0.4, rate))));
               this.activeAndroidTtsTimer = window.setTimeout(() => {
                 if (this.activeAndroidTtsOnEnd) {
                   const cb = this.activeAndroidTtsOnEnd;
@@ -1564,14 +1664,14 @@ class SoundManager {
       window.location?.protocol === 'file:'
     );
     if (isJsdom || isStaticHost || this.serverTtsUnavailable || typeof fetch === 'undefined') {
-      this.speakWithBrowserSynthesis(cleanText, targetBCP, options);
+      this.speakWithBrowserSynthesis(cleanText, targetBCP, options, seqId);
       return;
     }
 
     // Priority 3: Local/Express server TTS via /api/tts + Web Audio API AudioContext, fallback to Web Speech
     this.playFallbackTTS(cleanText, targetBCP, options, seqId).then((played) => {
       if (!played && seqId === this.ttsSpeakSeq) {
-        this.speakWithBrowserSynthesis(cleanText, targetBCP, options);
+        this.speakWithBrowserSynthesis(cleanText, targetBCP, options, seqId);
       }
     });
   }
@@ -1597,7 +1697,7 @@ class SoundManager {
     lang: string = 'en-US',
     options?: { onStart?: () => void; onEnd?: () => void }
   ): void {
-    this.speak(text, lang, { force: true, rate: 0.55, ...options });
+    this.speak(text, lang, { force: true, rate: 0.45, ...options });
   }
 
   public hapticFeedback(pattern: 'light' | 'success' | 'warning' | 'error' | 'victory' | 'streak' = 'light'): void {

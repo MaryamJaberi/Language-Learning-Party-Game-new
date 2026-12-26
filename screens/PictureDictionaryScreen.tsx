@@ -12,7 +12,8 @@ import { tx, txt, uiDigits } from '../i18n/runtime';
 import { isRtlLang } from '../ui';
 import { sound } from '../soundManager';
 import SentencePictures from '../components/SentencePictures';
-import { getA0AlphabetCards } from '../utils/a0AlphabetDeck';
+import ShortStoriesView from '../components/ShortStoriesView';
+import { getA0LetterGroups } from '../utils/a0AlphabetDeck';
 import { getUniqueCardsForSession } from '../contentEngine';
 import type { CEFRLevel, Language, LanguageCard } from '../types';
 import {
@@ -91,7 +92,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
     return n === resolvedTarget ? (n === 'fa' ? 'en' : 'fa') : n;
   });
   const [catId, setCatId] = useState(LEXICON[0].id);
-  const [mode, setMode] = useState<'words' | 'sentences' | 'dialogues'>('words');
+  const [mode, setMode] = useState<'words' | 'sentences' | 'dialogues' | 'stories'>('words');
   const [dictLevel, setDictLevel] = useState<'all' | 'A0' | 'A1' | 'A2' | 'B1' | 'B2' | 'C1'>('all');
   const [images, setImages] = useState<Record<string, string>>({});
   const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
@@ -145,13 +146,17 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
     recordDictionaryShown(orderedEntries.slice(0, 8).map((e) => `d_${e.id}`));
   }, [mode, orderedEntries]);
 
-  /** Alternating normal (1.0) / slow (0.55) pronunciation on every tap — no popup modal. */
+  /** Alternating normal (1.0) / slow articulated (0.45) pronunciation on every tap — no popup modal. */
   const speakAlternating = (entry: LexEntry) => {
     const key = `d_${entry.id}`;
     const playSlow = Boolean(slowNextRef.current[key]);
     slowNextRef.current[key] = !playSlow;
     setLastSpeedByKey((prev) => ({ ...prev, [key]: playSlow ? 'slow' : 'normal' }));
-    sound.speak(entry[target], target, { force: true, rate: playSlow ? 0.55 : 1.0 });
+    if (playSlow) {
+      sound.speakSlow(entry[target], target);
+    } else {
+      sound.speakNative(entry[target], target);
+    }
   };
 
   // Real CEFR-level-filtered vocabulary & expressions when a specific level (A1..C1) is selected
@@ -339,11 +344,12 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
           })}
         </div>
 
-        <div className="inline-flex rounded-xl border border-[var(--line)] bg-[var(--panel)] p-0.5" role="tablist" aria-label={tx(isRTL, 'بخش دیکشنری', 'Dictionary section')}>
+        <div className="inline-flex flex-wrap rounded-xl border border-[var(--line)] bg-[var(--panel)] p-0.5" role="tablist" aria-label={tx(isRTL, 'بخش دیکشنری', 'Dictionary section')}>
           {([
             ['words', 'واژه‌ها', 'Words'],
             ['sentences', 'جمله‌ها', 'Sentences'],
             ['dialogues', 'گفت‌وگوها', 'Dialogues'],
+            ['stories', 'داستان‌ها', 'Stories'],
           ] as const).map(([k, fa, en]) => (
             <button
               key={k}
@@ -362,7 +368,9 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
           ))}
         </div>
 
-        {mode !== 'words' ? (
+        {mode === 'stories' ? (
+          <ShortStoriesView target={target} native={native} isRTL={isRTL} levelFilter={dictLevel} />
+        ) : mode !== 'words' ? (
           <SentencePictures kind={mode} target={target} native={native} isRTL={isRTL} language={language} levelFilter={dictLevel} />
         ) : dictLevel === 'A0' ? (
           <div data-testid="dict-a0-alphabet" className="space-y-3 pb-2">
@@ -373,77 +381,90 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
               <p className="text-[11px] font-medium text-[var(--mute)] leading-relaxed">
                 {tx(
                   isRTL,
-                  'برای هر حرف، نام و صدای آن را یاد بگیر، مثال‌ها را ببین و با دکمه‌های «عادی» و «شمرده» تلفظش را تمرین کن.',
-                  'Learn each letter’s sound, read the examples, and practice with Normal and Slow pronunciation.'
+                  'برای هر حرف چند مثال واقعی با تلفظ‌های متفاوتش آورده‌ایم؛ روی «عادی» یا «شمرده» هر کلمه بزن و تمرین کن.',
+                  'Each letter includes multiple real example words and sounds — tap Normal or Slow on any word to practice.'
                 )}
               </p>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
-              {getA0AlphabetCards(target as any, native as any, 26).map((card) => {
-                const letterMatch = card.translation.match(/^(?:حرف|Letter)\s+([^(]+)\((.+)\)\s+—\s+(.+)$/);
-                const letterHeading = letterMatch ? letterMatch[1].trim() : card.targetText.slice(0, 1);
-                const soundGuide = letterMatch ? letterMatch[2].trim() : '';
-                const meaningText = letterMatch ? letterMatch[3].trim() : card.translation;
-                return (
-                  <div
-                    key={card.id}
-                    data-testid={`dict-a0-card-${card.id}`}
-                    className="p-3.5 rounded-2xl bg-[var(--panel)] border border-[var(--turq)]/35 shadow-xs flex flex-col justify-between gap-2.5 text-start"
-                  >
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="flex items-center gap-2.5">
-                        <div className="w-12 h-12 rounded-2xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center text-xl font-black shrink-0" dir="ltr">
-                          {letterHeading}
-                        </div>
-                        <div className="min-w-0">
-                          {soundGuide && (
-                            <div className="text-[11px] font-black text-[var(--turq)] leading-snug">{soundGuide}</div>
-                          )}
-                          <div className="text-base font-black text-[var(--ink)] leading-tight mt-0.5" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'}>
-                            {card.targetText}
-                          </div>
-                          <div className="text-xs font-bold text-[var(--mute)]">{meaningText}</div>
-                        </div>
-                      </div>
-                      {card.hint && (
-                        <span className="text-3xl leading-none shrink-0 select-none" aria-hidden="true">{card.hint}</span>
-                      )}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {getA0LetterGroups(target as any, native as any).map((group, gIdx) => (
+                <div
+                  key={group.letter}
+                  data-testid={`dict-a0-card-a0_alpha_${target}_${gIdx}`}
+                  className="p-3.5 rounded-2xl bg-[var(--panel)] border border-[var(--turq)]/35 shadow-xs flex flex-col gap-2.5 text-start"
+                >
+                  <div className="flex items-center gap-2.5 pb-1 border-b border-[var(--line)]/70">
+                    <div className="w-11 h-11 rounded-2xl bg-[var(--lapis-soft)] text-[var(--lapis)] flex items-center justify-center text-lg font-black shrink-0" dir="ltr">
+                      {group.letter}
                     </div>
-
-                    {card.pronunciation && (
-                      <div className="px-2.5 py-1 rounded-xl bg-[var(--bg)] border border-[var(--line)] text-xs font-extrabold text-[var(--ink)]">
-                        {tx(isRTL, `تلفظ ساده: ${card.pronunciation}`, `Pronunciation: /${card.pronunciation}/`)}
+                    <div className="min-w-0 flex-1">
+                      <div className="text-xs font-black text-[var(--turq)] leading-snug">{group.soundSummary}</div>
+                      <div className="text-[11px] font-bold text-[var(--mute)]">
+                        {tx(
+                          isRTL,
+                          `${uiDigits(isRTL, group.examples.length)} مثال برای این حرف`,
+                          `${group.examples.length} examples for this letter`
+                        )}
                       </div>
-                    )}
-
-                    {card.fixedOptions && card.fixedOptions.length > 0 && (
-                      <div className="text-[11px] font-bold text-[var(--mute)] leading-snug">
-                        <span>{tx(isRTL, 'مثال‌های هم‌حرف: ', 'More words: ')}</span>
-                        <span dir="ltr" className="font-black text-[var(--ink)]">{card.fixedOptions.join(' • ')}</span>
-                      </div>
-                    )}
-
-                    <div className="grid grid-cols-2 gap-1.5 pt-0.5">
-                      <button
-                        type="button"
-                        onClick={() => sound.speakNative(card.targetText, target)}
-                        className="min-h-[38px] px-2.5 py-1.5 rounded-xl bg-[var(--lapis)] text-[var(--on-lapis)] text-xs font-black flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition-all"
-                      >
-                        <Volume2 size={14} />
-                        <span>{tx(isRTL, 'عادی', 'Normal')}</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => sound.speakSlow(card.targetText, target)}
-                        className="min-h-[38px] px-2.5 py-1.5 rounded-xl bg-[var(--bg)] border border-[var(--turq)]/40 text-[var(--ink)] text-xs font-black flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition-all"
-                      >
-                        <Volume1 size={14} className="text-[var(--turq)]" />
-                        <span>{tx(isRTL, 'شمرده', 'Slow')}</span>
-                      </button>
                     </div>
                   </div>
-                );
-              })}
+
+                  <div className="space-y-2">
+                    {group.examples.map((ex) => (
+                      <div
+                        key={ex.id}
+                        data-testid={`dict-a0-ex-${ex.id}`}
+                        className="rounded-xl bg-[var(--bg)] border border-[var(--line)]/80 px-2.5 py-2 flex items-center justify-between gap-2"
+                      >
+                        <div className="flex items-center gap-2 min-w-0 flex-1">
+                          {ex.emoji && (
+                            <span className="text-xl leading-none shrink-0 select-none" aria-hidden="true">{ex.emoji}</span>
+                          )}
+                          <div className="min-w-0">
+                            <div className="flex items-baseline gap-1.5 flex-wrap">
+                              <span className="text-sm font-black text-[var(--ink)]" dir={isRtlLang(target as any) ? 'rtl' : 'ltr'}>
+                                {ex.word}
+                              </span>
+                              <span className="text-[11px] font-bold text-[var(--lapis)]">
+                                ({ex.pronunciation})
+                              </span>
+                            </div>
+                            <div className="text-[11px] font-bold text-[var(--mute)] leading-snug">
+                              {ex.meaning}
+                              {ex.soundGuide !== group.soundSummary && (
+                                <span className="text-[var(--turq)]"> · {ex.soundGuide}</span>
+                              )}
+                            </div>
+                          </div>
+                        </div>
+
+                        <div className="flex items-center gap-1 shrink-0">
+                          <button
+                            type="button"
+                            onClick={() => sound.speakNative(ex.word, target)}
+                            aria-label={tx(isRTL, `تلفظ عادی ${ex.word}`, `Normal pronunciation of ${ex.word}`)}
+                            title={tx(isRTL, 'عادی', 'Normal')}
+                            className="min-h-[34px] px-2 rounded-lg bg-[var(--lapis)] text-[var(--on-lapis)] text-[11px] font-black flex items-center gap-1 cursor-pointer active:scale-95"
+                          >
+                            <Volume2 size={13} />
+                            <span>{tx(isRTL, 'عادی', 'Normal')}</span>
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => sound.speakSlow(ex.word, target)}
+                            aria-label={tx(isRTL, `تلفظ شمرده ${ex.word}`, `Slow pronunciation of ${ex.word}`)}
+                            title={tx(isRTL, 'شمرده', 'Slow')}
+                            className="min-h-[34px] px-2 rounded-lg bg-[var(--panel)] border border-[var(--turq)]/45 text-[var(--ink)] text-[11px] font-black flex items-center gap-1 cursor-pointer active:scale-95"
+                          >
+                            <Volume1 size={13} className="text-[var(--turq)]" />
+                            <span>{tx(isRTL, 'شمرده', 'Slow')}</span>
+                          </button>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         ) : dictLevel !== 'all' ? (
@@ -743,7 +764,7 @@ export default function PictureDictionaryScreen({ language, isRTL, targetLanguag
                           }`}
                         >
                           <Volume2 size={15} />
-                          {lastSpeed === 'slow' && <span className="text-[9px] font-black leading-none mt-0.5">0.7x</span>}
+                          {lastSpeed === 'slow' && <span className="text-[9px] font-black leading-none mt-0.5">0.5x</span>}
                         </button>
                       </div>
                     </div>
