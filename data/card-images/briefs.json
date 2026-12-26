@@ -50575,5 +50575,135 @@
    "yusuf",
    "rosa"
   ]
+ },
+ "c_were_sharing_the_flat_so_the_rent_is_just_about_bearable": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "three young flatmates in a small shared kitchen each drop coins into one shared jar, relieved, with three matching keys hanging on hooks beside it",
+  "moment": "In a small shared-flat kitchen: Nika and Adam stand at the counter each dropping a few coins into one shared glass jar, both with a relieved half-smile; on the wall beside the jar hang two matching door keys on two hooks; two different mugs on the counter show two people live here; each person drawn only once",
+  "show": [
+   "small shared-flat kitchen",
+   "Nika and Adam each dropping coins into one shared glass jar",
+   "relieved half-smiles",
+   "two matching door keys on hooks beside the jar",
+   "two different mugs on the counter"
+  ],
+  "hook": "two people's coins going into one shared jar",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Better than paying it all alone!",
+  "reply_show": "Adam gives Nika a cheerful high-five over the jar",
+  "reply_tr": {
+   "nl": "Beter dan alles alleen betalen!",
+   "de": "Besser, als alles allein zu zahlen!",
+   "fr": "Mieux que de tout payer seul !",
+   "es": "¡Mejor que pagarlo todo solo!",
+   "it": "Meglio che pagare tutto da solo!",
+   "pt": "Melhor do que pagar tudo sozinho!",
+   "tr": "Hepsini tek başına ödemekten iyidir!",
+   "pl": "Lepsze niż płacić wszystko samemu!",
+   "uk": "Краще, ніж платити все самому!",
+   "ar": "أفضل من دفع كل شيء وحدك!",
+   "fa": "از این‌که کلش رو تنها بدی بهتره!",
+   "hi": "सब कुछ अकेले चुकाने से तो बेहतर है!",
+   "zh": "总比一个人全付强！",
+   "ja": "全部ひとりで払うよりましだよ！",
+   "ko": "혼자 다 내는 것보단 낫지!"
+  }
+ },
+ "c_ill_put_the_children_first_this_weekend_the_family_chat_can_": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a father drops his buzzing phone face down into a basket by the door and sits on the living-room floor to play a board game with his two children",
+  "moment": "In a sunny living room: Sam places his phone face down in a small wicker basket on a side table, the phone screen hidden; he is already kneeling down onto the rug where Timo and Mia sit happily around a colourful board game with dice and pawns, waving him over; each person drawn only once",
+  "show": [
+   "sunny living room",
+   "Sam putting his phone face down in a small wicker basket",
+   "Timo and Mia on the rug around a colourful board game, waving him over",
+   "Sam kneeling down to join them"
+  ],
+  "hook": "the phone face down in the basket while he joins the game",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "mia"
+  ]
+ },
+ "c_had_i_known_about_the_delay_i_would_have_left_later": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a woman who rushed out of the house, still holding half a slice of toast and with one shoe untied, slumps on a station bench by an empty track, regretting the rush",
+  "moment": "On a train station platform: Leila sits slumped on a bench with a small suitcase, still holding a half-eaten slice of toast, her coat buttoned wrong and one shoelace untied, all signs she rushed out; the track in front of her is completely empty into the distance and other passengers stand around waiting with bored faces; she sighs with a rueful look; each person drawn only once",
+  "show": [
+   "train station platform with an empty track stretching into the distance",
+   "Leila slumped on a bench with a small suitcase",
+   "half-eaten slice of toast in her hand",
+   "coat buttoned wrong and one shoelace untied",
+   "bored waiting passengers",
+   "rueful sigh"
+  ],
+  "hook": "the half-eaten toast and wrongly buttoned coat beside an empty track",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_id_rather_pay_extra_for_peace_of_mind": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in a bike shop an old man pushes away a thin cheap cable lock and happily pays more coins for a thick heavy chain lock",
+  "moment": "In a bike shop at the counter: Yusuf holds up a big thick heavy chain lock with a satisfied calm smile, while with his other hand he pushes away a thin flimsy cable lock lying on the counter; beside the thick lock a larger pile of coins, beside the thin one a tiny pile; his bicycle leans next to him; the shop assistant nods; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "bike shop counter",
+   "Yusuf holding up a thick heavy chain lock with a calm satisfied smile",
+   "thin flimsy cable lock pushed aside",
+   "larger coin pile beside the thick lock, tiny pile beside the thin one",
+   "his bicycle leaning next to him",
+   "shop assistant nodding"
+  ],
+  "hook": "the thick chain lock held up, the flimsy one pushed away",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
  }
 }
