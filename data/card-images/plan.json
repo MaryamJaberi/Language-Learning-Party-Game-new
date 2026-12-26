@@ -81159,15 +81159,25 @@
   "en": "I'd like to upgrade to first class if possible",
   "character": "sofia",
   "file": "c_id_like_to_upgrade_to_first_class_if_possible.webp",
-  "prompt": "Card illustration for the phrase \"I'd like to upgrade to first class if possible\". Setting: in a classroom. Ryan is smiling. Timo is listening. Ryan is the one saying \"I'd like to upgrade to first class if possible\" to Timo. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"I'd like to upgrade to first class if possible\". What a learner must understand from the picture alone: at a train carriage door a man with a ticket peeks hopefully through a half-open curtain into a quiet carriage with wide comfortable armchairs, while behind him his own carriage is packed. The moment: On a Dutch train: Omid stands in the doorway between two carriages holding a plain ticket, leaning forward and peeking hopefully through a half-open sliding door into a quiet carriage with wide, soft armchairs and only one relaxed passenger; behind him his own carriage is packed with standing passengers and bags; a conductor in uniform stands beside him; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Dutch train, doorway between two carriages, Omid holding a plain ticket, peeking hopefully through a half-open sliding door, quiet carriage with wide soft armchairs and one relaxed passenger, packed carriage behind him with standing passengers, conductor in uniform beside him. The detail that makes it stick: the wide empty armchairs seen through the door from the packed carriage. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHe1HuYBIU",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "packed carriage vs quiet armchair carriage, Omid peeking, conductor"
+  },
   "situation": "Setting: in a classroom. Ryan is smiling. Timo is listening. Ryan is the one saying \"I'd like to upgrade to first class if possible\" to Timo.",
   "cast": [
-   "ryan",
-   "timo"
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3109,
@@ -85164,7 +85174,7 @@
   "character": "nora",
   "file": "c_ill_come_back_after_lunch_the_queue_isnt_moving.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"I'll come back after lunch; the queue isn't moving\". What a learner must understand from the picture alone: in a town hall waiting area a man stands up from the end of a very long queue of chairs, putting on his coat, while nobody at the single open desk moves. The moment: In a town hall waiting hall: a very long row of people sits on plastic chairs waiting, some asleep, all facing one single open service desk where an official looks at a stack of papers; at the very end of the row Omid stands up, putting on his coat with a resigned shrug and turning towards the exit; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: town hall waiting hall, very long row of people waiting on plastic chairs, some asleep, one single open service desk with an official and a stack of papers, Omid at the end of the row standing up, putting on his coat, resigned shrug. The detail that makes it stick: the very long sleepy queue and only one desk open as he gets up to leave. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHe0o-FBqc",
   "review": {
    "relevance": 2,
@@ -85175,6 +85185,10 @@
    "total": 8,
    "note": "long row of waiting people, one desk, Omid leaving with coat"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Nora is smiling. Sam is listening. Nora is the one saying \"I'll come back after lunch; the queue isn't moving\" to Sam.",
   "cast": [
    "omid"
@@ -88958,7 +88972,7 @@
   "character": "eva",
   "file": "c_even_if_they_offer_more_money_im_not_going_back.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"Even if they offer more money, I'm not going back\". What a learner must understand from the picture alone: a young man walks out of an office carrying a box with his plant and mug, while his former boss in the doorway holds out a fat envelope and he shakes his head without stopping. The moment: In an office corridor: Adam walks towards the exit carrying a cardboard box with his desk plant, mug and a framed photo, shaking his head firmly with a calm face and not stopping; behind him, his former boss in a suit leans out of a doorway holding out a thick envelope of banknotes with a pleading face; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: office corridor leading to the exit, Adam carrying a cardboard box with a plant, mug and framed photo, Adam shaking his head firmly, not stopping, former boss in a suit leaning out of a doorway holding out a thick envelope of banknotes, pleading. The detail that makes it stick: the fat envelope held out behind him while he keeps walking with his box. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHe0q9rP8Y",
   "review": {
    "relevance": 2,
@@ -88969,6 +88983,10 @@
    "total": 9,
    "note": "boss holding out cash envelope, Adam walking out with box"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Omid is holding some money. Rosa is listening. Omid is the one saying \"Even if they offer more money, I'm not going back\" to Rosa.",
   "cast": [
    "adam"
@@ -89553,15 +89571,25 @@
   "en": "I'll leave at the interval if it's running late",
   "character": "pepper",
   "file": "c_ill_leave_at_the_interval_if_its_running_late.webp",
-  "prompt": "Card illustration for the phrase \"I'll leave at the interval if it's running late\". Setting: in a cozy family living room. Leila is running. Zara is listening. Leila is the one saying \"I'll leave at the interval if it's running late\" to Zara. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll leave at the interval if it's running late\". What a learner must understand from the picture alone: in a theatre foyer during the interval, while others chat with drinks, a woman has already put on her coat and hangs back near the exit, glancing at a dark night sky with the moon high through the glass door. The moment: In a theatre foyer during the interval, with red velvet curtains and people holding drinks and chatting: Leila stands near the glass exit door with her coat already on and her bag on her shoulder, stifling a yawn behind one hand; through the glass door the night sky is very dark with the moon high up; her friend beside her still holds a drink and looks surprised; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: theatre foyer at the interval, red velvet curtains, people with drinks, Leila near the glass exit door with her coat already on, stifling a yawn, very dark night sky with the moon high through the glass door, friend beside her with a drink, surprised. The detail that makes it stick: her coat already on at the interval while the moon is high outside. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHe1D7MDis",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 8,
+   "note": "theatre foyer, Leila yawning by glass door, moon outside, friend with drink"
+  },
   "situation": "Setting: in a cozy family living room. Leila is running. Zara is listening. Leila is the one saying \"I'll leave at the interval if it's running late\" to Zara.",
   "cast": [
-   "leila",
-   "zara"
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3456,
@@ -93903,7 +93931,7 @@
   "character": "dani",
   "file": "c_ill_skip_dessert_if_it_means_we_split_the_bill_fairly.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"I'll skip dessert if it means we split the bill fairly\". What a learner must understand from the picture alone: at a restaurant table friends excitedly point at a dessert trolley full of cakes while a young woman holds up her palm to say no, the bill tray with a few coins already in front of her. The moment: Close-up at a restaurant table: a waiter's hand offers a big slice of chocolate cake on a plate towards Nika; Nika holds her other hand up flat like a polite stop sign towards the cake, with a small kind no-thanks smile, while her other hand places a few coins onto a small silver bill tray in the middle of the table; at the edges of the picture two friends happily dig forks into their own cakes; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: restaurant table close-up, waiter's hand offering a big slice of chocolate cake, Nika's hand held up flat like a polite stop sign, Nika's other hand placing a few coins on a small silver bill tray, two friends at the edges eating their own cakes. The detail that makes it stick: her palm saying no to the cakes while she puts her coins on the shared tray. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHe0krbrxk",
   "review": {
    "relevance": 2,
@@ -93914,6 +93942,10 @@
    "total": 9,
    "note": "retry 1: palm stop to offered cake, coins onto bill tray, friends eating"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Eva is talking. A waiter is listening. Eva is the one saying \"I'll skip dessert if it means we split the bill fairly\" to a waiter. A table and a receipt clearly visible.",
   "cast": [
    "nika"
@@ -96372,14 +96404,29 @@
   "en": "I'd rather manage it with physio than go under the knife",
   "character": "ryan",
   "file": "c_id_rather_manage_it_with_physio_than_go_under_the_knife.webp",
-  "prompt": "Card illustration for the phrase \"I'd rather manage it with physio than go under the knife\". Setting: in a doctor's examination room. Yusuf is smiling. A doctor is listening. Yusuf is the one saying \"I'd rather manage it with physio than go under the knife\" to a doctor. A table and a knife clearly visible. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"I'd rather manage it with physio than go under the knife\". What a learner must understand from the picture alone: at a physiotherapy room a man with a sore knee does a careful leg exercise with a stretchy band, determined, while a model of a knee and a hospital leaflet with a picture of a scalpel lie pushed away on the side. The moment: In a bright physiotherapy room: Sam lies on a treatment bench pushing his leg slowly against a stretchy green exercise band with a determined face, while a friendly physiotherapist in a polo shirt holds the band and nods encouragingly; on a side table a plastic model of a knee stands next to a closed folder pushed to the edge; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bright physiotherapy room, Sam on a treatment bench pushing his leg against a stretchy green exercise band, determined, friendly physiotherapist in a polo shirt holding the band, nodding, plastic knee model on a side table. The detail that makes it stick: the stretchy exercise band instead of an operation. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "done",
+  "canvaMediaId": "MAHe026kPwc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 1,
+   "correctness": 1,
+   "total": 8,
+   "note": "leg exercise with band, physio, knee model; patient looks younger than Sam"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Yusuf is smiling. A doctor is listening. Yusuf is the one saying \"I'd rather manage it with physio than go under the knife\" to a doctor. A table and a knife clearly visible.",
   "cast": [
-   "yusuf"
+   "base"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3725,
@@ -106232,7 +106279,7 @@
   "character": "nora",
   "file": "c_id_rather_do_it_properly_once_than_twice_in_a_hurry.webp",
   "prompt": "Illustration for a language-learning card for the phrase \"I'd rather do it properly once than twice in a hurry\". What a learner must understand from the picture alone: a grandfather carefully holds a spirit level against a wall before putting up a shelf, while his impatient grandson already holds the hammer and points at a crooked old shelf that fell down. The moment: Close-up of only TWO people in a home living room: Yusuf holds a long spirit level against the wall with the bubble in the middle and marks a dot with a pencil, calm and careful; Ryan beside him, impatient, holds a hammer and a nail ready and points at an old crooked shelf lying on the floor with books spilled from it; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: home living room wall, Yusuf holding a long spirit level against the wall, marking a dot with a pencil, Ryan impatient, holding a hammer and nail, old crooked shelf on the floor with spilled books. The detail that makes it stick: the careful spirit level next to the fallen crooked shelf. Two people talk: the first person says \"I'd rather do it properly once than twice in a hurry\" and the second person answers \"Fine, but I'm holding the level next time.\". Show the answer through action and objects, never as words: Ryan lowers the hammer with a sigh. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "made",
+  "status": "done",
   "canvaMediaId": "MAHe0oWfPaY",
   "review": {
    "relevance": 2,
@@ -106243,6 +106290,10 @@
    "total": 9,
    "note": "Yusuf with spirit level, fallen crooked shelf, Ryan impatient with hammer"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling and is running. Mia is listening. Adam is the one saying \"I'd rather do it properly once than twice in a hurry\" to Mia.",
   "cast": [
    "yusuf",
@@ -108808,15 +108859,29 @@
   "en": "Permit me to disagree without making this personal",
   "character": "nora",
   "file": "c_permit_me_to_disagree_without_making_this_personal.webp",
-  "prompt": "Card illustration for the sentence \"Permit me to disagree without making this personal\": a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"Permit me to disagree without making this personal\". What a learner must understand from the picture alone: at a book club a grandmother politely raises one finger to disagree with a man waving a book, while with her other hand she kindly offers him the plate of biscuits. The moment: In a cosy living room book club with a small circle of armchairs: a middle-aged man waves an open book and talks loudly; Rosa sits opposite him, raising one finger politely with a calm, warm smile, and with her other hand holds out a plate of biscuits towards him; two other members watch with interest; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: cosy living room book club with armchairs in a circle, middle-aged man waving an open book, talking loudly, Rosa raising one finger politely with a warm calm smile, Rosa's other hand holding out a plate of biscuits to him, two other members watching. The detail that makes it stick: the raised finger of disagreement together with the friendly plate of biscuits. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "done",
+  "canvaMediaId": "MAHe0_9c-ts",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 1,
+   "correctness": 2,
+   "total": 8,
+   "note": "book club, man with book, Rosa offering biscuits calmly"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Omid is listening. Zara is the one saying \"Permit me to disagree without making this personal\" to Omid.",
   "cast": [
-   "zara",
-   "omid"
+   "rosa"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4247,
@@ -109290,15 +109355,30 @@
   "en": "Did you mean that as a joke or as a test?",
   "character": "rosa",
   "file": "c_did_you_mean_that_as_a_joke_or_as_a_test.webp",
-  "prompt": "Card illustration for the phrase \"Did you mean that as a joke or as a test?\". Setting: in a cozy family living room. Adam is laughing. Mia is laughing. Adam is the one saying \"Did you mean that as a joke or as a test?\" to Mia. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"Did you mean that as a joke or as a test?\". What a learner must understand from the picture alone: at a birthday a young woman holds the cupcake her friend gave her, on which the candle is actually a red chili pepper, and looks at him with one eyebrow raised. The moment: Close-up of only TWO friends at a small birthday party: Nika holds a cupcake on her palm on which, instead of a candle, a bright red chili pepper sticks up; she looks at Ryan with one eyebrow raised and a half-smile, suspicious; Ryan grins and holds both hands up innocently; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small birthday party, Nika holding a cupcake with a bright red chili pepper stuck in it instead of a candle, Nika with one eyebrow raised and a suspicious half-smile, Ryan grinning, both hands up innocently. The detail that makes it stick: the red chili pepper where the candle should be. Two people talk: the first person says \"Did you mean that as a joke or as a test?\" and the second person answers \"Just a joke, I promise!\". Show the answer through action and objects, never as words: Ryan grins with both hands up, the same pose as the moment. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "done",
+  "canvaMediaId": "MAHe0_P0Xtg",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "chili pepper as candle on cupcake, raised eyebrow, Ryan hands up"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is laughing. Mia is laughing. Adam is the one saying \"Did you mean that as a joke or as a test?\" to Mia.",
   "cast": [
-   "adam",
-   "mia"
+   "nika",
+   "ryan"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4267,
@@ -115986,15 +116066,30 @@
   "en": "Had the message landed an hour earlier, we'd have made it",
   "character": "eva",
   "file": "c_had_the_message_landed_an_hour_earlier_wed_have_made_it.webp",
-  "prompt": "Card illustration for the sentence \"Had the message landed an hour earlier, we'd have made it\": a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"Had the message landed an hour earlier, we'd have made it\". What a learner must understand from the picture alone: on a station platform a young woman holds up her phone with a just-arrived message while the train they needed pulls away at the far end and her friend drops his bag in frustration. The moment: On a Dutch station platform: Nika stands with her phone held up, its screen glowing with one plain new message bubble (no text), looking at it in disbelief; beside her Ryan drops his backpack to the ground in frustration; at the far end of the platform the back of a yellow-and-blue train is pulling away out of the station; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Dutch station platform, Nika holding up her phone with one plain new message bubble glowing, disbelief, Ryan dropping his backpack in frustration, back of a yellow-and-blue train pulling away at the far end. The detail that makes it stick: the message arriving just as the train pulls away. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "done",
+  "canvaMediaId": "MAHe0wYFIJc",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "phone message, train leaving, Ryan dropping backpack"
+  },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling. Sofia is listening. Sam is the one saying \"Had the message landed an hour earlier, we'd have made it\" to Sofia.",
   "cast": [
-   "sam",
-   "sofia"
+   "nika",
+   "ryan"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4539,
@@ -117470,15 +117565,26 @@
   "en": "The last call for boarding is in five minutes; we should go",
   "character": "eva",
   "file": "c_the_last_call_for_boarding_is_in_five_minutes_we_should_go.webp",
-  "prompt": "Card illustration for the phrase \"The last call for boarding is in five minutes; we should go\". Setting: in an airport terminal. Tony is smiling and is holding a phone, talking on a phone. Eva is listening. Tony is the one saying \"The last call for boarding is in five minutes; we should go\" to Eva. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"The last call for boarding is in five minutes; we should go\". What a learner must understand from the picture alone: at an airport a husband with a rolling suitcase urgently tugs his wife's sleeve towards a nearly empty gate, while she is still at a shop counter sniffing a perfume tester. The moment: At an airport: in the background a boarding gate with only one last passenger walking through and a staff member waving; in front Sam, holding a rolling suitcase, urgently tugs Leila's sleeve and points at the gate; Leila is still at a duty-free counter, holding a small perfume tester to her nose, looking back over her shoulder; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: airport, boarding gate with only one last passenger and a staff member waving, Sam with a rolling suitcase urgently tugging Leila's sleeve, pointing at the gate, Leila at a duty-free counter holding a perfume tester to her nose, looking back. The detail that makes it stick: the nearly empty gate and the tug on her sleeve while she still sniffs perfume. Two people talk: the first person says \"The last call for boarding is in five minutes; we should go\" and the second person answers \"One second, I'm paying!\". Show the answer through action and objects, never as words: Leila looks back over her shoulder, the same pose as the moment. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHe1LH1ctQ",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 2,
+   "clarity": 2,
+   "correctness": 1,
+   "total": 9,
+   "note": "Sam tugging Leila from perfume counter, pointing at gate"
+  },
   "situation": "Setting: in an airport terminal. Tony is smiling and is holding a phone, talking on a phone. Eva is listening. Tony is the one saying \"The last call for boarding is in five minutes; we should go\" to Eva.",
   "cast": [
-   "tony",
-   "eva"
+   "base",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4596,
@@ -118074,15 +118180,25 @@
   "en": "I'll travel on a one-way ticket and figure it out",
   "character": "omid",
   "file": "c_ill_travel_on_a_oneway_ticket_and_figure_it_out.webp",
-  "prompt": "Card illustration for the phrase \"I'll travel on a one-way ticket and figure it out\". Setting: on a train station platform. Marta is talking. Eva is listening. Marta is the one saying \"I'll travel on a one-way ticket and figure it out\" to Eva. A table and a ticket clearly visible. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
-  "status": "todo",
-  "canvaMediaId": null,
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll travel on a one-way ticket and figure it out\". What a learner must understand from the picture alone: a young woman with a huge backpack stands at a crossroads in open countryside, grinning with excitement, at a wooden signpost with many blank arrows pointing in every direction. The moment: In open Dutch countryside at sunrise: Nika stands with a huge travel backpack and a single small paper ticket in her hand, grinning with excitement; in front of her a wooden signpost has many blank arrows pointing in all directions; several paths and a railway line lead away to the horizon; each person drawn only once. Feeling picture: a head-and-shoulders close-up with the face filling most of the frame, plus the CAUSE of the feeling clearly visible beside the person, so this feeling cannot be confused with a similar one. Must be visible: open countryside at sunrise, Nika with a huge travel backpack, grinning with excitement, a single small plain paper ticket in her hand, wooden signpost with many blank arrows pointing in all directions, several paths and a railway line leading to the horizon. The detail that makes it stick: the signpost with blank arrows in every direction and one ticket in her hand. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "status": "made",
+  "canvaMediaId": "MAHe1FZsGIM",
+  "review": {
+   "relevance": 2,
+   "uniqueness": 2,
+   "hook": 1,
+   "clarity": 1,
+   "correctness": 2,
+   "total": 8,
+   "note": "backpack, blank multi-arrow signpost, railway, sunrise; ticket not visible"
+  },
   "situation": "Setting: on a train station platform. Marta is talking. Eva is listening. Marta is the one saying \"I'll travel on a one-way ticket and figure it out\" to Eva. A table and a ticket clearly visible.",
   "cast": [
-   "marta",
-   "eva"
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "square"
  },
  {
   "order": 4619,
