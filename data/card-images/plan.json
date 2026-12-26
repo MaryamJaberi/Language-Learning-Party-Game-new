@@ -72531,17 +72531,17 @@
    "total": 10,
    "note": "slippers, cat on lap, mug and fruit, garden window"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling. Rosa is listening. Adam is the one saying \"There's a lot to be said for working from home\" to Rosa.",
   "cast": [
    "adam"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2794,
@@ -76485,14 +76485,16 @@
   "en": "Could you hold this for me until Friday?",
   "character": "eva",
   "file": "c_could_you_hold_this_for_me_until_friday.webp",
-  "prompt": "Card illustration for the phrase \"Could you hold this for me until Friday?\". Setting: in a small grocery shop. Eva is smiling. A cashier looks thoughtful and unsure. Eva is the one saying \"Could you hold this for me until Friday?\" to a cashier. Eva is a 40-year-old tall Dutch woman with straight blonde hair and a rain jacket. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could you hold this for me until Friday?\". What a learner must understand from the picture alone: at a clothes shop counter a young woman hands over a jacket she loves while showing her nearly empty purse, and the shop assistant smiles. The moment: Close-up of only TWO people at a small clothes shop counter: Nika holds out a bright yellow jacket across the counter with one hand, and with the other hand holds open her purse with only a single coin inside, giving a hopeful, pleading smile; the friendly shop assistant behind the counter reaches for the jacket; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small clothes shop counter, Nika holding out a bright yellow jacket, her open purse with only a single coin inside, hopeful pleading smile, friendly shop assistant reaching for the jacket. The detail that makes it stick: the jacket held out next to the open purse with one coin. Two people talk: the first person says \"Could you hold this for me until Friday?\" and the second person answers \"Of course, I'll put it behind the counter.\". Show the answer through action and objects, never as words: the shop assistant reaches for the jacket with a smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Eva is smiling. A cashier looks thoughtful and unsure. Eva is the one saying \"Could you hold this for me until Friday?\" to a cashier.",
   "cast": [
-   "eva"
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2942,
@@ -81185,17 +81187,17 @@
    "total": 9,
    "note": "packed carriage vs quiet armchair carriage, Omid peeking, conductor"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a classroom. Ryan is smiling. Timo is listening. Ryan is the one saying \"I'd like to upgrade to first class if possible\" to Timo.",
   "cast": [
    "omid"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3109,
@@ -81450,17 +81452,17 @@
    "total": 9,
    "note": "two panels: pushing black coffee away vs savouring cappuccino"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cafe. Sofia is holding some coffee. Zara is listening. Sofia is the one saying \"I didn't use to like coffee, but I do now\" to Zara.",
   "cast": [
    "nika"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3117,
@@ -89615,17 +89617,17 @@
    "total": 8,
    "note": "theatre foyer, Leila yawning by glass door, moon outside, friend with drink"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila is running. Zara is listening. Leila is the one saying \"I'll leave at the interval if it's running late\" to Zara.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3456,
@@ -90829,6 +90831,10 @@
    "total": 10,
    "note": "collapsed tent in rain, bent pole, umbrella inside out"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Timo is smiling. Nika is listening. Timo is the one saying \"Suffice it to say, it didn't go to plan\" to Nika.",
   "cast": [
    "base",
@@ -90836,11 +90842,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3507,
@@ -92748,15 +92750,16 @@
   "en": "The recycling rules change every other month",
   "character": "biscuit",
   "file": "c_the_recycling_rules_change_every_other_month.webp",
-  "prompt": "Card illustration for the phrase \"The recycling rules change every other month\". Setting: in a green park. Marta is talking. Sara is listening. Marta is the one saying \"The recycling rules change every other month\" to Sara. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Sara is a 28-year-old Nigerian-Dutch woman with a short pixie haircut and a camera around her neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The recycling rules change every other month\". What a learner must understand from the picture alone: an old man stands in front of a row of five different coloured bins holding an empty bottle, scratching his head in confusion. The moment: Outside a Dutch house: Yusuf stands in front of a long row of five wheelie bins in different colours (green, blue, yellow, grey and orange) with their lids open, holding an empty glass bottle up and scratching his head under his cap in confusion; a new sixth bin in purple, still with a bow on it, has just been added at the end of the row; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: outside a Dutch house, long row of five wheelie bins in different colours with lids open, Yusuf holding an empty glass bottle, scratching his head in confusion, a new purple bin with a bow at the end of the row. The detail that makes it stick: the brand-new bin with a bow added to the already long row. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Marta is talking. Sara is listening. Marta is the one saying \"The recycling rules change every other month\" to Sara.",
   "cast": [
-   "marta",
-   "sara"
+   "yusuf"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3583,
@@ -97192,15 +97195,16 @@
   "en": "Could you send a plumber before the weekend?",
   "character": "leila",
   "file": "c_could_you_send_a_plumber_before_the_weekend.webp",
-  "prompt": "Card illustration for the question \"Could you send a plumber before the weekend?\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could you send a plumber before the weekend?\". What a learner must understand from the picture alone: a woman stands on the phone in a kitchen where water sprays from under the sink into a bucket, a towel wrapped around the pipe. The moment: Close-up in a home kitchen: under the open sink cupboard a pipe sprays a jet of water into an overflowing bucket, a towel tied around it dripping; Leila kneels beside it holding her phone to her ear with one hand and pressing the towel against the pipe with the other, pleading face; puddles on the floor; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: home kitchen with the sink cupboard open, pipe spraying water into an overflowing bucket, a dripping towel tied around the pipe, Leila kneeling with her phone at her ear, pressing the towel, pleading face, puddles on the floor. The detail that makes it stick: the spraying pipe and overflowing bucket while she is on the phone. Two people talk: the first person says \"Could you send a plumber before the weekend?\" and the second person answers \"Someone can come tomorrow morning.\". Show the answer through action and objects, never as words: Leila's face starts to relax while she holds the phone. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Zara looks thoughtful and unsure. Yusuf is the one saying \"Could you send a plumber before the weekend?\" to Zara.",
   "cast": [
-   "yusuf",
-   "zara"
+   "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3755,
@@ -117628,6 +117632,10 @@
    "total": 9,
    "note": "Sam tugging Leila from perfume counter, pointing at gate"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an airport terminal. Tony is smiling and is holding a phone, talking on a phone. Eva is listening. Tony is the one saying \"The last call for boarding is in five minutes; we should go\" to Eva.",
   "cast": [
    "base",
@@ -117635,11 +117643,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4596,
@@ -118247,17 +118251,17 @@
    "total": 8,
    "note": "backpack, blank multi-arrow signpost, railway, sunrise; ticket not visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Marta is talking. Eva is listening. Marta is the one saying \"I'll travel on a one-way ticket and figure it out\" to Eva. A table and a ticket clearly visible.",
   "cast": [
    "nika"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "square",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "square"
  },
  {
   "order": 4619,
@@ -118697,15 +118701,16 @@
   "en": "I wish they wouldn't rush the table the second we finish",
   "character": "sofia",
   "file": "c_i_wish_they_wouldnt_rush_the_table_the_second_we_finish.webp",
-  "prompt": "Card illustration for the phrase \"I wish they wouldn't rush the table the second we finish\". Setting: in a cozy family living room. Tony is smiling and is running. Adam is listening. Tony is the one saying \"I wish they wouldn't rush the table the second we finish\" to Adam. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I wish they wouldn't rush the table the second we finish\". What a learner must understand from the picture alone: in a restaurant a waiter whisks a plate away while a man still holds his fork in the air, and another waiter already lays fresh cutlery for the next guests waiting behind. The moment: At a busy restaurant table: Omid still holds his fork in mid-air with a surprised face as a waiter whisks his plate away with the last bite still on it; at the same moment a second waiter already wipes the table and lays fresh cutlery, and a couple stands right behind Omid's chair, waiting with their coats on; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: busy restaurant table, Omid holding his fork in mid-air, surprised, waiter whisking his plate away with the last bite on it, second waiter wiping the table and laying fresh cutlery, a couple waiting right behind his chair with coats on. The detail that makes it stick: the fork still in the air as the plate disappears and the next guests stand behind him. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Tony is smiling and is running. Adam is listening. Tony is the one saying \"I wish they wouldn't rush the table the second we finish\" to Adam.",
   "cast": [
-   "tony",
-   "adam"
+   "omid"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4637,
@@ -166902,17 +166907,17 @@
    "total": 9,
    "note": "dusty fingertip, crack in shared wall, grey dusty room"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Timo is listening. Zara is the one saying \"The neighbour's renovation is temporary; the dust is permanent.\" to Timo.",
   "cast": [
    "leila"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 6746,
