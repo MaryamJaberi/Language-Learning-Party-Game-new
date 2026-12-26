@@ -50068,5 +50068,111 @@
   "cast": [
    "nika"
   ]
+ },
+ "c_the_neighbours_renovation_is_temporary_the_dust_is_permanent": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a woman runs her finger across a shelf and lifts it up covered in thick white dust, while the whole living room is grey with dust and a fine crack runs down the shared wall",
+  "moment": "In a living room where every surface is covered in a thick layer of pale grey dust: Leila holds up one finger, its tip completely white, after running it across a bookshelf that now shows one clean line; she frowns at it; a fine crack and a small cloud of dust come from the shared wall with the neighbours; a sofa and a lamp are dusty too; each person drawn only once",
+  "show": [
+   "living room with every surface covered in pale grey dust",
+   "Leila holding up one finger with a white dusty tip, frowning",
+   "bookshelf with one clean line where her finger passed",
+   "fine crack in the shared wall with a small dust cloud",
+   "dusty sofa and lamp"
+  ],
+  "hook": "the one clean line on the dusty shelf and her white fingertip",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_theres_a_lot_to_be_said_for_working_from_home": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "a young man works at a sunny kitchen table in slippers with a cat on his lap and a big mug, looking relaxed and content",
+  "moment": "In a sunny home kitchen: Adam sits at the kitchen table in a hoodie and fluffy slippers, typing on a laptop with a relaxed smile; a cat sleeps curled on his lap; a big steaming mug and a bowl of fruit stand beside the laptop; through the window a green garden; each person drawn only once",
+  "show": [
+   "sunny home kitchen",
+   "Adam at the kitchen table in a hoodie and fluffy slippers, typing with a relaxed smile",
+   "cat asleep on his lap",
+   "big steaming mug and bowl of fruit",
+   "window with a green garden"
+  ],
+  "hook": "the sleeping cat on his lap and the slippers while he works",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_i_didnt_use_to_like_coffee_but_i_do_now": {
+  "kind": "contrast",
+  "cat": "CAT_FOOD",
+  "idea": "left: a younger teen girl pulls a disgusted face at a cup of coffee; right: the same girl now as a young woman happily sips a big cappuccino with eyes closed",
+  "moment": "Left panel: a younger teenage Nika, smaller and with her hair in a ponytail, sticks out her tongue in disgust and pushes a small cup of black coffee away across a kitchen table. Right panel: Nika as she is now, sitting at a café table, holding a big cappuccino with a heart in the foam close to her face, eyes closed, smiling with pleasure",
+  "show": [
+   "left: younger teenage Nika pushing away a small cup of black coffee, tongue out in disgust",
+   "right: Nika now at a café table, holding a big cappuccino with a foam heart, eyes closed, smiling"
+  ],
+  "hook": "the same person pushing coffee away then and loving it now",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_suffice_it_to_say_it_didnt_go_to_plan": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "on a rainy campsite a soaked family stands next to their collapsed tent, the father holding one bent pole with a sheepish smile",
+  "moment": "At a muddy campsite in pouring rain: a small family tent has collapsed into a flat heap in a puddle; Sam, soaked, holds up one bent tent pole with a sheepish smile; Leila stands beside him holding a dripping sleeping bag, and Timo in a raincoat holds an upside-down umbrella blown inside out; each person drawn only once",
+  "show": [
+   "muddy campsite in pouring rain",
+   "collapsed tent lying flat in a puddle",
+   "Sam soaked, holding up one bent tent pole, sheepish smile",
+   "Leila holding a dripping sleeping bag",
+   "Timo in a raincoat with an umbrella blown inside out"
+  ],
+  "hook": "the collapsed tent and the one bent pole held up",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ]
  }
 }
