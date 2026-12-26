@@ -49816,5 +49816,131 @@
   "cast": [
    "adam"
   ]
+ },
+ "c_did_you_mean_that_as_a_joke_or_as_a_test": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a birthday a young woman holds the cupcake her friend gave her, on which the candle is actually a red chili pepper, and looks at him with one eyebrow raised",
+  "moment": "Close-up of only TWO friends at a small birthday party: Nika holds a cupcake on her palm on which, instead of a candle, a bright red chili pepper sticks up; she looks at Ryan with one eyebrow raised and a half-smile, suspicious; Ryan grins and holds both hands up innocently; each person drawn only once",
+  "show": [
+   "small birthday party",
+   "Nika holding a cupcake with a bright red chili pepper stuck in it instead of a candle",
+   "Nika with one eyebrow raised and a suspicious half-smile",
+   "Ryan grinning, both hands up innocently"
+  ],
+  "hook": "the red chili pepper where the candle should be",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "ryan"
+  ],
+  "reply": "Just a joke, I promise!",
+  "reply_show": "Ryan grins with both hands up, the same pose as the moment",
+  "reply_tr": {
+   "nl": "Gewoon een grapje, echt waar!",
+   "de": "Nur ein Witz, versprochen!",
+   "fr": "Juste une blague, promis !",
+   "es": "¡Solo una broma, te lo prometo!",
+   "it": "Solo uno scherzo, giuro!",
+   "pt": "Só uma piada, prometo!",
+   "tr": "Sadece şakaydı, söz!",
+   "pl": "To tylko żart, obiecuję!",
+   "uk": "Просто жарт, чесно!",
+   "ar": "مجرد مزحة، أعدك!",
+   "fa": "فقط شوخی بود، قول می‌دم!",
+   "hi": "बस मज़ाक था, वादा!",
+   "zh": "只是开玩笑，我保证！",
+   "ja": "ただの冗談だよ、本当に！",
+   "ko": "그냥 장난이야, 진짜로!"
+  }
+ },
+ "c_id_rather_manage_it_with_physio_than_go_under_the_knife": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at a physiotherapy room a man with a sore knee does a careful leg exercise with a stretchy band, determined, while a model of a knee and a hospital leaflet with a picture of a scalpel lie pushed away on the side",
+  "moment": "In a bright physiotherapy room: Sam lies on a treatment bench pushing his leg slowly against a stretchy green exercise band with a determined face, while a friendly physiotherapist in a polo shirt holds the band and nods encouragingly; on a side table a plastic model of a knee stands next to a closed folder pushed to the edge; each person drawn only once",
+  "show": [
+   "bright physiotherapy room",
+   "Sam on a treatment bench pushing his leg against a stretchy green exercise band, determined",
+   "friendly physiotherapist in a polo shirt holding the band, nodding",
+   "plastic knee model on a side table"
+  ],
+  "hook": "the stretchy exercise band instead of an operation",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base"
+  ]
+ },
+ "c_permit_me_to_disagree_without_making_this_personal": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a book club a grandmother politely raises one finger to disagree with a man waving a book, while with her other hand she kindly offers him the plate of biscuits",
+  "moment": "In a cosy living room book club with a small circle of armchairs: a middle-aged man waves an open book and talks loudly; Rosa sits opposite him, raising one finger politely with a calm, warm smile, and with her other hand holds out a plate of biscuits towards him; two other members watch with interest; each person drawn only once",
+  "show": [
+   "cosy living room book club with armchairs in a circle",
+   "middle-aged man waving an open book, talking loudly",
+   "Rosa raising one finger politely with a warm calm smile",
+   "Rosa's other hand holding out a plate of biscuits to him",
+   "two other members watching"
+  ],
+  "hook": "the raised finger of disagreement together with the friendly plate of biscuits",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa"
+  ]
+ },
+ "c_had_the_message_landed_an_hour_earlier_wed_have_made_it": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "on a station platform a young woman holds up her phone with a just-arrived message while the train they needed pulls away at the far end and her friend drops his bag in frustration",
+  "moment": "On a Dutch station platform: Nika stands with her phone held up, its screen glowing with one plain new message bubble (no text), looking at it in disbelief; beside her Ryan drops his backpack to the ground in frustration; at the far end of the platform the back of a yellow-and-blue train is pulling away out of the station; each person drawn only once",
+  "show": [
+   "Dutch station platform",
+   "Nika holding up her phone with one plain new message bubble glowing, disbelief",
+   "Ryan dropping his backpack in frustration",
+   "back of a yellow-and-blue train pulling away at the far end"
+  ],
+  "hook": "the message arriving just as the train pulls away",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "ryan"
+  ]
  }
 }
