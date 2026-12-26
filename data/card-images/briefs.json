@@ -48999,5 +48999,148 @@
    "ja": "よかった、何か変わったら電話します。",
    "ko": "좋아요, 바뀌면 전화할게요."
   }
+ },
+ "c_ill_ring_you_back_when_i_have_signal_again": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "on a train that is just entering a dark tunnel a man lowers his phone from his ear and holds it up with a resigned face, the window behind him going black",
+  "moment": "Inside a Dutch train carriage: Omid sits by the window, lowering his phone from his ear and holding it up in front of him with a resigned shrug; through the window the train is entering a dark tunnel, half of the window already black; the phone screen shows only a plain empty glow; each person drawn only once",
+  "show": [
+   "Dutch train carriage",
+   "Omid by the window lowering his phone with a resigned shrug",
+   "window half black as the train enters a dark tunnel",
+   "phone screen with only a plain glow"
+  ],
+  "hook": "the window going black as the train enters the tunnel, phone held up uselessly",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_ill_work_through_lunch_if_i_have_to": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "colleagues leave the office with their lunch bags while one young man stays at his desk with a tall pile of folders and a sandwich in one hand, still typing with the other",
+  "moment": "In an open office: in the background two colleagues walk out of the door, waving, holding lunch bags; in front Adam stays at his desk beside a tall pile of folders, holding a half-eaten sandwich in one hand while typing on the keyboard with the other, determined face; each person drawn only once",
+  "show": [
+   "open office",
+   "two colleagues in the background leaving through the door with lunch bags, waving",
+   "Adam at his desk beside a tall pile of folders",
+   "half-eaten sandwich in one hand, typing with the other"
+  ],
+  "hook": "the sandwich in one hand while he keeps typing, as the others go out to lunch",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_the_deposit_was_withheld_for_no_good_reason": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in a spotless empty flat a young woman spreads her arms at the clean rooms while the landlord tucks the envelope of money back into his jacket",
+  "moment": "In an empty, spotless flat with shining floor and clean bare walls: Nika stands with her suitcase by the door and spreads her open hands towards the clean room in disbelief; facing her, a middle-aged landlord with a clipboard tucks a thick envelope of banknotes back into his inside jacket pocket and looks away; each person drawn only once",
+  "show": [
+   "empty spotless flat with shining floor and bare clean walls",
+   "Nika with her suitcase, spreading her open hands in disbelief",
+   "middle-aged landlord with a clipboard tucking a thick money envelope into his jacket pocket, looking away"
+  ],
+  "hook": "the money envelope disappearing into the landlord's jacket in a perfectly clean flat",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ],
+  "reply": "I'll take another look at the kitchen.",
+  "reply_show": "the landlord looks away towards the kitchen, the same pose as the moment",
+  "reply_tr": {
+   "nl": "Ik kijk nog even naar de keuken.",
+   "de": "Ich schaue mir die Küche noch mal an.",
+   "fr": "Je vais regarder encore la cuisine.",
+   "es": "Voy a mirar otra vez la cocina.",
+   "it": "Do un'altra occhiata alla cucina.",
+   "pt": "Vou ver a cozinha outra vez.",
+   "tr": "Mutfağa bir daha bakacağım.",
+   "pl": "Jeszcze raz obejrzę kuchnię.",
+   "uk": "Я ще раз подивлюся на кухню.",
+   "ar": "سألقي نظرة أخرى على المطبخ.",
+   "fa": "یه بار دیگه آشپزخونه رو نگاه می‌کنم.",
+   "hi": "मैं रसोई को एक बार और देखूँगा।",
+   "zh": "我再去看看厨房。",
+   "ja": "もう一度キッチンを見てきます。",
+   "ko": "부엌을 한 번 더 볼게요."
+  }
+ },
+ "c_theres_no_point_arguing_until_we_have_the_receipt": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at home a couple stand over a broken toaster in its box; the husband is about to argue but the wife has already pulled out a stuffed kitchen drawer full of loose papers and is digging through it",
+  "moment": "In a home kitchen: on the counter sits a broken toaster with a thin wisp of smoke, half back in its cardboard box; Sam raises a finger as if starting to argue; Leila stops him with one flat raised hand while her other hand digs into an overstuffed open kitchen drawer bursting with blank paper slips; each person drawn only once",
+  "show": [
+   "home kitchen",
+   "broken toaster with a wisp of smoke half back in its cardboard box",
+   "Sam raising a finger to start arguing",
+   "Leila stopping him with a raised flat hand",
+   "overstuffed open kitchen drawer bursting with blank paper slips"
+  ],
+  "hook": "the overstuffed drawer of paper slips Leila is digging through while she stops the argument",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ],
+  "reply": "Fine, you look in the drawer, I'll check my email.",
+  "reply_show": "Sam lowers his finger, the same pose as the moment",
+  "reply_tr": {
+   "nl": "Goed, jij kijkt in de la, ik check mijn mail.",
+   "de": "Gut, du schaust in die Schublade, ich prüfe meine Mails.",
+   "fr": "D'accord, tu regardes dans le tiroir, je vérifie mes mails.",
+   "es": "Vale, tú mira en el cajón, yo reviso el correo.",
+   "it": "Va bene, tu guarda nel cassetto, io controllo la posta.",
+   "pt": "Está bem, tu vês na gaveta, eu vejo o email.",
+   "tr": "Tamam, sen çekmeceye bak, ben e-postama bakayım.",
+   "pl": "Dobrze, ty szukaj w szufladzie, ja sprawdzę maila.",
+   "uk": "Добре, ти шукай у шухляді, а я перевірю пошту.",
+   "ar": "حسنًا، ابحثي في الدرج وسأتحقق من بريدي.",
+   "fa": "باشه، تو کشو رو بگرد، من ایمیلم رو نگاه می‌کنم.",
+   "hi": "ठीक है, तुम दराज़ देखो, मैं ईमेल देखता हूँ।",
+   "zh": "好吧，你找抽屉，我查邮件。",
+   "ja": "わかった、君は引き出しを見て、僕はメールを確認する。",
+   "ko": "좋아, 당신은 서랍 찾아봐, 나는 메일 확인할게."
+  }
  }
 }
