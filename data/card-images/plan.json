@@ -77050,6 +77050,10 @@
    "total": 8,
    "note": "Nika pulling on coat, dark window, Zara with tea at the door"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling and is running. Rosa is listening. Adam is the one saying \"I should get going before it gets late\" to Rosa.",
   "cast": [
    "nika",
@@ -77057,11 +77061,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2962,
@@ -80870,14 +80870,16 @@
   "en": "It's cheaper if we book in advance",
   "character": "tony",
   "file": "c_its_cheaper_if_we_book_in_advance.webp",
-  "prompt": "Card illustration for the phrase \"It's cheaper if we book in advance\". Setting: in a small grocery shop. Marta is holding a book. A cashier is listening. Marta is the one saying \"It's cheaper if we book in advance\" to a cashier. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"It's cheaper if we book in advance\". What a learner must understand from the picture alone: two travellers compare: the one who booked early hands over a few coins for a train ticket, while at the same counter a last-minute traveller pours out a big pile. The moment: At a station ticket counter in one single scene: Adam, relaxed, slides a small neat stack of three coins to the clerk and gets a ticket; right beside him a flustered man in a rush with a suitcase empties a big bag of coins onto the same counter for the same ticket; Adam glances at him with a knowing smile; each person drawn only once; one single scene, not two panels. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: station ticket counter, Adam relaxed, sliding a small stack of three coins, flustered man with suitcase pouring a big bag of coins onto the counter, clerk handing out tickets, Adam's knowing smile. The detail that makes it stick: three coins versus a whole bag for the same ticket. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Marta is holding a book. A cashier is listening. Marta is the one saying \"It's cheaper if we book in advance\" to a cashier.",
   "cast": [
-   "marta"
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3098,
@@ -81516,6 +81518,10 @@
    "total": 9,
    "note": "towering coin stack by window of a tiny room, grandparents shocked at door"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sofia is talking. Omid is listening. Sofia is the one saying \"People aren't used to paying so much for rent here\" to Omid.",
   "cast": [
    "yusuf",
@@ -81523,11 +81529,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3118,
@@ -94736,6 +94738,10 @@
    "total": 9,
    "note": "two equal coin piles either side of the bill tray, empty plates"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Eva is talking. A waiter is listening. Eva is the one saying \"We split the bill down the middle to keep it simple\" to a waiter. A table and a receipt clearly visible.",
   "cast": [
    "adam",
@@ -94743,11 +94749,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3655,
@@ -98456,6 +98458,10 @@
    "total": 9,
    "note": "both dropping coins into one jar, high-five, two keys and mugs"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Zara is listening. Tony is the one saying \"We're sharing the flat so the rent is just about bearable\" to Zara.",
   "cast": [
    "nika",
@@ -98463,11 +98469,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3797,
@@ -103940,17 +103942,17 @@
    "total": 9,
    "note": "thick chain lock held up, thin cable lock and small coin pile aside"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Nora is smiling and is holding some money.",
   "cast": [
    "yusuf"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4030,
@@ -105331,15 +105333,16 @@
   "en": "That quote is daylight robbery",
   "character": "luca",
   "file": "c_that_quote_is_daylight_robbery.webp",
-  "prompt": "Card illustration for the phrase \"That quote is daylight robbery\". Setting: at a bank counter. Rosa is smiling. Luca is listening. Rosa is the one saying \"That quote is daylight robbery\" to Luca. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"That quote is daylight robbery\". What a learner must understand from the picture alone: a repairman hands over a quote for fixing one tiny dripping tap, and the homeowner's jaw drops as he points at a huge mountain of coins drawn on the paper. The moment: In a home kitchen: a repairman in overalls holds out a sheet of paper on which only a big drawing of a towering pile of coins is shown, no writing; next to them a small kitchen tap drips a single drop; Zara stares at the paper with his jaw dropped and eyebrows shot up, one hand on his head; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: home kitchen, repairman in overalls holding out a paper with a drawing of a towering coin pile, no writing, small kitchen tap dripping a single drop, Zara with jaw dropped, eyebrows up, hand on head. The detail that makes it stick: a towering pile of coins for one tiny drip. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a bank counter. Rosa is smiling. Luca is listening. Rosa is the one saying \"That quote is daylight robbery\" to Luca.",
   "cast": [
-   "rosa",
-   "luca"
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4088,
@@ -110179,15 +110182,17 @@
   "en": "I'll pick the kids up if you can stay late at work.",
   "character": "rosa",
   "file": "c_ill_pick_the_kids_up_if_you_can_stay_late_at_work.webp",
-  "prompt": "Card illustration for the phrase \"I'll pick the kids up if you can stay late at work.\". Setting: in a cozy family living room. Omid is running. Timo is listening. Omid is the one saying \"I'll pick the kids up if you can stay late at work.\" to Timo. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Timo is an 8-year-old mixed Iranian-Moroccan boy with messy hair and a green dinosaur t-shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll pick the kids up if you can stay late at work.\". What a learner must understand from the picture alone: a father already holding his car keys and the children's backpacks talks to his wife on a video call, while she sits at her office desk piled with files. The moment: At the front door of the family home: Sam holds up a set of car keys and two small children's backpacks, smiling reassuringly at his phone held up in a video call; on the phone screen Leila is visible at an office desk piled with files, looking relieved; no writing on the screen; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: front door of the family home, Sam holding up car keys and two small children's backpacks, Sam smiling reassuringly at his phone in a video call, Leila visible on the phone screen at an office desk piled with files, relieved. The detail that makes it stick: the car keys and two little backpacks already in his hand. Two people talk: the first person says \"I'll pick the kids up if you can stay late at work.\" and the second person answers \"You're a lifesaver, thank you!\". Show the answer through action and objects, never as words: Leila on the phone screen puts her hand on her heart with a grateful smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Omid is running. Timo is listening. Omid is the one saying \"I'll pick the kids up if you can stay late at work.\" to Timo.",
   "cast": [
-   "omid",
-   "timo"
+   "base",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4290,
@@ -116248,17 +116253,17 @@
    "total": 8,
    "note": "slumped on bench with toast and suitcase by empty track; coat detail not visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Nika is talking. Sofia is listening. Nika is the one saying \"Had I known about the delay, I would have left later\" to Sofia.",
   "cast": [
    "leila"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4537,
@@ -116819,17 +116824,17 @@
    "total": 9,
    "note": "Leila typing, worried; tram stopped ahead through windscreen"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is running. Sofia is listening. Omid is the one saying \"I'll be ten minutes late; the tram is stuck ahead\" to Sofia.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4558,
@@ -117461,15 +117466,16 @@
   "en": "Is it pay-and-display or can I use the app?",
   "character": "sofia",
   "file": "c_is_it_payanddisplay_or_can_i_use_the_app.webp",
-  "prompt": "Card illustration for the phrase \"Is it pay-and-display or can I use the app?\". Setting: on a train station platform. Sofia is holding some money. Tony looks thoughtful and unsure. Sofia is the one saying \"Is it pay-and-display or can I use the app?\" to Tony. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Is it pay-and-display or can I use the app?\". What a learner must understand from the picture alone: a woman just parked on a city street stands between a plain parking ticket machine and her phone, looking from one to the other, unsure which to use. The moment: On a city street beside a parked small car (steering wheel on the left): Rosa stands holding coins in one open hand and her phone in the other, looking back and forth between a plain grey parking ticket machine on the pavement and her phone, puzzled; the machine has no writing, just a coin slot and a button; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: city street with a parked small car, steering wheel on the left, plain grey parking ticket machine with a coin slot and button, no writing, Rosa holding coins in one open hand and her phone in the other, Rosa looking back and forth, puzzled. The detail that makes it stick: coins in one hand, phone in the other, beside the machine. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Sofia is holding some money. Tony looks thoughtful and unsure. Sofia is the one saying \"Is it pay-and-display or can I use the app?\" to Tony.",
   "cast": [
-   "sofia",
-   "tony"
+   "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4582,
@@ -157601,6 +157607,10 @@
    "total": 9,
    "note": "Sam drops phone in basket while joining board game with Timo and Mia"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room, at night. Omid is talking. Timo is listening. Omid is the one saying \"I'll put the children first this weekend; the family chat can wait until Sunday night.\" to Timo.",
   "cast": [
    "base",
@@ -157608,11 +157618,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 6332,

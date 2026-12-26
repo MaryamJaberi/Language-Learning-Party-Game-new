@@ -50705,5 +50705,130 @@
   "cast": [
    "yusuf"
   ]
+ },
+ "c_ill_pick_the_kids_up_if_you_can_stay_late_at_work": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a father already holding his car keys and the children's backpacks talks to his wife on a video call, while she sits at her office desk piled with files",
+  "moment": "At the front door of the family home: Sam holds up a set of car keys and two small children's backpacks, smiling reassuringly at his phone held up in a video call; on the phone screen Leila is visible at an office desk piled with files, looking relieved; no writing on the screen; each person drawn only once",
+  "show": [
+   "front door of the family home",
+   "Sam holding up car keys and two small children's backpacks",
+   "Sam smiling reassuringly at his phone in a video call",
+   "Leila visible on the phone screen at an office desk piled with files, relieved"
+  ],
+  "hook": "the car keys and two little backpacks already in his hand",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ],
+  "reply": "You're a lifesaver, thank you!",
+  "reply_show": "Leila on the phone screen puts her hand on her heart with a grateful smile",
+  "reply_tr": {
+   "nl": "Je bent mijn redding, dank je!",
+   "de": "Du rettest mir den Tag, danke!",
+   "fr": "Tu me sauves la vie, merci !",
+   "es": "¡Me salvas la vida, gracias!",
+   "it": "Mi salvi la vita, grazie!",
+   "pt": "Você salvou meu dia, obrigada!",
+   "tr": "Hayatımı kurtardın, teşekkürler!",
+   "pl": "Ratujesz mi życie, dzięki!",
+   "uk": "Ти мене рятуєш, дякую!",
+   "ar": "أنقذتني، شكرًا لك!",
+   "fa": "نجاتم دادی، مرسی!",
+   "hi": "तुमने बचा लिया, शुक्रिया!",
+   "zh": "你真是救了我，谢谢！",
+   "ja": "本当に助かる、ありがとう！",
+   "ko": "덕분에 살았어, 고마워!"
+  }
+ },
+ "c_that_quote_is_daylight_robbery": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a repairman hands over a quote for fixing one tiny dripping tap, and the homeowner's jaw drops as he points at a huge mountain of coins drawn on the paper",
+  "moment": "In a home kitchen: a repairman in overalls holds out a sheet of paper on which only a big drawing of a towering pile of coins is shown, no writing; next to them a small kitchen tap drips a single drop; Zara stares at the paper with his jaw dropped and eyebrows shot up, one hand on his head; each person drawn only once",
+  "show": [
+   "home kitchen",
+   "repairman in overalls holding out a paper with a drawing of a towering coin pile, no writing",
+   "small kitchen tap dripping a single drop",
+   "Zara with jaw dropped, eyebrows up, hand on head"
+  ],
+  "hook": "a towering pile of coins for one tiny drip",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_its_cheaper_if_we_book_in_advance": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "two travellers compare: the one who booked early hands over a few coins for a train ticket, while at the same counter a last-minute traveller pours out a big pile",
+  "moment": "At a station ticket counter in one single scene: Adam, relaxed, slides a small neat stack of three coins to the clerk and gets a ticket; right beside him a flustered man in a rush with a suitcase empties a big bag of coins onto the same counter for the same ticket; Adam glances at him with a knowing smile; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "station ticket counter",
+   "Adam relaxed, sliding a small stack of three coins",
+   "flustered man with suitcase pouring a big bag of coins onto the counter",
+   "clerk handing out tickets",
+   "Adam's knowing smile"
+  ],
+  "hook": "three coins versus a whole bag for the same ticket",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_is_it_payanddisplay_or_can_i_use_the_app": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a woman just parked on a city street stands between a plain parking ticket machine and her phone, looking from one to the other, unsure which to use",
+  "moment": "On a city street beside a parked small car (steering wheel on the left): Rosa stands holding coins in one open hand and her phone in the other, looking back and forth between a plain grey parking ticket machine on the pavement and her phone, puzzled; the machine has no writing, just a coin slot and a button; each person drawn only once",
+  "show": [
+   "city street with a parked small car, steering wheel on the left",
+   "plain grey parking ticket machine with a coin slot and button, no writing",
+   "Rosa holding coins in one open hand and her phone in the other",
+   "Rosa looking back and forth, puzzled"
+  ],
+  "hook": "coins in one hand, phone in the other, beside the machine",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa"
+  ]
  }
 }
