@@ -49548,5 +49548,148 @@
    "base",
    "ryan"
   ]
+ },
+ "c_could_you_pick_up_milk_if_you_pass_a_shop": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at the open fridge a woman holds an empty milk carton upside down and calls to her husband who is putting on his coat at the front door",
+  "moment": "Close-up of only TWO people in a home hallway beside the kitchen: Leila stands at the open fridge holding an empty white milk carton upside down, not a drop coming out, and looks hopefully over her shoulder; Sam at the front door already has one arm in his coat and his keys in his hand; each person drawn only once",
+  "show": [
+   "open fridge",
+   "Leila holding an empty white milk carton upside down, looking hopefully over her shoulder",
+   "Sam at the front door with one arm in his coat and keys in hand"
+  ],
+  "hook": "the empty milk carton held upside down as he is about to go out",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ],
+  "reply": "Sure, I'll get two.",
+  "reply_show": "Sam gives a thumbs-up with the hand holding the keys",
+  "reply_tr": {
+   "nl": "Tuurlijk, ik neem er twee mee.",
+   "de": "Klar, ich bringe zwei mit.",
+   "fr": "Bien sûr, j'en prends deux.",
+   "es": "Claro, traigo dos.",
+   "it": "Certo, ne prendo due.",
+   "pt": "Claro, trago dois.",
+   "tr": "Tabii, iki tane alırım.",
+   "pl": "Jasne, wezmę dwa.",
+   "uk": "Звісно, візьму два.",
+   "ar": "بالتأكيد، سأحضر اثنين.",
+   "fa": "حتماً، دوتا می‌گیرم.",
+   "hi": "ज़रूर, मैं दो ले आऊँगा।",
+   "zh": "好，我买两盒。",
+   "ja": "いいよ、二本買ってくる。",
+   "ko": "그럼, 두 개 사 올게."
+  }
+ },
+ "c_i_stopped_refreshing_the_news_for_my_own_sake": {
+  "kind": "scene",
+  "cat": "CAT_NATURE",
+  "idea": "a young woman on a sunny park bench has turned her phone face-down on the bench beside her and sits back with her eyes closed, face to the sun, a ducks' pond in front of her",
+  "moment": "In a sunny Dutch park: Nika sits back on a wooden bench, eyes closed and a calm small smile, face turned up to the sun; her phone lies face-down on the bench beside her, pushed away to the far end; in front of her ducks swim on a small pond; each person drawn only once",
+  "show": [
+   "sunny Dutch park",
+   "Nika sitting back on a bench, eyes closed, calm small smile, face to the sun",
+   "phone lying face-down at the far end of the bench",
+   "ducks on a small pond in front of her"
+  ],
+  "hook": "the phone face-down and pushed away to the far end of the bench",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_theyre_plating_for_photos_and_forgetting_flavour": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "in a fancy restaurant diners lean over a tiny artful plate taking photos, while the woman at the same table has tasted it and reaches for the salt with a disappointed face",
+  "moment": "At a table in a fancy restaurant: a huge white plate holds a tiny artful tower of food with dots of sauce and a flower on top; two diners stand over it holding up their phones to photograph it; Zara, a grown-up woman, sits at the same table having just taken a bite, chewing with a disappointed face and reaching for the salt shaker; each person drawn only once",
+  "show": [
+   "fancy restaurant table",
+   "huge white plate with a tiny artful tower of food, sauce dots and a flower",
+   "two diners holding up phones to photograph it",
+   "Zara chewing with a disappointed face, reaching for the salt shaker"
+  ],
+  "hook": "the phones photographing the pretty plate while she reaches for the salt",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_leave_it_with_me_ill_sort_the_bookings": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a family table everyone talks over a messy pile of travel brochures and maps; grandma calmly gathers the whole pile into her arms with a confident smile",
+  "moment": "At a family dining table covered in a messy pile of colourful travel brochures, folded maps and a laptop: Sam and Leila both point at different brochures, arguing; Rosa, the grandmother, calmly sweeps the whole pile together into her arms and pats it with a confident smile; each person drawn only once",
+  "show": [
+   "family dining table covered in travel brochures and folded maps",
+   "Sam and Leila pointing at different brochures, arguing",
+   "Rosa calmly sweeping the whole pile into her arms, patting it, confident smile"
+  ],
+  "hook": "grandma gathering the whole messy pile of brochures into her arms",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila",
+   "rosa"
+  ],
+  "reply": "Thank you, you're a star.",
+  "reply_show": "Leila stops pointing and smiles at Rosa with relief",
+  "reply_tr": {
+   "nl": "Dank je, je bent een schat.",
+   "de": "Danke, du bist ein Schatz.",
+   "fr": "Merci, tu es un ange.",
+   "es": "Gracias, eres un sol.",
+   "it": "Grazie, sei un tesoro.",
+   "pt": "Obrigada, és uma estrela.",
+   "tr": "Teşekkürler, sen bir harikasın.",
+   "pl": "Dziękuję, jesteś skarbem.",
+   "uk": "Дякую, ти золото.",
+   "ar": "شكرًا، أنتِ رائعة.",
+   "fa": "مرسی، تو فوق‌العاده‌ای.",
+   "hi": "शुक्रिया, आप कमाल हैं।",
+   "zh": "谢谢，你真是太好了。",
+   "ja": "ありがとう、本当に助かる。",
+   "ko": "고마워요, 최고예요."
+  }
  }
 }
