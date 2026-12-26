@@ -49419,5 +49419,133 @@
   "cast": [
    "omid"
   ]
+ },
+ "c_shall_we_grab_a_coffee_after_and_not_talk_about_work": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "two tired colleagues walk out of a meeting room with laptops under their arms; one closes her laptop firmly and points at a cosy café across the street",
+  "moment": "Close-up of only TWO people leaving an office building's glass door: Leila snaps her laptop shut and tucks it under her arm, smiling, and points with her other hand across the street at a cosy café with steaming cups in the window; Adam beside her, tired, holds a thick folder and starts to smile with relief; each person drawn only once",
+  "show": [
+   "office building glass door",
+   "Leila snapping her laptop shut and pointing across the street, smiling",
+   "cosy café across the street with steaming cups in the window",
+   "Adam tired with a thick folder, starting to smile with relief"
+  ],
+  "hook": "the laptop snapped shut while she points to the café",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Yes please, my head is full.",
+  "reply_show": "Adam starts to smile with relief, the same pose as the moment",
+  "reply_tr": {
+   "nl": "Ja graag, mijn hoofd zit vol.",
+   "de": "Ja bitte, mein Kopf ist voll.",
+   "fr": "Oui, avec plaisir, j'ai la tête pleine.",
+   "es": "Sí, por favor, tengo la cabeza llena.",
+   "it": "Sì, ti prego, ho la testa piena.",
+   "pt": "Sim, por favor, tenho a cabeça cheia.",
+   "tr": "Evet lütfen, kafam dolu.",
+   "pl": "Tak, proszę, mam pełną głowę.",
+   "uk": "Так, будь ласка, у мене голова повна.",
+   "ar": "نعم من فضلك، رأسي ممتلئ.",
+   "fa": "آره لطفاً، سرم پره.",
+   "hi": "हाँ, ज़रूर, मेरा दिमाग़ भरा हुआ है।",
+   "zh": "好啊，我脑子满了。",
+   "ja": "ぜひ、頭がいっぱいだよ。",
+   "ko": "좋아요, 머리가 꽉 찼어요."
+  }
+ },
+ "c_my_card_was_declined_even_though_theres_enough_in_the_accoun": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a supermarket checkout a woman stares in disbelief at the card reader glowing red while holding up her phone with a full green bar, a queue waiting behind her",
+  "moment": "At a Dutch supermarket checkout: Leila holds her bank card against a card reader whose light glows red, and with her other hand holds up her phone towards the cashier showing only a big full green bar (no text or numbers); her face is puzzled and embarrassed; a full shopping basket on the belt; two people with baskets wait behind her; each person drawn only once",
+  "show": [
+   "supermarket checkout",
+   "Leila holding her bank card to a card reader glowing red",
+   "her phone held up showing only a big full green bar",
+   "full shopping basket on the belt",
+   "two people waiting behind her"
+  ],
+  "hook": "the red card reader next to the full green bar on her phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_the_water_pressure_is_low_again_ill_report_it_after_work": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the morning a man dressed for work holds a kettle under a kitchen tap that only trickles, frowning, his work bag already on his shoulder",
+  "moment": "Morning in a home kitchen: Omid, dressed for work with his bag on his shoulder and his jacket on, holds a kettle under the fully opened kitchen tap from which only a thin trickle of water drips; he frowns at it, his other hand already on the front-door key in his pocket; each person drawn only once",
+  "show": [
+   "home kitchen in the morning",
+   "Omid dressed for work with jacket and bag on his shoulder",
+   "kettle held under a fully opened tap",
+   "only a thin trickle of water from the tap",
+   "frowning face"
+  ],
+  "hook": "the fully opened tap giving only a trickle into the kettle while he is already dressed to leave",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_the_referee_was_consistent_if_nothing_else": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at an amateur football match a referee holds up a yellow card to a blue-team player while a red-team player already holding his own booking walks past, and a father on the sideline gives a wry shrug",
+  "moment": "At an amateur football pitch: the referee in black holds up a plain yellow card to a sulking player in a blue shirt; right beside them a player in a red shirt, who just got a yellow card too, walks past with his hands on his hips; on the sideline Sam gives a wry half-smile and a shrug to Ryan, who stands next to him; each person drawn only once",
+  "show": [
+   "amateur football pitch",
+   "referee in black holding up a plain yellow card to a blue-shirted player",
+   "red-shirted player walking past, hands on hips, just booked too",
+   "Sam on the sideline with a wry half-smile and shrug",
+   "Ryan next to him"
+  ],
+  "hook": "both teams getting the same yellow card while the father shrugs",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "ryan"
+  ]
  }
 }
