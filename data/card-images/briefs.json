@@ -50956,5 +50956,131 @@
   "cast": [
    "adam"
   ]
+ },
+ "c_the_coffee_here_is_all_show_and_no_body": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "in a trendy café a man gets a tall glass with a huge fancy foam swirl and decoration, but after one sip finds it watery and pulls a disappointed face",
+  "moment": "At a trendy café table: Omid holds a tall glass of coffee topped with a towering fancy foam swirl, a cinnamon stick and a little flower decoration; he has just taken a sip and pulls a disappointed face, lips pressed, eyebrows down, looking at the very pale watery coffee under the foam; each person drawn only once",
+  "show": [
+   "trendy café table",
+   "tall glass with a towering fancy foam swirl, cinnamon stick and flower decoration",
+   "very pale watery coffee under the foam",
+   "Omid with a disappointed face after one sip"
+  ],
+  "hook": "the towering fancy foam on top of pale watery coffee",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_ill_pay_cash_if_it_knocks_anything_off_the_total": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a street-market stall a woman holds out a handful of coins with a hopeful smile, and the stallholder, grinning, slides one coin back to her",
+  "moment": "At an outdoor street-market stall with crates of fruit: Rosa holds out an open hand full of coins towards the stallholder with a hopeful questioning smile; the stallholder, grinning, pushes one coin back towards her with a finger; a full bag of fruit sits between them on the crate; each person drawn only once",
+  "show": [
+   "outdoor street-market stall with crates of fruit",
+   "Rosa holding out an open hand full of coins with a hopeful smile",
+   "grinning stallholder pushing one coin back towards her",
+   "full bag of fruit between them"
+  ],
+  "hook": "one coin pushed back from the handful",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa"
+  ]
+ },
+ "c_ill_go_with_your_plan_mine_was_only_a_starting_point": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two friends planning a day trip at a table: one folds away his own small rough sketch map and taps the other's big colourful detailed map with approval",
+  "moment": "Close-up of only TWO people at a kitchen table planning a day trip: Ryan folds away a small rough pencil sketch on a scrap of paper, while tapping with his other hand on a big colourful detailed hand-drawn map that Nika has spread out, with little drawn trees, a lake and a picnic spot, no writing; Nika looks hopeful; each person drawn only once",
+  "show": [
+   "kitchen table",
+   "Ryan folding away a small rough pencil sketch",
+   "big colourful detailed hand-drawn map with trees, a lake and a picnic spot, no writing",
+   "Ryan tapping Nika's map with approval",
+   "Nika looking hopeful"
+  ],
+  "hook": "his little scrap folded away while he taps her big map",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "ryan",
+   "nika"
+  ],
+  "reply": "Great, I'll pack the snacks!",
+  "reply_show": "Nika beams and holds up a picnic basket",
+  "reply_tr": {
+   "nl": "Top, dan pak ik de snacks in!",
+   "de": "Super, ich packe die Snacks ein!",
+   "fr": "Génial, je prépare les snacks !",
+   "es": "¡Genial, yo preparo los snacks!",
+   "it": "Ottimo, preparo io gli snack!",
+   "pt": "Ótimo, eu levo os lanches!",
+   "tr": "Harika, atıştırmalıkları ben hazırlarım!",
+   "pl": "Super, ja spakuję przekąski!",
+   "uk": "Чудово, я спакую перекуси!",
+   "ar": "رائع، سأحضّر الوجبات الخفيفة!",
+   "fa": "عالیه، خوراکی‌ها با من!",
+   "hi": "बढ़िया, स्नैक्स मैं पैक कर लूँगी!",
+   "zh": "太好了，零食我来准备！",
+   "ja": "いいね、おやつは私が用意するね！",
+   "ko": "좋아, 간식은 내가 챙길게!"
+  }
+ },
+ "c_had_they_warned_us_about_the_wait_wed_have_gone_elsewhere": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a hungry couple sit at a bare restaurant table with empty plates and only one breadstick left, while through the window they see the café next door already serving happy diners",
+  "moment": "At a restaurant table with only empty plates and cutlery: Sam slumps chin-on-hand, and Leila nibbles the last breadstick with an annoyed sigh; through the big window right beside them the café next door is visible, where other diners are already happily eating full plates of food; each person drawn only once",
+  "show": [
+   "restaurant table with empty plates and cutlery",
+   "Sam slumped chin-on-hand",
+   "Leila nibbling the last breadstick with an annoyed sigh",
+   "big window beside them showing the café next door with diners happily eating full plates"
+  ],
+  "hook": "their empty plates next to the window full of happy diners next door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ]
  }
 }
