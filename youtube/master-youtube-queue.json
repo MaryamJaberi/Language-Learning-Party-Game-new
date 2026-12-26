@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "channel": {
+    "title": "دور: هلندی | آموزش هلندی با بازی",
+    "handle": "@dour_nl",
+    "id": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+    "zapierConnectionId": "0294d78b-6c12-828e-8a09-5cae916560fa"
+  },
+  "playlists": {
+    "survival": {
+      "id": "PLRh8YNON0ZW8",
+      "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)"
+    },
+    "training_wheels": {
+      "id": "PLCeN8mTGXsKo",
+      "title": "رازهای de و het و چرخ‌های کمکی"
+    },
+    "persian_traps": {
+      "id": "PLFZuisbZxIsA",
+      "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی"
+    },
+    "real_dutch": {
+      "id": "PLHr92fmIZDGI",
+      "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)"
+    }
+  },
+  "strategy": {
+    "week1Cadence": "2 Shorts/day (09:00 & 19:30 Europe/Amsterdam / 11:30 & 22:00 Tehran)",
+    "week2Cadence": "A/B test posting hours & 30s vs 40s retention",
+    "dailyReport": "Daily analytics + comment harvest to daily-youtube-reports.json & LEARNINGS.md",
+    "weeklyCritique": "Sunday evening self-critique + meta-critique in experiment-ledger.json"
+  },
+  "items": [
+    {
+      "id": "ep01-de-het-shortcut",
+      "slug": "ep01-de-het-shortcut",
+      "playlistKey": "training_wheels",
+      "style": "paper-collage",
+      "audio": "felt-piano",
+      "durationSec": 36,
+      "cefr": "A1",
+      "conceptScore": "12/12",
+      "status": "draft",
+      "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+      "description": "دو تا میان‌بُر طلایی برای de و het در زبان هلندی که یک‌بار ببینی دیگر فراموش نمی‌کنی:\n\n◆ de (آبی): همهٔ جمع‌ها همیشه de هستند (de huizen)\n■ het (قرمز): همهٔ کوچک‌شده‌ها با پسوند -je همیشه het هستند (het kopje)\n\n👇 چالش تو در کامنت: برای fiets (دوچرخه) می‌گی de یا het؟\n\n🎮 همین الگو را رایگان با «چرخ‌های کمکی» توی بازی «دور: زبان» تمرین کن:\n🌐 نسخهٔ وب رایگان (آفلاین‌پذیر): https://maryamjaberi.github.io/Language-Learning-Party-Game/\n📱 نسخهٔ اندروید: https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/releases/latest\n🍎 نسخهٔ اپل (iOS): به‌زودی!\n\n#آموزش_زبان_هلندی #زبان_هلندی #هلندی #دور_زبان #de_و_het #Shorts",
+      "tags": [
+        "آموزش زبان هلندی",
+        "زبان هلندی",
+        "de و het",
+        "هلندی به فارسی",
+        "دور زبان",
+        "یادگیری هلندی",
+        "Shorts"
+      ],
+      "categoryId": "27",
+      "language": "fa"
+    }
+  ]
+}
