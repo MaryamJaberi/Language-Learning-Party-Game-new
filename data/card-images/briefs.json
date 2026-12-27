@@ -52723,5 +52723,132 @@
   "cast": [
    "rosa"
   ]
+ },
+ "c_ill_put_my_phone_in_another_room_while_i_finish_this": {
+  "kind": "action",
+  "cat": "CAT_HOME",
+  "idea": "a student walks out of her study room carrying her buzzing phone at arm's length to put it on a shelf in the hallway, her half-finished essay waiting on the desk",
+  "moment": "At home: Nika steps through the doorway from her small study room into the hallway, holding her lit-up, buzzing phone out at arm's length like something hot and placing it on a hallway shelf; behind her in the room the desk holds an open laptop and a half-finished stack of notes with a pen; her face is determined; movement lines on the phone; each person drawn only once",
+  "show": [
+   "doorway between a small study room and the hallway",
+   "Nika placing her lit-up phone on a hallway shelf at arm's length",
+   "movement lines on the buzzing phone",
+   "desk behind her with open laptop and half-finished notes",
+   "her determined face"
+  ],
+  "hook": "holding the buzzing phone at arm's length out of the room",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_theyre_putting_the_rent_up_again_in_april": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a man opens a letter from the landlord at the front door and sees a picture of a house with an upward arrow and a taller pile of coins, and shows his wife with a groan",
+  "moment": "At the front door of a flat: Sam holds an opened letter showing only a picture of a small house with a big upward red arrow and a taller pile of coins next to a smaller one, no writing; spring tulips bloom in a pot by the door; Sam turns to Leila with a groaning face; Leila, holding a mug, leans in to look; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "front door of a flat",
+   "opened letter showing a house, a big upward red arrow, and a taller coin pile beside a smaller one, no writing",
+   "spring tulips in a pot by the door",
+   "Sam groaning",
+   "Leila leaning in with a mug"
+  ],
+  "hook": "the upward red arrow over the house on the letter",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ],
+  "reply": "Again? We should start looking at other places.",
+  "reply_show": "Leila sighs and opens a housing app on her phone with small house pictures",
+  "reply_tr": {
+   "nl": "Alweer? We moeten naar iets anders gaan kijken.",
+   "de": "Schon wieder? Wir sollten uns nach etwas anderem umsehen.",
+   "fr": "Encore ? On devrait chercher ailleurs.",
+   "es": "¿Otra vez? Deberíamos empezar a buscar otro sitio.",
+   "it": "Di nuovo? Dovremmo cercare altrove.",
+   "pt": "De novo? Devíamos começar a procurar outro lugar.",
+   "tr": "Yine mi? Başka yerlere bakmaya başlamalıyız.",
+   "pl": "Znowu? Trzeba zacząć szukać czegoś innego.",
+   "uk": "Знову? Треба шукати інше житло.",
+   "ar": "مرة أخرى؟ يجب أن نبحث عن مكان آخر.",
+   "fa": "باز هم؟ باید دنبال جای دیگری بگردیم.",
+   "hi": "फिर से? हमें दूसरी जगह देखनी चाहिए।",
+   "zh": "又涨？我们该开始找别的地方了。",
+   "ja": "また？他の部屋を探し始めようか。",
+   "ko": "또? 다른 집 알아봐야겠다."
+  }
+ },
+ "c_the_pharmacy_said_the_prescription_isnt_ready_until_friday": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a pharmacy counter the pharmacist shows an older man an empty basket with his name card and points at a small wall calendar picture several days ahead, while he holds his empty pill box",
+  "moment": "At a Dutch pharmacy counter: Yusuf holds out his empty pill organiser box; the pharmacist behind the counter shakes her head kindly and holds up an empty white paper bag, then points at a tear-off wall calendar with picture pages showing a sun several pages ahead, no writing or numbers; Yusuf's shoulders drop with a sigh; each person drawn only once",
+  "show": [
+   "Dutch pharmacy counter with shelves of medicine boxes",
+   "Yusuf holding out an empty pill organiser",
+   "pharmacist holding up an empty white paper bag",
+   "tear-off wall calendar with picture pages, no writing or numbers",
+   "Yusuf's shoulders dropping"
+  ],
+  "hook": "the empty pharmacy bag and the pointing at days ahead",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "c_ill_sleep_on_the_offer_overnight": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at night a young man lies in bed holding a job offer envelope on his chest, looking up thoughtfully at the ceiling, then puts it on the bedside table and switches off the lamp",
+  "moment": "In a bedroom at night: Adam lies in bed on his back, holding a big white envelope with a gold star sticker against his chest, gazing at the ceiling with a calm thoughtful face; with his other hand he reaches to switch off the bedside lamp; a crescent moon outside the window; each person drawn only once",
+  "show": [
+   "bedroom at night",
+   "Adam lying in bed holding a big white envelope with a gold star sticker on his chest",
+   "his calm thoughtful face looking at the ceiling",
+   "hand reaching to switch off the bedside lamp",
+   "crescent moon outside"
+  ],
+  "hook": "going to sleep with the offer envelope on his chest",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
  }
 }

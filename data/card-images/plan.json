@@ -85666,17 +85666,17 @@
    "total": 9,
    "note": "Adam rubs forehead over form with same house and photo box three times"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Zara is holding a pen, writing. Sofia is listening. Zara is the one saying \"The form asks for the same information three times\" to Sofia.",
   "cast": [
    "adam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3281,
@@ -94980,6 +94980,10 @@
    "total": 9,
    "note": "retry 1: menu board with red X over strawberry tart, Zara points at snow, Yusuf disappointed"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Sofia is talking. A waiter is listening. Sofia is the one saying \"They've taken it off the menu for the season\" to a waiter.",
   "cast": [
    "yusuf",
@@ -94987,11 +94991,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3652,
@@ -96647,15 +96647,16 @@
   "en": "The pharmacy said the prescription isn't ready until Friday.",
   "character": "rosa",
   "file": "c_the_pharmacy_said_the_prescription_isnt_ready_until_friday.webp",
-  "prompt": "Card illustration for the phrase \"The pharmacy said the prescription isn't ready until Friday.\". Setting: in a doctor's examination room. Yusuf is smiling. Adam is listening. Yusuf is the one saying \"The pharmacy said the prescription isn't ready until Friday.\" to Adam. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The pharmacy said the prescription isn't ready until Friday.\". What a learner must understand from the picture alone: at a pharmacy counter the pharmacist shows an older man an empty basket with his name card and points at a small wall calendar picture several days ahead, while he holds his empty pill box. The moment: At a Dutch pharmacy counter: Yusuf holds out his empty pill organiser box; the pharmacist behind the counter shakes her head kindly and holds up an empty white paper bag, then points at a tear-off wall calendar with picture pages showing a sun several pages ahead, no writing or numbers; Yusuf's shoulders drop with a sigh; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: Dutch pharmacy counter with shelves of medicine boxes, Yusuf holding out an empty pill organiser, pharmacist holding up an empty white paper bag, tear-off wall calendar with picture pages, no writing or numbers, Yusuf's shoulders dropping. The detail that makes it stick: the empty pharmacy bag and the pointing at days ahead. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Yusuf is smiling. Adam is listening. Yusuf is the one saying \"The pharmacy said the prescription isn't ready until Friday.\" to Adam.",
   "cast": [
-   "yusuf",
-   "adam"
+   "yusuf"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3712,
@@ -98589,17 +98590,17 @@
    "total": 10,
    "note": "Leila awake with pillow on ears, party lights and dancers in window next door"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Nika is listening. Zara is the one saying \"The neighbours party until three most weekends\" to Nika.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "square",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "square"
  },
  {
   "order": 3785,
@@ -98792,15 +98793,16 @@
   "en": "They're putting the rent up again in April",
   "character": "kim",
   "file": "c_theyre_putting_the_rent_up_again_in_april.webp",
-  "prompt": "Card illustration for the sentence \"They're putting the rent up again in April\": a 60-year-old polite Korean man with neat grey hair and a beige cardigan, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"They're putting the rent up again in April\". What a learner must understand from the picture alone: a man opens a letter from the landlord at the front door and sees a picture of a house with an upward arrow and a taller pile of coins, and shows his wife with a groan. The moment: At the front door of a flat: Sam holds an opened letter showing only a picture of a small house with a big upward red arrow and a taller pile of coins next to a smaller one, no writing; spring tulips bloom in a pot by the door; Sam turns to Leila with a groaning face; Leila, holding a mug, leans in to look; each person drawn only once; one single scene, not two panels. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: front door of a flat, opened letter showing a house, a big upward red arrow, and a taller coin pile beside a smaller one, no writing, spring tulips in a pot by the door, Sam groaning, Leila leaning in with a mug. The detail that makes it stick: the upward red arrow over the house on the letter. Two people talk: the first person says \"They're putting the rent up again in April\" and the second person answers \"Again? We should start looking at other places.\". Show the answer through action and objects, never as words: Leila sighs and opens a housing app on her phone with small house pictures. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Rosa is talking. Zara is listening. Rosa is the one saying \"They're putting the rent up again in April\" to Zara.",
   "cast": [
-   "rosa",
-   "zara"
+   "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3792,
@@ -104343,6 +104345,10 @@
    "total": 8,
    "note": "cheese stall, Zara stops Nika card above terminal held by stall keeper"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Rosa is smiling and is holding a card. Nora is listening. Rosa is the one saying \"Don't tap your card until the amount is on the screen.\" to Nora.",
   "cast": [
    "nika",
@@ -104350,11 +104356,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4026,
@@ -110040,6 +110042,10 @@
    "total": 8,
    "note": "Adam turns phone face-down on table, photo phone visible, Nika arms crossed on sofa"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Rosa is talking. Sofia looks thoughtful and unsure. Rosa is the one saying \"Can we agree not to bring the ex into this?\" to Sofia.",
   "cast": [
    "adam",
@@ -110047,11 +110053,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4261,
@@ -110377,17 +110379,17 @@
    "total": 9,
    "note": "night bedroom, glowing phone with cat picture, Zara annoyed, Omid under covers"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Timo is smiling. Mia is listening. Timo is the one saying \"Don't message after ten unless it's urgent\" to Mia.",
   "cast": [
    "zara"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4272,
@@ -112857,15 +112859,16 @@
   "en": "I'll put my phone in another room while I finish this",
   "character": "rosa",
   "file": "c_ill_put_my_phone_in_another_room_while_i_finish_this.webp",
-  "prompt": "Card illustration for the phrase \"I'll put my phone in another room while I finish this\". Setting: in a cozy family living room. Adam is smiling and is holding a phone, talking on a phone. Yusuf is listening. Adam is the one saying \"I'll put my phone in another room while I finish this\" to Yusuf. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll put my phone in another room while I finish this\". What a learner must understand from the picture alone: a student walks out of her study room carrying her buzzing phone at arm's length to put it on a shelf in the hallway, her half-finished essay waiting on the desk. The moment: At home: Nika steps through the doorway from her small study room into the hallway, holding her lit-up, buzzing phone out at arm's length like something hot and placing it on a hallway shelf; behind her in the room the desk holds an open laptop and a half-finished stack of notes with a pen; her face is determined; movement lines on the phone; each person drawn only once. Action picture: one person frozen in the middle of the action, the object of the action clearly visible, full body, simple background. Movement lines are allowed; sound marks are not. Must be visible: doorway between a small study room and the hallway, Nika placing her lit-up phone on a hallway shelf at arm's length, movement lines on the buzzing phone, desk behind her with open laptop and half-finished notes, her determined face. The detail that makes it stick: holding the buzzing phone at arm's length out of the room. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Adam is smiling and is holding a phone, talking on a phone. Yusuf is listening. Adam is the one saying \"I'll put my phone in another room while I finish this\" to Yusuf.",
   "cast": [
-   "adam",
-   "yusuf"
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "square"
  },
  {
   "order": 4372,
@@ -118641,6 +118644,10 @@
    "total": 9,
    "note": "Adam and Ryan walk out of airport toward train and canal houses, plane and gate behind"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an airport terminal. Marta is talking. Kim is listening. Marta is the one saying \"The layover is long enough to leave the airport\" to Kim.",
   "cast": [
    "adam",
@@ -118648,11 +118655,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4597,
@@ -120810,15 +120813,16 @@
   "en": "I'll sleep on the offer overnight",
   "character": "zara",
   "file": "c_ill_sleep_on_the_offer_overnight.webp",
-  "prompt": "Card illustration for the phrase \"I'll sleep on the offer overnight\". Setting: in a bedroom, at night. Ryan is talking. Adam is listening. Ryan is the one saying \"I'll sleep on the offer overnight\" to Adam. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll sleep on the offer overnight\". What a learner must understand from the picture alone: at night a young man lies in bed holding a job offer envelope on his chest, looking up thoughtfully at the ceiling, then puts it on the bedside table and switches off the lamp. The moment: In a bedroom at night: Adam lies in bed on his back, holding a big white envelope with a gold star sticker against his chest, gazing at the ceiling with a calm thoughtful face; with his other hand he reaches to switch off the bedside lamp; a crescent moon outside the window; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bedroom at night, Adam lying in bed holding a big white envelope with a gold star sticker on his chest, his calm thoughtful face looking at the ceiling, hand reaching to switch off the bedside lamp, crescent moon outside. The detail that makes it stick: going to sleep with the offer envelope on his chest. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a bedroom, at night. Ryan is talking. Adam is listening. Ryan is the one saying \"I'll sleep on the offer overnight\" to Adam.",
   "cast": [
-   "ryan",
    "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4683,
@@ -173923,17 +173927,17 @@
    "total": 8,
    "note": "waiter unrolls wine list to floor, chef closes kitchen behind; Timo drawn instead of Sam"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a home kitchen. Dani is talking. Rosa is listening. Dani is the one saying \"The wine list was longer than the kitchen's remaining hours.\" to Rosa. A table and a wine clearly visible.",
   "cast": [
    "rosa"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 7002,
