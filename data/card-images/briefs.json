@@ -51465,5 +51465,133 @@
    "nika",
    "leila"
   ]
+ },
+ "c_would_you_mind_holding_the_mains_until_weve_agreed_on_sides": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a restaurant table a waiter is about to put down two big main plates, but a man raises a polite flat palm because the couple are still pointing at different side dishes in the menu",
+  "moment": "At a restaurant table: a waiter leans in holding two big main-course plates, about to set them down; Omid raises one polite flat palm towards him with an apologetic smile; across the table Zara and Omid each point at a different small side-dish picture in an open picture menu (a bowl of fries and a bowl of salad, no writing); each person drawn only once",
+  "show": [
+   "restaurant table",
+   "waiter leaning in with two big main-course plates",
+   "Omid raising a polite flat palm with an apologetic smile",
+   "open picture menu with a bowl of fries and a bowl of salad, no writing",
+   "Zara and Omid pointing at different side dishes"
+  ],
+  "hook": "the polite raised palm stopping the plates mid-air",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "No problem, I'll keep them warm.",
+  "reply_show": "the waiter smiles and turns back towards the kitchen hatch with the plates",
+  "reply_tr": {
+   "nl": "Geen probleem, ik houd ze warm.",
+   "de": "Kein Problem, ich halte sie warm.",
+   "fr": "Pas de souci, je les garde au chaud.",
+   "es": "No hay problema, se los mantengo calientes.",
+   "it": "Nessun problema, li tengo in caldo.",
+   "pt": "Sem problema, eu mantenho quentinho.",
+   "tr": "Sorun değil, sıcak tutarım.",
+   "pl": "Nie ma problemu, utrzymam je w cieple.",
+   "uk": "Без проблем, я потримаю їх теплими.",
+   "ar": "لا مشكلة، سأبقيها ساخنة.",
+   "fa": "مشکلی نیست، گرم نگهشون می‌دارم.",
+   "hi": "कोई बात नहीं, मैं इन्हें गरम रखता हूँ।",
+   "zh": "没问题，我先帮您保温。",
+   "ja": "かしこまりました、温めておきますね。",
+   "ko": "괜찮습니다, 따뜻하게 두겠습니다."
+  }
+ },
+ "c_the_council_tax_reminder_landed_while_i_was_away": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a woman back from holiday with a suitcase and sunhat opens her front door onto a pile of post on the mat, one red envelope on top",
+  "moment": "At the front door of a flat: Leila, just back from holiday with a rolling suitcase, a sunhat and a light tan, pushes the door open and stops, looking down at a pile of letters on the doormat; on top lies one bright red envelope with no writing; her shoulders drop and her smile fades; each person drawn only once",
+  "show": [
+   "front door of a flat",
+   "Leila with a rolling suitcase and sunhat, just back from holiday",
+   "pile of letters on the doormat",
+   "one bright red envelope on top, no writing",
+   "Leila's smile fading"
+  ],
+  "hook": "the red envelope waiting on the mat after the holiday",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_the_delivery_was_supposed_to_arrive_yesterday": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a man sits by the window watching an empty street for a delivery van that isn't there, with scissors and tape ready by an empty space at the door",
+  "moment": "In a living room by the front window: Adam sits on a chair turned towards the window, chin in hand, staring out at an empty street with no van; beside the door there is a cleared empty space with a doormat where a parcel should be; a pair of scissors and a roll of tape wait ready on the side table; no clocks, no calendars, no writing; each person drawn only once",
+  "show": [
+   "living room by the front window",
+   "Adam on a chair turned to the window, chin in hand",
+   "empty street with no van",
+   "cleared empty space by the door",
+   "scissors and tape waiting ready on the side table"
+  ],
+  "hook": "scissors and tape ready beside an empty space by the door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_i_think_were_talking_at_cross_purposes": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two friends planning a holiday: one happily holds up a beach towel and sunglasses while the other, equally happy, holds up ski goggles and a woolly hat, and both pause, confused",
+  "moment": "Close-up of only TWO people in a living room planning a trip: Nika excitedly holds up a striped beach towel and sunglasses; facing her, Ryan just as excitedly holds up ski goggles and a woolly bobble hat; both have just noticed each other's items and freeze mid-smile, eyebrows raised in confusion; each person drawn only once",
+  "show": [
+   "living room",
+   "Nika holding up a striped beach towel and sunglasses",
+   "Ryan holding up ski goggles and a woolly bobble hat",
+   "both freezing mid-smile with raised eyebrows"
+  ],
+  "hook": "beach towel versus ski goggles held up at the same time",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "ryan"
+  ]
  }
 }
