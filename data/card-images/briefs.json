@@ -52463,5 +52463,265 @@
   "cast": [
    "omid"
   ]
+ },
+ "c_the_neighbours_party_until_three_most_weekends": {
+  "kind": "feeling",
+  "cat": "CAT_HOME",
+  "idea": "a tired woman lies awake in bed at night with a pillow pressed over her ears while coloured party lights flash through the wall from the flat next door",
+  "moment": "Close-up of Leila lying in bed at night, wide awake with tired red eyes, pressing a pillow over her ears; the bedroom wall beside her is lit up by flashing pink and green party lights shining through the window from the flat next door, where silhouettes of dancing people are visible; a dark sky with stars outside; each person drawn only once",
+  "show": [
+   "Leila awake in bed at night with tired red eyes",
+   "pillow pressed over her ears",
+   "flashing pink and green party lights on the wall",
+   "silhouettes of dancing people in the flat next door",
+   "dark starry sky"
+  ],
+  "hook": "the pillow over her ears and the party lights on her wall",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_dont_tap_your_card_until_the_amount_is_on_the_screen": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a market stall a woman stops her friend's hand just before the bank card touches a payment terminal whose screen is still blank",
+  "moment": "At a cheese stall at a Dutch market: Nika is about to tap her bank card on a small payment terminal held out by the stall keeper; the terminal's screen is still completely blank and grey; Zara quickly puts her hand on Nika's wrist to stop her, pointing at the blank screen with a warning look; each person drawn only once",
+  "show": [
+   "cheese stall at a Dutch market",
+   "Nika about to tap her bank card",
+   "small payment terminal with a completely blank grey screen",
+   "stall keeper holding the terminal",
+   "Zara stopping Nika's wrist and pointing at the blank screen"
+  ],
+  "hook": "the hand stopping the card above the blank terminal",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "zara"
+  ]
+ },
+ "c_the_layover_is_long_enough_to_leave_the_airport": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "two travellers with small backpacks walk happily out of the airport's sliding doors towards a waiting train into the city, leaving the crowded gate area behind",
+  "moment": "At the exit of a big airport: Adam and Ryan, each with a small backpack and a boarding pass in hand, walk happily through open glass sliding doors towards a train standing at a platform, with city towers and canal houses in the distance; behind them inside, rows of tired travellers sit slumped at a gate; a big aeroplane waits parked on the tarmac; each person drawn only once",
+  "show": [
+   "big airport exit with open glass sliding doors",
+   "Adam and Ryan with small backpacks and boarding passes walking out happily",
+   "train at a platform heading to the city",
+   "city towers and canal houses in the distance",
+   "tired travellers slumped at a gate behind them",
+   "aeroplane parked on the tarmac"
+  ],
+  "hook": "walking out of the airport towards the city while the plane waits",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "ryan"
+  ]
+ },
+ "c_can_we_agree_not_to_bring_the_ex_into_this": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "during a tense talk on the sofa one partner gently turns face-down a phone showing an old photo of a former partner, asking to leave it out",
+  "moment": "On a sofa in a living room: Adam and Nika sit facing each other in a tense talk; on the coffee table between them lies a phone showing a photo of a smiling stranger, a former partner; Adam calmly lays his hand flat on the phone and turns it face-down, looking at Nika with a calm pleading face; Nika, arms crossed, pauses; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "sofa in a living room",
+   "Adam and Nika facing each other",
+   "phone on the coffee table with a photo of a smiling stranger",
+   "Adam's hand turning the phone face-down",
+   "Adam's calm pleading face",
+   "Nika with arms crossed pausing"
+  ],
+  "hook": "turning the phone with the ex's photo face-down",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Okay. Let's just talk about us.",
+  "reply_show": "Nika uncrosses her arms and nods slowly",
+  "reply_tr": {
+   "nl": "Oké. Laten we het gewoon over ons hebben.",
+   "de": "Okay. Reden wir einfach über uns.",
+   "fr": "D'accord. Parlons juste de nous.",
+   "es": "Vale. Hablemos solo de nosotros.",
+   "it": "Va bene. Parliamo solo di noi.",
+   "pt": "Tá bom. Vamos falar só de nós.",
+   "tr": "Tamam. Sadece bizi konuşalım.",
+   "pl": "Dobrze. Porozmawiajmy tylko o nas.",
+   "uk": "Гаразд. Говорімо лише про нас.",
+   "ar": "حسنًا. لنتحدث عنا فقط.",
+   "fa": "باشه. فقط دربارهٔ خودمان حرف بزنیم.",
+   "hi": "ठीक है। बस हमारे बारे में बात करते हैं।",
+   "zh": "好吧。我们只谈我们自己。",
+   "ja": "わかった。私たちのことだけ話そう。",
+   "ko": "알았어. 우리 얘기만 하자."
+  }
+ },
+ "c_theyve_taken_it_off_the_menu_for_the_season": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a cafe a man points hopefully at his favourite strawberry dessert on the menu board, but the waitress shows him the picture is crossed out and points to snow falling outside",
+  "moment": "At a cosy cafe counter in winter: Yusuf points hopefully at a menu board with picture boxes, one showing a strawberry tart that has a big diagonal strip of tape across it; Zara behind the counter shakes her head kindly and points out of the window at snow falling and a bare tree; no writing on the board; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "cosy cafe counter in winter",
+   "menu board with picture boxes, no writing",
+   "strawberry tart picture with a strip of tape across it",
+   "Yusuf pointing hopefully",
+   "Zara shaking her head kindly and pointing at snow and a bare tree outside"
+  ],
+  "hook": "the taped-over strawberry tart and the snow outside",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "zara"
+  ],
+  "reply": "Then I'll have the apple pie instead.",
+  "reply_show": "Yusuf smiles and points at a warm apple pie picture on the board",
+  "reply_tr": {
+   "nl": "Dan neem ik de appeltaart.",
+   "de": "Dann nehme ich den Apfelkuchen.",
+   "fr": "Alors je prendrai la tarte aux pommes.",
+   "es": "Entonces tomaré la tarta de manzana.",
+   "it": "Allora prendo la torta di mele.",
+   "pt": "Então vou querer a torta de maçã.",
+   "tr": "O zaman elmalı turta alayım.",
+   "pl": "To poproszę szarlotkę.",
+   "uk": "Тоді візьму яблучний пиріг.",
+   "ar": "إذن سآخذ فطيرة التفاح.",
+   "fa": "پس به‌جایش کیک سیب می‌گیرم.",
+   "hi": "तो फिर मैं सेब की पाई ले लूँगा।",
+   "zh": "那我就要苹果派吧。",
+   "ja": "じゃあアップルパイにします。",
+   "ko": "그럼 사과 파이로 할게요."
+  }
+ },
+ "c_dont_message_after_ten_unless_its_urgent": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "late at night a woman in bed wakes to her phone buzzing with a silly cat picture from a colleague, and her partner groans with a pillow over his face",
+  "moment": "In a dark bedroom at night: Zara is jolted awake in bed by her phone lighting up bright on the bedside table, the screen showing only a funny cat picture, no writing; a crescent moon and stars outside the window; Omid beside her pulls the pillow over his head; Zara squints at the silly cat picture, annoyed; each person drawn only once",
+  "show": [
+   "dark bedroom at night",
+   "phone lighting up bright on the bedside table",
+   "phone screen showing only a funny cat picture, no writing",
+   "crescent moon and stars outside",
+   "Zara squinting annoyed",
+   "Omid pulling the pillow over his head"
+  ],
+  "hook": "the bright silly cat picture in the middle of the night",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_the_form_asks_for_the_same_information_three_times": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a town hall desk a man fills in a long form and finds the same photo box and the same house drawing to fill in again and again, three times down the page",
+  "moment": "At a public office desk: Adam sits with a long paper form; the form shows the same small house drawing and the same empty photo box repeated three times down the page, no writing; he has already filled the first two and is filling the third with his pen, rubbing his forehead in disbelief; each person drawn only once",
+  "show": [
+   "public office desk",
+   "long paper form with the same house drawing and photo box repeated three times, no writing",
+   "first two already filled in",
+   "Adam filling in the third, rubbing his forehead"
+  ],
+  "hook": "the same box repeated three times down the form",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_the_wine_list_was_longer_than_the_kitchens_remaining_hours": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a restaurant a waiter unrolls a wine list so long it reaches the floor while behind him the chef is already switching off the kitchen lights and stacking chairs",
+  "moment": "In a restaurant in the evening: a proud waiter unrolls a wine list scroll so long that it spills over the table and rolls across the floor, no writing visible; Rosa and Sam stare at it; behind them through the kitchen hatch the chef has already taken off his apron and is switching off the kitchen light, chairs stacked on the other tables; each person drawn only once",
+  "show": [
+   "restaurant in the evening",
+   "waiter unrolling a very long wine list scroll down to the floor, no writing",
+   "Rosa and Sam staring at it",
+   "chef behind the kitchen hatch switching off the light, apron off",
+   "chairs stacked on other tables"
+  ],
+  "hook": "the endless wine list while the kitchen light goes off",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa"
+  ]
  }
 }
