@@ -189,7 +189,11 @@ export default function SentencePictures({ target, native, isRTL, language, kind
     const playSlow = Boolean(slowNextRef.current[audioKey]);
     slowNextRef.current[audioKey] = !playSlow;
     setLastSpeedByKey((prev) => ({ ...prev, [audioKey]: playSlow ? 'slow' : 'normal' }));
-    sound.speak(text, target, { force: true, rate: playSlow ? 0.55 : 1.0 });
+    if (playSlow) {
+      sound.speakSlow(text, target);
+    } else {
+      sound.speakNative(text, target);
+    }
   };
 
   const toggleMastery = (key: string, text: string, status: 'known' | 'new') => {
@@ -407,7 +411,7 @@ export default function SentencePictures({ target, native, isRTL, language, kind
                             }`}
                           >
                             <Volume2 size={14} />
-                            {lineSpeed === 'slow' && <span className="text-[9px] font-black leading-none mt-0.5">0.7x</span>}
+                            {lineSpeed === 'slow' && <span className="text-[9px] font-black leading-none mt-0.5">0.5x</span>}
                           </button>
                         </div>
                       );
@@ -444,7 +448,7 @@ export default function SentencePictures({ target, native, isRTL, language, kind
                               }`}
                             >
                               <Volume2 size={15} />
-                              {speed === 'slow' && <span className="text-[9px] font-black leading-none mt-0.5">0.7x</span>}
+                              {speed === 'slow' && <span className="text-[9px] font-black leading-none mt-0.5">0.5x</span>}
                             </button>
                           </div>
                         );

@@ -143,20 +143,141 @@ const A0_PHONICS_VARIATIONS: Record<string, AlphabetEntry[]> = {
     { letter: 'S s', soundFa: 'صدای س', soundEn: 'Sound /s/', exampleWord: 'Sugar', foils: ['Sun', 'Salt', 'Soup'], meaningFa: 'شکر', meaningEn: 'Sugar', pronunciation: 'ʃʊ-ɡər', pronunciationFa: 'شوگِر', emoji: '🧂' },
     { letter: 'T t', soundFa: 'صدای ت', soundEn: 'Sound /t/', exampleWord: 'Table', foils: ['Tea', 'Ticket', 'Time'], meaningFa: 'میز', meaningEn: 'Table', pronunciation: 'teɪ-bəl', pronunciationFa: 'تِیبِل', emoji: '🪑' },
     { letter: 'W w', soundFa: 'صدای و (لب گرد)', soundEn: 'Sound /w/', exampleWord: 'Window', foils: ['Water', 'Winter', 'Warm'], meaningFa: 'پنجره', meaningEn: 'Window', pronunciation: 'wɪn-doʊ', pronunciationFa: 'ویندو', emoji: '🪟' },
+    // Additional rich examples so EVERY English letter A-Z has 3+ interactive words
+    { letter: 'B b', soundFa: 'صدای ب', soundEn: 'Sound /b/', exampleWord: 'Bridge', meaningFa: 'پل', meaningEn: 'Bridge', pronunciation: 'brɪdʒ', pronunciationFa: 'بریج', emoji: '🌉' },
+    { letter: 'D d', soundFa: 'صدای د', soundEn: 'Sound /d/', exampleWord: 'Dinner', meaningFa: 'شام', meaningEn: 'Dinner', pronunciation: 'dɪn-ər', pronunciationFa: 'دینِر', emoji: '🍽️' },
+    { letter: 'F f', soundFa: 'صدای ف', soundEn: 'Sound /f/', exampleWord: 'Friend', meaningFa: 'دوست', meaningEn: 'Friend', pronunciation: 'frend', pronunciationFa: 'فرِند', emoji: '🤝' },
+    { letter: 'H h', soundFa: 'صدای ه', soundEn: 'Sound /h/', exampleWord: 'Heart', meaningFa: 'قلب', meaningEn: 'Heart', pronunciation: 'hɑːrt', pronunciationFa: 'هارت', emoji: '❤️' },
+    { letter: 'J j', soundFa: 'صدای ج', soundEn: 'Sound /dʒ/', exampleWord: 'Jacket', meaningFa: 'ژاکت / کاپشن', meaningEn: 'Jacket', pronunciation: 'dʒæk-ɪt', pronunciationFa: 'جَکِت', emoji: '🧥' },
+    { letter: 'J j', soundFa: 'صدای ج', soundEn: 'Sound /dʒ/', exampleWord: 'Jam', meaningFa: 'مربا', meaningEn: 'Jam', pronunciation: 'dʒæm', pronunciationFa: 'جَم', emoji: '🍓' },
+    { letter: 'K k', soundFa: 'صدای ک', soundEn: 'Sound /k/', exampleWord: 'Kitchen', meaningFa: 'آشپزخانه', meaningEn: 'Kitchen', pronunciation: 'kɪtʃ-ən', pronunciationFa: 'کیچِن', emoji: '🍳' },
+    { letter: 'K k', soundFa: 'صدای ک', soundEn: 'Sound /k/', exampleWord: 'Kind', meaningFa: 'مهربان', meaningEn: 'Kind', pronunciation: 'kaɪnd', pronunciationFa: 'کایند', emoji: '💛' },
+    { letter: 'L l', soundFa: 'صدای ل', soundEn: 'Sound /l/', exampleWord: 'Lemon', meaningFa: 'لیمو', meaningEn: 'Lemon', pronunciation: 'lem-ən', pronunciationFa: 'لِمِن', emoji: '🍋' },
+    { letter: 'L l', soundFa: 'صدای ل', soundEn: 'Sound /l/', exampleWord: 'Light', meaningFa: 'نور / روشن', meaningEn: 'Light', pronunciation: 'laɪt', pronunciationFa: 'لایت', emoji: '💡' },
+    { letter: 'M m', soundFa: 'صدای م', soundEn: 'Sound /m/', exampleWord: 'Morning', meaningFa: 'صبح', meaningEn: 'Morning', pronunciation: 'mɔːr-nɪŋ', pronunciationFa: 'مورنینگ', emoji: '🌅' },
+    { letter: 'N n', soundFa: 'صدای ن', soundEn: 'Sound /n/', exampleWord: 'Night', meaningFa: 'شب', meaningEn: 'Night', pronunciation: 'naɪt', pronunciationFa: 'نایت', emoji: '🌃' },
+    { letter: 'N n', soundFa: 'صدای ن', soundEn: 'Sound /n/', exampleWord: 'Nurse', meaningFa: 'پرستار', meaningEn: 'Nurse', pronunciation: 'nɜːrs', pronunciationFa: 'نِرس', emoji: '🩺' },
+    { letter: 'P p', soundFa: 'صدای پ', soundEn: 'Sound /p/', exampleWord: 'Phone', meaningFa: 'تلفن / گوشی', meaningEn: 'Phone', pronunciation: 'foʊn', pronunciationFa: 'فُون', emoji: '📱' },
+    { letter: 'Q q', soundFa: 'صدای کو (kw)', soundEn: 'Sound /kw/', exampleWord: 'Question', meaningFa: 'سؤال', meaningEn: 'Question', pronunciation: 'kwes-tʃən', pronunciationFa: 'کوِسچِن', emoji: '❓' },
+    { letter: 'Q q', soundFa: 'صدای کو (kw)', soundEn: 'Sound /kw/', exampleWord: 'Quick', meaningFa: 'سریع', meaningEn: 'Quick', pronunciation: 'kwɪk', pronunciationFa: 'کوئیک', emoji: '⚡' },
+    { letter: 'R r', soundFa: 'صدای ر (نرم)', soundEn: 'Sound /r/', exampleWord: 'Room', meaningFa: 'اتاق', meaningEn: 'Room', pronunciation: 'ruːm', pronunciationFa: 'روم', emoji: '🛋️' },
+    { letter: 'S s', soundFa: 'صدای س', soundEn: 'Sound /s/', exampleWord: 'Soup', meaningFa: 'سوپ', meaningEn: 'Soup', pronunciation: 'suːp', pronunciationFa: 'سوپ', emoji: '🥣' },
+    { letter: 'T t', soundFa: 'صدای ت', soundEn: 'Sound /t/', exampleWord: 'Ticket', meaningFa: 'بلیط', meaningEn: 'Ticket', pronunciation: 'tɪk-ɪt', pronunciationFa: 'تیکِت', emoji: '🎫' },
+    { letter: 'U u', soundFa: 'صدای آ کوتاه', soundEn: 'Short U /ʌ/', exampleWord: 'Uncle', meaningFa: 'عمو / دایی', meaningEn: 'Uncle', pronunciation: 'ʌŋ-kəl', pronunciationFa: 'آنکِل', emoji: '👨' },
+    { letter: 'V v', soundFa: 'صدای و (دندان روی لب)', soundEn: 'Sound /v/', exampleWord: 'Voice', meaningFa: 'صدا', meaningEn: 'Voice', pronunciation: 'vɔɪs', pronunciationFa: 'وویس', emoji: '🗣️' },
+    { letter: 'V v', soundFa: 'صدای و (دندان روی لب)', soundEn: 'Sound /v/', exampleWord: 'Village', meaningFa: 'روستا', meaningEn: 'Village', pronunciation: 'vɪl-ɪdʒ', pronunciationFa: 'ویلِج', emoji: '🏡' },
+    { letter: 'W w', soundFa: 'صدای و (لب گرد)', soundEn: 'Sound /w/', exampleWord: 'Winter', meaningFa: 'زمستان', meaningEn: 'Winter', pronunciation: 'wɪn-tər', pronunciationFa: 'وینتِر', emoji: '❄️' },
+    { letter: 'X x', soundFa: 'صدای کس (ks)', soundEn: 'Sound /ks/', exampleWord: 'Box', meaningFa: 'جعبه', meaningEn: 'Box', pronunciation: 'bɒks', pronunciationFa: 'باکس', emoji: '📦' },
+    { letter: 'X x', soundFa: 'صدای کس (ks)', soundEn: 'Sound /ks/', exampleWord: 'Exit', meaningFa: 'خروج', meaningEn: 'Exit', pronunciation: 'ek-sɪt', pronunciationFa: 'اِگزیت', emoji: '🚪' },
+    { letter: 'Y y', soundFa: 'صدای ی', soundEn: 'Sound /j/', exampleWord: 'Yellow', meaningFa: 'زرد', meaningEn: 'Yellow', pronunciation: 'jel-oʊ', pronunciationFa: 'یِلو', emoji: '💛' },
+    { letter: 'Y y', soundFa: 'صدای ی', soundEn: 'Sound /j/', exampleWord: 'Year', meaningFa: 'سال', meaningEn: 'Year', pronunciation: 'jɪər', pronunciationFa: 'ییر', emoji: '📅' },
+    { letter: 'Z z', soundFa: 'صدای ز', soundEn: 'Sound /z/', exampleWord: 'Zoo', meaningFa: 'باغ‌وحش', meaningEn: 'Zoo', pronunciation: 'zuː', pronunciationFa: 'زو', emoji: '🦁' },
+    { letter: 'Z z', soundFa: 'صدای ز', soundEn: 'Sound /z/', exampleWord: 'Zebra', meaningFa: 'گورخر', meaningEn: 'Zebra', pronunciation: 'ziː-brə', pronunciationFa: 'زیبرا', emoji: '🦓' },
   ],
   nl: [
     { letter: 'A a', soundFa: 'صدای آ بلند', soundEn: 'Long /aː/', exampleWord: 'Avond', foils: ['Appel', 'Auto', 'Arm'], meaningFa: 'عصر / شب', meaningEn: 'Evening', pronunciation: 'aa-vont', pronunciationFa: 'آوُنت', emoji: '🌆' },
+    { letter: 'A a', soundFa: 'صدای آو', soundEn: 'Diphthong /ɑu/', exampleWord: 'Auto', meaningFa: 'ماشین', meaningEn: 'Car', pronunciation: 'ow-toh', pronunciationFa: 'آوتو', emoji: '🚗' },
     { letter: 'B b', soundFa: 'صدای ب', soundEn: 'Sound /b/', exampleWord: 'Boek', foils: ['Brood', 'Bord', 'Brug'], meaningFa: 'کتاب', meaningEn: 'Book', pronunciation: 'book', pronunciationFa: 'بوک', emoji: '📖' },
+    { letter: 'B b', soundFa: 'صدای ب', soundEn: 'Sound /b/', exampleWord: 'Brug', meaningFa: 'پل', meaningEn: 'Bridge', pronunciation: 'brykh', pronunciationFa: 'بِروخ', emoji: '🌉' },
+    { letter: 'D d', soundFa: 'صدای د', soundEn: 'Sound /d/', exampleWord: 'Dorp', meaningFa: 'روستا', meaningEn: 'Village', pronunciation: 'dorp', pronunciationFa: 'دُرپ', emoji: '🏡' },
+    { letter: 'E e', soundFa: 'صدای اِ', soundEn: 'Sound /e/', exampleWord: 'Eten', meaningFa: 'غذا / خوردن', meaningEn: 'Food / To eat', pronunciation: 'ey-tən', pronunciationFa: 'اِیتِن', emoji: '🍽️' },
+    { letter: 'F f', soundFa: 'صدای ف', soundEn: 'Sound /f/', exampleWord: 'Fles', meaningFa: 'بطری', meaningEn: 'Bottle', pronunciation: 'fles', pronunciationFa: 'فلِس', emoji: '🍾' },
+    { letter: 'G g', soundFa: 'صدای خ (گلویی)', soundEn: 'Guttural /x/', exampleWord: 'Groen', meaningFa: 'سبز', meaningEn: 'Green', pronunciation: 'khroon', pronunciationFa: 'خرون', emoji: '🟢' },
     { letter: 'H h', soundFa: 'صدای ه', soundEn: 'Sound /h/', exampleWord: 'Hond', foils: ['Huis', 'Hand', 'Hoed'], meaningFa: 'سگ', meaningEn: 'Dog', pronunciation: 'hont', pronunciationFa: 'هونت', emoji: '🐶' },
+    { letter: 'H h', soundFa: 'صدای ه', soundEn: 'Sound /h/', exampleWord: 'Hand', meaningFa: 'دست', meaningEn: 'Hand', pronunciation: 'hant', pronunciationFa: 'هانت', emoji: '✋' },
+    { letter: 'IJ ij', soundFa: 'صدای اِی', soundEn: 'Diphthong /ɛi/', exampleWord: 'IJsthee', meaningFa: 'چای سرد', meaningEn: 'Iced tea', pronunciation: 'ɛis-tey', pronunciationFa: 'اِیس‌تِی', emoji: '🧋' },
     { letter: 'K k', soundFa: 'صدای ک', soundEn: 'Sound /k/', exampleWord: 'Koffie', foils: ['Kat', 'Kaas', 'Kamer'], meaningFa: 'قهوه', meaningEn: 'Coffee', pronunciation: 'ko-fee', pronunciationFa: 'کُفی', emoji: '☕' },
+    { letter: 'K k', soundFa: 'صدای ک', soundEn: 'Sound /k/', exampleWord: 'Kaas', meaningFa: 'پنیر', meaningEn: 'Cheese', pronunciation: 'kaas', pronunciationFa: 'کاس', emoji: '🧀' },
+    { letter: 'M m', soundFa: 'صدای م', soundEn: 'Sound /m/', exampleWord: 'Maan', meaningFa: 'ماه', meaningEn: 'Moon', pronunciation: 'maan', pronunciationFa: 'مان', emoji: '🌙' },
+    { letter: 'OE oe', soundFa: 'صدای او', soundEn: 'Sound /u/', exampleWord: 'Koek', meaningFa: 'کیک / بیسکویت', meaningEn: 'Cookie / Cake', pronunciation: 'kook', pronunciationFa: 'کوک', emoji: '🍪' },
+    { letter: 'W w', soundFa: 'صدای و', soundEn: 'Sound /ʋ/', exampleWord: 'Winkel', meaningFa: 'فروشگاه', meaningEn: 'Shop', pronunciation: 'vin-kəl', pronunciationFa: 'وینکِل', emoji: '🛍️' },
   ],
   de: [
     { letter: 'A a', soundFa: 'صدای آ', soundEn: 'Sound /a/', exampleWord: 'Abend', foils: ['Apfel', 'Auto', 'Arm'], meaningFa: 'عصر / شب', meaningEn: 'Evening', pronunciation: 'aa-bent', pronunciationFa: 'آبِنت', emoji: '🌆' },
+    { letter: 'A a', soundFa: 'صدای آو', soundEn: 'Diphthong /aʊ/', exampleWord: 'Auto', meaningFa: 'ماشین', meaningEn: 'Car', pronunciation: 'ow-toh', pronunciationFa: 'آوتو', emoji: '🚗' },
     { letter: 'B b', soundFa: 'صدای ب', soundEn: 'Sound /b/', exampleWord: 'Buch', foils: ['Brot', 'Bett', 'Bahn'], meaningFa: 'کتاب', meaningEn: 'Book', pronunciation: 'bookh', pronunciationFa: 'بوخ', emoji: '📖' },
+    { letter: 'B b', soundFa: 'صدای ب', soundEn: 'Sound /b/', exampleWord: 'Bett', meaningFa: 'تختخواب', meaningEn: 'Bed', pronunciation: 'bet', pronunciationFa: 'بِت', emoji: '🛏️' },
+    { letter: 'CH ch', soundFa: 'صدای خ', soundEn: 'Sound /x/', exampleWord: 'Dach', meaningFa: 'سقف / بام', meaningEn: 'Roof', pronunciation: 'dakh', pronunciationFa: 'داخ', emoji: '🏠' },
+    { letter: 'D d', soundFa: 'صدای د', soundEn: 'Sound /d/', exampleWord: 'Dorf', meaningFa: 'روستا', meaningEn: 'Village', pronunciation: 'dorf', pronunciationFa: 'دُرف', emoji: '🏡' },
     { letter: 'H h', soundFa: 'صدای ه', soundEn: 'Sound /h/', exampleWord: 'Hund', foils: ['Haus', 'Hand', 'Hut'], meaningFa: 'سگ', meaningEn: 'Dog', pronunciation: 'hoont', pronunciationFa: 'هونت', emoji: '🐶' },
+    { letter: 'H h', soundFa: 'صدای ه', soundEn: 'Sound /h/', exampleWord: 'Hand', meaningFa: 'دست', meaningEn: 'Hand', pronunciation: 'hant', pronunciationFa: 'هانت', emoji: '✋' },
     { letter: 'K k', soundFa: 'صدای ک', soundEn: 'Sound /k/', exampleWord: 'Kaffee', foils: ['Katze', 'Käse', 'Küche'], meaningFa: 'قهوه', meaningEn: 'Coffee', pronunciation: 'ka-fee', pronunciationFa: 'کافه', emoji: '☕' },
+    { letter: 'K k', soundFa: 'صدای ک', soundEn: 'Sound /k/', exampleWord: 'Käse', meaningFa: 'پنیر', meaningEn: 'Cheese', pronunciation: 'kay-zə', pronunciationFa: 'کِزِه', emoji: '🧀' },
+    { letter: 'SCH sch', soundFa: 'صدای ش', soundEn: 'Sound /ʃ/', exampleWord: 'Schnee', meaningFa: 'برف', meaningEn: 'Snow', pronunciation: 'shnay', pronunciationFa: 'شنِی', emoji: '❄️' },
+    { letter: 'Ü ü', soundFa: 'صدای او با لب جمع', soundEn: 'Rounded /y/', exampleWord: 'Küche', meaningFa: 'آشپزخانه', meaningEn: 'Kitchen', pronunciation: 'ky-çə', pronunciationFa: 'کوشِه', emoji: '🍳' },
+    { letter: 'W w', soundFa: 'صدای و (مثل v)', soundEn: 'Sound /v/', exampleWord: 'Winter', meaningFa: 'زمستان', meaningEn: 'Winter', pronunciation: 'vin-ter', pronunciationFa: 'وینتِر', emoji: '❄️' },
+    { letter: 'Z z', soundFa: 'صدای تس (ts)', soundEn: 'Sound /ts/', exampleWord: 'Zeit', meaningFa: 'زمان / وقت', meaningEn: 'Time', pronunciation: 'tsait', pronunciationFa: 'تسایت', emoji: '⏰' },
+  ],
+  fa: [
+    { letter: 'آ / ا', soundFa: 'صدای آ بلند', soundEn: 'Long /ɑː/', exampleWord: 'آسمان', meaningFa: 'آسمان', meaningEn: 'Sky', pronunciation: 'aa-se-maan', emoji: '🌤️' },
+    { letter: 'آ / ا', soundFa: 'صدای اَ کوتاه', soundEn: 'Short /æ/', exampleWord: 'انار', meaningFa: 'انار', meaningEn: 'Pomegranate', pronunciation: 'a-naar', emoji: '🍎' },
+    { letter: 'ب', soundFa: 'صدای ب', soundEn: 'Sound /b/', exampleWord: 'باغ', meaningFa: 'باغ', meaningEn: 'Garden', pronunciation: 'baagh', emoji: '🌳' },
+    { letter: 'پ', soundFa: 'صدای پ', soundEn: 'Sound /p/', exampleWord: 'پنجره', meaningFa: 'پنجره', meaningEn: 'Window', pronunciation: 'pan-je-reh', emoji: '🪟' },
+    { letter: 'ت', soundFa: 'صدای ت', soundEn: 'Sound /t/', exampleWord: 'تابستان', meaningFa: 'تابستان', meaningEn: 'Summer', pronunciation: 'taa-bes-taan', emoji: '☀️' },
+    { letter: 'د', soundFa: 'صدای د', soundEn: 'Sound /d/', exampleWord: 'درخت', meaningFa: 'درخت', meaningEn: 'Tree', pronunciation: 'de-rakht', emoji: '🌲' },
+    { letter: 'س', soundFa: 'صدای س', soundEn: 'Sound /s/', exampleWord: 'سیب', meaningFa: 'سیب', meaningEn: 'Apple', pronunciation: 'seeb', emoji: '🍎' },
+    { letter: 'م', soundFa: 'صدای م', soundEn: 'Sound /m/', exampleWord: 'ماه', meaningFa: 'ماه', meaningEn: 'Moon', pronunciation: 'maah', emoji: '🌙' },
+    { letter: 'ن', soundFa: 'صدای ن', soundEn: 'Sound /n/', exampleWord: 'نور', meaningFa: 'نور', meaningEn: 'Light', pronunciation: 'noor', emoji: '💡' },
   ],
 };
+
+export interface A0LetterGroup {
+  letter: string;
+  soundSummary: string;
+  examples: Array<{
+    id: string;
+    word: string;
+    soundGuide: string;
+    meaning: string;
+    pronunciation: string;
+    emoji?: string;
+  }>;
+}
+
+/**
+ * Returns every A0 letter grouped with MULTIPLE interactive example words
+ * (covering different sounds of the same letter, e.g. A -> Apple /æ/, Cake /eɪ/, Arm /ɑː/, Ant /æ/).
+ */
+export function getA0LetterGroups(
+  targetLanguage: Language,
+  nativeLanguage: Language
+): A0LetterGroup[] {
+  const baseLang = String(targetLanguage || 'en').split('-')[0].toLowerCase();
+  const useFa = String(nativeLanguage || '').startsWith('fa');
+  const primary = ALPHABET_BY_LANG[baseLang] || ALPHABET_BY_LANG.en;
+  const extras = A0_PHONICS_VARIATIONS[baseLang] || [];
+
+  const byLetter = new Map<string, AlphabetEntry[]>();
+  const order: string[] = [];
+
+  for (const item of [...primary, ...extras]) {
+    if (!byLetter.has(item.letter)) {
+      byLetter.set(item.letter, []);
+      order.push(item.letter);
+    }
+    const list = byLetter.get(item.letter)!;
+    if (!list.some((e) => e.exampleWord.toLowerCase() === item.exampleWord.toLowerCase())) {
+      list.push(item);
+    }
+  }
+
+  return order.map((letter, gIdx) => {
+    const entries = byLetter.get(letter)!;
+    const first = entries[0];
+    return {
+      letter,
+      soundSummary: useFa ? first.soundFa : first.soundEn,
+      examples: entries.map((e, eIdx) => ({
+        id: `a0_grp_${baseLang}_${gIdx}_${eIdx}`,
+        word: e.exampleWord,
+        soundGuide: useFa ? e.soundFa : e.soundEn,
+        meaning: useFa ? e.meaningFa : e.meaningEn,
+        pronunciation: useFa && e.pronunciationFa ? e.pronunciationFa : e.pronunciation,
+        emoji: e.emoji,
+      })),
+    };
+  });
+}
 
 function toA0Card(
   item: AlphabetEntry,

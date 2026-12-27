@@ -135,7 +135,7 @@ public class MainActivity extends Activity {
                     String langOnly = tag.split("[-_]")[0];
                     textToSpeech.setLanguage(new Locale(langOnly));
                 }
-                float clampedRate = Math.max(0.5f, Math.min(1.5f, rate > 0 ? rate : 0.9f));
+                float clampedRate = Math.max(0.35f, Math.min(1.5f, rate > 0 ? rate : 1.0f));
                 textToSpeech.setSpeechRate(clampedRate);
                 String utteranceId = "dour_tts_" + System.currentTimeMillis();
                 int res = textToSpeech.speak(text.trim(), TextToSpeech.QUEUE_FLUSH, null, utteranceId);
