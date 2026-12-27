@@ -814,6 +814,136 @@ export const SHORT_STORIES: ShortStory[] = [
       correctIndex: 1,
     },
   },
+
+  // ======================== REAL-WORLD SITUATIONAL & SOCIAL SLANG ========================
+  {
+    id: 'story_a2_voice_note',
+    level: 'A2',
+    emoji: '📱',
+    readMinutes: 2,
+    topic: { fa: 'پیامک و ویس روزمره', en: 'Texting & Voice Notes' },
+    title: {
+      en: 'A Quick Voice Note on the Way',
+      fa: 'یک ویس کوتاه وسط راه',
+      nl: 'Een kort spraakbericht onderweg',
+      de: 'Eine kurze Sprachnachricht unterwegs',
+    },
+    sentences: [
+      {
+        en: 'Hey! Just a quick heads-up, my bus is stuck in traffic.',
+        fa: 'سلام! فقط خواستم سریع خبر بدم، اتوبوسم تو ترافیک گیر کرده.',
+        nl: 'Hoi! Even een korte update, mijn bus staat vast in het verkeer.',
+        de: 'Hey! Nur kurz zur Info, mein Bus steckt im Stau.',
+      },
+      {
+        en: 'I will be about ten minutes late, so please go ahead and grab a table.',
+        fa: 'حدود ده دقیقه دیرتر می‌رسم، پس لطفاً برو داخل و یه میز بگیر.',
+        nl: 'Ik ben ongeveer tien minuten later, dus pak vast een tafel.',
+        de: 'Ich komme ungefähr zehn Minuten später, schnapp dir schon mal einen Tisch.',
+      },
+      {
+        en: 'No worries at all! Take your time, I am already inside.',
+        fa: 'اصلاً مشکلی نیست! عجله نکن، من الان داخل کافه‌ام.',
+        nl: 'Geen probleem hoor! Doe rustig aan, ik zit al binnen.',
+        de: 'Kein Problem! Lass dir Zeit, ich bin schon drinnen.',
+      },
+      {
+        en: 'Should I order you an iced coffee so it is ready when you get here?',
+        fa: 'برات یه آیس‌کافی سفارش بدم تا وقتی می‌رسی آماده باشه؟',
+        nl: 'Zal ik alvast een ijskoffie voor je bestellen zodat die klaarstaat?',
+        de: 'Soll ich dir schon einen Eiskaffee bestellen, damit er fertig ist?',
+      },
+      {
+        en: 'Yes please, you are a lifesaver! See you in a few.',
+        fa: 'آره لطفاً، خیلی لطف می‌کنی! چند دقیقه دیگه می‌بینمت.',
+        nl: 'Ja graag, je bent een topper! Tot zo.',
+        de: 'Ja bitte, du bist meine Rettung! Bis gleich.',
+      },
+    ],
+    keyWords: [
+      { id: 'kw_a2_headsup', en: 'quick heads-up', fa: 'خبر دادن سریع', nl: 'korte update', de: 'kurz zur Info' },
+      { id: 'kw_a2_noworries', en: 'no worries', fa: 'اصلاً مشکلی نیست', nl: 'geen probleem hoor', de: 'kein Problem' },
+      { id: 'kw_a2_lifesaver', en: 'lifesaver', fa: 'نجات‌دهنده / خیلی لطف کردی', nl: 'een topper', de: 'meine Rettung' },
+    ],
+    question: {
+      prompt: {
+        en: 'Why is the speaker going to be ten minutes late?',
+        fa: 'چرا گوینده قرار است ده دقیقه دیرتر برسد؟',
+        nl: 'Waarom komt de spreker tien minuten later?',
+        de: 'Warum kommt die Person zehn Minuten später?',
+      },
+      options: [
+        { en: 'The bus is stuck in traffic', fa: 'اتوبوس در ترافیک گیر کرده است', nl: 'De bus staat vast in het verkeer', de: 'Der Bus steckt im Stau' },
+        { en: 'They forgot their wallet at home', fa: 'کیف پولش را خانه جا گذاشته', nl: 'Portemonnee thuis vergeten', de: 'Portemonnaie zu Hause vergessen' },
+        { en: 'The café is closed', fa: 'کافه بسته است', nl: 'Het café is dicht', de: 'Das Café ist zu' },
+      ],
+      correctIndex: 0,
+    },
+  },
+  {
+    id: 'story_b1_groupchat',
+    level: 'B1',
+    emoji: '💬',
+    readMinutes: 2,
+    topic: { fa: 'چت و اسلنگ واقعی (غیررسمی)', en: 'Group Chat & Native Slang' },
+    title: {
+      en: 'Weekend Plans in the Group Chat',
+      fa: 'قرار آخر هفته در چت گروهی (اسلنگ روز)',
+      nl: 'Weekendplannen in de groepsapp',
+      de: 'Wochenendpläne im Gruppenchat',
+    },
+    sentences: [
+      {
+        en: 'Hey guys, are we still on for the rooftop hangout tonight, or are we lowkey too tired?',
+        fa: 'بچه‌ها، امشب هنوز پایهٔ دورهمی روف‌تاپ هستیم یا یواشکی همه‌مون خسته‌ایم؟',
+        nl: 'Hey mensen, gaat die fissa vanavond nog door of zijn we stiekem te moe?',
+        de: 'Hey Leute, steht unser Treffen heute Abend noch oder sind wir ehrlich gesagt zu müde?',
+      },
+      {
+        en: 'Wait a sec, let me check the weather — if it is sunny, I am definitely in!',
+        fa: 'یه لحظه صبر کن آب‌وهوا رو چک کنم — اگه آفتابی باشه، صددرصد هستم!',
+        nl: 'W8 ff, ik check het weer — als het zonnig is, ben ik er sws bij!',
+        de: 'Warte kurz, ich checke das Wetter — wenn es sonnig ist, bin ich auf jeden Fall dabei!',
+      },
+      {
+        en: 'Honestly, that cafe we went to last week was peak vibes; let us go back there.',
+        fa: 'راستش اون کافه‌ای که هفتهٔ پیش رفتیم حال‌وهواش محشر بود؛ بیاین دوباره بریم همون‌جا.',
+        nl: 'Eerlijk, dat café van vorige week was echt top; laten we daar weer heen gaan.',
+        de: 'Digga, das Café von letzter Woche war echt mega; lass uns da wieder hingehen.',
+      },
+      {
+        en: 'Fair enough! Count me in — I will bring snacks so nobody gets hangry.',
+        fa: 'قبوله! روی منم حساب کنین — خوراکی می‌آرم که کسی از گرسنگی عصبی نشه.',
+        nl: 'Idd, goed plan! Reken op mij — ik neem snacks mee.',
+        de: 'Isso, gute Idee! Ich bin dabei und bringe Snacks mit.',
+      },
+      {
+        en: 'Note: Save casual slang like "lowkey", "sws/ff", or "Digga/isso" for close friends, never formal emails!',
+        fa: 'نکتهٔ کاربردی: اسلنگ‌های خودمونی مثل «lowkey»، «sws/ff» یا «Digga/isso» فقط برای دوستان صمیمی است، نه ایمیل کاری!',
+        nl: 'Tip: Gebruik straattaal en afkortingen zoals "ff" of "sws" alleen met vrienden, nooit in formele e-mails!',
+        de: 'Tipp: Nutze Jugendsprache wie „Digga“ oder „isso“ nur unter Freunden, niemals in formellen E-Mails!',
+      },
+    ],
+    keyWords: [
+      { id: 'kw_b1_lowkey', en: 'lowkey (casual)', fa: 'یواشکی / ته‌دل (خودمونی)', nl: 'sws (sowieso)', de: 'Digga / isso (Slang)' },
+      { id: 'kw_b1_countmein', en: 'count me in', fa: 'روی منم حساب کن', nl: 'reken op mij', de: 'ich bin dabei' },
+      { id: 'kw_b1_peakvibes', en: 'peak vibes', fa: 'حال‌وهوای عالی / محشر', nl: 'echt top', de: 'echt mega' },
+    ],
+    question: {
+      prompt: {
+        en: 'When is it appropriate to use casual texting slang like "ff/sws" or "Digga"?',
+        fa: 'چه زمانی استفاده از اسلنگ‌های چت مثل «ff/sws» یا «Digga» مناسب است؟',
+        nl: 'Wanneer kun je afkortingen zoals "ff" of "sws" gebruiken?',
+        de: 'Wann passt Jugendsprache wie „Digga“ oder „isso“?',
+      },
+      options: [
+        { en: 'In a job application email', fa: 'در ایمیل درخواست کار', nl: 'In een sollicitatiebrief', de: 'In einer Bewerbungs-E-Mail' },
+        { en: 'Only with close friends in casual chats', fa: 'فقط با دوستان صمیمی در چت‌های خودمونی', nl: 'Alleen met goede vrienden in informele chats', de: 'Nur mit engen Freunden in lockeren Chats' },
+        { en: 'In an official government letter', fa: 'در نامهٔ رسمی اداری', nl: 'In een officiële brief', de: 'In einem offiziellen Brief' },
+      ],
+      correctIndex: 1,
+    },
+  },
 ];
 
 export function getStoriesForLevel(levelFilter: string): ShortStory[] {
