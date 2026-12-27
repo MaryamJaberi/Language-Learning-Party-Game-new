@@ -52463,5 +52463,137 @@
   "cast": [
    "omid"
   ]
+ },
+ "c_the_neighbours_party_until_three_most_weekends": {
+  "kind": "feeling",
+  "cat": "CAT_HOME",
+  "idea": "a tired woman lies awake in bed at night with a pillow pressed over her ears while coloured party lights flash through the wall from the flat next door",
+  "moment": "Close-up of Leila lying in bed at night, wide awake with tired red eyes, pressing a pillow over her ears; the bedroom wall beside her is lit up by flashing pink and green party lights shining through the window from the flat next door, where silhouettes of dancing people are visible; a dark sky with stars outside; each person drawn only once",
+  "show": [
+   "Leila awake in bed at night with tired red eyes",
+   "pillow pressed over her ears",
+   "flashing pink and green party lights on the wall",
+   "silhouettes of dancing people in the flat next door",
+   "dark starry sky"
+  ],
+  "hook": "the pillow over her ears and the party lights on her wall",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_dont_tap_your_card_until_the_amount_is_on_the_screen": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a market stall a woman stops her friend's hand just before the bank card touches a payment terminal whose screen is still blank",
+  "moment": "At a cheese stall at a Dutch market: Nika is about to tap her bank card on a small payment terminal held out by the stall keeper; the terminal's screen is still completely blank and grey; Zara quickly puts her hand on Nika's wrist to stop her, pointing at the blank screen with a warning look; each person drawn only once",
+  "show": [
+   "cheese stall at a Dutch market",
+   "Nika about to tap her bank card",
+   "small payment terminal with a completely blank grey screen",
+   "stall keeper holding the terminal",
+   "Zara stopping Nika's wrist and pointing at the blank screen"
+  ],
+  "hook": "the hand stopping the card above the blank terminal",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "zara"
+  ]
+ },
+ "c_the_layover_is_long_enough_to_leave_the_airport": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "two travellers with small backpacks walk happily out of the airport's sliding doors towards a waiting train into the city, leaving the crowded gate area behind",
+  "moment": "At the exit of a big airport: Adam and Ryan, each with a small backpack and a boarding pass in hand, walk happily through open glass sliding doors towards a train standing at a platform, with city towers and canal houses in the distance; behind them inside, rows of tired travellers sit slumped at a gate; a big aeroplane waits parked on the tarmac; each person drawn only once",
+  "show": [
+   "big airport exit with open glass sliding doors",
+   "Adam and Ryan with small backpacks and boarding passes walking out happily",
+   "train at a platform heading to the city",
+   "city towers and canal houses in the distance",
+   "tired travellers slumped at a gate behind them",
+   "aeroplane parked on the tarmac"
+  ],
+  "hook": "walking out of the airport towards the city while the plane waits",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "ryan"
+  ]
+ },
+ "c_can_we_agree_not_to_bring_the_ex_into_this": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "during a tense talk on the sofa one partner gently turns face-down a phone showing an old photo of a former partner, asking to leave it out",
+  "moment": "On a sofa in a living room: Adam and Nika sit facing each other in a tense talk; on the coffee table between them lies a phone showing a photo of a smiling stranger, a former partner; Adam calmly lays his hand flat on the phone and turns it face-down, looking at Nika with a calm pleading face; Nika, arms crossed, pauses; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "sofa in a living room",
+   "Adam and Nika facing each other",
+   "phone on the coffee table with a photo of a smiling stranger",
+   "Adam's hand turning the phone face-down",
+   "Adam's calm pleading face",
+   "Nika with arms crossed pausing"
+  ],
+  "hook": "turning the phone with the ex's photo face-down",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Okay. Let's just talk about us.",
+  "reply_show": "Nika uncrosses her arms and nods slowly",
+  "reply_tr": {
+   "nl": "Oké. Laten we het gewoon over ons hebben.",
+   "de": "Okay. Reden wir einfach über uns.",
+   "fr": "D'accord. Parlons juste de nous.",
+   "es": "Vale. Hablemos solo de nosotros.",
+   "it": "Va bene. Parliamo solo di noi.",
+   "pt": "Tá bom. Vamos falar só de nós.",
+   "tr": "Tamam. Sadece bizi konuşalım.",
+   "pl": "Dobrze. Porozmawiajmy tylko o nas.",
+   "uk": "Гаразд. Говорімо лише про нас.",
+   "ar": "حسنًا. لنتحدث عنا فقط.",
+   "fa": "باشه. فقط دربارهٔ خودمان حرف بزنیم.",
+   "hi": "ठीक है। बस हमारे बारे में बात करते हैं।",
+   "zh": "好吧。我们只谈我们自己。",
+   "ja": "わかった。私たちのことだけ話そう。",
+   "ko": "알았어. 우리 얘기만 하자."
+  }
  }
 }
