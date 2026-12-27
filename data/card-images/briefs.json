@@ -52098,5 +52098,114 @@
    "yusuf",
    "rosa"
   ]
+ },
+ "c_the_tasting_menu_was_theatre_with_very_little_food": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a fancy restaurant a waiter dramatically lifts a big silver dome with smoke pouring out, revealing one tiny bite on a huge plate, while the hungry diner stares",
+  "moment": "At an elegant restaurant table: a waiter with a flourish lifts a large silver dome and a cloud of white dry-ice smoke rolls out over the table; on the huge white plate underneath sits one single tiny bite with a leaf on top; Adam, holding his knife and fork ready, stares at the tiny bite with a hungry, deadpan face; Nika beside him hides a laugh behind her hand; each person drawn only once",
+  "show": [
+   "elegant restaurant table",
+   "waiter lifting a large silver dome with a flourish",
+   "cloud of white smoke rolling out",
+   "huge white plate with one single tiny bite",
+   "Adam with knife and fork ready, deadpan hungry face",
+   "Nika hiding a laugh"
+  ],
+  "hook": "the huge smoky reveal of one tiny bite",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ]
+ },
+ "c_the_referee_saw_the_handball_the_var_saw_the_narrative": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at home two friends watch a football replay on TV: the referee on screen draws a TV-shape rectangle in the air while the replay pundits draw arrows all over the frozen picture",
+  "moment": "In a living room: Omid and Sam sit on the sofa watching football on a big TV; on the TV a referee draws a rectangle shape in the air with both hands, and a frozen replay box in the corner shows the ball touching a player's arm covered with many drawn arrows and circles; Omid throws both hands up in disbelief while Sam slowly shakes his head; no writing or numbers on the screen; each person drawn only once",
+  "show": [
+   "living room sofa",
+   "big TV showing a referee drawing a rectangle in the air",
+   "replay box of ball touching an arm with many drawn arrows and circles",
+   "Omid throwing his hands up",
+   "Sam shaking his head",
+   "no writing or numbers on the screen"
+  ],
+  "hook": "the replay picture smothered in arrows and circles",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
+ },
+ "c_ill_report_the_broken_streetlight_on_the_council_app": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "on a dark street at night a woman stands under a broken streetlight that only flickers, taking a photo of it with her phone to report it",
+  "moment": "On a dark residential street at night with a bicycle path: Zara stands under a broken streetlight whose lamp only flickers weakly with a few small sparks; she holds up her phone and takes a photo of the lamp, the phone screen showing the picture of the lamp with a small map pin icon, no writing; the next streetlight further away shines brightly; each person drawn only once",
+  "show": [
+   "dark residential street at night",
+   "broken streetlight flickering with small sparks",
+   "Zara holding up her phone photographing the lamp",
+   "phone screen with the lamp photo and a map pin icon, no writing",
+   "the next streetlight further away shining brightly"
+  ],
+  "hook": "photographing the dead lamp with a map pin on the phone",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_ill_back_everything_up_before_the_update": {
+  "kind": "action",
+  "cat": "CAT_HOME",
+  "idea": "at home a man plugs a small external hard drive into his laptop and watches folders being copied across, while a big update arrow waits on the laptop screen",
+  "moment": "At a home desk: Sam plugs a small external hard drive into his laptop with a cable; the laptop screen shows little folder icons flying from the laptop picture into a drive picture with a progress bar, and a big round download arrow icon waiting in the corner; Sam watches carefully with a cup of tea; each person drawn only once",
+  "show": [
+   "home desk",
+   "Sam plugging a small external hard drive into his laptop",
+   "laptop screen with folder icons flying into a drive picture and a progress bar",
+   "big round update arrow icon waiting in the corner",
+   "cup of tea"
+  ],
+  "hook": "folders flying into the drive before the waiting update arrow",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": []
  }
 }
