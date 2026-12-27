@@ -51593,5 +51593,130 @@
    "nika",
    "ryan"
   ]
+ },
+ "c_does_the_rent_include_heating_or_is_that_extra": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "during a flat viewing a young man in a scarf points at the radiator under the window and looks questioningly at the landlord",
+  "moment": "Close-up of only TWO people in an empty flat during a viewing on a cold day: Adam, wrapped in a scarf with his hands in his sleeves, points at a white radiator under the window with a questioning look; the landlord stands beside him holding a set of keys; frost on the window panes; each person drawn only once",
+  "show": [
+   "empty flat on a cold day",
+   "frost on the window panes",
+   "Adam in a scarf, hands in sleeves, pointing at a white radiator",
+   "landlord holding keys"
+  ],
+  "hook": "his finger pointing at the radiator under the frosty window",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ],
+  "reply": "It's included, don't worry.",
+  "reply_show": "the landlord smiles and turns the radiator knob, and warm wavy air rises from it",
+  "reply_tr": {
+   "nl": "Die zit erbij, geen zorgen.",
+   "de": "Die ist inklusive, keine Sorge.",
+   "fr": "C'est compris, ne vous inquiétez pas.",
+   "es": "Está incluida, no te preocupes.",
+   "it": "È incluso, non si preoccupi.",
+   "pt": "Está incluso, pode ficar tranquilo.",
+   "tr": "Dahil, merak etmeyin.",
+   "pl": "Jest wliczone, proszę się nie martwić.",
+   "uk": "Воно включене, не хвилюйтеся.",
+   "ar": "إنها مشمولة، لا تقلق.",
+   "fa": "شامل می‌شه، نگران نباشید.",
+   "hi": "वह शामिल है, चिंता मत कीजिए।",
+   "zh": "包含在内，别担心。",
+   "ja": "含まれていますよ、ご心配なく。",
+   "ko": "포함돼 있어요, 걱정 마세요."
+  }
+ },
+ "c_theyre_nickelanddiming_us_with_extra_fees": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a hotel check-in desk the receptionist keeps adding one small coin after another to a growing row on the counter, while the couple watch with mounting disbelief",
+  "moment": "At a hotel reception desk: the receptionist with a polite smile places yet another small coin at the end of a long growing row of small coins on the counter, a little item beside each coin (a tiny towel, a mini bottle of water, a key card, a little umbrella); Sam and Leila stand at the desk with their suitcase, watching the row grow with disbelief; each person drawn only once",
+  "show": [
+   "hotel reception desk",
+   "receptionist placing yet another small coin at the end of a long row",
+   "a little item beside each coin: tiny towel, mini water bottle, key card, little umbrella",
+   "Sam and Leila with their suitcase watching in disbelief"
+  ],
+  "hook": "a long row of small coins, one for every little thing",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ]
+ },
+ "c_on_the_one_hand_its_convenient_on_the_other_its_expensive": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a woman on her sofa holds a hot delivery food bag in one hand and, in the other, an open purse with only a few coins left, weighing them up like scales",
+  "moment": "On a sofa at home: Zara holds up a warm delivery food bag in one raised hand, steam rising, and in her other raised hand an open purse with only a couple of coins left; her arms are held out like a balance scale and her face is torn between pleasure and worry; each person drawn only once",
+  "show": [
+   "sofa at home",
+   "Zara holding a warm steaming delivery food bag in one hand",
+   "an open purse with only a couple of coins in the other hand",
+   "arms held out like a balance scale",
+   "face torn between pleasure and worry"
+  ],
+  "hook": "food bag and nearly empty purse held out like scales",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ]
+ },
+ "c_i_expect_a_full_refund": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a shop's customer service desk an older man firmly places a broken, smoking toaster on the counter and holds out his open palm, while the clerk looks sheepish",
+  "moment": "At a shop's customer service counter: Yusuf firmly sets down a toaster with a burnt black slice of toast sticking out and a small wisp of smoke; he holds out his open palm towards the clerk with a stern, determined look; the clerk behind the counter scratches her head sheepishly; each person drawn only once",
+  "show": [
+   "shop customer service counter",
+   "toaster with a burnt black slice sticking out and a wisp of smoke",
+   "Yusuf holding out his open palm with a stern look",
+   "clerk scratching her head sheepishly"
+  ],
+  "hook": "the smoking toaster and the open palm",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
  }
 }
