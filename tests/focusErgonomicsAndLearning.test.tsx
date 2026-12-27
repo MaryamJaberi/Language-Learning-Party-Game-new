@@ -67,7 +67,7 @@ describe('Focus, Ergonomics & Learning Flow Tests', () => {
     sound.speakSlow('fiets', 'nl');
     expect(speakSpy).toHaveBeenCalledWith('fiets', 'nl', expect.objectContaining({
       force: true,
-      rate: 0.55
+      rate: 0.45
     }));
   });
 

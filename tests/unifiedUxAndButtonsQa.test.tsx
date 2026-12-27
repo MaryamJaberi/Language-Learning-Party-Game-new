@@ -352,7 +352,7 @@ describe('Unified UX, Modal Accessibility & Button Functional QA', () => {
     try {
       sound.speakNative('Grape', 'en');
       sound.speakSlow('Grape', 'en');
-      expect(spokenRates).toEqual([1.0, 0.55]);
+      expect(spokenRates).toEqual([1.0, 0.45]);
       expect(spokenRates[0] - spokenRates[1]).toBeGreaterThanOrEqual(0.4);
     } finally {
       (window as any).SpeechSynthesisUtterance = origUtterance;
