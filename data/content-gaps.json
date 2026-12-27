@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-12-27T00:12:30.150Z",
+  "summary": {
+    "totalMetaCards": 6910,
+    "totalIllustratedConcepts": 1478,
+    "totalShortStories": 14,
+    "storiesNeedingArt": 14
+  },
+  "cefrLevelGaps": [
+    {
+      "level": "A0",
+      "currentCards": 196,
+      "targetMin": 200,
+      "deficit": 4,
+      "illustratedCards": 95,
+      "illustrationCoveragePct": 48,
+      "priority": "HIGH"
+    },
+    {
+      "level": "A1",
+      "currentCards": 532,
+      "targetMin": 500,
+      "deficit": 0,
+      "illustratedCards": 186,
+      "illustrationCoveragePct": 35,
+      "priority": "OK"
+    },
+    {
+      "level": "A2",
+      "currentCards": 1026,
+      "targetMin": 900,
+      "deficit": 0,
+      "illustratedCards": 426,
+      "illustrationCoveragePct": 42,
+      "priority": "OK"
+    },
+    {
+      "level": "B1",
+      "currentCards": 1000,
+      "targetMin": 900,
+      "deficit": 0,
+      "illustratedCards": 340,
+      "illustrationCoveragePct": 34,
+      "priority": "OK"
+    },
+    {
+      "level": "B2",
+      "currentCards": 1545,
+      "targetMin": 1200,
+      "deficit": 0,
+      "illustratedCards": 216,
+      "illustrationCoveragePct": 14,
+      "priority": "OK"
+    },
+    {
+      "level": "C1",
+      "currentCards": 1902,
+      "targetMin": 1200,
+      "deficit": 0,
+      "illustratedCards": 4,
+      "illustrationCoveragePct": 0,
+      "priority": "MEDIUM"
+    },
+    {
+      "level": "C2",
+      "currentCards": 467,
+      "targetMin": 500,
+      "deficit": 33,
+      "illustratedCards": 8,
+      "illustrationCoveragePct": 2,
+      "priority": "HIGH"
+    }
+  ],
+  "storyCountByLevel": {
+    "A0": 2,
+    "A1": 2,
+    "A2": 3,
+    "B1": 3,
+    "B2": 2,
+    "C1": 2
+  },
+  "recommendedNextBatches": [
+    {
+      "area": "CEFR A0",
+      "priority": "HIGH",
+      "action": "Add 4+ situational cards/dialogues for A0 (currently 196)"
+    },
+    {
+      "area": "CEFR C1",
+      "priority": "MEDIUM",
+      "action": "Create Canva illustrations for C1 sentences (0% covered)"
+    },
+    {
+      "area": "CEFR C2",
+      "priority": "HIGH",
+      "action": "Add 33+ situational cards/dialogues for C2 (currently 467)"
+    },
+    {
+      "area": "Short Stories Art (Canva)",
+      "priority": "HIGH",
+      "action": "Illustrate 14 pending short stories listed in data/card-images/story-briefs.json"
+    }
+  ]
+}

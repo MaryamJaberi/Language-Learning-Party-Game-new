@@ -27,6 +27,7 @@ import { usePWAInstall } from '../usePWAInstall';
 import { isRtlLang } from '../ui';
 import { downloadFileWithBlob } from '../utils/downloadHelper';
 import { isAdminUser } from '../constants';
+import AdminInsightsPanel from './AdminInsightsPanel';
 import { resetPlayerProgress } from '../src/engine/adaptive/storage';
 import { 
   Trophy, 
@@ -1053,6 +1054,7 @@ export const UserProfileModal: React.FC<Props> = ({
 
           {activeTab === 'downloads' && isAdmin && (
             <div className="space-y-3.5 text-start">
+              <AdminInsightsPanel isRTL={isRTL} />
               <div className="p-4 rounded-[22px] bg-slate-50/80 dark:bg-slate-900/40 border border-[var(--line)] space-y-3">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2.5">

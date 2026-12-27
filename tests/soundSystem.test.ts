@@ -208,8 +208,8 @@ describe('Sound System and Audio Synthesizer Verification', () => {
     (window as any).__dourOnAndroidTtsDone();
     expect(onEnd).toHaveBeenCalledTimes(1);
 
-    // Slow speech uses 0.55 rate
+    // Slow speech uses 0.45 rate
     sound.speakSlow('Guten Morgen', 'de');
-    expect(mockSpeak).toHaveBeenCalledWith('Guten Morgen', 'de-DE', 0.55);
+    expect(mockSpeak).toHaveBeenCalledWith('Guten Morgen', 'de-DE', 0.45);
   });
 });

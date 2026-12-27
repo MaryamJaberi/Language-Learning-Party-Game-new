@@ -31,3 +31,13 @@
 ## زبان
 
 - متن‌های رابط کاربری و توضیح‌های PR برای مریم به فارسی نوشته شوند.
+
+## چرخهٔ شرکتیِ مشترک (Antigravity ↔ Claude)
+
+- **دروازهٔ بی‌باگ بودن (CI):** روی هر PR به `main` گردش‌کار `.github/workflows/ci-quality-gate.yml` به‌صورت خودکار `tsc --noEmit`، `node scripts/audit-content-gaps.mjs --check`، `vitest run` و `npm run build` را اجرا می‌کند.
+- **صف کمبود محتوا و عکس داستان‌ها:** اجرای `node scripts/audit-content-gaps.mjs` دو فایل مشترک را به‌روز می‌کند:
+  - `data/content-gaps.json`: کمبودهای دیتابیس به تفکیک سطح CEFR و پوشش تصویر.
+  - `data/card-images/story-briefs.json`: بریف‌های آمادهٔ Canva برای تصویرسازی داستان‌های کوتاه (`story_*.webp`). به محض افزودن تصویر به `public/data/card-images/` و `manifest.json`، نمایشگر داستان (`ShortStoriesView.tsx`) آن را خودکار نشان می‌دهد.
+- **کاوش دنیای واقعی:** گزارش‌ها و پیشنهادهای اسلنگ/موقعیت/UX در `docs/explorer-inbox.md` ثبت می‌شوند؛ محتواهای تأییدشده با تست خودکار به اپ اضافه می‌شوند.
+- **تله‌متری و بازخورد کاربران:** سرویس `src/services/telemetryService.ts` رفتار کاربر و خطاها را در وب و اندروید (گوگل‌پلی، کافه‌بازار، مایکت) در کالکشن‌های `telemetry_events` و `product_feedback` ثبت می‌کند و در پنل ادمین پروفایل قابل مشاهده است.
+

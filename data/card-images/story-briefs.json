@@ -1,0 +1,149 @@
+{
+  "generatedAt": "2026-12-27T00:12:30.148Z",
+  "instructionsForClaude": "Generate warm, flat-editorial Dour-style 3:2 WebP illustrations (matching existing card-images style, no embedded text) and save each file to expectedImageFile, then add an entry to public/data/card-images/manifest.json keyed by story.id. ShortStoriesView.tsx will automatically display the illustration once present.",
+  "totalStories": 14,
+  "illustratedStories": 0,
+  "pendingStories": 14,
+  "queue": [
+    {
+      "id": "story_a0_morning",
+      "level": "A0",
+      "titleEn": "Sara's Morning",
+      "titleFa": "صبحِ سارا",
+      "topicEn": "Morning Routine",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_a0_morning.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"Sara's Morning\" (Morning Routine) for CEFR A0 language learners in the Dour character style."
+    },
+    {
+      "id": "story_a0_park",
+      "level": "A0",
+      "titleEn": "A Cat in the Park",
+      "titleFa": "یک گربه در پارک",
+      "topicEn": "Park & Animals",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_a0_park.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"A Cat in the Park\" (Park & Animals) for CEFR A0 language learners in the Dour character style."
+    },
+    {
+      "id": "story_a1_cafe",
+      "level": "A1",
+      "titleEn": "A Table Near the Window",
+      "titleFa": "میزی کنار پنجره",
+      "topicEn": "At the Café",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_a1_cafe.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"A Table Near the Window\" (At the Café) for CEFR A1 language learners in the Dour character style."
+    },
+    {
+      "id": "story_a1_market",
+      "level": "A1",
+      "titleEn": "Fresh Fruit on Saturday",
+      "titleFa": "میوهٔ تازه در روز شنبه",
+      "topicEn": "At the Market",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_a1_market.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"Fresh Fruit on Saturday\" (At the Market) for CEFR A1 language learners in the Dour character style."
+    },
+    {
+      "id": "story_a2_train",
+      "level": "A2",
+      "titleEn": "The Wrong Platform",
+      "titleFa": "سکوی اشتباه",
+      "topicEn": "Travel & Train",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_a2_train.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"The Wrong Platform\" (Travel & Train) for CEFR A2 language learners in the Dour character style."
+    },
+    {
+      "id": "story_a2_neighbor",
+      "level": "A2",
+      "titleEn": "A Plate of Warm Soup",
+      "titleFa": "یک کاسه سوپ گرم",
+      "topicEn": "Neighbors & Kindness",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_a2_neighbor.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"A Plate of Warm Soup\" (Neighbors & Kindness) for CEFR A2 language learners in the Dour character style."
+    },
+    {
+      "id": "story_b1_bicycle",
+      "level": "B1",
+      "titleEn": "Fixing the Chain in the Rain",
+      "titleFa": "جا انداختن زنجیر زیر باران",
+      "topicEn": "Everyday Challenge",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_b1_bicycle.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"Fixing the Chain in the Rain\" (Everyday Challenge) for CEFR B1 language learners in the Dour character style."
+    },
+    {
+      "id": "story_b1_interview",
+      "level": "B1",
+      "titleEn": "Speaking Without Being Perfect",
+      "titleFa": "صحبت کردن بدون بی‌نقص بودن",
+      "topicEn": "Career & Confidence",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_b1_interview.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"Speaking Without Being Perfect\" (Career & Confidence) for CEFR B1 language learners in the Dour character style."
+    },
+    {
+      "id": "story_b2_deadline",
+      "level": "B2",
+      "titleEn": "Cutting the Noise Before Launch",
+      "titleFa": "حذف حاشیه‌ها پیش از انتشار",
+      "topicEn": "Teamwork & Priorities",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_b2_deadline.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"Cutting the Noise Before Launch\" (Teamwork & Priorities) for CEFR B2 language learners in the Dour character style."
+    },
+    {
+      "id": "story_b2_bookshop",
+      "level": "B2",
+      "titleEn": "The Corner Bookshop",
+      "titleFa": "کتاب‌فروشی گوشهٔ خیابان",
+      "topicEn": "Culture & City Life",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_b2_bookshop.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"The Corner Bookshop\" (Culture & City Life) for CEFR B2 language learners in the Dour character style."
+    },
+    {
+      "id": "story_c1_silence",
+      "level": "C1",
+      "titleEn": "The Art of a Three-Second Pause",
+      "titleFa": "هنرِ مکثِ سه‌ثانیه‌ای",
+      "topicEn": "Communication & Nuance",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_c1_silence.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"The Art of a Three-Second Pause\" (Communication & Nuance) for CEFR C1 language learners in the Dour character style."
+    },
+    {
+      "id": "story_c1_archive",
+      "level": "C1",
+      "titleEn": "Margin Notes From Another Century",
+      "titleFa": "حاشیه‌نویسی‌هایی از قرنی دیگر",
+      "topicEn": "Memory & Discovery",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_c1_archive.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"Margin Notes From Another Century\" (Memory & Discovery) for CEFR C1 language learners in the Dour character style."
+    },
+    {
+      "id": "story_a2_voice_note",
+      "level": "A2",
+      "titleEn": "A Quick Voice Note on the Way",
+      "titleFa": "یک ویس کوتاه وسط راه",
+      "topicEn": "Texting & Voice Notes",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_a2_voice_note.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"A Quick Voice Note on the Way\" (Texting & Voice Notes) for CEFR A2 language learners in the Dour character style."
+    },
+    {
+      "id": "story_b1_groupchat",
+      "level": "B1",
+      "titleEn": "Weekend Plans in the Group Chat",
+      "titleFa": "قرار آخر هفته در چت گروهی (اسلنگ روز)",
+      "topicEn": "Group Chat & Native Slang",
+      "status": "todo",
+      "expectedImageFile": "public/data/card-images/story_b1_groupchat.webp",
+      "canvaBrief": "Warm, friendly flat-vector illustration (3:2 ratio, no text/letters) depicting \"Weekend Plans in the Group Chat\" (Group Chat & Native Slang) for CEFR B1 language learners in the Dour character style."
+    }
+  ]
+}

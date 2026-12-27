@@ -62,6 +62,7 @@ import { tx, txt } from './i18n/runtime';
 import { mixPatternCardsIntoSession } from './patterns';
 import { initThemeSystem } from './themeManager';
 import { recordCompletedRound } from './src/services/retentionService';
+import { initTelemetryLifecycle, trackEvent } from './src/services/telemetryService';
 import BlitzDuelModal from './components/BlitzDuelModal';
 
 type ScreenType = 'INTRO' | 'LANGUAGE_SELECT' | 'CATEGORIES' | 'SETUP' | 'PLAYERS' | 'SEATING_CONFIRM' | 'GAME' | 'HISTORY' | 'HELP' | 'ONLINE_LOBBY' | 'ONLINE_GAME' | 'SINGLE_PLAYER' | 'SINGLE_REPORT' | 'DUEL_GAME' | 'ONLINE_DUEL' | 'LEITNER' | 'DICTIONARY';
@@ -245,6 +246,20 @@ const App: React.FC = () => {
       document.documentElement.lang = settings.language;
     }
   }, [settings.language]);
+
+  // Lightweight privacy-safe telemetry (Web + Android: Play / Bazaar / Myket)
+  useEffect(() => {
+    initTelemetryLifecycle(settings.language);
+  }, []);
+
+  useEffect(() => {
+    trackEvent('screen_view', {
+      screen: String(screen),
+      uiLang: settings.language,
+      targetLang: settings.targetLanguages?.[0],
+      cefrLevel: settings.cefrLevel,
+    });
+  }, [screen, settings.language, settings.targetLanguages, settings.cefrLevel]);
 
   // Game Feel Screen Shake Subscription
   const [shakeStyle, setShakeStyle] = useState<React.CSSProperties>({});

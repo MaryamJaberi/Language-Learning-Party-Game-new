@@ -288,6 +288,37 @@ service cloud.firestore {
         request.resource.data.createdAt.size() <= 40;
     }
 
+    // Product Behavior Telemetry (Web + Android: Play / Bazaar / Myket)
+    // - Anyone using the app can append a strictly validated event document (create-only)
+    // - Only Admin can read or clean up telemetry
+    match /telemetry_events/{eventId} {
+      allow read, update, delete: if isAdmin();
+      allow create: if
+        request.resource.data.keys().hasAll(['event', 'sessionId', 'platform', 'storeChannel', 'screen', 'createdAt']) &&
+        request.resource.data.keys().hasOnly(['event', 'sessionId', 'platform', 'storeChannel', 'screen', 'targetLang', 'uiLang', 'cefrLevel', 'meta', 'createdAt']) &&
+        request.resource.data.event in ['session_start', 'screen_view', 'feature_used', 'story_open', 'story_complete', 'round_complete', 'drop_off', 'js_error', 'user_feedback'] &&
+        request.resource.data.sessionId is string && request.resource.data.sessionId.size() >= 2 && request.resource.data.sessionId.size() <= 64 &&
+        request.resource.data.platform in ['android', 'pwa', 'web'] &&
+        request.resource.data.storeChannel in ['play', 'bazaar', 'myket', 'web'] &&
+        request.resource.data.screen is string && request.resource.data.screen.size() >= 1 && request.resource.data.screen.size() <= 64 &&
+        request.resource.data.createdAt is string && request.resource.data.createdAt.size() >= 8 && request.resource.data.createdAt.size() <= 40;
+    }
+
+    // In-App User Feedback (rating + optional comment)
+    match /product_feedback/{feedbackId} {
+      allow read, update, delete: if isAdmin();
+      allow create: if
+        request.resource.data.keys().hasAll(['sessionId', 'platform', 'storeChannel', 'context', 'rating', 'comment', 'createdAt']) &&
+        request.resource.data.keys().hasOnly(['sessionId', 'platform', 'storeChannel', 'context', 'rating', 'comment', 'targetLang', 'cefrLevel', 'createdAt']) &&
+        request.resource.data.sessionId is string && request.resource.data.sessionId.size() >= 2 && request.resource.data.sessionId.size() <= 64 &&
+        request.resource.data.platform in ['android', 'pwa', 'web'] &&
+        request.resource.data.storeChannel in ['play', 'bazaar', 'myket', 'web'] &&
+        request.resource.data.context is string && request.resource.data.context.size() >= 1 && request.resource.data.context.size() <= 64 &&
+        request.resource.data.rating is int && request.resource.data.rating >= 1 && request.resource.data.rating <= 5 &&
+        request.resource.data.comment is string && request.resource.data.comment.size() <= 400 &&
+        request.resource.data.createdAt is string && request.resource.data.createdAt.size() >= 8 && request.resource.data.createdAt.size() <= 40;
+    }
+
     // Default deny for any unspecified collection
     match /{document=**} {
       allow read, write: if false;

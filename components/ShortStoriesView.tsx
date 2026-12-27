@@ -4,6 +4,11 @@ import { getStoriesForLevel, type ShortStory, type StoryLang } from '../src/data
 import { tx, uiDigits } from '../i18n/runtime';
 import { isRtlLang } from '../ui';
 import { sound } from '../soundManager';
+import { loadManifest } from './CardImage';
+import { resolveCardImageUrl } from '../contentStore';
+import { ResilientImg } from '../src/visual/ArtImage';
+import QuickFeedbackPrompt from './QuickFeedbackPrompt';
+import { trackEvent } from '../src/services/telemetryService';
 import {
   enrollDictionaryItemInLeitner,
   getMasteryMap,
@@ -26,7 +31,27 @@ export default function ShortStoriesView({ target, native, isRTL, levelFilter }:
   const [isPlayingFull, setIsPlayingFull] = useState(false);
   const [selectedAnswer, setSelectedAnswer] = useState<number | null>(null);
   const [mastery, setMastery] = useState<MasteryMap>(() => getMasteryMap());
+  const [storyImages, setStoryImages] = useState<Record<string, string>>({});
+  const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
   const playbackCancelRef = useRef(false);
+
+  // Automatically pick up Canva illustrations for stories as soon as they appear in manifest.json
+  useEffect(() => {
+    let alive = true;
+    loadManifest()
+      .then((m) => {
+        if (!alive) return;
+        const out: Record<string, string> = {};
+        for (const [k, v] of Object.entries(m)) {
+          if (k.startsWith('story_')) out[k] = resolveCardImageUrl(v.file);
+        }
+        setStoryImages(out);
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   const activeStory: ShortStory | null = useMemo(() => {
     if (!selectedId) return null;
@@ -150,6 +175,18 @@ export default function ShortStoriesView({ target, native, isRTL, levelFilter }:
 
         {/* Story Header + Full Playback Controls */}
         <div className="rounded-2xl border border-[var(--line)] bg-[var(--panel)] p-4 space-y-3 text-start">
+          {storyImages[activeStory.id] && !failedImages[activeStory.id] && (
+            <div className="w-full overflow-hidden rounded-xl bg-[var(--bg)]" style={{ aspectRatio: '3 / 2' }}>
+              <ResilientImg
+                src={storyImages[activeStory.id]}
+                alt={activeStory.title[target]}
+                loading="eager"
+                decoding="async"
+                onFail={() => setFailedImages((prev) => ({ ...prev, [activeStory.id]: true }))}
+                className="block w-full h-full object-cover"
+              />
+            </div>
+          )}
           <div className="flex items-start justify-between gap-3">
             <div className="space-y-1 min-w-0">
               <div className="flex items-center gap-2 flex-wrap">
@@ -352,8 +389,17 @@ export default function ShortStoriesView({ target, native, isRTL, levelFilter }:
                   data-testid={`story-q-opt-${idx}`}
                   onClick={() => {
                     setSelectedAnswer(idx);
-                    if (idx === q.correctIndex) sound.playCorrect();
-                    else sound.playClick();
+                    if (idx === q.correctIndex) {
+                      sound.playCorrect();
+                      trackEvent('story_complete', {
+                        screen: 'SHORT_STORY',
+                        targetLang: target,
+                        cefrLevel: activeStory.level,
+                        meta: { storyId: activeStory.id, correct: true },
+                      });
+                    } else {
+                      sound.playClick();
+                    }
                   }}
                   className={`w-full min-h-[40px] px-3 py-2 rounded-xl border text-xs font-black text-start flex items-center justify-between gap-2 cursor-pointer transition-all ${style}`}
                 >
@@ -371,6 +417,15 @@ export default function ShortStoriesView({ target, native, isRTL, levelFilter }:
             </div>
           )}
         </div>
+
+        <QuickFeedbackPrompt
+          context={`story:${activeStory.id}`}
+          isRTL={isRTL}
+          targetLang={target}
+          cefrLevel={activeStory.level}
+          titleFa="این داستان چطور بود؟ بازخوردت کمک می‌کنه داستان‌های بهتری بسازیم"
+          titleEn="How was this story? Your feedback helps us craft better ones"
+        />
       </div>
     );
   }
@@ -405,10 +460,28 @@ export default function ShortStoriesView({ target, native, isRTL, levelFilter }:
             data-testid={`story-card-${story.id}`}
             onClick={() => {
               sound.playClick();
+              trackEvent('story_open', {
+                screen: 'SHORT_STORY',
+                targetLang: target,
+                cefrLevel: story.level,
+                meta: { storyId: story.id },
+              });
               setSelectedId(story.id);
             }}
             className="w-full rounded-2xl border border-[var(--line)] bg-[var(--panel)] hover:border-[var(--lapis)]/60 p-4 text-start flex flex-col justify-between gap-3 cursor-pointer active:scale-[0.99] transition-all shadow-xs"
           >
+            {storyImages[story.id] && !failedImages[story.id] && (
+              <div className="w-full overflow-hidden rounded-xl bg-[var(--bg)]" style={{ aspectRatio: '3 / 2' }}>
+                <ResilientImg
+                  src={storyImages[story.id]}
+                  alt={story.title[target]}
+                  loading="lazy"
+                  decoding="async"
+                  onFail={() => setFailedImages((prev) => ({ ...prev, [story.id]: true }))}
+                  className="block w-full h-full object-cover"
+                />
+              </div>
+            )}
             <div className="flex items-start justify-between gap-3">
               <div className="space-y-1 min-w-0">
                 <div className="flex items-center gap-1.5 flex-wrap">
