@@ -51718,5 +51718,133 @@
   "cast": [
    "yusuf"
   ]
+ },
+ "c_provided_the_shop_is_still_open_ill_grab_milk_on_the_way": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the evening a man putting on his coat at the front door holds up an empty milk carton to his wife in the kitchen, with a corner shop's lit window visible down the street",
+  "moment": "Close-up of only TWO people at the front door of a home in the early evening: Sam, coat half on and keys in hand, holds up an empty milk carton tipped upside down to show it's empty; Leila in the kitchen doorway nods; through the open front door a small corner shop with its lights still on is visible at the end of the street; each person drawn only once",
+  "show": [
+   "front door of a home in the early evening",
+   "Sam with coat half on and keys, holding up an empty upside-down milk carton",
+   "Leila in the kitchen doorway nodding",
+   "small corner shop with lights still on at the end of the street"
+  ],
+  "hook": "the empty upside-down milk carton and the shop light still on",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "base",
+   "leila"
+  ],
+  "reply": "Thanks, and some bread if they have it.",
+  "reply_show": "Leila holds up a bread bag that is also nearly empty",
+  "reply_tr": {
+   "nl": "Bedankt, en wat brood als ze dat hebben.",
+   "de": "Danke, und etwas Brot, wenn sie welches haben.",
+   "fr": "Merci, et du pain s'il en reste.",
+   "es": "Gracias, y algo de pan si tienen.",
+   "it": "Grazie, e un po' di pane se ce l'hanno.",
+   "pt": "Obrigada, e um pouco de pão se tiver.",
+   "tr": "Sağ ol, varsa biraz da ekmek al.",
+   "pl": "Dzięki, i trochę chleba, jeśli będą mieli.",
+   "uk": "Дякую, і трохи хліба, якщо буде.",
+   "ar": "شكرًا، وبعض الخبز إن وُجد.",
+   "fa": "مرسی، اگه داشتن نون هم بگیر.",
+   "hi": "शुक्रिया, और अगर हो तो थोड़ी ब्रेड भी।",
+   "zh": "谢谢，有的话再买点面包。",
+   "ja": "ありがとう、あったらパンもお願い。",
+   "ko": "고마워, 있으면 빵도 좀 사 와."
+  }
+ },
+ "c_theres_no_point_in_arguing_with_the_waiter_about_the_recipe": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a restaurant a man waves his fork at his plate to complain to the waiter, who only shrugs and points towards the closed kitchen door, while his wife gently pulls his arm back",
+  "moment": "At a restaurant table: Omid holds up his fork over a plate of food and opens his mouth to complain; the young waiter beside the table shrugs with both palms up and points over his shoulder at a closed kitchen door with a round window, where a chef's hat is just visible; Zara gently puts her hand on Omid's arm to calm him, shaking her head with a smile; each person drawn only once",
+  "show": [
+   "restaurant table",
+   "Omid holding up his fork over his plate, about to complain",
+   "young waiter shrugging, pointing at a closed kitchen door with a round window",
+   "a chef's hat visible in the round window",
+   "Zara's hand on Omid's arm, shaking her head with a smile"
+  ],
+  "hook": "the waiter's shrug and thumb pointing at the kitchen door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ]
+ },
+ "c_they_cancelled_the_last_bus_and_left_us_with_a_taxi_monopoly": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "late at night at an empty bus stop a group of tired people watch the only taxi waiting, its driver grinning and leaning out, while a bus shelter screen shows a red cross",
+  "moment": "At a dark bus stop late at night: Nika, Adam and an older stranger stand under the shelter looking tired and annoyed; the shelter's little display shows only a big red cross, no writing; right beside the stop a single taxi waits with its roof light on and the driver leaning out of the window with a smug grin; the road behind is completely empty of buses; each person drawn only once",
+  "show": [
+   "dark bus stop late at night",
+   "Nika, Adam and an older stranger tired and annoyed",
+   "shelter display showing only a big red cross, no writing",
+   "single taxi with roof light on, driver leaning out with a smug grin",
+   "empty road with no bus"
+  ],
+  "hook": "the lone taxi's smug driver next to the red cross on the bus display",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ]
+ },
+ "c_id_rather_eat_standing_than_wait_another_forty_minutes": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "in a crowded busy eatery, a hungry young man gives up on the long queue for tables and happily eats his food standing at a narrow ledge by the window",
+  "moment": "Inside a crowded casual eatery: a long queue of people waits by a rope for a table, all looking bored; Ryan has stepped out of the queue and stands at a narrow window ledge, happily eating a big wrap with a drink beside him; each person drawn only once",
+  "show": [
+   "crowded casual eatery",
+   "long queue of bored people waiting at a rope for a table",
+   "Ryan standing at a narrow window ledge",
+   "Ryan happily eating a big wrap, drink beside him"
+  ],
+  "hook": "eating happily at the ledge beside the long waiting queue",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "ryan"
+  ]
  }
 }
