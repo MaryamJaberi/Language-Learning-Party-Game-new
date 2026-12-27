@@ -52335,5 +52335,133 @@
    "ja": "確かに、もっと空いている週を探そう。",
    "ko": "맞는 말이야, 좀 한가한 주를 찾아보자."
   }
+ },
+ "c_the_bins_go_out_on_tuesday_night_not_wednesday_morning": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the morning a man in his dressing gown runs after the rubbish truck that is already driving away, dragging his wheelie bin, while a neighbour's bin stands neatly emptied at the kerb",
+  "moment": "On a Dutch residential street in the morning: Sam in a dressing gown and slippers drags a full green wheelie bin along the pavement, waving at a rubbish truck that is already driving away at the end of the street; at the kerb next door a neighbour's bin stands neatly with its lid open and empty; Leila watches from the front door with arms crossed and a knowing look; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "Dutch residential street in the morning",
+   "Sam in dressing gown and slippers dragging a full green wheelie bin",
+   "rubbish truck already driving away at the end of the street",
+   "neighbour's emptied bin standing neatly at the kerb",
+   "Leila at the front door with arms crossed"
+  ],
+  "hook": "dragging the full bin after the truck that already left",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ],
+  "reply": "Fine, I'll put it out the night before next time.",
+  "reply_show": "Sam stops, out of breath, and gives a sheepish thumbs up to Leila",
+  "reply_tr": {
+   "nl": "Goed, volgende keer zet ik hem de avond ervoor buiten.",
+   "de": "Gut, nächstes Mal stelle ich sie am Abend vorher raus.",
+   "fr": "D'accord, la prochaine fois je la sors la veille.",
+   "es": "Vale, la próxima vez lo saco la noche anterior.",
+   "it": "Va bene, la prossima volta lo metto fuori la sera prima.",
+   "pt": "Tá bom, da próxima vez ponho na noite anterior.",
+   "tr": "Tamam, bir dahaki sefere önceki akşam çıkarırım.",
+   "pl": "Dobra, następnym razem wystawię go wieczorem.",
+   "uk": "Гаразд, наступного разу винесу звечора.",
+   "ar": "حسنًا، المرة القادمة سأخرجه في الليلة السابقة.",
+   "fa": "باشه، دفعهٔ بعد شبِ قبل می‌گذارمش بیرون.",
+   "hi": "ठीक है, अगली बार रात को ही बाहर रख दूँगा।",
+   "zh": "好吧，下次我前一天晚上就拿出去。",
+   "ja": "わかった、次は前の晩に出すよ。",
+   "ko": "알았어, 다음엔 전날 밤에 내놓을게."
+  }
+ },
+ "c_were_in_a_bidding_war_we_cant_actually_win": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at a house viewing a young couple hold up one small hand of coins while beside them other buyers hold up huge stacks and bags of money towards the estate agent",
+  "moment": "In front of a small Dutch terraced house for sale: Adam and Nika hold out a small handful of coins towards a smiling estate agent; right beside them a line of other buyers push forward with tall stacks of coins and big bulging money bags, raising them higher and higher; Adam's face falls as he looks at the bags; no price tags or numbers; each person drawn only once",
+  "show": [
+   "small Dutch terraced house for sale",
+   "Adam and Nika holding out a small handful of coins",
+   "estate agent in front of the house",
+   "other buyers raising tall coin stacks and bulging money bags",
+   "Adam's falling face",
+   "no price tags or numbers"
+  ],
+  "hook": "their small handful of coins next to the tall stacks and bags",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ]
+ },
+ "c_how_long_have_you_been_feeling_like_this": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a woman sits down next to her quiet, pale friend on a sofa, gently putting a hand on her shoulder and asking with concern, a pile of untouched tissues and a cold cup of tea in front of them",
+  "moment": "In a living room: Zara sits slumped on a sofa wrapped in a blanket, pale and tired with dark rings under her eyes, a box of tissues and an untouched cup of tea on the table; Leila sits down close beside her, leaning in with a worried caring face and one gentle hand on Zara's shoulder; each person drawn only once",
+  "show": [
+   "living room sofa",
+   "Zara slumped in a blanket, pale and tired with dark rings under her eyes",
+   "box of tissues and an untouched cup of tea",
+   "Leila leaning in with a worried caring face, hand on Zara's shoulder"
+  ],
+  "hook": "the gentle hand on the shoulder and the worried lean-in",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "leila"
+  ]
+ },
+ "c_ill_freeze_the_card_and_order_a_replacement_today": {
+  "kind": "action",
+  "cat": "CAT_CITY",
+  "idea": "on a busy street a man pats his empty coat pockets in panic, then taps a snowflake button on his banking app to freeze his lost card",
+  "moment": "On a busy shopping street: Omid stands with his empty wallet open in one hand, the card slot visibly empty; with the other hand he taps a big snowflake button on his phone screen, beside a small picture of a bank card covered in ice, no writing; his face is worried but determined; each person drawn only once",
+  "show": [
+   "busy shopping street",
+   "Omid holding an open wallet with an empty card slot",
+   "phone screen with a big snowflake button and a small bank card covered in ice, no writing",
+   "his worried but determined face"
+  ],
+  "hook": "the ice-covered card picture and the snowflake button",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid"
+  ]
  }
 }
