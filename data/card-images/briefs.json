@@ -52207,5 +52207,133 @@
    "music notes or sound marks"
   ],
   "cast": []
+ },
+ "c_the_kitchen_sent_it_back_out_without_fixing_the_seasoning": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a restaurant a waiter puts back down the same bland soup a woman had returned, and she reaches for the salt shaker herself with a resigned look",
+  "moment": "At a restaurant table: a waiter sets a bowl of soup back down in front of Rosa, the same bowl with the same single basil leaf in the same spot; Rosa, unimpressed, already reaches for the salt and pepper shakers herself with a resigned sigh; her friend Leila across the table raises her eyebrows; each person drawn only once",
+  "show": [
+   "restaurant table",
+   "waiter setting the same bowl of soup back down, same basil leaf in the same spot",
+   "Rosa reaching for the salt and pepper shakers herself",
+   "Rosa's resigned unimpressed face",
+   "Leila raising her eyebrows"
+  ],
+  "hook": "Rosa grabbing the salt shaker herself the moment the soup comes back",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "rosa",
+   "leila"
+  ]
+ },
+ "c_ill_work_from_home_if_the_trains_are_cancelled_again": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the morning a man in work clothes looks at his phone showing a train with a red cross, then puts his bag down and opens his laptop at the kitchen table",
+  "moment": "In a home kitchen in the morning: Sam in a shirt and tie, coat half on, looks at his phone whose screen shows a small train picture with a big red cross over it, no writing; with his other hand he is already setting his laptop down on the kitchen table beside a coffee mug; his work bag sits by the door; each person drawn only once",
+  "show": [
+   "home kitchen in the morning",
+   "Sam in shirt and tie, coat half on",
+   "phone screen with a train picture and a big red cross, no writing",
+   "laptop being set down on the kitchen table beside a coffee mug",
+   "work bag by the door"
+  ],
+  "hook": "the red-crossed train on the phone while the laptop lands on the kitchen table",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": []
+ },
+ "c_the_files_too_big_for_email_ill_drop_it_on_the_drive": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a young woman shows a friend her laptop where a huge envelope is stuck in a tiny mail slot, and drags the file into a cloud folder instead",
+  "moment": "At a cafe table: Nika turns her laptop towards Adam; on the screen a huge fat file icon is stuck, squashed against a tiny envelope icon that it cannot fit into, and Nika's finger is already dragging it across to a big friendly cloud folder icon; Adam leans in and nods; no writing on the screen; each person drawn only once",
+  "show": [
+   "cafe table",
+   "Nika turning her laptop towards Adam",
+   "screen: huge fat file icon squashed against a tiny envelope icon",
+   "her finger dragging it to a big cloud folder icon",
+   "Adam leaning in and nodding",
+   "no writing on the screen"
+  ],
+  "hook": "the fat file that will not fit into the tiny envelope",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ]
+ },
+ "c_im_inclined_to_agree_with_one_reservation": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a kitchen table a man shows his wife a holiday brochure picture of a beach, and she nods yes but holds up one finger and points at a small picture of a crowded beach",
+  "moment": "At a kitchen table: Omid excitedly holds open a brochure with a big picture of a sunny beach with palm trees, no writing; Zara nods with a small smile but holds up one finger and taps a tiny second picture in the corner of the page showing the same beach packed with crowds of umbrellas; Omid's smile freezes as he looks at it; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "kitchen table",
+   "Omid holding a brochure with a big sunny beach picture, no writing",
+   "Zara nodding but holding up one finger",
+   "Zara tapping a tiny corner picture of the beach packed with umbrellas",
+   "Omid's smile freezing"
+  ],
+  "hook": "the nod together with the one raised finger",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara"
+  ],
+  "reply": "Fair point, let's look for a quieter week.",
+  "reply_show": "Omid turns the brochure page, still smiling",
+  "reply_tr": {
+   "nl": "Goed punt, laten we een rustigere week zoeken.",
+   "de": "Guter Punkt, suchen wir eine ruhigere Woche.",
+   "fr": "Bonne remarque, cherchons une semaine plus calme.",
+   "es": "Buena observación, busquemos una semana más tranquila.",
+   "it": "Giusto, cerchiamo una settimana più tranquilla.",
+   "pt": "Bem lembrado, vamos procurar uma semana mais calma.",
+   "tr": "Haklısın, daha sakin bir hafta bakalım.",
+   "pl": "Słuszna uwaga, poszukajmy spokojniejszego tygodnia.",
+   "uk": "Слушно, пошукаймо спокійніший тиждень.",
+   "ar": "معك حق، لنبحث عن أسبوع أهدأ.",
+   "fa": "حرف درستی است، بیا یک هفتهٔ خلوت‌تر پیدا کنیم.",
+   "hi": "सही बात है, कोई शांत हफ़्ता ढूँढते हैं।",
+   "zh": "说得对，我们找个人少点的星期吧。",
+   "ja": "確かに、もっと空いている週を探そう。",
+   "ko": "맞는 말이야, 좀 한가한 주를 찾아보자."
+  }
  }
 }
