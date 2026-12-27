@@ -52850,5 +52850,135 @@
   "cast": [
    "adam"
   ]
+ },
+ "c_i_need_a_receipt_please": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a bakery counter a customer who has just paid holds out an open hand for the little paper receipt, while the baker tears it off the till",
+  "moment": "At a Dutch bakery counter with bread and pastries behind glass: Omid has just paid and holds a paper bag of bread in one hand, holding out his other open palm; Zara behind the counter tears a small white paper strip off the till printer and hands it to him with a smile; the strip shows only small grey lines, no writing or numbers; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "Dutch bakery counter with bread and pastries",
+   "Omid holding a paper bag of bread",
+   "Omid holding out his open palm",
+   "Zara tearing a small white paper strip off the till printer",
+   "strip with only grey lines, no writing or numbers"
+  ],
+  "hook": "the little paper strip torn off the till into his open hand",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Of course, here you go.",
+  "reply_show": "Zara places the paper strip in his palm",
+  "reply_tr": {
+   "nl": "Natuurlijk, alstublieft.",
+   "de": "Natürlich, bitte schön.",
+   "fr": "Bien sûr, voilà.",
+   "es": "Claro, aquí tiene.",
+   "it": "Certo, ecco a lei.",
+   "pt": "Claro, aqui está.",
+   "tr": "Tabii, buyurun.",
+   "pl": "Oczywiście, proszę.",
+   "uk": "Звісно, тримайте.",
+   "ar": "بالطبع، تفضل.",
+   "fa": "حتماً، بفرمایید.",
+   "hi": "ज़रूर, यह लीजिए।",
+   "zh": "当然，给您。",
+   "ja": "もちろんです、どうぞ。",
+   "ko": "물론이죠, 여기 있어요."
+  }
+ },
+ "c_the_tracking_hasnt_updated_since_monday_morning": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a young man sits on the sofa refreshing a parcel tracking map on his laptop, the little parcel icon stuck in the same spot, while an empty space waits by the front door",
+  "moment": "In a living room: Ryan sits cross-legged on the sofa, fully dressed in a hoodie and jeans, staring at his laptop; the screen shows a simple map with a dotted route and a small parcel icon stuck halfway with a cobweb drawn on it, no writing; he presses refresh with a bored, fed-up face; by the front door an empty doormat waits; each person drawn only once",
+  "show": [
+   "living room sofa",
+   "Ryan cross-legged in hoodie and jeans staring at a laptop",
+   "laptop screen with a map, dotted route and a parcel icon stuck halfway with a cobweb, no writing",
+   "empty doormat by the front door",
+   "his fed-up face"
+  ],
+  "hook": "the cobweb on the stuck parcel icon",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "ryan"
+  ]
+ },
+ "c_ill_request_a_callback_rather_than_sit_in_the_queue": {
+  "kind": "action",
+  "cat": "CAT_HOME",
+  "idea": "a woman who has been on hold forever with her phone on speaker presses the callback button and gets up to water her plants instead",
+  "moment": "At home: Leila taps a big green button with a small phone-and-curved-arrow icon on her phone, which lies on the kitchen table on speaker showing a long row of grey waiting dots, no writing; she is already standing up from her chair with a watering can in her other hand, heading to her plants by the window with a relieved smile; each person drawn only once",
+  "show": [
+   "kitchen table",
+   "phone on speaker showing a long row of grey waiting dots, no writing",
+   "big green callback button with a phone-and-curved-arrow icon",
+   "Leila tapping it while standing up",
+   "watering can in her other hand",
+   "plants by the window",
+   "her relieved smile"
+  ],
+  "hook": "tapping the callback button and walking off with the watering can",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_has_the_outage_been_acknowledged_officially_yet": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "on a dark street during a power cut neighbours stand outside with torches and phones, one checks the energy company's page that still shows a cheerful green tick",
+  "moment": "On a Dutch street at dusk during a power cut: every window and streetlight is dark; neighbours stand outside their front doors with torches; Adam holds up his phone towards Nika, the screen showing a big cheerful green tick and a little lit lightbulb icon, no writing; Nika looks from the phone to the dark houses with raised eyebrows; each person drawn only once",
+  "show": [
+   "Dutch street at dusk with all windows and streetlights dark",
+   "neighbours outside with torches",
+   "Adam showing his phone with a big green tick and a lit lightbulb icon, no writing",
+   "Nika looking from the phone to the dark houses, eyebrows raised"
+  ],
+  "hook": "the cheerful green tick on the phone in a street of dark houses",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ]
  }
 }
