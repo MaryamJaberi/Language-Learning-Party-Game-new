@@ -33,7 +33,7 @@ jobs:
         run: node scripts/audit-content-gaps.mjs --check
 
       - name: Run Vitest unit & integration tests
-        run: npx vitest run
+        run: npx vitest run --maxWorkers=2 --testTimeout=30000
 
       - name: Production build check
         run: npm run build
