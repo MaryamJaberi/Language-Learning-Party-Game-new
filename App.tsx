@@ -63,13 +63,17 @@ import { mixPatternCardsIntoSession } from './patterns';
 import { initThemeSystem } from './themeManager';
 import { recordCompletedRound } from './src/services/retentionService';
 import { initTelemetryLifecycle, trackEvent } from './src/services/telemetryService';
+import { reportBug } from './src/services/bugInventoryService';
 import BlitzDuelModal from './components/BlitzDuelModal';
+
+const PENDING_SCREEN_KEY = 'dor_pending_screen_after_reload';
 
 type ScreenType = 'INTRO' | 'LANGUAGE_SELECT' | 'CATEGORIES' | 'SETUP' | 'PLAYERS' | 'SEATING_CONFIRM' | 'GAME' | 'HISTORY' | 'HELP' | 'ONLINE_LOBBY' | 'ONLINE_GAME' | 'SINGLE_PLAYER' | 'SINGLE_REPORT' | 'DUEL_GAME' | 'ONLINE_DUEL' | 'LEITNER' | 'DICTIONARY';
 
 interface ErrorBoundaryProps {
   children: React.ReactNode;
   isRTL: boolean;
+  currentScreen: ScreenType;
   onResetHome: () => void;
 }
 
@@ -83,14 +87,29 @@ class AppErrorBoundary extends Component<ErrorBoundaryProps, { hasError: boolean
   static getDerivedStateFromError() {
     return { hasError: true };
   }
-  componentDidCatch(error: unknown) {
-    const msg = String((error as any)?.message || error || '');
-    // Auto-recover once if a stale PWA chunk failed to fetch after a new deploy
-    if (/chunk|dynamically imported module|loading css/i.test(msg)) {
+  componentDidCatch(error: unknown, errorInfo?: { componentStack?: string }) {
+    const msg = String((error as any)?.message || error || 'Unknown render error');
+    const stack = String((error as any)?.stack || errorInfo?.componentStack || '');
+    const isChunkError = /chunk|dynamically imported module|loading css|importing a module script failed/i.test(msg);
+
+    // Always record into the Web + Android Bug Inventory so no crash goes unseen
+    reportBug({
+      source: isChunkError ? 'chunk_load' : 'react_boundary',
+      screen: this.props.currentScreen,
+      message: msg,
+      stack,
+    });
+
+    // Auto-recover once if a stale PWA chunk failed to fetch after a new deploy,
+    // AND preserve the target screen so the user lands on Dictionary/Leitner instead of bouncing to Home!
+    if (isChunkError) {
       try {
         const key = 'dor_chunk_reload_once';
         if (!sessionStorage.getItem(key)) {
           sessionStorage.setItem(key, '1');
+          if (this.props.currentScreen && this.props.currentScreen !== 'INTRO') {
+            sessionStorage.setItem(PENDING_SCREEN_KEY, this.props.currentScreen);
+          }
           window.location.reload();
         }
       } catch {}
@@ -150,7 +169,18 @@ function isIranianAndroidStore(): boolean {
 }
 
 const App: React.FC = () => {
-  const [currentScreen, setCurrentScreen] = useState<ScreenType>('INTRO');
+  const [currentScreen, setCurrentScreen] = useState<ScreenType>(() => {
+    try {
+      const pending = sessionStorage.getItem(PENDING_SCREEN_KEY) as ScreenType | null;
+      if (pending) {
+        sessionStorage.removeItem(PENDING_SCREEN_KEY);
+        if (['DICTIONARY', 'LEITNER', 'HELP', 'HISTORY', 'INTRO'].includes(pending)) {
+          return pending;
+        }
+      }
+    } catch {}
+    return 'INTRO';
+  });
   const [prevScreen, setPrevScreen] = useState<ScreenType>('INTRO');
   const [activeHelpSection, setActiveHelpSection] = useState<string>('intro');
   const [settings, setSettings] = useState<GameSettings>(() => {
@@ -173,7 +203,18 @@ const App: React.FC = () => {
     initThemeSystem();
     const onQuota = () => setGmpQuotaExceeded(true);
     window.addEventListener('gmp-quota-exceeded', onQuota);
-    return () => window.removeEventListener('gmp-quota-exceeded', onQuota);
+    // Clear one-shot chunk reload guard once app renders stably so future deploys can also recover
+    const clearGuardTimer = window.setTimeout(() => {
+      try { sessionStorage.removeItem('dor_chunk_reload_once'); } catch {}
+    }, 5000);
+    // Bridge hook for Android MainActivity WebView errors -> Bug Inventory
+    (window as any).__dourReportNativeBug = (message: string, stack = '') => {
+      reportBug({ source: 'android_webview', screen: 'ANDROID_WEBVIEW', message, stack });
+    };
+    return () => {
+      window.removeEventListener('gmp-quota-exceeded', onQuota);
+      window.clearTimeout(clearGuardTimer);
+    };
   }, []);
 
   // 2-Player Shared Screen Duel State
@@ -1164,7 +1205,7 @@ const App: React.FC = () => {
         ...shakeStyle
       }}
     >
-      <AppErrorBoundary isRTL={isRtlLang(settings.language)} onResetHome={() => setCurrentScreen('INTRO')}>
+      <AppErrorBoundary isRTL={isRtlLang(settings.language)} currentScreen={currentScreen} onResetHome={() => setCurrentScreen('INTRO')}>
       <React.Suspense
         fallback={
           <div className="flex-1 flex flex-col items-center justify-center gap-3 p-6 text-[var(--mute)] font-ui">

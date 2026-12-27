@@ -1,10 +1,15 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { BarChart3, RefreshCw, AlertTriangle, MessageSquare, Smartphone } from 'lucide-react';
+import { BarChart3, RefreshCw, AlertTriangle, MessageSquare, Smartphone, Bug, CheckCircle2 } from 'lucide-react';
 import {
   fetchAdminTelemetryInsights,
   type ProductFeedbackRecord,
   type TelemetryEventRecord,
 } from '../src/services/telemetryService';
+import {
+  fetchBugInventory,
+  markBugFixed,
+  type GroupedBugItem,
+} from '../src/services/bugInventoryService';
 import { tx, uiDigits } from '../i18n/runtime';
 
 interface Props {
@@ -16,14 +21,26 @@ export default function AdminInsightsPanel({ isRTL }: Props) {
   const [source, setSource] = useState<'cloud' | 'local'>('local');
   const [events, setEvents] = useState<TelemetryEventRecord[]>([]);
   const [feedback, setFeedback] = useState<ProductFeedbackRecord[]>([]);
+  const [bugs, setBugs] = useState<GroupedBugItem[]>([]);
+  const [openBugCount, setOpenBugCount] = useState(0);
 
   const load = async () => {
     setLoading(true);
-    const res = await fetchAdminTelemetryInsights();
+    const [res, bugRes] = await Promise.all([
+      fetchAdminTelemetryInsights(),
+      fetchBugInventory(),
+    ]);
     setEvents(res.events);
     setFeedback(res.feedback);
     setSource(res.source);
+    setBugs(bugRes.items);
+    setOpenBugCount(bugRes.openCount);
     setLoading(false);
+  };
+
+  const handleMarkBugFixed = async (fingerprint: string) => {
+    await markBugFixed(fingerprint, 'Fixed by admin');
+    await load();
   };
 
   useEffect(() => {
@@ -113,11 +130,67 @@ export default function AdminInsightsPanel({ isRTL }: Props) {
           <div className="text-base font-black text-emerald-600">{stats.avgRating} / 5</div>
         </div>
         <div className="rounded-xl bg-[var(--bg)] border border-[var(--line)] p-2.5">
-          <div className="text-[10px] font-bold text-[var(--mute)]">{tx(isRTL, 'خطاهای فنی', 'JS Errors')}</div>
-          <div className={`text-base font-black ${stats.errorCount > 0 ? 'text-rose-600' : 'text-emerald-600'}`}>
-            {uiDigits(isRTL, stats.errorCount)}
+          <div className="text-[10px] font-bold text-[var(--mute)]">{tx(isRTL, 'موجودی باگ باز', 'Open Bugs')}</div>
+          <div className={`text-base font-black ${openBugCount > 0 ? 'text-rose-600' : 'text-emerald-600'}`}>
+            {uiDigits(isRTL, openBugCount)}
           </div>
         </div>
+      </div>
+
+      {/* Zero-Bug Release Inventory Gate */}
+      <div
+        data-testid="admin-bug-inventory"
+        className={`rounded-xl border p-3 space-y-2 ${
+          openBugCount > 0
+            ? 'border-rose-500/40 bg-rose-500/[0.06]'
+            : 'border-emerald-500/35 bg-emerald-500/[0.06]'
+        }`}
+      >
+        <div className="flex items-center justify-between gap-2">
+          <div className={`text-xs font-black flex items-center gap-1.5 ${openBugCount > 0 ? 'text-rose-700 dark:text-rose-300' : 'text-emerald-700 dark:text-emerald-300'}`}>
+            {openBugCount > 0 ? <Bug size={14} /> : <CheckCircle2 size={14} />}
+            <span>
+              {openBugCount > 0
+                ? tx(isRTL, `موجودی باگ باز: ${uiDigits(isRTL, openBugCount)} مورد (پیش از آپدیت باید صفر شود)`, `Open Bug Backlog: ${openBugCount} (must be 0 before release)`)
+                : tx(isRTL, 'موجودی باگ باز: ۰ — آمادهٔ انتشار آپدیت!', 'Open Bug Backlog: 0 — Ready to ship!')}
+            </span>
+          </div>
+        </div>
+
+        {bugs.filter((b) => b.status === 'open').length > 0 && (
+          <div className="space-y-1.5 max-h-48 overflow-y-auto">
+            {bugs
+              .filter((b) => b.status === 'open')
+              .slice(0, 8)
+              .map((b) => (
+                <div
+                  key={b.fingerprint}
+                  className="rounded-lg bg-[var(--panel)] border border-[var(--line)] p-2 flex items-start justify-between gap-2"
+                >
+                  <div className="min-w-0 flex-1 space-y-0.5">
+                    <div className="flex items-center gap-1.5 flex-wrap text-[10px] font-black">
+                      <span className="px-1.5 py-0.5 rounded bg-rose-500/15 text-rose-700 dark:text-rose-300" dir="ltr">
+                        {b.screen}
+                      </span>
+                      <span className="text-[var(--mute)]" dir="ltr">
+                        ×{b.occurrences} · {b.storeChannels.join('/')} · {b.source}
+                      </span>
+                    </div>
+                    <div className="text-[11px] font-mono text-[var(--ink)] break-words" dir="ltr">
+                      {b.message}
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => handleMarkBugFixed(b.fingerprint)}
+                    className="shrink-0 min-h-[28px] px-2 rounded-lg bg-emerald-600 text-white text-[10px] font-black cursor-pointer active:scale-95"
+                  >
+                    {tx(isRTL, 'رفع شد ✓', 'Mark Fixed ✓')}
+                  </button>
+                </div>
+              ))}
+          </div>
+        )}
       </div>
 
       {stats.topScreens.length > 0 && (

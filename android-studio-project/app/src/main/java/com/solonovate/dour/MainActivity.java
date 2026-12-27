@@ -412,8 +412,17 @@ public class MainActivity extends Activity {
             @Override
             public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
                 super.onReceivedError(view, request, error);
-                if (request != null && request.isForMainFrame()) {
-                    loadOfflineFallback();
+                if (request != null) {
+                    String urlStr = request.getUrl() != null ? request.getUrl().toString() : "";
+                    String desc = error != null && error.getDescription() != null ? error.getDescription().toString() : "WebView error";
+                    if (request.isForMainFrame()) {
+                        loadOfflineFallback();
+                    } else if (urlStr.endsWith(".js") || urlStr.endsWith(".css")) {
+                        String safeMsg = ("Android resource load failed: " + desc + " (" + urlStr + ")").replace("'", "");
+                        try {
+                            view.evaluateJavascript("window.__dourReportNativeBug && window.__dourReportNativeBug('" + safeMsg + "', 'MainActivity.onReceivedError')", null);
+                        } catch (Exception ignored) {}
+                    }
                 }
             }
         });

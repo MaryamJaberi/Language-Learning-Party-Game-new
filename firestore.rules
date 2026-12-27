@@ -319,6 +319,29 @@ service cloud.firestore {
         request.resource.data.createdAt is string && request.resource.data.createdAt.size() >= 8 && request.resource.data.createdAt.size() <= 40;
     }
 
+    // Crash & Bug Inventory (Web + Android WebView)
+    // - App clients can append strictly validated crash/bug reports (create-only)
+    // - Only Admin can read bug reports or mark fingerprints as fixed in bug_resolutions
+    match /bug_reports/{reportId} {
+      allow read, update, delete: if isAdmin();
+      allow create: if
+        request.resource.data.keys().hasAll(['fingerprint', 'source', 'screen', 'message', 'stack', 'platform', 'storeChannel', 'appVersion', 'createdAt']) &&
+        request.resource.data.keys().hasOnly(['fingerprint', 'source', 'screen', 'message', 'stack', 'platform', 'storeChannel', 'appVersion', 'createdAt']) &&
+        request.resource.data.fingerprint is string && request.resource.data.fingerprint.size() >= 3 && request.resource.data.fingerprint.size() <= 40 &&
+        request.resource.data.source in ['react_boundary', 'chunk_load', 'window_error', 'unhandled_promise', 'android_webview'] &&
+        request.resource.data.screen is string && request.resource.data.screen.size() >= 1 && request.resource.data.screen.size() <= 64 &&
+        request.resource.data.message is string && request.resource.data.message.size() >= 1 && request.resource.data.message.size() <= 260 &&
+        request.resource.data.stack is string && request.resource.data.stack.size() <= 650 &&
+        request.resource.data.platform in ['android', 'pwa', 'web'] &&
+        request.resource.data.storeChannel in ['play', 'bazaar', 'myket', 'web'] &&
+        request.resource.data.appVersion is string && request.resource.data.appVersion.size() >= 1 && request.resource.data.appVersion.size() <= 24 &&
+        request.resource.data.createdAt is string && request.resource.data.createdAt.size() >= 8 && request.resource.data.createdAt.size() <= 40;
+    }
+
+    match /bug_resolutions/{fingerprint} {
+      allow read, write: if isAdmin();
+    }
+
     // Default deny for any unspecified collection
     match /{document=**} {
       allow read, write: if false;

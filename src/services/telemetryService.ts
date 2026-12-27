@@ -66,7 +66,9 @@ export function detectPlatformInfo(): {
   if (typeof window === 'undefined') {
     return { platform: 'web', storeChannel: 'web' };
   }
-  const bridgeChannel = (window as any).AndroidStore?.getStoreChannel?.();
+  const bridgeChannel =
+    (window as any).AndroidStoreBridge?.getStoreChannel?.() ||
+    (window as any).AndroidStore?.getStoreChannel?.();
   const params = new URLSearchParams(window.location?.search || '');
   const queryStore = (params.get('store') || '').toLowerCase();
   const rawChannel = String(bridgeChannel || queryStore || '').toLowerCase();
@@ -80,7 +82,9 @@ export function detectPlatformInfo(): {
           ? 'play'
           : 'web';
 
-  const isAndroidWrapper = Boolean((window as any).AndroidStore || (window as any).AndroidTTS);
+  const isAndroidWrapper = Boolean(
+    (window as any).AndroidStoreBridge || (window as any).AndroidStore || (window as any).AndroidTTS
+  );
   const isPwa =
     Boolean(window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
     Boolean((navigator as any)?.standalone);
@@ -213,21 +217,33 @@ export function initTelemetryLifecycle(uiLang?: string): void {
   trackEvent('session_start', { screen: currentScreenName, uiLang });
 
   window.addEventListener('error', (ev) => {
-    trackEvent('js_error', {
-      screen: currentScreenName,
-      meta: {
-        message: String(ev.message || 'Unknown error').slice(0, 110),
-        source: String(ev.filename || '').split('/').pop()?.slice(0, 40) || '',
-      },
-    });
+    const msg = String(ev.message || 'Unknown error').slice(0, 180);
+    const src = String(ev.filename || '').split('/').pop()?.slice(0, 40) || '';
+    import('./bugInventoryService')
+      .then(({ reportBug }) =>
+        reportBug({
+          source: /chunk|dynamically imported module/i.test(msg) ? 'chunk_load' : 'window_error',
+          screen: currentScreenName,
+          message: msg,
+          stack: src ? `${src}:${ev.lineno || 0}:${ev.colno || 0}` : '',
+        })
+      )
+      .catch(() => {});
   });
 
   window.addEventListener('unhandledrejection', (ev) => {
     const reason = (ev.reason && (ev.reason.message || String(ev.reason))) || 'Unhandled rejection';
-    trackEvent('js_error', {
-      screen: currentScreenName,
-      meta: { message: String(reason).slice(0, 110), source: 'promise' },
-    });
+    const msg = String(reason).slice(0, 180);
+    import('./bugInventoryService')
+      .then(({ reportBug }) =>
+        reportBug({
+          source: /chunk|dynamically imported module/i.test(msg) ? 'chunk_load' : 'unhandled_promise',
+          screen: currentScreenName,
+          message: msg,
+          stack: String(ev.reason?.stack || '').slice(0, 400),
+        })
+      )
+      .catch(() => {});
   });
 
   window.addEventListener('pagehide', () => {

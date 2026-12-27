@@ -7,6 +7,13 @@ import {
   submitProductFeedback,
   trackEvent,
 } from '../src/services/telemetryService';
+import {
+  computeBugFingerprint,
+  fetchBugInventory,
+  groupBugReports,
+  markBugFixed,
+  reportBug,
+} from '../src/services/bugInventoryService';
 
 describe('Telemetry & Product Feedback Service (Web + Android)', () => {
   beforeEach(() => {
@@ -67,5 +74,40 @@ describe('Telemetry & Product Feedback Service (Web + Android)', () => {
     expect(gaps.summary.totalShortStories).toBeGreaterThanOrEqual(14);
     expect(briefs.queue.length).toBe(gaps.summary.totalShortStories);
     expect(briefs.queue.some((q: any) => q.id === 'story_b1_groupchat')).toBe(true);
+  });
+
+  it('deduplicates crashes into Bug Inventory, marks fixed, and auto-reopens if a bug recurs', async () => {
+    const r1 = reportBug({
+      source: 'chunk_load',
+      screen: 'DICTIONARY',
+      message: 'Failed to fetch dynamically imported module: https://example.com/assets/PictureDictionaryScreen-abc123.js',
+    });
+    const r2 = reportBug({
+      source: 'chunk_load',
+      screen: 'DICTIONARY',
+      message: 'Failed to fetch dynamically imported module: https://example.com/assets/PictureDictionaryScreen-def456.js',
+    });
+
+    // Normalized fingerprint groups both hashed URL failures into 1 bug
+    expect(r1.fingerprint).toBe(r2.fingerprint);
+    expect(computeBugFingerprint('chunk_load', 'DICTIONARY', r1.message)).toBe(r1.fingerprint);
+
+    const beforeFix = await fetchBugInventory();
+    expect(beforeFix.openCount).toBe(1);
+    expect(beforeFix.items[0].occurrences).toBe(2);
+
+    await markBugFixed(r1.fingerprint, 'Fixed via pending screen restore');
+    const afterFix = await fetchBugInventory();
+    expect(afterFix.openCount).toBe(0);
+
+    // If the bug re-occurs AFTER fixedAt, it automatically re-opens
+    const reopened = groupBugReports(
+      [
+        { ...r1, createdAt: '2026-12-27T10:00:00.000Z' },
+        { ...r2, createdAt: '2026-12-27T12:00:00.000Z' },
+      ],
+      { [r1.fingerprint]: { fixedAt: '2026-12-27T11:00:00.000Z' } }
+    );
+    expect(reopened[0].status).toBe('open');
   });
 });
