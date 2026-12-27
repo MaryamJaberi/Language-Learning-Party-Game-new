@@ -74580,17 +74580,17 @@
    "total": 10,
    "note": "Leila chin on hand, dark phone, cold tea, evening window"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sofia is holding a phone, talking on a phone. Nika is listening. Sofia is the one saying \"He said he would call me back\" to Nika.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "square",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "square"
  },
  {
   "order": 2871,
@@ -74710,15 +74710,17 @@
   "en": "She asked me if I was free on Saturday",
   "character": "adam",
   "file": "c_she_asked_me_if_i_was_free_on_saturday.webp",
-  "prompt": "Card illustration for the sentence \"She asked me if I was free on Saturday\": a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"She asked me if I was free on Saturday\". What a learner must understand from the picture alone: a teenage girl tells her mother, excited, that a classmate invited her somewhere this weekend, showing the invitation on her phone. The moment: In a kitchen: Mia, fully dressed in a hoodie and jeans, rushes in excited holding out her phone towards Leila; the phone screen shows a chat with a small picture of a smiling girl and a picnic-basket emoji, no writing; Leila, chopping vegetables, turns with a curious smile; each person drawn only once; one single scene, not two panels. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: kitchen, Mia in hoodie and jeans holding out her phone excitedly, phone screen with a chat picture of a smiling girl and a picnic-basket icon, no writing, Leila at the counter turning with a curious smile. The detail that makes it stick: Mia holding out the phone with the friend's invitation. Two people talk: the first person says \"She asked me if I was free on Saturday\" and the second person answers \"That's nice! Are you going to go?\". Show the answer through action and objects, never as words: Leila puts down the knife and raises her eyebrows with an encouraging smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Mia is talking. Timo is listening. Mia is the one saying \"She asked me if I was free on Saturday\" to Timo.",
   "cast": [
    "mia",
-   "timo"
+   "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2876,
@@ -85556,17 +85558,17 @@
    "total": 8,
    "note": "Yusuf pulls ticket from red dispenser, near-empty office, clerk gestures at woman"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Sofia is smiling. Adam is listening. Sofia is the one saying \"I'll take a number even if the queue looks short\" to Adam.",
   "cast": [
    "yusuf"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3278,
@@ -89309,6 +89311,10 @@
    "total": 9,
    "note": "Sam with keys and empty carton, lit shop down the street, Leila with bread bag"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Sam is smiling. A cashier is listening. Sam is the one saying \"Provided the shop is still open, I'll grab milk on the way\" to a cashier. A table and some milk clearly visible.",
   "cast": [
    "base",
@@ -89316,11 +89322,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3434,
@@ -92570,6 +92572,10 @@
    "total": 9,
    "note": "Rosa points at puffing exhaust, Omid in driver seat outside school gate"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Rona is smiling. Timo is listening. Rona is the one saying \"Don't leave the engine running while you wait\" to Timo.",
   "cast": [
    "omid",
@@ -92577,11 +92583,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3567,
@@ -94063,17 +94065,17 @@
    "total": 9,
    "note": "Ryan eats wrap at window ledge beside long bored queue"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Sofia is eating. A waiter is listening. Sofia is the one saying \"I'd rather eat standing than wait another forty minutes\" to a waiter.",
   "cast": [
    "ryan"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3624,
@@ -95564,6 +95566,10 @@
    "total": 8,
    "note": "Omid with fork, waiter shrugs toward kitchen door, Zara calming him"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a restaurant table. Sofia is pointing towards a waiter. A waiter is listening. Sofia is the one saying \"There's no point in arguing with the waiter about the recipe\" to a waiter.",
   "cast": [
    "omid",
@@ -95571,11 +95577,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3675,
@@ -98889,15 +98891,17 @@
   "en": "I'd downsize if it meant less stress",
   "character": "leila",
   "file": "c_id_downsize_if_it_meant_less_stress.webp",
-  "prompt": "Card illustration for the phrase \"I'd downsize if it meant less stress\". Setting: in a cozy family living room. Adam looks worried and concerned. Rosa looks worried and concerned. Adam is the one saying \"I'd downsize if it meant less stress\" to Rosa. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'd downsize if it meant less stress\". What a learner must understand from the picture alone: an older couple sits tired in a big empty house full of chores, looking at a picture of a small cosy cottage with a little garden. The moment: In a large living room with a long staircase, many rooms and a big lawn visible through the window that needs mowing: Rosa and Yusuf sit together on the sofa looking tired, a pile of laundry and a vacuum cleaner beside them; Rosa holds up a tablet showing a picture of a small cosy cottage with a tiny flower garden, no writing; Yusuf looks at it and his face softens hopefully; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: large living room, long staircase, big overgrown lawn through the window, pile of laundry and a vacuum cleaner, Rosa and Yusuf tired on the sofa, tablet showing a small cosy cottage with a tiny garden, no writing, Yusuf's softening hopeful face. The detail that makes it stick: the tiny cottage picture held up inside the big tiring house. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. Rosa is a 72-year-old Brazilian grandmother with silver hair in a bun, round glasses, floral scarf and knitted cardigan. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Adam looks worried and concerned. Rosa looks worried and concerned. Adam is the one saying \"I'd downsize if it meant less stress\" to Rosa.",
   "cast": [
-   "adam",
+   "yusuf",
    "rosa"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3801,
@@ -108010,15 +108014,16 @@
   "en": "The room is being cleaned; we'll have to wait ten minutes",
   "character": "nika",
   "file": "c_the_room_is_being_cleaned_well_have_to_wait_ten_minutes.webp",
-  "prompt": "Card illustration for the phrase \"The room is being cleaned; we'll have to wait ten minutes\". Setting: in a cozy family living room. Nika is talking. Mia is listening. Nika is the one saying \"The room is being cleaned; we'll have to wait ten minutes\" to Mia. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Mia is a 5-year-old Dutch-Iranian girl with two pigtails and a yellow dress. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The room is being cleaned; we'll have to wait ten minutes\". What a learner must understand from the picture alone: a family with suitcases stands in a hotel corridor while a cleaner's trolley blocks the open door of their room and the cleaner is still making the bed. The moment: In a hotel corridor: Sam and Leila stand with their wheeled suitcases beside an open room door; a cleaning trolley with towels and a mop is parked in the doorway; inside, a cleaner is still pulling a sheet over the bed and holds up one hand with an apologetic smile meaning just a moment; Sam leans patiently on his suitcase handle; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: hotel corridor, Sam and Leila with wheeled suitcases, cleaning trolley with towels and a mop in the open doorway, cleaner inside making the bed, hand raised apologetically, Sam leaning patiently on his suitcase. The detail that makes it stick: the cleaning trolley in the doorway and the bed half made. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Nika is talking. Mia is listening. Nika is the one saying \"The room is being cleaned; we'll have to wait ten minutes\" to Mia.",
   "cast": [
-   "nika",
-   "mia"
+   "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4183,
@@ -118848,15 +118853,16 @@
   "en": "I'll need to roam for data; the hotel wifi is a joke",
   "character": "eva",
   "file": "c_ill_need_to_roam_for_data_the_hotel_wifi_is_a_joke.webp",
-  "prompt": "Card illustration for the phrase \"I'll need to roam for data; the hotel wifi is a joke\". Setting: on a train station platform. Tony is laughing. Omid is laughing. Tony is the one saying \"I'll need to roam for data; the hotel wifi is a joke\" to Omid. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll need to roam for data; the hotel wifi is a joke\". What a learner must understand from the picture alone: in a hotel room a young man holds his phone high near the window trying to get wifi, the loading circle spinning, and gives up and switches on mobile data. The moment: In a small hotel room with a suitcase on the bed: Ryan stands on tiptoe by the window holding his phone up high at arm's length, the phone screen showing only a spinning loading circle and a weak wifi fan symbol with one bar; the small wifi router on the desk has a single dim light; his face is fed up; each person drawn only once. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small hotel room, suitcase on the bed, Ryan on tiptoe by the window holding his phone up high, phone screen with a spinning loading circle and weak one-bar wifi symbol, small wifi router on the desk with one dim light, his fed-up face. The detail that makes it stick: holding the phone high in the air chasing one bar of wifi. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: on a train station platform. Tony is laughing. Omid is laughing. Tony is the one saying \"I'll need to roam for data; the hotel wifi is a joke\" to Omid.",
   "cast": [
-   "tony",
-   "omid"
+   "ryan"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4614,
@@ -119179,6 +119185,10 @@
    "total": 9,
    "note": "red cross on stop display at night, lone taxi waiting, tired group"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a city street. Sara is talking. Omid is listening. Sara is the one saying \"They cancelled the last bus and left us with a taxi monopoly\" to Omid. A bus clearly visible.",
   "cast": [
    "nika",
@@ -119186,11 +119196,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4627,
@@ -174218,17 +174224,17 @@
    "total": 10,
    "note": "Nika holds cosy brochure beside mouldy corner and drip bucket"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling. Mia is listening. Adam is the one saying \"The lease described a home; the damp described the landlord.\" to Mia.",
   "cast": [
    "nika"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 7030,

@@ -51970,5 +51970,133 @@
   "cast": [
    "yusuf"
   ]
+ },
+ "c_ill_need_to_roam_for_data_the_hotel_wifi_is_a_joke": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in a hotel room a young man holds his phone high near the window trying to get wifi, the loading circle spinning, and gives up and switches on mobile data",
+  "moment": "In a small hotel room with a suitcase on the bed: Ryan stands on tiptoe by the window holding his phone up high at arm's length, the phone screen showing only a spinning loading circle and a weak wifi fan symbol with one bar; the small wifi router on the desk has a single dim light; his face is fed up; each person drawn only once",
+  "show": [
+   "small hotel room, suitcase on the bed",
+   "Ryan on tiptoe by the window holding his phone up high",
+   "phone screen with a spinning loading circle and weak one-bar wifi symbol",
+   "small wifi router on the desk with one dim light",
+   "his fed-up face"
+  ],
+  "hook": "holding the phone high in the air chasing one bar of wifi",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "ryan"
+  ]
+ },
+ "c_she_asked_me_if_i_was_free_on_saturday": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a teenage girl tells her mother, excited, that a classmate invited her somewhere this weekend, showing the invitation on her phone",
+  "moment": "In a kitchen: Mia, fully dressed in a hoodie and jeans, rushes in excited holding out her phone towards Leila; the phone screen shows a chat with a small picture of a smiling girl and a picnic-basket emoji, no writing; Leila, chopping vegetables, turns with a curious smile; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "kitchen",
+   "Mia in hoodie and jeans holding out her phone excitedly",
+   "phone screen with a chat picture of a smiling girl and a picnic-basket icon, no writing",
+   "Leila at the counter turning with a curious smile"
+  ],
+  "hook": "Mia holding out the phone with the friend's invitation",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "mia",
+   "leila"
+  ],
+  "reply": "That's nice! Are you going to go?",
+  "reply_show": "Leila puts down the knife and raises her eyebrows with an encouraging smile",
+  "reply_tr": {
+   "nl": "Leuk! Ga je erheen?",
+   "de": "Schön! Gehst du hin?",
+   "fr": "Super ! Tu vas y aller ?",
+   "es": "¡Qué bien! ¿Vas a ir?",
+   "it": "Che bello! Ci vai?",
+   "pt": "Que legal! Você vai?",
+   "tr": "Ne güzel! Gidecek misin?",
+   "pl": "Fajnie! Pójdziesz?",
+   "uk": "Як гарно! Підеш?",
+   "ar": "جميل! هل ستذهبين؟",
+   "fa": "چه خوب! می‌روی؟",
+   "hi": "अच्छा है! तुम जाओगी?",
+   "zh": "真好！你会去吗？",
+   "ja": "いいね！行くの？",
+   "ko": "좋네! 갈 거야?"
+  }
+ },
+ "c_the_room_is_being_cleaned_well_have_to_wait_ten_minutes": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a family with suitcases stands in a hotel corridor while a cleaner's trolley blocks the open door of their room and the cleaner is still making the bed",
+  "moment": "In a hotel corridor: Sam and Leila stand with their wheeled suitcases beside an open room door; a cleaning trolley with towels and a mop is parked in the doorway; inside, a cleaner is still pulling a sheet over the bed and holds up one hand with an apologetic smile meaning just a moment; Sam leans patiently on his suitcase handle; each person drawn only once",
+  "show": [
+   "hotel corridor",
+   "Sam and Leila with wheeled suitcases",
+   "cleaning trolley with towels and a mop in the open doorway",
+   "cleaner inside making the bed, hand raised apologetically",
+   "Sam leaning patiently on his suitcase"
+  ],
+  "hook": "the cleaning trolley in the doorway and the bed half made",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_id_downsize_if_it_meant_less_stress": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "an older couple sits tired in a big empty house full of chores, looking at a picture of a small cosy cottage with a little garden",
+  "moment": "In a large living room with a long staircase, many rooms and a big lawn visible through the window that needs mowing: Rosa and Yusuf sit together on the sofa looking tired, a pile of laundry and a vacuum cleaner beside them; Rosa holds up a tablet showing a picture of a small cosy cottage with a tiny flower garden, no writing; Yusuf looks at it and his face softens hopefully; each person drawn only once",
+  "show": [
+   "large living room, long staircase, big overgrown lawn through the window",
+   "pile of laundry and a vacuum cleaner",
+   "Rosa and Yusuf tired on the sofa",
+   "tablet showing a small cosy cottage with a tiny garden, no writing",
+   "Yusuf's softening hopeful face"
+  ],
+  "hook": "the tiny cottage picture held up inside the big tiring house",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
  }
 }
