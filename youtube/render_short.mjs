@@ -4,7 +4,7 @@ import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -16,10 +16,16 @@ const FFMPEG = [
   "ffmpeg",
 ].find(p => p === "ffmpeg" || fs.existsSync(p));
 
+/* libx264 where this ffmpeg has it, otherwise the libopenh264 build on Maryam's computer */
+const VCODEC = /libx264\b/.test(String(spawnSync(FFMPEG, ["-v", "error", "-encoders"]).stdout))
+  ? ["-c:v", "libx264", "-preset", "medium", "-crf", "19"]
+  : ["-c:v", "libopenh264", "-b:v", "2500k"];
+
 const CHROME = [
+  process.env.CHROME_PATH,
   "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
   "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
-].find(p => fs.existsSync(p));
+].find(p => p && fs.existsSync(p));
 
 function buildSynestheticWav(ep, durSec, outPath) {
   const SR = 44100;
@@ -135,7 +141,7 @@ async function renderSlug(slug, fps = 24) {
     "-f", "rawvideo", "-pix_fmt", "rgba", "-s", "720x1280", "-r", String(fps), "-i", "-",
     "-i", wavPath,
     "-map", "0:v", "-map", "1:a",
-    "-c:v", "libopenh264", "-b:v", "1500k", "-pix_fmt", "yuv420p",
+    ...VCODEC, "-pix_fmt", "yuv420p",
     "-c:a", "aac", "-b:a", "128k",
     "-movflags", "+faststart", "-t", String(dur),
     outMp4,
