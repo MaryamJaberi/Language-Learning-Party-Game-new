@@ -53326,5 +53326,178 @@
    "ja": "高いですね。分割で払えますか？",
    "ko": "많네요. 나눠서 내도 될까요?"
   }
+ },
+ "c_its_time_we_replaced_that_tap_it_drips_every_night": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at night a couple in pyjamas stand at the kitchen sink where an old tap drips into a mug that is already full, both tired of the sound",
+  "moment": "In a dark home kitchen at night, with the moon in the window and only a small light over the sink: an old silver tap drips a drop into a mug in the sink that is already full to the brim; Leila in pyjamas and a dressing gown points at the dripping tap with a tired face; Sam, the adult father with glasses, in pyjamas with messy hair, rubs his eyes and holds a small wrench; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "dark home kitchen at night with the moon in the window",
+   "old silver tap dripping",
+   "mug in the sink full to the brim",
+   "Leila in pyjamas pointing at the tap",
+   "Sam in pyjamas rubbing his eyes, holding a small wrench"
+  ],
+  "hook": "the drop falling from the old tap into a mug that is already full, at night",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "sound lines"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "OK, I'll buy a new one tomorrow.",
+  "reply_show": "Sam nods sleepily and holds up the wrench",
+  "reply_tr": {
+   "nl": "Oké, ik koop morgen een nieuwe.",
+   "de": "Okay, ich kaufe morgen einen neuen.",
+   "fr": "D'accord, j'en achète un nouveau demain.",
+   "es": "Vale, mañana compro uno nuevo.",
+   "it": "Va bene, domani ne compro uno nuovo.",
+   "pt": "Está bem, amanhã compro uma nova.",
+   "tr": "Tamam, yarın yenisini alırım.",
+   "pl": "Dobrze, jutro kupię nowy.",
+   "uk": "Гаразд, завтра куплю новий.",
+   "ar": "حسنًا، سأشتري واحدًا جديدًا غدًا.",
+   "fa": "باشه، فردا یه نو می‌خرم.",
+   "hi": "ठीक है, मैं कल नया ले आऊँगा।",
+   "zh": "好，我明天买个新的。",
+   "ja": "わかった、明日新しいのを買うよ。",
+   "ko": "알았어, 내일 새 걸로 살게."
+  }
+ },
+ "c_lets_leave_it_there_for_tonight_and_reconvene_with_clearer_h": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "late in the evening three friends planning a trip around a living-room table covered in maps and empty tea glasses are all yawning, and one gently closes the laptop",
+  "moment": "In a living room late in the evening, the window dark with stars: a low table is covered with an open map, scattered brochures with only pictures, a laptop and several empty tea glasses; Nika yawns widely with her head on her hand; Adam rubs his tired eyes; Ryan, a fully dressed teenage boy in a hoodie, gently closes the laptop lid with a sleepy smile; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "living room late in the evening with stars in the window",
+   "low table with an open map, picture brochures and empty tea glasses",
+   "Nika yawning with her head on her hand",
+   "Adam rubbing his eyes",
+   "Ryan gently closing the laptop lid"
+  ],
+  "hook": "the laptop lid being closed over the messy map while everyone yawns",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "sleeping people lying down"
+  ],
+  "cast": [
+   "nika",
+   "adam",
+   "ryan"
+  ],
+  "reply": "Yes, let's talk again after breakfast.",
+  "reply_show": "Nika nods and folds the map",
+  "reply_tr": {
+   "nl": "Ja, laten we na het ontbijt verder praten.",
+   "de": "Ja, lass uns nach dem Frühstück weiterreden.",
+   "fr": "Oui, on en reparle après le petit-déjeuner.",
+   "es": "Sí, hablemos otra vez después del desayuno.",
+   "it": "Sì, ne riparliamo dopo colazione.",
+   "pt": "Sim, falamos de novo depois do pequeno-almoço.",
+   "tr": "Evet, kahvaltıdan sonra yine konuşalım.",
+   "pl": "Tak, pogadajmy znowu po śniadaniu.",
+   "uk": "Так, поговорімо знову після сніданку.",
+   "ar": "نعم، لنتحدث مرة أخرى بعد الفطور.",
+   "fa": "آره، بعد از صبحونه دوباره حرف بزنیم.",
+   "hi": "हाँ, नाश्ते के बाद फिर बात करते हैं।",
+   "zh": "好，早饭后再聊吧。",
+   "ja": "うん、朝ごはんの後にまた話そう。",
+   "ko": "응, 아침 먹고 다시 얘기하자."
+  }
+ },
+ "c_ill_browse_online_first": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "in a furniture shop a young woman politely shows the eager salesman her phone full of sofa pictures, she wants to look online before buying",
+  "moment": "In a bright furniture shop with sofas and lamps: Adam, the salesman in a shirt with a name badge without writing, opens his arm towards a big yellow sofa with a hopeful smile; Nika stands in front of him holding up her phone, the screen showing a grid of many small sofa pictures, no writing, while she smiles politely and raises one finger as if to say wait; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "bright furniture shop with sofas and lamps",
+   "Adam the salesman presenting a big yellow sofa",
+   "Nika holding up her phone with a grid of small sofa pictures",
+   "Nika raising one finger with a polite smile"
+  ],
+  "hook": "the phone screen full of little sofa pictures held up in front of the real sofa",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "price tags"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ]
+ },
+ "c_could_you_stamp_the_copy_so_i_have_proof_i_submitted_it": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at the town hall counter a man hands in a form and holds out his own copy, asking the clerk to press the rubber stamp on it as proof",
+  "moment": "At a counter in a Dutch town hall with a glass screen and a ticket machine behind: Omid has just pushed a paper form under the glass and holds his own copy flat on the counter, pointing at its empty corner; Zara, the clerk behind the counter in a cardigan, lifts a big wooden rubber stamp over his copy; the papers show only grey lines, no writing; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "town hall counter with a glass screen",
+   "Omid's copy flat on the counter",
+   "Omid pointing at the empty corner of his copy",
+   "Zara lifting a big wooden rubber stamp over it",
+   "papers with only grey lines"
+  ],
+  "hook": "the rubber stamp about to land on the empty corner of his copy",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Of course. Here's your stamped copy.",
+  "reply_show": "Zara presses the stamp down, leaving a round blue mark",
+  "reply_tr": {
+   "nl": "Natuurlijk. Hier is uw gestempelde kopie.",
+   "de": "Natürlich. Hier ist Ihre gestempelte Kopie.",
+   "fr": "Bien sûr. Voici votre copie tamponnée.",
+   "es": "Claro. Aquí tiene su copia sellada.",
+   "it": "Certo. Ecco la sua copia timbrata.",
+   "pt": "Claro. Aqui está a sua cópia carimbada.",
+   "tr": "Tabii. İşte mühürlü kopyanız.",
+   "pl": "Oczywiście. Oto pana podstemplowana kopia.",
+   "uk": "Звісно. Ось ваша копія з печаткою.",
+   "ar": "بالطبع. هذه نسختك المختومة.",
+   "fa": "حتماً. این نسخه‌ی مهرشده‌ی شماست.",
+   "hi": "ज़रूर। यह रही आपकी मुहर लगी कॉपी।",
+   "zh": "当然。这是盖了章的副本。",
+   "ja": "もちろんです。こちらがスタンプを押した控えです。",
+   "ko": "물론이죠. 도장 찍은 사본 여기 있어요."
+  }
  }
 }

@@ -69722,6 +69722,10 @@
    "total": 9,
    "note": "two fingers and two coin piles on sill read well; Zara still in her cafe apron"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Kim is smiling. Nora is listening. Kim is the one saying \"The deposit is two months' rent\" to Nora.",
   "cast": [
    "zara",
@@ -69729,11 +69733,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2687,
@@ -71410,6 +71410,10 @@
    "total": 9,
    "note": "coin card with up arrow reads well"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Rosa is smiling. Sam is listening. Rosa is the one saying \"They've increased the fees without warning\" to Sam.",
   "cast": [
    "omid",
@@ -71417,11 +71421,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2746,
@@ -75375,6 +75375,10 @@
    "total": 9,
    "note": "plumber wears hoodie under overalls, fine"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling. Omid is listening. Sam is the one saying \"I need a copy of the invoice\" to Omid.",
   "cast": [
    "leila",
@@ -75382,11 +75386,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2897,
@@ -76197,14 +76197,17 @@
   "en": "I'll browse online first",
   "character": "sam",
   "file": "c_ill_browse_online_first.webp",
-  "prompt": "Card illustration for the phrase \"I'll browse online first\". Setting: in a small grocery shop. Marta is talking. A cashier is listening. Marta is the one saying \"I'll browse online first\" to a cashier. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll browse online first\". What a learner must understand from the picture alone: in a furniture shop a young woman politely shows the eager salesman her phone full of sofa pictures, she wants to look online before buying. The moment: In a bright furniture shop with sofas and lamps: Adam, the salesman in a shirt with a name badge without writing, opens his arm towards a big yellow sofa with a hopeful smile; Nika stands in front of him holding up her phone, the screen showing a grid of many small sofa pictures, no writing, while she smiles politely and raises one finger as if to say wait; each person drawn only once; one single scene, not two panels. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: bright furniture shop with sofas and lamps, Adam the salesman presenting a big yellow sofa, Nika holding up her phone with a grid of small sofa pictures, Nika raising one finger with a polite smile. The detail that makes it stick: the phone screen full of little sofa pictures held up in front of the real sofa. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, price tags. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Marta is talking. A cashier is listening. Marta is the one saying \"I'll browse online first\" to a cashier.",
   "cast": [
-   "marta"
+   "nika",
+   "adam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2925,
@@ -85825,15 +85828,17 @@
   "en": "Could you stamp the copy so I have proof I submitted it?",
   "character": "sam",
   "file": "c_could_you_stamp_the_copy_so_i_have_proof_i_submitted_it.webp",
-  "prompt": "Card illustration for the phrase \"Could you stamp the copy so I have proof I submitted it?\". Setting: in an office. Sofia is smiling. Sam looks thoughtful and unsure. Sofia is the one saying \"Could you stamp the copy so I have proof I submitted it?\" to Sam. Sofia is a 26-year-old Ukrainian woman architect with wavy brown hair. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Could you stamp the copy so I have proof I submitted it?\". What a learner must understand from the picture alone: at the town hall counter a man hands in a form and holds out his own copy, asking the clerk to press the rubber stamp on it as proof. The moment: At a counter in a Dutch town hall with a glass screen and a ticket machine behind: Omid has just pushed a paper form under the glass and holds his own copy flat on the counter, pointing at its empty corner; Zara, the clerk behind the counter in a cardigan, lifts a big wooden rubber stamp over his copy; the papers show only grey lines, no writing; each person drawn only once; one single scene, not two panels. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: town hall counter with a glass screen, Omid's copy flat on the counter, Omid pointing at the empty corner of his copy, Zara lifting a big wooden rubber stamp over it, papers with only grey lines. The detail that makes it stick: the rubber stamp about to land on the empty corner of his copy. Two people talk: the first person says \"Could you stamp the copy so I have proof I submitted it?\" and the second person answers \"Of course. Here's your stamped copy.\". Show the answer through action and objects, never as words: Zara presses the stamp down, leaving a round blue mark. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Sofia is smiling. Sam looks thoughtful and unsure. Sofia is the one saying \"Could you stamp the copy so I have proof I submitted it?\" to Sam.",
   "cast": [
-   "sofia",
-   "sam"
+   "omid",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3286,
@@ -98145,6 +98150,10 @@
    "total": 8,
    "note": "tape roll small, intercom shown but not visibly broken"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Yusuf is smiling. Mia is listening. Yusuf is the one saying \"I'll tape a note on the door if the intercom stays down\" to Mia.",
   "cast": [
    "nika",
@@ -98152,11 +98161,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3766,
@@ -101690,15 +101695,17 @@
   "en": "It's time we replaced that tap; it drips every night",
   "character": "mia",
   "file": "c_its_time_we_replaced_that_tap_it_drips_every_night.webp",
-  "prompt": "Card illustration for the phrase \"It's time we replaced that tap; it drips every night\". Setting: in a cozy family living room, at night. Tony is smiling. Zara is listening. Tony is the one saying \"It's time we replaced that tap; it drips every night\" to Zara. A clock clearly visible. Tony is a 35-year-old Brazilian man with a full beard and headphones around his neck. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"It's time we replaced that tap; it drips every night\". What a learner must understand from the picture alone: at night a couple in pyjamas stand at the kitchen sink where an old tap drips into a mug that is already full, both tired of the sound. The moment: In a dark home kitchen at night, with the moon in the window and only a small light over the sink: an old silver tap drips a drop into a mug in the sink that is already full to the brim; Leila in pyjamas and a dressing gown points at the dripping tap with a tired face; Sam, the adult father with glasses, in pyjamas with messy hair, rubs his eyes and holds a small wrench; each person drawn only once; one single scene, not two panels; no children in the picture. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: dark home kitchen at night with the moon in the window, old silver tap dripping, mug in the sink full to the brim, Leila in pyjamas pointing at the tap, Sam in pyjamas rubbing his eyes, holding a small wrench. The detail that makes it stick: the drop falling from the old tap into a mug that is already full, at night. Two people talk: the first person says \"It's time we replaced that tap; it drips every night\" and the second person answers \"OK, I'll buy a new one tomorrow.\". Show the answer through action and objects, never as words: Sam nods sleepily and holds up the wrench. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, children, sound lines. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room, at night. Tony is smiling. Zara is listening. Tony is the one saying \"It's time we replaced that tap; it drips every night\" to Zara.",
   "cast": [
-   "tony",
-   "zara"
+   "leila",
+   "sam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3905,
@@ -105317,6 +105324,10 @@
    "total": 8,
    "note": "coin tower looks like real coins rising from the paper, not drawn on it; still reads as cost vs piggy bank"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Rosa is smiling. Nora is listening. Rosa is the one saying \"The quote came in way over budget\" to Nora.",
   "cast": [
    "sam",
@@ -105324,11 +105335,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4058,
@@ -115380,6 +115387,10 @@
    "total": 9,
    "note": "bandage and ice pack small but clear; thumbs-up reply visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Timo is smiling and is pointing towards Marta. Marta is listening. Timo is the one saying \"I'll sit this one out; the knee's still talking\" to Marta.",
   "cast": [
    "omid",
@@ -115387,11 +115398,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4468,
@@ -129027,15 +129034,18 @@
   "en": "Let's leave it there for tonight and reconvene with clearer heads.",
   "character": "omid",
   "file": "c_lets_leave_it_there_for_tonight_and_reconvene_with_clearer_h.webp",
-  "prompt": "Card illustration for the phrase \"Let's leave it there for tonight and reconvene with clearer heads.\". Setting: in a cozy family living room, at night. Zara is smiling and is pointing towards Nika. Nika is listening. Zara is the one saying \"Let's leave it there for tonight and reconvene with clearer heads.\" to Nika. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"Let's leave it there for tonight and reconvene with clearer heads.\". What a learner must understand from the picture alone: late in the evening three friends planning a trip around a living-room table covered in maps and empty tea glasses are all yawning, and one gently closes the laptop. The moment: In a living room late in the evening, the window dark with stars: a low table is covered with an open map, scattered brochures with only pictures, a laptop and several empty tea glasses; Nika yawns widely with her head on her hand; Adam rubs his tired eyes; Ryan, a fully dressed teenage boy in a hoodie, gently closes the laptop lid with a sleepy smile; each person drawn only once; one single scene, not two panels. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: living room late in the evening with stars in the window, low table with an open map, picture brochures and empty tea glasses, Nika yawning with her head on her hand, Adam rubbing his eyes, Ryan gently closing the laptop lid. The detail that makes it stick: the laptop lid being closed over the messy map while everyone yawns. Two people talk: the first person says \"Let's leave it there for tonight and reconvene with clearer heads.\" and the second person answers \"Yes, let's talk again after breakfast.\". Show the answer through action and objects, never as words: Nika nods and folds the map. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, sleeping people lying down. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Ryan is a 14-year-old Afghan-Iranian boy with messy hair and a gaming headset around his neck. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room, at night. Zara is smiling. Nika is listening. Zara is the one saying \"Let's leave it there for tonight and reconvene with clearer heads.\" to Nika.",
   "cast": [
-   "zara",
-   "nika"
+   "nika",
+   "adam",
+   "ryan"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 5032,
@@ -138940,6 +138950,10 @@
    "total": 9,
    "note": "plate looks nearly full, cover being put on cake reads as the reply"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a classroom. Ryan is running. A teacher is listening. Ryan is the one saying \"I'd sooner skip dessert than rush the last course.\" to a teacher.",
   "cast": [
    "yusuf",
@@ -138947,11 +138961,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 5466,
@@ -167686,6 +167696,10 @@
    "total": 8,
    "note": "ball sits at the post line, not clearly in the net"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Sara is smiling and is with both arms raised. Timo is listening. Sara is the one saying \"He scored, but the celebration lasted longer than the goal was worth.\" to Timo.",
   "cast": [
    "ryan",
@@ -167694,11 +167708,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 6723,
