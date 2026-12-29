@@ -53152,5 +53152,179 @@
    "ja": "もちろんです。こちらが控えです。",
    "ko": "물론이죠. 여기 사본이요."
   }
+ },
+ "c_ill_sit_this_one_out_the_knees_still_talking": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at a park five-a-side game a man with a bandaged knee stays on the bench holding an ice pack while a friend with the ball invites him to play",
+  "moment": "At the side of a small outdoor football court in a Dutch park: Omid sits on a wooden bench in a tracksuit with one trouser leg rolled up, a white bandage round his knee and a blue ice pack on it, waving one hand no with a wincing smile; Adam in sports clothes stands in front of him holding a football under his arm, nodding towards the court where two other players wait; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "small outdoor football court in a park",
+   "Omid on a bench with a bandaged knee",
+   "blue ice pack on his knee",
+   "Omid waving one hand no",
+   "Adam holding a football and nodding to the court"
+  ],
+  "hook": "the ice pack on the bandaged knee while the ball is being offered",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "blood"
+  ],
+  "cast": [
+   "omid",
+   "adam"
+  ],
+  "reply": "No problem. Rest your knee.",
+  "reply_show": "Adam gives him a thumbs-up and turns back to the court",
+  "reply_tr": {
+   "nl": "Geen probleem. Rust je knie maar.",
+   "de": "Kein Problem. Schon dein Knie.",
+   "fr": "Pas de problème. Repose ton genou.",
+   "es": "No pasa nada. Descansa la rodilla.",
+   "it": "Nessun problema. Riposa il ginocchio.",
+   "pt": "Sem problema. Descansa o joelho.",
+   "tr": "Sorun değil. Dizini dinlendir.",
+   "pl": "Nie ma sprawy. Oszczędzaj kolano.",
+   "uk": "Без проблем. Бережи коліно.",
+   "ar": "لا مشكلة. أرِح ركبتك.",
+   "fa": "مشکلی نیست. زانوت رو استراحت بده.",
+   "hi": "कोई बात नहीं। अपने घुटने को आराम दो।",
+   "zh": "没问题。好好休息膝盖。",
+   "ja": "大丈夫。膝を休めてね。",
+   "ko": "괜찮아요. 무릎 쉬게 해요."
+  }
+ },
+ "c_the_quote_came_in_way_over_budget": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a couple at the kitchen table compare a builder's paper that shows a huge tower of coins with their tiny piggy bank, both stunned",
+  "moment": "At a kitchen table in a home with a half-painted wall and a ladder in the background: Sam, the adult father with glasses, holds up a sheet of paper towards Leila; the paper shows only a drawing of a very tall tower of coins, no writing or numbers; on the table in front of them sits a small pink piggy bank with a tiny pile of coins next to it; Leila puts her hand on her forehead and Sam's jaw drops; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "home kitchen table",
+   "half-painted wall and a ladder behind",
+   "Sam holding a paper with a drawing of a very tall tower of coins",
+   "small pink piggy bank with a tiny coin pile",
+   "Leila with her hand on her forehead"
+  ],
+  "hook": "the drawn tower of coins on the paper towering over the tiny piggy bank",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "price tags",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_id_sooner_skip_dessert_than_rush_the_last_course": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a family dinner grandpa is still slowly enjoying his plate of stew and waves away the cake grandma brings early, happy to miss dessert rather than hurry",
+  "moment": "At a home dining table in the evening: Yusuf sits with a half-full plate of stew and rice, holding his fork and chewing slowly with closed, happy eyes, his other hand raised palm-out in a calm 'no' gesture; Rosa stands next to him holding a round cake on a plate towards him, eyebrows raised; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "home dining table",
+   "Yusuf with a half-full plate of stew and rice",
+   "Yusuf chewing slowly with happy closed eyes",
+   "Yusuf's hand raised palm-out",
+   "Rosa holding a round cake towards him"
+  ],
+  "hook": "his calm hand pushing back the cake while he savours the half-full plate",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "candles"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ],
+  "reply": "Then I'll keep the cake for tomorrow.",
+  "reply_show": "Rosa smiles and starts to put a cover over the cake",
+  "reply_tr": {
+   "nl": "Dan bewaar ik de taart voor morgen.",
+   "de": "Dann hebe ich den Kuchen für morgen auf.",
+   "fr": "Alors je garde le gâteau pour demain.",
+   "es": "Entonces guardo la tarta para mañana.",
+   "it": "Allora tengo la torta per domani.",
+   "pt": "Então guardo o bolo para amanhã.",
+   "tr": "O zaman pastayı yarına saklarım.",
+   "pl": "To zostawię ciasto na jutro.",
+   "uk": "Тоді залишу торт на завтра.",
+   "ar": "إذن سأحتفظ بالكعكة للغد.",
+   "fa": "پس کیک رو برای فردا نگه می‌دارم.",
+   "hi": "तो मैं केक कल के लिए रख देती हूँ।",
+   "zh": "那我把蛋糕留到明天。",
+   "ja": "じゃあ、ケーキは明日にとっておくわ。",
+   "ko": "그럼 케이크는 내일 먹게 둘게요."
+  }
+ },
+ "c_the_deposit_is_two_months_rent": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "in an empty flat for rent the landlady holds up two fingers next to two equal piles of coins on the window sill, while the young tenant clutches her wallet",
+  "moment": "In an empty, freshly painted Dutch flat with bare floorboards and a big window: Zara, the landlady, holds a bunch of keys in one hand and raises two fingers with the other; on the window sill beside her stand two equal piles of coins; Nika, holding a small wallet against her chest, looks at the two piles with worried wide eyes; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "empty freshly painted flat with bare floorboards",
+   "Zara holding a bunch of keys",
+   "Zara raising two fingers",
+   "two equal piles of coins on the window sill",
+   "Nika clutching her wallet with worried eyes"
+  ],
+  "hook": "two fingers raised next to two equal piles of coins",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "price tags"
+  ],
+  "cast": [
+   "zara",
+   "nika"
+  ],
+  "reply": "That's a lot. Can I pay in parts?",
+  "reply_show": "Nika opens her small wallet and peeks inside",
+  "reply_tr": {
+   "nl": "Dat is veel. Kan ik in delen betalen?",
+   "de": "Das ist viel. Kann ich in Raten zahlen?",
+   "fr": "C'est beaucoup. Je peux payer en plusieurs fois ?",
+   "es": "Es mucho. ¿Puedo pagar a plazos?",
+   "it": "È tanto. Posso pagare a rate?",
+   "pt": "É muito. Posso pagar em partes?",
+   "tr": "Bu çok. Taksitle ödeyebilir miyim?",
+   "pl": "To dużo. Mogę zapłacić w ratach?",
+   "uk": "Це багато. Можна платити частинами?",
+   "ar": "هذا كثير. هل يمكنني الدفع على أقساط؟",
+   "fa": "زیاده. می‌تونم قسطی بدم؟",
+   "hi": "यह बहुत है। क्या मैं किस्तों में दे सकती हूँ?",
+   "zh": "太多了。我可以分期付吗？",
+   "ja": "高いですね。分割で払えますか？",
+   "ko": "많네요. 나눠서 내도 될까요?"
+  }
  }
 }
