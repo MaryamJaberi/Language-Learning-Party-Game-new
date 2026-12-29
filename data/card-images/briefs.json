@@ -52723,5 +52723,434 @@
   "cast": [
    "rosa"
   ]
+ },
+ "c_ill_put_my_phone_in_another_room_while_i_finish_this": {
+  "kind": "action",
+  "cat": "CAT_HOME",
+  "idea": "a student walks out of her study room carrying her buzzing phone at arm's length to put it on a shelf in the hallway, her half-finished essay waiting on the desk",
+  "moment": "At home: Nika steps through the doorway from her small study room into the hallway, holding her lit-up, buzzing phone out at arm's length like something hot and placing it on a hallway shelf; behind her in the room the desk holds an open laptop and a half-finished stack of notes with a pen; her face is determined; movement lines on the phone; each person drawn only once",
+  "show": [
+   "doorway between a small study room and the hallway",
+   "Nika placing her lit-up phone on a hallway shelf at arm's length",
+   "movement lines on the buzzing phone",
+   "desk behind her with open laptop and half-finished notes",
+   "her determined face"
+  ],
+  "hook": "holding the buzzing phone at arm's length out of the room",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_theyre_putting_the_rent_up_again_in_april": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a man opens a letter from the landlord at the front door and sees a picture of a house with an upward arrow and a taller pile of coins, and shows his wife with a groan",
+  "moment": "At the front door of a flat: Sam holds an opened letter showing only a picture of a small house with a big upward red arrow and a taller pile of coins next to a smaller one, no writing; spring tulips bloom in a pot by the door; Sam turns to Leila with a groaning face; Leila, holding a mug, leans in to look; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "front door of a flat",
+   "opened letter showing a house, a big upward red arrow, and a taller coin pile beside a smaller one, no writing",
+   "spring tulips in a pot by the door",
+   "Sam groaning",
+   "Leila leaning in with a mug"
+  ],
+  "hook": "the upward red arrow over the house on the letter",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ],
+  "reply": "Again? We should start looking at other places.",
+  "reply_show": "Leila sighs and opens a housing app on her phone with small house pictures",
+  "reply_tr": {
+   "nl": "Alweer? We moeten naar iets anders gaan kijken.",
+   "de": "Schon wieder? Wir sollten uns nach etwas anderem umsehen.",
+   "fr": "Encore ? On devrait chercher ailleurs.",
+   "es": "¿Otra vez? Deberíamos empezar a buscar otro sitio.",
+   "it": "Di nuovo? Dovremmo cercare altrove.",
+   "pt": "De novo? Devíamos começar a procurar outro lugar.",
+   "tr": "Yine mi? Başka yerlere bakmaya başlamalıyız.",
+   "pl": "Znowu? Trzeba zacząć szukać czegoś innego.",
+   "uk": "Знову? Треба шукати інше житло.",
+   "ar": "مرة أخرى؟ يجب أن نبحث عن مكان آخر.",
+   "fa": "باز هم؟ باید دنبال جای دیگری بگردیم.",
+   "hi": "फिर से? हमें दूसरी जगह देखनी चाहिए।",
+   "zh": "又涨？我们该开始找别的地方了。",
+   "ja": "また？他の部屋を探し始めようか。",
+   "ko": "또? 다른 집 알아봐야겠다."
+  }
+ },
+ "c_the_pharmacy_said_the_prescription_isnt_ready_until_friday": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a pharmacy counter the pharmacist shows an older man an empty basket with his name card and points at a small wall calendar picture several days ahead, while he holds his empty pill box",
+  "moment": "At a Dutch pharmacy counter: Yusuf holds out his empty pill organiser box; the pharmacist behind the counter shakes her head kindly and holds up an empty white paper bag, then points at a tear-off wall calendar with picture pages showing a sun several pages ahead, no writing or numbers; Yusuf's shoulders drop with a sigh; each person drawn only once",
+  "show": [
+   "Dutch pharmacy counter with shelves of medicine boxes",
+   "Yusuf holding out an empty pill organiser",
+   "pharmacist holding up an empty white paper bag",
+   "tear-off wall calendar with picture pages, no writing or numbers",
+   "Yusuf's shoulders dropping"
+  ],
+  "hook": "the empty pharmacy bag and the pointing at days ahead",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "c_ill_sleep_on_the_offer_overnight": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at night a young man lies in bed holding a job offer envelope on his chest, looking up thoughtfully at the ceiling, then puts it on the bedside table and switches off the lamp",
+  "moment": "In a bedroom at night: Adam lies in bed on his back, holding a big white envelope with a gold star sticker against his chest, gazing at the ceiling with a calm thoughtful face; with his other hand he reaches to switch off the bedside lamp; a crescent moon outside the window; each person drawn only once",
+  "show": [
+   "bedroom at night",
+   "Adam lying in bed holding a big white envelope with a gold star sticker on his chest",
+   "his calm thoughtful face looking at the ceiling",
+   "hand reaching to switch off the bedside lamp",
+   "crescent moon outside"
+  ],
+  "hook": "going to sleep with the offer envelope on his chest",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_i_need_a_receipt_please": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a bakery counter a customer who has just paid holds out an open hand for the little paper receipt, while the baker tears it off the till",
+  "moment": "At a Dutch bakery counter with bread and pastries behind glass: Omid has just paid and holds a paper bag of bread in one hand, holding out his other open palm; Zara behind the counter tears a small white paper strip off the till printer and hands it to him with a smile; the strip shows only small grey lines, no writing or numbers; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "Dutch bakery counter with bread and pastries",
+   "Omid holding a paper bag of bread",
+   "Omid holding out his open palm",
+   "Zara tearing a small white paper strip off the till printer",
+   "strip with only grey lines, no writing or numbers"
+  ],
+  "hook": "the little paper strip torn off the till into his open hand",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Of course, here you go.",
+  "reply_show": "Zara places the paper strip in his palm",
+  "reply_tr": {
+   "nl": "Natuurlijk, alstublieft.",
+   "de": "Natürlich, bitte schön.",
+   "fr": "Bien sûr, voilà.",
+   "es": "Claro, aquí tiene.",
+   "it": "Certo, ecco a lei.",
+   "pt": "Claro, aqui está.",
+   "tr": "Tabii, buyurun.",
+   "pl": "Oczywiście, proszę.",
+   "uk": "Звісно, тримайте.",
+   "ar": "بالطبع، تفضل.",
+   "fa": "حتماً، بفرمایید.",
+   "hi": "ज़रूर, यह लीजिए।",
+   "zh": "当然，给您。",
+   "ja": "もちろんです、どうぞ。",
+   "ko": "물론이죠, 여기 있어요."
+  }
+ },
+ "c_the_tracking_hasnt_updated_since_monday_morning": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a young man sits on the sofa refreshing a parcel tracking map on his laptop, the little parcel icon stuck in the same spot, while an empty space waits by the front door",
+  "moment": "In a living room: Ryan sits cross-legged on the sofa, fully dressed in a hoodie and jeans, staring at his laptop; the screen shows a simple map with a dotted route and a small parcel icon stuck halfway with a cobweb drawn on it, no writing; he presses refresh with a bored, fed-up face; by the front door an empty doormat waits; each person drawn only once",
+  "show": [
+   "living room sofa",
+   "Ryan cross-legged in hoodie and jeans staring at a laptop",
+   "laptop screen with a map, dotted route and a parcel icon stuck halfway with a cobweb, no writing",
+   "empty doormat by the front door",
+   "his fed-up face"
+  ],
+  "hook": "the cobweb on the stuck parcel icon",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "ryan"
+  ]
+ },
+ "c_ill_request_a_callback_rather_than_sit_in_the_queue": {
+  "kind": "action",
+  "cat": "CAT_HOME",
+  "idea": "a woman who has been on hold forever with her phone on speaker presses the callback button and gets up to water her plants instead",
+  "moment": "At home: Leila taps a big green button with a small phone-and-curved-arrow icon on her phone, which lies on the kitchen table on speaker showing a long row of grey waiting dots, no writing; she is already standing up from her chair with a watering can in her other hand, heading to her plants by the window with a relieved smile; each person drawn only once",
+  "show": [
+   "kitchen table",
+   "phone on speaker showing a long row of grey waiting dots, no writing",
+   "big green callback button with a phone-and-curved-arrow icon",
+   "Leila tapping it while standing up",
+   "watering can in her other hand",
+   "plants by the window",
+   "her relieved smile"
+  ],
+  "hook": "tapping the callback button and walking off with the watering can",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_has_the_outage_been_acknowledged_officially_yet": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "on a dark street during a power cut neighbours stand outside with torches and phones, one checks the energy company's page that still shows a cheerful green tick",
+  "moment": "On a Dutch street at dusk during a power cut: every window and streetlight is dark; neighbours stand outside their front doors with torches; Adam holds up his phone towards Nika, the screen showing a big cheerful green tick and a little lit lightbulb icon, no writing; Nika looks from the phone to the dark houses with raised eyebrows; each person drawn only once",
+  "show": [
+   "Dutch street at dusk with all windows and streetlights dark",
+   "neighbours outside with torches",
+   "Adam showing his phone with a big green tick and a lit lightbulb icon, no writing",
+   "Nika looking from the phone to the dark houses, eyebrows raised"
+  ],
+  "hook": "the cheerful green tick on the phone in a street of dark houses",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ]
+ },
+ "c_ill_tape_a_note_on_the_door_if_the_intercom_stays_down": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at the entrance of a block of flats the intercom is dead, so a resident holds a blank paper and a roll of tape against the front door while a neighbour watches",
+  "moment": "At the glass front door of a Dutch block of flats: the intercom panel beside the door has dark buttons and a small grey cross over its speaker grille, clearly broken; Nika holds a blank sheet of paper flat against the door glass with one hand and pulls a strip of tape off a roll with the other; Adam, carrying a shopping bag, stands next to her pressing an intercom button that does nothing, with a shrug; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "glass front door of a block of flats",
+   "broken intercom panel with dark buttons and a grey cross",
+   "Nika holding a blank sheet of paper against the door",
+   "Nika pulling tape off a roll",
+   "Adam pressing a dead intercom button and shrugging"
+  ],
+  "hook": "the blank paper being taped to the door right next to the dead intercom",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "writing on the paper"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Good idea. I have a pen.",
+  "reply_show": "Adam holds out a pen towards Nika from his jacket pocket",
+  "reply_tr": {
+   "nl": "Goed idee. Ik heb een pen.",
+   "de": "Gute Idee. Ich habe einen Stift.",
+   "fr": "Bonne idée. J'ai un stylo.",
+   "es": "Buena idea. Tengo un bolígrafo.",
+   "it": "Buona idea. Ho una penna.",
+   "pt": "Boa ideia. Tenho uma caneta.",
+   "tr": "İyi fikir. Bende kalem var.",
+   "pl": "Dobry pomysł. Mam długopis.",
+   "uk": "Гарна ідея. У мене є ручка.",
+   "ar": "فكرة جيدة. معي قلم.",
+   "fa": "فکر خوبیه. من خودکار دارم.",
+   "hi": "अच्छा विचार है। मेरे पास पेन है।",
+   "zh": "好主意。我有笔。",
+   "ja": "いい考えですね。ペンがありますよ。",
+   "ko": "좋은 생각이에요. 저 펜 있어요."
+  }
+ },
+ "c_he_scored_but_the_celebration_lasted_longer_than_the_goal_wa": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "on an amateur football pitch a player who scored a scrappy little goal runs a huge celebration lap while his teammates wait bored and the ball has barely crossed the line",
+  "moment": "On a local grass football pitch: the ball has just trickled slowly over the goal line, barely inside the net; Ryan, in a blue football shirt, is far away near the corner flag doing a dramatic knee slide with arms spread wide and eyes closed; Sam, the adult father with glasses, in the same blue shirt, stands near the goal with arms crossed and an eyebrow raised, tapping his foot; Adam, the goalkeeper in a green shirt, sits on the grass looking at the slow ball with a puzzled face; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "local grass football pitch",
+   "ball barely over the goal line",
+   "Ryan doing a big knee slide celebration far away by the corner flag",
+   "Sam with arms crossed tapping his foot",
+   "Adam the goalkeeper sitting puzzled on the grass"
+  ],
+  "hook": "the tiny trickling goal versus the huge knee-slide celebration far away",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "scoreboard"
+  ],
+  "cast": [
+   "ryan",
+   "sam",
+   "adam"
+  ]
+ },
+ "c_theyve_increased_the_fees_without_warning": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at the reception of a swimming pool a regular swimmer is shocked that the pile of coins he always pays is no longer enough, the receptionist taps a new bigger coin pile picture",
+  "moment": "At the reception desk of a public swimming pool, with the blue pool visible through a glass wall behind: Omid in a tracksuit with a rolled towel under his arm has put a small pile of coins on the counter, mouth open in surprise; Zara behind the desk apologetically points to a small card on the desk that shows a picture of a bigger pile of coins next to an up arrow, no writing or numbers; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "swimming pool reception desk with the pool behind a glass wall",
+   "Omid with a rolled towel and a small pile of coins on the counter",
+   "Omid's surprised open mouth",
+   "Zara pointing apologetically at a card showing a bigger pile of coins and an up arrow"
+  ],
+  "hook": "his usual small coin pile next to the card showing a bigger pile and an up arrow",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "price tags"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Sorry, it changed this month.",
+  "reply_show": "Zara points at the card with an apologetic face",
+  "reply_tr": {
+   "nl": "Sorry, het is deze maand veranderd.",
+   "de": "Tut mir leid, das hat sich diesen Monat geändert.",
+   "fr": "Désolée, ça a changé ce mois-ci.",
+   "es": "Lo siento, cambió este mes.",
+   "it": "Mi dispiace, è cambiato questo mese.",
+   "pt": "Desculpe, mudou este mês.",
+   "tr": "Üzgünüm, bu ay değişti.",
+   "pl": "Przepraszam, zmieniło się w tym miesiącu.",
+   "uk": "Вибачте, цього місяця змінилося.",
+   "ar": "آسفة، تغيّر هذا الشهر.",
+   "fa": "ببخشید، این ماه عوض شد.",
+   "hi": "माफ़ कीजिए, इस महीने बदल गया।",
+   "zh": "抱歉，这个月变了。",
+   "ja": "すみません、今月から変わりました。",
+   "ko": "죄송해요, 이번 달에 바뀌었어요."
+  }
+ },
+ "c_i_need_a_copy_of_the_invoice": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "after a plumber fixes the kitchen sink, the home owner asks for a paper copy of the bill and holds out her hand while the plumber pulls a folded sheet from his toolbox",
+  "moment": "In a home kitchen: the sink cupboard is open with a shiny new pipe under the sink and a toolbox on the floor; Adam, the plumber in blue overalls, is packing his wrench; Leila stands with a folder of papers under one arm and holds out her other open hand; Adam pulls a folded sheet of paper from the toolbox lid towards her, the sheet shows only grey lines, no writing; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "kitchen with open sink cupboard and a new pipe",
+   "toolbox on the floor",
+   "Adam in blue overalls with a wrench",
+   "Leila holding a folder of papers and an open hand",
+   "folded sheet with only grey lines"
+  ],
+  "hook": "the folded paper sheet passing from the toolbox to her open hand next to her folder",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Of course. Here's your copy.",
+  "reply_show": "Adam hands the folded sheet to Leila",
+  "reply_tr": {
+   "nl": "Natuurlijk. Hier is uw kopie.",
+   "de": "Natürlich. Hier ist Ihre Kopie.",
+   "fr": "Bien sûr. Voici votre copie.",
+   "es": "Claro. Aquí tiene su copia.",
+   "it": "Certo. Ecco la sua copia.",
+   "pt": "Claro. Aqui está a sua cópia.",
+   "tr": "Tabii. İşte kopyanız.",
+   "pl": "Oczywiście. Oto pani kopia.",
+   "uk": "Звісно. Ось ваша копія.",
+   "ar": "بالطبع. هذه نسختك.",
+   "fa": "حتماً. این نسخه‌ی شماست.",
+   "hi": "ज़रूर। यह रही आपकी कॉपी।",
+   "zh": "当然。这是您的副本。",
+   "ja": "もちろんです。こちらが控えです。",
+   "ko": "물론이죠. 여기 사본이요."
+  }
  }
 }
