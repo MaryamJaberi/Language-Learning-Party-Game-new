@@ -53499,5 +53499,160 @@
    "ja": "もちろんです。こちらがスタンプを押した控えです。",
    "ko": "물론이죠. 도장 찍은 사본 여기 있어요."
   }
+ },
+ "c_ill_have_whatever_theyre_having_i_trust_their_choice": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a busy street-food stall a man who cannot choose points at the delicious plates two happy customers are already eating, and orders the same",
+  "moment": "At an outdoor street-food stall at a Dutch market, with big steaming pans behind the counter: Sam, the adult father with glasses, stands at the counter pointing with a big smile at the plates of Nika and Adam, who stand nearby eating the same colourful rice dish with obvious delight; Zara behind the counter in her saffron apron follows his finger with her eyes and already lifts a ladle over an empty plate; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "outdoor street-food stall at a market with steaming pans",
+   "Sam pointing at other customers' plates",
+   "Nika and Adam happily eating the same rice dish",
+   "Zara lifting a ladle over an empty plate"
+  ],
+  "hook": "Sam's finger pointing from the counter to the other people's delicious plates",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "menu boards",
+   "price tags",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "nika",
+   "adam",
+   "zara"
+  ],
+  "reply": "Good choice! One more of the same.",
+  "reply_show": "Zara spoons the same rice dish onto the empty plate",
+  "reply_tr": {
+   "nl": "Goede keuze! Nog een van hetzelfde.",
+   "de": "Gute Wahl! Noch einmal dasselbe.",
+   "fr": "Bon choix ! Un autre pareil.",
+   "es": "¡Buena elección! Otro igual.",
+   "it": "Ottima scelta! Un altro uguale.",
+   "pt": "Boa escolha! Mais um igual.",
+   "tr": "İyi seçim! Bir tane daha aynısından.",
+   "pl": "Dobry wybór! Jeszcze jedno to samo.",
+   "uk": "Гарний вибір! Ще одну таку саму.",
+   "ar": "اختيار جيد! واحد آخر مثله.",
+   "fa": "انتخاب خوبیه! یکی دیگه از همون.",
+   "hi": "अच्छी पसंद! एक और वही।",
+   "zh": "好选择！再来一份一样的。",
+   "ja": "いい選択ですね！同じのをもう一つ。",
+   "ko": "좋은 선택이에요! 같은 걸로 하나 더요."
+  }
+ },
+ "c_ill_watch_from_home_if_the_ticket_prices_stay_like_this": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at a football stadium ticket window a fan looks at his few coins against a poster showing a huge tower of coins, and dreams of watching on the sofa at home",
+  "moment": "At the ticket window of a football stadium, with the stadium wall and floodlights behind: a big poster next to the window shows only a football and a very tall tower of coins, no writing or numbers; Adam, in a blue football scarf, holds three small coins in his open palm and looks from the coins to the poster with a sigh; above his head a thought cloud shows him relaxed on a sofa at home watching the match on TV with a bowl of popcorn; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "football stadium ticket window with floodlights",
+   "poster with a football and a very tall tower of coins",
+   "Adam in a blue football scarf holding three small coins",
+   "thought cloud of Adam on a sofa watching the match on TV with popcorn"
+  ],
+  "hook": "the tiny coins in his palm versus the coin tower on the poster, with the sofa in his thought cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "price tags",
+   "scoreboard"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_dont_forward_that_photo_it_wasnt_meant_to_leave_the_table": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a dinner party a young woman is about to send a funny photo of her uncle with sauce on his moustache, and he quickly puts his hand over her phone",
+  "moment": "At a cosy dinner party at home with a table full of dishes and candles off: Nika holds her phone with her thumb over a big send arrow, the screen showing a photo of Omid with a big dot of red sauce on his moustache, no writing; Omid, who still has the sauce on his moustache, leans across the table and covers her phone with his open hand, laughing but shaking his head; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "home dinner table full of dishes",
+   "Nika's phone showing a photo of Omid with sauce on his moustache",
+   "Nika's thumb over a big send arrow",
+   "Omid covering the phone with his open hand, shaking his head",
+   "the same red sauce still on his moustache"
+  ],
+  "hook": "his hand over the phone screen that shows his own sauce-covered moustache",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "lit candles"
+  ],
+  "cast": [
+   "nika",
+   "omid"
+  ],
+  "reply": "OK, OK, I'll keep it for us.",
+  "reply_show": "Nika laughs and pulls her thumb away from the send arrow",
+  "reply_tr": {
+   "nl": "Oké, oké, ik houd hem voor ons.",
+   "de": "Okay, okay, ich behalte es für uns.",
+   "fr": "D'accord, d'accord, je la garde pour nous.",
+   "es": "Vale, vale, me la guardo para nosotros.",
+   "it": "Va bene, va bene, la tengo per noi.",
+   "pt": "Está bem, está bem, fica só para nós.",
+   "tr": "Tamam, tamam, bizde kalsın.",
+   "pl": "Dobra, dobra, zostawię je dla nas.",
+   "uk": "Гаразд, гаразд, залишу для нас.",
+   "ar": "حسنًا، حسنًا، سأحتفظ بها لنا.",
+   "fa": "باشه، باشه، بین خودمون می‌مونه.",
+   "hi": "ठीक है, ठीक है, यह हमारे बीच रहेगी।",
+   "zh": "好啦好啦，我留着自己看。",
+   "ja": "わかった、わかった、私たちだけの秘密ね。",
+   "ko": "알았어, 알았어, 우리끼리만 볼게."
+  }
+ },
+ "c_theres_a_waiting_list_a_mile_long": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at a community centre a young woman wants to sign up for a course, but the sign-up sheet is so long it rolls off the desk, out of the door and down the street",
+  "moment": "At the front desk of a Dutch community centre: Zara behind the desk holds up the top of a sign-up paper with only grey lines, no writing; the paper is extremely long, it rolls off the desk, across the floor, out of the open door and far down the street outside; Nika stands at the desk holding a pen, looking along the endless paper with wide eyes and her mouth open; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "community centre front desk",
+   "Zara holding the top of a sign-up paper with grey lines",
+   "the very long paper rolling across the floor, out of the door and down the street",
+   "Nika with a pen and wide eyes"
+  ],
+  "hook": "the sign-up paper that keeps rolling out of the door and down the street",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "names on the paper"
+  ],
+  "cast": [
+   "zara",
+   "nika"
+  ]
  }
 }
