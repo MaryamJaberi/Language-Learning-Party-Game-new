@@ -18,6 +18,11 @@
    خروجی در `youtube/film/<slug>.mp4` آماده می‌شود.
 
 ## انتشار در `@dour_nl` از طریق Zapier
+- **اول تأیید مریم، بعد آپلود.** ویدیو را در همین مخزن push کن تا مریم در اتاق فرمان ببیند. درست پیش از هر آپلود یا زمان‌بندی، در پوشهٔ `solonovate-studio` این را اجرا کن:
+  ```bash
+  node video-standards/upload_gate.mjs dour-nl <slug> <مسیر youtube/film/slug.mp4>
+  ```
+  فقط اگر `APPROVED` گفت ادامه بده. هر جواب دیگر، نبودن آن پوشه، یا عوض شدن فایل بعد از تأیید یعنی آپلود ممنوع؛ از راه Zapier یا Studio هم نه.
 - **شناسهٔ اتصال اختصاصی (`connection_id`):** `0294d78b-6c12-828e-8a09-5cae916560fa`
 - **Channel ID:** `UCwCsc2pSS2CIpwQBL5_UDnQ`
 - همیشه `connection_id` را صریح بفرست تا با کانال پیش‌فرض دانش‌سرا (`@daneshsara_ir`) تداخل نکند.
