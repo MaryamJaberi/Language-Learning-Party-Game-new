@@ -52980,5 +52980,178 @@
    "adam",
    "nika"
   ]
+ },
+ "c_ill_tape_a_note_on_the_door_if_the_intercom_stays_down": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at the entrance of a block of flats the intercom is dead, so a resident holds a blank paper and a roll of tape against the front door while a neighbour watches",
+  "moment": "At the glass front door of a Dutch block of flats: the intercom panel beside the door has dark buttons and a small grey cross over its speaker grille, clearly broken; Nika holds a blank sheet of paper flat against the door glass with one hand and pulls a strip of tape off a roll with the other; Adam, carrying a shopping bag, stands next to her pressing an intercom button that does nothing, with a shrug; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "glass front door of a block of flats",
+   "broken intercom panel with dark buttons and a grey cross",
+   "Nika holding a blank sheet of paper against the door",
+   "Nika pulling tape off a roll",
+   "Adam pressing a dead intercom button and shrugging"
+  ],
+  "hook": "the blank paper being taped to the door right next to the dead intercom",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "writing on the paper"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Good idea. I have a pen.",
+  "reply_show": "Adam holds out a pen towards Nika from his jacket pocket",
+  "reply_tr": {
+   "nl": "Goed idee. Ik heb een pen.",
+   "de": "Gute Idee. Ich habe einen Stift.",
+   "fr": "Bonne idée. J'ai un stylo.",
+   "es": "Buena idea. Tengo un bolígrafo.",
+   "it": "Buona idea. Ho una penna.",
+   "pt": "Boa ideia. Tenho uma caneta.",
+   "tr": "İyi fikir. Bende kalem var.",
+   "pl": "Dobry pomysł. Mam długopis.",
+   "uk": "Гарна ідея. У мене є ручка.",
+   "ar": "فكرة جيدة. معي قلم.",
+   "fa": "فکر خوبیه. من خودکار دارم.",
+   "hi": "अच्छा विचार है। मेरे पास पेन है।",
+   "zh": "好主意。我有笔。",
+   "ja": "いい考えですね。ペンがありますよ。",
+   "ko": "좋은 생각이에요. 저 펜 있어요."
+  }
+ },
+ "c_he_scored_but_the_celebration_lasted_longer_than_the_goal_wa": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "on an amateur football pitch a player who scored a scrappy little goal runs a huge celebration lap while his teammates wait bored and the ball has barely crossed the line",
+  "moment": "On a local grass football pitch: the ball has just trickled slowly over the goal line, barely inside the net; Ryan, in a blue football shirt, is far away near the corner flag doing a dramatic knee slide with arms spread wide and eyes closed; Sam, the adult father with glasses, in the same blue shirt, stands near the goal with arms crossed and an eyebrow raised, tapping his foot; Adam, the goalkeeper in a green shirt, sits on the grass looking at the slow ball with a puzzled face; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "local grass football pitch",
+   "ball barely over the goal line",
+   "Ryan doing a big knee slide celebration far away by the corner flag",
+   "Sam with arms crossed tapping his foot",
+   "Adam the goalkeeper sitting puzzled on the grass"
+  ],
+  "hook": "the tiny trickling goal versus the huge knee-slide celebration far away",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "scoreboard"
+  ],
+  "cast": [
+   "ryan",
+   "sam",
+   "adam"
+  ]
+ },
+ "c_theyve_increased_the_fees_without_warning": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at the reception of a swimming pool a regular swimmer is shocked that the pile of coins he always pays is no longer enough, the receptionist taps a new bigger coin pile picture",
+  "moment": "At the reception desk of a public swimming pool, with the blue pool visible through a glass wall behind: Omid in a tracksuit with a rolled towel under his arm has put a small pile of coins on the counter, mouth open in surprise; Zara behind the desk apologetically points to a small card on the desk that shows a picture of a bigger pile of coins next to an up arrow, no writing or numbers; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "swimming pool reception desk with the pool behind a glass wall",
+   "Omid with a rolled towel and a small pile of coins on the counter",
+   "Omid's surprised open mouth",
+   "Zara pointing apologetically at a card showing a bigger pile of coins and an up arrow"
+  ],
+  "hook": "his usual small coin pile next to the card showing a bigger pile and an up arrow",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "price tags"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Sorry, it changed this month.",
+  "reply_show": "Zara points at the card with an apologetic face",
+  "reply_tr": {
+   "nl": "Sorry, het is deze maand veranderd.",
+   "de": "Tut mir leid, das hat sich diesen Monat geändert.",
+   "fr": "Désolée, ça a changé ce mois-ci.",
+   "es": "Lo siento, cambió este mes.",
+   "it": "Mi dispiace, è cambiato questo mese.",
+   "pt": "Desculpe, mudou este mês.",
+   "tr": "Üzgünüm, bu ay değişti.",
+   "pl": "Przepraszam, zmieniło się w tym miesiącu.",
+   "uk": "Вибачте, цього місяця змінилося.",
+   "ar": "آسفة، تغيّر هذا الشهر.",
+   "fa": "ببخشید، این ماه عوض شد.",
+   "hi": "माफ़ कीजिए, इस महीने बदल गया।",
+   "zh": "抱歉，这个月变了。",
+   "ja": "すみません、今月から変わりました。",
+   "ko": "죄송해요, 이번 달에 바뀌었어요."
+  }
+ },
+ "c_i_need_a_copy_of_the_invoice": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "after a plumber fixes the kitchen sink, the home owner asks for a paper copy of the bill and holds out her hand while the plumber pulls a folded sheet from his toolbox",
+  "moment": "In a home kitchen: the sink cupboard is open with a shiny new pipe under the sink and a toolbox on the floor; Adam, the plumber in blue overalls, is packing his wrench; Leila stands with a folder of papers under one arm and holds out her other open hand; Adam pulls a folded sheet of paper from the toolbox lid towards her, the sheet shows only grey lines, no writing; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "kitchen with open sink cupboard and a new pipe",
+   "toolbox on the floor",
+   "Adam in blue overalls with a wrench",
+   "Leila holding a folder of papers and an open hand",
+   "folded sheet with only grey lines"
+  ],
+  "hook": "the folded paper sheet passing from the toolbox to her open hand next to her folder",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "adam"
+  ],
+  "reply": "Of course. Here's your copy.",
+  "reply_show": "Adam hands the folded sheet to Leila",
+  "reply_tr": {
+   "nl": "Natuurlijk. Hier is uw kopie.",
+   "de": "Natürlich. Hier ist Ihre Kopie.",
+   "fr": "Bien sûr. Voici votre copie.",
+   "es": "Claro. Aquí tiene su copia.",
+   "it": "Certo. Ecco la sua copia.",
+   "pt": "Claro. Aqui está a sua cópia.",
+   "tr": "Tabii. İşte kopyanız.",
+   "pl": "Oczywiście. Oto pani kopia.",
+   "uk": "Звісно. Ось ваша копія.",
+   "ar": "بالطبع. هذه نسختك.",
+   "fa": "حتماً. این نسخه‌ی شماست.",
+   "hi": "ज़रूर। यह रही आपकी कॉपी।",
+   "zh": "当然。这是您的副本。",
+   "ja": "もちろんです。こちらが控えです。",
+   "ko": "물론이죠. 여기 사본이요."
+  }
  }
 }
