@@ -53941,5 +53941,51 @@
    "ja": "じゃあ、大きいスーツケースに入れるわ。",
    "ko": "그럼 큰 캐리어에 넣을게요."
   }
+ },
+ "c_could_you_scan_both_sides_of_the_id_not_just_the_front": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at an office copy machine a clerk has scanned only the front of an ID card, and the customer turns the card over and taps its back side",
+  "moment": "At the counter of a Dutch city office with a small scanner on it: Zara the clerk holds up a paper copy that shows only the front of an ID card with a little face picture, no writing; Adam, across the counter, flips the real plastic card over in his fingers to show its back side with only a grey stripe and small grey lines, and taps it with one finger, smiling; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "city office counter with a small scanner",
+   "Zara holding a paper copy showing only the card front with a face picture",
+   "Adam flipping the plastic card to show its back with a grey stripe",
+   "Adam tapping the back of the card"
+  ],
+  "hook": "the card flipped to its back side next to the copy that shows only the front",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "adam"
+  ],
+  "reply": "Oh, of course. One moment.",
+  "reply_show": "Zara reaches out to take the card back to the scanner",
+  "reply_tr": {
+   "nl": "O, natuurlijk. Een moment.",
+   "de": "Oh, natürlich. Einen Moment.",
+   "fr": "Ah, bien sûr. Un instant.",
+   "es": "Ah, claro. Un momento.",
+   "it": "Ah, certo. Un momento.",
+   "pt": "Ah, claro. Um momento.",
+   "tr": "Ah, tabii. Bir dakika.",
+   "pl": "Ach, oczywiście. Chwileczkę.",
+   "uk": "О, звісно. Хвилинку.",
+   "ar": "آه، بالطبع. لحظة واحدة.",
+   "fa": "آهان، حتماً. یه لحظه.",
+   "hi": "ओह, ज़रूर। एक पल।",
+   "zh": "哦，当然。请稍等。",
+   "ja": "あ、もちろんです。少々お待ちください。",
+   "ko": "아, 물론이죠. 잠시만요."
+  }
  }
 }
