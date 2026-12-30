@@ -199,9 +199,9 @@ function drawFrame(ep, imgs, t, totalDur) {
   // Measure first: the card is as tall as its text, never a fixed box
   ctx.font = '400 40px Lalezar, Vazirmatn';
   const mainLines = wrapBalanced(ctx, sc.line || '', W - 120);
-  ctx.font = '600 26px Vazirmatn';
+  ctx.font = '600 28px Vazirmatn';
   const subLines = sc.sub ? wrapBalanced(ctx, sc.sub, W - 120) : [];
-  const cardH = 28 + mainLines.length * 52 + (subLines.length ? 8 + subLines.length * 38 : 0) + 24;
+  const cardH = 28 + mainLines.length * 52 + (subLines.length ? 8 + subLines.length * 40 : 0) + 24;
   const cardTop = SAFE_TOP + 44 + 22;
   const cardY = cardTop + (1 - textAnim) * 20;
   ctx.fillStyle = 'rgba(255, 253, 249, 0.95)';
@@ -227,11 +227,11 @@ function drawFrame(ep, imgs, t, totalDur) {
   // Subtitle
   if (subLines.length) {
     ctx.fillStyle = '#4A433D';
-    ctx.font = '600 26px Vazirmatn';
+    ctx.font = '600 28px Vazirmatn';
     ty += 8;
     for (const ln of subLines) {
       ctx.fillText(ln, W / 2, ty);
-      ty += 38;
+      ty += 40;
     }
   }
   ctx.restore();
