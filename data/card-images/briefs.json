@@ -54083,5 +54083,79 @@
    "ja": "ありがとう！忘れないでね。",
    "ko": "고마워! 잊지 마."
   }
+ },
+ "c_if_you_get_lost_call_me": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a mother lets her teenage son walk into the busy city centre alone and, worried he might lose his way, taps her phone and points at him",
+  "moment": "On a busy Dutch city square with canal houses, bikes and a tram behind: Zara, a grown-up woman, stands at the edge of the square holding up her phone and pointing at it, then at Ryan; Ryan, a 14-year-old boy with a backpack, is about to walk off alone into the crowd of streets that branch out in several directions, holding a folded paper map that he looks at with a puzzled face; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "busy Dutch city square with several streets branching off",
+   "Zara holding up her phone and pointing at it",
+   "Ryan with a backpack and a folded paper map, about to walk off alone",
+   "several streets going in different directions behind him"
+  ],
+  "hook": "the mother's raised phone against the many branching streets the boy could get lost in",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "zara",
+   "ryan"
+  ],
+  "reply": "Don't worry, Mum. I have my phone.",
+  "reply_show": "Ryan pats the phone in his jacket pocket and gives a thumbs up",
+  "reply_tr": {
+   "nl": "Maak je geen zorgen, mam. Ik heb mijn telefoon.",
+   "de": "Keine Sorge, Mama. Ich habe mein Handy.",
+   "fr": "Ne t'inquiète pas, maman. J'ai mon téléphone.",
+   "es": "No te preocupes, mamá. Tengo mi móvil.",
+   "it": "Non preoccuparti, mamma. Ho il telefono.",
+   "pt": "Não te preocupes, mãe. Tenho o telemóvel.",
+   "tr": "Merak etme anne. Telefonum yanımda.",
+   "pl": "Nie martw się, mamo. Mam telefon.",
+   "uk": "Не хвилюйся, мамо. Телефон у мене.",
+   "ar": "لا تقلقي يا أمي. هاتفي معي.",
+   "fa": "نگران نباش مامان. گوشی‌ام همراهمه.",
+   "hi": "चिंता मत करो, माँ। मेरा फ़ोन मेरे पास है।",
+   "zh": "别担心，妈妈。我带着手机呢。",
+   "ja": "心配しないで、お母さん。スマホ持ってるよ。",
+   "ko": "걱정 마, 엄마. 휴대폰 있어."
+  }
+ },
+ "c_where_was_i": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "an old man telling a story at the table is interrupted by a waiter bringing plates and has lost his place in the story",
+  "moment": "At a café table: Yusuf, the grandfather, sits with one hand still raised from telling a story, but a waiter has just put two big plates of food down between him and Rosa; Yusuf now scratches his head with a puzzled, searching face and a thought cloud above him holds only a tangled loop of string; Rosa leans forward with her fork paused in the air, waiting for the rest of the story; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "café table with two big plates just put down",
+   "waiter's arm and tray leaving the picture",
+   "Yusuf scratching his head with a puzzled face",
+   "thought cloud with a tangled loop of string",
+   "Rosa leaning forward with her fork paused, waiting"
+  ],
+  "hook": "the tangled string in his thought cloud: he lost the thread of his story",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf",
+   "rosa"
+  ]
  }
 }
