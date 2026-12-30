@@ -54720,5 +54720,80 @@
    "sam",
    "leila"
   ]
+ },
+ "c_the_city_has_introduced_a_congestion_charge": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "at the edge of the city centre a new barrier makes cars pay coins to drive in, while bikes ride past for free",
+  "moment": "At the entrance to a Dutch city centre with canal houses behind: a new red-and-white barrier blocks the road for cars, with a big coin slot box beside it; Sam, the adult father with glasses, sits in his car at the barrier and, with a frown, drops a coin into the slot from his open window; next to him, on the bike lane, Leila cycles happily straight past into the centre with no barrier; each person drawn only once; one single scene, not two panels; no children in the picture; steering wheel on the left",
+  "show": [
+   "entrance to a Dutch city centre",
+   "red-and-white barrier across the road for cars",
+   "coin slot box beside the barrier",
+   "Sam in his car dropping a coin in with a frown",
+   "Leila cycling freely past on the bike lane"
+  ],
+  "hook": "the car stopped at the coin barrier while the bike rides through freely",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
+ },
+ "c_where_do_i_register_my_address": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a young man who has just moved, holding a new house key, is lost in the town hall and asks where to sign up his new home",
+  "moment": "Inside a bright Dutch town hall with several counters, each with only a picture icon above it (a baby, a car, a little house, a passport): Adam, carrying a small cardboard moving box and holding up a new house key, stands in the middle looking around in confusion; Zara, a friendly clerk behind the nearest counter, leans forward to help him; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "bright town hall with several counters with picture icons",
+   "Adam with a moving box holding up a new house key",
+   "Adam looking around, confused",
+   "Zara as a friendly clerk leaning forward"
+  ],
+  "hook": "the new house key held up in front of a row of counters with picture icons",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "zara"
+  ],
+  "reply": "Over there, at the desk with the little house.",
+  "reply_show": "Zara points to the counter with the little house icon",
+  "reply_tr": {
+   "nl": "Daar, bij de balie met het huisje.",
+   "de": "Dort drüben, am Schalter mit dem kleinen Haus.",
+   "fr": "Là-bas, au guichet avec la petite maison.",
+   "es": "Allí, en el mostrador de la casita.",
+   "it": "Laggiù, allo sportello con la casetta.",
+   "pt": "Ali, no balcão com a casinha.",
+   "tr": "Şurada, küçük ev işaretli masada.",
+   "pl": "Tam, przy okienku z domkiem.",
+   "uk": "Он там, біля віконця з будиночком.",
+   "ar": "هناك، عند المكتب الذي عليه البيت الصغير.",
+   "fa": "اونجا، پشت باجه‌ای که خونهٔ کوچیک داره.",
+   "hi": "वहाँ, छोटे घर वाली खिड़की पर।",
+   "zh": "在那边，有小房子图标的柜台。",
+   "ja": "あそこの、小さな家のマークの窓口です。",
+   "ko": "저쪽, 작은 집 그림 있는 창구요."
+  }
  }
 }
