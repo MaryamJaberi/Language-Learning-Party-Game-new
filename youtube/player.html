@@ -15,12 +15,112 @@
     font-family: 'Lalezar';
     src: url('/fonts/lalezar-arabic.woff2') format('woff2');
     font-weight: 400;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+2066-2069;
     font-display: swap;
   }
   @font-face {
-    font-family: 'LalezarLatin';
+    font-family: 'Lalezar';
     src: url('/fonts/lalezar-latin.woff2') format('woff2');
     font-weight: 400;
+    unicode-range: U+0000-00FF, U+0100-024F, U+2000-206F;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Baloo Bhaijaan 2';
+    src: url('/fonts/baloo-bhaijaan-2-arabic-all-800.woff2') format('woff2');
+    font-weight: 700 800;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+2066-2069;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Baloo Bhaijaan 2';
+    src: url('/fonts/baloo-bhaijaan-2-arabic-latin-800.woff2') format('woff2');
+    font-weight: 700 800;
+    unicode-range: U+0000-00FF, U+0100-024F, U+2000-206F;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Estedad';
+    src: url('/fonts/estedad-arabic-arabic-600.woff2') format('woff2');
+    font-weight: 500 600;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+2066-2069;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Estedad';
+    src: url('/fonts/estedad-arabic-latin-600.woff2') format('woff2');
+    font-weight: 500 600;
+    unicode-range: U+0000-00FF, U+0100-024F, U+2000-206F;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Estedad';
+    src: url('/fonts/estedad-arabic-all-800.woff2') format('woff2');
+    font-weight: 700 800;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+2066-2069;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Estedad';
+    src: url('/fonts/estedad-arabic-latin-800.woff2') format('woff2');
+    font-weight: 700 800;
+    unicode-range: U+0000-00FF, U+0100-024F, U+2000-206F;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Marhey';
+    src: url('/fonts/marhey-arabic-all-700.woff2') format('woff2');
+    font-weight: 600 700;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+2066-2069;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Marhey';
+    src: url('/fonts/marhey-arabic-latin-700.woff2') format('woff2');
+    font-weight: 600 700;
+    unicode-range: U+0000-00FF, U+0100-024F, U+2000-206F;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'El Messiri';
+    src: url('/fonts/el-messiri-arabic-all-700.woff2') format('woff2');
+    font-weight: 600 700;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+2066-2069;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'El Messiri';
+    src: url('/fonts/el-messiri-arabic-latin-700.woff2') format('woff2');
+    font-weight: 600 700;
+    unicode-range: U+0000-00FF, U+0100-024F, U+2000-206F;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Readex Pro';
+    src: url('/fonts/readex-pro-arabic-500.woff2') format('woff2');
+    font-weight: 500;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+2066-2069;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Readex Pro';
+    src: url('/fonts/readex-pro-latin-500.woff2') format('woff2');
+    font-weight: 500;
+    unicode-range: U+0000-00FF, U+0100-024F, U+2000-206F;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Readex Pro';
+    src: url('/fonts/readex-pro-all-700.woff2') format('woff2');
+    font-weight: 700;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+2066-2069;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Readex Pro';
+    src: url('/fonts/readex-pro-latin-700.woff2') format('woff2');
+    font-weight: 700;
+    unicode-range: U+0000-00FF, U+0100-024F, U+2000-206F;
     font-display: swap;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -39,27 +139,43 @@ const W = 720, H = 1280;
 const canvas = document.getElementById('c');
 const ctx = canvas.getContext('2d', { willReadFrequently: true });
 
-function roundRect(ctx, x, y, w, h, r) {
-  ctx.beginPath();
-  ctx.moveTo(x + r, y);
-  ctx.arcTo(x + w, y, x + w, y + h, r);
-  ctx.arcTo(x + w, y + h, x, y + h, r);
-  ctx.arcTo(x, y + h, x, y, r);
-  ctx.arcTo(x, y, x + w, y, r);
-  ctx.closePath();
+/* جای امن Shorts در قاب 720x1280 (قاعده‌های V20 و V26):
+   بالا: پایین‌تر از 70؛ پایین: بالاتر از 910؛ راست وقتی پایین‌تر از 620 است: چپ‌تر از 620. */
+const SAFE_TOP = 76;
+const SAFE_BOTTOM = 900;
+const ART_SHIFT = 165;
+
+function hexRgb(hex) {
+  const clean = String(hex || '#F4EFE6').replace('#', '');
+  const n = parseInt(clean.length === 3 ? clean.replace(/(.)/g, '$1$1') : clean, 16);
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+}
+function hexToRgba(hex, a) {
+  const [r, g, b] = hexRgb(hex);
+  return `rgba(${r}, ${g}, ${b}, ${a})`;
+}
+function luminance(rgb) {
+  const [r, g, b] = rgb.map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+function contrast(a, b) {
+  const x = luminance(hexRgb(a)), y = luminance(hexRgb(b));
+  return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+}
+/* V26: اختلاف رنگ دست‌کم ۷ به ۱ برای نوشته‌ها روی کارت */
+function inkOnCard(ink, cardBg, fallback) {
+  return contrast(ink, cardBg) >= 7.0 ? ink : fallback;
 }
 
-/* سطرها هم‌اندازه می‌شوند تا یک کلمه در سطر آخر تنها نماند */
-function wrapBalanced(ctx, text, maxWidth) {
-  return String(text || '').split('\n').flatMap(para => {
-    let best = wrapText(ctx, para, maxWidth);
-    for (let w = maxWidth - 20; w > maxWidth * 0.5; w -= 20) {
-      const next = wrapText(ctx, para, w);
-      if (next.length > best.length || next.some(l => ctx.measureText(l).width > w)) break;
-      best = next;
-    }
-    return best;
-  });
+function roundRect(ctx, x, y, w, h, r) {
+  const rr = Math.min(r, w / 2, h / 2);
+  ctx.beginPath();
+  ctx.moveTo(x + rr, y);
+  ctx.arcTo(x + w, y, x + w, y + h, rr);
+  ctx.arcTo(x + w, y + h, x, y + h, rr);
+  ctx.arcTo(x, y + h, x, y, rr);
+  ctx.arcTo(x, y, x + w, y, rr);
+  ctx.closePath();
 }
 
 function wrapText(ctx, text, maxWidth) {
@@ -81,27 +197,159 @@ function wrapText(ctx, text, maxWidth) {
   return lines;
 }
 
-/* جای امن Shorts در قاب 720x1280: نوشته فقط بین SAFE_TOP و SAFE_BOTTOM.
-   پایین‌تر، نام کانال و عنوان و دکمه‌های یوتیوب روی تصویر می‌آیند. */
-const SAFE_TOP = 76, SAFE_BOTTOM = 910;
-const ART_SHIFT = 150; // تصویر پایین‌تر می‌رود تا زیر نوشته نماند
+/* تکهٔ هلندی که بین دو سطر می‌شکند، در هر سطر جداگانه بسته و باز می‌شود؛ وگرنه نقطه و ترتیب کلمه‌ها جابه‌جا می‌شوند */
+function keepIsolates(lines) {
+  let open = false;
+  return lines.map(l => {
+    let out = open ? '\u2066' + l : l;
+    for (const c of l) {
+      if (c === '\u2066') open = true;
+      else if (c === '\u2069') open = false;
+    }
+    if (open) out += '\u2069';
+    return out;
+  });
+}
 
-function hexRgb(h) {
-  const n = parseInt(String(h).replace('#', ''), 16);
-  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+/* V25: سطرها هم‌اندازه می‌شوند تا یک کلمه در سطر آخر تنها نماند */
+function wrapBalanced(ctx, text, maxWidth) {
+  return String(text || '').split('\n').flatMap(para => {
+    let best = wrapText(ctx, para, maxWidth);
+    for (let w = maxWidth - 20; w > maxWidth * 0.52; w -= 20) {
+      const next = wrapText(ctx, para, w);
+      if (next.length > best.length || next.some(l => ctx.measureText(l).width > w)) break;
+      best = next;
+    }
+    return keepIsolates(best);
+  });
 }
-function luminance(rgb) {
-  const [r, g, b] = rgb.map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
-  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
-}
-function contrast(a, b) {
-  const x = luminance(hexRgb(a)), y = luminance(hexRgb(b));
-  return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
-}
-/* رنگ نوشته روی کارت روشن: اگر رنگ پالت کم‌رنگ بود، رنگ تیرهٔ ثابت */
-function inkOnCard(ink) { return contrast(ink, '#FFFDF9') >= 4.5 ? ink : '#1E1B18'; }
 
 function easeOutCubic(t) { return 1 - Math.pow(1 - Math.max(0, Math.min(1, t)), 3); }
+function easeOutBack(t) {
+  const x = Math.max(0, Math.min(1, t));
+  const c1 = 1.70158, c3 = c1 + 1;
+  return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+}
+
+function badgeColors(kind, pal, isDark) {
+  if (kind === 'het') {
+    return isDark
+      ? { bg: pal.het || '#F87171', fg: '#1F0404', border: 'rgba(255,255,255,0.28)' }
+      : { bg: pal.het || '#B91C1C', fg: '#FFFFFF', border: 'transparent' };
+  }
+  if (kind === 'verb') {
+    return isDark
+      ? { bg: pal.verb || '#A5B4FC', fg: '#0E0B2E', border: 'rgba(255,255,255,0.28)' }
+      : { bg: pal.verb || '#3730A3', fg: '#FFFFFF', border: 'transparent' };
+  }
+  if (kind === 'neg') {
+    return isDark
+      ? { bg: '#FCA5A5', fg: '#1F0404', border: '#991B1B', wavy: true }
+      : { bg: '#991B1B', fg: '#FFFFFF', border: 'transparent', wavy: true };
+  }
+  if (kind === 'time') {
+    return isDark
+      ? { bg: '#FBBF24', fg: '#0A2436', border: '#FFF7CC', dashed: true }
+      : { bg: '#FDE68A', fg: '#1A1815', border: '#92400E', dashed: true };
+  }
+  if (kind === 'neutral') {
+    return isDark
+      ? { bg: '#1B3857', fg: '#FFF9E8', border: 'rgba(255,249,232,0.45)' }
+      : { bg: '#1E293B', fg: '#FFFFFF', border: 'transparent' };
+  }
+  return isDark
+    ? { bg: pal.de || '#38BDF8', fg: '#031C29', border: 'rgba(255,255,255,0.28)' }
+    : { bg: pal.de || '#0369A1', fg: '#FFFFFF', border: 'transparent' };
+}
+
+function drawHourglassWidget(ctx, cx, cy, size, progress, remainSec, pal, isDark, done) {
+  ctx.save();
+  ctx.translate(cx, cy);
+
+  const r = size * 0.62;
+  ctx.fillStyle = isDark ? 'rgba(10,42,60,0.95)' : 'rgba(255,253,249,0.96)';
+  ctx.shadowColor = 'rgba(0,0,0,0.22)';
+  ctx.shadowBlur = 18;
+  ctx.shadowOffsetY = 6;
+  ctx.beginPath();
+  ctx.arc(0, 0, r, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.shadowColor = 'transparent';
+
+  ctx.strokeStyle = isDark ? 'rgba(255,249,232,0.24)' : 'rgba(30,27,24,0.14)';
+  ctx.lineWidth = 8;
+  ctx.beginPath();
+  ctx.arc(0, 0, r - 6, 0, Math.PI * 2);
+  ctx.stroke();
+
+  const arcCol = done ? '#15803D' : (pal.primary || '#C85A32');
+  ctx.strokeStyle = arcCol;
+  ctx.lineWidth = 8;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  const startA = -Math.PI / 2;
+  const sweep = done ? Math.PI * 2 : Math.PI * 2 * Math.max(0, 1 - progress);
+  ctx.arc(0, 0, r - 6, startA, startA + sweep);
+  ctx.stroke();
+
+  if (done) {
+    ctx.strokeStyle = '#15803D';
+    ctx.lineWidth = 8;
+    ctx.lineJoin = 'round';
+    ctx.beginPath();
+    ctx.moveTo(-16, 2);
+    ctx.lineTo(-4, 14);
+    ctx.lineTo(18, -12);
+    ctx.stroke();
+  } else {
+    const hw = 14, hh = 21;
+    const sandCol = pal.primary || '#C85A32';
+    const glassCol = isDark ? '#FFF9E8' : '#1E242B';
+    ctx.fillStyle = glassCol;
+    roundRect(ctx, -hw - 5, -hh - 5, (hw + 5) * 2, 6, 3); ctx.fill();
+    roundRect(ctx, -hw - 5, hh - 1, (hw + 5) * 2, 6, 3); ctx.fill();
+
+    const topFrac = Math.max(0, 1 - progress);
+    if (topFrac > 0.02) {
+      ctx.fillStyle = sandCol;
+      ctx.beginPath();
+      const ty = -2 - (hh - 4) * topFrac;
+      const tx = hw * topFrac * 0.85;
+      ctx.moveTo(-tx, ty); ctx.lineTo(tx, ty); ctx.lineTo(0, -1); ctx.closePath(); ctx.fill();
+    }
+    const botFrac = Math.min(1, progress);
+    if (botFrac > 0.02) {
+      ctx.fillStyle = sandCol;
+      ctx.beginPath();
+      const bh = (hh - 4) * botFrac;
+      ctx.moveTo(-hw * 0.85, hh - 2); ctx.lineTo(hw * 0.85, hh - 2); ctx.lineTo(0, hh - 2 - bh); ctx.closePath(); ctx.fill();
+    }
+    if (progress > 0.01 && progress < 0.99) {
+      ctx.strokeStyle = sandCol;
+      ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, hh - 3); ctx.stroke();
+    }
+    ctx.strokeStyle = glassCol;
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(-hw, -hh); ctx.lineTo(hw, -hh); ctx.lineTo(2, 0);
+    ctx.lineTo(hw, hh); ctx.lineTo(-hw, hh); ctx.lineTo(-2, 0);
+    ctx.closePath(); ctx.stroke();
+
+    const faDigits = ['۰', '۱', '۲', '۳', '۴'];
+    const numStr = faDigits[Math.max(1, Math.min(3, Math.ceil(remainSec)))] || '۳';
+    ctx.fillStyle = arcCol;
+    ctx.beginPath();
+    ctx.arc(r * 0.72, -r * 0.65, 21, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = '800 26px Vazirmatn';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(numStr, r * 0.72, -r * 0.65 + 2);
+  }
+  ctx.restore();
+}
 
 function drawFrame(ep, imgs, t, totalDur) {
   let acc = 0, sceneIdx = 0, localT = 0;
@@ -117,175 +365,337 @@ function drawFrame(ep, imgs, t, totalDur) {
   const sc = ep.scenes[sceneIdx];
   const scDur = sc.dur || 9;
   const p = Math.min(1, localT / scDur);
-  const pal = ep.palette || { bg: '#F4EFE6', primary: '#C85A32', accent: '#0369A1', ink: '#1E1B18', de: '#0369A1', het: '#DC2626' };
+  const pal = ep.palette || { bg: '#F4EFE6', primary: '#C85A32', accent: '#0369A1', ink: '#1E1B18', de: '#0369A1', het: '#DC2626', verb: '#4338CA' };
+  const isDark = Boolean(ep.darkMode);
+  const headFont = ep.fontHeadline ? `'${ep.fontHeadline}', 'Vazirmatn', system-ui` : `'Lalezar', 'Vazirmatn', system-ui`;
+  const bodyFont = ep.fontBody ? `'${ep.fontBody}', 'Vazirmatn', system-ui` : `'Vazirmatn', system-ui`;
+  const styleCode = ep.style || 'paper-collage';
 
   // 1. Background paper tone
   ctx.fillStyle = pal.bg;
   ctx.fillRect(0, 0, W, H);
 
-  // 2. Scene artwork with gentle stepped paper-collage Ken Burns motion
+  // 2. Scene artwork positioned cleanly below the top text safe area
   const img = imgs[sceneIdx];
   if (img && img.naturalWidth > 0) {
-    const steppedP = Math.floor(p * 48) / 48; // subtle craft cadence
-    const scale = 1.03 + steppedP * 0.06;
+    let mp = p;
+    if (styleCode === 'clay-stopmotion') {
+      mp = Math.floor(p * 10 * scDur / 3) / Math.max(1, Math.floor(10 * scDur / 3));
+    } else if (styleCode === 'paper-collage') {
+      mp = Math.floor(p * 48) / 48;
+    } else if (styleCode === 'bauhaus-poster') {
+      mp = easeOutCubic(Math.min(1, p * 1.4)) * 0.7 + p * 0.3;
+    } else if (styleCode === 'notebook-doodle') {
+      mp = Math.floor(p * 24) / 24;
+    }
+    const scale = 1.03 + mp * (styleCode === 'bauhaus-poster' ? 0.05 : 0.06);
     const iw = img.naturalWidth, ih = img.naturalHeight;
     const baseScale = Math.max(W / iw, H / ih) * scale;
     const dw = iw * baseScale, dh = ih * baseScale;
-    const dx = (W - dw) / 2 + (sceneIdx % 2 === 0 ? -1 : 1) * (steppedP - 0.5) * 18;
-    const dy = (H - dh) / 2 - (steppedP - 0.5) * 12 + ART_SHIFT;
+    const dx = (W - dw) / 2 + (sceneIdx % 2 === 0 ? -1 : 1) * (mp - 0.5) * 16;
+    const dy = (H - dh) / 2 - (mp - 0.5) * 12 + ART_SHIFT;
 
-    const fadeIn = Math.min(1, localT / 0.35);
+    const fadeIn = Math.min(1, localT / (styleCode === 'bauhaus-poster' ? 0.2 : 0.35));
     ctx.save();
     ctx.globalAlpha = fadeIn;
     ctx.drawImage(img, dx, dy, dw, dh);
     ctx.restore();
   }
 
-  // 3. Soft top scrim in the episode's own background color, so the art never fights the text
-  const [br, bgc, bb] = hexRgb(pal.bg);
-  const topGrad = ctx.createLinearGradient(0, 0, 0, 560);
-  topGrad.addColorStop(0, `rgba(${br}, ${bgc}, ${bb}, 1)`);
-  topGrad.addColorStop(0.55, `rgba(${br}, ${bgc}, ${bb}, 0.92)`);
-  topGrad.addColorStop(1, `rgba(${br}, ${bgc}, ${bb}, 0)`);
+  // 3. Soft top scrim harmonized to episode background so captions never fight the artwork (V21)
+  const scrimRgb = ep.scrimColor || pal.bg;
+  const topGradH = sc.quiz ? 660 : 570;
+  const topGrad = ctx.createLinearGradient(0, 0, 0, topGradH);
+  topGrad.addColorStop(0, hexToRgba(scrimRgb, 1));
+  topGrad.addColorStop(0.58, hexToRgba(scrimRgb, 0.92));
+  topGrad.addColorStop(1, hexToRgba(scrimRgb, 0));
   ctx.fillStyle = topGrad;
-  ctx.fillRect(0, 0, W, 560);
+  ctx.fillRect(0, 0, W, topGradH);
 
-  // 4. Progress bar at very top
-  ctx.fillStyle = 'rgba(30, 27, 24, 0.14)';
+  // 4. Progress bar at very top (decorative, above text safe zone)
+  ctx.fillStyle = isDark ? 'rgba(255, 249, 232, 0.22)' : 'rgba(30, 27, 24, 0.14)';
   roundRect(ctx, 36, 28, W - 72, 7, 4);
   ctx.fill();
   ctx.fillStyle = pal.primary;
   roundRect(ctx, 36, 28, Math.max(12, (W - 72) * (t / totalDur)), 7, 4);
   ctx.fill();
 
-  // 5. Top bar: brand pill (left) + scene tag (right)
+  // 5. Top bar pills strictly inside safe zone (y = 76..120, below y=70 red band)
   ctx.save();
   ctx.direction = 'rtl';
-  ctx.font = '700 22px Vazirmatn';
+  ctx.font = `700 22px ${bodyFont}`;
   const brandTxt = 'دور: هلندی  ·  \u2066@dour_nl\u2069';
-  const bw = ctx.measureText(brandTxt).width + 36;
-  ctx.fillStyle = 'rgba(30, 27, 24, 0.88)';
-  roundRect(ctx, 36, SAFE_TOP, bw, 44, 22);
+  const bw = ctx.measureText(brandTxt).width + 34;
+  ctx.fillStyle = isDark ? '#FFF9E8' : '#181614';
+  roundRect(ctx, 32, SAFE_TOP, bw, 44, 22);
   ctx.fill();
-  ctx.fillStyle = '#F4EFE6';
+  ctx.fillStyle = isDark ? '#0B2536' : '#FFFDF9';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  ctx.fillText(brandTxt, 36 + bw / 2, SAFE_TOP + 23);
+  ctx.fillText(brandTxt, 32 + bw / 2, SAFE_TOP + 23);
 
-  // Scene tag pill on right
   const tagTxt = sc.tag || '';
   if (tagTxt) {
-    ctx.font = '700 22px Vazirmatn';
-    const tw = ctx.measureText(tagTxt).width + 34;
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.92)';
-    roundRect(ctx, W - 36 - tw, SAFE_TOP, tw, 44, 22);
+    const maxTagW = W - 64 - bw - 14;
+    let tagFontSize = 22;
+    ctx.font = `700 ${tagFontSize}px ${bodyFont}`;
+    while (ctx.measureText(tagTxt).width + 30 > maxTagW && tagFontSize > 18) {
+      tagFontSize -= 1;
+      ctx.font = `700 ${tagFontSize}px ${bodyFont}`;
+    }
+    const tw = Math.min(maxTagW, ctx.measureText(tagTxt).width + 30);
+    ctx.fillStyle = isDark ? '#0D2D42' : '#FFFDF9';
+    roundRect(ctx, W - 32 - tw, SAFE_TOP, tw, 44, 22);
     ctx.fill();
-    ctx.strokeStyle = 'rgba(30, 27, 24, 0.14)';
+    ctx.strokeStyle = isDark ? 'rgba(255, 249, 232, 0.45)' : 'rgba(24, 22, 20, 0.22)';
     ctx.lineWidth = 2;
     ctx.stroke();
-    ctx.fillStyle = inkOnCard(pal.ink);
-    ctx.fillText(tagTxt, W - 36 - tw / 2, SAFE_TOP + 23);
+    ctx.fillStyle = isDark ? '#FFF9E8' : '#181614';
+    ctx.fillText(tagTxt, W - 32 - tw / 2, SAFE_TOP + 23);
   }
   ctx.restore();
 
-  // 6. Main Persian headline + warm subtitle card, above the art
-  const textAnim = easeOutCubic(Math.min(1, (localT - 0.1) / 0.4));
+  // 6. Main Persian headline + bold high-contrast subtitle card at TOP (V20, V22, V26)
+  const textAnim = easeOutCubic(Math.min(1, (localT - 0.08) / 0.36));
   ctx.save();
   ctx.globalAlpha = textAnim;
   ctx.direction = 'rtl';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'top';
 
-  // Measure first: the card is as tall as its text, never a fixed box
-  ctx.font = '400 40px Lalezar, Vazirmatn';
-  const mainLines = wrapBalanced(ctx, sc.line || '', W - 120);
-  ctx.font = '600 28px Vazirmatn';
-  const subLines = sc.sub ? wrapBalanced(ctx, sc.sub, W - 120) : [];
-  const cardH = 28 + mainLines.length * 52 + (subLines.length ? 8 + subLines.length * 40 : 0) + 24;
-  const cardTop = SAFE_TOP + 44 + 22;
-  const cardY = cardTop + (1 - textAnim) * 20;
-  ctx.fillStyle = 'rgba(255, 253, 249, 0.95)';
-  ctx.shadowColor = 'rgba(30, 27, 24, 0.10)';
+  const cardBg = isDark ? '#0B273A' : '#FFFDF9';
+  const hSize = ep.headlineSize || (ep.fontHeadline === 'Marhey' ? 36 : ep.fontHeadline === 'Baloo Bhaijaan 2' ? 38 : ep.fontHeadline === 'El Messiri' ? 37 : 40);
+  const sSize = Math.max(28, ep.subSize || 28); // V22: >= 42px at 1080p == >= 28px at 720p
+  const hWeight = ep.fontHeadline === 'Lalezar' ? '400' : '700';
+
+  ctx.font = `${hWeight} ${hSize}px ${headFont}`;
+  const mainLines = wrapBalanced(ctx, sc.line || '', W - 112);
+  ctx.font = `600 ${sSize}px ${bodyFont}`;
+  const subLines = sc.sub ? wrapBalanced(ctx, sc.sub, W - 112) : [];
+
+  const lineH = Math.round(hSize * 1.32);
+  const subLineH = Math.round(sSize * 1.40);
+  const cardH = 24 + mainLines.length * lineH + (subLines.length ? 10 + subLines.length * subLineH : 0) + 22;
+  const cardTop = SAFE_TOP + 44 + 16; // y = 136
+  const cardY = cardTop + (1 - textAnim) * 18;
+
+  ctx.fillStyle = isDark ? 'rgba(11, 39, 58, 0.96)' : 'rgba(255, 253, 249, 0.97)';
+  ctx.shadowColor = isDark ? 'rgba(0,0,0,0.35)' : 'rgba(24, 22, 20, 0.12)';
   ctx.shadowBlur = 22;
   ctx.shadowOffsetY = 8;
-  roundRect(ctx, 32, cardY, W - 64, cardH, 28);
+  roundRect(ctx, 28, cardY, W - 56, cardH, 26);
   ctx.fill();
   ctx.shadowColor = 'transparent';
-  ctx.strokeStyle = 'rgba(30, 27, 24, 0.08)';
-  ctx.lineWidth = 2;
+  ctx.strokeStyle = isDark ? 'rgba(255, 249, 232, 0.34)' : 'rgba(24, 22, 20, 0.14)';
+  ctx.lineWidth = styleCode === 'bauhaus-poster' ? 3 : 2;
   ctx.stroke();
 
-  // Headline
-  ctx.fillStyle = inkOnCard(pal.ink);
-  ctx.font = '400 40px Lalezar, Vazirmatn';
-  let ty = cardY + 28;
+  // Headline (contrast >= 7:1)
+  ctx.fillStyle = inkOnCard(pal.ink || '#181614', cardBg, isDark ? '#FFFDF5' : '#161412');
+  ctx.font = `${hWeight} ${hSize}px ${headFont}`;
+  let ty = cardY + 24;
   for (const ln of mainLines) {
     ctx.fillText(ln, W / 2, ty);
-    ty += 52;
+    ty += lineH;
   }
 
-  // Subtitle
+  // Subtitle (V26: weight >= 600, contrast >= 7:1 — bold dark ink, never pale gray)
   if (subLines.length) {
-    ctx.fillStyle = '#4A433D';
-    ctx.font = '600 28px Vazirmatn';
-    ty += 8;
+    ctx.fillStyle = isDark ? '#FFF5D6' : '#24201C';
+    ctx.font = `600 ${sSize}px ${bodyFont}`;
+    ty += 10;
     for (const ln of subLines) {
       ctx.fillText(ln, W / 2, ty);
-      ty += 40;
+      ty += subLineH;
     }
   }
   ctx.restore();
 
-  // 7. Training-Wheels Dutch Badges (animated entrance)
-  const badges = sc.dutchBadges || [];
-  if (badges.length > 0) {
-    const badgeAnim = easeOutCubic(Math.min(1, (localT - 0.15) / 0.45));
-    const yOff = (1 - badgeAnim) * 26;
-    const badgeY = cardTop + cardH + 24 + yOff;
-    if (badgeY + 76 > SAFE_BOTTOM) console.error(`text leaves the safe zone in scene ${sceneIdx + 1}`);
-    ctx.save();
-    ctx.globalAlpha = badgeAnim;
-    ctx.direction = 'ltr';
+  const belowCardY = cardTop + cardH + 16;
 
-    // Measure pills to center them horizontally
-    const pills = badges.map(b => {
-      const label = `${b.article} ${b.word}`.trim();
-      ctx.font = '800 34px Vazirmatn, system-ui';
-      const w = Math.max(200, ctx.measureText(label).width + 52);
-      return { ...b, label, w };
-    });
-    const gap = 20;
-    const totalW = pills.reduce((s, p) => s + p.w, 0) + gap * (pills.length - 1);
-    const fit = Math.min(1, (W - 72) / totalW); // wide pairs shrink instead of touching the edges
-    ctx.translate(W / 2, badgeY + 38);
-    ctx.scale(fit, fit);
-    ctx.translate(-W / 2, -(badgeY + 38));
-    let x = (W - totalW) / 2;
+  // 7a. Format B 3-Second Hourglass Quiz Overlay — strictly inside safe zone
+  if (sc.quiz) {
+    const q = sc.quiz;
+    const startAt = q.startAt ?? 1.4;
+    const cdDur = q.duration ?? 3.0;
+    const revealAt = q.revealAt ?? (startAt + cdDur + 0.15);
+    const cdProgress = Math.max(0, Math.min(1, (localT - startAt) / cdDur));
+    const remainSec = Math.max(0, cdDur - (localT - startAt));
+    const revealed = localT >= revealAt;
 
-    for (let bi = 0; bi < pills.length; bi++) {
-      const b = pills[bi];
-      const pulse = 1 + Math.sin(localT * 3.5 + bi * 1.4) * 0.018;
-      const bg = b.kind === 'het' ? (pal.het || '#DC2626') : b.kind === 'verb' ? (pal.verb || '#4338CA') : (pal.de || '#0369A1');
+    const opts = q.options || [];
+    const optStartY = belowCardY;
+    let lowestY = optStartY;
+    opts.forEach((opt, oi) => {
+      const enter = easeOutBack(Math.min(1, (localT - 0.14 - oi * 0.12) / 0.40));
+      const isWinner = revealed && opt.key === q.answer;
+      const isLoser = revealed && opt.key !== q.answer;
+      const y = optStartY + oi * 84 + (1 - enter) * 16;
+      const cardW = W - 64;
+      const cardX = 32;
+      lowestY = Math.max(lowestY, y + 72);
+
       ctx.save();
-      ctx.translate(x + b.w / 2, badgeY + 38);
-      ctx.scale(pulse, pulse);
-      // Drop shadow
-      ctx.shadowColor = 'rgba(30, 27, 24, 0.22)';
+      ctx.globalAlpha = isLoser ? 0.45 : Math.min(1, enter);
+      ctx.fillStyle = isWinner
+        ? '#14532D'
+        : isDark ? 'rgba(11, 39, 58, 0.97)' : 'rgba(255, 253, 249, 0.98)';
+      ctx.shadowColor = 'rgba(0,0,0,0.20)';
       ctx.shadowBlur = 16;
-      ctx.shadowOffsetY = 6;
-      ctx.fillStyle = bg;
-      roundRect(ctx, -b.w / 2, -38, b.w, 76, 22);
+      ctx.shadowOffsetY = 5;
+      roundRect(ctx, cardX, y, cardW, 72, 18);
       ctx.fill();
       ctx.shadowColor = 'transparent';
-      ctx.fillStyle = '#FFFFFF';
-      ctx.font = '800 33px Vazirmatn, system-ui';
+      ctx.strokeStyle = isWinner ? '#22C55E' : (isDark ? 'rgba(255,249,232,0.42)' : '#181614');
+      ctx.lineWidth = isWinner ? 4 : 2.5;
+      ctx.stroke();
+
+      ctx.fillStyle = isWinner ? '#22C55E' : (pal.primary || '#C85A32');
+      roundRect(ctx, cardX + 12, y + 12, 48, 48, 14);
+      ctx.fill();
+      ctx.fillStyle = isWinner ? '#052E16' : '#FFFFFF';
+      ctx.font = '800 28px Vazirmatn';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText(b.label, 0, 2);
+      ctx.fillText(isWinner ? '✓' : opt.key, cardX + 36, y + 37);
+
+      ctx.fillStyle = isWinner ? '#FFFFFF' : (isDark ? '#FFFDF5' : '#161412');
+      ctx.direction = opt.dir || 'ltr';
+      ctx.font = `700 ${Math.max(28, opt.size || 29)}px ${bodyFont}`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(opt.text, cardX + 60 + (cardW - 76) / 2, y + 37);
       ctx.restore();
-      x += b.w + gap;
-    }
+    });
+
+    // Hourglass centered below options (x ~ 305..415, well clear of right buttons x>620 & bottom y>910)
+    const hgY = Math.min(lowestY + 72, SAFE_BOTTOM - 68);
+    drawHourglassWidget(ctx, W / 2, hgY, 84, cdProgress, remainSec, pal, isDark, revealed);
+    if (hgY + 55 > SAFE_BOTTOM) console.error(`quiz leaves safe zone in scene ${sceneIdx + 1}`);
+  } else if (sc.slots && sc.slots.length > 0) {
+    // 7b. V2 Blueprint 3-Slot Bar directly below top card (stays above y=620)
+    const enter = easeOutCubic(Math.min(1, (localT - 0.16) / 0.42));
+    const slotY = belowCardY + 6 + (1 - enter) * 16;
+    const gap = 12;
+    const slotW = (W - 64 - gap * (sc.slots.length - 1)) / sc.slots.length;
+    if (slotY + 94 > SAFE_BOTTOM) console.error(`slots leave safe zone in scene ${sceneIdx + 1}`);
+    ctx.save();
+    ctx.globalAlpha = enter;
+    sc.slots.forEach((sl, si) => {
+      const sx = 32 + si * (slotW + gap);
+      const col = badgeColors(sl.kind || 'neutral', pal, isDark);
+      const isHighlight = sl.kind === 'verb';
+      const lift = isHighlight ? -6 : 0;
+
+      ctx.fillStyle = col.bg;
+      ctx.shadowColor = 'rgba(0,0,0,0.22)';
+      ctx.shadowBlur = isHighlight ? 20 : 12;
+      ctx.shadowOffsetY = 5;
+      roundRect(ctx, sx, slotY + lift, slotW, 92, 18);
+      ctx.fill();
+      ctx.shadowColor = 'transparent';
+      if (col.dashed) {
+        ctx.save();
+        ctx.setLineDash([7, 5]);
+        ctx.strokeStyle = col.border;
+        ctx.lineWidth = 3;
+        roundRect(ctx, sx, slotY + lift, slotW, 92, 18);
+        ctx.stroke();
+        ctx.restore();
+      } else if (isHighlight) {
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.lineWidth = 3;
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = col.fg;
+      ctx.direction = 'rtl';
+      ctx.font = `700 20px ${bodyFont}`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(sl.caption || '', sx + slotW / 2, slotY + lift + 24);
+
+      ctx.direction = 'ltr';
+      ctx.font = `800 30px ${bodyFont}`;
+      ctx.fillText(sl.word || '', sx + slotW / 2, slotY + lift + 60);
+    });
     ctx.restore();
+  } else {
+    // 7c. Training-Wheels Dutch Badges directly below top card (stays above y=620)
+    const badges = sc.dutchBadges || [];
+    if (badges.length > 0) {
+      const badgeAnim = styleCode === 'bauhaus-poster'
+        ? easeOutBack(Math.min(1, (localT - 0.12) / 0.38))
+        : easeOutCubic(Math.min(1, (localT - 0.14) / 0.42));
+      const badgeY = belowCardY + 4 + (1 - badgeAnim) * 18;
+      if (badgeY + 74 > SAFE_BOTTOM) console.error(`badges leave safe zone in scene ${sceneIdx + 1}`);
+      ctx.save();
+      ctx.globalAlpha = Math.max(0, Math.min(1, badgeAnim));
+      ctx.direction = 'ltr';
+
+      const pills = badges.map(b => {
+        const label = `${b.article || ''} ${b.word || ''}`.trim();
+        ctx.font = `800 ${badges.length >= 3 ? 26 : 31}px ${bodyFont}`;
+        const w = Math.max(badges.length >= 3 ? 160 : 196, ctx.measureText(label).width + (badges.length >= 3 ? 34 : 46));
+        return { ...b, label, w };
+      });
+      const gap = badges.length >= 3 ? 12 : 16;
+      const totalW = pills.reduce((s, pp) => s + pp.w, 0) + gap * (pills.length - 1);
+      const fit = Math.min(1, (W - 64) / totalW);
+      ctx.translate(W / 2, badgeY + 37);
+      ctx.scale(fit, fit);
+      ctx.translate(-W / 2, -(badgeY + 37));
+      let x = (W - totalW) / 2;
+
+      for (let bi = 0; bi < pills.length; bi++) {
+        const b = pills[bi];
+        const pulse = 1 + Math.sin(localT * 3.2 + bi * 1.4) * 0.015;
+        const col = badgeColors(b.kind || 'de', pal, isDark);
+        ctx.save();
+        ctx.translate(x + b.w / 2, badgeY + 37);
+        ctx.scale(pulse, pulse);
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.22)';
+        ctx.shadowBlur = 16;
+        ctx.shadowOffsetY = 6;
+        ctx.fillStyle = col.bg;
+        roundRect(ctx, -b.w / 2, -37, b.w, 74, 22);
+        ctx.fill();
+        ctx.shadowColor = 'transparent';
+        if (col.dashed) {
+          ctx.setLineDash([7, 5]);
+          ctx.strokeStyle = col.border;
+          ctx.lineWidth = 3;
+          roundRect(ctx, -b.w / 2 + 2, -35, b.w - 4, 70, 20);
+          ctx.stroke();
+          ctx.setLineDash([]);
+        } else if (col.border && col.border !== 'transparent') {
+          ctx.strokeStyle = col.border;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+        }
+        ctx.fillStyle = col.fg;
+        ctx.font = `800 ${badges.length >= 3 ? 25 : 30}px ${bodyFont}`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(b.label, 0, 1);
+
+        if (col.wavy) {
+          ctx.strokeStyle = col.fg;
+          ctx.lineWidth = 2.2;
+          ctx.globalAlpha = 0.85;
+          ctx.beginPath();
+          const uw = b.w * 0.62;
+          for (let wx = -uw / 2; wx <= uw / 2; wx += 4) {
+            const wy = 21 + Math.sin(wx * 0.35) * 2.5;
+            if (wx === -uw / 2) ctx.moveTo(wx, wy); else ctx.lineTo(wx, wy);
+          }
+          ctx.stroke();
+        }
+        ctx.restore();
+        x += b.w + gap;
+      }
+      ctx.restore();
+    }
   }
 }
 
@@ -295,6 +705,14 @@ async function run() {
   const slug = params.get('slug');
   const fps = Number(params.get('fps') || 24);
   const ep = await (await fetch(`/episodes/${slug}.json`)).json();
+
+  const loads = [];
+  // متن نمونه هر دو خط را دارد تا فونت فارسی و لاتین پیش از فریم اول آماده باشند
+  const sample = 'ابپ۱۲ ABCabc12';
+  for (const fam of new Set([ep.fontHeadline || 'Lalezar', ep.fontBody || 'Vazirmatn', 'Vazirmatn'])) {
+    for (const w of [400, 600, 700, 800]) loads.push(document.fonts.load(`${w} 30px "${fam}"`, sample));
+  }
+  await Promise.allSettled(loads);
 
   const imgs = await Promise.all((ep.scenes || []).map(sc => new Promise(res => {
     const im = new Image();

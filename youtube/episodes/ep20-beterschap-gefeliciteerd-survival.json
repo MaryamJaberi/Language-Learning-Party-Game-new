@@ -1,0 +1,83 @@
+{
+  "slug": "ep20-beterschap-gefeliciteerd-survival",
+  "order": 20,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "survival",
+  "cefr": "A1",
+  "style": "linocut-woodblock",
+  "audio": "dramatic-pulse",
+  "fontHeadline": "Baloo Bhaijaan 2",
+  "fontBody": "Vazirmatn",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F5F0E1",
+    "primary": "#1B4D3E",
+    "accent": "#B3422E",
+    "ink": "#171715",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "subColor": "#2D2B27",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "پیام کوتاه به همکار هلندی: Beterschap یا Gefeliciteerd؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · پیامک‌های ضروری در هلند",
+      "dutchBadges": [
+        { "article": "■ het", "word": "bericht", "kind": "het" },
+        { "article": "پیام", "word": "Beterschap!", "kind": "de" }
+      ],
+      "line": "همکارت سرما خورده و خونه مونده!\nکدام پیام هلندی را می‌فرستی؟",
+      "sub": "۳ ثانیه وقت داری؛ خیلی پرکاربرده!"
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "A",
+        "options": [
+          { "key": "A", "text": "Beterschap!", "dir": "ltr", "size": 31 },
+          { "key": "B", "text": "Gefeliciteerd!", "dir": "ltr", "size": 31 }
+        ]
+      },
+      "line": "برای «زود خوب بشی!» چی می‌گی؟",
+      "sub": "یکی برای بیماریه، یکی برای شادی و تولد!"
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب A و ۳ پیام طلایی",
+      "dutchBadges": [
+        { "article": "بیماری", "word": "Beterschap!", "kind": "de" },
+        { "article": "تبریک", "word": "Gefeliciteerd!", "kind": "verb" }
+      ],
+      "line": "«\u2066Beterschap!\u2069» = بهبودی! «\u2066Gefeliciteerd!\u2069» = تبریک!",
+      "sub": "عطسه: \u2066Gezondheid!\u2069 · تولد:\n\u2066Gefeliciteerd met je verjaardag!\u2069"
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "موفقیت", "word": "Succes!", "kind": "de" }
+      ],
+      "line": "قبل از امتحان دوستت چی می‌فرستی؟\n\u2066Succes!\u2069 یا \u2066Beterschap!\u2069",
+      "sub": "کامنت کن! 👇 تمرین رایگان در «دور: زبان»\nوب · اندروید · به‌زودی iOS"
+    }
+  ]
+}

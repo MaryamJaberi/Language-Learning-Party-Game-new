@@ -1,0 +1,75 @@
+{
+  "slug": "ep07-gezellig-meaning",
+  "order": 7,
+  "format": "A-story-training-wheels",
+  "playlistKey": "real_dutch",
+  "cefr": "A2",
+  "style": "watercolor-tale",
+  "audio": "kalimba-warm",
+  "fontHeadline": "El Messiri",
+  "fontBody": "Vazirmatn",
+  "darkMode": false,
+  "palette": {
+    "bg": "#FCF8F0",
+    "primary": "#1F6F78",
+    "accent": "#E88D67",
+    "ink": "#1C252C",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "کلمهٔ gezellig در هلندی یعنی چی که هیچ ترجمهٔ یک‌کلمه‌ای نداره؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · قلبِ فرهنگ هلند",
+      "dutchBadges": [
+        { "article": "صفت", "word": "gezellig", "kind": "neutral" }
+      ],
+      "line": "«\u2066gezellig\u2069» پرکاربردترین کلمهٔ هلند است؛ یعنی چی؟",
+      "sub": "نه فقط «دنج»، نه فقط «صمیمی» — ترکیبِ گرمِ هر دو!"
+    },
+    {
+      "dur": 10,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · سه صحنهٔ واقعی",
+      "dutchBadges": [
+        { "article": "■ het", "word": "café", "kind": "het" },
+        { "article": "◆ de", "word": "avond", "kind": "de" }
+      ],
+      "line": "کافهٔ پرنور، گپِ دوستانه، یا شامِ گرمِ شبانه:\n\u2066Het was heel gezellig!\u2069",
+      "sub": "هر جایی که آدم کنار بقیه حسِ خوشِ «با هم بودن» بگیرد، \u2066gezellig\u2069 است."
+    },
+    {
+      "dur": 10,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · کِی و چطور بگیم؟",
+      "dutchBadges": [
+        { "article": "فعل", "word": "kletsen", "kind": "verb" },
+        { "article": "اصطلاح", "word": "gezellig!", "kind": "neutral" }
+      ],
+      "line": "دوستی دعوتت کرد قهوه؟ جوابِ طلاییِ هلندی:\n«\u2066Gezellig! Ik kom graag.\u2069»",
+      "sub": "همین یک کلمه در خداحافظی یعنی «خیلی کنارِ هم خوش گذشت!»"
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "gezelligheid", "kind": "de" }
+      ],
+      "line": "به فارسی نزدیک‌ترین معادل برای «\u2066gezellig\u2069» چیه؟",
+      "sub": "پیشنهادت را کامنت کن! 👇 تمرین رایگان در «دور: زبان» (وب، اندروید، به‌زودی iOS)"
+    }
+  ]
+}

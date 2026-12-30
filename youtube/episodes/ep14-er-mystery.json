@@ -1,0 +1,83 @@
+{
+  "slug": "ep14-er-mystery",
+  "order": 14,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "persian_traps",
+  "cefr": "A2",
+  "style": "bauhaus-poster",
+  "audio": "bauhaus-percussion",
+  "fontHeadline": "Lalezar",
+  "fontBody": "Vazirmatn",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F4EBD9",
+    "primary": "#B94A2C",
+    "accent": "#2D5F7E",
+    "ink": "#1E1B18",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "subColor": "#2E2824",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "این er کوچولو وسط جمله‌های هلندی چیه؟ آزمون ۳ ثانیه‌ای #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · معمای «er» در هلندی",
+      "dutchBadges": [
+        { "article": "کلید", "word": "er", "kind": "neutral" },
+        { "article": "⊘ geen", "word": "haast", "kind": "neg" }
+      ],
+      "line": "این «\u2066er\u2069» کوچولو وسط جمله‌های هلندی دقیقاً چیه؟",
+      "sub": "توی فارسی معادل مستقیم نداره! ۳ ثانیه حدس بزن کدوم جمله درسته."
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "A",
+        "options": [
+          { "key": "A", "text": "Er is geen haast.", "dir": "ltr", "size": 29 },
+          { "key": "B", "text": "Is niet haast.", "dir": "ltr", "size": 29 }
+        ]
+      },
+      "line": "«عجله‌ای نیست» کدام جمله است؟",
+      "sub": "حواست هم به «\u2066er\u2069» باشه و هم به «\u2066geen\u2069»!"
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب A و دو کارِ «er»",
+      "dutchBadges": [
+        { "article": "■ het", "word": "water", "kind": "het" },
+        { "article": "آنجا", "word": "Ik ben er zo!", "kind": "verb" }
+      ],
+      "line": "«\u2066Er is\u2069» یعنی «هست/وجود داره»:\n\u2066Er is geen warm water.\u2069",
+      "sub": "معنای دومش هم «اونجام» است: \u2066Ik ben er zo!\u2069 (الان می‌رسم!)."
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "stoel", "kind": "de" }
+      ],
+      "line": "برای «یک صندلی هست» جای خالی چیه؟\n\u2066___ is een stoel.\u2069",
+      "sub": "جواب یک‌کلمه‌ای را کامنت کن! 👇 تمرین رایگان در «دور: زبان»\nوب · اندروید · به‌زودی iOS"
+    }
+  ]
+}

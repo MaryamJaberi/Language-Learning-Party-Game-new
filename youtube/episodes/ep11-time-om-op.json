@@ -1,0 +1,78 @@
+{
+  "slug": "ep11-time-om-op",
+  "order": 11,
+  "format": "A-story-training-wheels",
+  "playlistKey": "training_wheels",
+  "cefr": "A1",
+  "style": "paper-collage",
+  "audio": "felt-piano",
+  "fontHeadline": "Baloo Bhaijaan 2",
+  "fontBody": "Vazirmatn",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F2EDE2",
+    "primary": "#2A6B5C",
+    "accent": "#D97B38",
+    "ink": "#1C211E",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "قابِ زمان در هلندی: چرا om acht uur ولی op maandag؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · قرارِ کاری در هلند",
+      "dutchBadges": [
+        { "article": "ساعت", "word": "om acht uur", "kind": "time" },
+        { "article": "روز", "word": "op maandag", "kind": "time" }
+      ],
+      "line": "توی هلندی ساعت «\u2066om\u2069» می‌گیره، روز «\u2066op\u2069»؛ چرا قاطی می‌شه؟",
+      "sub": "به‌جای حفظِ تک‌تک حروف اضافه، کل عبارت زمان را یک‌تکه قاب کن!"
+    },
+    {
+      "dur": 10,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · قانونِ ۳ قابِ زمان",
+      "dutchBadges": [
+        { "article": "ساعت ▸", "word": "om 8 uur", "kind": "time" },
+        { "article": "روز ▸", "word": "op maandag", "kind": "time" },
+        { "article": "ماه/فصل ▸", "word": "in mei", "kind": "time" }
+      ],
+      "line": "ساعت = \u2066om\u2069 · روز هفته = \u2066op\u2069 · ماه و فصل = \u2066in\u2069",
+      "sub": "از ریزترین (ساعت) تا بزرگ‌ترین (ماه و فصل): سه کلمه کل تقویم را می‌بندد!"
+    },
+    {
+      "dur": 10,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · در جملهٔ واقعی",
+      "slots": [
+        { "caption": "۱ · قاب زمان", "word": "Om acht uur", "kind": "time" },
+        { "caption": "۲ · فعل", "word": "ontbijt", "kind": "verb" },
+        { "caption": "۳ · فاعل", "word": "ik", "kind": "neutral" }
+      ],
+      "line": "ساعت ۸ صبحانه می‌خورم:\n\u2066Ik ontbijt om acht uur.\u2069",
+      "sub": "در «دور: زبان» دور کل عبارت زمان قابِ نقطه‌چین می‌کشیم تا یک‌تکه بماند."
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "روز هفته", "word": "___ vrijdag", "kind": "time" }
+      ],
+      "line": "برای «روز جمعه» کدوم حرف اضافه درسته؟\n\u2066om vrijdag\u2069 یا \u2066op vrijdag\u2069؟",
+      "sub": "جواب را کامنت کن! 👇 تمرین رایگان در «دور: زبان» (وب، اندروید، به‌زودی iOS)"
+    }
+  ]
+}

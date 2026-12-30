@@ -1,0 +1,78 @@
+{
+  "slug": "ep15-train-spoor-survival",
+  "order": 15,
+  "format": "A-story-training-wheels",
+  "playlistKey": "survival",
+  "cefr": "A1",
+  "style": "cyanotype-blueprint",
+  "audio": "glass-blueprint",
+  "fontHeadline": "El Messiri",
+  "fontBody": "Estedad",
+  "darkMode": true,
+  "scrimColor": "#082F49",
+  "palette": {
+    "bg": "#082F49",
+    "primary": "#F59E0B",
+    "accent": "#38BDF8",
+    "ink": "#FEF3C7",
+    "de": "#38BDF8",
+    "het": "#F87171",
+    "verb": "#818CF8"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "توی ایستگاه قطار هلند (NS) چی بپرسی؟ از spoor تا vertraging #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · روی سکوی قطار در هلند",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "trein", "kind": "de" },
+        { "article": "■ het", "word": "spoor", "kind": "het" }
+      ],
+      "line": "وارد ایستگاه قطار هلند شدی و نمی‌دونی قطارت از کدوم سکو می‌ره؟",
+      "sub": "فقط یک جمله یاد بگیر:\n\u2066Vanaf welk spoor vertrekt de trein naar Utrecht?\u2069"
+    },
+    {
+      "dur": 10,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · چرا kaartje همیشه het است؟",
+      "dutchBadges": [
+        { "article": "■ het", "word": "kaartje", "kind": "het" },
+        { "article": "■ het", "word": "treinstation", "kind": "het" }
+      ],
+      "line": "قطار «\u2066de trein\u2069» است، ولی بلیط همیشه «\u2066het kaartje\u2069»!",
+      "sub": "چرا؟ چون هر کلمه‌ای که با پسوند \u2066-je\u2069 تموم بشه، بدون استثنا \u2066het\u2069 می‌گیره!"
+    },
+    {
+      "dur": 10,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · قاب زمان و تأخیر قطار",
+      "slots": [
+        { "caption": "۱ · فاعل", "word": "De trein", "kind": "de" },
+        { "caption": "۲ · فعل", "word": "vertrekt", "kind": "verb" },
+        { "caption": "۳ · قاب زمان", "word": "om drie uur", "kind": "time" }
+      ],
+      "line": "قطار ساعت ۳ حرکت می‌کنه:\n\u2066De trein vertrekt om drie uur.\u2069",
+      "sub": "اگر دیر رسید می‌شنوی: \u2066De trein had een uur vertraging.\u2069 (یک ساعت تأخیر!)"
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "■ het", "word": "kaartje", "kind": "het" }
+      ],
+      "line": "چرا «\u2066kaartje\u2069» همیشه \u2066het\u2069 می‌گیره؟",
+      "sub": "قاعده‌اش را کوتاه کامنت کن! 👇 تمرین رایگان در «دور: زبان»\nوب · اندروید · به‌زودی iOS"
+    }
+  ]
+}

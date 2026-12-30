@@ -1,0 +1,82 @@
+{
+  "slug": "ep02-cafe-mag-ik",
+  "order": 2,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "survival",
+  "cefr": "A1",
+  "style": "notebook-doodle",
+  "audio": "tick-focus",
+  "fontHeadline": "Baloo Bhaijaan 2",
+  "fontBody": "Estedad",
+  "darkMode": false,
+  "palette": {
+    "bg": "#FBF8EE",
+    "primary": "#D95D39",
+    "accent": "#F2C14E",
+    "ink": "#1E242B",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "توی کافهٔ هلند نگو Ik wil koffie! آزمون ۳ ثانیه‌ایِ سفارش مؤدبانه #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · توی کافهٔ هلند",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "koffie", "kind": "de" }
+      ],
+      "line": "توی کافهٔ آمستردام نوبت تو شد!\nچی می‌گی؟",
+      "sub": "۳ ثانیه وقت داری سفارشِ مؤدبانه‌تر را انتخاب کنی!"
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "B",
+        "options": [
+          { "key": "A", "text": "Ik wil koffie.", "dir": "ltr", "size": 30 },
+          { "key": "B", "text": "Mag ik een koffie, alstublieft?", "dir": "ltr", "size": 27 }
+        ]
+      },
+      "line": "کدام جمله در کافهٔ هلندی طبیعی و مؤدبانه‌تر است؟",
+      "sub": "انتخابت را نگه دار؛ ساعت‌شنی در حال تمام شدن است!"
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب B و چرا؟",
+      "dutchBadges": [
+        { "article": "Mag", "word": "ik", "kind": "verb" },
+        { "article": "◆ de", "word": "koffie", "kind": "de" }
+      ],
+      "line": "«\u2066Ik wil\u2069» زیادی دستوری است!\nبگو: «\u2066Mag ik…?\u2069»",
+      "sub": "در سؤال مؤدبانه فعل \u2066Mag\u2069 اول می‌آید و \u2066alstublieft\u2069 لحنش را گرم می‌کند."
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "___", "word": "ik", "kind": "verb" },
+        { "article": "◆ de", "word": "rekening", "kind": "de" }
+      ],
+      "line": "صورتحساب می‌خواهی؟ جای خالی را کامنت کن:\n\u2066___ ik de rekening, alstublieft?\u2069",
+      "sub": "تمرین رایگان در «دور: زبان» · وب، اندروید و به‌زودی iOS 👇"
+    }
+  ]
+}

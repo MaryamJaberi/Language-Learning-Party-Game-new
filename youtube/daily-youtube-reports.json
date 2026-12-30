@@ -1,5 +1,2864 @@
 {
   "version": 1,
   "channel": "@dour_nl",
-  "reports": []
+  "reports": [
+    {
+      "date": "2026-12-27",
+      "collectedAt": "2026-12-27T18:01:00Z",
+      "channelId": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+      "publishStep": {
+        "status": "skipped_no_pending_items",
+        "reason": "No items with status 'queued' or 'draft' in master-youtube-queue.json (ep01-de-het-shortcut already published as OC05ikViD_k)."
+      },
+      "channelStats": {
+        "viewCount": 0,
+        "subscriberCount": 0,
+        "videoCount": 1,
+        "note": "Channel-level viewCount in Data API lags behind video-level viewCount (1)."
+      },
+      "videos": [
+        {
+          "id": "ep01-de-het-shortcut",
+          "youtubeVideoId": "OC05ikViD_k",
+          "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+          "publishedAt": "2026-12-27T10:27:39Z",
+          "duration": "PT37S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        }
+      ],
+      "playlists": {
+        "survival": {
+          "id": "PLRh8YNON0ZW8",
+          "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)",
+          "itemCount": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "training_wheels": {
+          "id": "PLCeN8mTGXsKo",
+          "title": "رازهای de و het و چرخ‌های کمکی",
+          "itemCount": 1,
+          "videoIds": [
+            "OC05ikViD_k"
+          ],
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "persian_traps": {
+          "id": "PLFZuisbZxIsA",
+          "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی",
+          "itemCount": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "real_dutch": {
+          "id": "PLHr92fmIZDGI",
+          "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)",
+          "itemCount": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        }
+      },
+      "notes": "YouTube Analytics get_report (video_top, video_basic_stats, video_traffic_source_type, playlist_top) returned empty arrays due to 24-48h YouTube Analytics latency (~7.5h after ep01 publish). Sample size n=1 (<6 anti-overfitting threshold)."
+    },
+    {
+      "date": "2026-12-28",
+      "collectedAt": "2026-12-28T09:39:00Z",
+      "channelId": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+      "publishStep": {
+        "status": "published",
+        "episodeId": "ep02-cafe-mag-ik",
+        "youtubeVideoId": "a6SvSnzXtVs",
+        "youtubeUrl": "https://youtube.com/shorts/a6SvSnzXtVs",
+        "playlistId": "PLRh8YNON0ZW8",
+        "driveFileId": "1PgdG9l7_1tJW3AIBIh3jqAIobV0TxH_G",
+        "publishedAt": "2026-12-28T09:38:18Z"
+      },
+      "channelStats": {
+        "viewCount": 1,
+        "subscriberCount": 0,
+        "videoCount": 2,
+        "note": "Channel-level viewCount synced to 1 before ep02 upload; videoCount updated to 2 after publishing ep02-cafe-mag-ik (a6SvSnzXtVs)."
+      },
+      "videos": [
+        {
+          "id": "ep01-de-het-shortcut",
+          "youtubeVideoId": "OC05ikViD_k",
+          "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+          "publishedAt": "2026-12-27T10:27:39Z",
+          "duration": "PT37S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep02-cafe-mag-ik",
+          "youtubeVideoId": "a6SvSnzXtVs",
+          "title": "توی کافهٔ هلند نگو Ik wil koffie! آزمون ۳ ثانیه‌ایِ سفارش مؤدبانه #Shorts",
+          "publishedAt": "2026-12-28T09:38:18Z",
+          "duration": "PT30S",
+          "privacyStatus": "public",
+          "playlistKey": "survival",
+          "playlistId": "PLRh8YNON0ZW8",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "just_published"
+          },
+          "newComments": []
+        }
+      ],
+      "playlists": {
+        "survival": {
+          "id": "PLRh8YNON0ZW8",
+          "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)",
+          "itemCount": 1,
+          "videoIds": [
+            "a6SvSnzXtVs"
+          ],
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "training_wheels": {
+          "id": "PLCeN8mTGXsKo",
+          "title": "رازهای de و het و چرخ‌های کمکی",
+          "itemCount": 1,
+          "videoIds": [
+            "OC05ikViD_k"
+          ],
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "persian_traps": {
+          "id": "PLFZuisbZxIsA",
+          "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی",
+          "itemCount": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "real_dutch": {
+          "id": "PLHr92fmIZDGI",
+          "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)",
+          "itemCount": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        }
+      },
+      "notes": "Published ep02-cafe-mag-ik (a6SvSnzXtVs, 30s, notebook-doodle, B-hourglass-quiz) to @dour_nl and added to playlist PLRh8YNON0ZW8. YouTube Analytics get_report for 2026-12-26..2026-12-28 still empty due to 24-48h latency. Sample size n=2 (<6 anti-overfitting threshold); ep03..ep05 queued."
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "19:00 CET",
+      "collectedAt": "2026-12-28T18:00:57Z",
+      "channelId": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+      "publishStep": {
+        "status": "buffer_fill_denied_elapsed_synced",
+        "reason": "Direct --fill-buffer 7 command was denied unsandboxed permission by user; sync_elapsed_scheduled flipped ep03-niet-vs-geen (VuNJBmwrmpI) to published at 2026-12-28T18:00:00Z. 7 videos remain scheduled on YouTube (2026-12-29..2027-01-01 09:00 CET, ~3.5 days ahead); ep11..ep13 remain queued locally.",
+        "scheduledAheadCount": 7,
+        "scheduledDaysAhead": 3.5,
+        "scheduledThrough": "2027-01-01T08:00:00Z",
+        "queuedLocalCount": 3
+      },
+      "channelStats": {
+        "viewCount": 7,
+        "subscriberCount": 1,
+        "videoCount": 3,
+        "note": "Data API channel viewCount (7) lags behind sum of published video views (46 across 3 public videos). First subscriber gained (+1)."
+      },
+      "videos": [
+        {
+          "id": "ep01-de-het-shortcut",
+          "youtubeVideoId": "OC05ikViD_k",
+          "format": "A-story-training-wheels",
+          "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+          "publishedAt": "2026-12-27T10:27:39Z",
+          "ageHours": 31.6,
+          "under48h": true,
+          "duration": "PT37S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 8,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep02-cafe-mag-ik",
+          "youtubeVideoId": "a6SvSnzXtVs",
+          "format": "B-hourglass-quiz",
+          "title": "توی کافهٔ هلند نگو Ik wil koffie! آزمون ۳ ثانیه‌ایِ سفارش مؤدبانه #Shorts",
+          "publishedAt": "2026-12-28T09:38:48Z",
+          "ageHours": 8.4,
+          "under48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "survival",
+          "playlistId": "PLRh8YNON0ZW8",
+          "views": 36,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep03-niet-vs-geen",
+          "youtubeVideoId": "VuNJBmwrmpI",
+          "format": "A-story-training-wheels",
+          "title": "کی در هلندی niet می‌گیم، کی geen؟ فرقِ ۳۰ ثانیه‌ای با چرخ کمکی #Shorts",
+          "publishedAt": "2026-12-28T18:00:35Z",
+          "ageHours": 0.0,
+          "under48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 2,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "just_published"
+          },
+          "newComments": []
+        }
+      ],
+      "scheduledVideosPreviewStats": [
+        {
+          "id": "ep04-lekker-trap",
+          "youtubeVideoId": "Op65Xb-nIiw",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2026-12-29T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 0
+        },
+        {
+          "id": "ep05-v2-word-order",
+          "youtubeVideoId": "iFBDxOk8uRY",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-29T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0
+        },
+        {
+          "id": "ep06-separable-opbellen",
+          "youtubeVideoId": "m8FOtWQVKFo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-30T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 2
+        },
+        {
+          "id": "ep07-gezellig-meaning",
+          "youtubeVideoId": "r_U9TA6opAE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2026-12-30T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 3
+        },
+        {
+          "id": "ep08-supermarket-pin",
+          "youtubeVideoId": "q5YbAsJ4oDw",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2026-12-31T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 2
+        },
+        {
+          "id": "ep09-omdat-verb-end",
+          "youtubeVideoId": "hucQk5on1Zs",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-31T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 2
+        },
+        {
+          "id": "ep10-alsjeblieft-2meanings",
+          "youtubeVideoId": "PErzsHRhHmo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-01T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 3
+        }
+      ],
+      "formatBreakdown": {
+        "note": "All published videos are <48h old and both formats have n < 6 (anti-overfitting threshold). No winner/loser can be declared.",
+        "formatA_story_training_wheels": {
+          "publishedCount": 2,
+          "under48hCount": 2,
+          "mature48hPlusCount": 0,
+          "scheduledCount": 3,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI"
+          ],
+          "medianViews": 5.0,
+          "meanViews": 5.0,
+          "totalViews": 10,
+          "totalLikes": 1,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "formatB_hourglass_quiz": {
+          "publishedCount": 1,
+          "under48hCount": 1,
+          "mature48hPlusCount": 0,
+          "scheduledCount": 4,
+          "videoIds": [
+            "a6SvSnzXtVs"
+          ],
+          "medianViews": 36.0,
+          "meanViews": 36.0,
+          "totalViews": 36,
+          "totalLikes": 1,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        }
+      },
+      "playlists": {
+        "survival": {
+          "id": "PLRh8YNON0ZW8",
+          "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)",
+          "itemCount": 2,
+          "publishedCount": 1,
+          "scheduledCount": 1,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "q5YbAsJ4oDw"
+          ],
+          "publishedMedianViews": 36.0,
+          "publishedTotalViews": 36,
+          "publishedTotalLikes": 1,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "training_wheels": {
+          "id": "PLCeN8mTGXsKo",
+          "title": "رازهای de و het و چرخ‌های کمکی",
+          "itemCount": 5,
+          "publishedCount": 2,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 2,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY",
+            "m8FOtWQVKFo",
+            "hucQk5on1Zs"
+          ],
+          "publishedMedianViews": 5.0,
+          "publishedTotalViews": 10,
+          "publishedTotalLikes": 1,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "persian_traps": {
+          "id": "PLFZuisbZxIsA",
+          "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی",
+          "itemCount": 2,
+          "publishedCount": 0,
+          "scheduledCount": 2,
+          "under48hPublishedCount": 0,
+          "videoIds": [
+            "Op65Xb-nIiw",
+            "PErzsHRhHmo"
+          ],
+          "publishedMedianViews": null,
+          "publishedTotalViews": 0,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "real_dutch": {
+          "id": "PLHr92fmIZDGI",
+          "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)",
+          "itemCount": 1,
+          "publishedCount": 0,
+          "scheduledCount": 1,
+          "under48hPublishedCount": 0,
+          "videoIds": [
+            "r_U9TA6opAE"
+          ],
+          "publishedMedianViews": null,
+          "publishedTotalViews": 0,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        }
+      },
+      "notes": "Direct YouTube Data API v3 + Analytics API v2 snapshot (2026-12-21..2026-12-28). Analytics rows=[] due to 24-48h latency. Published n=3 (all <48h: ep01 31.6h, ep02 8.4h, ep03 <1h); first subscriber gained (1). Format A n=2 (median 5 views) vs Format B n=1 (median 36 views) — strictly provisional (n<6, <48h). 7 videos scheduled ahead through 2027-01-01 09:00 CET (~3.5 days); ep11..ep13 remain queued locally."
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "09:00 CET",
+      "collectedAt": "2026-12-29T08:01:05Z",
+      "channelId": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+      "publishStep": {
+        "status": "buffer_fill_denied_elapsed_synced",
+        "reason": "Direct --fill-buffer 7 command was denied unsandboxed permission by user; sync_elapsed_scheduled (triggered by --report) flipped ep04-lekker-trap (Op65Xb-nIiw) to published at 2026-12-29T08:00:00Z. 6 videos remain scheduled on YouTube (2026-12-29 19:00 CET..2027-01-01 09:00 CET, 3.0 days ahead); 7 videos (ep11..ep17) remain queued locally with ready MP4s.",
+        "scheduledAheadCount": 6,
+        "scheduledDaysAhead": 3.0,
+        "scheduledThrough": "2027-01-01T08:00:00Z",
+        "openSlotsNext7Days": 12,
+        "queuedLocalCount": 7
+      },
+      "channelStats": {
+        "viewCount": 123,
+        "subscriberCount": 1,
+        "videoCount": 4,
+        "note": "Data API channel viewCount (123) slightly lags sum of public video views (138 across 4 public videos). Subscriber count steady at 1."
+      },
+      "videos": [
+        {
+          "id": "ep01-de-het-shortcut",
+          "youtubeVideoId": "OC05ikViD_k",
+          "format": "A-story-training-wheels",
+          "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+          "publishedAt": "2026-12-27T10:27:39Z",
+          "ageHours": 45.6,
+          "under48h": true,
+          "duration": "PT37S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 10,
+          "likes": 2,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep02-cafe-mag-ik",
+          "youtubeVideoId": "a6SvSnzXtVs",
+          "format": "B-hourglass-quiz",
+          "title": "توی کافهٔ هلند نگو Ik wil koffie! آزمون ۳ ثانیه‌ایِ سفارش مؤدبانه #Shorts",
+          "publishedAt": "2026-12-28T09:38:48Z",
+          "ageHours": 22.4,
+          "under48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "survival",
+          "playlistId": "PLRh8YNON0ZW8",
+          "views": 63,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep03-niet-vs-geen",
+          "youtubeVideoId": "VuNJBmwrmpI",
+          "format": "A-story-training-wheels",
+          "title": "کی در هلندی niet می‌گیم، کی geen؟ فرقِ ۳۰ ثانیه‌ای با چرخ کمکی #Shorts",
+          "publishedAt": "2026-12-28T18:00:35Z",
+          "ageHours": 14.0,
+          "under48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 65,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep04-lekker-trap",
+          "youtubeVideoId": "Op65Xb-nIiw",
+          "format": "B-hourglass-quiz",
+          "title": "چرا هلندی‌ها به هوای خوب می‌گن lekker؟ آزمون ۳ ثانیه‌ایِ تلهٔ ترجمه #Shorts",
+          "publishedAt": "2026-12-29T08:00:03Z",
+          "ageHours": 0.0,
+          "under48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "persian_traps",
+          "playlistId": "PLFZuisbZxIsA",
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "just_published"
+          },
+          "newComments": []
+        }
+      ],
+      "scheduledVideosPreviewStats": [
+        {
+          "id": "ep05-v2-word-order",
+          "youtubeVideoId": "iFBDxOk8uRY",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-29T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 1
+        },
+        {
+          "id": "ep06-separable-opbellen",
+          "youtubeVideoId": "m8FOtWQVKFo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-30T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 4,
+          "likes": 1
+        },
+        {
+          "id": "ep07-gezellig-meaning",
+          "youtubeVideoId": "r_U9TA6opAE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2026-12-30T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        },
+        {
+          "id": "ep08-supermarket-pin",
+          "youtubeVideoId": "q5YbAsJ4oDw",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2026-12-31T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 0
+        },
+        {
+          "id": "ep09-omdat-verb-end",
+          "youtubeVideoId": "hucQk5on1Zs",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-31T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 1
+        },
+        {
+          "id": "ep10-alsjeblieft-2meanings",
+          "youtubeVideoId": "PErzsHRhHmo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-01T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        }
+      ],
+      "formatBreakdown": {
+        "note": "All 4 published videos are <48h old (ep04 is <0.1h old) and both formats have n=2 (<6 anti-overfitting threshold). No winner/loser can be declared.",
+        "formatA_story_training_wheels": {
+          "publishedCount": 2,
+          "under48hCount": 2,
+          "mature48hPlusCount": 0,
+          "scheduledCount": 3,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI"
+          ],
+          "medianViews": 37.5,
+          "meanViews": 37.5,
+          "totalViews": 75,
+          "totalLikes": 3,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "formatB_hourglass_quiz": {
+          "publishedCount": 2,
+          "under48hCount": 2,
+          "mature48hPlusCount": 0,
+          "scheduledCount": 3,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "Op65Xb-nIiw"
+          ],
+          "medianViews": 31.5,
+          "meanViews": 31.5,
+          "totalViews": 63,
+          "totalLikes": 1,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        }
+      },
+      "playlists": {
+        "survival": {
+          "id": "PLRh8YNON0ZW8",
+          "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)",
+          "itemCount": 2,
+          "publishedCount": 1,
+          "scheduledCount": 1,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "q5YbAsJ4oDw"
+          ],
+          "publishedMedianViews": 63.0,
+          "publishedTotalViews": 63,
+          "publishedTotalLikes": 1,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "training_wheels": {
+          "id": "PLCeN8mTGXsKo",
+          "title": "رازهای de و het و چرخ‌های کمکی",
+          "itemCount": 5,
+          "publishedCount": 2,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 2,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY",
+            "m8FOtWQVKFo",
+            "hucQk5on1Zs"
+          ],
+          "publishedMedianViews": 37.5,
+          "publishedTotalViews": 75,
+          "publishedTotalLikes": 3,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "persian_traps": {
+          "id": "PLFZuisbZxIsA",
+          "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی",
+          "itemCount": 2,
+          "publishedCount": 1,
+          "scheduledCount": 1,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "Op65Xb-nIiw",
+            "PErzsHRhHmo"
+          ],
+          "publishedMedianViews": 0.0,
+          "publishedTotalViews": 0,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "real_dutch": {
+          "id": "PLHr92fmIZDGI",
+          "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)",
+          "itemCount": 1,
+          "publishedCount": 0,
+          "scheduledCount": 1,
+          "under48hPublishedCount": 0,
+          "videoIds": [
+            "r_U9TA6opAE"
+          ],
+          "publishedMedianViews": null,
+          "publishedTotalViews": 0,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        }
+      },
+      "notes": "Direct YouTube Data API v3 + Analytics API v2 snapshot (2026-12-22..2026-12-29). Analytics rows=[] due to 24-48h latency. Published n=4 (all <48h: ep01 45.6h, ep02 22.4h, ep03 14.0h, ep04 0.0h); 1 subscriber, 123 channel views (138 sum across 4 public videos). Format A n=2 (median 37.5 views) vs Format B n=2 (median 31.5 views, pulled down by 1-minute-old ep04) — strictly provisional (n<6, <48h). 6 videos scheduled ahead through 2027-01-01 09:00 CET (3.0 days); ep11..ep17 (7 ready MP4s) remain queued locally because --fill-buffer 7 was denied unsandboxed permission."
+    },
+    {
+      "date": "2026-12-29",
+      "collectedAt": "2026-12-29T11:56:17Z",
+      "channelId": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+      "publishStep": {
+        "status": "buffer_filled_partial",
+        "method": "direct-youtube-data-api-v3 (--fill-buffer 7 --slots-per-day auto --max-uploads 5)",
+        "uploadedThisRun": 2,
+        "scheduledItems": [
+          {
+            "episodeId": "ep16-koffie-verkeerd-trap",
+            "youtubeVideoId": "bgjKtsPx8p0",
+            "youtubeUrl": "https://youtube.com/shorts/bgjKtsPx8p0",
+            "playlistKey": "persian_traps",
+            "playlistId": "PLFZuisbZxIsA",
+            "scheduledFor": "2027-01-03T18:00:00Z"
+          },
+          {
+            "episodeId": "ep17-magic-word-even",
+            "youtubeVideoId": "-dCzyQMbCEE",
+            "youtubeUrl": "https://youtube.com/shorts/-dCzyQMbCEE",
+            "playlistKey": "real_dutch",
+            "playlistId": "PLHr92fmIZDGI",
+            "scheduledFor": "2027-01-04T08:00:00Z"
+          }
+        ],
+        "bufferStatus": {
+          "publishedCount": 4,
+          "scheduledCount": 13,
+          "queuedCount": 0,
+          "scheduledThroughUtc": "2027-01-04T08:00:00Z",
+          "daysScheduledAhead": 5.84,
+          "remainingOpenSlotsIn7DayWindow": 5
+        }
+      },
+      "channelStats": {
+        "viewCount": 123,
+        "subscriberCount": 1,
+        "videoCount": 4,
+        "publicVideosViewSum": 143,
+        "note": "Channel-level viewCount (123) lags behind sum of 4 public video views (143). First subscriber gained (subscriberCount=1)."
+      },
+      "videos": [
+        {
+          "id": "ep01-de-het-shortcut",
+          "youtubeVideoId": "OC05ikViD_k",
+          "format": "A-story-training-wheels",
+          "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+          "publishedAt": "2026-12-27T10:27:39Z",
+          "ageHours": 49.5,
+          "youngerThan48h": false,
+          "duration": "PT37S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 10,
+          "likes": 2,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep02-cafe-mag-ik",
+          "youtubeVideoId": "a6SvSnzXtVs",
+          "format": "B-hourglass-quiz",
+          "title": "توی کافهٔ هلند نگو Ik wil koffie! آزمون ۳ ثانیه‌ایِ سفارش مؤدبانه #Shorts",
+          "publishedAt": "2026-12-28T09:38:48Z",
+          "ageHours": 26.3,
+          "youngerThan48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "survival",
+          "playlistId": "PLRh8YNON0ZW8",
+          "views": 67,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep03-niet-vs-geen",
+          "youtubeVideoId": "VuNJBmwrmpI",
+          "format": "A-story-training-wheels",
+          "title": "کی در هلندی niet می‌گیم، کی geen؟ فرقِ ۳۰ ثانیه‌ای با چرخ کمکی #Shorts",
+          "publishedAt": "2026-12-28T18:00:35Z",
+          "ageHours": 17.9,
+          "youngerThan48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 65,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep04-lekker-trap",
+          "youtubeVideoId": "Op65Xb-nIiw",
+          "format": "B-hourglass-quiz",
+          "title": "چرا هلندی‌ها به هوای خوب می‌گن lekker؟ آزمون ۳ ثانیه‌ایِ تلهٔ ترجمه #Shorts",
+          "publishedAt": "2026-12-29T08:00:03Z",
+          "ageHours": 3.9,
+          "youngerThan48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "persian_traps",
+          "playlistId": "PLFZuisbZxIsA",
+          "views": 1,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "just_published"
+          },
+          "newComments": []
+        }
+      ],
+      "formatBreakdown": {
+        "antiOverfittingThreshold": 6,
+        "formatA_story_training_wheels": {
+          "label": "Format A (Story + Training Wheels)",
+          "publishedCount": 2,
+          "mature48hCount": 1,
+          "youngerThan48hCount": 1,
+          "youngerThan48hIds": [
+            "ep03-niet-vs-geen"
+          ],
+          "totalViews": 75,
+          "medianViews": 37.5,
+          "meanViews": 37.5,
+          "totalLikes": 3,
+          "totalComments": 0,
+          "status": "experimental_n_lt_6"
+        },
+        "formatB_hourglass_quiz": {
+          "label": "Format B (3-Second Hourglass Quiz)",
+          "publishedCount": 2,
+          "mature48hCount": 0,
+          "youngerThan48hCount": 2,
+          "youngerThan48hIds": [
+            "ep02-cafe-mag-ik",
+            "ep04-lekker-trap"
+          ],
+          "totalViews": 68,
+          "medianViews": 34.0,
+          "meanViews": 34.0,
+          "totalLikes": 1,
+          "totalComments": 0,
+          "status": "experimental_n_lt_6"
+        }
+      },
+      "playlists": {
+        "survival": {
+          "id": "PLRh8YNON0ZW8",
+          "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)",
+          "itemCount": 4,
+          "publishedCount": 1,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "q5YbAsJ4oDw",
+            "1gRCEpOiObc",
+            "Ze4-504Rd2c"
+          ],
+          "publishedMedianViews": 67.0,
+          "publishedTotalViews": 67,
+          "publishedTotalLikes": 1,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "training_wheels": {
+          "id": "PLCeN8mTGXsKo",
+          "title": "رازهای de و het و چرخ‌های کمکی",
+          "itemCount": 6,
+          "publishedCount": 2,
+          "scheduledCount": 4,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY",
+            "m8FOtWQVKFo",
+            "hucQk5on1Zs",
+            "JvZMXGwAwck"
+          ],
+          "publishedMedianViews": 37.5,
+          "publishedTotalViews": 75,
+          "publishedTotalLikes": 3,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "persian_traps": {
+          "id": "PLFZuisbZxIsA",
+          "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی",
+          "itemCount": 4,
+          "publishedCount": 1,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "Op65Xb-nIiw",
+            "PErzsHRhHmo",
+            "dZGLTw4iknY",
+            "bgjKtsPx8p0"
+          ],
+          "publishedMedianViews": 1.0,
+          "publishedTotalViews": 1,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "real_dutch": {
+          "id": "PLHr92fmIZDGI",
+          "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)",
+          "itemCount": 3,
+          "publishedCount": 0,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 0,
+          "videoIds": [
+            "r_U9TA6opAE",
+            "fPnpslEPiHo",
+            "-dCzyQMbCEE"
+          ],
+          "publishedMedianViews": null,
+          "publishedTotalViews": 0,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "no_public_videos_yet"
+        }
+      },
+      "notes": "Direct YouTube Data API v3 + Analytics API v2 snapshot (2026-12-22..2026-12-29 at 11:56Z) after scheduling ep16 & ep17. Analytics rows=[] due to 24-48h latency. Published n=4 (ep01 >=48h at 49.5h; ep02 26.3h, ep03 17.9h, ep04 3.9h are <48h); 1 subscriber, 123 channel views (143 sum across 4 public videos). Format A n=2 (median 37.5) vs Format B n=2 (median 34.0) — strictly provisional (n<6, 3/4 <48h). 13 videos scheduled ahead through 2027-01-04 09:00 CET (~5.84 days); 5 open slots remain in the 7-day window (0 queued MP4s left)."
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "14:00 CET",
+      "collectedAt": "2026-12-29T13:00:53Z",
+      "channelId": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+      "publishStep": {
+        "status": "buffer_fill_denied_none_queued",
+        "method": "direct-youtube-data-api-v3 (--fill-buffer 7 --slots-per-day auto --max-uploads 5)",
+        "reason": "Direct --fill-buffer 7 command was denied unsandboxed permission by user. No items with status 'queued' or 'draft' remain in master-youtube-queue.json (all 17 items ep01..ep17 are already published or scheduled).",
+        "bufferStatus": {
+          "publishedCount": 4,
+          "scheduledCount": 13,
+          "queuedCount": 0,
+          "scheduledThroughUtc": "2027-01-04T08:00:00Z",
+          "scheduledThroughCet": "2027-01-04 09:00 CET",
+          "daysScheduledAhead": 5.79,
+          "remainingOpenSlotsIn7DayWindow": 5
+        }
+      },
+      "channelStats": {
+        "viewCount": 123,
+        "subscriberCount": 1,
+        "videoCount": 4,
+        "publicVideosViewSum": 199,
+        "note": "Data API channel-level viewCount (123) lags behind sum of 4 public video views (199, up +56 from 143 earlier today). Subscriber count steady at 1."
+      },
+      "videos": [
+        {
+          "id": "ep01-de-het-shortcut",
+          "youtubeVideoId": "OC05ikViD_k",
+          "format": "A-story-training-wheels",
+          "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+          "publishedAt": "2026-12-27T10:27:39Z",
+          "ageHours": 50.6,
+          "youngerThan48h": false,
+          "duration": "PT37S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 10,
+          "likes": 2,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep02-cafe-mag-ik",
+          "youtubeVideoId": "a6SvSnzXtVs",
+          "format": "B-hourglass-quiz",
+          "title": "توی کافهٔ هلند نگو Ik wil koffie! آزمون ۳ ثانیه‌ایِ سفارش مؤدبانه #Shorts",
+          "publishedAt": "2026-12-28T09:38:48Z",
+          "ageHours": 27.4,
+          "youngerThan48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "survival",
+          "playlistId": "PLRh8YNON0ZW8",
+          "views": 68,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep03-niet-vs-geen",
+          "youtubeVideoId": "VuNJBmwrmpI",
+          "format": "A-story-training-wheels",
+          "title": "کی در هلندی niet می‌گیم، کی geen؟ فرقِ ۳۰ ثانیه‌ای با چرخ کمکی #Shorts",
+          "publishedAt": "2026-12-28T18:00:35Z",
+          "ageHours": 19.0,
+          "youngerThan48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 65,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep04-lekker-trap",
+          "youtubeVideoId": "Op65Xb-nIiw",
+          "format": "B-hourglass-quiz",
+          "title": "چرا هلندی‌ها به هوای خوب می‌گن lekker؟ آزمون ۳ ثانیه‌ایِ تلهٔ ترجمه #Shorts",
+          "publishedAt": "2026-12-29T08:00:03Z",
+          "ageHours": 5.0,
+          "youngerThan48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "persian_traps",
+          "playlistId": "PLFZuisbZxIsA",
+          "views": 56,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        }
+      ],
+      "scheduledVideosPreviewStats": [
+        {
+          "id": "ep05-v2-word-order",
+          "youtubeVideoId": "iFBDxOk8uRY",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-29T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 1
+        },
+        {
+          "id": "ep06-separable-opbellen",
+          "youtubeVideoId": "m8FOtWQVKFo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-30T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 4,
+          "likes": 1
+        },
+        {
+          "id": "ep07-gezellig-meaning",
+          "youtubeVideoId": "r_U9TA6opAE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2026-12-30T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        },
+        {
+          "id": "ep08-supermarket-pin",
+          "youtubeVideoId": "q5YbAsJ4oDw",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2026-12-31T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 0
+        },
+        {
+          "id": "ep09-omdat-verb-end",
+          "youtubeVideoId": "hucQk5on1Zs",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-31T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 1
+        },
+        {
+          "id": "ep10-alsjeblieft-2meanings",
+          "youtubeVideoId": "PErzsHRhHmo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-01T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        },
+        {
+          "id": "ep11-time-om-op",
+          "youtubeVideoId": "JvZMXGwAwck",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2027-01-01T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep12-doctor-huisarts",
+          "youtubeVideoId": "1gRCEpOiObc",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-02T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep13-doe-maar-normaal",
+          "youtubeVideoId": "fPnpslEPiHo",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-02T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep14-er-mystery",
+          "youtubeVideoId": "dZGLTw4iknY",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-03T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep15-train-spoor-survival",
+          "youtubeVideoId": "Ze4-504Rd2c",
+          "format": "A-story-training-wheels",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-03T13:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep16-koffie-verkeerd-trap",
+          "youtubeVideoId": "bgjKtsPx8p0",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-03T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep17-magic-word-even",
+          "youtubeVideoId": "-dCzyQMbCEE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-04T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 1
+        }
+      ],
+      "formatBreakdown": {
+        "antiOverfittingThreshold": 6,
+        "note": "Both formats have n=2 (<6 anti-overfitting threshold) and 3 of 4 published videos are <48h old. No winner/loser can be declared.",
+        "formatA_story_training_wheels": {
+          "label": "Format A (Story + Training Wheels)",
+          "publishedCount": 2,
+          "mature48hCount": 1,
+          "youngerThan48hCount": 1,
+          "youngerThan48hIds": [
+            "ep03-niet-vs-geen"
+          ],
+          "scheduledCount": 7,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI"
+          ],
+          "totalViews": 75,
+          "medianViews": 37.5,
+          "meanViews": 37.5,
+          "totalLikes": 3,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency",
+          "status": "experimental_n_lt_6"
+        },
+        "formatB_hourglass_quiz": {
+          "label": "Format B (3-Second Hourglass Quiz)",
+          "publishedCount": 2,
+          "mature48hCount": 0,
+          "youngerThan48hCount": 2,
+          "youngerThan48hIds": [
+            "ep02-cafe-mag-ik",
+            "ep04-lekker-trap"
+          ],
+          "scheduledCount": 6,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "Op65Xb-nIiw"
+          ],
+          "totalViews": 124,
+          "medianViews": 62.0,
+          "meanViews": 62.0,
+          "totalLikes": 1,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency",
+          "status": "experimental_n_lt_6"
+        }
+      },
+      "playlists": {
+        "survival": {
+          "id": "PLRh8YNON0ZW8",
+          "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)",
+          "itemCount": 4,
+          "publishedCount": 1,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "q5YbAsJ4oDw",
+            "1gRCEpOiObc",
+            "Ze4-504Rd2c"
+          ],
+          "publishedMedianViews": 68.0,
+          "publishedTotalViews": 68,
+          "publishedTotalLikes": 1,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "training_wheels": {
+          "id": "PLCeN8mTGXsKo",
+          "title": "رازهای de و het و چرخ‌های کمکی",
+          "itemCount": 6,
+          "publishedCount": 2,
+          "scheduledCount": 4,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY",
+            "m8FOtWQVKFo",
+            "hucQk5on1Zs",
+            "JvZMXGwAwck"
+          ],
+          "publishedMedianViews": 37.5,
+          "publishedTotalViews": 75,
+          "publishedTotalLikes": 3,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "persian_traps": {
+          "id": "PLFZuisbZxIsA",
+          "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی",
+          "itemCount": 4,
+          "publishedCount": 1,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "Op65Xb-nIiw",
+            "PErzsHRhHmo",
+            "dZGLTw4iknY",
+            "bgjKtsPx8p0"
+          ],
+          "publishedMedianViews": 56.0,
+          "publishedTotalViews": 56,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "real_dutch": {
+          "id": "PLHr92fmIZDGI",
+          "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)",
+          "itemCount": 3,
+          "publishedCount": 0,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 0,
+          "videoIds": [
+            "r_U9TA6opAE",
+            "fPnpslEPiHo",
+            "-dCzyQMbCEE"
+          ],
+          "publishedMedianViews": null,
+          "publishedTotalViews": 0,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "no_public_videos_yet"
+        }
+      },
+      "analyticsWindow": {
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-29",
+        "rowsCount": 0,
+        "status": "pending_24_48h_latency"
+      },
+      "notes": "Direct YouTube Data API v3 + Analytics API v2 snapshot (2026-12-22..2026-12-29 at 13:00:53Z / 14:00 CET). --fill-buffer 7 was denied unsandboxed permission by user, and 0 queued/draft items remain in master-youtube-queue.json anyway (13 videos already scheduled through 2027-01-04 09:00 CET = 5.79 days ahead; 5 open slots remain in the 7-day window). Analytics rows=[] due to 24-48h latency. Published n=4 (ep01 >=48h at 50.6h; ep02 27.4h, ep03 19.0h, ep04 5.0h are <48h); 1 subscriber, 123 channel views (199 sum across 4 public videos, with ep04 rising +55 to 56 views). Format A n=2 (median 37.5) vs Format B n=2 (median 62.0) — strictly provisional (n<6, 3/4 <48h)."
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "19:00 CET",
+      "collectedAt": "2026-12-29T18:00:51Z",
+      "channelId": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+      "publishStep": {
+        "status": "buffer_fill_denied_elapsed_synced",
+        "method": "direct-youtube-data-api-v3 (--fill-buffer 7 --slots-per-day auto --max-uploads 5)",
+        "reason": "Direct --fill-buffer 7 command was denied unsandboxed permission by user; sync_elapsed_scheduled (run during --report --days 7) flipped ep05-v2-word-order (iFBDxOk8uRY) to published at 2026-12-29T18:00:00Z. No items with status 'queued' or 'draft' remain in master-youtube-queue.json (all 17 items ep01..ep17 are published or scheduled).",
+        "bufferStatus": {
+          "publishedCount": 5,
+          "scheduledCount": 12,
+          "queuedCount": 0,
+          "scheduledThroughUtc": "2027-01-04T08:00:00Z",
+          "scheduledThroughCet": "2027-01-04 09:00 CET",
+          "daysScheduledAhead": 5.58,
+          "remainingOpenSlotsIn7DayWindow": 5
+        }
+      },
+      "channelStats": {
+        "viewCount": 142,
+        "subscriberCount": 1,
+        "videoCount": 5,
+        "publicVideosViewSum": 204,
+        "note": "Data API channel-level viewCount (142, up +19) lags behind sum of 5 public video views (204). Subscriber count steady at 1."
+      },
+      "videos": [
+        {
+          "id": "ep01-de-het-shortcut",
+          "youtubeVideoId": "OC05ikViD_k",
+          "format": "A-story-training-wheels",
+          "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+          "publishedAt": "2026-12-27T10:27:39Z",
+          "ageHours": 55.6,
+          "youngerThan48h": false,
+          "duration": "PT37S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 10,
+          "likes": 2,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep02-cafe-mag-ik",
+          "youtubeVideoId": "a6SvSnzXtVs",
+          "format": "B-hourglass-quiz",
+          "title": "توی کافهٔ هلند نگو Ik wil koffie! آزمون ۳ ثانیه‌ایِ سفارش مؤدبانه #Shorts",
+          "publishedAt": "2026-12-28T09:38:48Z",
+          "ageHours": 32.4,
+          "youngerThan48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "survival",
+          "playlistId": "PLRh8YNON0ZW8",
+          "views": 70,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep03-niet-vs-geen",
+          "youtubeVideoId": "VuNJBmwrmpI",
+          "format": "A-story-training-wheels",
+          "title": "کی در هلندی niet می‌گیم، کی geen؟ فرقِ ۳۰ ثانیه‌ای با چرخ کمکی #Shorts",
+          "publishedAt": "2026-12-28T18:00:35Z",
+          "ageHours": 24.0,
+          "youngerThan48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 67,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep04-lekker-trap",
+          "youtubeVideoId": "Op65Xb-nIiw",
+          "format": "B-hourglass-quiz",
+          "title": "چرا هلندی‌ها به هوای خوب می‌گن lekker؟ آزمون ۳ ثانیه‌ایِ تلهٔ ترجمه #Shorts",
+          "publishedAt": "2026-12-29T08:00:03Z",
+          "ageHours": 10.0,
+          "youngerThan48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "persian_traps",
+          "playlistId": "PLFZuisbZxIsA",
+          "views": 56,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep05-v2-word-order",
+          "youtubeVideoId": "iFBDxOk8uRY",
+          "format": "A-story-training-wheels",
+          "title": "راز V2 در هلندی: چرا Vandaag ga ik نه Vandaag ik ga؟ #Shorts",
+          "publishedAt": "2026-12-29T18:00:24Z",
+          "ageHours": 0.0,
+          "youngerThan48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 1,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "just_published"
+          },
+          "newComments": []
+        }
+      ],
+      "scheduledVideosPreviewStats": [
+        {
+          "id": "ep06-separable-opbellen",
+          "youtubeVideoId": "m8FOtWQVKFo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-30T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 1
+        },
+        {
+          "id": "ep07-gezellig-meaning",
+          "youtubeVideoId": "r_U9TA6opAE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2026-12-30T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        },
+        {
+          "id": "ep08-supermarket-pin",
+          "youtubeVideoId": "q5YbAsJ4oDw",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2026-12-31T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 0
+        },
+        {
+          "id": "ep09-omdat-verb-end",
+          "youtubeVideoId": "hucQk5on1Zs",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-31T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 1
+        },
+        {
+          "id": "ep10-alsjeblieft-2meanings",
+          "youtubeVideoId": "PErzsHRhHmo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-01T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        },
+        {
+          "id": "ep11-time-om-op",
+          "youtubeVideoId": "JvZMXGwAwck",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2027-01-01T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep12-doctor-huisarts",
+          "youtubeVideoId": "1gRCEpOiObc",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-02T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep13-doe-maar-normaal",
+          "youtubeVideoId": "fPnpslEPiHo",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-02T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep14-er-mystery",
+          "youtubeVideoId": "dZGLTw4iknY",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-03T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 0
+        },
+        {
+          "id": "ep15-train-spoor-survival",
+          "youtubeVideoId": "Ze4-504Rd2c",
+          "format": "A-story-training-wheels",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-03T13:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep16-koffie-verkeerd-trap",
+          "youtubeVideoId": "bgjKtsPx8p0",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-03T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 0
+        },
+        {
+          "id": "ep17-magic-word-even",
+          "youtubeVideoId": "-dCzyQMbCEE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-04T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 1
+        }
+      ],
+      "formatBreakdown": {
+        "antiOverfittingThreshold": 6,
+        "note": "Format A has n=3 and Format B has n=2 (both <6 anti-overfitting threshold), and 4 of 5 published videos are <48h old (including just-published ep05). No winner/loser can be declared.",
+        "formatA_story_training_wheels": {
+          "label": "Format A (Story + Training Wheels)",
+          "publishedCount": 3,
+          "mature48hCount": 1,
+          "youngerThan48hCount": 2,
+          "youngerThan48hIds": [
+            "ep03-niet-vs-geen",
+            "ep05-v2-word-order"
+          ],
+          "scheduledCount": 6,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY"
+          ],
+          "totalViews": 78,
+          "medianViews": 10.0,
+          "meanViews": 26.0,
+          "totalLikes": 4,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency",
+          "status": "experimental_n_lt_6"
+        },
+        "formatB_hourglass_quiz": {
+          "label": "Format B (3-Second Hourglass Quiz)",
+          "publishedCount": 2,
+          "mature48hCount": 0,
+          "youngerThan48hCount": 2,
+          "youngerThan48hIds": [
+            "ep02-cafe-mag-ik",
+            "ep04-lekker-trap"
+          ],
+          "scheduledCount": 6,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "Op65Xb-nIiw"
+          ],
+          "totalViews": 126,
+          "medianViews": 63.0,
+          "meanViews": 63.0,
+          "totalLikes": 1,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency",
+          "status": "experimental_n_lt_6"
+        }
+      },
+      "playlists": {
+        "survival": {
+          "id": "PLRh8YNON0ZW8",
+          "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)",
+          "itemCount": 4,
+          "publishedCount": 1,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "q5YbAsJ4oDw",
+            "1gRCEpOiObc",
+            "Ze4-504Rd2c"
+          ],
+          "publishedMedianViews": 70.0,
+          "publishedTotalViews": 70,
+          "publishedTotalLikes": 1,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "training_wheels": {
+          "id": "PLCeN8mTGXsKo",
+          "title": "رازهای de و het و چرخ‌های کمکی",
+          "itemCount": 6,
+          "publishedCount": 3,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 2,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY",
+            "m8FOtWQVKFo",
+            "hucQk5on1Zs",
+            "JvZMXGwAwck"
+          ],
+          "publishedMedianViews": 10.0,
+          "publishedTotalViews": 78,
+          "publishedTotalLikes": 4,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "persian_traps": {
+          "id": "PLFZuisbZxIsA",
+          "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی",
+          "itemCount": 4,
+          "publishedCount": 1,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "Op65Xb-nIiw",
+            "PErzsHRhHmo",
+            "dZGLTw4iknY",
+            "bgjKtsPx8p0"
+          ],
+          "publishedMedianViews": 56.0,
+          "publishedTotalViews": 56,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "real_dutch": {
+          "id": "PLHr92fmIZDGI",
+          "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)",
+          "itemCount": 3,
+          "publishedCount": 0,
+          "scheduledCount": 3,
+          "under48hPublishedCount": 0,
+          "videoIds": [
+            "r_U9TA6opAE",
+            "fPnpslEPiHo",
+            "-dCzyQMbCEE"
+          ],
+          "publishedMedianViews": null,
+          "publishedTotalViews": 0,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "no_public_videos_yet"
+        }
+      },
+      "analyticsWindow": {
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-29",
+        "rowsCount": 0,
+        "status": "pending_24_48h_latency"
+      },
+      "notes": "Direct YouTube Data API v3 + Analytics API v2 snapshot (2026-12-22..2026-12-29 at 18:00:51Z / 19:00 CET). --fill-buffer 7 was denied unsandboxed permission by user, and 0 queued/draft items remain in master-youtube-queue.json; sync_elapsed_scheduled flipped ep05-v2-word-order (iFBDxOk8uRY) to published at 18:00:00Z. 12 videos remain scheduled through 2027-01-04 09:00 CET (~5.58 days ahead; 5 open slots remain in the 7-day window). Analytics rows=[] due to 24-48h latency. Published n=5 (ep01 >=48h at 55.6h; ep02 32.4h, ep03 24.0h, ep04 10.0h, ep05 0.0h are <48h); 1 subscriber, 142 channel views (204 sum across 5 public videos). Format A n=3 (median 10.0, pulled down by 0h-old ep05) vs Format B n=2 (median 63.0) — strictly provisional (n<6, 4/5 <48h)."
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "09:00 CET",
+      "collectedAt": "2026-12-30T08:00:56Z",
+      "channelId": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+      "publishStep": {
+        "status": "buffer_fill_denied_elapsed_synced",
+        "method": "direct-youtube-data-api-v3 (--fill-buffer 7 --slots-per-day auto --max-uploads 5)",
+        "reason": "Direct --fill-buffer 7 command was denied unsandboxed permission by user; ep18..ep21 were already uploaded & scheduled earlier this morning (07:43Z), leaving 0 queued/draft items in master-youtube-queue.json. sync_elapsed_scheduled (run during --report --days 7) flipped ep06-separable-opbellen (m8FOtWQVKFo) to published at 2026-12-30T08:00:00Z (still propagating from private->public in Data API at 08:00:56Z).",
+        "bufferStatus": {
+          "publishedQueueCount": 6,
+          "publicOnYouTubeCount": 5,
+          "scheduledCount": 15,
+          "queuedCount": 0,
+          "scheduledThroughUtc": "2027-01-05T13:00:00Z",
+          "scheduledThroughCet": "2027-01-05 14:00 CET",
+          "daysScheduledAhead": 6.21,
+          "remainingOpenSlotsIn7DayWindow": 4
+        }
+      },
+      "channelStats": {
+        "viewCount": 210,
+        "subscriberCount": 1,
+        "videoCount": 5,
+        "publicVideosViewSum": 215,
+        "note": "Data API channel-level viewCount jumped +68 to 210 (almost caught up with the 215 sum across 5 public videos). Subscriber count steady at 1. ep06 (m8FOtWQVKFo) was still privacyStatus='private' in Data API at 08:00:56Z right after its 08:00:00Z publishAt."
+      },
+      "videos": [
+        {
+          "id": "ep01-de-het-shortcut",
+          "youtubeVideoId": "OC05ikViD_k",
+          "format": "A-story-training-wheels",
+          "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+          "publishedAt": "2026-12-27T10:27:39Z",
+          "ageHours": 69.6,
+          "youngerThan48h": false,
+          "duration": "PT37S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 10,
+          "likes": 2,
+          "comments": 0,
+          "retention": {
+            "analyticsViewsSample": 1,
+            "averageViewDurationSec": 20,
+            "averageViewPercentage": 55.16,
+            "estimatedMinutesWatched": 0,
+            "shares": 0,
+            "subscribersGained": 0,
+            "analyticsStatus": "partial_analytics_latency_1_of_10_views"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep02-cafe-mag-ik",
+          "youtubeVideoId": "a6SvSnzXtVs",
+          "format": "B-hourglass-quiz",
+          "title": "توی کافهٔ هلند نگو Ik wil koffie! آزمون ۳ ثانیه‌ایِ سفارش مؤدبانه #Shorts",
+          "publishedAt": "2026-12-28T09:38:48Z",
+          "ageHours": 46.4,
+          "youngerThan48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "survival",
+          "playlistId": "PLRh8YNON0ZW8",
+          "views": 78,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep03-niet-vs-geen",
+          "youtubeVideoId": "VuNJBmwrmpI",
+          "format": "A-story-training-wheels",
+          "title": "کی در هلندی niet می‌گیم، کی geen؟ فرقِ ۳۰ ثانیه‌ای با چرخ کمکی #Shorts",
+          "publishedAt": "2026-12-28T18:00:35Z",
+          "ageHours": 38.0,
+          "youngerThan48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 70,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep04-lekker-trap",
+          "youtubeVideoId": "Op65Xb-nIiw",
+          "format": "B-hourglass-quiz",
+          "title": "چرا هلندی‌ها به هوای خوب می‌گن lekker؟ آزمون ۳ ثانیه‌ایِ تلهٔ ترجمه #Shorts",
+          "publishedAt": "2026-12-29T08:00:03Z",
+          "ageHours": 24.0,
+          "youngerThan48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "persian_traps",
+          "playlistId": "PLFZuisbZxIsA",
+          "views": 56,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep05-v2-word-order",
+          "youtubeVideoId": "iFBDxOk8uRY",
+          "format": "A-story-training-wheels",
+          "title": "راز V2 در هلندی: چرا Vandaag ga ik نه Vandaag ik ga؟ #Shorts",
+          "publishedAt": "2026-12-29T18:00:24Z",
+          "ageHours": 14.0,
+          "youngerThan48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 1,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        }
+      ],
+      "scheduledVideosPreviewStats": [
+        {
+          "id": "ep06-separable-opbellen",
+          "youtubeVideoId": "m8FOtWQVKFo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-30T08:00:00Z",
+          "queueStatus": "published",
+          "privacyStatus": "private",
+          "note": "publishAt elapsed at 08:00:00Z; awaiting YouTube Data API propagation to public",
+          "views": 3,
+          "likes": 1
+        },
+        {
+          "id": "ep07-gezellig-meaning",
+          "youtubeVideoId": "r_U9TA6opAE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2026-12-30T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        },
+        {
+          "id": "ep08-supermarket-pin",
+          "youtubeVideoId": "q5YbAsJ4oDw",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2026-12-31T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 0
+        },
+        {
+          "id": "ep09-omdat-verb-end",
+          "youtubeVideoId": "hucQk5on1Zs",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-31T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 1
+        },
+        {
+          "id": "ep10-alsjeblieft-2meanings",
+          "youtubeVideoId": "PErzsHRhHmo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-01T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        },
+        {
+          "id": "ep11-time-om-op",
+          "youtubeVideoId": "JvZMXGwAwck",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2027-01-01T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep12-doctor-huisarts",
+          "youtubeVideoId": "1gRCEpOiObc",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-02T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep13-doe-maar-normaal",
+          "youtubeVideoId": "fPnpslEPiHo",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-02T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep14-er-mystery",
+          "youtubeVideoId": "dZGLTw4iknY",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-03T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 0
+        },
+        {
+          "id": "ep15-train-spoor-survival",
+          "youtubeVideoId": "Ze4-504Rd2c",
+          "format": "A-story-training-wheels",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-03T13:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep16-koffie-verkeerd-trap",
+          "youtubeVideoId": "bgjKtsPx8p0",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-03T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 0
+        },
+        {
+          "id": "ep17-magic-word-even",
+          "youtubeVideoId": "-dCzyQMbCEE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-04T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 1
+        },
+        {
+          "id": "ep18-honger-dorst-koud",
+          "youtubeVideoId": "U2GDA8M_xaQ",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-04T13:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep19-hebben-vs-zijn-past",
+          "youtubeVideoId": "3_JWRty3Xss",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2027-01-04T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep20-beterschap-gefeliciteerd-survival",
+          "youtubeVideoId": "IodhM6JFqR0",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-05T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep21-toch-real-dutch",
+          "youtubeVideoId": "SrNfuu9j2-o",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-05T13:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "formatBreakdown": {
+        "antiOverfittingThreshold": 6,
+        "note": "Format A has n=3 public and Format B has n=2 public (both <6 anti-overfitting threshold), and 4 of 5 public videos are <48h old. Analytics returned first row for ep01 (55.16% avg viewed on 1 sampled view). No winner/loser can be declared.",
+        "formatA_story_training_wheels": {
+          "label": "Format A (Story + Training Wheels)",
+          "publishedCount": 3,
+          "mature48hCount": 1,
+          "youngerThan48hCount": 2,
+          "youngerThan48hIds": [
+            "ep03-niet-vs-geen",
+            "ep05-v2-word-order"
+          ],
+          "scheduledCount": 8,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY"
+          ],
+          "totalViews": 81,
+          "medianViews": 10.0,
+          "meanViews": 27.0,
+          "totalLikes": 4,
+          "totalComments": 0,
+          "medianAverageViewPercentage": 55.16,
+          "analyticsStatus": "partial_1_video_1_view",
+          "status": "experimental_n_lt_6"
+        },
+        "formatB_hourglass_quiz": {
+          "label": "Format B (3-Second Hourglass Quiz)",
+          "publishedCount": 2,
+          "mature48hCount": 0,
+          "youngerThan48hCount": 2,
+          "youngerThan48hIds": [
+            "ep02-cafe-mag-ik",
+            "ep04-lekker-trap"
+          ],
+          "scheduledCount": 7,
+          "transitioningToPublicIds": [
+            "ep06-separable-opbellen"
+          ],
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "Op65Xb-nIiw"
+          ],
+          "totalViews": 134,
+          "medianViews": 67.0,
+          "meanViews": 67.0,
+          "totalLikes": 1,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency",
+          "status": "experimental_n_lt_6"
+        }
+      },
+      "playlists": {
+        "survival": {
+          "id": "PLRh8YNON0ZW8",
+          "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)",
+          "itemCount": 5,
+          "publishedCount": 1,
+          "scheduledCount": 4,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "q5YbAsJ4oDw",
+            "1gRCEpOiObc",
+            "Ze4-504Rd2c",
+            "IodhM6JFqR0"
+          ],
+          "publishedMedianViews": 78.0,
+          "publishedTotalViews": 78,
+          "publishedTotalLikes": 1,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "training_wheels": {
+          "id": "PLCeN8mTGXsKo",
+          "title": "رازهای de و het و چرخ‌های کمکی",
+          "itemCount": 7,
+          "publishedCount": 3,
+          "scheduledCount": 4,
+          "under48hPublishedCount": 2,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY",
+            "m8FOtWQVKFo",
+            "hucQk5on1Zs",
+            "JvZMXGwAwck",
+            "3_JWRty3Xss"
+          ],
+          "publishedMedianViews": 10.0,
+          "publishedTotalViews": 81,
+          "publishedTotalLikes": 4,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "partial_1_video_1_view"
+        },
+        "persian_traps": {
+          "id": "PLFZuisbZxIsA",
+          "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی",
+          "itemCount": 5,
+          "publishedCount": 1,
+          "scheduledCount": 4,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "Op65Xb-nIiw",
+            "PErzsHRhHmo",
+            "dZGLTw4iknY",
+            "bgjKtsPx8p0",
+            "U2GDA8M_xaQ"
+          ],
+          "publishedMedianViews": 56.0,
+          "publishedTotalViews": 56,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "real_dutch": {
+          "id": "PLHr92fmIZDGI",
+          "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)",
+          "itemCount": 4,
+          "publishedCount": 0,
+          "scheduledCount": 4,
+          "under48hPublishedCount": 0,
+          "videoIds": [
+            "r_U9TA6opAE",
+            "fPnpslEPiHo",
+            "-dCzyQMbCEE",
+            "SrNfuu9j2-o"
+          ],
+          "publishedMedianViews": null,
+          "publishedTotalViews": 0,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "no_public_videos_yet"
+        }
+      },
+      "analyticsWindow": {
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-30",
+        "rowsCount": 1,
+        "status": "partial_first_row_ep01"
+      },
+      "notes": "Direct YouTube Data API v3 + Analytics API v2 snapshot (2026-12-23..2026-12-30 at 08:00:56Z / 09:00 CET). --fill-buffer 7 was denied unsandboxed permission by user, and 0 queued/draft items remain in master-youtube-queue.json (ep18..ep21 were already scheduled earlier at 07:43Z); sync_elapsed_scheduled flipped ep06-separable-opbellen (m8FOtWQVKFo) to published at 08:00:00Z (still propagating from private->public in Data API at 08:00:56Z). 15 future videos remain scheduled through 2027-01-05 14:00 CET (~6.21 days ahead; 4 open slots remain in the 7-day window). First Analytics row arrived for ep01 (OC05ikViD_k: 1 view, 20s avgViewDuration, 55.16% avgViewPercentage). Public videos n=5 (ep01 >=48h at 69.6h; ep02 46.4h, ep03 38.0h, ep04 24.0h, ep05 14.0h are <48h); 1 subscriber, 210 channel views (215 sum across 5 public videos). Format A n=3 (median 10.0) vs Format B n=2 (median 67.0) — strictly provisional (n<6, 4/5 <48h)."
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "14:00 CET",
+      "collectedAt": "2026-12-30T13:00:50Z",
+      "channelId": "UCwCsc2pSS2CIpwQBL5_UDnQ",
+      "publishStep": {
+        "status": "buffer_fill_denied_zero_queued",
+        "method": "direct-youtube-data-api-v3 (--fill-buffer 7 --slots-per-day auto --max-uploads 5)",
+        "reason": "Direct --fill-buffer 7 command was denied unsandboxed permission by user; 0 queued/draft items remain in master-youtube-queue.json (ep01..ep06 published in queue, ep07..ep21 scheduled on YouTube).",
+        "bufferStatus": {
+          "publishedQueueCount": 6,
+          "publicOnYouTubeCount": 5,
+          "scheduledCount": 15,
+          "queuedCount": 0,
+          "scheduledThroughUtc": "2027-01-05T13:00:00Z",
+          "scheduledThroughCet": "2027-01-05 14:00 CET",
+          "daysScheduledAhead": 6.0,
+          "remainingOpenSlotsIn7DayWindow": 4,
+          "openSlotsUtc": [
+            "2027-01-05T18:00:00Z",
+            "2027-01-06T08:00:00Z",
+            "2027-01-06T13:00:00Z",
+            "2027-01-06T18:00:00Z"
+          ]
+        }
+      },
+      "channelStats": {
+        "viewCount": 210,
+        "subscriberCount": 1,
+        "videoCount": 5,
+        "publicVideosViewSum": 218,
+        "note": "Channel-level viewCount (210) slightly lags sum of 5 public videos (218: +2 on ep03, +1 on ep05 since 09:00 CET). Subscriber count steady at 1. Notably, ep06 (m8FOtWQVKFo) remains privacyStatus='private' in Data API 5 hours after its 2026-12-30T08:00:00Z slot."
+      },
+      "videos": [
+        {
+          "id": "ep01-de-het-shortcut",
+          "youtubeVideoId": "OC05ikViD_k",
+          "format": "A-story-training-wheels",
+          "title": "چرا هلندی‌ها می‌گن de koffie ولی het huis؟ رازِ ۳۶ ثانیه‌ایِ de و het #Shorts",
+          "publishedAt": "2026-12-27T10:27:39Z",
+          "ageHours": 74.6,
+          "youngerThan48h": false,
+          "duration": "PT37S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 10,
+          "likes": 2,
+          "comments": 0,
+          "retention": {
+            "analyticsViewsSample": 1,
+            "averageViewDurationSec": 20,
+            "averageViewPercentage": 55.16,
+            "estimatedMinutesWatched": 0,
+            "shares": 0,
+            "subscribersGained": 0,
+            "analyticsStatus": "partial_analytics_latency_1_of_10_views"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep02-cafe-mag-ik",
+          "youtubeVideoId": "a6SvSnzXtVs",
+          "format": "B-hourglass-quiz",
+          "title": "توی کافهٔ هلند نگو Ik wil koffie! آزمون ۳ ثانیه‌ایِ سفارش مؤدبانه #Shorts",
+          "publishedAt": "2026-12-28T09:38:48Z",
+          "ageHours": 51.4,
+          "youngerThan48h": false,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "survival",
+          "playlistId": "PLRh8YNON0ZW8",
+          "views": 78,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep03-niet-vs-geen",
+          "youtubeVideoId": "VuNJBmwrmpI",
+          "format": "A-story-training-wheels",
+          "title": "کی در هلندی niet می‌گیم، کی geen؟ فرقِ ۳۰ ثانیه‌ای با چرخ کمکی #Shorts",
+          "publishedAt": "2026-12-28T18:00:35Z",
+          "ageHours": 43.0,
+          "youngerThan48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 72,
+          "likes": 2,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep04-lekker-trap",
+          "youtubeVideoId": "Op65Xb-nIiw",
+          "format": "B-hourglass-quiz",
+          "title": "چرا هلندی‌ها به هوای خوب می‌گن lekker؟ آزمون ۳ ثانیه‌ایِ تلهٔ ترجمه #Shorts",
+          "publishedAt": "2026-12-29T08:00:03Z",
+          "ageHours": 29.0,
+          "youngerThan48h": true,
+          "duration": "PT31S",
+          "privacyStatus": "public",
+          "playlistKey": "persian_traps",
+          "playlistId": "PLFZuisbZxIsA",
+          "views": 56,
+          "likes": 0,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        },
+        {
+          "id": "ep05-v2-word-order",
+          "youtubeVideoId": "iFBDxOk8uRY",
+          "format": "A-story-training-wheels",
+          "title": "راز V2 در هلندی: چرا Vandaag ga ik نه Vandaag ik ga؟ #Shorts",
+          "publishedAt": "2026-12-29T18:00:24Z",
+          "ageHours": 19.0,
+          "youngerThan48h": true,
+          "duration": "PT39S",
+          "privacyStatus": "public",
+          "playlistKey": "training_wheels",
+          "playlistId": "PLCeN8mTGXsKo",
+          "views": 2,
+          "likes": 1,
+          "comments": 0,
+          "retention": {
+            "averageViewDurationSec": null,
+            "averageViewPercentage": null,
+            "estimatedMinutesWatched": null,
+            "shares": null,
+            "subscribersGained": null,
+            "analyticsStatus": "pending_24_48h_latency"
+          },
+          "newComments": []
+        }
+      ],
+      "scheduledVideosPreviewStats": [
+        {
+          "id": "ep06-separable-opbellen",
+          "youtubeVideoId": "m8FOtWQVKFo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-30T08:00:00Z",
+          "queueStatus": "published",
+          "privacyStatus": "private",
+          "note": "5h past 08:00:00Z scheduled slot; Data API still reports privacyStatus='private'",
+          "views": 3,
+          "likes": 1
+        },
+        {
+          "id": "ep07-gezellig-meaning",
+          "youtubeVideoId": "r_U9TA6opAE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2026-12-30T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        },
+        {
+          "id": "ep08-supermarket-pin",
+          "youtubeVideoId": "q5YbAsJ4oDw",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2026-12-31T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 0
+        },
+        {
+          "id": "ep09-omdat-verb-end",
+          "youtubeVideoId": "hucQk5on1Zs",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2026-12-31T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 2,
+          "likes": 1
+        },
+        {
+          "id": "ep10-alsjeblieft-2meanings",
+          "youtubeVideoId": "PErzsHRhHmo",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-01T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 3,
+          "likes": 0
+        },
+        {
+          "id": "ep11-time-om-op",
+          "youtubeVideoId": "JvZMXGwAwck",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2027-01-01T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep12-doctor-huisarts",
+          "youtubeVideoId": "1gRCEpOiObc",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-02T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep13-doe-maar-normaal",
+          "youtubeVideoId": "fPnpslEPiHo",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-02T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep14-er-mystery",
+          "youtubeVideoId": "dZGLTw4iknY",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-03T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 0
+        },
+        {
+          "id": "ep15-train-spoor-survival",
+          "youtubeVideoId": "Ze4-504Rd2c",
+          "format": "A-story-training-wheels",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-03T13:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep16-koffie-verkeerd-trap",
+          "youtubeVideoId": "bgjKtsPx8p0",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-03T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 0
+        },
+        {
+          "id": "ep17-magic-word-even",
+          "youtubeVideoId": "-dCzyQMbCEE",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-04T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 1,
+          "likes": 1
+        },
+        {
+          "id": "ep18-honger-dorst-koud",
+          "youtubeVideoId": "U2GDA8M_xaQ",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "persian_traps",
+          "scheduledFor": "2027-01-04T13:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep19-hebben-vs-zijn-past",
+          "youtubeVideoId": "3_JWRty3Xss",
+          "format": "A-story-training-wheels",
+          "playlistKey": "training_wheels",
+          "scheduledFor": "2027-01-04T18:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep20-beterschap-gefeliciteerd-survival",
+          "youtubeVideoId": "IodhM6JFqR0",
+          "format": "B-hourglass-quiz",
+          "playlistKey": "survival",
+          "scheduledFor": "2027-01-05T08:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "ep21-toch-real-dutch",
+          "youtubeVideoId": "SrNfuu9j2-o",
+          "format": "A-story-training-wheels",
+          "playlistKey": "real_dutch",
+          "scheduledFor": "2027-01-05T13:00:00Z",
+          "privacyStatus": "private",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "formatBreakdown": {
+        "antiOverfittingThreshold": 6,
+        "note": "Format A has n=3 public and Format B has n=2 public (both <6 anti-overfitting threshold). ep01 (74.6h) and ep02 (51.4h) are now >=48h old; ep03 (43.0h), ep04 (29.0h), and ep05 (19.0h) remain <48h old. Analytics still only has 1 row for ep01 (55.16% avg viewed on 1 view). No winner/loser can be declared.",
+        "formatA_story_training_wheels": {
+          "label": "Format A (Story + Training Wheels)",
+          "publishedCount": 3,
+          "mature48hCount": 1,
+          "mature48hIds": [
+            "ep01-de-het-shortcut"
+          ],
+          "youngerThan48hCount": 2,
+          "youngerThan48hIds": [
+            "ep03-niet-vs-geen",
+            "ep05-v2-word-order"
+          ],
+          "scheduledCount": 8,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY"
+          ],
+          "totalViews": 84,
+          "medianViews": 10.0,
+          "meanViews": 28.0,
+          "totalLikes": 5,
+          "totalComments": 0,
+          "medianAverageViewPercentage": 55.16,
+          "analyticsStatus": "partial_1_video_1_view",
+          "status": "experimental_n_lt_6"
+        },
+        "formatB_hourglass_quiz": {
+          "label": "Format B (3-Second Hourglass Quiz)",
+          "publishedCount": 2,
+          "mature48hCount": 1,
+          "mature48hIds": [
+            "ep02-cafe-mag-ik"
+          ],
+          "youngerThan48hCount": 1,
+          "youngerThan48hIds": [
+            "ep04-lekker-trap"
+          ],
+          "scheduledCount": 7,
+          "elapsedPrivateInDataApiIds": [
+            "ep06-separable-opbellen"
+          ],
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "Op65Xb-nIiw"
+          ],
+          "totalViews": 134,
+          "medianViews": 67.0,
+          "meanViews": 67.0,
+          "totalLikes": 1,
+          "totalComments": 0,
+          "medianAverageViewPercentage": null,
+          "analyticsStatus": "pending_24_48h_latency",
+          "status": "experimental_n_lt_6"
+        }
+      },
+      "playlists": {
+        "survival": {
+          "id": "PLRh8YNON0ZW8",
+          "title": "هلندیِ بقا در کافه، خیابان و اداره (A0–A1)",
+          "itemCount": 5,
+          "publishedCount": 1,
+          "scheduledCount": 4,
+          "under48hPublishedCount": 0,
+          "videoIds": [
+            "a6SvSnzXtVs",
+            "q5YbAsJ4oDw",
+            "1gRCEpOiObc",
+            "Ze4-504Rd2c",
+            "IodhM6JFqR0"
+          ],
+          "publishedMedianViews": 78.0,
+          "publishedTotalViews": 78,
+          "publishedTotalLikes": 1,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "training_wheels": {
+          "id": "PLCeN8mTGXsKo",
+          "title": "رازهای de و het و چرخ‌های کمکی",
+          "itemCount": 7,
+          "publishedCount": 3,
+          "scheduledCount": 3,
+          "elapsedPrivateCount": 1,
+          "under48hPublishedCount": 2,
+          "videoIds": [
+            "OC05ikViD_k",
+            "VuNJBmwrmpI",
+            "iFBDxOk8uRY",
+            "m8FOtWQVKFo",
+            "hucQk5on1Zs",
+            "JvZMXGwAwck",
+            "3_JWRty3Xss"
+          ],
+          "publishedMedianViews": 10.0,
+          "publishedTotalViews": 84,
+          "publishedTotalLikes": 5,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "partial_1_video_1_view"
+        },
+        "persian_traps": {
+          "id": "PLFZuisbZxIsA",
+          "title": "اشتباهات بامزهٔ فارسی‌زبان‌ها در هلندی",
+          "itemCount": 5,
+          "publishedCount": 1,
+          "scheduledCount": 4,
+          "under48hPublishedCount": 1,
+          "videoIds": [
+            "Op65Xb-nIiw",
+            "PErzsHRhHmo",
+            "dZGLTw4iknY",
+            "bgjKtsPx8p0",
+            "U2GDA8M_xaQ"
+          ],
+          "publishedMedianViews": 56.0,
+          "publishedTotalViews": 56,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "pending_24_48h_latency"
+        },
+        "real_dutch": {
+          "id": "PLHr92fmIZDGI",
+          "title": "اصطلاحات و هلندیِ واقعیِ روزمره (A2–C1)",
+          "itemCount": 4,
+          "publishedCount": 0,
+          "scheduledCount": 4,
+          "under48hPublishedCount": 0,
+          "videoIds": [
+            "r_U9TA6opAE",
+            "fPnpslEPiHo",
+            "-dCzyQMbCEE",
+            "SrNfuu9j2-o"
+          ],
+          "publishedMedianViews": null,
+          "publishedTotalViews": 0,
+          "publishedTotalLikes": 0,
+          "publishedTotalComments": 0,
+          "playlistViews": null,
+          "playlistStarts": null,
+          "analyticsStatus": "no_public_videos_yet"
+        }
+      },
+      "analyticsWindow": {
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-30",
+        "rowsCount": 1,
+        "status": "partial_first_row_ep01"
+      },
+      "notes": "Direct YouTube Data API v3 + Analytics API v2 snapshot (2026-12-23..2026-12-30 at 13:00:50Z / 14:00 CET). --fill-buffer 7 was denied unsandboxed permission by user, and 0 queued/draft items remain in master-youtube-queue.json. 15 future videos remain scheduled through 2027-01-05 14:00 CET (6.00 days ahead; 4 open slots remain in the 7-day window). Notably, ep06-separable-opbellen (m8FOtWQVKFo) still shows privacyStatus='private' in Data API 5h after its 08:00:00Z slot. Public videos n=5: ep01 (74.6h >=48h, 10 views, 2 likes, Analytics 55.16% on 1 view) and ep02 (51.4h >=48h, 78 views, 1 like) are mature; ep03 (43.0h, 72 views, 2 likes), ep04 (29.0h, 56 views, 0 likes), and ep05 (19.0h, 2 views, 1 like) remain <48h. Channel: 1 subscriber, 210 channel views (218 sum across 5 public videos, 6 likes, 0 comments). Format A n=3 (median 10.0) vs Format B n=2 (median 67.0) — strictly provisional (n<6, 3/5 <48h)."
+    },
+    {
+      "date": "2026-12-30",
+      "capturedAt": "2026-12-30T17:39:00+01:00",
+      "runSlot": "17:30 CET (20:00 Tehran) — V50 Unschedule & Rerender",
+      "channelStats": {
+        "viewCount": 217,
+        "subscriberCount": 1,
+        "videoCount": 5
+      },
+      "publicCount": 5,
+      "scheduledCount": 0,
+      "privateUnscheduledCount": 16,
+      "unscheduledToday": [
+        "ep18-honger-dorst-koud (U2GDA8M_xaQ)",
+        "ep19-hebben-vs-zijn-past (3_JWRty3Xss)",
+        "ep20-beterschap-gefeliciteerd-survival (IodhM6JFqR0)",
+        "ep21-toch-real-dutch (SrNfuu9j2-o)"
+      ],
+      "formatBreakdown": {
+        "formatA": {
+          "n": 3,
+          "views": [
+            10,
+            73,
+            2
+          ],
+          "totalViews": 85,
+          "medianViews": 10.0,
+          "likes": 5
+        },
+        "formatB": {
+          "n": 2,
+          "views": [
+            78,
+            56
+          ],
+          "totalViews": 134,
+          "medianViews": 67.0,
+          "likes": 1
+        }
+      },
+      "commentsCount": 0,
+      "note": "All 4 remaining scheduled videos unscheduled to private without deletion; 0 scheduled on @dour_nl; upload_gate.mjs locked in youtube_auto_upload.py and all automations."
+    }
+  ]
 }

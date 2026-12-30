@@ -1,0 +1,81 @@
+{
+  "slug": "ep05-v2-word-order",
+  "order": 5,
+  "format": "A-story-training-wheels",
+  "playlistKey": "training_wheels",
+  "cefr": "A1",
+  "style": "cyanotype-blueprint",
+  "audio": "glass-blueprint",
+  "fontHeadline": "El Messiri",
+  "fontBody": "Estedad",
+  "darkMode": true,
+  "scrimColor": "#062E42",
+  "palette": {
+    "bg": "#064F6E",
+    "primary": "#F99D1B",
+    "accent": "#0A3A52",
+    "ink": "#F5ECC2",
+    "de": "#38BDF8",
+    "het": "#F87171",
+    "verb": "#818CF8"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "راز V2 در هلندی: چرا Vandaag ga ik نه Vandaag ik ga؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · اشتباهِ خیلی رایج",
+      "slots": [
+        { "caption": "۱ · زمان", "word": "Vandaag", "kind": "time" },
+        { "caption": "۲ · فعل", "word": "ga", "kind": "verb" },
+        { "caption": "۳ · فاعل", "word": "ik", "kind": "neutral" }
+      ],
+      "line": "چرا «\u2066Vandaag ga ik\u2069» درسته نه «\u2066Vandaag ik ga\u2069»؟",
+      "sub": "یک قانونِ معماریِ ساده که همهٔ جمله‌هات را تمیز می‌کنه!"
+    },
+    {
+      "dur": 10,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · قانون طلاییِ V2",
+      "slots": [
+        { "caption": "۱ · قاب زمان", "word": "Op vrijdag", "kind": "time" },
+        { "caption": "۲ · فعل", "word": "werk", "kind": "verb" },
+        { "caption": "۳ · فاعل", "word": "ik", "kind": "neutral" }
+      ],
+      "line": "فعل همیشه روی جایگاهِ شمارهٔ ۲ می‌شینه — نه کلمهٔ ۲!",
+      "sub": "«\u2066Op vrijdag\u2069» دو کلمه‌ست ولی یک قابِ زمانه؛ پس فاعل می‌ره پشت فعل."
+    },
+    {
+      "dur": 11,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · مثالِ واقعی از هلند",
+      "slots": [
+        { "caption": "۱ · زمان", "word": "Morgen", "kind": "time" },
+        { "caption": "۲ · فعل", "word": "werk", "kind": "verb" },
+        { "caption": "۳ · فاعل", "word": "ik", "kind": "neutral" }
+      ],
+      "line": "«\u2066Morgen werk ik vanuit huis.\u2069»",
+      "sub": "فردا از خانه کار می‌کنم! قاب زمان جلو اومد، \u2066werk\u2069 سفت روی جایگاه ۲ موند."
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "V2:", "word": "werk / ga", "kind": "verb" },
+        { "article": "■ het", "word": "huis", "kind": "het" }
+      ],
+      "line": "«فردا می‌رم هلند»: \u2066Morgen ___ naar Nederland\u2069\n(\u2066ik ga\u2069 یا \u2066ga ik\u2069)؟",
+      "sub": "جواب را کامنت کن! تمرین رایگان در «دور: زبان» · وب، اندروید، به‌زودی iOS"
+    }
+  ]
+}

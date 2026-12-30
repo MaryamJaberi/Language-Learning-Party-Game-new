@@ -1,0 +1,83 @@
+{
+  "slug": "ep18-honger-dorst-koud",
+  "order": 18,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "persian_traps",
+  "cefr": "A1",
+  "style": "paper-collage",
+  "audio": "felt-piano",
+  "fontHeadline": "Lalezar",
+  "fontBody": "Estedad",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F5EFE4",
+    "primary": "#B84227",
+    "accent": "#1E5F6E",
+    "ink": "#1E1C19",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "subColor": "#302B26",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "توی هلندی نگو Ik ben honger! آزمون ۳ ثانیه‌ایِ گرسنه، تشنه و سرد #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · تلهٔ ترجمهٔ فارسی",
+      "dutchBadges": [
+        { "article": "فعل", "word": "hebben", "kind": "verb" },
+        { "article": "حس", "word": "honger", "kind": "neutral" }
+      ],
+      "line": "می‌خوای بگی «گرسنه‌ام»!\nکدام جمله در هلندی درسته؟",
+      "sub": "۳ ثانیه حدس بزن؛ فارسی‌زبان‌ها اینجا زیاد اشتباه می‌کنن!"
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "B",
+        "options": [
+          { "key": "A", "text": "Ik ben honger.", "dir": "ltr", "size": 30 },
+          { "key": "B", "text": "Ik heb honger.", "dir": "ltr", "size": 30 }
+        ]
+      },
+      "line": "«گرسنه‌ام» در هلندی کدام است؟",
+      "sub": "توی هلندی حس‌ها را «می‌سازیم» یا «داریم»؟"
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب B و چرا hebben؟",
+      "dutchBadges": [
+        { "article": "فعل", "word": "Ik heb dorst.", "kind": "verb" },
+        { "article": "سرد", "word": "Ik heb het koud.", "kind": "neutral" }
+      ],
+      "line": "در هلندی گرسنگی، تشنگی و سرما را\n«داریم» — با فعل \u2066hebben\u2069!",
+      "sub": "مثل «\u2066Ik heb dorst.\u2069» و «\u2066Ik heb het koud.\u2069»؛ فقط سرماخوردگی: \u2066Ik ben verkouden.\u2069"
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "چالش", "word": "Ik ___ dorst.", "kind": "verb" }
+      ],
+      "line": "برای «تشنه‌ام» کدوم فعل درسته؟\n\u2066Ik ___ dorst.\u2069",
+      "sub": "\u2066heb\u2069 یا \u2066ben\u2069؟ کامنت کن! 👇 تمرین در «دور: زبان»\nوب · اندروید · به‌زودی iOS"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "ep03-niet-vs-geen",
+  "order": 3,
+  "format": "A-story-training-wheels",
+  "playlistKey": "training_wheels",
+  "cefr": "A1",
+  "style": "clay-stopmotion",
+  "audio": "marimba-warm",
+  "fontHeadline": "Marhey",
+  "fontBody": "Estedad",
+  "darkMode": false,
+  "palette": {
+    "bg": "#FBE6A0",
+    "primary": "#B83614",
+    "accent": "#B6BFC1",
+    "ink": "#253122",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "کی در هلندی niet می‌گیم، کی geen؟ فرقِ ۳۰ ثانیه‌ای با چرخ کمکی #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · یک سؤالِ هرروزی",
+      "dutchBadges": [
+        { "article": "⊘", "word": "niet", "kind": "neg" },
+        { "article": "⊘", "word": "geen", "kind": "neg" }
+      ],
+      "line": "می‌خوای بگی «وقت ندارم»؛ \u2066niet\u2069 یا \u2066geen\u2069؟",
+      "sub": "دو تا کلمهٔ نفی، ولی با یک فرقِ خیلی ساده و شیرین!"
+    },
+    {
+      "dur": 10,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · قاعدهٔ چرخ‌های کمکی",
+      "dutchBadges": [
+        { "article": "⊘ geen", "word": "tijd", "kind": "neg" },
+        { "article": "⊘ geen", "word": "geld", "kind": "neg" }
+      ],
+      "line": "قبل از اسمِ نامعین (پول، وقت، یک کتاب) همیشه \u2066geen\u2069!",
+      "sub": "«\u2066geen\u2069» یعنی «هیچ»؛ ولی بقیه‌جاها (فعل و صفت) \u2066niet\u2069 میاد."
+    },
+    {
+      "dur": 11,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · دو مثالِ واقعی",
+      "dutchBadges": [
+        { "article": "heb", "word": "", "kind": "verb" },
+        { "article": "■ het", "word": "geld", "kind": "het" },
+        { "article": "⊘", "word": "niet", "kind": "neg" }
+      ],
+      "line": "پول ندارم: \u2066Ik heb geen geld\u2069\nنمی‌فهمم: \u2066Ik begrijp het niet\u2069",
+      "sub": "اولی اسم را صفر می‌کنه (\u2066geen\u2069)، دومی فعل را نفی می‌کنه (\u2066niet\u2069)!"
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "auto", "kind": "de" }
+      ],
+      "line": "ماشین ندارم: \u2066Ik heb ___ auto\u2069\n\u2066geen\u2069 یا \u2066niet\u2069؟ کامنت کن! 👇",
+      "sub": "تمرین رایگان با چرخ‌های کمکی در «دور: زبان» · وب، اندروید، به‌زودی iOS"
+    }
+  ]
+}

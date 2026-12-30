@@ -1,0 +1,83 @@
+{
+  "slug": "ep10-alsjeblieft-2meanings",
+  "order": 10,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "persian_traps",
+  "cefr": "A1",
+  "style": "shadow-lantern",
+  "audio": "santur-night",
+  "fontHeadline": "El Messiri",
+  "fontBody": "Vazirmatn",
+  "darkMode": true,
+  "scrimColor": "#15092E",
+  "palette": {
+    "bg": "#1E0E3F",
+    "primary": "#FFDD00",
+    "accent": "#D46D7A",
+    "ink": "#FFF7CC",
+    "de": "#38BDF8",
+    "het": "#F87171",
+    "verb": "#818CF8"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "چرا alsjeblieft هم «لطفاً» است هم «بفرمایید»؟ آزمون ۳ ثانیه‌ای #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · یک کلمه، دو معنا",
+      "dutchBadges": [
+        { "article": "خودمانی", "word": "alsjeblieft", "kind": "neutral" },
+        { "article": "رسمی", "word": "alstublieft", "kind": "de" }
+      ],
+      "line": "فروشنده بسته را می‌دهد دستت و می‌گوید «\u2066Alstublieft!\u2069»",
+      "sub": "چرا موقع دادن چیزی می‌گوید «لطفاً»؟ ۳ ثانیه حدس بزن!"
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "B",
+        "options": [
+          { "key": "A", "text": "فقط یعنی «لطفاً» موقع درخواست", "dir": "rtl", "size": 27 },
+          { "key": "B", "text": "هم «لطفاً»، هم «بفرمایید» موقع تقدیم", "dir": "rtl", "size": 27 }
+        ]
+      },
+      "line": "معنی واقعی «\u2066alsjeblieft\u2069» در هلندی کدام است؟",
+      "sub": "یک تفاوت شیرین با انگلیسیِ \u2066please\u2069!"
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب B و رازِ جالبش",
+      "dutchBadges": [
+        { "article": "درخواست", "word": "Koffie, alsjeblieft", "kind": "de" },
+        { "article": "تقدیم", "word": "Alstublieft!", "kind": "verb" }
+      ],
+      "line": "ریشه‌اش یعنی «اگر خوشتان بیاید» — پس هر دو جا می‌نشیند!",
+      "sub": "برای دوستان \u2066alsjeblieft\u2069 (تو) و در اداره/مغازه \u2066alstublieft\u2069 (شما)."
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "رسمی (u)", "word": "alstublieft", "kind": "de" }
+      ],
+      "line": "برای دوست صمیمی کدومش بهتره؟\n\u2066alsjeblieft\u2069 یا \u2066alstublieft\u2069؟",
+      "sub": "توی کامنت بنویس! 👇 تمرین رایگان در «دور: زبان»"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "ep19-hebben-vs-zijn-past",
+  "order": 19,
+  "format": "A-story-training-wheels",
+  "playlistKey": "training_wheels",
+  "cefr": "A2",
+  "style": "shadow-lantern",
+  "audio": "santur-night",
+  "fontHeadline": "El Messiri",
+  "fontBody": "Readex Pro",
+  "darkMode": true,
+  "scrimColor": "#160E2C",
+  "palette": {
+    "bg": "#1D1438",
+    "primary": "#F4C430",
+    "accent": "#C95B72",
+    "ink": "#FFF6D6",
+    "de": "#38BDF8",
+    "het": "#F87171",
+    "verb": "#818CF8"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "کی در گذشتهٔ هلندی hebben می‌آد، کی zijn؟ قانونِ جابه‌جایی #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · دو فعل کمکی در گذشته",
+      "dutchBadges": [
+        { "article": "کار", "word": "hebben", "kind": "verb" },
+        { "article": "حرکت", "word": "zijn", "kind": "de" }
+      ],
+      "line": "دیشب رفتی سینما یا اتوبوس را از دست دادی؟",
+      "sub": "چرا یکی با \u2066heb\u2069 میاد و یکی با \u2066ben\u2069؟"
+    },
+    {
+      "dur": 10,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · کار و نتیجه ← hebben",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "bus", "kind": "de" },
+        { "article": "■ het", "word": "kaartje", "kind": "het" }
+      ],
+      "line": "بیشتر کارها با \u2066hebben\u2069 میان:\n\u2066Ik heb mijn bus gemist.\u2069",
+      "sub": "یا رزرو بلیط: \u2066Ik heb de kaartjes al geboekt.\u2069"
+    },
+    {
+      "dur": 10,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · حرکت و تغییر ← zijn",
+      "slots": [
+        { "caption": "۱ · فاعل", "word": "Ik", "kind": "neutral" },
+        { "caption": "۲ · فعل", "word": "ben", "kind": "verb" },
+        { "caption": "۳ · حرکت", "word": "gegaan", "kind": "de" }
+      ],
+      "line": "رفتن از یک جا به جای دیگر با \u2066zijn\u2069 میاد:\n\u2066Ik ben naar de bioscoop gegaan.\u2069",
+      "sub": "یا «تازه رفته»: \u2066Ze is net weggegaan.\u2069 (\u2066◆ de bioscoop\u2069)"
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "■ het", "word": "bed", "kind": "het" }
+      ],
+      "line": "برای «دیر رفتم رختخواب» کدوم درسته؟\n\u2066Ik ___ laat naar bed gegaan.\u2069",
+      "sub": "کامنت کن: \u2066ben\u2069 یا \u2066heb\u2069؟ 👇 تمرین در «دور: زبان»\nوب · اندروید · به‌زودی iOS"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ep04-lekker-trap",
+  "order": 4,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "persian_traps",
+  "cefr": "A2",
+  "style": "bauhaus-poster",
+  "audio": "bauhaus-percussion",
+  "fontHeadline": "Lalezar",
+  "fontBody": "Readex Pro",
+  "darkMode": false,
+  "palette": {
+    "bg": "#BCE4E5",
+    "primary": "#6450A1",
+    "accent": "#62C6BF",
+    "ink": "#3A1914",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "subColor": "#3A1914",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "چرا هلندی‌ها به هوای خوب می‌گن lekker؟ آزمون ۳ ثانیه‌ایِ تلهٔ ترجمه #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · تلهٔ فارسی‌زبان‌ها",
+      "dutchBadges": [
+        { "article": "■ het", "word": "weer", "kind": "het" }
+      ],
+      "line": "چرا هلندی‌ها به هوای خوب می‌گن «\u2066lekker\u2069»؟",
+      "sub": "مگه فقط برای غذای خوشمزه نبود؟ ۳ ثانیه حدس بزن!"
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "B",
+        "options": [
+          { "key": "A", "text": "خوشمزه بخواب!", "dir": "rtl", "size": 29 },
+          { "key": "B", "text": "خوب و راحت بخواب!", "dir": "rtl", "size": 29 }
+        ]
+      },
+      "line": "اگر دوستی بگه «\u2066Slaap lekker!\u2069» یعنی چی؟",
+      "sub": "حواست به ترجمهٔ لفظیِ «خوشمزه» باشه!"
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب B و چرا؟",
+      "dutchBadges": [
+        { "article": "Slaap", "word": "lekker!", "kind": "verb" },
+        { "article": "■ het", "word": "weer", "kind": "het" }
+      ],
+      "line": "«\u2066lekker\u2069» یعنی «خوشایند و کیف‌دار»، نه فقط خوشمزه!",
+      "sub": "مثل \u2066Lekker weer!\u2069 (هوای عالی) و \u2066Ik voel me niet lekker\u2069 (حالم خوش نیست)."
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "Lekker", "word": "bezig!", "kind": "neutral" }
+      ],
+      "line": "این یکی یعنی چی: «\u2066Lekker bezig!\u2069»؟ حدست را بنویس! 👇",
+      "sub": "تمرین رایگان هلندیِ واقعی در «دور: زبان» · وب، اندروید، به‌زودی iOS"
+    }
+  ]
+}

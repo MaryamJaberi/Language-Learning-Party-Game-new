@@ -1,0 +1,82 @@
+{
+  "slug": "ep06-separable-opbellen",
+  "order": 6,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "training_wheels",
+  "cefr": "A1",
+  "style": "risograph-print",
+  "audio": "electric-piano",
+  "fontHeadline": "Lalezar",
+  "fontBody": "Vazirmatn",
+  "darkMode": false,
+  "palette": {
+    "bg": "#FDD4BD",
+    "primary": "#C93B5B",
+    "accent": "#AFD472",
+    "ink": "#111314",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "چرا توی هلندی «op» می‌پره آخر جمله؟ آزمون ۳ ثانیه‌ای افعال دوتکه #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · افعال دوتکه در هلندی",
+      "dutchBadges": [
+        { "article": "فعل دوتکه", "word": "opbellen", "kind": "verb" }
+      ],
+      "line": "توی هلندی «\u2066opbellen\u2069» (زنگ زدن) وسط جمله نصف می‌شه!",
+      "sub": "۳ ثانیه وقت داری جای درست «\u2066op\u2069» را حدس بزنی!"
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "B",
+        "options": [
+          { "key": "A", "text": "Ik opbel je morgen.", "dir": "ltr", "size": 29 },
+          { "key": "B", "text": "Ik bel je morgen op.", "dir": "ltr", "size": 29 }
+        ]
+      },
+      "line": "«فردا بهت زنگ می‌زنم» کدام جمله درست است؟",
+      "sub": "انتخابت را نگه دار؛ ساعت‌شنی در حال تمام شدن است!"
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب B و چرا؟",
+      "slots": [
+        { "caption": "۱ · فاعل", "word": "Ik", "kind": "neutral" },
+        { "caption": "۲ · فعل", "word": "bel", "kind": "verb" },
+        { "caption": "آخر · تکهٔ ۲", "word": "… op", "kind": "verb" }
+      ],
+      "line": "تنهٔ فعل (\u2066bel\u2069) جایگاه ۲ می‌ماند، پیشوند (\u2066op\u2069) می‌رود آخر!",
+      "sub": "در «دور: زبان» خط نقطه‌چین این دو تکه را به هم وصل می‌کند."
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "meegaan", "word": "همراه رفتن", "kind": "verb" }
+      ],
+      "line": "با «\u2066meegaan\u2069» بگو «با تو میام»:\n\u2066Ik ga met je ___.\u2069",
+      "sub": "کلمهٔ آخر را کامنت کن! 👇 تمرین رایگان در «دور: زبان»"
+    }
+  ]
+}
