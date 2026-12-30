@@ -54157,5 +54157,81 @@
    "yusuf",
    "rosa"
   ]
+ },
+ "c_if_it_werent_for_the_cost_id_go_for_it": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a young man would love to sign up for sailing lessons at the harbour, but his open wallet holds only a couple of coins",
+  "moment": "At a sunny Dutch harbour with small white sailing boats: Adam stands at the jetty gazing longingly at a sailing boat with its sail up, a bright orange life jacket held out to him by a smiling sailing instructor; in his other hand Adam holds his open wallet with just two small coins inside, and he looks from the boat to the wallet with a torn, wistful face; Nika stands beside him; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "Dutch harbour with small white sailing boats",
+   "sailing instructor holding out an orange life jacket",
+   "Adam gazing at the sailing boat",
+   "Adam's open wallet with only two small coins",
+   "Nika beside him"
+  ],
+  "hook": "the open wallet with two coins held next to the life jacket he wants to take",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Then start saving now!",
+  "reply_show": "Nika drops a coin into Adam's open wallet with a grin",
+  "reply_tr": {
+   "nl": "Begin dan nu met sparen!",
+   "de": "Dann fang jetzt an zu sparen!",
+   "fr": "Alors commence à économiser maintenant !",
+   "es": "¡Pues empieza a ahorrar ya!",
+   "it": "Allora comincia a risparmiare adesso!",
+   "pt": "Então começa já a poupar!",
+   "tr": "O zaman şimdiden biriktirmeye başla!",
+   "pl": "To zacznij oszczędzać już teraz!",
+   "uk": "Тоді починай відкладати вже зараз!",
+   "ar": "إذن ابدأ الادخار من الآن!",
+   "fa": "پس از همین الان پس‌انداز رو شروع کن!",
+   "hi": "तो अभी से बचत शुरू करो!",
+   "zh": "那就从现在开始存钱吧！",
+   "ja": "じゃあ今から貯金を始めなよ！",
+   "ko": "그럼 지금부터 돈 모으기 시작해!"
+  }
+ },
+ "c_were_being_priced_out_of_the_neighbourhood": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a couple carry moving boxes out of their old street while the houses around them have turned shiny and expensive",
+  "moment": "On a Dutch canal street: Sam, the adult father with glasses, and Leila carry cardboard moving boxes out of a small, plain old house towards a small rented van; on both sides the neighbouring houses have been renovated to look very shiny and fancy, with gold door handles, a sleek luxury car and a posh boutique window full of tiny expensive handbags; Leila looks back sadly at the street; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "Dutch canal street",
+   "small plain old house between shiny renovated fancy houses",
+   "Sam and Leila carrying moving boxes to a small van",
+   "luxury car and posh boutique next door",
+   "Leila looking back sadly"
+  ],
+  "hook": "the plain little house and the moving boxes squeezed between shiny luxury houses",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
