@@ -54643,5 +54643,82 @@
    "adam",
    "nika"
   ]
+ },
+ "c_in_other_words_you_want_me_to_wait": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a teenage boy reaches for an ice cream before dinner, and his mother points at the pot still cooking on the stove",
+  "moment": "In a home kitchen: Ryan, a 14-year-old boy, has the freezer door open and holds an ice cream cone halfway out; Zara, his mother, stands at the stove stirring a big steaming pot of stew and points her wooden spoon at the pot and then at the empty dinner table with plates set; Ryan slumps his shoulders with a sigh; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "home kitchen",
+   "Ryan at the open freezer holding an ice cream cone",
+   "Zara at the stove with a steaming pot, pointing her wooden spoon",
+   "dinner table set with empty plates",
+   "Ryan slumping with a sigh"
+  ],
+  "hook": "the ice cream in his hand while her spoon points at the steaming dinner pot",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "ryan",
+   "zara"
+  ],
+  "reply": "Exactly. Dinner first!",
+  "reply_show": "Zara holds out an empty plate to Ryan with a smile",
+  "reply_tr": {
+   "nl": "Precies. Eerst eten!",
+   "de": "Genau. Erst das Abendessen!",
+   "fr": "Exactement. D'abord le dîner !",
+   "es": "Exacto. ¡Primero la cena!",
+   "it": "Esatto. Prima la cena!",
+   "pt": "Exatamente. Primeiro o jantar!",
+   "tr": "Aynen. Önce akşam yemeği!",
+   "pl": "Właśnie. Najpierw obiad!",
+   "uk": "Саме так. Спочатку вечеря!",
+   "ar": "بالضبط. العشاء أولًا!",
+   "fa": "دقیقاً. اول شام!",
+   "hi": "बिल्कुल। पहले खाना!",
+   "zh": "没错。先吃晚饭！",
+   "ja": "その通り。まずは晩ごはん！",
+   "ko": "맞아. 저녁 먼저!"
+  }
+ },
+ "c_the_interest_on_that_overdraft_is_quietly_eating_us": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a couple at home notice that their savings are slowly shrinking because of debt, shown as a little mouse secretly nibbling the coins in their money jar",
+  "moment": "At a home kitchen table in the evening: a glass money jar stands between Sam, the adult father with glasses, and Leila; a small grey mouse sits on the rim of the jar quietly nibbling a coin, with half-eaten coins and coin crumbs around it; Sam points at the mouse with a worried face while Leila holds her head in her hands; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "home kitchen table in the evening",
+   "glass money jar between Sam and Leila",
+   "small grey mouse on the jar rim nibbling a coin",
+   "half-eaten coins and coin crumbs",
+   "Sam pointing, worried",
+   "Leila holding her head"
+  ],
+  "hook": "the little mouse quietly nibbling their coins",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
