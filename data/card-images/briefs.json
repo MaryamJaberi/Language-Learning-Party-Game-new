@@ -54233,5 +54233,99 @@
    "sam",
    "leila"
   ]
+ },
+ "c_ill_stand_with_the_bags_so_you_can_sit_with_her": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "at a busy waiting area there is just one free seat next to grandma, so the husband stays standing with all the bags and lets his wife sit beside her",
+  "moment": "In a busy Dutch train station waiting area, all benches full: Rosa, the grandmother, sits on a bench with the only empty seat right beside her and pats it; Sam, the adult father with glasses, stands holding two suitcases and a big shopping bag, nodding towards the empty seat; Leila, between them, is just sitting down next to Rosa; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "busy station waiting area with full benches",
+   "Rosa patting the one empty seat beside her",
+   "Sam standing holding two suitcases and a shopping bag",
+   "Leila sitting down next to Rosa"
+  ],
+  "hook": "Sam loaded with all the bags while the one free seat goes to Leila beside grandma",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "leila",
+   "rosa"
+  ],
+  "reply": "Thanks, love. I won't be long.",
+  "reply_show": "Leila squeezes Sam's arm as she sits down",
+  "reply_tr": {
+   "nl": "Bedankt, lieverd. Het duurt niet lang.",
+   "de": "Danke, Schatz. Es dauert nicht lange.",
+   "fr": "Merci, mon chéri. Je n'en ai pas pour longtemps.",
+   "es": "Gracias, cariño. No tardo.",
+   "it": "Grazie, amore. Non ci metto molto.",
+   "pt": "Obrigada, querido. Não demoro.",
+   "tr": "Sağ ol canım. Uzun sürmez.",
+   "pl": "Dzięki, kochanie. Nie zajmę długo.",
+   "uk": "Дякую, любий. Я недовго.",
+   "ar": "شكرًا يا حبيبي. لن أتأخر.",
+   "fa": "مرسی عزیزم. زیاد طول نمی‌کشه.",
+   "hi": "शुक्रिया, जान। ज़्यादा देर नहीं लगेगी।",
+   "zh": "谢谢你，亲爱的。我不会太久。",
+   "ja": "ありがとう、あなた。すぐ済むから。",
+   "ko": "고마워, 자기야. 오래 안 걸려."
+  }
+ },
+ "c_id_sooner_walk_than_sit_through_that_again": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "after being stuck for ages in a taxi in a huge traffic jam, a young man gets out and starts walking, preferring that to sitting in it again",
+  "moment": "On a Dutch city street completely blocked by a long traffic jam of cars and a bus that stretch far into the distance: Adam has just climbed out of a stuck taxi with his backpack on, already striding away along the pavement with a determined face; Nika leans out of the taxi's open back door, looking at the endless line of cars and then at him; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "long traffic jam of cars stretching far away",
+   "stuck taxi with its back door open",
+   "Adam with a backpack striding away on the pavement",
+   "Nika leaning out of the taxi door"
+  ],
+  "hook": "Adam walking freely on the pavement past the endless line of stuck cars",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Wait for me, I'm coming too!",
+  "reply_show": "Nika steps out of the taxi with her bag to follow him",
+  "reply_tr": {
+   "nl": "Wacht op me, ik kom ook!",
+   "de": "Warte auf mich, ich komme mit!",
+   "fr": "Attends-moi, je viens aussi !",
+   "es": "¡Espérame, que voy yo también!",
+   "it": "Aspettami, vengo anch'io!",
+   "pt": "Espera por mim, eu também vou!",
+   "tr": "Beni bekle, ben de geliyorum!",
+   "pl": "Poczekaj na mnie, idę też!",
+   "uk": "Зачекай мене, я теж іду!",
+   "ar": "انتظرني، أنا قادمة أيضًا!",
+   "fa": "صبر کن، منم میام!",
+   "hi": "रुको, मैं भी आ रही हूँ!",
+   "zh": "等等我，我也来！",
+   "ja": "待って、私も行く！",
+   "ko": "기다려, 나도 갈게!"
+  }
  }
 }
