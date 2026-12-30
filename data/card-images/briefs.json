@@ -54943,5 +54943,82 @@
    "ja": "いいよ。まずピクニック、気球はまた今度。",
    "ko": "좋아. 소풍 먼저, 열기구는 다음에."
   }
+ },
+ "c_ill_put_a_note_on_the_door": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "before going out, a woman tapes a paper note with a little drawing on the front door so the delivery person knows to leave the parcel with the neighbour",
+  "moment": "At the front door of a Dutch terraced house, Leila with her coat and handbag on is taping a sheet of paper to the outside of the door; the paper shows only a simple drawing of a parcel with an arrow pointing to the house next door; Sam, the adult father with glasses, holds the door open and hands her a roll of tape; next door a neighbour's door with a welcome mat; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "front door of a Dutch terraced house",
+   "Leila in coat taping a paper to the door",
+   "paper with only a parcel drawing and an arrow to the next house",
+   "Sam holding the door and handing her tape",
+   "neighbour's door next to it"
+  ],
+  "hook": "the paper on the door with a parcel and an arrow pointing next door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Good idea, then the parcel won't go back.",
+  "reply_show": "Sam gives a thumbs up and points at the neighbour's door",
+  "reply_tr": {
+   "nl": "Goed idee, dan gaat het pakketje niet terug.",
+   "de": "Gute Idee, dann geht das Paket nicht zurück.",
+   "fr": "Bonne idée, comme ça le colis ne repartira pas.",
+   "es": "Buena idea, así el paquete no se devuelve.",
+   "it": "Buona idea, così il pacco non torna indietro.",
+   "pt": "Boa ideia, assim a encomenda não volta para trás.",
+   "tr": "İyi fikir, böylece paket geri gitmez.",
+   "pl": "Dobry pomysł, wtedy paczka nie wróci.",
+   "uk": "Гарна ідея, тоді посилку не повернуть.",
+   "ar": "فكرة جيدة، هكذا لن يُعاد الطرد.",
+   "fa": "فکر خوبیه، این‌طوری بسته برنمی‌گرده.",
+   "hi": "अच्छा विचार है, फिर पार्सल वापस नहीं जाएगा।",
+   "zh": "好主意，这样包裹就不会被退回了。",
+   "ja": "いい考え、これで荷物が戻されないね。",
+   "ko": "좋은 생각이야, 그럼 택배가 반송 안 되겠다."
+  }
+ },
+ "c_ill_put_the_food_waste_out_only_if_collection_is_tomorrow": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the evening a man holding a full green food-waste bin peeks out of the door to check whether the neighbours have put their green bins on the street",
+  "moment": "At the open front door of a home in the evening: Sam, the adult father with glasses, holds the handle of a small green food-waste bin with a banana peel and apple core sticking out; he leans out of the doorway and peers down the street, where only one neighbour has put a green bin out on the pavement; Leila stands behind him in the hall holding her nose with a smile; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "open front door of a home in the evening",
+   "Sam holding a small green food-waste bin with peels sticking out",
+   "Sam leaning out, peering down the street",
+   "one neighbour's green bin on the pavement",
+   "Leila in the hall holding her nose"
+  ],
+  "hook": "Sam peering out at the neighbour's green bin before putting his own out",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }

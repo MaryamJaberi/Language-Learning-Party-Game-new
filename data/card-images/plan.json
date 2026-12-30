@@ -59516,6 +59516,10 @@
    "total": 10,
    "note": "counters with baby car passport house icons, Adam with box and key, Zara points to house counter"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Luca looks thoughtful and unsure and is with a hand on the chin. Zara is smiling and is pointing. Luca is the one saying \"Where do I register my address?\" to Zara.",
   "cast": [
    "adam",
@@ -59523,11 +59527,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2318,
@@ -60873,6 +60873,10 @@
    "total": 9,
    "note": "Ryan with ice cream at open fridge, Zara holds out plate, pot on stove, table set; small sigh puff"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Sofia is listening. Zara is the one saying \"In other words, you want me to wait\" to Sofia.",
   "cast": [
    "ryan",
@@ -60880,11 +60884,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2371,
@@ -62952,15 +62952,17 @@
   "en": "I'll put a note on the door",
   "character": "leila",
   "file": "c_ill_put_a_note_on_the_door.webp",
-  "prompt": "Card illustration for the phrase \"I'll put a note on the door\": a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll put a note on the door\". What a learner must understand from the picture alone: before going out, a woman tapes a paper note with a little drawing on the front door so the delivery person knows to leave the parcel with the neighbour. The moment: At the front door of a Dutch terraced house, Leila with her coat and handbag on is taping a sheet of paper to the outside of the door; the paper shows only a simple drawing of a parcel with an arrow pointing to the house next door; Sam, the adult father with glasses, holds the door open and hands her a roll of tape; next door a neighbour's door with a welcome mat; each person drawn only once; one single scene, not two panels; no children in the picture. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: front door of a Dutch terraced house, Leila in coat taping a paper to the door, paper with only a parcel drawing and an arrow to the next house, Sam holding the door and handing her tape, neighbour's door next to it. The detail that makes it stick: the paper on the door with a parcel and an arrow pointing next door. Two people talk: the first person says \"I'll put a note on the door\" and the second person answers \"Good idea, then the parcel won't go back.\". Show the answer through action and objects, never as words: Sam gives a thumbs up and points at the neighbour's door. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, children. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Rosa is talking. Adam is listening. Rosa is the one saying \"I'll put a note on the door\" to Adam.",
   "cast": [
-   "rosa",
-   "adam"
+   "leila",
+   "sam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2446,
@@ -65857,6 +65859,10 @@
    "total": 9,
    "note": "barrier with coin box, frowning Sam in car, Leila cycles past freely by canal houses"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Marta is talking. Rona is listening. Marta is the one saying \"The city has introduced a congestion charge\" to Rona.",
   "cast": [
    "sam",
@@ -65864,11 +65870,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2547,
@@ -71709,6 +71711,10 @@
    "total": 9,
    "note": "half sun half grey cloud in window, packed picnic basket by door, unsure Leila with umbrella, Sam gestures calmly"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling. Leila is listening. Sam is the one saying \"Let's wait and see how it develops\" to Leila.",
   "cast": [
    "sam",
@@ -71716,11 +71722,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2752,
@@ -76890,17 +76892,17 @@
    "total": 9,
    "note": "yellow armchair, wallet to chest, thought cloud asleep with chair under moon; assistant resembles Sam"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a bedroom, at night. Ryan is talking. Timo is listening. Ryan is the one saying \"I'll sleep on the purchase\" to Timo.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2945,
@@ -83437,6 +83439,10 @@
    "total": 9,
    "note": "desk box with plant and photo beside relaxed Nika, Adam raises cup; box a bit small"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Zara is talking. Sam is listening. Zara is the one saying \"I handed in my notice yesterday\" to Sam.",
   "cast": [
    "nika",
@@ -83444,11 +83450,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3178,
@@ -84241,6 +84243,10 @@
    "total": 8,
    "note": "picture sticky notes, balloon note set apart beside toy car; Omid drawn with glasses"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Sara is smiling. Eva is listening. Sara is the one saying \"Let's park that idea for now\" to Eva.",
   "cast": [
    "omid",
@@ -84248,11 +84254,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3212,
@@ -93105,15 +93107,17 @@
   "en": "I'll put the food waste out only if collection is tomorrow",
   "character": "biscuit",
   "file": "c_ill_put_the_food_waste_out_only_if_collection_is_tomorrow.webp",
-  "prompt": "Card illustration for the phrase \"I'll put the food waste out only if collection is tomorrow\". Setting: in a green park. Marta is talking. Omid is listening. Marta is the one saying \"I'll put the food waste out only if collection is tomorrow\" to Omid. Marta is a 68-year-old adventurous Brazilian woman with a short grey bob, sun hat and colorful long scarf. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll put the food waste out only if collection is tomorrow\". What a learner must understand from the picture alone: in the evening a man holding a full green food-waste bin peeks out of the door to check whether the neighbours have put their green bins on the street. The moment: At the open front door of a home in the evening: Sam, the adult father with glasses, holds the handle of a small green food-waste bin with a banana peel and apple core sticking out; he leans out of the doorway and peers down the street, where only one neighbour has put a green bin out on the pavement; Leila stands behind him in the hall holding her nose with a smile; each person drawn only once; one single scene, not two panels; no children in the picture. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: open front door of a home in the evening, Sam holding a small green food-waste bin with peels sticking out, Sam leaning out, peering down the street, one neighbour's green bin on the pavement, Leila in the hall holding her nose. The detail that makes it stick: Sam peering out at the neighbour's green bin before putting his own out. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, children. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a green park. Marta is talking. Omid is listening. Marta is the one saying \"I'll put the food waste out only if collection is tomorrow\" to Omid.",
   "cast": [
-   "marta",
-   "omid"
+   "sam",
+   "leila"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3571,
@@ -106243,6 +106247,10 @@
    "total": 9,
    "note": "mouse nibbling coin on jar rim, worried Sam pointing, Leila head in hands"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Luca is eating. Kim is listening. Luca is the one saying \"The interest on that overdraft is quietly eating us\" to Kim.",
   "cast": [
    "sam",
@@ -106250,11 +106258,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4077,
