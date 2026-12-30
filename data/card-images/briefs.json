@@ -53987,5 +53987,101 @@
    "ja": "あ、もちろんです。少々お待ちください。",
    "ko": "아, 물론이죠. 잠시만요."
   }
+ },
+ "c_ill_set_a_budget_alert_so_we_dont_overspend_midmonth": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "at the kitchen table a couple look at a nearly empty jar of coins, and he sets up a little bell alarm on his phone that rings when the money gets low",
+  "moment": "At a home kitchen table in the evening, with a pile of shopping bags and a pizza box on the counter: a glass jar labelled with only a coin picture is almost empty, just two coins at the bottom; Sam, the adult father with glasses, holds up his phone towards Leila, the screen showing a big bell icon next to a small coin, no writing; Leila looks at the nearly empty jar and nods with relief; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "home kitchen table",
+   "shopping bags and a pizza box on the counter",
+   "glass jar with only two coins at the bottom",
+   "Sam holding up his phone with a bell icon and a coin",
+   "Leila nodding at the jar"
+  ],
+  "hook": "the bell on the phone next to the almost empty coin jar",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Good idea. Fewer pizza nights!",
+  "reply_show": "Leila pushes the pizza box away with a smile",
+  "reply_tr": {
+   "nl": "Goed idee. Minder pizza-avonden!",
+   "de": "Gute Idee. Weniger Pizzaabende!",
+   "fr": "Bonne idée. Moins de soirées pizza !",
+   "es": "Buena idea. ¡Menos noches de pizza!",
+   "it": "Buona idea. Meno serate pizza!",
+   "pt": "Boa ideia. Menos noites de pizza!",
+   "tr": "İyi fikir. Daha az pizza gecesi!",
+   "pl": "Dobry pomysł. Mniej wieczorów z pizzą!",
+   "uk": "Гарна ідея. Менше вечорів з піцою!",
+   "ar": "فكرة جيدة. ليالي بيتزا أقل!",
+   "fa": "فکر خوبیه. شب‌های پیتزا کمتر!",
+   "hi": "अच्छा विचार है। पिज़्ज़ा वाली रातें कम!",
+   "zh": "好主意。少吃几次披萨！",
+   "ja": "いい考えね。ピザの夜は減らそう！",
+   "ko": "좋은 생각이야. 피자 먹는 밤은 줄이자!"
+  }
+ },
+ "c_ill_pick_the_prescription_up_on_the_way_back_from_work": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in the morning at the front door a man leaving for work takes an empty pill box from his wife and puts it in his coat pocket, with the green pharmacy cross shown in a thought cloud on his way home",
+  "moment": "At the front door of a home in the morning: Sam, the adult father with glasses, in a coat with a work bag on his shoulder, has one hand on the door handle; Leila, in a cosy cardigan with a cup of tea, hands him an empty white pill box; Sam slides it into his coat pocket; above his head a small thought cloud shows a green pharmacy cross shop on a street at sunset; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "home front door in the morning",
+   "Sam in a coat with a work bag",
+   "Leila handing over an empty white pill box",
+   "Sam sliding the box into his coat pocket",
+   "thought cloud with a green pharmacy cross shop at sunset"
+  ],
+  "hook": "the empty pill box going into his work coat pocket, with the pharmacy in his thought cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Thank you! Don't forget.",
+  "reply_show": "Leila taps his coat pocket with a smile",
+  "reply_tr": {
+   "nl": "Dankjewel! Niet vergeten.",
+   "de": "Danke! Nicht vergessen.",
+   "fr": "Merci ! N'oublie pas.",
+   "es": "¡Gracias! No te olvides.",
+   "it": "Grazie! Non dimenticare.",
+   "pt": "Obrigada! Não te esqueças.",
+   "tr": "Teşekkürler! Unutma.",
+   "pl": "Dzięki! Nie zapomnij.",
+   "uk": "Дякую! Не забудь.",
+   "ar": "شكرًا! لا تنسَ.",
+   "fa": "مرسی! یادت نره.",
+   "hi": "शुक्रिया! भूलना मत।",
+   "zh": "谢谢！别忘了。",
+   "ja": "ありがとう！忘れないでね。",
+   "ko": "고마워! 잊지 마."
+  }
  }
 }
