@@ -1,5 +1,6 @@
-// Render @dour_nl Dutch learning Shorts to 720x1280 H.264/AAC MP4 + poster JPG
-// Usage: node youtube/render_short.mjs ep01-de-het-shortcut
+// Render @dour_nl Dutch learning Shorts to 720x1280 H.264/AAC MP4
+// Obeys shared video-standards/STANDARDS.fa.md: V20 safe zone (player.html), V34 calm mood, V35 unique music per episode.
+// Usage: node youtube/render_short.mjs <slug1> [slug2 ...]
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
@@ -12,11 +13,11 @@ const ROOT = __dirname;
 const FILM_DIR = path.join(ROOT, "film");
 
 const FFMPEG = [
+  process.env.FFMPEG_PATH,
   "C:\\Program Files\\BlueStacks_nxt\\ffmpeg.exe",
   "ffmpeg",
-].find(p => p === "ffmpeg" || fs.existsSync(p));
+].find(p => p && (p === "ffmpeg" || fs.existsSync(p)));
 
-/* libx264 where this ffmpeg has it, otherwise the libopenh264 build on Maryam's computer */
 const VCODEC = /libx264\b/.test(String(spawnSync(FFMPEG, ["-v", "error", "-encoders"]).stdout))
   ? ["-c:v", "libx264", "-preset", "medium", "-crf", "19"]
   : ["-c:v", "libopenh264", "-b:v", "2500k"];
@@ -27,29 +28,83 @@ const CHROME = [
   "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
 ].find(p => p && fs.existsSync(p));
 
+function addTone(L, R, SR, t0, freq, dur, amp, pan = 0, harmonic = 0.2) {
+  const N = L.length;
+  const gL = Math.cos(((pan + 1) * Math.PI) / 4) * amp;
+  const gR = Math.sin(((pan + 1) * Math.PI) / 4) * amp;
+  const start = Math.floor(t0 * SR);
+  const len = Math.min(N - start, Math.floor(dur * SR));
+  if (start < 0 || start >= N) return;
+  for (let k = 0; k < len; k++) {
+    const dt = k / SR;
+    const env = (dt < 0.015 ? dt / 0.015 : 1) * Math.exp(-dt * (3.2 / dur));
+    const v =
+      Math.sin(2 * Math.PI * freq * dt) * 0.72 +
+      Math.sin(2 * Math.PI * freq * 2 * dt) * harmonic * Math.exp(-dt * 4);
+    L[start + k] += v * env * gL;
+    R[start + k] += v * env * gR;
+  }
+}
+
+function addNoiseBurst(L, R, SR, t0, dur, amp, lpMix, seedObj) {
+  const N = L.length;
+  const start = Math.floor(t0 * SR);
+  const len = Math.min(N - start, Math.floor(dur * SR));
+  if (start < 0 || start >= N) return;
+  let lp = 0;
+  for (let k = 0; k < len; k++) {
+    seedObj.v = (seedObj.v * 1664525 + 1013904223) >>> 0;
+    const w = (seedObj.v / 0xffffffff) * 2 - 1;
+    lp = lp * lpMix + w * (1 - lpMix);
+    const env = Math.sin((k / len) * Math.PI) * amp;
+    L[start + k] += lp * env;
+    R[start + k] += lp * env;
+  }
+}
+
 function buildSynestheticWav(ep, durSec, outPath) {
   const SR = 44100;
   const N = Math.ceil(durSec * SR);
   const L = new Float32Array(N);
   const R = new Float32Array(N);
 
-  // 1. Calm musical bed, composed from the slug: every episode gets its own tune (shared rule V35)
+  // 1. Calm musical bed, uniquely composed from the slug so EVERY episode gets its own distinct tune (V34 & V35)
   let rs = 2166136261;
-  for (const c of ep.slug) rs = Math.imul(rs ^ c.charCodeAt(0), 16777619) >>> 0;
+  for (const c of String(ep.slug || "ep")) rs = Math.imul(rs ^ c.charCodeAt(0), 16777619) >>> 0;
   const rnd = () => {
     rs = (rs + 0x6d2b79f5) >>> 0;
     let z = Math.imul(rs ^ (rs >>> 15), 1 | rs);
     z = (z + Math.imul(z ^ (z >>> 7), 61 | z)) ^ z;
     return ((z ^ (z >>> 14)) >>> 0) / 4294967296;
   };
-  // [2nd harmonic, how fast it fades, octave below]: soft instruments only
-  const TIMBRES = { "felt-piano": [0.18, 2.2, 0.22], "kalimba-warm": [0.10, 6, 0.10], "music-box": [0.26, 3.5, 0], "soft-rhodes": [0.14, 1.2, 0.16] };
+  const TIMBRES = {
+    "felt-piano": [0.18, 2.2, 0.22],
+    "kalimba-warm": [0.10, 6.0, 0.10],
+    "musicbox-rain": [0.26, 3.5, 0.04],
+    "music-box": [0.26, 3.5, 0.0],
+    "soft-rhodes": [0.14, 1.2, 0.16],
+    "electric-piano": [0.15, 1.5, 0.18],
+    "marimba-warm": [0.08, 7.5, 0.12],
+    "glass-blueprint": [0.24, 2.8, 0.08],
+    "santur-night": [0.28, 3.2, 0.06],
+    "dramatic-pulse": [0.16, 2.6, 0.24],
+    "bauhaus-percussion": [0.12, 4.5, 0.16],
+    "tick-focus": [0.14, 2.0, 0.14],
+  };
   const [h2, h2Fade, sub] = TIMBRES[ep.audio] || TIMBRES["felt-piano"];
-  const SCALES = [[0, 2, 4, 7, 9], [0, 3, 5, 7, 10], [0, 2, 5, 7, 9], [0, 2, 4, 7, 11]];
+  const SCALES = [
+    [0, 2, 4, 7, 9],
+    [0, 3, 5, 7, 10],
+    [0, 2, 5, 7, 9],
+    [0, 2, 4, 7, 11],
+    [0, 2, 3, 7, 8],
+    [0, 4, 5, 7, 11],
+  ];
   const scale = SCALES[Math.floor(rnd() * SCALES.length)];
-  const root = 196 * 2 ** (Math.floor(rnd() * 8) / 12);
-  const beat = 0.8 + rnd() * 0.25;
-  const decay = 2.4, gain = 0.14;
+  const root = 174.61 * 2 ** (Math.floor(rnd() * 12) / 12);
+  const beat = 0.72 + rnd() * 0.34;
+  const decay = 2.1 + rnd() * 0.7;
+  const gain = 0.14;
   let deg = Math.floor(rnd() * 5), idx = 0;
   for (let t0 = 0; t0 < durSec; ) {
     const freq = root * 2 ** ((scale[deg % 5] + 12 * Math.floor(deg / 5)) / 12);
@@ -60,7 +115,7 @@ function buildSynestheticWav(ep, durSec, outPath) {
     const len = Math.min(N - start, Math.floor((decay + 0.2) * SR));
     for (let k = 0; k < len; k++) {
       const dt = k / SR;
-      const env = (dt < 0.05 ? dt / 0.05 : 1) * Math.exp(-dt * (2.6 / decay));
+      const env = (dt < 0.045 ? dt / 0.045 : 1) * Math.exp(-dt * (2.6 / decay));
       const v =
         Math.sin(2 * Math.PI * freq * dt) * 0.72 +
         Math.sin(2 * Math.PI * freq * 2 * dt) * h2 * Math.exp(-dt * h2Fade) +
@@ -71,41 +126,40 @@ function buildSynestheticWav(ep, durSec, outPath) {
     idx++;
     const move = Math.floor(rnd() * 5) - 2;
     deg = Math.max(0, Math.min(7, deg + (move || 1)));
-    t0 += beat * (rnd() < 0.3 ? 1 : 2);
+    t0 += beat * (rnd() < 0.35 ? 1 : 2);
   }
 
-  // 2. Subtle paper-collage Foley burst + synesthetic de/het chimes on scene transitions
+  // 2. Gentle scene transitions + Format B hourglass ticks + synesthetic de/het/verb cues
+  const seedObj = { v: (rs ^ 0x9e3779b9) >>> 0 };
   let acc = 0;
-  let seed = 4242;
   for (const sc of ep.scenes || []) {
-    // Tactile paper rustle at scene start
-    const pStart = Math.floor(acc * SR);
-    const pLen = Math.min(N - pStart, Math.floor(0.18 * SR));
-    let lp = 0;
-    for (let k = 0; k < pLen; k++) {
-      seed = (seed * 1664525 + 1013904223) >>> 0;
-      const w = (seed / 0xffffffff) * 2 - 1;
-      lp = lp * 0.82 + w * 0.18;
-      const env = Math.sin((k / pLen) * Math.PI) * 0.09;
-      L[pStart + k] += lp * env;
-      R[pStart + k] += lp * env;
+    addNoiseBurst(L, R, SR, acc, 0.16, 0.075, 0.80, seedObj);
+
+    if (sc.quiz) {
+      const startAt = sc.quiz.startAt ?? 1.4;
+      const cdDur = sc.quiz.duration ?? 3.0;
+      const revealAt = sc.quiz.revealAt ?? (startAt + cdDur + 0.15);
+      for (let sec = 0; sec < 3; sec++) {
+        const tickT = acc + startAt + sec * (cdDur / 3);
+        addTone(L, R, SR, tickT, 780 + sec * 95, 0.11, 0.09, 0, 0.25);
+      }
+      addTone(L, R, SR, acc + revealAt, 523.25, 0.60, 0.09, -0.2, 0.2);
+      addTone(L, R, SR, acc + revealAt + 0.07, 659.25, 0.60, 0.09, 0.0, 0.2);
+      addTone(L, R, SR, acc + revealAt + 0.14, 783.99, 0.70, 0.09, 0.2, 0.2);
     }
 
-    // Synesthetic badge cues: ◆ de = bright high bell (659.25 Hz), ■ het = warm lower bell (261.63 Hz)
-    const badges = sc.dutchBadges || [];
-    badges.forEach((b, bi) => {
-      const cueT = acc + 0.35 + bi * 0.45;
-      const cStart = Math.floor(cueT * SR);
-      const cLen = Math.min(N - cStart, Math.floor(0.75 * SR));
-      const f0 = b.kind === "het" ? 261.63 : 587.33;
-      const f1 = b.kind === "het" ? 392.0 : 880.0;
-      for (let k = 0; k < cLen; k++) {
-        const dt = k / SR;
-        const env = (dt < 0.015 ? dt / 0.015 : 1) * Math.exp(-dt * 4.5) * 0.12;
-        const v = Math.sin(2 * Math.PI * f0 * dt) * 0.7 + Math.sin(2 * Math.PI * f1 * dt) * 0.3;
-        L[cStart + k] += v * env * (bi === 0 ? 1.0 : 0.7);
-        R[cStart + k] += v * env * (bi === 0 ? 0.7 : 1.0);
-      }
+    if (sc.slots && sc.slots.length > 0) {
+      sc.slots.forEach((sl, bi) => {
+        const f = sl.kind === "verb" ? 440.0 : sl.kind === "time" ? 587.33 : 329.63;
+        addTone(L, R, SR, acc + 0.32 + bi * 0.28, f, 0.50, sl.kind === "verb" ? 0.09 : 0.06, (bi - 1) * 0.28, 0.2);
+      });
+    }
+
+    (sc.dutchBadges || []).forEach((b, bi) => {
+      const cueT = acc + 0.35 + bi * 0.42;
+      const pan = bi === 0 ? -0.22 : 0.22;
+      const f0 = b.kind === "het" ? 261.63 : b.kind === "verb" ? 440.0 : 587.33;
+      addTone(L, R, SR, cueT, f0, 0.65, 0.085, pan, 0.22);
     });
 
     acc += sc.dur || 9;
@@ -211,7 +265,7 @@ async function renderSlug(slug, fps = 24) {
 
   await Promise.race([
     donePromise,
-    new Promise((_, rej) => setTimeout(() => rej(new Error(`Timeout rendering ${slug} after ${frameCount} frames`)), 180000)),
+    new Promise((_, rej) => setTimeout(() => rej(new Error(`Timeout rendering ${slug} after ${frameCount} frames`)), 240000)),
   ]);
 
   ff.stdin.end();
@@ -226,6 +280,12 @@ async function renderSlug(slug, fps = 24) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const slug = process.argv[2] || "ep01-de-het-shortcut";
-  renderSlug(slug, 24).then(() => process.exit(0)).catch(err => { console.error(err); process.exit(1); });
+  const slugs = process.argv.slice(2);
+  const targets = slugs.length ? slugs : ["ep01-de-het-shortcut"];
+  (async () => {
+    for (const slug of targets) {
+      await renderSlug(slug, 24);
+    }
+    process.exit(0);
+  })().catch(err => { console.error(err); process.exit(1); });
 }

@@ -1,0 +1,82 @@
+{
+  "slug": "ep12-doctor-huisarts",
+  "order": 12,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "survival",
+  "cefr": "A1",
+  "style": "notebook-doodle",
+  "audio": "tick-focus",
+  "fontHeadline": "Baloo Bhaijaan 2",
+  "fontBody": "Estedad",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F7FAF8",
+    "primary": "#0F766E",
+    "accent": "#F59E0B",
+    "ink": "#162624",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "چطور به دکترِ خانواده (huisarts) در هلند زنگ بزنیم؟ آزمون ۳ ثانیه‌ای #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · زنگ به مطب در هلند",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "huisarts", "kind": "de" },
+        { "article": "◆ de", "word": "afspraak", "kind": "de" }
+      ],
+      "line": "می‌خواهی از «\u2066de huisarts\u2069» (پزشک خانواده) وقت بگیری!",
+      "sub": "۳ ثانیه وقت داری جملهٔ درستِ گرفتنِ وقت را انتخاب کنی!"
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "A",
+        "options": [
+          { "key": "A", "text": "Ik wil graag een afspraak maken.", "dir": "ltr", "size": 25 },
+          { "key": "B", "text": "Ik wil een afspraak nemen.", "dir": "ltr", "size": 26 }
+        ]
+      },
+      "line": "«می‌خواهم وقت ویزیت بگیرم» کدام فعل درست است؟",
+      "sub": "در هلندی وقت را «می‌سازیم» (\u2066maken\u2069) یا «می‌گیریم»؟"
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب A و کلمهٔ کلیدی",
+      "dutchBadges": [
+        { "article": "فعل", "word": "een afspraak maken", "kind": "verb" },
+        { "article": "◆ de", "word": "dokter", "kind": "de" }
+      ],
+      "line": "همیشه می‌گیم «\u2066een afspraak maken\u2069» و با \u2066graag\u2069 مؤدب می‌شه!",
+      "sub": "برای بیان درد هم راحت بگو: «\u2066Ik heb hoofdpijn.\u2069» (سردرد دارم)."
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "huisarts", "kind": "de" }
+      ],
+      "line": "«وقت گرفتن» در هلندی با چه فعلی میاد؟\n\u2066een afspraak ___\u2069",
+      "sub": "فعلش را کامنت کن! 👇 تمرین رایگان جملات مطب در «دور: زبان»"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "ep16-koffie-verkeerd-trap",
+  "order": 16,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "persian_traps",
+  "cefr": "A1",
+  "style": "risograph-print",
+  "audio": "electric-piano",
+  "fontHeadline": "Baloo Bhaijaan 2",
+  "fontBody": "Readex Pro",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F9E6D2",
+    "primary": "#1F6F54",
+    "accent": "#C94A3B",
+    "ink": "#1A1C19",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "subColor": "#2E2A26",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "قهوهٔ «اشتباهی» در کافه‌های هلند! رازِ koffie verkeerd #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · منوی عجیب کافه در هلند",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "koffie verkeerd", "kind": "de" }
+      ],
+      "line": "روی منوی کافه در هلند:\n«\u2066koffie verkeerd\u2069» یعنی چی؟",
+      "sub": "۳ ثانیه حدس بزن دقیقاً چه قهوه‌ای می‌آرن سر میزت!"
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "B",
+        "options": [
+          { "key": "A", "text": "قهوه‌ای که اشتباهی سفارش دادند!", "dir": "rtl", "size": 27 },
+          { "key": "B", "text": "قهوه با شیرِ گرمِ فراوان!", "dir": "rtl", "size": 28 }
+        ]
+      },
+      "line": "«\u2066koffie verkeerd\u2069» یعنی چی؟",
+      "sub": "معنای لغویِ \u2066verkeerd\u2069 یعنی «برعکس»؛ ولی در کافه..."
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب B و چرا برعکس؟",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "koffie", "kind": "de" },
+        { "article": "◆ de", "word": "melk", "kind": "de" }
+      ],
+      "line": "در هلند قهوه با یک قطره شیر مرسومه؛ پس شیرِ زیاد می‌شه «برعکس»!",
+      "sub": "هر دو با \u2066◆ de\u2069 میان: \u2066de koffie\u2069 و \u2066de melk\u2069."
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "koffie verkeerd", "kind": "de" }
+      ],
+      "line": "انتخاب تو در کافه کدومه؟\n\u2066zwarte koffie\u2069 یا \u2066koffie verkeerd\u2069",
+      "sub": "کامنت کن! 👇 تمرین رایگان در «دور: زبان»\nوب · اندروید · به‌زودی iOS"
+    }
+  ]
+}

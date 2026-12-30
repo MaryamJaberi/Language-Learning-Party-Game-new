@@ -1,0 +1,75 @@
+{
+  "slug": "ep13-doe-maar-normaal",
+  "order": 13,
+  "format": "A-story-training-wheels",
+  "playlistKey": "real_dutch",
+  "cefr": "B1",
+  "style": "clay-stopmotion",
+  "audio": "marimba-warm",
+  "fontHeadline": "Marhey",
+  "fontBody": "Readex Pro",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F9EBD9",
+    "primary": "#C2512D",
+    "accent": "#3E7B88",
+    "ink": "#26231F",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "جملهٔ طلاییِ فرهنگ هلند: «Doe maar normaal» یعنی چی و کِی کاربرد داره؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · معروف‌ترین ضرب‌المثل هلند",
+      "dutchBadges": [
+        { "article": "اصطلاح", "word": "Doe maar normaal", "kind": "neutral" }
+      ],
+      "line": "هلندی‌ها یک شعار ملی دارند: «\u2066Doe maar normaal!\u2069»",
+      "sub": "ادامه‌اش چیه؟ «\u2066dan doe je al gek genoeg\u2069» — عادی باش، همینش کافیه!"
+    },
+    {
+      "dur": 10,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · چرا در هلند مهم است؟",
+      "dutchBadges": [
+        { "article": "فعل", "word": "Doe maar", "kind": "verb" },
+        { "article": "صفت", "word": "normaal", "kind": "neutral" }
+      ],
+      "line": "در فرهنگ هلند، سادگی و بی‌تکلفی از فخر فروختن باارزش‌تر است!",
+      "sub": "حتی مدیرِ شرکت هم با دوچرخه می‌آید و ساندویچِ پنیرش را کنار همه می‌خورد."
+    },
+    {
+      "dur": 10,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · کاربرد روزمرهٔ «Doe maar»",
+      "dutchBadges": [
+        { "article": "کافه", "word": "Doe maar een thee", "kind": "de" },
+        { "article": "راحتی", "word": "Doe maar rustig", "kind": "verb" }
+      ],
+      "line": "توی کافه هم می‌گن «\u2066Doe maar een thee\u2069» (یه چای بده بی‌زحمت)!",
+      "sub": "کلمهٔ «\u2066maar\u2069» اینجا لحن را خودمانی، نرم و بی‌تعارف می‌کند."
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "فعل", "word": "Doe maar rustig!", "kind": "verb" }
+      ],
+      "line": "حدس می‌زنی «\u2066Doe maar rustig!\u2069» یعنی چی؟",
+      "sub": "حدست را کامنت کن! 👇 تمرین رایگان هلندی واقعی در «دور: زبان»"
+    }
+  ]
+}

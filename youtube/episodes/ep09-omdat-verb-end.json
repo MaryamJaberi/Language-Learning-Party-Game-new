@@ -1,0 +1,77 @@
+{
+  "slug": "ep09-omdat-verb-end",
+  "order": 9,
+  "format": "A-story-training-wheels",
+  "playlistKey": "training_wheels",
+  "cefr": "A2",
+  "style": "linocut-woodblock",
+  "audio": "dramatic-pulse",
+  "fontHeadline": "Lalezar",
+  "fontBody": "Readex Pro",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F6F1E3",
+    "primary": "#B84A39",
+    "accent": "#1B4965",
+    "ink": "#151515",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "رازِ omdat در هلندی: چرا بعد از «چون» فعل می‌ره آخرِ جمله؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · دامِ معروفِ A2",
+      "dutchBadges": [
+        { "article": "↳", "word": "omdat", "kind": "neutral" },
+        { "article": "فعل آخر", "word": "… ben", "kind": "verb" }
+      ],
+      "line": "چرا بعد از «\u2066omdat\u2069» (چون) فعل پرت می‌شه آخر جمله؟",
+      "sub": "یک نشانهٔ ساده (↳) که این اشتباه را برای همیشه حل می‌کنه!"
+    },
+    {
+      "dur": 10,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · قبل و بعد از omdat",
+      "slots": [
+        { "caption": "↳ ربط", "word": "omdat", "kind": "neutral" },
+        { "caption": "فاعل + صفت", "word": "ik moe", "kind": "time" },
+        { "caption": "آخر · فعل", "word": "ben", "kind": "verb" }
+      ],
+      "line": "نمی‌گیم «\u2066omdat ik ben moe\u2069»!\nمی‌گیم: «\u2066omdat ik moe ben\u2069»",
+      "sub": "هر وقت \u2066omdat\u2069 اومد، فعلش مثل آهن‌ربا می‌ره تهِ جمله."
+    },
+    {
+      "dur": 10,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · مثالِ واقعی از هلند",
+      "dutchBadges": [
+        { "article": "↳", "word": "omdat", "kind": "neutral" },
+        { "article": "فعل آخر", "word": "regent", "kind": "verb" }
+      ],
+      "line": "توی خونه می‌مونم چون بارون میاد:\n\u2066Ik blijf thuis, omdat het regent.\u2069",
+      "sub": "توی «دور: زبان» چرخ کمکی با علامت ↳ و قرص نیلی این الگو را نشان می‌دهد."
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "↳ omdat", "word": "ik …", "kind": "verb" }
+      ],
+      "line": "کدام درست است: «\u2066omdat ik tijd heb\u2069» یا «\u2066omdat ik heb tijd\u2069»؟",
+      "sub": "درستش را کامنت کن! 👇 تمرین رایگان در «دور: زبان» (وب، اندروید، به‌زودی iOS)"
+    }
+  ]
+}

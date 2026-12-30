@@ -1,0 +1,83 @@
+{
+  "slug": "ep08-supermarket-pin",
+  "order": 8,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "survival",
+  "cefr": "A1",
+  "style": "felt-embroidery",
+  "audio": "musicbox-rain",
+  "fontHeadline": "Marhey",
+  "fontBody": "Estedad",
+  "darkMode": true,
+  "scrimColor": "#0D2421",
+  "palette": {
+    "bg": "#112F2C",
+    "primary": "#E2B540",
+    "accent": "#DA525D",
+    "ink": "#FBE6A0",
+    "de": "#38BDF8",
+    "het": "#F87171",
+    "verb": "#818CF8"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "پای صندوقِ سوپرمارکت هلند چی جواب بدی؟ آزمون ۳ ثانیه‌ای Pinnen و Bonnetje #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · پای صندوقِ سوپرمارکت",
+      "dutchBadges": [
+        { "article": "فعل", "word": "pinnen", "kind": "verb" },
+        { "article": "■ het", "word": "bonnetje", "kind": "het" }
+      ],
+      "line": "صندوقدارِ هلندی تند می‌پرسه:\n«\u2066Bonnetje mee?\u2069»",
+      "sub": "۳ ثانیه وقت داری بفهمی منظورش چیه!"
+    },
+    {
+      "dur": 8,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · آزمون ۳ ثانیه‌ای",
+      "quiz": {
+        "startAt": 1.3,
+        "duration": 3.0,
+        "revealAt": 4.8,
+        "answer": "A",
+        "options": [
+          { "key": "A", "text": "رسید خرید را می‌برید؟", "dir": "rtl", "size": 28 },
+          { "key": "B", "text": "کیسهٔ پلاستیکی می‌خواهید؟", "dir": "rtl", "size": 28 }
+        ]
+      },
+      "line": "منظور از «\u2066Bonnetje mee?\u2069» دقیقاً چیست؟",
+      "sub": "حواست به پسوند «\u2066-je\u2069» در \u2066het bonnetje\u2069 باشد!"
+    },
+    {
+      "dur": 9,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · جواب A و ۲ جملهٔ بقا",
+      "dutchBadges": [
+        { "article": "فعل", "word": "Kan ik pinnen?", "kind": "verb" },
+        { "article": "■ het", "word": "bonnetje", "kind": "het" }
+      ],
+      "line": "«\u2066pinnen\u2069» یعنی کارت کشیدن؛ «\u2066bonnetje\u2069» یعنی رسید!",
+      "sub": "اگر رسید نمی‌خوای، کوتاه و راحت بگو: «\u2066Nee hoor, dank je!\u2069»"
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "■ het", "word": "bonnetje", "kind": "het" }
+      ],
+      "line": "چرا «\u2066bonnetje\u2069» حتماً \u2066het\u2069 می‌گیرد نه \u2066de\u2069؟",
+      "sub": "دلیلش را در یک کلمه کامنت کن! 👇 تمرین رایگان در «دور: زبان»"
+    }
+  ]
+}

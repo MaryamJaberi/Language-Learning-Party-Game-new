@@ -1,0 +1,77 @@
+{
+  "slug": "ep17-magic-word-even",
+  "order": 17,
+  "format": "A-story-training-wheels",
+  "playlistKey": "real_dutch",
+  "cefr": "A2",
+  "style": "watercolor-tale",
+  "audio": "kalimba-warm",
+  "fontHeadline": "Marhey",
+  "fontBody": "Vazirmatn",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F3F7F9",
+    "primary": "#2B5B84",
+    "accent": "#C86D51",
+    "ink": "#1A242F",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "subColor": "#2D3B48",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "کلمهٔ جادوییِ even در هلندی: چطور یک جملهٔ خشک را مهربان کنیم؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 8,
+      "img": "s1.jpg",
+      "tag": "پردهٔ ۱ · کلمهٔ کوچکِ هر روز هلند",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "deur", "kind": "de" },
+        { "article": "نرم‌کننده", "word": "even", "kind": "verb" }
+      ],
+      "line": "یه کلمهٔ ۴ حرفی هست که هلندی را از خشک به صمیمی تبدیل می‌کنه!",
+      "sub": "به‌جای «در را نگه دار»، بگو: \u2066Houd de deur even vast.\u2069"
+    },
+    {
+      "dur": 10,
+      "img": "s2.jpg",
+      "tag": "پردهٔ ۲ · قبل و بعدِ «even»",
+      "dutchBadges": [
+        { "article": "کوتاه", "word": "Wacht!", "kind": "neutral" },
+        { "article": "مهربان", "word": "even wachten", "kind": "verb" }
+      ],
+      "line": "دقیقاً مثل «یه لحظه» توی فارسی: بارِ درخواست را سبک می‌کنه!",
+      "sub": "می‌شنوی: \u2066Vind je het erg om even te wachten?\u2069 (میشه یه لحظه صبر کنی؟)"
+    },
+    {
+      "dur": 10,
+      "img": "s3.jpg",
+      "tag": "پردهٔ ۳ · دو جملهٔ واقعی با «even»",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "tas", "kind": "de" },
+        { "article": "فعل", "word": "even pauze nemen", "kind": "verb" }
+      ],
+      "line": "مواظب کیفم باش:\n\u2066Kun je even op mijn tas letten?\u2069",
+      "sub": "یا سر کار: \u2066Laten we even pauze nemen.\u2069 (بیا یه استراحت کوتاه کنیم!)"
+    },
+    {
+      "dur": 9,
+      "img": "s4.jpg",
+      "tag": "پردهٔ ۴ · چالش تو + دور: زبان",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "tas", "kind": "de" }
+      ],
+      "line": "کدام کلمه جمله را نرم می‌کند؟\n\u2066Kun je ___ op mijn tas letten?\u2069",
+      "sub": "کامنت کن! 👇 تمرین رایگان در «دور: زبان»\nوب · اندروید · به‌زودی iOS"
+    }
+  ]
+}
