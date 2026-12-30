@@ -54494,5 +54494,80 @@
   "cast": [
    "yusuf"
   ]
+ },
+ "c_shall_we_leave_it_there_for_tonight": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "late in the evening, friends at home are still in the middle of a long board game, but everyone is yawning, so one suggests stopping for tonight",
+  "moment": "In a cosy living room late at night, dark window with a moon outside: a half-finished board game with many pieces lies on the coffee table; candles have burned down low; Leila covers a big yawn with her hand and gently starts folding the game board; Omid, opposite her, rubs his tired eyes; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "cosy living room at night with the moon in a dark window",
+   "half-finished board game with many pieces on the coffee table",
+   "candles burned down low",
+   "Leila yawning and starting to fold the board",
+   "Omid rubbing his tired eyes"
+  ],
+  "hook": "the half-finished game being folded up while everyone yawns under the moon",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "leila",
+   "omid"
+  ],
+  "reply": "Yes, let's finish it next time.",
+  "reply_show": "Omid nods and puts the game pieces back into the box",
+  "reply_tr": {
+   "nl": "Ja, laten we het de volgende keer afmaken.",
+   "de": "Ja, lass es uns nächstes Mal zu Ende spielen.",
+   "fr": "Oui, on finira la prochaine fois.",
+   "es": "Sí, lo terminamos la próxima vez.",
+   "it": "Sì, la finiamo la prossima volta.",
+   "pt": "Sim, acabamos da próxima vez.",
+   "tr": "Evet, bir dahaki sefere bitiririz.",
+   "pl": "Tak, dokończymy następnym razem.",
+   "uk": "Так, доіграємо наступного разу.",
+   "ar": "نعم، لنكملها في المرة القادمة.",
+   "fa": "آره، دفعهٔ بعد تمومش می‌کنیم.",
+   "hi": "हाँ, अगली बार पूरा करेंगे।",
+   "zh": "好，下次再接着玩。",
+   "ja": "うん、続きはまた今度にしよう。",
+   "ko": "그래, 다음에 마저 하자."
+  }
+ },
+ "c_that_wasnt_in_my_job_description": {
+  "kind": "scene",
+  "cat": "CAT_WORK",
+  "idea": "an office worker in a smart shirt is handed a toilet plunger by his boss and stares at it, because fixing toilets is not his job",
+  "moment": "In an office corridor beside a door to the toilets with a small puddle on the floor in front of it: Omid, the boss in a blue polo shirt, cheerfully hands a red toilet plunger to Adam; Adam, in a neat shirt with a laptop under one arm, holds the plunger at arm's length with a stunned, unwilling face; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "office corridor",
+   "toilet door with a small puddle in front of it",
+   "Omid handing over a red toilet plunger",
+   "Adam in a neat shirt with a laptop under his arm",
+   "Adam holding the plunger at arm's length, stunned"
+  ],
+  "hook": "the laptop under one arm and the toilet plunger held at arm's length in the other",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "omid"
+  ]
  }
 }
