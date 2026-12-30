@@ -54420,5 +54420,79 @@
    "ja": "もちろん、大丈夫。じゃあ来週ね！",
    "ko": "그럼, 문제없어. 그럼 다음 주에!"
   }
+ },
+ "c_is_the_set_menu_cheaper_or_just_less_choice_dressed_up": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a restaurant a woman compares a tiny fancy set menu card showing only two dishes with the big normal menu full of many dishes, and is not sure it is really a better deal",
+  "moment": "At a restaurant table: Leila holds up in one hand a small, fancy gold-edged card that shows only two tiny dish pictures, and in the other hand a big open menu covered with many colourful dish pictures; she raises one eyebrow, weighing the two; a small pile of coins sits on the table between them; Sam, the adult father with glasses, sits opposite, looking at both menus; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "restaurant table",
+   "small fancy gold-edged card with only two dish pictures",
+   "big open menu full of many dish pictures",
+   "Leila holding both up with one eyebrow raised",
+   "small pile of coins on the table",
+   "Sam opposite"
+  ],
+  "hook": "the tiny fancy card with two dishes held next to the big menu full of choices",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Let's just order from the big menu.",
+  "reply_show": "Sam taps the big menu and pushes the fancy card aside",
+  "reply_tr": {
+   "nl": "Laten we gewoon van de grote kaart bestellen.",
+   "de": "Lass uns einfach von der großen Karte bestellen.",
+   "fr": "Commandons simplement à la carte.",
+   "es": "Pidamos de la carta normal y ya está.",
+   "it": "Ordiniamo dal menù grande e basta.",
+   "pt": "Vamos só pedir do menu grande.",
+   "tr": "Büyük menüden sipariş verelim gitsin.",
+   "pl": "Zamówmy po prostu z dużego menu.",
+   "uk": "Давай просто замовимо з великого меню.",
+   "ar": "لنطلب من القائمة الكبيرة فقط.",
+   "fa": "بیا از همون منوی بزرگ سفارش بدیم.",
+   "hi": "चलो बड़े मेन्यू से ही ऑर्डर करते हैं।",
+   "zh": "我们还是从大菜单里点吧。",
+   "ja": "普通のメニューから頼もうよ。",
+   "ko": "그냥 큰 메뉴에서 시키자."
+  }
+ },
+ "c_i_miss_the_version_of_this_city_that_stayed_up_late": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "an old man walking through a quiet, dark city street at night remembers when the same street was full of open cafés, music and people",
+  "moment": "On a Dutch city street at night: every café and shop is dark with shutters down and the street is empty except for Yusuf, the grandfather, walking slowly with his hands behind his back and a wistful, nostalgic face; above his head a large thought cloud shows the same street as it once was, bright with open cafés, strings of lights, people dancing and sitting at outdoor tables; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "dark, empty Dutch street at night with shutters down",
+   "Yusuf walking slowly with a wistful face",
+   "thought cloud of the same street bright with open cafés, lights and people"
+  ],
+  "hook": "the dark empty street against his bright, busy memory in the thought cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "yusuf"
+  ]
  }
 }
