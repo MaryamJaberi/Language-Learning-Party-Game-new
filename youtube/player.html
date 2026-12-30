@@ -197,6 +197,20 @@ function wrapText(ctx, text, maxWidth) {
   return lines;
 }
 
+/* تکهٔ هلندی که بین دو سطر می‌شکند، در هر سطر جداگانه بسته و باز می‌شود؛ وگرنه نقطه و ترتیب کلمه‌ها جابه‌جا می‌شوند */
+function keepIsolates(lines) {
+  let open = false;
+  return lines.map(l => {
+    let out = open ? '\u2066' + l : l;
+    for (const c of l) {
+      if (c === '\u2066') open = true;
+      else if (c === '\u2069') open = false;
+    }
+    if (open) out += '\u2069';
+    return out;
+  });
+}
+
 /* V25: سطرها هم‌اندازه می‌شوند تا یک کلمه در سطر آخر تنها نماند */
 function wrapBalanced(ctx, text, maxWidth) {
   return String(text || '').split('\n').flatMap(para => {
@@ -206,7 +220,7 @@ function wrapBalanced(ctx, text, maxWidth) {
       if (next.length > best.length || next.some(l => ctx.measureText(l).width > w)) break;
       best = next;
     }
-    return best;
+    return keepIsolates(best);
   });
 }
 
@@ -693,8 +707,11 @@ async function run() {
   const ep = await (await fetch(`/episodes/${slug}.json`)).json();
 
   const loads = [];
-  if (ep.fontHeadline) loads.push(document.fonts.load(`700 38px "${ep.fontHeadline}"`));
-  if (ep.fontBody) loads.push(document.fonts.load(`600 28px "${ep.fontBody}"`), document.fonts.load(`800 30px "${ep.fontBody}"`));
+  // متن نمونه هر دو خط را دارد تا فونت فارسی و لاتین پیش از فریم اول آماده باشند
+  const sample = 'ابپ۱۲ ABCabc12';
+  for (const fam of new Set([ep.fontHeadline || 'Lalezar', ep.fontBody || 'Vazirmatn', 'Vazirmatn'])) {
+    for (const w of [400, 600, 700, 800]) loads.push(document.fonts.load(`${w} 30px "${fam}"`, sample));
+  }
   await Promise.allSettled(loads);
 
   const imgs = await Promise.all((ep.scenes || []).map(sc => new Promise(res => {
