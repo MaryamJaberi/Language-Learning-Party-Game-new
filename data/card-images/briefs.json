@@ -54569,5 +54569,79 @@
    "adam",
    "omid"
   ]
+ },
+ "c_ill_take_the_wine_pairing_if_its_not_a_ripoff": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "at a restaurant a waiter offers a row of small wine glasses to go with each course, and the diner, interested but careful, checks how many coins it would cost",
+  "moment": "At a restaurant table: a waiter holds out a long wooden board with a row of small, half-full wine glasses, each next to a tiny picture of a dish; Omid leans towards the glasses with interest but at the same time peeks into his open wallet with a careful, suspicious squint; Zara sits beside him; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "restaurant table",
+   "waiter holding a long board with a row of small wine glasses",
+   "Omid leaning towards the glasses with interest",
+   "Omid peeking into his open wallet with a careful squint",
+   "Zara beside him"
+  ],
+  "hook": "the row of little wine glasses on one side and the suspicious peek into the wallet on the other",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Ask how much it is first.",
+  "reply_show": "Zara taps Omid's arm and nods towards the waiter",
+  "reply_tr": {
+   "nl": "Vraag eerst hoeveel het kost.",
+   "de": "Frag zuerst, was es kostet.",
+   "fr": "Demande d'abord combien ça coûte.",
+   "es": "Pregunta primero cuánto cuesta.",
+   "it": "Chiedi prima quanto costa.",
+   "pt": "Pergunta primeiro quanto custa.",
+   "tr": "Önce ne kadar olduğunu sor.",
+   "pl": "Najpierw zapytaj, ile to kosztuje.",
+   "uk": "Спершу спитай, скільки це коштує.",
+   "ar": "اسأل عن السعر أولًا.",
+   "fa": "اول بپرس چنده.",
+   "hi": "पहले पूछ लो कितने का है।",
+   "zh": "先问问多少钱。",
+   "ja": "まず値段を聞いてみて。",
+   "ko": "먼저 얼마인지 물어봐."
+  }
+ },
+ "c_the_physio_said_i_shouldnt_rush_the_comeback": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a young footballer with a knee brace badly wants to run back onto the pitch, but remembers the physiotherapist told him to take it slowly",
+  "moment": "At the edge of a sunny football pitch where a match is being played: Adam, in a football kit with a big knee brace on one leg and a ball under his arm, leans eagerly towards the game; above his head a thought cloud shows a physiotherapist gently wagging a finger next to a slowly walking turtle; Nika, beside him on the bench, holds his arm back with a caring look; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "edge of a sunny football pitch with a match going on",
+   "Adam in football kit with a big knee brace, eager to run in",
+   "thought cloud: physiotherapist wagging a finger next to a slow turtle",
+   "Nika on the bench holding his arm back"
+  ],
+  "hook": "the knee brace and the slow turtle in the physio's warning cloud",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ]
  }
 }
