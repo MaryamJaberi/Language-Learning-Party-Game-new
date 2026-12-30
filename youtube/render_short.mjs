@@ -33,12 +33,26 @@ function buildSynestheticWav(ep, durSec, outPath) {
   const L = new Float32Array(N);
   const R = new Float32Array(N);
 
-  // 1. Warm felt-piano musical bed
-  const freqs = [220.0, 261.63, 329.63, 392.0, 293.66, 349.23, 440.0, 523.25];
-  const step = 1.9, decay = 2.4, gain = 0.14;
-  let idx = 0;
-  for (let t0 = 0; t0 < durSec; t0 += step) {
-    const freq = freqs[idx % freqs.length];
+  // 1. Calm musical bed, composed from the slug: every episode gets its own tune (shared rule V35)
+  let rs = 2166136261;
+  for (const c of ep.slug) rs = Math.imul(rs ^ c.charCodeAt(0), 16777619) >>> 0;
+  const rnd = () => {
+    rs = (rs + 0x6d2b79f5) >>> 0;
+    let z = Math.imul(rs ^ (rs >>> 15), 1 | rs);
+    z = (z + Math.imul(z ^ (z >>> 7), 61 | z)) ^ z;
+    return ((z ^ (z >>> 14)) >>> 0) / 4294967296;
+  };
+  // [2nd harmonic, how fast it fades, octave below]: soft instruments only
+  const TIMBRES = { "felt-piano": [0.18, 2.2, 0.22], "kalimba-warm": [0.10, 6, 0.10], "music-box": [0.26, 3.5, 0], "soft-rhodes": [0.14, 1.2, 0.16] };
+  const [h2, h2Fade, sub] = TIMBRES[ep.audio] || TIMBRES["felt-piano"];
+  const SCALES = [[0, 2, 4, 7, 9], [0, 3, 5, 7, 10], [0, 2, 5, 7, 9], [0, 2, 4, 7, 11]];
+  const scale = SCALES[Math.floor(rnd() * SCALES.length)];
+  const root = 196 * 2 ** (Math.floor(rnd() * 8) / 12);
+  const beat = 0.8 + rnd() * 0.25;
+  const decay = 2.4, gain = 0.14;
+  let deg = Math.floor(rnd() * 5), idx = 0;
+  for (let t0 = 0; t0 < durSec; ) {
+    const freq = root * 2 ** ((scale[deg % 5] + 12 * Math.floor(deg / 5)) / 12);
     const pan = ((idx % 4) - 1.5) * 0.22;
     const gL = Math.cos(((pan + 1) * Math.PI) / 4) * gain;
     const gR = Math.sin(((pan + 1) * Math.PI) / 4) * gain;
@@ -49,12 +63,15 @@ function buildSynestheticWav(ep, durSec, outPath) {
       const env = (dt < 0.05 ? dt / 0.05 : 1) * Math.exp(-dt * (2.6 / decay));
       const v =
         Math.sin(2 * Math.PI * freq * dt) * 0.72 +
-        Math.sin(2 * Math.PI * freq * 2 * dt) * 0.18 * Math.exp(-dt * 2.2) +
-        Math.sin(2 * Math.PI * (freq * 0.5) * dt) * 0.22;
+        Math.sin(2 * Math.PI * freq * 2 * dt) * h2 * Math.exp(-dt * h2Fade) +
+        Math.sin(2 * Math.PI * (freq * 0.5) * dt) * sub;
       L[start + k] += v * env * gL;
       R[start + k] += v * env * gR;
     }
     idx++;
+    const move = Math.floor(rnd() * 5) - 2;
+    deg = Math.max(0, Math.min(7, deg + (move || 1)));
+    t0 += beat * (rnd() < 0.3 ? 1 : 2);
   }
 
   // 2. Subtle paper-collage Foley burst + synesthetic de/het chimes on scene transitions
@@ -122,6 +139,8 @@ const MIME = {
   ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png",
   ".woff2": "font/woff2", ".svg": "image/svg+xml",
 };
+
+export { buildSynestheticWav };
 
 async function renderSlug(slug, fps = 24) {
   const epPath = path.join(ROOT, "episodes", `${slug}.json`);
@@ -206,5 +225,7 @@ async function renderSlug(slug, fps = 24) {
   console.log(`RENDERED: youtube/film/${slug}.mp4 (${dur}s, ${frameCount} frames, ${kb} KB)`);
 }
 
-const slug = process.argv[2] || "ep01-de-het-shortcut";
-renderSlug(slug, 24).then(() => process.exit(0)).catch(err => { console.error(err); process.exit(1); });
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const slug = process.argv[2] || "ep01-de-het-shortcut";
+  renderSlug(slug, 24).then(() => process.exit(0)).catch(err => { console.error(err); process.exit(1); });
+}
