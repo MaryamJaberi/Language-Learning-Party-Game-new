@@ -61067,6 +61067,10 @@
    "total": 10,
    "note": "head scratch, tangled thought cloud, waiter leaving, Rosa waits with fork"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Nika looks thoughtful and unsure and is with a hand on the chin. Omid is smiling and is pointing. Nika is the one saying \"Where was I?\" to Omid.",
   "cast": [
    "yusuf",
@@ -61074,11 +61078,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2379,
@@ -77710,6 +77710,10 @@
    "total": 8,
    "note": "mum raises phone, teen with map on canal square; branching streets weak"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Mia is holding a phone, talking on a phone. Nika is listening. Mia is the one saying \"If you get lost, call me\" to Nika.",
   "cast": [
    "zara",
@@ -77717,11 +77721,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2976,
@@ -95081,14 +95081,17 @@
   "en": "The portion looked generous until you factored in the price",
   "character": "zara",
   "file": "c_the_portion_looked_generous_until_you_factored_in_the_price.webp",
-  "prompt": "Card illustration for the phrase \"The portion looked generous until you factored in the price\". Setting: in a small grocery shop. Luca is holding some money. A cashier is listening. Luca is the one saying \"The portion looked generous until you factored in the price\" to a cashier. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"The portion looked generous until you factored in the price\". What a learner must understand from the picture alone: a huge plate of pasta looks like great value, until the diner sees the tall pile of coins he has to pay for it. The moment: At a restaurant table: in front of Omid sits a huge, heaped plate of pasta that he admires happily; right beside it the waiter has just set down a small tray with a very tall stack of coins that Omid must pay, and Omid's eyes move from the big plate to the much taller coin stack, his smile turning into a wry, doubtful face; Zara sits opposite him; each person drawn only once; one single scene, not two panels. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: restaurant table, huge heaped plate of pasta, small tray with a very tall stack of coins next to the plate, Omid looking from the plate to the coins with a wry face, Zara opposite him. The detail that makes it stick: the coin stack on the tray is taller than the heaped pasta. Two people talk: the first person says \"The portion looked generous until you factored in the price\" and the second person answers \"Still, we can take half home.\". Show the answer through action and objects, never as words: Zara holds up an empty takeaway box with a smile. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Omid is a 55-year-old cheerful Afghan man with a thick mustache and a blue polo shirt. Zara is a 52-year-old Iranian-Brazilian cafe owner with curly dark hair tied up and a saffron apron. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a small grocery shop. Luca is holding some money. A cashier is listening. Luca is the one saying \"The portion looked generous until you factored in the price\" to a cashier.",
   "cast": [
-   "luca"
+   "omid",
+   "zara"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 3647,
@@ -96419,6 +96422,10 @@
    "total": 8,
    "note": "pill box handover at the door with work bag; pharmacy thought cloud small and between the two"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Leila is talking. A doctor is listening. Leila is the one saying \"I'll pick the prescription up on the way back from work\" to a doctor.",
   "cast": [
    "sam",
@@ -96426,11 +96433,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3694,
@@ -99834,6 +99837,10 @@
    "total": 8,
    "note": "moving boxes to van past posh handbag boutique and luxury car; sadness faint"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling. Sofia is listening. Sam is the one saying \"We're being priced out of the neighbourhood\" to Sofia.",
   "cast": [
    "sam",
@@ -99841,11 +99848,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3818,
@@ -104100,6 +104103,10 @@
    "total": 9,
    "note": "two coins in wallet, Nika adds one, instructor with life jacket, sailing boat; instructor resembles Sam"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling and is holding some money. Sofia is listening. Tony is the one saying \"If it weren't for the cost, I'd go for it\" to Sofia.",
   "cast": [
    "adam",
@@ -104107,11 +104114,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4000,
@@ -105092,6 +105095,10 @@
    "total": 9,
    "note": "bell on phone, near-empty coin jar, pizza box pushed aside"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Sam is talking. Nora is listening. Sam is the one saying \"I'll set a budget alert so we don't overspend mid-month\" to Nora.",
   "cast": [
    "sam",
@@ -105099,11 +105106,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4039,
@@ -105730,15 +105733,17 @@
   "en": "We're short this week; can the dinner wait until next?",
   "character": "rosa",
   "file": "c_were_short_this_week_can_the_dinner_wait_until_next.webp",
-  "prompt": "Card illustration for the phrase \"We're short this week; can the dinner wait until next?\". Setting: at a bank counter. Luca is talking. Nora looks thoughtful and unsure. Luca is the one saying \"We're short this week; can the dinner wait until next?\" to Nora. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"We're short this week; can the dinner wait until next?\". What a learner must understand from the picture alone: a friend at the door invites a young man to a dinner out, but he shows his nearly empty wallet and asks to do it a little later. The moment: At the front door of a small student flat: Nika, dressed up with a little handbag, points happily towards a cosy restaurant down the street with warm lights and candles in the window; Adam, in his grey hoodie at the open door, holds up his open wallet with only one small coin inside and gives an apologetic smile; each person drawn only once; one single scene, not two panels. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: front door of a small flat, Nika dressed up, pointing at a cosy candlelit restaurant down the street, Adam at the door holding up an open wallet with one small coin, Adam's apologetic smile. The detail that makes it stick: the single coin in Adam's wallet against the cosy candlelit restaurant. Two people talk: the first person says \"We're short this week; can the dinner wait until next?\" and the second person answers \"Sure, no problem. Next week, then!\". Show the answer through action and objects, never as words: Nika gives him a friendly thumbs up and lowers her pointing hand. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a bank counter. Luca is talking. Nora looks thoughtful and unsure. Luca is the one saying \"We're short this week; can the dinner wait until next?\" to Nora.",
   "cast": [
-   "luca",
-   "nora"
+   "adam",
+   "nika"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 4064,
@@ -109887,6 +109892,10 @@
    "total": 9,
    "note": "Adam striding away past jammed cars and bus, Nika stepping out of taxi"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Timo is smiling and is sitting. Rona is listening. Timo is the one saying \"I'd sooner walk than sit through that again\" to Rona.",
   "cast": [
    "adam",
@@ -109894,11 +109903,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4237,
@@ -118514,6 +118519,10 @@
    "total": 9,
    "note": "Sam standing with two suitcases and bag, Leila seated beside Rosa, full benches; small spark mark near Sam"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Omid is sitting. Marta is listening. Omid is the one saying \"I'll stand with the bags so you can sit with her\" to Marta. A bag clearly visible.",
   "cast": [
    "sam",
@@ -118522,11 +118531,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4574,

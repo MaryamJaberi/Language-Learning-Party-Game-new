@@ -54327,5 +54327,98 @@
    "ja": "待って、私も行く！",
    "ko": "기다려, 나도 갈게!"
   }
+ },
+ "c_the_portion_looked_generous_until_you_factored_in_the_price": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a huge plate of pasta looks like great value, until the diner sees the tall pile of coins he has to pay for it",
+  "moment": "At a restaurant table: in front of Omid sits a huge, heaped plate of pasta that he admires happily; right beside it the waiter has just set down a small tray with a very tall stack of coins that Omid must pay, and Omid's eyes move from the big plate to the much taller coin stack, his smile turning into a wry, doubtful face; Zara sits opposite him; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "restaurant table",
+   "huge heaped plate of pasta",
+   "small tray with a very tall stack of coins next to the plate",
+   "Omid looking from the plate to the coins with a wry face",
+   "Zara opposite him"
+  ],
+  "hook": "the coin stack on the tray is taller than the heaped pasta",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Still, we can take half home.",
+  "reply_show": "Zara holds up an empty takeaway box with a smile",
+  "reply_tr": {
+   "nl": "Toch kunnen we de helft mee naar huis nemen.",
+   "de": "Trotzdem können wir die Hälfte mitnehmen.",
+   "fr": "Quand même, on peut en emporter la moitié.",
+   "es": "Aun así, podemos llevarnos la mitad a casa.",
+   "it": "Comunque, possiamo portarne a casa metà.",
+   "pt": "Mesmo assim, podemos levar metade para casa.",
+   "tr": "Yine de yarısını eve götürebiliriz.",
+   "pl": "Mimo to połowę możemy zabrać do domu.",
+   "uk": "Зате половину можна взяти додому.",
+   "ar": "ومع ذلك، يمكننا أخذ النصف إلى البيت.",
+   "fa": "با این حال، نصفش رو می‌تونیم ببریم خونه.",
+   "hi": "फिर भी, आधा घर ले जा सकते हैं।",
+   "zh": "不过，我们可以打包一半回家。",
+   "ja": "まあ、半分は持ち帰れるわね。",
+   "ko": "그래도 반은 집에 싸 갈 수 있잖아."
+  }
+ },
+ "c_were_short_this_week_can_the_dinner_wait_until_next": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a friend at the door invites a young man to a dinner out, but he shows his nearly empty wallet and asks to do it a little later",
+  "moment": "At the front door of a small student flat: Nika, dressed up with a little handbag, points happily towards a cosy restaurant down the street with warm lights and candles in the window; Adam, in his grey hoodie at the open door, holds up his open wallet with only one small coin inside and gives an apologetic smile; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "front door of a small flat",
+   "Nika dressed up, pointing at a cosy candlelit restaurant down the street",
+   "Adam at the door holding up an open wallet with one small coin",
+   "Adam's apologetic smile"
+  ],
+  "hook": "the single coin in Adam's wallet against the cosy candlelit restaurant",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Sure, no problem. Next week, then!",
+  "reply_show": "Nika gives him a friendly thumbs up and lowers her pointing hand",
+  "reply_tr": {
+   "nl": "Natuurlijk, geen probleem. Dan volgende week!",
+   "de": "Klar, kein Problem. Dann nächste Woche!",
+   "fr": "Bien sûr, pas de souci. La semaine prochaine, alors !",
+   "es": "Claro, sin problema. ¡Pues la semana que viene!",
+   "it": "Certo, nessun problema. Allora la settimana prossima!",
+   "pt": "Claro, sem problema. Então para a semana!",
+   "tr": "Tabii, sorun değil. O zaman haftaya!",
+   "pl": "Jasne, nie ma sprawy. To w przyszłym tygodniu!",
+   "uk": "Звісно, без проблем. Тоді наступного тижня!",
+   "ar": "طبعًا، لا مشكلة. الأسبوع القادم إذن!",
+   "fa": "حتماً، مشکلی نیست. پس هفتهٔ بعد!",
+   "hi": "ज़रूर, कोई बात नहीं। तो अगले हफ़्ते!",
+   "zh": "当然，没问题。那就下周吧！",
+   "ja": "もちろん、大丈夫。じゃあ来週ね！",
+   "ko": "그럼, 문제없어. 그럼 다음 주에!"
+  }
  }
 }
