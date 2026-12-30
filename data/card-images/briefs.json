@@ -54869,5 +54869,79 @@
    "sam",
    "leila"
   ]
+ },
+ "c_ill_sleep_on_the_purchase": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "in a furniture shop a woman loves an expensive armchair but decides to think about it overnight before buying",
+  "moment": "In a furniture shop: Leila stands beside a big, cosy, saffron-yellow armchair she clearly loves, one hand resting on its back; with her other hand she holds her closed wallet against her chest; above her head a small thought cloud shows her asleep in her own bed under a crescent moon, with the same armchair floating beside the bed; a friendly shop assistant waits nearby with a hopeful smile; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "furniture shop",
+   "big cosy saffron-yellow armchair",
+   "Leila with a hand on the armchair and her closed wallet held to her chest",
+   "thought cloud: Leila asleep in bed under a crescent moon with the armchair beside the bed",
+   "shop assistant waiting with a hopeful smile"
+  ],
+  "hook": "the thought cloud of her sleeping next to the armchair she has not bought yet",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "leila"
+  ]
+ },
+ "c_lets_park_that_idea_for_now": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "friends planning a weekend put one wild idea aside for later, shown as a sticky note with a little drawing of a hot-air balloon moved to the side of the table",
+  "moment": "At a kitchen table covered with sticky notes, each with only a little drawing (a bike, a picnic basket, a museum, a hot-air balloon): Omid smiles and slides the hot-air balloon note away to the far corner of the table, where a tiny toy car is parked next to it; Zara nods and taps the picnic basket note in the middle; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "kitchen table with sticky notes showing only small drawings",
+   "Omid sliding the hot-air balloon note to the corner",
+   "tiny toy car parked next to the moved note",
+   "Zara tapping the picnic basket note in the middle"
+  ],
+  "hook": "the balloon idea 'parked' in the corner next to a tiny toy car",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Fine. Picnic first, balloon another time.",
+  "reply_show": "Zara gives a thumbs up while pointing at the picnic note",
+  "reply_tr": {
+   "nl": "Prima. Eerst picknicken, de ballon een andere keer.",
+   "de": "Gut. Erst Picknick, Ballon ein andermal.",
+   "fr": "D'accord. D'abord le pique-nique, la montgolfière une autre fois.",
+   "es": "Vale. Primero el pícnic, el globo otro día.",
+   "it": "Va bene. Prima il picnic, la mongolfiera un'altra volta.",
+   "pt": "Está bem. Primeiro o piquenique, o balão fica para outra vez.",
+   "tr": "Tamam. Önce piknik, balon başka zaman.",
+   "pl": "Dobra. Najpierw piknik, balon innym razem.",
+   "uk": "Гаразд. Спочатку пікнік, повітряна куля іншим разом.",
+   "ar": "حسنًا. النزهة أولًا، والمنطاد في وقت آخر.",
+   "fa": "باشه. اول پیک‌نیک، بالن بمونه برای یه وقت دیگه.",
+   "hi": "ठीक है। पहले पिकनिक, गुब्बारा फिर कभी।",
+   "zh": "好吧。先野餐，热气球下次再说。",
+   "ja": "いいよ。まずピクニック、気球はまた今度。",
+   "ko": "좋아. 소풍 먼저, 열기구는 다음에."
+  }
  }
 }
