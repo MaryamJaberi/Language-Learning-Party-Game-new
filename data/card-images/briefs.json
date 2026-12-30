@@ -54795,5 +54795,79 @@
    "ja": "あそこの、小さな家のマークの窓口です。",
    "ko": "저쪽, 작은 집 그림 있는 창구요."
   }
+ },
+ "c_i_handed_in_my_notice_yesterday": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a young woman tells a friend at a café that she has quit her job, showing the box of desk things she carried home",
+  "moment": "At a sunny café terrace: Nika sits relaxed and smiling, beside her chair a cardboard box with a desk plant, a mug and a framed photo poking out of the top, the things she took home from her office; she leans back with a big relieved sigh; Mia, her friend opposite, leans in with wide, curious eyes; each person drawn only once; one single scene, not two panels",
+  "show": [
+   "sunny café terrace",
+   "cardboard box with a desk plant, mug and framed photo beside Nika's chair",
+   "Nika leaning back, relieved and smiling",
+   "Mia leaning in with wide curious eyes"
+  ],
+  "hook": "the box of desk things beside her chair",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks"
+  ],
+  "cast": [
+   "nika",
+   "mia"
+  ],
+  "reply": "Really? Good for you! What's next?",
+  "reply_show": "Mia raises her coffee cup to Nika in a cheerful toast",
+  "reply_tr": {
+   "nl": "Echt? Goed van je! Wat ga je nu doen?",
+   "de": "Echt? Gut gemacht! Was kommt als Nächstes?",
+   "fr": "Vraiment ? Bravo ! Et maintenant ?",
+   "es": "¿En serio? ¡Bien hecho! ¿Y ahora qué?",
+   "it": "Davvero? Brava! E adesso?",
+   "pt": "A sério? Muito bem! E agora?",
+   "tr": "Gerçekten mi? Aferin sana! Sırada ne var?",
+   "pl": "Serio? Brawo! Co dalej?",
+   "uk": "Справді? Молодець! Що далі?",
+   "ar": "حقًا؟ أحسنتِ! وماذا بعد؟",
+   "fa": "جدی؟ ایول! حالا بعدش چی؟",
+   "hi": "सच में? बढ़िया! अब आगे क्या?",
+   "zh": "真的吗？好样的！接下来做什么？",
+   "ja": "本当？よかったね！次はどうするの？",
+   "ko": "정말? 잘했어! 이제 뭐 할 거야?"
+  }
+ },
+ "c_lets_wait_and_see_how_it_develops": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a couple look at a tiny green sprout in a flower pot on the windowsill and decide to just wait and watch it grow",
+  "moment": "At a sunny kitchen windowsill: a small flower pot holds a single tiny green sprout just poking out of the soil; Leila holds a watering can ready, about to pour a lot, while Sam, the adult father with glasses, gently puts his hand on her arm and nods towards the sprout with a patient smile; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "sunny kitchen windowsill",
+   "small flower pot with one tiny green sprout",
+   "Leila holding a watering can ready",
+   "Sam gently stopping her arm with a patient smile"
+  ],
+  "hook": "the tiny sprout they both lean over, waiting to see what it becomes",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
