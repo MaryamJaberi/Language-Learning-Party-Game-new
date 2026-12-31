@@ -55175,5 +55175,55 @@
   "cast": [
    "sam"
   ]
+ },
+ "c_theres_too_much_money_in_the_game_now": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "two older football fans in a cafe shake their heads at a televised match where a player's shirt is covered in sponsor patches and a huge pile of gold coins stands beside the pitch",
+  "moment": "In a cosy Dutch cafe: Yusuf, the grandfather with white hair, and Omid, an adult man with a thick mustache and no glasses, sit at a small table with two cups of coffee, watching a TV on the wall; on the TV a football player runs on the green pitch in a shirt completely covered with many small coloured patches, and next to the pitch stands an enormous pile of shiny gold coins; Yusuf shakes his head with a frown and points at the coin pile on the screen; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "cosy cafe with a TV on the wall",
+   "Yusuf and Omid at a small table with coffee",
+   "TV showing a player in a shirt covered with coloured patches",
+   "huge pile of gold coins next to the pitch on TV",
+   "Yusuf frowning and pointing at the coins"
+  ],
+  "hook": "the giant pile of gold coins beside the football pitch on the TV",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "glasses on Omid",
+   "logos on the shirt"
+  ],
+  "cast": [
+   "yusuf",
+   "omid"
+  ],
+  "reply": "Football used to be for the fans.",
+  "reply_show": "Omid holds up an old faded fan scarf from his pocket with a nostalgic smile",
+  "reply_tr": {
+   "nl": "Vroeger was voetbal voor de fans.",
+   "de": "Früher war Fußball für die Fans da.",
+   "fr": "Avant, le foot, c'était pour les supporters.",
+   "es": "Antes el fútbol era para los aficionados.",
+   "it": "Una volta il calcio era per i tifosi.",
+   "pt": "O futebol já foi dos adeptos.",
+   "tr": "Eskiden futbol taraftarlar içindi.",
+   "pl": "Kiedyś piłka była dla kibiców.",
+   "uk": "Колись футбол був для вболівальників.",
+   "ar": "كانت كرة القدم في الماضي للمشجعين.",
+   "fa": "قبلاً فوتبال مال طرفدارها بود.",
+   "hi": "पहले फ़ुटबॉल फ़ैन्स के लिए होता था।",
+   "zh": "以前足球是属于球迷的。",
+   "ja": "昔はサッカーはファンのものだった。",
+   "ko": "예전엔 축구가 팬들을 위한 거였지."
+  }
  }
 }
