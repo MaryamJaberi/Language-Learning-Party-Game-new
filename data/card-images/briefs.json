@@ -55895,5 +55895,84 @@
   "cast": [
    "nika"
   ]
+ },
+ "c_i_take_your_point_but_i_still_think_otherwise": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two friends sharing a pizza disagree about pineapple: one makes his case, the other nods politely but still picks the pineapple off her slice",
+  "moment": "At a small table in a pizzeria: Adam, a young man with a short beard, holds up a slice of pizza with pineapple pieces and counts his arguments on the fingers of his other hand with an eager face; Nika, a young woman with wavy hair, nods politely with a half smile while calmly picking a piece of pineapple off her own slice with two fingers and putting it on a little pile of pineapple on the side of her plate; a shared pizza on a stand between them; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small table in a pizzeria",
+   "Adam holding up a pineapple pizza slice and counting on his fingers",
+   "Nika nodding politely with a half smile",
+   "Nika picking pineapple off her slice onto a little pile",
+   "shared pizza on a stand between them"
+  ],
+  "hook": "Nika nodding while still piling up the pineapple she removed",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "menus with writing"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Fine, let's agree to disagree.",
+  "reply_show": "Adam laughs, shrugs and holds out his glass to clink",
+  "reply_tr": {
+   "nl": "Goed, we zijn het oneens en dat is prima.",
+   "de": "Na gut, einigen wir uns darauf, dass wir uns uneinig sind.",
+   "fr": "D'accord, restons chacun sur nos positions.",
+   "es": "Vale, aceptemos que no estamos de acuerdo.",
+   "it": "Va bene, restiamo ognuno della nostra idea.",
+   "pt": "Está bem, concordemos em discordar.",
+   "tr": "Tamam, anlaşamadığımızda anlaşalım.",
+   "pl": "Dobra, zgódźmy się, że się nie zgadzamy.",
+   "uk": "Гаразд, залишимося кожен при своїй думці.",
+   "ar": "حسنًا، لنتفق على أننا مختلفان.",
+   "fa": "باشه، قبول کنیم که نظرمون فرق داره.",
+   "hi": "ठीक है, मान लेते हैं कि हमारी राय अलग है।",
+   "zh": "好吧，那就求同存异吧。",
+   "ja": "わかった、意見が違うってことでいいよ。",
+   "ko": "좋아, 서로 생각이 다르다는 걸로 하자."
+  }
+ },
+ "c_i_am_still_waiting_for_a_reply_from_the_office": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a man checks his letterbox yet again and finds it empty, still waiting for the official letter he expects",
+  "moment": "In the hallway of a Dutch house by the front door: Sam, the adult father with glasses, crouches and peers into the empty wire letter basket behind the letterbox flap, where only a small cobweb hangs; he holds a copy of the plain envelope he sent long ago in one hand and sighs; on the hall table behind him lies a tidy pile of only colourful advertising flyers with pictures, no writing; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "hallway by the front door",
+   "Sam crouching and peering into the empty letter basket",
+   "small cobweb in the empty basket",
+   "Sam holding a copy of a plain envelope",
+   "pile of colourful picture flyers on the hall table"
+  ],
+  "hook": "the empty letter basket with a cobweb",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "stamps with writing",
+   "addresses"
+  ],
+  "cast": [
+   "sam"
+  ]
  }
 }

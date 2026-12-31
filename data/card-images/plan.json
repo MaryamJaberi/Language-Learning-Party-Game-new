@@ -58746,15 +58746,16 @@
   "en": "I am still waiting for a reply from the office.",
   "character": "zara",
   "file": "c_i_am_still_waiting_for_a_reply_from_the_office.webp",
-  "prompt": "Card illustration for the phrase \"I am still waiting for a reply from the office.\". Setting: in an office. Nora is smiling. Luca is listening. Nora is the one saying \"I am still waiting for a reply from the office.\" to Luca. Nora is a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I am still waiting for a reply from the office.\". What a learner must understand from the picture alone: a man checks his letterbox yet again and finds it empty, still waiting for the official letter he expects. The moment: In the hallway of a Dutch house by the front door: Sam, the adult father with glasses, crouches and peers into the empty wire letter basket behind the letterbox flap, where only a small cobweb hangs; he holds a copy of the plain envelope he sent long ago in one hand and sighs; on the hall table behind him lies a tidy pile of only colourful advertising flyers with pictures, no writing; each person drawn only once; one single scene, not two panels; no children in the picture. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: hallway by the front door, Sam crouching and peering into the empty letter basket, small cobweb in the empty basket, Sam holding a copy of a plain envelope, pile of colourful picture flyers on the hall table. The detail that makes it stick: the empty letter basket with a cobweb. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, children, stamps with writing, addresses. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in an office. Nora is smiling. Luca is listening. Nora is the one saying \"I am still waiting for a reply from the office.\" to Luca.",
   "cast": [
-   "nora",
-   "luca"
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2293,
@@ -65426,6 +65427,10 @@
    "total": 9,
    "note": "Omid on a stone wall holds his ankle, Zara points down the path to a red-cross hospital close by; boot not taken off"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Rosa is talking. Ryan is listening. Rosa is the one saying \"The nearest hospital is ten minutes away\" to Ryan.",
   "cast": [
    "omid",
@@ -65433,11 +65438,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2531,
@@ -68428,6 +68429,10 @@
    "total": 10,
    "note": "Leila holds her cheek outside a closed dental practice (tooth sign, empty chair and boxes, chained door); Sam gestures, neighbour waves from her garden"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Leila is talking. A doctor is listening. Leila is the one saying \"I need to find a new dentist\" to a doctor.",
   "cast": [
    "leila",
@@ -68435,11 +68440,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2636,
@@ -71429,17 +71430,17 @@
    "total": 10,
    "note": "Yusuf points at a world map with a dotted paper-plane line to a tiny house and hands an envelope to the clerk"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: at a bank counter. Luca is smiling and is holding some money. Sam is listening. Luca is the one saying \"I need to transfer some money abroad\" to Sam.",
   "cast": [
    "yusuf"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2740,
@@ -71882,6 +71883,10 @@
    "total": 9,
    "note": "Yusuf on a park bench shows a newspaper with a coin and red up arrow, Omid groans holding a beach brochure, pigeons; could also read as prices rising"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Leila is talking. Rosa is listening. Leila is the one saying \"Apparently they're going to raise taxes again\" to Rosa.",
   "cast": [
    "yusuf",
@@ -71889,11 +71894,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2755,
@@ -72537,15 +72538,17 @@
   "en": "I take your point, but I still think otherwise",
   "character": "nora",
   "file": "c_i_take_your_point_but_i_still_think_otherwise.webp",
-  "prompt": "Card illustration for the sentence \"I take your point, but I still think otherwise\": a 38-year-old Iranian-Brazilian woman lawyer with sleek black shoulder-length hair and a lapis blue blazer, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I take your point, but I still think otherwise\". What a learner must understand from the picture alone: two friends sharing a pizza disagree about pineapple: one makes his case, the other nods politely but still picks the pineapple off her slice. The moment: At a small table in a pizzeria: Adam, a young man with a short beard, holds up a slice of pizza with pineapple pieces and counts his arguments on the fingers of his other hand with an eager face; Nika, a young woman with wavy hair, nods politely with a half smile while calmly picking a piece of pineapple off her own slice with two fingers and putting it on a little pile of pineapple on the side of her plate; a shared pizza on a stand between them; each person drawn only once; one single scene, not two panels; no children in the picture. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small table in a pizzeria, Adam holding up a pineapple pizza slice and counting on his fingers, Nika nodding politely with a half smile, Nika picking pineapple off her slice onto a little pile, shared pizza on a stand between them. The detail that makes it stick: Nika nodding while still piling up the pineapple she removed. Two people talk: the first person says \"I take your point, but I still think otherwise\" and the second person answers \"Fine, let's agree to disagree.\". Show the answer through action and objects, never as words: Adam laughs, shrugs and holds out his glass to clink. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, children, menus with writing. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Omid is with a hand on the chin. Zara is listening. Omid is the one saying \"I take your point, but I still think otherwise\" to Zara.",
   "cast": [
-   "omid",
-   "zara"
+   "adam",
+   "nika"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2781,
@@ -75074,17 +75077,17 @@
    "total": 9,
    "note": "sick Nika in bed with thermometer and tissues, on the phone, holding up a hairdresser card with scissors and comb"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Leila looks thoughtful and unsure. Tony is the one saying \"Would it be possible to reschedule?\" to Leila.",
   "cast": [
    "nika"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2879,
@@ -75906,17 +75909,17 @@
    "total": 9,
    "note": "worried Sam with arm in a sling slides his card and purse over the gym desk; receptionist waves both hands no; fee idea relies on the purse"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Tony is smiling. Zara looks thoughtful and unsure. Tony is the one saying \"Is there a cancellation fee?\" to Zara.",
   "cast": [
    "sam"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2906,
@@ -76121,6 +76124,10 @@
    "total": 9,
    "note": "plumber holds up a tiny washer, shocked Sam holds a pile of coins, Leila frowns and shows two fingers; no open palm or visible drip"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling. Leila is listening. Sam is the one saying \"They've quoted me more than I expected\" to Leila.",
   "cast": [
    "sam",
@@ -76128,11 +76135,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2913,
@@ -77708,6 +77711,10 @@
    "total": 9,
    "note": "Nika in backpack holds up her phone at the top of the stairs and points down; Adam in the doorway with a mug gives a thumbs up"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Adam is smiling. Omid is listening. Adam is the one saying \"I'll message when I'm downstairs\" to Omid.",
   "cast": [
    "nika",
@@ -77715,11 +77722,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2968,
