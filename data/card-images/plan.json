@@ -71409,15 +71409,16 @@
   "en": "I need to transfer some money abroad",
   "character": "rosa",
   "file": "c_i_need_to_transfer_some_money_abroad.webp",
-  "prompt": "Card illustration for the phrase \"I need to transfer some money abroad\". Setting: at a bank counter. Luca is smiling and is holding some money. Sam is listening. Luca is the one saying \"I need to transfer some money abroad\" to Sam. Luca is a 23-year-old Dutch-Iranian young man in a neat shirt slightly too big for him. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I need to transfer some money abroad\". What a learner must understand from the picture alone: a grandfather at a money-transfer counter sends money to his family far away, shown by a dotted paper-plane line on a world map from the Netherlands to a distant country. The moment: At the counter of a small money-transfer shop: behind the counter a big world map on the wall with no writing, a dotted line with a little paper plane drawn from the Netherlands to a country far away in Asia, where a tiny drawing of a family house sits; Yusuf, the grandfather with white hair and a flat cap, pushes a small envelope of coins across the counter and points at the far end of the dotted line with a warm smile; a clerk behind the counter takes the envelope; each person drawn only once; one single scene, not two panels; no children in the picture. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small money-transfer shop counter, world map on the wall with no writing, dotted line with a paper plane from the Netherlands to a far country, tiny family house drawing at the end of the line, Yusuf pushing an envelope of coins and pointing at the far end, clerk taking the envelope. The detail that makes it stick: the dotted paper-plane line across the world map to a tiny family house. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, children, flags, country names. Yusuf is a 75-year-old Iranian grandfather with a short white beard, flat cap and tweed vest. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: at a bank counter. Luca is smiling and is holding some money. Sam is listening. Luca is the one saying \"I need to transfer some money abroad\" to Sam.",
   "cast": [
-   "luca",
-   "sam"
+   "yusuf"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2740,
@@ -76054,7 +76055,7 @@
   "en": "They've quoted me more than I expected",
   "character": "sofia",
   "file": "c_theyve_quoted_me_more_than_i_expected.webp",
-  "prompt": "Card illustration for the sentence \"They've quoted me more than I expected\": a 26-year-old Ukrainian woman architect with wavy brown hair, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"They've quoted me more than I expected\". What a learner must understand from the picture alone: a plumber shows a man the tiny cheap part needed to fix a dripping tap, but holds out his hand for a huge amount of money. The moment: In a home kitchen with a slowly dripping tap: a plumber in overalls holds up a tiny rubber washer between two fingers and with his other hand holds out an open palm; Sam, the adult father with glasses, holds a big pile of coins in both cupped hands with his mouth open in shock; Leila stands beside Sam with her arms crossed, frowning at the plumber; each person drawn only once; one single scene, not two panels; no children in the picture. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: home kitchen with a dripping tap, plumber in overalls holding up a tiny washer, other palm open, Sam holding a big pile of coins in cupped hands, shocked, Leila with arms crossed, frowning. The detail that makes it stick: the tiny washer next to the big pile of coins. Two people talk: the first person says \"They've quoted me more than I expected\" and the second person answers \"Let's get a second quote.\". Show the answer through action and objects, never as words: Leila holds up two fingers and gently pushes Sam's coins back towards him. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, children, price tags, papers with writing, logos on overalls. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Sam is smiling. Leila is listening. Sam is the one saying \"They've quoted me more than I expected\" to Leila.",
@@ -76062,7 +76063,9 @@
    "sam",
    "leila"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2913,

@@ -55733,5 +55733,86 @@
    "omid",
    "zara"
   ]
+ },
+ "c_theyve_quoted_me_more_than_i_expected": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a plumber shows a man the tiny cheap part needed to fix a dripping tap, but holds out his hand for a huge amount of money",
+  "moment": "In a home kitchen with a slowly dripping tap: a plumber in overalls holds up a tiny rubber washer between two fingers and with his other hand holds out an open palm; Sam, the adult father with glasses, holds a big pile of coins in both cupped hands with his mouth open in shock; Leila stands beside Sam with her arms crossed, frowning at the plumber; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "home kitchen with a dripping tap",
+   "plumber in overalls holding up a tiny washer, other palm open",
+   "Sam holding a big pile of coins in cupped hands, shocked",
+   "Leila with arms crossed, frowning"
+  ],
+  "hook": "the tiny washer next to the big pile of coins",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "price tags",
+   "papers with writing",
+   "logos on overalls"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Let's get a second quote.",
+  "reply_show": "Leila holds up two fingers and gently pushes Sam's coins back towards him",
+  "reply_tr": {
+   "nl": "Laten we een tweede offerte vragen.",
+   "de": "Lass uns ein zweites Angebot einholen.",
+   "fr": "Demandons un deuxième devis.",
+   "es": "Pidamos un segundo presupuesto.",
+   "it": "Chiediamo un secondo preventivo.",
+   "pt": "Vamos pedir um segundo orçamento.",
+   "tr": "Bir de başka yerden fiyat alalım.",
+   "pl": "Poprośmy o drugą wycenę.",
+   "uk": "Попросімо ще один кошторис.",
+   "ar": "لنطلب عرض سعر ثانيًا.",
+   "fa": "بیا یه قیمت دیگه هم بگیریم.",
+   "hi": "चलो एक और कोटेशन लेते हैं।",
+   "zh": "我们再找一家报个价吧。",
+   "ja": "別のところでも見積もりを取ろう。",
+   "ko": "다른 데서 견적 한 번 더 받아 보자."
+  }
+ },
+ "c_i_need_to_transfer_some_money_abroad": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a grandfather at a money-transfer counter sends money to his family far away, shown by a dotted paper-plane line on a world map from the Netherlands to a distant country",
+  "moment": "At the counter of a small money-transfer shop: behind the counter a big world map on the wall with no writing, a dotted line with a little paper plane drawn from the Netherlands to a country far away in Asia, where a tiny drawing of a family house sits; Yusuf, the grandfather with white hair and a flat cap, pushes a small envelope of coins across the counter and points at the far end of the dotted line with a warm smile; a clerk behind the counter takes the envelope; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small money-transfer shop counter",
+   "world map on the wall with no writing",
+   "dotted line with a paper plane from the Netherlands to a far country",
+   "tiny family house drawing at the end of the line",
+   "Yusuf pushing an envelope of coins and pointing at the far end",
+   "clerk taking the envelope"
+  ],
+  "hook": "the dotted paper-plane line across the world map to a tiny family house",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "flags",
+   "country names"
+  ],
+  "cast": [
+   "yusuf"
+  ]
  }
 }
