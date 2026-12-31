@@ -55974,5 +55974,34 @@
   "cast": [
    "sam"
   ]
+ },
+ "c_id_like_a_written_apology": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a dry cleaner a woman holds up her favourite sweater, shrunk to doll size, and asks the shrugging owner to put his apology on paper",
+  "moment": "At the counter of a small dry cleaner with clothes on hangers in plastic covers behind it: Leila holds up her turquoise sweater, which has shrunk to the size of a doll's sweater, between two fingers; with her other hand she firmly taps a blank sheet of paper and a pen she has placed on the counter; behind the counter the owner in a waistcoat shrugs with an awkward smile; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "dry cleaner counter with clothes in plastic covers behind",
+   "Leila holding up a tiny shrunken turquoise sweater",
+   "Leila tapping a blank sheet of paper and a pen on the counter",
+   "owner in a waistcoat shrugging with an awkward smile"
+  ],
+  "hook": "the doll-sized shrunken sweater next to the blank paper and pen",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "receipts with writing",
+   "price tags"
+  ],
+  "cast": [
+   "leila"
+  ]
  }
 }
