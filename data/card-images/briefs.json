@@ -55494,5 +55494,514 @@
    "sam",
    "leila"
   ]
+ },
+ "c_i_lost_my_residence_permit": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a man frantically empties his wallet and bag on the table because the small ID-style card that lets him live in the country is missing",
+  "moment": "At a kitchen table at home: Omid, an adult man with a thick mustache and no glasses, has tipped his whole wallet and bag out onto the table: coins, a bank card, keys, receipts without writing; he holds the wallet open showing one empty clear card slot with only the outline of a missing card, and looks up in panic; Zara, his adult wife, stands calmly beside the table already holding her coat and handbag; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "kitchen table with wallet and bag contents tipped out",
+   "coins, a bank card and keys scattered",
+   "Omid holding the wallet open at one empty card slot",
+   "Omid's panicked face",
+   "Zara beside the table holding her coat and handbag"
+  ],
+  "hook": "the empty clear card slot in the open wallet",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "glasses on Omid",
+   "flags"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Don't panic, we'll report it at the town hall tomorrow.",
+  "reply_show": "Zara calmly holds up her coat and handbag, ready to go out",
+  "reply_tr": {
+   "nl": "Geen paniek, we melden het morgen bij het gemeentehuis.",
+   "de": "Keine Panik, wir melden es morgen im Rathaus.",
+   "fr": "Pas de panique, on le déclarera demain à la mairie.",
+   "es": "Tranquilo, mañana lo denunciamos en el ayuntamiento.",
+   "it": "Niente panico, domani lo denunciamo in comune.",
+   "pt": "Calma, amanhã comunicamos na câmara municipal.",
+   "tr": "Panik yapma, yarın belediyeye bildiririz.",
+   "pl": "Bez paniki, jutro zgłosimy to w urzędzie.",
+   "uk": "Без паніки, завтра повідомимо в мерії.",
+   "ar": "لا تقلق، سنبلّغ عنه في البلدية غدًا.",
+   "fa": "نگران نباش، فردا به شهرداری خبر می‌دیم.",
+   "hi": "घबराओ मत, कल नगरपालिका में रिपोर्ट कर देंगे।",
+   "zh": "别慌，明天我们去市政厅报失。",
+   "ja": "慌てないで、明日市役所に届けよう。",
+   "ko": "당황하지 마, 내일 시청에 신고하자."
+  }
+ },
+ "c_the_waiting_room_felt_more_like_a_holding_pen": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man in an overcrowded clinic waiting room is squeezed between strangers, with people standing in rows behind metal barriers like cattle",
+  "moment": "In a small, overcrowded clinic waiting room: every plastic chair is taken and more people stand packed shoulder to shoulder behind a metal queue barrier, like animals in a pen; Adam, a young man with a short beard, sits squeezed between two large strangers with his knees pulled up and his elbows tight against his body, looking at the crowd with wide eyes; a single small window high on the wall; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small overcrowded clinic waiting room",
+   "every chair taken",
+   "people packed behind a metal queue barrier",
+   "Adam squeezed between two strangers, elbows tight",
+   "Adam looking at the crowd with wide eyes"
+  ],
+  "hook": "the crowd packed behind the metal barrier like a pen",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "number tickets",
+   "screens"
+  ],
+  "cast": [
+   "adam"
+  ]
+ },
+ "c_i_need_to_find_a_new_dentist": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a woman with toothache finds her old dentist's practice closed for good, its door shut and the room behind empty",
+  "moment": "On a quiet street outside a small dental practice: the shop window shows an empty room with only an unplugged dentist chair and stacked moving boxes, the door is locked with a chain, and a big painted tooth shape above the door is half taken down; Leila holds her swollen cheek with one hand and looks at the closed practice with a pained face; Sam, the adult father with glasses, stands beside her; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small dental practice with a big tooth shape above the door, half taken down",
+   "window showing an empty room with an unplugged dentist chair and moving boxes",
+   "door locked with a chain",
+   "Leila holding her swollen cheek, pained",
+   "Sam beside her"
+  ],
+  "hook": "the empty dentist chair among moving boxes behind the locked door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Ask our neighbour, she loves hers.",
+  "reply_show": "Sam points down the street towards a neighbour waving from her front garden",
+  "reply_tr": {
+   "nl": "Vraag het de buurvrouw, zij is heel blij met de hare.",
+   "de": "Frag die Nachbarin, sie ist mit ihrem sehr zufrieden.",
+   "fr": "Demande à la voisine, elle adore le sien.",
+   "es": "Pregúntale a la vecina, está encantada con el suyo.",
+   "it": "Chiedi alla vicina, si trova benissimo col suo.",
+   "pt": "Pergunta à vizinha, ela adora o dela.",
+   "tr": "Komşuya sor, kendi dişçisinden çok memnun.",
+   "pl": "Zapytaj sąsiadkę, jest zachwycona swoim.",
+   "uk": "Спитай сусідку, вона дуже задоволена своїм.",
+   "ar": "اسألي جارتنا، إنها تحب طبيب أسنانها.",
+   "fa": "از همسایه بپرس، از دندون‌پزشکش خیلی راضیه.",
+   "hi": "पड़ोसन से पूछो, उसे अपना डेंटिस्ट बहुत पसंद है।",
+   "zh": "问问邻居吧，她很喜欢她的牙医。",
+   "ja": "お隣さんに聞いてみたら、すごく気に入ってるって。",
+   "ko": "옆집에 물어봐, 자기 치과 엄청 좋아하더라."
+  }
+ },
+ "c_ill_message_when_im_downstairs": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a young woman leaving her friend's flat waves from the doorway and holds up her phone to show she will send a message once she is down at the street door",
+  "moment": "In the open doorway of a flat on an upper floor of a Dutch apartment building in the evening: Nika, a young woman in a coat with a backpack, stands at the top of a long steep staircase going down, holding up her phone with its back to the viewer and pointing down the stairs with her thumb; Adam, a young man with a short beard, leans in the doorway in socks with a mug and gives a thumbs up; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "open flat door on an upper floor in the evening",
+   "long steep staircase going down",
+   "Nika in coat and backpack holding up her phone, screen turned away",
+   "Nika pointing down the stairs with her thumb",
+   "Adam in socks with a mug giving a thumbs up"
+  ],
+  "hook": "Nika holding up her phone at the top of the long staircase",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "phone screen"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ]
+ },
+ "c_is_there_a_cancellation_fee": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a man with his arm in a sling at the gym reception wants to cancel his membership and worries he will have to pay extra",
+  "moment": "At the reception desk of a bright gym, with treadmills and weights in the background: Sam, the adult father with glasses, has his right arm in a blue sling and with his left hand slides his plain gym membership card across the desk; he holds a small coin purse half open and looks worried; behind the desk a friendly receptionist in a sports shirt looks at the card; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "gym reception desk with treadmills and weights behind",
+   "Sam with his arm in a blue sling",
+   "Sam sliding a plain membership card across the desk",
+   "Sam holding a half-open coin purse, worried",
+   "friendly receptionist in a sports shirt"
+  ],
+  "hook": "the arm in a sling and the half-open coin purse next to the membership card",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "logos on shirts",
+   "price lists"
+  ],
+  "cast": [
+   "sam"
+  ],
+  "reply": "No, it's free if you have a doctor's note.",
+  "reply_show": "the receptionist smiles, waves both hands no and points at the sling",
+  "reply_tr": {
+   "nl": "Nee, het is gratis met een briefje van de dokter.",
+   "de": "Nein, mit einem ärztlichen Attest ist es kostenlos.",
+   "fr": "Non, c'est gratuit avec un certificat médical.",
+   "es": "No, es gratis si tiene un justificante médico.",
+   "it": "No, è gratis con un certificato medico.",
+   "pt": "Não, é grátis com um atestado médico.",
+   "tr": "Hayır, doktor raporu varsa ücretsiz.",
+   "pl": "Nie, z zaświadczeniem lekarskim jest za darmo.",
+   "uk": "Ні, з довідкою від лікаря це безкоштовно.",
+   "ar": "لا، الإلغاء مجاني إذا كان لديك تقرير طبي.",
+   "fa": "نه، اگه گواهی پزشک داشته باشید رایگانه.",
+   "hi": "नहीं, डॉक्टर का नोट हो तो मुफ़्त है।",
+   "zh": "不收，有医生证明就免费。",
+   "ja": "いいえ、診断書があれば無料ですよ。",
+   "ko": "아니요, 진단서가 있으면 무료예요."
+  }
+ },
+ "c_the_nearest_hospital_is_ten_minutes_away": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "on a walk in the countryside a man has hurt his ankle and his wife points to the hospital that is visible not far down the road",
+  "moment": "On a country path beside green fields: Omid, an adult man with a thick mustache and no glasses, sits on a low stone wall holding his swollen ankle with a pained face, one walking boot off beside him; Zara, his adult wife with curly dark hair tied up, stands beside him and points along the path to a white hospital building with a big red cross on its roof, close by at the edge of a small town; a bicycle path leads straight to it; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "country path beside green fields",
+   "Omid on a low stone wall holding his swollen ankle, boot off",
+   "Zara pointing along the path",
+   "white hospital building with a red cross on the roof, close by",
+   "short path leading straight to it"
+  ],
+  "hook": "the red-cross hospital clearly close at the end of the path",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "glasses on Omid",
+   "road signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ]
+ },
+ "c_theyve_quoted_me_more_than_i_expected": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a plumber shows a man the tiny cheap part needed to fix a dripping tap, but holds out his hand for a huge amount of money",
+  "moment": "In a home kitchen with a slowly dripping tap: a plumber in overalls holds up a tiny rubber washer between two fingers and with his other hand holds out an open palm; Sam, the adult father with glasses, holds a big pile of coins in both cupped hands with his mouth open in shock; Leila stands beside Sam with her arms crossed, frowning at the plumber; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "home kitchen with a dripping tap",
+   "plumber in overalls holding up a tiny washer, other palm open",
+   "Sam holding a big pile of coins in cupped hands, shocked",
+   "Leila with arms crossed, frowning"
+  ],
+  "hook": "the tiny washer next to the big pile of coins",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "price tags",
+   "papers with writing",
+   "logos on overalls"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Let's get a second quote.",
+  "reply_show": "Leila holds up two fingers and gently pushes Sam's coins back towards him",
+  "reply_tr": {
+   "nl": "Laten we een tweede offerte vragen.",
+   "de": "Lass uns ein zweites Angebot einholen.",
+   "fr": "Demandons un deuxième devis.",
+   "es": "Pidamos un segundo presupuesto.",
+   "it": "Chiediamo un secondo preventivo.",
+   "pt": "Vamos pedir um segundo orçamento.",
+   "tr": "Bir de başka yerden fiyat alalım.",
+   "pl": "Poprośmy o drugą wycenę.",
+   "uk": "Попросімо ще один кошторис.",
+   "ar": "لنطلب عرض سعر ثانيًا.",
+   "fa": "بیا یه قیمت دیگه هم بگیریم.",
+   "hi": "चलो एक और कोटेशन लेते हैं।",
+   "zh": "我们再找一家报个价吧。",
+   "ja": "別のところでも見積もりを取ろう。",
+   "ko": "다른 데서 견적 한 번 더 받아 보자."
+  }
+ },
+ "c_i_need_to_transfer_some_money_abroad": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a grandfather at a money-transfer counter sends money to his family far away, shown by a dotted paper-plane line on a world map from the Netherlands to a distant country",
+  "moment": "At the counter of a small money-transfer shop: behind the counter a big world map on the wall with no writing, a dotted line with a little paper plane drawn from the Netherlands to a country far away in Asia, where a tiny drawing of a family house sits; Yusuf, the grandfather with white hair and a flat cap, pushes a small envelope of coins across the counter and points at the far end of the dotted line with a warm smile; a clerk behind the counter takes the envelope; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small money-transfer shop counter",
+   "world map on the wall with no writing",
+   "dotted line with a paper plane from the Netherlands to a far country",
+   "tiny family house drawing at the end of the line",
+   "Yusuf pushing an envelope of coins and pointing at the far end",
+   "clerk taking the envelope"
+  ],
+  "hook": "the dotted paper-plane line across the world map to a tiny family house",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "flags",
+   "country names"
+  ],
+  "cast": [
+   "yusuf"
+  ]
+ },
+ "c_apparently_theyre_going_to_raise_taxes_again": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "two older men on a park bench chat about the news that taxes will go up again, shown by a newspaper picture of a big coin with an upward arrow",
+  "moment": "On a park bench under a tree: Yusuf, the grandfather with white hair and a flat cap, holds open a newspaper whose pages show only a large drawing of a gold coin with a big red arrow pointing up, no writing; he taps the picture and raises his eyebrows to Omid; Omid, an adult man with a thick mustache and no glasses, sits next to him and groans with a hand on his forehead; pigeons peck at crumbs in front of the bench; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "park bench under a tree",
+   "Yusuf holding a newspaper showing only a gold coin with a red upward arrow",
+   "Yusuf tapping the picture, eyebrows raised",
+   "Omid groaning with a hand on his forehead",
+   "pigeons at their feet"
+  ],
+  "hook": "the newspaper picture of a coin with a big upward arrow",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "glasses on Omid",
+   "headlines"
+  ],
+  "cast": [
+   "yusuf",
+   "omid"
+  ],
+  "reply": "Not again! There goes our holiday.",
+  "reply_show": "Omid sadly folds a small beach holiday brochure with a palm tree picture and puts it in his pocket",
+  "reply_tr": {
+   "nl": "Niet weer! Daar gaat onze vakantie.",
+   "de": "Nicht schon wieder! Da ist unser Urlaub weg.",
+   "fr": "Encore ! Adieu nos vacances.",
+   "es": "¡Otra vez no! Adiós a nuestras vacaciones.",
+   "it": "Di nuovo! Addio vacanze.",
+   "pt": "Outra vez não! Lá se vão as nossas férias.",
+   "tr": "Yine mi! Tatil hayal oldu.",
+   "pl": "Znowu! Żegnajcie wakacje.",
+   "uk": "Знову! Прощавай, відпустко.",
+   "ar": "ليس مجددًا! وداعًا لعطلتنا.",
+   "fa": "باز هم! سفرمون پرید.",
+   "hi": "फिर से नहीं! गई हमारी छुट्टी।",
+   "zh": "又来了！我们的假期泡汤了。",
+   "ja": "またか！休暇はおあずけだな。",
+   "ko": "또야! 휴가는 물 건너갔네."
+  }
+ },
+ "c_would_it_be_possible_to_reschedule": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a young woman sick in bed calls to move her hairdresser appointment, holding the appointment card with a scissors drawing",
+  "moment": "In a cosy bedroom: Nika, a young woman with wavy hair, sits in bed under a duvet with a red nose, a thermometer in her mouth and a box of tissues beside her; she holds a phone to her ear with one hand and in the other holds up a small appointment card decorated only with a drawing of scissors and a comb; on the bedside table a cup of tea and crumpled tissues; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "cosy bedroom",
+   "Nika in bed with a red nose and a thermometer in her mouth",
+   "box of tissues and crumpled tissues",
+   "Nika on the phone",
+   "small card with only a scissors and comb drawing",
+   "cup of tea on the bedside table"
+  ],
+  "hook": "the hairdresser card held up next to the thermometer",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "phone screen",
+   "calendar"
+  ],
+  "cast": [
+   "nika"
+  ]
+ },
+ "c_i_take_your_point_but_i_still_think_otherwise": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "two friends sharing a pizza disagree about pineapple: one makes his case, the other nods politely but still picks the pineapple off her slice",
+  "moment": "At a small table in a pizzeria: Adam, a young man with a short beard, holds up a slice of pizza with pineapple pieces and counts his arguments on the fingers of his other hand with an eager face; Nika, a young woman with wavy hair, nods politely with a half smile while calmly picking a piece of pineapple off her own slice with two fingers and putting it on a little pile of pineapple on the side of her plate; a shared pizza on a stand between them; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small table in a pizzeria",
+   "Adam holding up a pineapple pizza slice and counting on his fingers",
+   "Nika nodding politely with a half smile",
+   "Nika picking pineapple off her slice onto a little pile",
+   "shared pizza on a stand between them"
+  ],
+  "hook": "Nika nodding while still piling up the pineapple she removed",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "menus with writing"
+  ],
+  "cast": [
+   "adam",
+   "nika"
+  ],
+  "reply": "Fine, let's agree to disagree.",
+  "reply_show": "Adam laughs, shrugs and holds out his glass to clink",
+  "reply_tr": {
+   "nl": "Goed, we zijn het oneens en dat is prima.",
+   "de": "Na gut, einigen wir uns darauf, dass wir uns uneinig sind.",
+   "fr": "D'accord, restons chacun sur nos positions.",
+   "es": "Vale, aceptemos que no estamos de acuerdo.",
+   "it": "Va bene, restiamo ognuno della nostra idea.",
+   "pt": "Está bem, concordemos em discordar.",
+   "tr": "Tamam, anlaşamadığımızda anlaşalım.",
+   "pl": "Dobra, zgódźmy się, że się nie zgadzamy.",
+   "uk": "Гаразд, залишимося кожен при своїй думці.",
+   "ar": "حسنًا، لنتفق على أننا مختلفان.",
+   "fa": "باشه، قبول کنیم که نظرمون فرق داره.",
+   "hi": "ठीक है, मान लेते हैं कि हमारी राय अलग है।",
+   "zh": "好吧，那就求同存异吧。",
+   "ja": "わかった、意見が違うってことでいいよ。",
+   "ko": "좋아, 서로 생각이 다르다는 걸로 하자."
+  }
+ },
+ "c_i_am_still_waiting_for_a_reply_from_the_office": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a man checks his letterbox yet again and finds it empty, still waiting for the official letter he expects",
+  "moment": "In the hallway of a Dutch house by the front door: Sam, the adult father with glasses, crouches and peers into the empty wire letter basket behind the letterbox flap, where only a small cobweb hangs; he holds a copy of the plain envelope he sent long ago in one hand and sighs; on the hall table behind him lies a tidy pile of only colourful advertising flyers with pictures, no writing; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "hallway by the front door",
+   "Sam crouching and peering into the empty letter basket",
+   "small cobweb in the empty basket",
+   "Sam holding a copy of a plain envelope",
+   "pile of colourful picture flyers on the hall table"
+  ],
+  "hook": "the empty letter basket with a cobweb",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "stamps with writing",
+   "addresses"
+  ],
+  "cast": [
+   "sam"
+  ]
+ },
+ "c_id_like_a_written_apology": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a dry cleaner a woman holds up her favourite sweater, shrunk to doll size, and asks the shrugging owner to put his apology on paper",
+  "moment": "At the counter of a small dry cleaner with clothes on hangers in plastic covers behind it: Leila holds up her turquoise sweater, which has shrunk to the size of a doll's sweater, between two fingers; with her other hand she firmly taps a blank sheet of paper and a pen she has placed on the counter; behind the counter the owner in a waistcoat shrugs with an awkward smile; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "dry cleaner counter with clothes in plastic covers behind",
+   "Leila holding up a tiny shrunken turquoise sweater",
+   "Leila tapping a blank sheet of paper and a pen on the counter",
+   "owner in a waistcoat shrugging with an awkward smile"
+  ],
+  "hook": "the doll-sized shrunken sweater next to the blank paper and pen",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "receipts with writing",
+   "price tags"
+  ],
+  "cast": [
+   "leila"
+  ]
  }
 }
