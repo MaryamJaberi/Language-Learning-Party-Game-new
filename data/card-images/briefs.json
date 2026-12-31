@@ -55653,5 +55653,85 @@
    "nika",
    "adam"
   ]
+ },
+ "c_is_there_a_cancellation_fee": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "a man with his arm in a sling at the gym reception wants to cancel his membership and worries he will have to pay extra",
+  "moment": "At the reception desk of a bright gym, with treadmills and weights in the background: Sam, the adult father with glasses, has his right arm in a blue sling and with his left hand slides his plain gym membership card across the desk; he holds a small coin purse half open and looks worried; behind the desk a friendly receptionist in a sports shirt looks at the card; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "gym reception desk with treadmills and weights behind",
+   "Sam with his arm in a blue sling",
+   "Sam sliding a plain membership card across the desk",
+   "Sam holding a half-open coin purse, worried",
+   "friendly receptionist in a sports shirt"
+  ],
+  "hook": "the arm in a sling and the half-open coin purse next to the membership card",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "logos on shirts",
+   "price lists"
+  ],
+  "cast": [
+   "sam"
+  ],
+  "reply": "No, it's free if you have a doctor's note.",
+  "reply_show": "the receptionist smiles, waves both hands no and points at the sling",
+  "reply_tr": {
+   "nl": "Nee, het is gratis met een briefje van de dokter.",
+   "de": "Nein, mit einem ärztlichen Attest ist es kostenlos.",
+   "fr": "Non, c'est gratuit avec un certificat médical.",
+   "es": "No, es gratis si tiene un justificante médico.",
+   "it": "No, è gratis con un certificato medico.",
+   "pt": "Não, é grátis com um atestado médico.",
+   "tr": "Hayır, doktor raporu varsa ücretsiz.",
+   "pl": "Nie, z zaświadczeniem lekarskim jest za darmo.",
+   "uk": "Ні, з довідкою від лікаря це безкоштовно.",
+   "ar": "لا، الإلغاء مجاني إذا كان لديك تقرير طبي.",
+   "fa": "نه، اگه گواهی پزشک داشته باشید رایگانه.",
+   "hi": "नहीं, डॉक्टर का नोट हो तो मुफ़्त है।",
+   "zh": "不收，有医生证明就免费。",
+   "ja": "いいえ、診断書があれば無料ですよ。",
+   "ko": "아니요, 진단서가 있으면 무료예요."
+  }
+ },
+ "c_the_nearest_hospital_is_ten_minutes_away": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "on a walk in the countryside a man has hurt his ankle and his wife points to the hospital that is visible not far down the road",
+  "moment": "On a country path beside green fields: Omid, an adult man with a thick mustache and no glasses, sits on a low stone wall holding his swollen ankle with a pained face, one walking boot off beside him; Zara, his adult wife with curly dark hair tied up, stands beside him and points along the path to a white hospital building with a big red cross on its roof, close by at the edge of a small town; a bicycle path leads straight to it; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "country path beside green fields",
+   "Omid on a low stone wall holding his swollen ankle, boot off",
+   "Zara pointing along the path",
+   "white hospital building with a red cross on the roof, close by",
+   "short path leading straight to it"
+  ],
+  "hook": "the red-cross hospital clearly close at the end of the path",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "glasses on Omid",
+   "road signs with writing"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ]
  }
 }
