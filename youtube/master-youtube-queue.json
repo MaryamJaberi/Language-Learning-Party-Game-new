@@ -215,7 +215,7 @@
       "durationSec": 30,
       "cefr": "A1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-28T10:07:00Z",
       "title": "چرا توی هلندی «op» می‌پره آخر جمله؟ آزمون ۳ ثانیه‌ای افعال دوتکه #Shorts",
       "description": "توی زبان هلندی بعضی فعل‌ها مثل opbellen (زنگ زدن) وسط جمله نصف می‌شوند!\n\n✅ جملهٔ درست:\nIk bel je morgen op.\n(تنهٔ فعل جایگاه ۲ می‌ماند و پیشوند op می‌رود آخر جمله.)\n\n👇 چالش تو در کامنت: با فعل meegaan (همراه رفتن) جای خالی را پر کن:\nIk ga met je ___.\n\n🎮 همین الگو را رایگان با «چرخ‌های کمکی» توی بازی «دور: زبان» تمرین کن:\n🌐 نسخهٔ وب رایگان (آفلاین‌پذیر): https://maryamjaberi.github.io/Language-Learning-Party-Game/\n📱 نسخهٔ اندروید: https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/releases/latest\n🍎 نسخهٔ اپل (iOS): به‌زودی!\n\n#آموزش_زبان_هلندی #افعال_دوتکه #گرامر_هلندی #دور_زبان #چرخ_کمکی #Shorts",
@@ -230,12 +230,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "m8FOtWQVKFo",
-      "youtubeUrl": "https://youtube.com/shorts/m8FOtWQVKFo",
-      "wasScheduledFor": "2026-12-30T08:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "i4-cgSqwBJA",
+      "youtubeUrl": "https://youtube.com/shorts/i4-cgSqwBJA",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "m8FOtWQVKFo"
+      ],
+      "scheduledFor": "2026-12-31T18:00:00Z",
+      "uploadedSha256": "7c6eca276f7b24fc4ecfd278844a71a32c4e437835494e22cb4a9b61eb95cb76"
     },
     {
       "id": "ep07-gezellig-meaning",
@@ -250,7 +252,7 @@
       "durationSec": 37,
       "cefr": "A2",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-28T10:07:00Z",
       "title": "کلمهٔ gezellig در هلندی یعنی چی که هیچ ترجمهٔ یک‌کلمه‌ای نداره؟ #Shorts",
       "description": "«gezellig» پرکاربردترین کلمهٔ فرهنگ هلند است — ترکیبی از دنج، گرم، صمیمی و کیفِ با هم بودن!\n\n✅ مثال‌های روزمره:\n• Het was heel gezellig! (خیلی خوش گذشت / خیلی صمیمی بود!)\n• Gezellig! Ik kom graag. (چه عالی! با کمال میل میام.)\n• ■ het café · ◆ de avond · ◆ de gezelligheid\n\n👇 چالش تو در کامنت: به نظرت نزدیک‌ترین معادل فارسی برای gezellig چیه؟\n\n🎮 تمرین رایگان اصطلاحات هلندی در «دور: زبان»:\n🌐 نسخهٔ وب رایگان (آفلاین‌پذیر): https://maryamjaberi.github.io/Language-Learning-Party-Game/\n📱 نسخهٔ اندروید: https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/releases/latest\n🍎 نسخهٔ اپل (iOS): به‌زودی!\n\n#آموزش_زبان_هلندی #gezellig #فرهنگ_هلند #دور_زبان #هلندی_روزمره #Shorts",
@@ -264,12 +266,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "r_U9TA6opAE",
-      "youtubeUrl": "https://youtube.com/shorts/r_U9TA6opAE",
-      "wasScheduledFor": "2026-12-30T18:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "qqFysaLStBg",
+      "youtubeUrl": "https://youtube.com/shorts/qqFysaLStBg",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "r_U9TA6opAE"
+      ],
+      "scheduledFor": "2027-01-01T08:00:00Z",
+      "uploadedSha256": "65b88dc6514a6c35c109604d82d7ae28b0f8bb575588d8b8cafedbc337abffdb"
     },
     {
       "id": "ep08-supermarket-pin",
@@ -284,7 +288,7 @@
       "durationSec": 30,
       "cefr": "A1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-28T10:07:00Z",
       "title": "پای صندوقِ سوپرمارکت هلند چی جواب بدی؟ آزمون ۳ ثانیه‌ای Pinnen و Bonnetje #Shorts",
       "description": "دو کلمهٔ ضروریِ هر روز پای صندوق سوپرمارکت در هلند:\n\n✅ Kan ik pinnen? (می‌شه کارت بکشم؟)\n✅ Bonnetje mee? (رسید خرید را می‌برید؟ — ■ het bonnetje)\nاگر رسید نمی‌خوای بگو: Nee hoor, dank je!\n\n👇 چالش تو در کامنت: چرا bonnetje حتماً het می‌گیرد نه de؟\n\n🎮 تمرین رایگان جملات بقا در «دور: زبان»:\n🌐 نسخهٔ وب رایگان (آفلاین‌پذیر): https://maryamjaberi.github.io/Language-Learning-Party-Game/\n📱 نسخهٔ اندروید: https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/releases/latest\n🍎 نسخهٔ اپل (iOS): به‌زودی!\n\n#آموزش_زبان_هلندی #سوپرمارکت_هلند #هلندی_بقا #دور_زبان #Shorts",
@@ -299,12 +303,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "q5YbAsJ4oDw",
-      "youtubeUrl": "https://youtube.com/shorts/q5YbAsJ4oDw",
-      "wasScheduledFor": "2026-12-31T08:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "mjEUAjq1Q-o",
+      "youtubeUrl": "https://youtube.com/shorts/mjEUAjq1Q-o",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "q5YbAsJ4oDw"
+      ],
+      "scheduledFor": "2027-01-01T18:00:00Z",
+      "uploadedSha256": "a5789af971aa93b488591041e729e032d9b80e4411eb6f1f6ed26ea7cde0da15"
     },
     {
       "id": "ep09-omdat-verb-end",
@@ -319,7 +325,7 @@
       "durationSec": 37,
       "cefr": "A2",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-28T10:07:00Z",
       "title": "رازِ omdat در هلندی: چرا بعد از «چون» فعل می‌ره آخرِ جمله؟ #Shorts",
       "description": "بعد از omdat (چون)، فعلِ جمله‌واره مثل آهن‌ربا می‌رود آخرِ جمله!\n\n✅ مثال‌های واقعی:\n• ↳ omdat ik moe ben. (چون خسته‌ام)\n• Ik blijf thuis, ↳ omdat het regent. (توی خونه می‌مونم چون بارون میاد)\n\n👇 چالش تو در کامنت: کدام درست است؟\nomdat ik tijd heb  یا  omdat ik heb tijd؟\n\n🎮 تمرین رایگان با چرخ کمکی جمله‌واره در «دور: زبان»:\n🌐 نسخهٔ وب رایگان (آفلاین‌پذیر): https://maryamjaberi.github.io/Language-Learning-Party-Game/\n📱 نسخهٔ اندروید: https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/releases/latest\n🍎 نسخهٔ اپل (iOS): به‌زودی!\n\n#آموزش_زبان_هلندی #omdat #گرامر_هلندی #دور_زبان #چرخ_کمکی #Shorts",
@@ -334,12 +340,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "hucQk5on1Zs",
-      "youtubeUrl": "https://youtube.com/shorts/hucQk5on1Zs",
-      "wasScheduledFor": "2026-12-31T18:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "7wKa7G-JxWQ",
+      "youtubeUrl": "https://youtube.com/shorts/7wKa7G-JxWQ",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "hucQk5on1Zs"
+      ],
+      "scheduledFor": "2027-01-02T08:00:00Z",
+      "uploadedSha256": "eb3e3fa1f33ef2556a63f45967a4bfdd684549f0c11a4a573aed93e489f0fc66"
     },
     {
       "id": "ep10-alsjeblieft-2meanings",
@@ -354,7 +362,7 @@
       "durationSec": 30,
       "cefr": "A1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-28T10:07:00Z",
       "title": "چرا alsjeblieft هم «لطفاً» است هم «بفرمایید»؟ آزمون ۳ ثانیه‌ای #Shorts",
       "description": "در هلندی alsjeblieft / alstublieft یعنی «اگر خوشتان بیاید» — به همین دلیل هم موقع درخواست (لطفاً) و هم موقع دادن چیزی (بفرمایید) استفاده می‌شود!\n\n✅ خودمانی (تو): alsjeblieft\n✅ رسمی (شما): alstublieft\n\n👇 چالش تو در کامنت: برای دوست صمیمی کدومش بهتره؟ alsjeblieft یا alstublieft؟\n\n🎮 تمرین رایگان در «دور: زبان»:\n🌐 نسخهٔ وب رایگان (آفلاین‌پذیر): https://maryamjaberi.github.io/Language-Learning-Party-Game/\n📱 نسخهٔ اندروید: https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/releases/latest\n🍎 نسخهٔ اپل (iOS): به‌زودی!\n\n#آموزش_زبان_هلندی #alsjeblieft #اشتباهات_هلندی #دور_زبان #Shorts",
@@ -368,12 +376,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "PErzsHRhHmo",
-      "youtubeUrl": "https://youtube.com/shorts/PErzsHRhHmo",
-      "wasScheduledFor": "2027-01-01T08:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "IlVDgfMNfZQ",
+      "youtubeUrl": "https://youtube.com/shorts/IlVDgfMNfZQ",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "PErzsHRhHmo"
+      ],
+      "scheduledFor": "2027-01-02T18:00:00Z",
+      "uploadedSha256": "dd767de516fb5458d261f0dcc62f6534d86929c99e9aec372e2b30cbad5cb5d8"
     },
     {
       "id": "ep11-time-om-op",
@@ -388,7 +398,7 @@
       "durationSec": 37,
       "cefr": "A1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-28T10:07:00Z",
       "title": "قابِ زمان در هلندی: چرا om acht uur ولی op maandag؟ #Shorts",
       "description": "سه قابِ زمان که کل تقویم هلندی را بدون گیج‌شدن می‌بندد:\n\n⏰ ساعت: om acht uur\n📅 روز هفته: op maandag\n🌷 ماه و فصل: in mei / in de zomer\n\n👇 چالش تو در کامنت: برای «روز جمعه» کدومش درسته؟ om vrijdag یا op vrijdag؟\n\n🎮 تمرین رایگان با قابِ زمانِ نقطه‌چین در «دور: زبان»:\n🌐 نسخهٔ وب رایگان (آفلاین‌پذیر): https://maryamjaberi.github.io/Language-Learning-Party-Game/\n📱 نسخهٔ اندروید: https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/releases/latest\n🍎 نسخهٔ اپل (iOS): به‌زودی!\n\n#آموزش_زبان_هلندی #حروف_اضافه_هلندی #گرامر_هلندی #دور_زبان #چرخ_کمکی #Shorts",
@@ -402,12 +412,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "JvZMXGwAwck",
-      "youtubeUrl": "https://youtube.com/shorts/JvZMXGwAwck",
-      "wasScheduledFor": "2027-01-01T18:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "WJkQrvMfC-4",
+      "youtubeUrl": "https://youtube.com/shorts/WJkQrvMfC-4",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "JvZMXGwAwck"
+      ],
+      "scheduledFor": "2027-01-03T08:00:00Z",
+      "uploadedSha256": "5173cf78a03aeb683898325664912a010b716052404f05b03b85674c8488ec89"
     },
     {
       "id": "ep12-doctor-huisarts",
@@ -422,7 +434,7 @@
       "durationSec": 30,
       "cefr": "A1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-28T10:07:00Z",
       "title": "چطور به دکترِ خانواده (huisarts) در هلند زنگ بزنیم؟ آزمون ۳ ثانیه‌ای #Shorts",
       "description": "مهم‌ترین جمله برای وقت گرفتن از پزشک خانواده (◆ de huisarts) در هلند:\n\n✅ Ik wil graag een afspraak maken.\n(در هلندی وقت را «می‌سازیم»: een afspraak maken!)\n✅ Ik heb hoofdpijn. (سردرد دارم.)\n\n👇 چالش تو در کامنت: «وقت گرفتن» با چه فعلی میاد؟ een afspraak ___\n\n🎮 تمرین رایگان جملات مطب و زندگی در هلند در «دور: زبان»:\n🌐 نسخهٔ وب رایگان (آفلاین‌پذیر): https://maryamjaberi.github.io/Language-Learning-Party-Game/\n📱 نسخهٔ اندروید: https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/releases/latest\n🍎 نسخهٔ اپل (iOS): به‌زودی!\n\n#آموزش_زبان_هلندی #huisarts #زندگی_در_هلند #هلندی_بقا #دور_زبان #Shorts",
@@ -436,12 +448,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "1gRCEpOiObc",
-      "youtubeUrl": "https://youtube.com/shorts/1gRCEpOiObc",
-      "wasScheduledFor": "2027-01-02T08:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "79ksYd8gBoU",
+      "youtubeUrl": "https://youtube.com/shorts/79ksYd8gBoU",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "1gRCEpOiObc"
+      ],
+      "scheduledFor": "2027-01-03T18:00:00Z",
+      "uploadedSha256": "56bc4472675f3130166ff0f451acbc307e7c3e729529cbe73091f5c024b1798f"
     },
     {
       "id": "ep13-doe-maar-normaal",
@@ -456,7 +470,7 @@
       "durationSec": 37,
       "cefr": "B1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-28T10:07:00Z",
       "title": "جملهٔ طلاییِ فرهنگ هلند: «Doe maar normaal» یعنی چی و کِی کاربرد داره؟ #Shorts",
       "description": "«Doe maar normaal, dan doe je al gek genoeg» معروف‌ترین جمله برای شناخت فرهنگ سادگی و بی‌تکلفی در هلند است!\n\n✅ کاربردهای روزمرهٔ Doe maar:\n• Doe maar een thee! (یه چای بده بی‌زحمت!)\n• Doe maar rustig! (راحت باش / عجله نکن!)\n\n👇 چالش تو در کامنت: حدس می‌زنی «Doe maar rustig!» دقیقاً چه حسی دارد؟\n\n🎮 تمرین رایگان هلندیِ واقعی در «دور: زبان»:\n🌐 نسخهٔ وب رایگان (آفلاین‌پذیر): https://maryamjaberi.github.io/Language-Learning-Party-Game/\n📱 نسخهٔ اندروید: https://github.com/MaryamJaberi/Language-Learning-Party-Game-new/releases/latest\n🍎 نسخهٔ اپل (iOS): به‌زودی!\n\n#آموزش_زبان_هلندی #فرهنگ_هلند #Doe_maar #دور_زبان #هلندی_روزمره #Shorts",
@@ -470,12 +484,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "fPnpslEPiHo",
-      "youtubeUrl": "https://youtube.com/shorts/fPnpslEPiHo",
-      "wasScheduledFor": "2027-01-02T18:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "zVqKRoMxk88",
+      "youtubeUrl": "https://youtube.com/shorts/zVqKRoMxk88",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "fPnpslEPiHo"
+      ],
+      "scheduledFor": "2027-01-04T08:00:00Z",
+      "uploadedSha256": "1ebf1fdd72bb9c44d81d67d620c3a7755a7849662ed233a352d8fe33a70d0674"
     },
     {
       "id": "ep14-er-mystery",
@@ -490,7 +506,7 @@
       "durationSec": 30,
       "cefr": "A2",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-29T06:37:00Z",
       "pairedCommunityPost": "youtube/week-next-community-quizzes.md#14",
       "title": "این er کوچولو وسط جمله‌های هلندی چیه؟ آزمون ۳ ثانیه‌ای #Shorts",
@@ -506,12 +522,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "dZGLTw4iknY",
-      "youtubeUrl": "https://youtube.com/shorts/dZGLTw4iknY",
-      "wasScheduledFor": "2027-01-03T08:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "Q2rIcWquZJE",
+      "youtubeUrl": "https://youtube.com/shorts/Q2rIcWquZJE",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "dZGLTw4iknY"
+      ],
+      "scheduledFor": "2027-01-04T18:00:00Z",
+      "uploadedSha256": "29aa9eaad24ca8def4b1d0a20c133c3ab8f69abbe5a6f76719d3926ccead21cd"
     },
     {
       "id": "ep15-train-spoor-survival",
@@ -526,7 +544,7 @@
       "durationSec": 37,
       "cefr": "A1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-29T06:37:00Z",
       "pairedCommunityPost": "youtube/week-next-community-quizzes.md#15",
       "title": "توی ایستگاه قطار هلند (NS) چی بپرسی؟ از spoor تا vertraging #Shorts",
@@ -542,12 +560,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "Ze4-504Rd2c",
-      "youtubeUrl": "https://youtube.com/shorts/Ze4-504Rd2c",
-      "wasScheduledFor": "2027-01-03T13:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "40b9iDYgaTw",
+      "youtubeUrl": "https://youtube.com/shorts/40b9iDYgaTw",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "Ze4-504Rd2c"
+      ],
+      "scheduledFor": "2027-01-05T08:00:00Z",
+      "uploadedSha256": "81d84548773bde3b2e88d12699f17afd4a61e6aaf4325ae948a2bfd89bb5ca43"
     },
     {
       "id": "ep16-koffie-verkeerd-trap",
@@ -562,7 +582,7 @@
       "durationSec": 30,
       "cefr": "A1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-29T06:37:00Z",
       "pairedCommunityPost": "youtube/week-next-community-quizzes.md#16",
       "title": "قهوهٔ «اشتباهی» در کافه‌های هلند! رازِ koffie verkeerd #Shorts",
@@ -578,12 +598,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "bgjKtsPx8p0",
-      "youtubeUrl": "https://youtube.com/shorts/bgjKtsPx8p0",
-      "wasScheduledFor": "2027-01-03T18:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "RYoUuYL8wYk",
+      "youtubeUrl": "https://youtube.com/shorts/RYoUuYL8wYk",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "bgjKtsPx8p0"
+      ],
+      "scheduledFor": "2027-01-05T18:00:00Z",
+      "uploadedSha256": "651b1998a66920959effa59168bf8d158f35ac6bc8ceb4dd2d47af856b73ec07"
     },
     {
       "id": "ep17-magic-word-even",
@@ -598,7 +620,7 @@
       "durationSec": 37,
       "cefr": "A2",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-29T06:37:00Z",
       "pairedCommunityPost": "youtube/week-next-community-quizzes.md#18",
       "title": "کلمهٔ جادوییِ even در هلندی: چطور یک جملهٔ خشک را مهربان کنیم؟ #Shorts",
@@ -614,12 +636,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "-dCzyQMbCEE",
-      "youtubeUrl": "https://youtube.com/shorts/-dCzyQMbCEE",
-      "wasScheduledFor": "2027-01-04T08:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "GHA6omxdTo8",
+      "youtubeUrl": "https://youtube.com/shorts/GHA6omxdTo8",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "-dCzyQMbCEE"
+      ],
+      "scheduledFor": "2027-01-06T08:00:00Z",
+      "uploadedSha256": "9419f0f54712a858bb72e48120caa669fb7d3650694c8ab8ec2d59f58482b409"
     },
     {
       "id": "ep18-honger-dorst-koud",
@@ -634,7 +658,7 @@
       "durationSec": 30,
       "cefr": "A1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-30T06:42:00Z",
       "pairedCommunityPost": "youtube/week-next-community-quizzes.md#20",
       "title": "توی هلندی نگو Ik ben honger! آزمون ۳ ثانیه‌ایِ گرسنه، تشنه و سرد #Shorts",
@@ -650,12 +674,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "U2GDA8M_xaQ",
-      "youtubeUrl": "https://youtube.com/shorts/U2GDA8M_xaQ",
-      "wasScheduledFor": "2027-01-04T13:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "OFKgJkM2ES8",
+      "youtubeUrl": "https://youtube.com/shorts/OFKgJkM2ES8",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "U2GDA8M_xaQ"
+      ],
+      "scheduledFor": "2027-01-06T18:00:00Z",
+      "uploadedSha256": "53837953f02bbcb8711be64662ae51080c691448c7ef4b887b1519225aea2190"
     },
     {
       "id": "ep19-hebben-vs-zijn-past",
@@ -670,7 +696,7 @@
       "durationSec": 37,
       "cefr": "A2",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-30T06:42:00Z",
       "pairedCommunityPost": "youtube/week-next-community-quizzes.md#21",
       "title": "کی در گذشتهٔ هلندی hebben می‌آد، کی zijn؟ قانونِ جابه‌جایی #Shorts",
@@ -686,12 +712,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "3_JWRty3Xss",
-      "youtubeUrl": "https://youtube.com/shorts/3_JWRty3Xss",
-      "wasScheduledFor": "2027-01-04T18:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "nk2EuAu2BGU",
+      "youtubeUrl": "https://youtube.com/shorts/nk2EuAu2BGU",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "3_JWRty3Xss"
+      ],
+      "scheduledFor": "2027-01-07T08:00:00Z",
+      "uploadedSha256": "b5fea6b526b2176d6fdac089b1f45aae142091e5d77e206f34818b8239a970aa"
     },
     {
       "id": "ep20-beterschap-gefeliciteerd-survival",
@@ -706,7 +734,7 @@
       "durationSec": 30,
       "cefr": "A1",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-30T06:42:00Z",
       "pairedCommunityPost": "youtube/week-next-community-quizzes.md#22",
       "title": "پیام کوتاه به همکار هلندی: Beterschap یا Gefeliciteerd؟ #Shorts",
@@ -722,12 +750,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "IodhM6JFqR0",
-      "youtubeUrl": "https://youtube.com/shorts/IodhM6JFqR0",
-      "wasScheduledFor": "2027-01-05T08:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "2k8peKL4jx0",
+      "youtubeUrl": "https://youtube.com/shorts/2k8peKL4jx0",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "IodhM6JFqR0"
+      ],
+      "scheduledFor": "2027-01-07T18:00:00Z",
+      "uploadedSha256": "17da638e43e0084e656e24a152205c55d08b64860a31c1bbf61fb398bf84195c"
     },
     {
       "id": "ep21-toch-real-dutch",
@@ -742,7 +772,7 @@
       "durationSec": 37,
       "cefr": "A2",
       "conceptScore": "12/12",
-      "status": "queued",
+      "status": "scheduled",
       "queuedAt": "2026-12-30T06:42:00Z",
       "pairedCommunityPost": "youtube/week-next-community-quizzes.md#23",
       "title": "چرا هلندی‌ها آخر جمله می‌گن «toch?» ۲ معنیِ طلاییِ یک کلمه #Shorts",
@@ -758,12 +788,14 @@
       ],
       "categoryId": "27",
       "language": "fa",
-      "youtubeVideoId": "SrNfuu9j2-o",
-      "youtubeUrl": "https://youtube.com/shorts/SrNfuu9j2-o",
-      "wasScheduledFor": "2027-01-05T13:00:00Z",
-      "onYoutube": "private",
+      "youtubeVideoId": "J3iXN_ayyD4",
+      "youtubeUrl": "https://youtube.com/shorts/J3iXN_ayyD4",
       "layout": 2,
-      "holdReason": "Private since 2026-12-30: waits for approval in the command room (V50)"
+      "oldPrivateIds": [
+        "SrNfuu9j2-o"
+      ],
+      "scheduledFor": "2027-01-08T08:00:00Z",
+      "uploadedSha256": "b6122c724ca5c2a25f1295b9dc41cfd69775d210ef391e900bc9c802f7e1049d"
     }
   ]
 }
