@@ -59553,6 +59553,10 @@
    "total": 8,
    "note": "worried Omid holds his open wallet over tipped-out coins, cards and keys; Zara stands ready with coat and handbag; reads as a lost card in general"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in an office. Adam is smiling. Zara is listening. Adam is the one saying \"I lost my residence permit\" to Zara.",
   "cast": [
    "omid",
@@ -59560,11 +59564,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2319,
@@ -62351,6 +62351,10 @@
    "total": 8,
    "note": "Nika points at the museum, family walks in past an empty desk and cash box, Adam holds his wallet, queue behind; free cue is subtle"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Zara is smiling. Rosa is listening. Zara is the one saying \"The museum is free on the first Sunday\" to Rosa.",
   "cast": [
    "nika",
@@ -62358,11 +62362,7 @@
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 2424,
@@ -68401,14 +68401,17 @@
   "en": "I need to find a new dentist",
   "character": "rosa",
   "file": "c_i_need_to_find_a_new_dentist.webp",
-  "prompt": "Card illustration for the phrase \"I need to find a new dentist\". Setting: in a doctor's examination room. Leila is talking. A doctor is listening. Leila is the one saying \"I need to find a new dentist\" to a doctor. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. The situation must make the meaning of the phrase obvious from faces and body language alone. If any detail above contradicts the meaning of the phrase, follow the phrase. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I need to find a new dentist\". What a learner must understand from the picture alone: a woman with toothache finds her old dentist's practice closed for good, its door shut and the room behind empty. The moment: On a quiet street outside a small dental practice: the shop window shows an empty room with only an unplugged dentist chair and stacked moving boxes, the door is locked with a chain, and a big painted tooth shape above the door is half taken down; Leila holds her swollen cheek with one hand and looks at the closed practice with a pained face; Sam, the adult father with glasses, stands beside her; each person drawn only once; one single scene, not two panels; no children in the picture. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: small dental practice with a big tooth shape above the door, half taken down, window showing an empty room with an unplugged dentist chair and moving boxes, door locked with a chain, Leila holding her swollen cheek, pained, Sam beside her. The detail that makes it stick: the empty dentist chair among moving boxes behind the locked door. Two people talk: the first person says \"I need to find a new dentist\" and the second person answers \"Ask our neighbour, she loves hers.\". Show the answer through action and objects, never as words: Sam points down the street towards a neighbour waving from her front garden. Both people are clearly visible and face each other, so the picture reads as a small dialogue. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, children, signs with writing. Leila is a 45-year-old Moroccan woman with dark hair in a ponytail, kind eyes, turquoise top. Sam is a 48-year-old Iranian-Brazilian engineer with dark hair greying at the temples, rectangular glasses, shirt with rolled sleeves. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a doctor's examination room. Leila is talking. A doctor is listening. Leila is the one saying \"I need to find a new dentist\" to a doctor.",
   "cast": [
-   "leila"
+   "leila",
+   "sam"
   ],
-  "genericSituation": false
+  "genericSituation": false,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2636,
@@ -77593,15 +77596,17 @@
   "en": "I'll message when I'm downstairs",
   "character": "tony",
   "file": "c_ill_message_when_im_downstairs.webp",
-  "prompt": "Card illustration for the phrase \"I'll message when I'm downstairs\": a 35-year-old Brazilian man with a full beard and headphones around his neck, in an everyday situation where someone would say this, with a facial expression and body language that make the meaning clear. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
+  "prompt": "Illustration for a language-learning card for the phrase \"I'll message when I'm downstairs\". What a learner must understand from the picture alone: a young woman leaving her friend's flat waves from the doorway and holds up her phone to show she will send a message once she is down at the street door. The moment: In the open doorway of a flat on an upper floor of a Dutch apartment building in the evening: Nika, a young woman in a coat with a backpack, stands at the top of a long steep staircase going down, holding up her phone with its back to the viewer and pointing down the stairs with her thumb; Adam, a young man with a short beard, leans in the doorway in socks with a mug and gives a thumbs up; each person drawn only once; one single scene, not two panels; no children in the picture. Everyday scene for a phrase: the exact moment someone would say it. Show the REASON for saying it and the listener's reaction. One focal point; everything else plain. Real everyday setting in the Netherlands. Must be visible: open flat door on an upper floor in the evening, long steep staircase going down, Nika in coat and backpack holding up her phone, screen turned away, Nika pointing down the stairs with her thumb, Adam in socks with a mug giving a thumbs up. The detail that makes it stick: Nika holding up her phone at the top of the long staircase. Do not show: text, numbers, letters, signs with writing, writing on papers or screens, logos, clocks, music notes or sound marks, children, phone screen. Nika is a 19-year-old mixed Iranian-Moroccan student girl with wavy hair and a colorful oversized sweater. Adam is a 27-year-old Afghan-Iranian young man with a short beard, tired happy eyes and a grey hoodie. If anything here contradicts the meaning, follow the meaning. Simple flat vector illustration for a language-learning party game card, clean rounded shapes, soft friendly faces, limited palette of lapis blue, saffron yellow and turquoise on a warm cream background, minimal background. Faces in the house style of the reference images: round head, small solid dark oval eyes with one tiny white highlight, no eyelashes, simple thin curved eyebrows, small rounded nose, soft pink circle cheeks, simple curved mouth, no shading or realistic detail on the face, no big cartoon eyes. No text, no letters, no numbers written anywhere, no signs with writing, no speech bubbles.",
   "status": "todo",
   "canvaMediaId": null,
   "situation": "Setting: in a cozy family living room. Adam is smiling. Omid is listening. Adam is the one saying \"I'll message when I'm downstairs\" to Omid.",
   "cast": [
-   "adam",
-   "omid"
+   "nika",
+   "adam"
   ],
-  "genericSituation": true
+  "genericSituation": true,
+  "brief": true,
+  "aspect": "landscape"
  },
  {
   "order": 2968,
@@ -88912,17 +88917,17 @@
    "total": 8,
    "note": "depot worker holds a grey dusty parcel and points at a smudged blue label, Sam with arms crossed; cobweb barely visible"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Sam is smiling. Omid is listening. Sam is the one saying \"The parcel's been sitting at the depot for a week\" to Omid.",
   "cast": [
    "sam"
   ],
   "genericSituation": true,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3400,
@@ -98207,17 +98212,17 @@
    "total": 9,
    "note": "Adam squeezed between two large strangers on a bench, crowd packed behind metal barriers; no clear clinic cue"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a doctor's examination room. Rosa is talking. A doctor is listening. Rosa is the one saying \"The waiting room felt more like a holding pen\" to a doctor. A table and a pen clearly visible.",
   "cast": [
    "adam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 3751,
@@ -105815,17 +105820,17 @@
    "total": 10,
    "note": "Leila pushes back a ribbon voucher with one finger and holds out her blue bank card to the card machine, shoe box on the counter"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a small grocery shop. Marta is smiling and is holding a card. Luca is listening. Marta is the one saying \"Put the refund on the original card, not a voucher\" to Luca.",
   "cast": [
    "leila"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4054,
@@ -111949,17 +111954,17 @@
    "total": 10,
    "note": "Adam on the phone, hand on head, two invitation cards (cake and picnic basket, same sun) with a gift and picnic blanket"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a cozy family living room. Timo looks sad. Leila is listening. Timo is the one saying \"Sorry, I double-booked myself; can we shift to Sunday?\" to Leila.",
   "cast": [
    "adam"
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4300,
@@ -115949,6 +115954,10 @@
    "total": 10,
    "note": "referee scratches his head and points by a ball sunk in a mud puddle on the goal line, muddy players stare, Sam and Omid under one umbrella, Omid shrugs"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: in a green park. Omid is talking. Timo is listening. Omid is the one saying \"The referee was guessing as much as anyone\" to Timo.",
   "cast": [
    "sam",
@@ -115956,11 +115965,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4462,
@@ -120346,6 +120351,10 @@
    "total": 10,
    "note": "endless line of stopped cars to a distant border booth at sunset, Leila with sandwich and thermos, Sam stretching his back, other drivers outside"
   },
+  "size": [
+   720,
+   480
+  ],
   "situation": "Setting: on a train station platform. Marta is smiling. Sofia is listening. Marta is the one saying \"The border queue ate half the afternoon\" to Sofia.",
   "cast": [
    "sam",
@@ -120353,11 +120362,7 @@
   ],
   "genericSituation": false,
   "brief": true,
-  "aspect": "landscape",
-  "size": [
-   720,
-   480
-  ]
+  "aspect": "landscape"
  },
  {
   "order": 4622,

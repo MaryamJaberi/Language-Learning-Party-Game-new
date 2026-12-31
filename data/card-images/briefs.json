@@ -55574,5 +55574,84 @@
   "cast": [
    "adam"
   ]
+ },
+ "c_i_need_to_find_a_new_dentist": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a woman with toothache finds her old dentist's practice closed for good, its door shut and the room behind empty",
+  "moment": "On a quiet street outside a small dental practice: the shop window shows an empty room with only an unplugged dentist chair and stacked moving boxes, the door is locked with a chain, and a big painted tooth shape above the door is half taken down; Leila holds her swollen cheek with one hand and looks at the closed practice with a pained face; Sam, the adult father with glasses, stands beside her; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small dental practice with a big tooth shape above the door, half taken down",
+   "window showing an empty room with an unplugged dentist chair and moving boxes",
+   "door locked with a chain",
+   "Leila holding her swollen cheek, pained",
+   "Sam beside her"
+  ],
+  "hook": "the empty dentist chair among moving boxes behind the locked door",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "signs with writing"
+  ],
+  "cast": [
+   "leila",
+   "sam"
+  ],
+  "reply": "Ask our neighbour, she loves hers.",
+  "reply_show": "Sam points down the street towards a neighbour waving from her front garden",
+  "reply_tr": {
+   "nl": "Vraag het de buurvrouw, zij is heel blij met de hare.",
+   "de": "Frag die Nachbarin, sie ist mit ihrem sehr zufrieden.",
+   "fr": "Demande à la voisine, elle adore le sien.",
+   "es": "Pregúntale a la vecina, está encantada con el suyo.",
+   "it": "Chiedi alla vicina, si trova benissimo col suo.",
+   "pt": "Pergunta à vizinha, ela adora o dela.",
+   "tr": "Komşuya sor, kendi dişçisinden çok memnun.",
+   "pl": "Zapytaj sąsiadkę, jest zachwycona swoim.",
+   "uk": "Спитай сусідку, вона дуже задоволена своїм.",
+   "ar": "اسألي جارتنا، إنها تحب طبيب أسنانها.",
+   "fa": "از همسایه بپرس، از دندون‌پزشکش خیلی راضیه.",
+   "hi": "पड़ोसन से पूछो, उसे अपना डेंटिस्ट बहुत पसंद है।",
+   "zh": "问问邻居吧，她很喜欢她的牙医。",
+   "ja": "お隣さんに聞いてみたら、すごく気に入ってるって。",
+   "ko": "옆집에 물어봐, 자기 치과 엄청 좋아하더라."
+  }
+ },
+ "c_ill_message_when_im_downstairs": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a young woman leaving her friend's flat waves from the doorway and holds up her phone to show she will send a message once she is down at the street door",
+  "moment": "In the open doorway of a flat on an upper floor of a Dutch apartment building in the evening: Nika, a young woman in a coat with a backpack, stands at the top of a long steep staircase going down, holding up her phone with its back to the viewer and pointing down the stairs with her thumb; Adam, a young man with a short beard, leans in the doorway in socks with a mug and gives a thumbs up; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "open flat door on an upper floor in the evening",
+   "long steep staircase going down",
+   "Nika in coat and backpack holding up her phone, screen turned away",
+   "Nika pointing down the stairs with her thumb",
+   "Adam in socks with a mug giving a thumbs up"
+  ],
+  "hook": "Nika holding up her phone at the top of the long staircase",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "phone screen"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ]
  }
 }
