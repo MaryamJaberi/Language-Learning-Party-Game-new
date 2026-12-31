@@ -55334,5 +55334,85 @@
   "cast": [
    "adam"
   ]
+ },
+ "c_the_referee_was_guessing_as_much_as_anyone": {
+  "kind": "scene",
+  "cat": "CAT_SPORTS",
+  "idea": "at a rainy amateur football match the referee cannot see whether the ball crossed the line because it landed in a big muddy puddle, and just guesses",
+  "moment": "On the sideline of a muddy amateur football pitch in grey rain: Sam, the adult father with glasses, and Omid, an adult man with a thick mustache and no glasses, stand under one umbrella; in front of them, on the goal line, the ball sits half hidden in a big brown muddy puddle with a splash; the referee in a black shirt stands over it, squinting, scratching his head with one hand and pointing in a random direction with the other; adult players in mud-splattered shirts look at him in disbelief; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "muddy amateur football pitch in grey rain",
+   "Sam and Omid on the sideline under one umbrella",
+   "ball half hidden in a muddy puddle on the goal line",
+   "referee squinting and scratching his head while pointing",
+   "adult players in muddy shirts looking at him"
+  ],
+  "hook": "the ball lost in the mud puddle on the line while the referee scratches his head",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "glasses on Omid",
+   "numbers on shirts"
+  ],
+  "cast": [
+   "sam",
+   "omid"
+  ],
+  "reply": "At least it's only a friendly.",
+  "reply_show": "Omid laughs and shrugs with both palms up",
+  "reply_tr": {
+   "nl": "Het is tenminste maar een oefenwedstrijd.",
+   "de": "Ist ja zum Glück nur ein Freundschaftsspiel.",
+   "fr": "Au moins, ce n'est qu'un match amical.",
+   "es": "Al menos es solo un amistoso.",
+   "it": "Almeno è solo un'amichevole.",
+   "pt": "Pelo menos é só um amigável.",
+   "tr": "Neyse ki sadece hazırlık maçı.",
+   "pl": "Przynajmniej to tylko sparing.",
+   "uk": "Добре хоч, що це лише товариський матч.",
+   "ar": "على الأقل هي مجرد مباراة ودية.",
+   "fa": "خوبه که فقط یه بازی دوستانه‌ست.",
+   "hi": "शुक्र है कि यह बस एक दोस्ताना मैच है।",
+   "zh": "还好只是场友谊赛。",
+   "ja": "まあ、親善試合だからいいか。",
+   "ko": "그나마 친선 경기라 다행이다."
+  }
+ },
+ "c_put_the_refund_on_the_original_card_not_a_voucher": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a shop counter a woman returning shoes pushes back the gift voucher she is offered and holds out her own bank card instead",
+  "moment": "At the counter of a shoe shop: a shop assistant slides a colourful gift voucher card decorated only with a ribbon pattern across the counter; Leila pushes the voucher back with two fingers and with her other hand holds out her own plain blue bank card towards the card machine; between them on the counter stands an open shoe box with the returned shoes; Leila smiles politely but firmly; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "counter of a shoe shop",
+   "shop assistant sliding a colourful ribbon-pattern voucher card",
+   "Leila pushing the voucher back with two fingers",
+   "Leila holding out her plain blue bank card to the card machine",
+   "open shoe box with returned shoes on the counter"
+  ],
+  "hook": "one hand pushing the voucher away, the other offering the bank card",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "price tags",
+   "receipts with writing"
+  ],
+  "cast": [
+   "leila"
+  ]
  }
 }
