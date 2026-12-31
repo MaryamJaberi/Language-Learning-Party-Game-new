@@ -55098,5 +55098,82 @@
   "cast": [
    "adam"
   ]
+ },
+ "c_the_street_is_closed_for_a_market_until_three": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a couple driving into town find their street blocked by a red-and-white barrier because a weekly market is set up on it",
+  "moment": "Inside a small car seen from the side with the window open: Leila drives, steering wheel on the left, and has stopped right in front of a red-and-white striped road barrier; behind the barrier the street is full of market stalls with striped awnings, fruit crates and people with shopping bags walking in the middle of the road; Sam, the adult father with glasses, sits in the passenger seat and points at the barrier and the stalls; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small car stopped at a red-and-white striped road barrier",
+   "Leila driving, steering wheel on the left",
+   "street behind the barrier full of market stalls with striped awnings and fruit crates",
+   "people with shopping bags walking in the road",
+   "Sam in the passenger seat pointing at the barrier"
+  ],
+  "hook": "the striped barrier with a whole market set up in the street behind it",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "road signs with writing"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ],
+  "reply": "Then let's park here and walk.",
+  "reply_show": "Leila points at an empty parking spot at the side of the road",
+  "reply_tr": {
+   "nl": "Dan parkeren we hier en lopen we.",
+   "de": "Dann parken wir hier und gehen zu Fuß.",
+   "fr": "Alors garons-nous ici et marchons.",
+   "es": "Entonces aparquemos aquí y vayamos andando.",
+   "it": "Allora parcheggiamo qui e andiamo a piedi.",
+   "pt": "Então vamos estacionar aqui e ir a pé.",
+   "tr": "O zaman buraya park edip yürüyelim.",
+   "pl": "To zaparkujmy tutaj i chodźmy pieszo.",
+   "uk": "Тоді припаркуймося тут і підемо пішки.",
+   "ar": "إذن لنركن هنا ونمشي.",
+   "fa": "پس همین‌جا پارک کنیم و پیاده بریم.",
+   "hi": "तो चलो यहीं पार्क करके पैदल चलते हैं।",
+   "zh": "那我们就停在这儿走过去吧。",
+   "ja": "じゃあここに停めて歩こう。",
+   "ko": "그럼 여기 주차하고 걸어가자."
+  }
+ },
+ "c_if_the_trains_were_more_reliable_id_leave_the_car_at_home": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "a man on a crowded station platform watches yet another train stand still, and wishes he could rely on trains instead of driving",
+  "moment": "On a busy Dutch station platform in the morning: Sam, the adult father with glasses and a work bag, stands among a crowd of waiting commuters; a yellow train stands still at the platform with its doors closed and dark windows, a railway worker in an orange vest beside it shrugging with both hands up; Sam holds his car key up in one hand and looks at it with a sigh, as if thinking of the car at home; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "busy station platform with a crowd of waiting commuters",
+   "yellow train standing still with closed doors and dark windows",
+   "railway worker in an orange vest shrugging",
+   "Sam with work bag holding up his car key and sighing"
+  ],
+  "hook": "Sam holding up his car key while the stopped train stays shut",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "departure boards"
+  ],
+  "cast": [
+   "sam"
+  ]
  }
 }
