@@ -55255,5 +55255,84 @@
   "cast": [
    "leila"
   ]
+ },
+ "c_the_museum_is_free_on_the_first_sunday": {
+  "kind": "scene",
+  "cat": "CAT_CITY",
+  "idea": "two friends outside a museum see visitors walking straight in without paying, because entry is free that day",
+  "moment": "On the steps of a grand Dutch museum with columns: Nika, a young woman, points happily at the wide open entrance where a family walks straight in past an empty ticket desk with a closed cash box; Adam, a young man with a short beard, stands next to her holding his wallet and puts it back in his pocket with a surprised grin; behind them a long happy queue of visitors is already forming on the steps; each person drawn only once; one single scene, not two panels; no children in the picture except the family walking in",
+  "show": [
+   "steps of a grand museum with columns",
+   "wide open entrance, family walking straight in",
+   "empty ticket desk with a closed cash box",
+   "Nika pointing happily at the entrance",
+   "Adam putting his wallet back in his pocket",
+   "long queue forming on the steps"
+  ],
+  "hook": "the empty ticket desk with a closed cash box while people walk in",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "banners with writing",
+   "price tags"
+  ],
+  "cast": [
+   "nika",
+   "adam"
+  ],
+  "reply": "Then let's come early, it gets busy.",
+  "reply_show": "Adam nods and points at the long queue already growing behind them",
+  "reply_tr": {
+   "nl": "Laten we dan vroeg komen, het wordt druk.",
+   "de": "Dann lass uns früh kommen, es wird voll.",
+   "fr": "Alors venons tôt, il y a vite du monde.",
+   "es": "Entonces vengamos temprano, se llena.",
+   "it": "Allora veniamo presto, si riempie.",
+   "pt": "Então vamos chegar cedo, fica cheio.",
+   "tr": "O zaman erken gelelim, kalabalık oluyor.",
+   "pl": "To przyjdźmy wcześnie, robi się tłoczno.",
+   "uk": "Тоді прийдімо рано, буде багато людей.",
+   "ar": "إذن لنأتِ باكرًا، يزدحم المكان.",
+   "fa": "پس زود بیایم، شلوغ می‌شه.",
+   "hi": "तो चलो जल्दी आते हैं, भीड़ हो जाती है।",
+   "zh": "那我们早点来吧，人会很多。",
+   "ja": "じゃあ早めに来よう、混むから。",
+   "ko": "그럼 일찍 오자, 붐비거든."
+  }
+ },
+ "c_sorry_i_doublebooked_myself_can_we_shift_to_sunday": {
+  "kind": "scene",
+  "cat": "CAT_SOCIAL",
+  "idea": "a young man realises he has accepted two invitations at the same moment and must ask one friend to move their plan",
+  "moment": "In a small living room: Adam, a young man with a short beard, holds a phone to his ear with an embarrassed grimace and his free hand on his forehead; on the table in front of him lie two invitation cards side by side, one decorated only with a drawing of a birthday cake and the other only with a drawing of a picnic basket, both with the same little sun drawing in the corner showing the same day; a wrapped gift and a picnic blanket lie next to the cards; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small living room",
+   "Adam on the phone with an embarrassed grimace, hand on forehead",
+   "two invitation cards on the table, one with a cake drawing and one with a picnic basket drawing",
+   "same little sun drawing on both cards",
+   "wrapped gift and folded picnic blanket next to them"
+  ],
+  "hook": "two invitations for the same day lying side by side",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "calendar"
+  ],
+  "cast": [
+   "adam"
+  ]
  }
 }
