@@ -55814,5 +55814,86 @@
   "cast": [
    "yusuf"
   ]
+ },
+ "c_apparently_theyre_going_to_raise_taxes_again": {
+  "kind": "scene",
+  "cat": "CAT_SMALLTALK",
+  "idea": "two older men on a park bench chat about the news that taxes will go up again, shown by a newspaper picture of a big coin with an upward arrow",
+  "moment": "On a park bench under a tree: Yusuf, the grandfather with white hair and a flat cap, holds open a newspaper whose pages show only a large drawing of a gold coin with a big red arrow pointing up, no writing; he taps the picture and raises his eyebrows to Omid; Omid, an adult man with a thick mustache and no glasses, sits next to him and groans with a hand on his forehead; pigeons peck at crumbs in front of the bench; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "park bench under a tree",
+   "Yusuf holding a newspaper showing only a gold coin with a red upward arrow",
+   "Yusuf tapping the picture, eyebrows raised",
+   "Omid groaning with a hand on his forehead",
+   "pigeons at their feet"
+  ],
+  "hook": "the newspaper picture of a coin with a big upward arrow",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "glasses on Omid",
+   "headlines"
+  ],
+  "cast": [
+   "yusuf",
+   "omid"
+  ],
+  "reply": "Not again! There goes our holiday.",
+  "reply_show": "Omid sadly folds a small beach holiday brochure with a palm tree picture and puts it in his pocket",
+  "reply_tr": {
+   "nl": "Niet weer! Daar gaat onze vakantie.",
+   "de": "Nicht schon wieder! Da ist unser Urlaub weg.",
+   "fr": "Encore ! Adieu nos vacances.",
+   "es": "¡Otra vez no! Adiós a nuestras vacaciones.",
+   "it": "Di nuovo! Addio vacanze.",
+   "pt": "Outra vez não! Lá se vão as nossas férias.",
+   "tr": "Yine mi! Tatil hayal oldu.",
+   "pl": "Znowu! Żegnajcie wakacje.",
+   "uk": "Знову! Прощавай, відпустко.",
+   "ar": "ليس مجددًا! وداعًا لعطلتنا.",
+   "fa": "باز هم! سفرمون پرید.",
+   "hi": "फिर से नहीं! गई हमारी छुट्टी।",
+   "zh": "又来了！我们的假期泡汤了。",
+   "ja": "またか！休暇はおあずけだな。",
+   "ko": "또야! 휴가는 물 건너갔네."
+  }
+ },
+ "c_would_it_be_possible_to_reschedule": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a young woman sick in bed calls to move her hairdresser appointment, holding the appointment card with a scissors drawing",
+  "moment": "In a cosy bedroom: Nika, a young woman with wavy hair, sits in bed under a duvet with a red nose, a thermometer in her mouth and a box of tissues beside her; she holds a phone to her ear with one hand and in the other holds up a small appointment card decorated only with a drawing of scissors and a comb; on the bedside table a cup of tea and crumpled tissues; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "cosy bedroom",
+   "Nika in bed with a red nose and a thermometer in her mouth",
+   "box of tissues and crumpled tissues",
+   "Nika on the phone",
+   "small card with only a scissors and comb drawing",
+   "cup of tea on the bedside table"
+  ],
+  "hook": "the hairdresser card held up next to the thermometer",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "phone screen",
+   "calendar"
+  ],
+  "cast": [
+   "nika"
+  ]
  }
 }
