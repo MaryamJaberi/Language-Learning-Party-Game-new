@@ -55414,5 +55414,85 @@
   "cast": [
    "leila"
   ]
+ },
+ "c_the_parcels_been_sitting_at_the_depot_for_a_week": {
+  "kind": "scene",
+  "cat": "CAT_SHOPPING",
+  "idea": "at a parcel depot a worker pulls a man's long-lost parcel from the back of a shelf, covered in dust and a cobweb, showing it has been lying there for days",
+  "moment": "At the counter of a small parcel depot with tall metal shelves full of boxes: a depot worker in a uniform vest holds up a brown parcel he has just pulled from the bottom of a shelf; the parcel is grey with dust and has a cobweb with a tiny spider on one corner; Sam, the adult father with glasses, stands at the counter with his arms crossed and eyebrows raised, half annoyed and half amused; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "counter of a parcel depot with tall shelves of boxes",
+   "depot worker holding up a dusty parcel",
+   "grey dust and a cobweb on the parcel corner",
+   "Sam at the counter with arms crossed and eyebrows raised"
+  ],
+  "hook": "the cobweb and thick dust on the parcel",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "labels with writing",
+   "barcodes"
+  ],
+  "cast": [
+   "sam"
+  ],
+  "reply": "Sorry, the label got wet in the rain.",
+  "reply_show": "the worker points at a blurry, smudged blue stain on the parcel label",
+  "reply_tr": {
+   "nl": "Sorry, het etiket is nat geworden in de regen.",
+   "de": "Tut mir leid, das Etikett ist im Regen nass geworden.",
+   "fr": "Désolé, l'étiquette a été mouillée par la pluie.",
+   "es": "Lo siento, la etiqueta se mojó con la lluvia.",
+   "it": "Mi scusi, l'etichetta si è bagnata con la pioggia.",
+   "pt": "Desculpe, a etiqueta molhou-se com a chuva.",
+   "tr": "Kusura bakmayın, etiket yağmurda ıslanmış.",
+   "pl": "Przepraszam, etykieta zamokła na deszczu.",
+   "uk": "Вибачте, етикетка намокла під дощем.",
+   "ar": "آسف، تبلّل الملصق بالمطر.",
+   "fa": "ببخشید، برچسبش زیر بارون خیس شده بود.",
+   "hi": "माफ़ कीजिए, लेबल बारिश में भीग गया था।",
+   "zh": "抱歉，标签被雨淋湿了。",
+   "ja": "すみません、ラベルが雨で濡れてしまって。",
+   "ko": "죄송해요, 라벨이 비에 젖었어요."
+  }
+ },
+ "c_the_border_queue_ate_half_the_afternoon": {
+  "kind": "scene",
+  "cat": "CAT_TRANSPORT",
+  "idea": "a couple stuck in a very long queue of cars at a border checkpoint have got out of their car to eat lunch on the road while the sun sinks",
+  "moment": "On a motorway leading to a border checkpoint booth far in the distance: a very long line of cars stands still, bumper to bumper, as far as the eye can see; Sam and Leila stand outside their small car with its doors open, steering wheel on the left; Leila holds a half-eaten sandwich and a thermos, Sam stretches his back with a tired face; other drivers also stand outside their cars; the sun is low and orange in the sky; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "very long line of cars standing still towards a distant border booth",
+   "Sam and Leila outside their car with doors open, steering wheel on the left",
+   "Leila with a half-eaten sandwich and a thermos",
+   "Sam stretching his back, tired",
+   "other drivers standing outside their cars",
+   "low orange sun"
+  ],
+  "hook": "the endless line of stopped cars with people eating outside them",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "flags with writing",
+   "number plates"
+  ],
+  "cast": [
+   "sam",
+   "leila"
+  ]
  }
 }
