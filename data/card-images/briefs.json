@@ -55225,5 +55225,35 @@
    "ja": "昔はサッカーはファンのものだった。",
    "ko": "예전엔 축구가 팬들을 위한 거였지."
   }
+ },
+ "c_could_you_collect_it_from_the_house_rather_than_the_shop": {
+  "kind": "scene",
+  "cat": "CAT_HOME",
+  "idea": "a woman on the phone asks the repair service to pick up her broken heavy washing machine at home, because she has only a bicycle and cannot bring it to the shop",
+  "moment": "In the narrow hallway of a Dutch home: Leila holds a phone to her ear with one hand and with the other points at a big white washing machine standing in the hall with its door open and a puddle of water under it; through the open front door behind her only her bicycle with a small basket is parked outside, no car; she raises her eyebrows with a hopeful smile; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "narrow hallway of a Dutch home",
+   "Leila on the phone pointing at a big washing machine",
+   "washing machine with open door and a puddle under it",
+   "open front door showing only a bicycle with a small basket outside",
+   "Leila's hopeful face"
+  ],
+  "hook": "the huge washing machine next to the tiny bicycle basket she would have to carry it in",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "phone screen",
+   "car"
+  ],
+  "cast": [
+   "leila"
+  ]
  }
 }
