@@ -55494,5 +55494,85 @@
    "sam",
    "leila"
   ]
+ },
+ "c_i_lost_my_residence_permit": {
+  "kind": "scene",
+  "cat": "CAT_EVERYDAY",
+  "idea": "a man frantically empties his wallet and bag on the table because the small ID-style card that lets him live in the country is missing",
+  "moment": "At a kitchen table at home: Omid, an adult man with a thick mustache and no glasses, has tipped his whole wallet and bag out onto the table: coins, a bank card, keys, receipts without writing; he holds the wallet open showing one empty clear card slot with only the outline of a missing card, and looks up in panic; Zara, his adult wife with a headscarf, stands next to him with a hand on his shoulder; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "kitchen table with wallet and bag contents tipped out",
+   "coins, a bank card and keys scattered",
+   "Omid holding the wallet open at one empty card slot",
+   "Omid's panicked face",
+   "Zara beside him with a hand on his shoulder"
+  ],
+  "hook": "the empty clear card slot in the open wallet",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "glasses on Omid",
+   "flags"
+  ],
+  "cast": [
+   "omid",
+   "zara"
+  ],
+  "reply": "Don't panic, we'll report it at the town hall tomorrow.",
+  "reply_show": "Zara calmly puts on her coat and picks up her handbag by the door",
+  "reply_tr": {
+   "nl": "Geen paniek, we melden het morgen bij het gemeentehuis.",
+   "de": "Keine Panik, wir melden es morgen im Rathaus.",
+   "fr": "Pas de panique, on le déclarera demain à la mairie.",
+   "es": "Tranquilo, mañana lo denunciamos en el ayuntamiento.",
+   "it": "Niente panico, domani lo denunciamo in comune.",
+   "pt": "Calma, amanhã comunicamos na câmara municipal.",
+   "tr": "Panik yapma, yarın belediyeye bildiririz.",
+   "pl": "Bez paniki, jutro zgłosimy to w urzędzie.",
+   "uk": "Без паніки, завтра повідомимо в мерії.",
+   "ar": "لا تقلق، سنبلّغ عنه في البلدية غدًا.",
+   "fa": "نگران نباش، فردا به شهرداری خبر می‌دیم.",
+   "hi": "घबराओ मत, कल नगरपालिका में रिपोर्ट कर देंगे।",
+   "zh": "别慌，明天我们去市政厅报失。",
+   "ja": "慌てないで、明日市役所に届けよう。",
+   "ko": "당황하지 마, 내일 시청에 신고하자."
+  }
+ },
+ "c_the_waiting_room_felt_more_like_a_holding_pen": {
+  "kind": "scene",
+  "cat": "CAT_HEALTH",
+  "idea": "a man in an overcrowded clinic waiting room is squeezed between strangers, with people standing in rows behind metal barriers like cattle",
+  "moment": "In a small, overcrowded clinic waiting room: every plastic chair is taken and more people stand packed shoulder to shoulder behind a metal queue barrier, like animals in a pen; Adam, a young man with a short beard, sits squeezed between two large strangers with his knees pulled up and his elbows tight against his body, looking at the crowd with wide eyes; a single small window high on the wall; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small overcrowded clinic waiting room",
+   "every chair taken",
+   "people packed behind a metal queue barrier",
+   "Adam squeezed between two strangers, elbows tight",
+   "Adam looking at the crowd with wide eyes"
+  ],
+  "hook": "the crowd packed behind the metal barrier like a pen",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "number tickets",
+   "screens"
+  ],
+  "cast": [
+   "adam"
+  ]
  }
 }
