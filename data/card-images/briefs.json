@@ -55020,5 +55020,83 @@
    "sam",
    "leila"
   ]
+ },
+ "c_the_kitchen_sent_it_back_twice_and_it_was_still_wrong": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "in a restaurant a man shows his friend that the steak he ordered well-done is still red inside, even after sending it back to the kitchen twice",
+  "moment": "At a small restaurant table: Omid, an adult man without glasses, has cut his steak open and holds up a piece on his fork that is clearly bright red and raw inside; he looks tired and disappointed; beside his plate lie two crumpled napkins from earlier tries; across the table Leila puts her hand to her forehead in disbelief; in the background a waiter walks away towards the kitchen door; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "small restaurant table",
+   "Omid without glasses holding up a forkful of steak that is red and raw inside",
+   "his tired disappointed face",
+   "Leila across the table, hand on forehead",
+   "waiter in the background walking to the kitchen door"
+  ],
+  "hook": "the cut steak still bright red inside on Omid's fork",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "glasses on Omid"
+  ],
+  "cast": [
+   "omid",
+   "leila"
+  ],
+  "reply": "That's it, let's ask for the manager.",
+  "reply_show": "Leila raises her hand high to call someone over",
+  "reply_tr": {
+   "nl": "Nu is het genoeg, laten we de manager vragen.",
+   "de": "Jetzt reicht's, lass uns nach dem Geschäftsführer fragen.",
+   "fr": "Ça suffit, demandons le responsable.",
+   "es": "Ya basta, pidamos hablar con el encargado.",
+   "it": "Basta così, chiediamo del direttore.",
+   "pt": "Chega, vamos chamar o gerente.",
+   "tr": "Yeter artık, müdürü çağıralım.",
+   "pl": "Dość tego, poprośmy kierownika.",
+   "uk": "Годі, покличмо менеджера.",
+   "ar": "يكفي هذا، لنطلب المدير.",
+   "fa": "دیگه بسه، بیا مدیر رو صدا کنیم.",
+   "hi": "बस बहुत हुआ, चलो मैनेजर को बुलाते हैं।",
+   "zh": "够了，我们叫经理来吧。",
+   "ja": "もういい、店長を呼ぼう。",
+   "ko": "이제 됐어, 매니저를 부르자."
+  }
+ },
+ "c_local_food_is_a_luxury_if_you_work_late": {
+  "kind": "scene",
+  "cat": "CAT_FOOD",
+  "idea": "a man coming home late from work finds the farmers' market stalls already closed and has to buy a plastic-wrapped ready meal instead",
+  "moment": "On a city square in the dark evening: Adam, an adult man with a work backpack and tired face, holds a small plastic-wrapped ready meal from a corner shop; behind him the wooden farmers' market stalls with fresh vegetables are being closed, their canvas covers pulled down, one last crate of red tomatoes being carried away by a stallholder; Adam looks back at the tomatoes with a sigh; each person drawn only once; one single scene, not two panels; no children in the picture",
+  "show": [
+   "city square in the dark evening",
+   "Adam with work backpack holding a plastic-wrapped ready meal",
+   "farmers' market stalls closing, covers pulled down",
+   "stallholder carrying away the last crate of red tomatoes",
+   "Adam looking back with a sigh"
+  ],
+  "hook": "the last crate of fresh tomatoes leaving while Adam holds a plastic ready meal",
+  "avoid": [
+   "text",
+   "numbers",
+   "letters",
+   "signs with writing",
+   "writing on papers or screens",
+   "logos",
+   "clocks",
+   "music notes or sound marks",
+   "children",
+   "price tags"
+  ],
+  "cast": [
+   "adam"
+  ]
  }
 }
