@@ -1,0 +1,120 @@
+{
+  "slug": "ep22-half-drie",
+  "order": 22,
+  "format": "A-story-training-wheels",
+  "playlistKey": "survival",
+  "cefr": "A1",
+  "style": "bauhaus-poster",
+  "audio": "soft-rhodes",
+  "fontHeadline": "Lalezar",
+  "fontBody": "Vazirmatn",
+  "darkMode": false,
+  "palette": {
+    "bg": "#F6E7C8",
+    "primary": "#5B4796",
+    "accent": "#4DB6AE",
+    "ink": "#1E1733",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "half drie ساعت چنده؟ سارا یک ساعت دیر رسید! ساعت گفتن در هلندی #Shorts",
+  "scenes": [
+    {
+      "dur": 6,
+      "img": "s1.jpg",
+      "tag": "وقت آرایشگاه",
+      "dutchBadges": [
+        {
+          "article": "",
+          "word": "half drie",
+          "kind": "time"
+        }
+      ],
+      "line": "آرایشگر به سارا گفت:\n⁦Tot morgen, half drie!⁩",
+      "sub": "یعنی تا فردا، ولی ساعت چند؟"
+    },
+    {
+      "dur": 6,
+      "img": "s2.jpg",
+      "tag": "فکر سارا",
+      "line": "سارا با خودش گفت: ⁦half⁩ یعنی نیم،\n⁦drie⁩ یعنی سه. پس سه و نیم!",
+      "sub": "تو هم همین فکر را کردی؟"
+    },
+    {
+      "dur": 6.5,
+      "img": "s3.jpg",
+      "tag": "فردا، سه و نیم",
+      "line": "سه و نیم رسید، ولی یکی دیگر\nروی صندلی نشسته بود.",
+      "sub": "آرایشگر گفت: «وقتت یک ساعت پیش بود!»"
+    },
+    {
+      "dur": 7,
+      "img": "s4.jpg",
+      "tag": "معنی درست",
+      "dutchBadges": [
+        {
+          "article": "half drie =",
+          "word": "2:30",
+          "kind": "time"
+        }
+      ],
+      "line": "⁦half drie⁩ یعنی نیم ساعت مانده به سه.",
+      "sub": "پس می‌شود دو و نیم، نه سه و نیم."
+    },
+    {
+      "dur": 7,
+      "img": "s5.jpg",
+      "tag": "چرا؟",
+      "slots": [
+        {
+          "caption": "دو",
+          "word": "2:00",
+          "kind": "neutral"
+        },
+        {
+          "caption": "half drie",
+          "word": "2:30",
+          "kind": "time"
+        },
+        {
+          "caption": "سه",
+          "word": "3:00",
+          "kind": "neutral"
+        }
+      ],
+      "line": "هلندی‌ها ساعتِ جلوتر را می‌گویند.",
+      "sub": "نصفِ راه تا سه را رفته‌ایم؛ نیم ساعت مانده."
+    },
+    {
+      "dur": 6.5,
+      "img": "s6.jpg",
+      "tag": "دفعهٔ بعد",
+      "dutchBadges": [
+        {
+          "article": "half vier =",
+          "word": "3:30",
+          "kind": "time"
+        }
+      ],
+      "line": "دفعهٔ بعد وقتش ⁦half vier⁩ بود.\nسه و نیم رفت و درست سر وقت رسید.",
+      "sub": "نیم ساعت مانده به چهار."
+    },
+    {
+      "dur": 7.5,
+      "img": "s7.jpg",
+      "tag": "نوبت تو",
+      "line": "⁦Ik ben er rond half acht.⁩\nمن حدودِ چه ساعتی آنجا هستم؟",
+      "sub": "جواب را کامنت کن 👇\nتمرین رایگان در «دور: زبان»"
+    }
+  ]
+}
