@@ -363,8 +363,6 @@ function drawFrame(ep, imgs, t, totalDur) {
     acc += d;
   }
   const sc = ep.scenes[sceneIdx];
-  const scDur = sc.dur || 9;
-  const p = Math.min(1, localT / scDur);
   const pal = ep.palette || { bg: '#F4EFE6', primary: '#C85A32', accent: '#0369A1', ink: '#1E1B18', de: '#0369A1', het: '#DC2626', verb: '#4338CA' };
   const isDark = Boolean(ep.darkMode);
   const headFont = ep.fontHeadline ? `'${ep.fontHeadline}', 'Vazirmatn', system-ui` : `'Lalezar', 'Vazirmatn', system-ui`;
@@ -378,22 +376,13 @@ function drawFrame(ep, imgs, t, totalDur) {
   // 2. Scene artwork positioned cleanly below the top text safe area
   const img = imgs[sceneIdx];
   if (img && img.naturalWidth > 0) {
-    let mp = p;
-    if (styleCode === 'clay-stopmotion') {
-      mp = Math.floor(p * 10 * scDur / 3) / Math.max(1, Math.floor(10 * scDur / 3));
-    } else if (styleCode === 'paper-collage') {
-      mp = Math.floor(p * 48) / 48;
-    } else if (styleCode === 'bauhaus-poster') {
-      mp = easeOutCubic(Math.min(1, p * 1.4)) * 0.7 + p * 0.3;
-    } else if (styleCode === 'notebook-doodle') {
-      mp = Math.floor(p * 24) / 24;
-    }
-    const scale = 1.03 + mp * (styleCode === 'bauhaus-poster' ? 0.05 : 0.06);
+    // V18: تصویر ثابت می‌ماند؛ زوم و جابه‌جایی پله‌ای لرزش می‌ساخت
+    const scale = 1.05;
     const iw = img.naturalWidth, ih = img.naturalHeight;
     const baseScale = Math.max(W / iw, H / ih) * scale;
     const dw = iw * baseScale, dh = ih * baseScale;
-    const dx = (W - dw) / 2 + (sceneIdx % 2 === 0 ? -1 : 1) * (mp - 0.5) * 16;
-    const dy = (H - dh) / 2 - (mp - 0.5) * 12 + ART_SHIFT;
+    const dx = (W - dw) / 2;
+    const dy = (H - dh) / 2 + ART_SHIFT;
 
     const fadeIn = Math.min(1, localT / (styleCode === 'bauhaus-poster' ? 0.2 : 0.35));
     ctx.save();
@@ -649,11 +638,9 @@ function drawFrame(ep, imgs, t, totalDur) {
 
       for (let bi = 0; bi < pills.length; bi++) {
         const b = pills[bi];
-        const pulse = 1 + Math.sin(localT * 3.2 + bi * 1.4) * 0.015;
         const col = badgeColors(b.kind || 'de', pal, isDark);
         ctx.save();
         ctx.translate(x + b.w / 2, badgeY + 37);
-        ctx.scale(pulse, pulse);
         ctx.shadowColor = 'rgba(0, 0, 0, 0.22)';
         ctx.shadowBlur = 16;
         ctx.shadowOffsetY = 6;
