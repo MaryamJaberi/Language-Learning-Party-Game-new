@@ -1,0 +1,104 @@
+{
+  "slug": "ep23-voorschieten-trakteren",
+  "order": 23,
+  "format": "A-story-training-wheels",
+  "playlistKey": "real_dutch",
+  "cefr": "A2",
+  "style": "risograph-print",
+  "audio": "soft-rhodes",
+  "fontHeadline": "Baloo Bhaijaan 2",
+  "fontBody": "Readex Pro",
+  "darkMode": false,
+  "palette": {
+    "bg": "#FBF1DC",
+    "primary": "#22346B",
+    "accent": "#F2704A",
+    "ink": "#1B2444",
+    "de": "#0369A1",
+    "het": "#DC2626",
+    "verb": "#4338CA"
+  },
+  "subColor": "#2A2F45",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "همکار هلندی پول قهوه را داد، شب پسش خواست! voorschieten یا trakteren؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 6.5,
+      "img": "s1.jpg",
+      "tag": "کافهٔ کنار اداره",
+      "line": "نیما با همکارش لوته قهوه خورد.\nلوته حساب کرد و گفت:",
+      "sub": "یعنی نیما مهمانِ او بود؟",
+      "dutchBadges": [
+        {
+          "article": "",
+          "word": "Ik schiet het even voor!",
+          "kind": "verb"
+        }
+      ]
+    },
+    {
+      "dur": 5.5,
+      "img": "s2.jpg",
+      "tag": "فکر نیما",
+      "line": "نیما با خودش گفت:\nچه مهربان! مهمانم کرد.",
+      "sub": "تو هم همین فکر را کردی؟"
+    },
+    {
+      "dur": 6.5,
+      "img": "s3.jpg",
+      "tag": "همان شب، خانه",
+      "line": "شب، لوته برایش پیام فرستاد:\nلطفاً پول قهوه‌ات را بده!",
+      "sub": "در هلند عادی است؛ به این پیام می‌گویند ⁦Tikkie⁩."
+    },
+    {
+      "dur": 7.5,
+      "img": "s4.jpg",
+      "tag": "معنی درست",
+      "line": "⁦Ik schiet het voor⁩ یعنی:\nالان من می‌دهم، بعد پسم بده.",
+      "sub": "فعلش ⁦voorschieten⁩ است؛ ⁦voor⁩ می‌رود آخر جمله.",
+      "dutchBadges": [
+        {
+          "article": "",
+          "word": "voorschieten",
+          "kind": "verb"
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "img": "s5.jpg",
+      "tag": "مهمان کردن",
+      "line": "اگر لوته مهمانش کرده بود،\nاین را می‌گفت.",
+      "sub": "یعنی مهمانِ من؛ لازم نیست پس بدهی.",
+      "dutchBadges": [
+        {
+          "article": "",
+          "word": "Ik trakteer!",
+          "kind": "verb"
+        }
+      ]
+    },
+    {
+      "dur": 6.5,
+      "img": "s6.jpg",
+      "tag": "هفتهٔ بعد",
+      "line": "نیما پول را پس داد. هفتهٔ بعد\nخودش گفت: ⁦Ik trakteer!⁩",
+      "sub": "لوته خندید. این بار کسی پیامی نفرستاد."
+    },
+    {
+      "dur": 7.5,
+      "img": "s7.jpg",
+      "tag": "نوبت تو",
+      "line": "دوستت در بستنی‌فروشی می‌گوید:\n⁦Kun jij het even voorschieten?⁩",
+      "sub": "از تو چه می‌خواهد؟ کامنت کن 👇\nتمرین رایگان در «دور: زبان»"
+    }
+  ]
+}
