@@ -1,0 +1,97 @@
+{
+  "slug": "ep24-weten-vs-kennen",
+  "order": 24,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "persian_traps",
+  "cefr": "A2",
+  "style": "watercolor-tale",
+  "audio": "kalimba-warm",
+  "fontHeadline": "El Messiri",
+  "fontBody": "Vazirmatn",
+  "headlineSize": 35,
+  "subSize": 28,
+  "darkMode": false,
+  "scrimColor": "#FAF5EB",
+  "palette": {
+    "bg": "#FAF5EB",
+    "primary": "#1F6F78",
+    "accent": "#C85A32",
+    "ink": "#1A262B",
+    "de": "#0369A1",
+    "het": "#B91C1C",
+    "verb": "#3730A3"
+  },
+  "moodNote": "کنجکاوی گرم و صمیمی روی پل کانال اوترخت؛ موسیقی کالیمبای آرام و شفاف (V34).",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "توی هلندی «دوستم را می‌شناسم»: weet یا ken؟ آزمون ۳ ثانیه‌ای #Shorts",
+  "scenes": [
+    {
+      "dur": 6.8,
+      "img": "c01.jpg",
+      "tag": "آزمون کنار کانال اوترخت",
+      "quiz": {
+        "startAt": 1.0,
+        "duration": 3.0,
+        "revealAt": 4.2,
+        "answer": "B",
+        "options": [
+          { "key": "A", "text": "Ik weet mijn vriend.", "dir": "ltr", "size": 29 },
+          { "key": "B", "text": "Ik ken mijn vriend.", "dir": "ltr", "size": 29 },
+          { "key": "C", "text": "Ik ben mijn vriend.", "dir": "ltr", "size": 29 }
+        ]
+      },
+      "line": "«دوستم را می‌شناسم» کدام است؟",
+      "sub": "۳ ثانیه حدس بزن؛ جواب الان روشن می‌شود!"
+    },
+    {
+      "dur": 6.0,
+      "img": "c02.jpg",
+      "tag": "جواب B · شناختن آدم و جا",
+      "dutchBadges": [
+        { "article": "◆ de vriend", "word": "kennen", "kind": "de" },
+        { "article": "◆ de stad", "word": "kennen", "kind": "de" }
+      ],
+      "line": "آدم‌ها و شهرها را\nبا \u2066kennen\u2069 می‌شناسیم!",
+      "sub": "\u2066Ik ken mijn vriend.\u2069 (دوستم را می‌شناسم)"
+    },
+    {
+      "dur": 6.5,
+      "img": "c03.jpg",
+      "tag": "راز تفاوت · دانستن یک خبر",
+      "dutchBadges": [
+        { "article": "■ het antwoord", "word": "weten", "kind": "het" },
+        { "article": "■ het adres", "word": "weten", "kind": "het" }
+      ],
+      "line": "خبر و اطلاعات را\nبا \u2066weten\u2069 می‌گوییم!",
+      "sub": "\u2066Ik weet het antwoord.\u2069 (جوابش را می‌دانم)"
+    },
+    {
+      "dur": 6.5,
+      "img": "c04.jpg",
+      "tag": "تلهٔ رایج در مکالمه",
+      "dutchBadges": [
+        { "article": "", "word": "⊘ Ik weet het niet.", "kind": "neg" }
+      ],
+      "line": "وقتی یک خبر را نمی‌دانی:\n\u2066Ik weet het niet.\u2069",
+      "sub": "اینجا \u2066ken\u2069 نگو؛ چون منظور آدم یا شهر نیست."
+    },
+    {
+      "dur": 7.0,
+      "img": "c05.jpg",
+      "tag": "نوبت تو · دور: زبان",
+      "dutchBadges": [
+        { "article": "◆ de stad", "word": "ken / weet ?", "kind": "de" }
+      ],
+      "line": "«این شهر را خوب می‌شناسم»:\n\u2066Ik ___ deze stad goed.\u2069",
+      "sub": "\u2066ken\u2069 یا \u2066weet\u2069؟ کامنت کن!\nتمرین رایگان در «دور: زبان»"
+    }
+  ]
+}

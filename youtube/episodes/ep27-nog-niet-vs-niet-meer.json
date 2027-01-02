@@ -1,0 +1,101 @@
+{
+  "slug": "ep27-nog-niet-vs-niet-meer",
+  "order": 27,
+  "format": "A-story-training-wheels",
+  "playlistKey": "training_wheels",
+  "cefr": "A1",
+  "style": "paper-collage",
+  "audio": "soft-rhodes",
+  "fontHeadline": "Lalezar",
+  "fontBody": "Estedad",
+  "headlineSize": 36,
+  "subSize": 28,
+  "darkMode": false,
+  "scrimColor": "#F3ECE1",
+  "palette": {
+    "bg": "#F3ECE1",
+    "primary": "#1F5E5B",
+    "accent": "#C24E32",
+    "ink": "#1B1E1B",
+    "de": "#0369A1",
+    "het": "#B91C1C",
+    "verb": "#3730A3"
+  },
+  "moodNote": "آرامش و اطمینان خاطر در نور روز؛ کیبورد رودز نرم و روان (V34).",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "فرق nog niet و niet meer در هلندی: «هنوز نه» یا «دیگه نه»؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 6.2,
+      "img": "c01.jpg",
+      "tag": "دو عبارت شبیه، دو زمان فرق‌دار",
+      "dutchBadges": [
+        { "article": "⊘", "word": "nog niet", "kind": "neg" },
+        { "article": "⊘", "word": "niet meer", "kind": "neg" }
+      ],
+      "line": "همکار پرسید: «کارت تمام شد؟»\n\u2066nog niet\u2069 بگویم یا \u2066niet meer\u2069؟",
+      "sub": "هر دو با \u2066niet\u2069 هستند، ولی زمانشان کاملاً فرق دارد."
+    },
+    {
+      "dur": 6.5,
+      "img": "c02.jpg",
+      "tag": "معنیِ \u2066nog niet\u2069",
+      "dutchBadges": [
+        { "article": "هنوز نه", "word": "nog niet", "kind": "neg" },
+        { "article": "■ het", "word": "werk", "kind": "het" }
+      ],
+      "line": "\u2066nog niet\u2069 یعنی «هنوز نه»:\nکار ادامه دارد و در راه است.",
+      "sub": "\u2066Ze is nog niet klaar met haar werk.\u2069"
+    },
+    {
+      "dur": 6.5,
+      "img": "c03.jpg",
+      "tag": "معنیِ \u2066niet meer\u2069",
+      "dutchBadges": [
+        { "article": "دیگه نه", "word": "niet meer", "kind": "neg" }
+      ],
+      "line": "\u2066niet meer\u2069 یعنی «دیگه نه»:\nقبلاً بوده، اما حالا تمام شده!",
+      "sub": "مثال روزمره: \u2066Het regent niet meer.\u2069 (دیگه بارون نمیاد)"
+    },
+    {
+      "dur": 6.8,
+      "img": "c04.jpg",
+      "tag": "تصویر ذهنیِ یک‌ثانیه‌ای",
+      "slots": [
+        { "caption": "هنوز نه (منتظر)", "word": "nog niet", "kind": "time" },
+        { "caption": "دیگه نه (تمام)", "word": "niet meer", "kind": "neg" }
+      ],
+      "line": "راز ساده در یک نگاه:\nمنتظرش هستی یا تمام شده؟",
+      "sub": "هنوز تصمیم نگرفته‌ام: \u2066Ik heb nog niet besloten.\u2069"
+    },
+    {
+      "dur": 6.5,
+      "img": "c05.jpg",
+      "tag": "مثال واقعی در فرودگاه",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "bagage", "kind": "de" },
+        { "article": "هنوز نه", "word": "nog niet", "kind": "neg" }
+      ],
+      "line": "پای نوارِ چمدان می‌گویی:\n\u2066Mijn bagage is er nog niet.\u2069",
+      "sub": "«چمدانم هنوز نیامده» — چون منتظرش هستی!"
+    },
+    {
+      "dur": 7.0,
+      "img": "c06.jpg",
+      "tag": "نوبت تو · دور: زبان",
+      "dutchBadges": [
+        { "article": "نوبت تو", "word": "nog niet / niet meer", "kind": "neg" }
+      ],
+      "line": "«ما هنوز تصمیم نگرفته‌ایم»:\n\u2066We hebben ___ besloten.\u2069",
+      "sub": "\u2066nog niet\u2069 یا \u2066niet meer\u2069؟ کامنت کن!\nتمرین رایگان در «دور: زبان»"
+    }
+  ]
+}

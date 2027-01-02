@@ -1,0 +1,103 @@
+{
+  "slug": "ep25-graag-liever-liefst",
+  "order": 25,
+  "format": "A-story-training-wheels",
+  "playlistKey": "real_dutch",
+  "cefr": "A2",
+  "style": "clay-stopmotion",
+  "audio": "felt-piano",
+  "fontHeadline": "Marhey",
+  "fontBody": "Estedad",
+  "headlineSize": 34,
+  "subSize": 28,
+  "darkMode": false,
+  "scrimColor": "#FBECC8",
+  "palette": {
+    "bg": "#FBECC8",
+    "primary": "#B84323",
+    "accent": "#3B6E75",
+    "ink": "#20271E",
+    "de": "#0369A1",
+    "het": "#B91C1C",
+    "verb": "#3730A3"
+  },
+  "moodNote": "گرمای مهمانی خانگی و گفت‌وگوی صمیمی؛ پیانوی نمدی نرم و دلنشین (V34).",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "سه پلهٔ سلیقه در هلندی: graag، liever و het liefst یعنی چی؟ #Shorts",
+  "scenes": [
+    {
+      "dur": 6.2,
+      "img": "c01.jpg",
+      "tag": "مهمانی در خانهٔ دان",
+      "dutchBadges": [
+        { "article": "پلهٔ ۱", "word": "graag", "kind": "verb" },
+        { "article": "◆ de koffie", "word": "Ja, graag!", "kind": "de" }
+      ],
+      "line": "دان پرسید: «قهوه می‌خوری؟»\nآرش گفت: \u2066Ja, graag!\u2069",
+      "sub": "«بله، با کمال میل!» — گرم‌تر از یک \u2066Ja\u2069 ساده."
+    },
+    {
+      "dur": 6.5,
+      "img": "c02.jpg",
+      "tag": "اگر گزینهٔ دیگری می‌خواهی",
+      "dutchBadges": [
+        { "article": "پلهٔ ۲", "word": "liever", "kind": "verb" },
+        { "article": "◆ de thee", "word": "thee", "kind": "de" }
+      ],
+      "line": "چای را ترجیح می‌دهی؟\nبگو: \u2066Ik drink liever thee.\u2069",
+      "sub": "\u2066liever\u2069 یعنی «ترجیح می‌دهم»؛ مؤدبانه و طبیعی."
+    },
+    {
+      "dur": 6.5,
+      "img": "c03.jpg",
+      "tag": "جای \u2066liever\u2069 بعد از فعل دوم",
+      "slots": [
+        { "caption": "فاعل", "word": "Ik", "kind": "neutral" },
+        { "caption": "فعل دوم", "word": "blijf", "kind": "verb" },
+        { "caption": "ترجیح", "word": "liever", "kind": "time" }
+      ],
+      "line": "فعل می‌ماند جایگاه دوم:\n\u2066Ik blijf liever thuis.\u2069",
+      "sub": "ترجیح می‌دهم خانه بمانم؛ خیلی کوتاه و روان."
+    },
+    {
+      "dur": 6.8,
+      "img": "c04.jpg",
+      "tag": "هر سه پله در یک نگاه",
+      "slots": [
+        { "caption": "دوست دارم", "word": "graag", "kind": "neutral" },
+        { "caption": "بیشتر", "word": "liever", "kind": "time" },
+        { "caption": "از همه بیشتر", "word": "het liefst", "kind": "het" }
+      ],
+      "line": "نردبانِ سلیقه در هلندی:\n\u2066graag → liever → het liefst\u2069",
+      "sub": "با همین سه واژه، سلیقه‌ات دقیق منتقل می‌شود."
+    },
+    {
+      "dur": 6.5,
+      "img": "c05.jpg",
+      "tag": "«نه» گفتنِ مؤدبانه",
+      "dutchBadges": [
+        { "article": "مؤدبانه", "word": "Liever niet.", "kind": "neg" }
+      ],
+      "line": "برای «ترجیحاً نه» خیلی ساده بگو:\n\u2066Liever niet.\u2069",
+      "sub": "وقتی هوا بارانی است و پیشنهاد دوچرخه می‌دهند!"
+    },
+    {
+      "dur": 7.0,
+      "img": "c06.jpg",
+      "tag": "نوبت تو · دور: زبان",
+      "dutchBadges": [
+        { "article": "◆ de thee", "word": "graag / liever ?", "kind": "de" }
+      ],
+      "line": "عصر بارانی، بین قهوه و چای:\n\u2066Ik drink ___ thee.\u2069",
+      "sub": "\u2066graag\u2069 یا \u2066liever\u2069؟ کامنت کن!\nتمرین رایگان در «دور: زبان»"
+    }
+  ]
+}

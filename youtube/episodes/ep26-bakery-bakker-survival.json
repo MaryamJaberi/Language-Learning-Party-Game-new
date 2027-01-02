@@ -1,0 +1,97 @@
+{
+  "slug": "ep26-bakery-bakker-survival",
+  "order": 26,
+  "format": "B-hourglass-quiz",
+  "playlistKey": "survival",
+  "cefr": "A1",
+  "style": "cyanotype-blueprint",
+  "audio": "music-box",
+  "fontHeadline": "Baloo Bhaijaan 2",
+  "fontBody": "Readex Pro",
+  "headlineSize": 35,
+  "subSize": 28,
+  "darkMode": true,
+  "scrimColor": "#062336",
+  "palette": {
+    "bg": "#07314A",
+    "primary": "#D97706",
+    "accent": "#38BDF8",
+    "ink": "#FFF7DC",
+    "de": "#38BDF8",
+    "het": "#FCA5A5",
+    "verb": "#A5B4FC"
+  },
+  "moodNote": "آرامشِ گرمِ صبحِ زود در نانوایی محله؛ جعبه‌موسیقی ملایم و امیدوارکننده (V34).",
+  "conceptTest": {
+    "q1_clear_in_5s": 2,
+    "q2_cause_effect_one_frame": 2,
+    "q3_simple_rule_before_end": 2,
+    "q4_real_dutch_life": 2,
+    "q5_one_watch_plus_comment": 2,
+    "q6_accuracy_and_soft_cta": 2,
+    "total": 12
+  },
+  "title": "توی نانوایی هلند (bakker) چی بگیم؟ آزمون ۳ ثانیه‌ای خرید صبح #Shorts",
+  "scenes": [
+    {
+      "dur": 6.8,
+      "img": "c01.jpg",
+      "tag": "صبح در نانوایی محله",
+      "quiz": {
+        "startAt": 1.0,
+        "duration": 3.0,
+        "revealAt": 4.2,
+        "answer": "B",
+        "options": [
+          { "key": "A", "text": "twee broden", "dir": "ltr", "size": 30 },
+          { "key": "B", "text": "twee broodjes", "dir": "ltr", "size": 30 },
+          { "key": "C", "text": "twee kaas", "dir": "ltr", "size": 30 }
+        ]
+      },
+      "line": "«دو تا نون کوچیک، لطفاً» کدام است؟",
+      "sub": "۳ ثانیه حدس بزن؛ به پسوند آخر دقت کن!"
+    },
+    {
+      "dur": 6.0,
+      "img": "c02.jpg",
+      "tag": "جواب B · جادوی \u2066-je\u2069",
+      "dutchBadges": [
+        { "article": "■ het", "word": "brood", "kind": "het" },
+        { "article": "■ -je", "word": "broodje", "kind": "het" }
+      ],
+      "line": "\u2066Ik wil graag twee broodjes, alstublieft.\u2069",
+      "sub": "نان بزرگ \u2066het brood\u2069؛ نان کوچک \u2066het broodje\u2069."
+    },
+    {
+      "dur": 6.5,
+      "img": "c03.jpg",
+      "tag": "سؤال همیشگی نانوا",
+      "dutchBadges": [
+        { "article": "سؤال روزمره", "word": "Anders nog iets?", "kind": "de" }
+      ],
+      "line": "نانوا با لبخند می‌پرسد:\n\u2066Anders nog iets?\u2069",
+      "sub": "یعنی «چیز دیگری هم لازم دارید؟»"
+    },
+    {
+      "dur": 6.5,
+      "img": "c04.jpg",
+      "tag": "ادامهٔ خرید و پرداخت",
+      "dutchBadges": [
+        { "article": "◆ de", "word": "koffie", "kind": "de" },
+        { "article": "فعل", "word": "pinnen", "kind": "verb" }
+      ],
+      "line": "\u2066Een croissant en een koffie, alstublieft.\u2069",
+      "sub": "برای کارت کشیدن بگو: \u2066Kan ik pinnen?\u2069"
+    },
+    {
+      "dur": 7.0,
+      "img": "c05.jpg",
+      "tag": "نوبت تو · دور: زبان",
+      "dutchBadges": [
+        { "article": "■ -je", "word": "het broodje", "kind": "het" }
+      ],
+      "line": "چرا واژهٔ \u2066broodje\u2069\nهمیشه \u2066het\u2069 می‌گیرد، نه \u2066de\u2069؟",
+      "sub": "دلیلش را کامنت کن!\nتمرین رایگان در «دور: زبان»"
+    }
+  ]
+}
