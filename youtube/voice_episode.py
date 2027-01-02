@@ -1,12 +1,14 @@
 # -*- coding: utf-8 -*-
 """Generate 100%-locked per-scene Persian+Dutch voiceover via Gemini 2.5 Flash Preview TTS (Leda).
-Implements V36:
-  - Separate TTS call per scene (zero cross-scene drift; every word stays strictly on its own card).
-  - Quiz scenes: narrator reads question + options, then PAUSES for the full 3-second countdown
-    (sc.quiz.startAt / revealAt dynamically aligned to speech end + 3.0s silence + chime + 2.0s reveal).
+Implements V33 & V36:
+  - V33: Spoken-only Dutch ABN phonetic normalization so Persian TTS NEVER misreads Dutch words
+    with English phonetics (e.g., graag -> خراخ, NOT گراگ; huisarts -> هاوس‌آرتس; hoofdpijn -> هوفت‌پَین).
+    On-screen captions stay in authentic Dutch spelling!
+  - V36: Separate TTS call per scene (zero cross-scene drift) + exact 3-second silent countdown pause
+    in quiz scenes (sc.quiz.startAt / revealAt dynamically aligned to speech end + 3.0s silence + chime).
 Reads API key from ~/.gemini/antigravity/scratch/youtube-secrets/gemini_api_key.txt (NEVER in git).
 Usage:
-  python youtube/voice_episode.py ep10-alsjeblieft-2meanings
+  python youtube/voice_episode.py ep12-doctor-huisarts
 """
 import argparse, base64, json, os, re, struct, time, urllib.error, urllib.request, wave
 
@@ -20,8 +22,57 @@ TAIL_S = 0.50
 
 STYLE_PROMPT = (
     "به فارسیِ خودمانی، پرنشاط، دوستانه و صمیمی مثل یک معلمِ زبانِ خوش‌انرژی و جوان بخوان. "
-    "کلمه‌های هلندی را با تلفظ طبیعیِ هلندی ادا کن، و لحن قصه‌گو و روان باشد."
+    "تلفظ واژه‌های هلندی (داچِ استاندارد / ABN) باید کاملاً دقیق باشد: "
+    "در هلندی حرف g و ch همیشه مثل «خ» فارسی تلفظ می‌شود (نه «گ»؛ مثلاً graag یعنی «خراخ»)، "
+    "ui شبیه «آو/اُی» هلندی، ij شبیه «اَی»، و a کشیده شبیه «آ» است. "
+    "لحن قصه‌گو، طبیعی و روان باشد."
 )
+
+# Spoken-only Dutch ABN phonetic map (longest phrases first).
+# Keeps on-screen text untouched in real Dutch spelling while guaranteeing accurate Dutch pronunciation in TTS!
+DUTCH_TTS_MAP = [
+    ("Ik wil graag een afspraak maken", "ایک ویل خراخ اِن آفسپراک ماکِن"),
+    ("Ik wil een afspraak nemen", "ایک ویل اِن آفسپراک نِمِن"),
+    ("een afspraak maken", "اِن آفسپراک ماکِن"),
+    ("een afspraak ___", "اِن آفسپراک جایِ خالی"),
+    ("Ik heb hoofdpijn", "ایک هِپ هوفت‌پَین"),
+    ("Ik ontbijt om acht uur", "ایک اُنت‌بَیت اُم آخت اور"),
+    ("Ik ben er rond half acht", "ایک بِن اِر رُند هالف آخت"),
+    ("Tot morgen, half drie", "تُت مُرخِن، هالف دری"),
+    ("de huisarts", "دِ هاوس‌آرتس"),
+    ("huisarts", "هاوس‌آرتس"),
+    ("hoofdpijn", "هوفت‌پَین"),
+    ("afspraak", "آفسپراک"),
+    ("alsjeblieft", "آلشِبلیفت"),
+    ("alstublieft", "آلستوبلیفت"),
+    ("graag", "خراخ"),
+    ("maken", "ماکِن"),
+    ("nemen", "نِمِن"),
+    ("morgen", "مُرخِن"),
+    ("vrijdag", "فرَی‌داخ"),
+    ("maandag", "مانداخ"),
+    ("dinsdag", "دینسداخ"),
+    ("woensdag", "وونسداخ"),
+    ("donderdag", "دُندِرداخ"),
+    ("zaterdag", "زاتِرداخ"),
+    ("zondag", "زُنداخ"),
+    ("vandaag", "فانداخ"),
+    ("gezellig", "خِزِلِخ"),
+    ("goedemorgen", "خویه‌مُرخِن"),
+    ("goed", "خوت"),
+    ("half drie", "هالف دری"),
+    ("half vier", "هالف فیر"),
+    ("half acht", "هالف آخت"),
+    ("acht uur", "آخت اور"),
+    ("om vrijdag", "اُم فرَی‌داخ"),
+    ("op vrijdag", "اُپ فرَی‌داخ"),
+    ("ontbijt", "اُنت‌بَیت"),
+    ("half", "هالف"),
+    ("drie", "دری"),
+    ("vier", "فیر"),
+    ("acht", "آخت"),
+    ("please", "پلیز"),
+]
 
 
 def clean_text(s):
@@ -29,6 +80,13 @@ def clean_text(s):
     s = re.sub(r"[👇🎉✨🔥👉◆■↳]", "", s)
     s = re.sub(r"\s+", " ", s).strip()
     return s
+
+
+def apply_dutch_phonetics(text):
+    out = text
+    for nl, fa_phon in DUTCH_TTS_MAP:
+        out = re.sub(re.escape(nl), fa_phon, out, flags=re.IGNORECASE)
+    return out
 
 
 def build_scene_text(sc):
@@ -40,8 +98,10 @@ def build_scene_text(sc):
             k = opt.get("key", "")
             t = clean_text(opt.get("text", ""))
             opts.append(f"گزینهٔ {k}: {t}.")
-        return f"{base} {' '.join(opts)} سه ثانیه فرصت داری!"
-    return base
+        raw = f"{base} {' '.join(opts)} سه ثانیه فرصت داری!"
+    else:
+        raw = base
+    return apply_dutch_phonetics(raw)
 
 
 def trim_pcm(pcm, sr=SR, thresh=300):
@@ -149,6 +209,7 @@ def main():
         "syncedPerScene": True,
         "perSceneCalls": True,
         "quizPauseSynced": True,
+        "dutchAbnPhonetic": True,
     }
     json.dump(ep, open(ep_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"DONE: {out_wav} ({round(len(combined)/(SR*2), 2)}s)", flush=True)
