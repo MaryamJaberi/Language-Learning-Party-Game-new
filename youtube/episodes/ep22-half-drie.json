@@ -30,7 +30,7 @@
   "title": "half drie ساعت چنده؟ سارا یک ساعت دیر رسید! ساعت گفتن در هلندی #Shorts",
   "scenes": [
     {
-      "dur": 6,
+      "dur": 6.39,
       "img": "s1.jpg",
       "tag": "وقت آرایشگاه",
       "dutchBadges": [
@@ -44,21 +44,21 @@
       "sub": "یعنی تا فردا، ولی ساعت چند؟"
     },
     {
-      "dur": 6,
+      "dur": 8.55,
       "img": "s2.jpg",
       "tag": "فکر سارا",
       "line": "سارا با خودش گفت: ⁦half⁩ یعنی نیم،\n⁦drie⁩ یعنی سه. پس سه و نیم!",
       "sub": "تو هم همین فکر را کردی؟"
     },
     {
-      "dur": 6.5,
+      "dur": 8.12,
       "img": "s3.jpg",
       "tag": "فردا، سه و نیم",
       "line": "سه و نیم رسید، ولی یکی دیگر\nروی صندلی نشسته بود.",
       "sub": "آرایشگر گفت: «وقتت یک ساعت پیش بود!»"
     },
     {
-      "dur": 7,
+      "dur": 8.77,
       "img": "s4.jpg",
       "tag": "معنی درست",
       "dutchBadges": [
@@ -72,7 +72,7 @@
       "sub": "پس می‌شود دو و نیم، نه سه و نیم."
     },
     {
-      "dur": 7,
+      "dur": 10.76,
       "img": "s5.jpg",
       "tag": "چرا؟",
       "slots": [
@@ -96,7 +96,7 @@
       "sub": "نصفِ راه تا سه را رفته‌ایم؛ نیم ساعت مانده."
     },
     {
-      "dur": 6.5,
+      "dur": 7.48,
       "img": "s6.jpg",
       "tag": "دفعهٔ بعد",
       "dutchBadges": [
@@ -110,11 +110,19 @@
       "sub": "نیم ساعت مانده به چهار."
     },
     {
-      "dur": 7.5,
+      "dur": 8.2,
       "img": "s7.jpg",
       "tag": "نوبت تو",
       "line": "⁦Ik ben er rond half acht.⁩\nمن حدودِ چه ساعتی آنجا هستم؟",
       "sub": "جواب را کامنت کن 👇\nتمرین رایگان در «دور: زبان»"
     }
-  ]
+  ],
+  "voice": {
+    "by": "Antigravity",
+    "engine": "gemini-2.5-flash-preview-tts",
+    "voiceName": "Leda",
+    "license": "https://ai.google.dev/gemini-api/terms (V31)",
+    "syncedPerScene": true,
+    "singleCall": true
+  }
 }

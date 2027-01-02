@@ -196,24 +196,35 @@ const MIME = {
 
 export { buildSynestheticWav };
 
-async function renderSlug(slug, fps = 24) {
+async function renderSlug(slug, fps = 24, outSlug = "") {
   const epPath = path.join(ROOT, "episodes", `${slug}.json`);
   const ep = JSON.parse(fs.readFileSync(epPath, "utf8"));
   const dur = (ep.scenes || []).reduce((s, x) => s + (x.dur || 9), 0) || 36;
   fs.mkdirSync(FILM_DIR, { recursive: true });
-  const outMp4 = path.join(FILM_DIR, `${slug}.mp4`);
-  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), `dour-yt-${slug}-`));
+  const targetSlug = outSlug || slug;
+  const outMp4 = path.join(FILM_DIR, `${targetSlug}.mp4`);
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), `dour-yt-${targetSlug}-`));
   const wavPath = path.join(tmpDir, "audio.wav");
   const chromeProfile = path.join(tmpDir, "chrome-prof");
   fs.mkdirSync(chromeProfile, { recursive: true });
 
   buildSynestheticWav(ep, dur, wavPath);
 
+  const voicePath = path.join(ROOT, "media", slug, "voice.wav");
+  const hasVoice = fs.existsSync(voicePath);
+  const audioArgs = hasVoice
+    ? [
+        "-i", wavPath,
+        "-i", voicePath,
+        "-filter_complex", "[1:a]volume=0.22[bg];[2:a]aresample=44100,pan=stereo|c0=c0|c1=c0,volume=1.18[vo];[bg][vo]amix=inputs=2:duration=first:dropout_transition=2:normalize=0[aout]",
+        "-map", "0:v", "-map", "[aout]",
+      ]
+    : ["-i", wavPath, "-map", "0:v", "-map", "1:a"];
+
   const ff = spawn(FFMPEG, [
     "-v", "error", "-y",
     "-f", "rawvideo", "-pix_fmt", "rgba", "-s", "720x1280", "-r", String(fps), "-i", "-",
-    "-i", wavPath,
-    "-map", "0:v", "-map", "1:a",
+    ...audioArgs,
     ...VCODEC, "-pix_fmt", "yuv420p",
     "-c:a", "aac", "-b:a", "128k",
     "-movflags", "+faststart", "-t", String(dur),
@@ -276,15 +287,21 @@ async function renderSlug(slug, fps = 24) {
   try { fs.rmSync(tmpDir, { recursive: true, force: true }); } catch (_) {}
 
   const kb = Math.round(fs.statSync(outMp4).size / 1024);
-  console.log(`RENDERED: youtube/film/${slug}.mp4 (${dur}s, ${frameCount} frames, ${kb} KB)`);
+  console.log(`RENDERED: youtube/film/${targetSlug}.mp4 (${dur}s, ${frameCount} frames, ${kb} KB)`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const slugs = process.argv.slice(2);
+  const args = process.argv.slice(2);
+  let outSlug = "";
+  const slugs = [];
+  for (let i = 0; i < args.length; i++) {
+    if (args[i] === "--out-slug" && args[i + 1]) { outSlug = args[++i]; }
+    else slugs.push(args[i]);
+  }
   const targets = slugs.length ? slugs : ["ep01-de-het-shortcut"];
   (async () => {
     for (const slug of targets) {
-      await renderSlug(slug, 24);
+      await renderSlug(slug, 24, targets.length === 1 ? outSlug : "");
     }
     process.exit(0);
   })().catch(err => { console.error(err); process.exit(1); });
